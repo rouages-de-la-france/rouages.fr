@@ -1302,6 +1302,10 @@ async function principal() {
   const rge = await tenter('Entreprises RGE (ADEME)', () => collecterRge(SORTIE, lireJson, async (url) => (await obstine(url)).text(), grise));
   if (rge) grise(`${ecrireRge(SORTIE, rge)} départements d’entreprises RGE écrits.`);
 
+  // Les actes des préfectures, déjà lus par le workflow « Lecture des recueils d'actes » (donnees/raa/) : gratuit ici.
+  const { emettreRaa } = await import('./raa-emettre.ts');
+  await tenter('Recueils des actes des préfectures', async () => emettreRaa(SORTIE, grise));
+
   // Les stations-service et leurs prix (DGCCRF), placées dans les mêmes contours.
   const { collecterCarburants, ecrireCarburants } = await import('./carburants-emettre.ts');
   const carburants = await tenter('Stations-service et prix des carburants', () =>

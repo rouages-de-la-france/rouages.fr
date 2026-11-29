@@ -116,6 +116,7 @@ jobs:
           npm run verifier-rattachement
           npm run verifier-geo
           npm run verifier-particuliers
+          npm run verifier-recueils
           npm run verifier-themes
           npm run verifier-horaires
           npm run verifier-autorisations

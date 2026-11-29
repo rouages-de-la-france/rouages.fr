@@ -710,6 +710,52 @@ dans la finalité du registre ; et que l'affichage du SIREN seul d'un
 entrepreneur en diffusion partielle, que l'INSEE diffuse lui-même, ne
 contrevient pas à son opposition.
 
+### Les recueils des actes administratifs des préfectures (29 novembre 2026)
+
+Écrit avant la collecte. Le mainteneur a lancé le pilote sur l'Allier le
+29 novembre 2026.
+
+**Le registre.** Chaque préfecture publie ses arrêtés et décisions dans un
+recueil des actes administratifs, en fascicules PDF numérotés (« N°03-2026-230,
+publié le 27 novembre 2026 »), sur son site (allier.gouv.fr, rubrique
+« Recueil des actes administratifs (arrêtés) », lue le 29 novembre 2026). La
+publication y rend les actes opposables : c'est leur finalité. Elle dit ce que
+l'État décide sur chaque commune — un rassemblement interdit, l'usage de l'eau
+limité, une installation autorisée, une enquête publique ouverte —, mais en
+fascicules de quelques pages à plusieurs centaines, sans index par commune :
+l'information est publique et introuvable.
+
+**Ce qui est fait.** Un programme lit chaque fascicule, une fois : le texte des
+pages, et l'image de celles qui n'ont pas de texte (des arrêtés signés,
+scannés). Un modèle de langue (Claude, de la société Anthropic, appelé par
+l'API) dresse la liste des actes : numéro, service, nature, objet, date,
+communes concernées. Rien n'est publié sur sa seule lecture :
+
+- le numéro de l'acte doit figurer dans le texte du fascicule ;
+- l'objet n'est repris que s'il figure mot pour mot dans le texte ; sinon (un
+  acte scanné), c'est le titre que le fascicule imprime en tête de l'acte ;
+- une commune n'est rattachée que si son nom est celui d'une commune du
+  département au code officiel géographique ; un rattachement lu sur l'image
+  d'une page scannée le dit ;
+- chaque acte renvoie au fascicule et à sa page.
+
+**Ce qui n'est pas repris.** Les fascicules « nominatifs », que la préfecture
+publie à part ; et tout acte qui porte sur une personne physique nommée
+(nomination, agrément, habilitation, sanction), que le modèle signale et que le
+filtre des civilités complète : il est compté, jamais décrit. Le site relaie un
+objet, une date et un lien, jamais le contenu de l'acte.
+
+**Sans conclure.** La page dit que la préfecture a publié tel acte sur la
+commune ; elle ne le qualifie pas.
+
+**Le retrait.** Un acte mal rattaché ou mal lu se signale par `/signaler` ; il
+est corrigé dans le cache du fascicule (`donnees/raa/`), versionné, à
+l'ingestion suivante.
+
+**Le coût et la trace.** La lecture tourne dans un workflow GitHub, avec un
+plafond de dépense par passage ; chaque fascicule lu est gardé dans
+`donnees/raa/<département>/`, avec le modèle et le coût, et n'est jamais relu.
+
 ### Les entreprises reconnues garantes de l'environnement (28 novembre 2026)
 
 Écrit avant la collecte. Le mainteneur a tranché le 28 novembre 2026 : les
