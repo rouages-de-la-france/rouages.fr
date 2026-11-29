@@ -1,0 +1,560 @@
+/**
+ * Les délibérations que les communes publient en PDF sur leur site, souvent
+ * scannées : la liste des délibérations de chaque séance (article L2121-25 du
+ * code général des collectivités territoriales) et le procès-verbal. Une
+ * information publique, mais pratiquement introuvable. Justification et
+ * limites : `docs/07-risques.md`, « Les délibérations publiées en PDF par les
+ * communes ».
+ *
+ * **Deux temps, comme les recueils d'actes (`scripts/raa-emettre.ts`).**
+ *
+ * 1. **La lecture** (`--lire`, payante, workflow « Lecture des délibérations ») :
+ *    le `robots.txt` du site est lu d'abord ; un site qui refuse les robots, ou
+ *    les robots d'intelligence artificielle, n'est pas lu, et la commune est
+ *    marquée bloquée. Sinon, chaque PDF nouveau de la page est lu deux fois,
+ *    indépendamment : par un modèle de langue (Claude, par l'API d'Anthropic),
+ *    qui en tire les délibérations, et par Tesseract, une reconnaissance de
+ *    caractères classique, qui sert au contrôle. Le résultat contrôlé est gardé
+ *    dans `donnees/deliberations/<commune>/<document>.json` avec le modèle et le
+ *    coût : un document n'est jamais relu. **La lecture de Tesseract n'est
+ *    jamais écrite** : elle porte les noms des présents.
+ * 2. **L'émission** (sans `--lire`, gratuite, dans l'ingestion) : les fichiers
+ *    gardés donnent `public/territoires/dep/XX-deliberations-lues.json`.
+ *
+ * **Aucun nom de personne n'est gardé, ni d'élu ni de particulier.** Le résumé
+ * qui en porte un, ou une civilité, est retiré ; une délibération sur le cas
+ * d'une personne est comptée sous sa famille d'actes, sans objet ni résumé.
+ *
+ * **Rien n'est publié sur la seule lecture du modèle.** Un numéro, un nombre de
+ * voix, un nombre du résumé ne sont gardés que s'ils figurent dans la lecture
+ * de Tesseract ; l'intitulé, que si ses mots s'y retrouvent.
+ *
+ * Lancé seul : `tsx scripts/deliberations-lues-emettre.ts [--lire]
+ * [--communes 03165] [--plafond 2] [--limite 5] [--modele claude-sonnet-5-5]`.
+ */
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type Anthropic from '@anthropic-ai/sdk';
+import { z } from 'zod';
+import { nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
+import { ecrireParDepartement } from './par-departement.ts';
+import { lireSite, plier } from './raa-emettre.ts';
+import { FAMILLES_ACTES } from './deliberations-emettre.ts';
+
+const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
+export const DONNEES = join(RACINE, 'donnees', 'deliberations');
+
+/**
+ * Les communes lues : les pages où elles publient leurs listes de délibérations
+ * et leurs procès-verbaux. Ajouter une commune, c'est ajouter ses pages ici ; si
+ * son site refuse les robots, elle est marquée bloquée et sa page le dit.
+ */
+export const COMMUNES: Record<string, { site: string; pages: string[] }> = {
+  // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
+  '03165': {
+    site: 'https://www.le-mayet-de-montagne.fr',
+    pages: ['/liste-des-deliberations-de-la-commune', '/proces-verbaux-de-la-commune'],
+  },
+  // Châtel-Montagne : son robots.txt refuse les robots d'intelligence artificielle.
+  '03066': { site: 'https://www.chatel-montagne.fr', pages: ['/'] },
+};
+
+const PRIX: Record<string, [number, number]> = {
+  'claude-opus-5-5': [4, 20],
+  'claude-sonnet-5-5': [2, 10],
+  'claude-haiku-5-5': [0.1, 0.5],
+};
+
+/** Les robots d'intelligence artificielle qu'un site peut refuser nommément. */
+const ROBOTS_IA = ['anthropic-ai', 'claudebot', 'claude-user', 'claude-searchbot', 'gptbot', 'ccbot', 'google-extended', 'chatgpt-user'];
+
+export type Acces = 'ouvert' | 'robots' | 'robots-ia';
+
+/**
+ * Ce que le `robots.txt` permet sur un chemin : refusé à tous (`robots`),
+ * refusé aux robots d'intelligence artificielle (`robots-ia`), ou ouvert.
+ * Lecture simple des groupes `User-agent` et `Disallow` ; `Allow` n'est pas
+ * pesé, ce qui ne peut que faire renoncer à tort, jamais lire à tort.
+ */
+export function acces(robots: string, chemin: string): Acces {
+  const groupes: { agents: string[]; refus: string[] }[] = [];
+  let g: { agents: string[]; refus: string[] } | null = null;
+  let dansAgents = false;
+  for (const brute of robots.split(/\r?\n/)) {
+    const l = brute.replace(/#.*/, '').trim();
+    const m = /^([a-z-]+)\s*:\s*(.*)$/i.exec(l);
+    if (!m) continue;
+    const cle = m[1].toLowerCase();
+    const val = m[2].trim();
+    if (cle === 'user-agent') {
+      if (!g || !dansAgents) {
+        g = { agents: [], refus: [] };
+        groupes.push(g);
+      }
+      g.agents.push(val.toLowerCase());
+      dansAgents = true;
+    } else {
+      dansAgents = false;
+      if (g && cle === 'disallow' && val) g.refus.push(val);
+    }
+  }
+  const refuse = (x: { refus: string[] }) => x.refus.some((r) => chemin.startsWith(r.replace(/\*.*$/, '')));
+  if (groupes.some((x) => x.agents.includes('*') && refuse(x))) return 'robots';
+  if (groupes.some((x) => x.agents.some((a) => ROBOTS_IA.includes(a)) && refuse(x))) return 'robots-ia';
+  return 'ouvert';
+}
+
+export const Delib = z.object({
+  numero: z.string().describe('Le numéro de la délibération tel qu’imprimé, par exemple « 70/2026 » ; vide s’il n’y en a pas.'),
+  objet: z.string().describe('L’intitulé de la délibération tel qu’imprimé, sans nom de personne.'),
+  famille: z.number().int().min(0).max(9).describe('La famille d’actes, de 1 à 9 (nomenclature ACTES), 0 si on ne sait pas.'),
+  resume: z.string().describe('Pour un procès-verbal : une phrase neutre qui dit ce qui est décidé, avec les montants ; sans aucun nom de personne. Vide pour une liste.'),
+  resultat: z.enum(['unanimite', 'adoptee', 'rejetee', 'retiree', 'non_indique']),
+  pour: z.number().int().nullable(),
+  contre: z.number().int().nullable(),
+  abstention: z.number().int().nullable(),
+  sur_une_personne: z.boolean().describe('Vrai si la délibération statue sur le cas d’une personne physique (vente à un particulier, aide, recrutement, indemnité nominative…).'),
+  page: z.number().int(),
+});
+const Reponse = z.object({
+  nature: z.enum(['liste', 'proces-verbal', 'autre']),
+  seance: z.string().describe('La date de la séance, AAAA-MM-JJ ; vide si absente.'),
+  deliberations: z.array(Delib),
+});
+
+const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
+
+Relève chaque délibération, dans l'ordre :
+- son numéro tel qu'imprimé, et son intitulé tel qu'imprimé ;
+- sa famille dans la nomenclature ACTES : ${FAMILLES_ACTES.map((f, i) => `${i + 1} ${f}`).join(' ; ')} ;
+- pour un procès-verbal seulement, un résumé d'une phrase, neutre et factuel, qui dit ce que le conseil décide, avec les montants, les durées et les organismes concernés ;
+- le résultat et, s'ils sont imprimés, les nombres de voix pour, contre et d'abstentions.
+
+N'écris AUCUN nom de personne, ni d'élu ni de particulier, ni dans l'intitulé ni dans le résumé : écris « le maire », « un adjoint », « un particulier », « un agent ». Les noms d'entreprises, d'associations, d'organismes et de lieux restent. Ne rapporte pas les débats ni qui a voté quoi. Si la délibération porte sur le cas d'une personne, mets sur_une_personne à vrai.
+
+L'approbation du procès-verbal précédent et la désignation du secrétaire de séance ne sont pas des délibérations à relever. N'invente rien : ce qui n'est pas imprimé reste vide ou nul.`;
+
+export interface DelibLue {
+  numero: string;
+  objet: string;
+  /** Index dans `FAMILLES_ACTES`, -1 si inconnue. */
+  famille: number;
+  resume: string;
+  resultat: 'unanimite' | 'adoptee' | 'rejetee' | 'retiree' | 'non_indique';
+  /** Pour, contre, abstentions, contrôlés sur la lecture de Tesseract ; nuls sinon. */
+  voix: [number, number, number] | null;
+  page: number;
+}
+
+export interface DocumentLu {
+  id: string;
+  url: string;
+  sha256: string;
+  nature: 'liste' | 'proces-verbal' | 'autre';
+  seance: string;
+  lu: string;
+  modele: string;
+  cout: number;
+  pages: number;
+  deliberations: DelibLue[];
+  /** Ce que le contrôle a retiré, et pourquoi (sans nom). */
+  ecartes: string[];
+}
+
+export interface CommuneLue {
+  code: string;
+  site: string;
+  page: string;
+  acces: Acces;
+  verifie: string;
+}
+
+/** Les liens vers des PDF d'une page HTML, en adresses absolues. */
+export function pdfsDe(html: string, base: string): string[] {
+  const vus = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(?:[?#][^"']*)?["']/gi)) {
+    try {
+      vus.add(new URL(m[1].replace(/&amp;/g, '&'), base).toString());
+    } catch {
+      /* adresse illisible */
+    }
+  }
+  return [...vus];
+}
+
+/** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
+export function idDe(url: string): string {
+  const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
+  return plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
+}
+
+/** La lecture de Tesseract, page par page, en mémoire seulement. */
+export function ocr(octets: Uint8Array): string[] {
+  const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
+  try {
+    writeFileSync(join(dossier, 'd.pdf'), octets);
+    execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+    return readdirSync(dossier)
+      .filter((f) => f.endsWith('.png'))
+      .sort()
+      .map((f) => execFileSync('tesseract', [join(dossier, f), '-', '-l', 'fra', '--psm', '4'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 }));
+  } finally {
+    rmSync(dossier, { recursive: true, force: true });
+  }
+}
+
+/** Le texte plié pour comparer : minuscules, sans accents, espaces simples. */
+const aplatir = (s: string) =>
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’'`]/g, ' ').replace(/\s+/g, ' ');
+/** Les chiffres d'un texte, groupes de milliers recollés : « 214 113,60 » → « 214113,60 ». */
+const chiffres = (s: string) => s.replace(/(\d)[\s  .](?=\d{3}\b)/g, '$1');
+
+/**
+ * Les noms de personnes que le document porte, d'après la lecture de
+ * Tesseract : les mots en capitales ou à majuscule qui suivent une civilité, et
+ * ceux des lignes de présence. Plus les élus que le site connaît déjà. Un mot
+ * du résumé qui en est un fait retirer le résumé.
+ */
+export function nomsDu(texte: string, elus: string[]): Set<string> {
+  const noms = new Set<string>(elus.map(plier).filter((x) => x.length >= 3));
+  const mot = /[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]{2,}/g;
+  for (const m of texte.matchAll(/\b(?:M\.?|Mme|Mlle|Monsieur|Madame|Mademoiselle)\s+((?:[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]+[\s,]+){1,3})/g)) {
+    for (const n of m[1].match(mot) ?? []) for (const x of plier(n).split(' ')) noms.add(x);
+  }
+  // Une ligne de présence, et celles qui la suivent jusqu'à la ligne vide.
+  let presence = false;
+  for (const l of texte.split('\n')) {
+    // La liste des présents court sur plusieurs lignes ; elle s'arrête à la ligne vide ou à la rubrique suivante.
+    if (!l.trim() || /d[ée]lib[ée]ration|lesquels|vote|ordre du jour/i.test(l)) presence = false;
+    const seule = /secr[ée]taire|pouvoir|procuration/i.test(l);
+    if (/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = true;
+    if (!presence && !seule) continue;
+    if (seule && !/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = false;
+    for (const n of l.match(mot) ?? []) for (const x of plier(n).split(' ')) noms.add(x);
+  }
+  // Les mots de la langue courante qu'une ligne de présence porte aussi.
+  for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
+  return noms;
+}
+
+/**
+ * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
+ * pour `scripts/verifier-deliberations-lues.ts`.
+ */
+export function controler(
+  lues: z.infer<typeof Delib>[],
+  pagesOcr: string[],
+  noms: Set<string>,
+): { deliberations: DelibLue[]; ecartes: string[] } {
+  const texte = aplatir(chiffres(pagesOcr.join('\n')));
+  const ecartes: string[] = [];
+  const deliberations: DelibLue[] = [];
+  // Chaque décompte imprimé ne vaut que pour une délibération.
+  const restants = new Map<string, number>();
+  const compter = (motif: RegExp) => (texte.match(motif) ?? []).length;
+  const prendre = (cle: string, motif: RegExp) => {
+    const n = restants.has(cle) ? restants.get(cle)! : compter(motif);
+    if (n <= 0) return false;
+    restants.set(cle, n - 1);
+    return true;
+  };
+  const nommeQuelquun = (t: string) =>
+    nommeUnePersonne(t) || nommeUnParticulier(t) || aplatir(t).split(/[^a-z-]+/).some((m) => m.length >= 3 && noms.has(m));
+  const motsRetrouves = (t: string, seuil: number) => {
+    const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
+    return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
+  };
+  const nombresRetrouves = (t: string) =>
+    (chiffres(t).match(/\d+(?:[,.]\d+)?/g) ?? []).every((n) => texte.includes(n) || texte.includes(n.replace('.', ',')) || texte.includes(n.replace(',', '.')));
+
+  for (const d of lues) {
+    const etiquette = d.numero || `page ${d.page}`;
+    let numero = d.numero.trim();
+    const m = /(\d{1,4})\s*[/-]\s*(\d{2,4})/.exec(numero);
+    if (numero && !(m ? new RegExp(`\\b${m[1]}\\s*[/-]\\s*${m[2]}\\b`).test(texte) : texte.includes(aplatir(numero)))) {
+      ecartes.push(`${etiquette} : numéro absent de la lecture de Tesseract, retiré`);
+      numero = '';
+    }
+    let objet = d.objet.trim();
+    let resume = d.resume.trim();
+    if (d.sur_une_personne) {
+      objet = '';
+      resume = '';
+      ecartes.push(`${etiquette} : porte sur une personne, compté sans objet ni résumé`);
+    }
+    if (objet && nommeQuelquun(objet)) {
+      objet = '';
+      ecartes.push(`${etiquette} : l'intitulé nomme quelqu'un, retiré`);
+    }
+    if (objet && !(motsRetrouves(objet, 0.6) && nombresRetrouves(objet))) {
+      objet = '';
+      ecartes.push(`${etiquette} : intitulé introuvable dans la lecture de Tesseract, retiré`);
+    }
+    if (resume && nommeQuelquun(resume)) {
+      resume = '';
+      ecartes.push(`${etiquette} : le résumé nomme quelqu'un, retiré`);
+    }
+    if (resume && !nombresRetrouves(resume)) {
+      resume = '';
+      ecartes.push(`${etiquette} : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré`);
+    }
+    // Un résumé reformule, mais avec les mots du document : la moitié au moins doit s'y retrouver.
+    if (resume && !motsRetrouves(resume, 0.5)) {
+      resume = '';
+      ecartes.push(`${etiquette} : résumé trop éloigné de la lecture de Tesseract, retiré`);
+    }
+    let voix: DelibLue['voix'] = null;
+    if (d.pour !== null && d.contre !== null && d.abstention !== null) {
+      const ok =
+        prendre(`p${d.pour}`, new RegExp(`pour[^a-z0-9]{0,5}${d.pour}\\b`, 'g')) &&
+        prendre(`c${d.contre}`, new RegExp(`contre[^a-z0-9]{0,5}${d.contre}\\b`, 'g')) &&
+        prendre(`a${d.abstention}`, new RegExp(`abstentions?[^a-z0-9]{0,5}${d.abstention}\\b`, 'g'));
+      if (ok) voix = [d.pour, d.contre, d.abstention];
+      else ecartes.push(`${etiquette} : décompte des voix absent de la lecture de Tesseract, retiré`);
+    }
+    const temoins: Record<DelibLue['resultat'], RegExp> = {
+      unanimite: /unanimit/,
+      adoptee: /adopt|approuv/,
+      rejetee: /rejet/,
+      retiree: /retir|retrait/,
+      non_indique: /./,
+    };
+    let resultat = d.resultat;
+    if (!temoins[resultat].test(texte)) {
+      ecartes.push(`${etiquette} : résultat « ${resultat} » absent de la lecture de Tesseract, retiré`);
+      resultat = 'non_indique';
+    }
+    if (!numero && !objet && !resume && d.famille === 0) {
+      ecartes.push(`${etiquette} : rien de vérifiable, écarté`);
+      continue;
+    }
+    deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page });
+  }
+  return { deliberations, ecartes };
+}
+
+/** La date de séance n'est gardée que si Tesseract la lit aussi, en lettres ou en chiffres. */
+export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(seance);
+  if (!m) return '';
+  const texte = aplatir(pagesOcr.join('\n'));
+  const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+  const j = String(Number(m[3]));
+  const enLettres = new RegExp(`\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
+  const enChiffres = new RegExp(`\\b0?${j}[./]${m[2]}[./](?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
+  return enLettres || enChiffres ? seance : '';
+}
+
+let client: Anthropic | null = null;
+async function clientApi(): Promise<Anthropic> {
+  if (!client) {
+    const { default: Client } = await import('@anthropic-ai/sdk');
+    client = new Client();
+  }
+  return client;
+}
+
+function elusDe(code: string): string[] {
+  const f = join(RACINE, 'public', 'territoires', 'dep', `${code.slice(0, code.startsWith('97') ? 3 : 2)}-elus.json`);
+  if (!existsSync(f)) return [];
+  const d = JSON.parse(readFileSync(f, 'utf8')) as { c: Record<string, [string, string, ...unknown[]][]> };
+  return (d.c[code] ?? []).flatMap(([prenom, nom]) => [prenom, ...nom.split(/[\s-]+/)]);
+}
+
+export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void): Promise<DocumentLu> {
+  const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+  const prix = PRIX[modele];
+  if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
+  const octets = await lireSite(url);
+  const pagesOcr = ocr(octets);
+  const rep = await (await clientApi()).messages.parse({
+    model: modele,
+    max_tokens: 16000,
+    system: CONSIGNE,
+    messages: [
+      {
+        role: 'user',
+        content: [
+          { type: 'document', source: { type: 'base64', media_type: 'application/pdf', data: Buffer.from(octets).toString('base64') } },
+          { type: 'text', text: 'Relève les délibérations de ce document.' },
+        ],
+      },
+    ],
+    output_config: { format: zodOutputFormat(Reponse), effort: 'low' },
+  });
+  const u = rep.usage;
+  const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
+  if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`${url} : réponse inutilisable (${rep.stop_reason}).`);
+  const r = rep.parsed_output;
+  const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
+  const seance = seanceVerifiee(r.seance, pagesOcr);
+  if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
+  dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
+  return {
+    id: idDe(url),
+    url,
+    sha256: createHash('sha256').update(octets).digest('hex'),
+    nature: r.nature,
+    seance,
+    lu: new Date().toISOString().slice(0, 10),
+    modele,
+    cout: Math.round(cout * 10000) / 10000,
+    pages: pagesOcr.length,
+    deliberations,
+    ecartes,
+  };
+}
+
+/** Lit les documents nouveaux des communes, jusqu'au plafond. */
+export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>()): Promise<number> {
+  let depense = 0;
+  let lus = 0;
+  for (const code of codes) {
+    const c = COMMUNES[code];
+    if (!c) {
+      dire(`${code} : commune absente de COMMUNES, ignorée.`);
+      continue;
+    }
+    const dossier = join(DONNEES, code);
+    mkdirSync(dossier, { recursive: true });
+    const robots = await lireSite(new URL('/robots.txt', c.site).toString(), 2).then((o) => new TextDecoder().decode(o)).catch(() => '');
+    const pire = c.pages.map((p) => acces(robots, new URL(p, c.site).pathname)).find((a) => a !== 'ouvert') ?? 'ouvert';
+    const fiche: CommuneLue = { code, site: c.site, page: new URL(c.pages[0], c.site).toString(), acces: pire, verifie: new Date().toISOString().slice(0, 10) };
+    writeFileSync(join(dossier, 'commune.json'), JSON.stringify(fiche, null, 2) + '\n');
+    if (pire !== 'ouvert') {
+      dire(`${code} : le robots.txt du site refuse ${pire === 'robots' ? 'les robots' : 'les robots d’intelligence artificielle'}, pas de lecture.`);
+      continue;
+    }
+    const urls: string[] = [];
+    for (const p of c.pages) {
+      const html = new TextDecoder().decode(await lireSite(new URL(p, c.site).toString()));
+      urls.push(...pdfsDe(html, c.site));
+      await new Promise((ok) => setTimeout(ok, 1000));
+    }
+    const nouveaux = [...new Set(urls)].filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
+    dire(`${code} : ${urls.length} documents, ${nouveaux.length} nouveaux.`);
+    for (const url of nouveaux) {
+      if (depense >= plafond || lus >= limite) {
+        dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
+        return lus;
+      }
+      try {
+        const d = await lireDocument(url, code, modele, dire);
+        writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
+        depense += d.cout;
+        lus++;
+      } catch (e) {
+        const msg = e instanceof Error ? e.message : String(e);
+        dire(`  ${idDe(url)} : échec — ${msg}`);
+        if (/\b(401|403)\b/.test(msg)) {
+          process.exitCode = 1;
+          return lus;
+        }
+      }
+      await new Promise((ok) => setTimeout(ok, 1000));
+    }
+  }
+  dire(`Lecture finie : ${lus} documents, ${depense.toFixed(2)} $.`);
+  return lus;
+}
+
+/**
+ * Une délibération sur la page : [date de séance, numéro, famille, intitulé,
+ * résumé, résultat, voix ou 0, document, page]. Le résultat : u unanimité, a
+ * adoptée, r rejetée, w retirée, '' non indiqué.
+ */
+export type LigneDelib = [string, string, number, string, string, string, [number, number, number] | 0, number, number];
+
+export interface DeliberationsCommune {
+  /** La page de la commune où elles se lisent. */
+  page: string;
+  /** Pourquoi le site n'est pas lu, s'il ne l'est pas. */
+  bloque: '' | 'robots' | 'robots-ia';
+  /** Les documents lus : adresse et nature (l liste, p procès-verbal). */
+  docs: [string, string][];
+  d: LigneDelib[];
+}
+
+const RESULTAT: Record<DelibLue['resultat'], string> = { unanimite: 'u', adoptee: 'a', rejetee: 'r', retiree: 'w', non_indique: '' };
+
+/**
+ * Les documents gardés, réunis par commune. Une délibération lue dans la liste
+ * et dans le procès-verbal n'apparaît qu'une fois : l'intitulé de la liste, le
+ * résumé du procès-verbal, et les voix seulement si les deux lectures
+ * s'accordent (ou si une seule les donne).
+ */
+export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
+  const sortie: DeliberationsCommune = { page: fiche.page, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
+  const parCle = new Map<string, LigneDelib>();
+  const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
+  for (const doc of ordre) {
+    if (doc.nature === 'autre' || !doc.seance) continue;
+    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p']) - 1;
+    for (const x of doc.deliberations) {
+      const cle = x.numero ? `${doc.seance}|${x.numero.replace(/\s/g, '')}` : `${doc.seance}|${i}|${x.page}|${x.objet}`;
+      const deja = parCle.get(cle);
+      if (!deja) {
+        parCle.set(cle, [doc.seance, x.numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page]);
+        continue;
+      }
+      if (!deja[3] && x.objet) deja[3] = x.objet;
+      if (!deja[4] && x.resume) deja[4] = x.resume;
+      if (deja[2] < 0) deja[2] = x.famille;
+      if (!deja[5]) deja[5] = RESULTAT[x.resultat];
+      if (x.voix && deja[6] === 0) deja[6] = x.voix;
+      else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
+    }
+  }
+  sortie.d = [...parCle.values()].sort((a, b) => b[0].localeCompare(a[0]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
+  return sortie;
+}
+
+export function emettreDeliberationsLues(sortie: string, dire: (m: string) => void): number {
+  if (!existsSync(DONNEES)) return 0;
+  const communes = new Map<string, DeliberationsCommune>();
+  let n = 0;
+  for (const code of readdirSync(DONNEES)) {
+    const f = join(DONNEES, code, 'commune.json');
+    if (!existsSync(f)) continue;
+    const fiche = JSON.parse(readFileSync(f, 'utf8')) as CommuneLue;
+    const docs = readdirSync(join(DONNEES, code))
+      .filter((x) => x.endsWith('.json') && x !== 'commune.json')
+      .map((x) => JSON.parse(readFileSync(join(DONNEES, code, x), 'utf8')) as DocumentLu);
+    const c = reunir(fiche, docs);
+    if (!c.d.length && !c.bloque) continue;
+    communes.set(code, c);
+    n += c.d.length;
+  }
+  const ecrits = ecrireParDepartement(sortie, 'deliberations-lues', communes, () => ({
+    maj: new Date().toISOString().slice(0, 10),
+    familles: FAMILLES_ACTES,
+  }));
+  dire(`Délibérations lues : ${n} délibérations pour ${communes.size} communes, ${ecrits} départements écrits.`);
+  return ecrits;
+}
+
+// Lancé seul.
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const arg = (nom: string, d: string) => {
+    const i = process.argv.indexOf(`--${nom}`);
+    return i > 0 ? process.argv[i + 1] : d;
+  };
+  if (process.argv.includes('--lire')) {
+    const modele = arg('modele', '') || process.env.DELIB_MODELE || 'claude-sonnet-5-5';
+    const fichierDeja = arg('deja', '');
+    const deja = new Set(
+      fichierDeja && existsSync(fichierDeja)
+        ? readFileSync(fichierDeja, 'utf8')
+            .split('\n')
+            .map((l) => l.trim().replace(/^donnees\/deliberations\//, '').replace(/\.json$/, ''))
+            .filter(Boolean)
+        : [],
+    );
+    await lire(arg('communes', Object.keys(COMMUNES).join(',')).split(','), Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja);
+  }
+  emettreDeliberationsLues(join(RACINE, 'public', 'territoires'), console.log);
+}

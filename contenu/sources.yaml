@@ -629,6 +629,7 @@ sources:
 
   # --- Les délibérations -----------------------------------------------------
   - { id: scdl-deliberations, type: page_officielle, titre: "Schéma SCDL « délibérations » — le format commun des actes des collectivités", url: "https://schema.data.gouv.fr/scdl/deliberations/", consulte_le: 2026-09-20 }
+  - { id: od-deliberations-mayet, type: donnees_ouvertes, titre: "Le Mayet-de-Montagne — listes des délibérations et procès-verbaux du conseil municipal", url: "https://www.le-mayet-de-montagne.fr/liste-des-deliberations-de-la-commune", consulte_le: 2026-11-29 }
   - { id: od-deliberations-megalis, type: donnees_ouvertes, titre: "Délibérations des organismes adhérents de Mégalis Bretagne", url: "https://www.data.gouv.fr/datasets/deliberations-des-organismes-adherents-de-megalis-bretagne", consulte_le: 2026-09-20 }
   - { id: ordonnance-publicite-actes, type: droit, titre: "Ordonnance n° 2021-1310 du 7 octobre 2021 — publicité, entrée en vigueur et conservation des actes des collectivités", url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044177138", consulte_le: 2026-09-20 }
   - { id: od-pcs-insee, type: donnees_ouvertes, titre: "INSEE — nomenclature des professions et catégories socioprofessionnelles (PCS 2003)", url: "https://www.insee.fr/fr/metadonnees/pcs2003/categorieSocioprofessionnelleAgregee/1", consulte_le: 2026-09-22 }

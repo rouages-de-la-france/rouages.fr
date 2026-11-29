@@ -117,6 +117,7 @@ jobs:
           npm run verifier-geo
           npm run verifier-particuliers
           npm run verifier-recueils
+          npm run verifier-deliberations-lues
           npm run verifier-themes
           npm run verifier-horaires
           npm run verifier-autorisations

@@ -1,0 +1,156 @@
+# La lecture des délibérations que les communes publient en PDF sur leur site
+# (scripts/deliberations-lues-emettre.ts, justification dans docs/07-risques.md).
+# Payante : elle ne lit que les documents nouveaux et s'arrête au plafond de
+# dépense donné au lancement. Chaque document est lu par un modèle de langue et
+# par Tesseract, qui sert au contrôle ; le résultat contrôlé est gardé dans
+# donnees/deliberations/, avec le modèle et le coût, et proposé en PR. La
+# lecture de Tesseract, qui porte les noms des présents, n'est jamais écrite.
+#
+# L'accès à l'API est celui de la lecture des recueils d'actes : fédération
+# d'identité (variables ANTHROPIC_FEDERATION_RULE_ID, ANTHROPIC_ORGANIZATION_ID,
+# ANTHROPIC_WORKSPACE_ID), ou le secret ANTHROPIC_API_KEY en repli. La variable
+# DELIB_MODELE, facultative, choisit le modèle (claude-sonnet-5-5 par défaut).
+name: Lecture des délibérations
+
+on:
+  workflow_dispatch:
+    inputs:
+      communes:
+        description: "Codes INSEE des communes, séparés par des virgules (vide : toutes celles de COMMUNES)"
+        default: ""
+      plafond:
+        description: "Plafond de dépense, en dollars"
+        default: "2"
+      limite:
+        description: "Nombre maximal de documents"
+        default: "1000"
+      modele:
+        description: "Modèle (vide : la variable DELIB_MODELE, sinon claude-sonnet-5-5)"
+        type: choice
+        options: ["", claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+  # Le jeton OIDC que la fédération d'identité échange.
+  id-token: write
+
+concurrency:
+  group: lecture-deliberations
+  cancel-in-progress: false
+
+jobs:
+  lire:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 180
+    env:
+      DELIB_MODELE: ${{ vars.DELIB_MODELE }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - name: Installer Tesseract
+        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-fra poppler-utils
+      - name: Choisir l'accès à l'API
+        env:
+          CLE: ${{ secrets.ANTHROPIC_API_KEY }}
+          REGLE: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ORGANISATION: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ESPACE: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+        run: |
+          # Une variable posée vide peut passer avant la fédération : on ne pose que ce qui a une valeur.
+          if [ -n "$REGLE" ] && [ -n "$ORGANISATION" ]; then
+            {
+              echo "ANTHROPIC_FEDERATION_RULE_ID=$REGLE"
+              echo "ANTHROPIC_ORGANIZATION_ID=$ORGANISATION"
+              echo "ANTHROPIC_IDENTITY_TOKEN_FILE=$RUNNER_TEMP/jeton-oidc"
+              [ -z "$ESPACE" ] || echo "ANTHROPIC_WORKSPACE_ID=$ESPACE"
+            } >> "$GITHUB_ENV"
+            echo "::notice::Accès par fédération d'identité (règle $REGLE)."
+          elif [ -n "$CLE" ]; then
+            echo "::add-mask::$CLE"
+            echo "ANTHROPIC_API_KEY=$CLE" >> "$GITHUB_ENV"
+            echo "::notice::Accès par la clé ANTHROPIC_API_KEY."
+          else
+            echo "::error::Ni fédération d'identité (variables ANTHROPIC_FEDERATION_RULE_ID et ANTHROPIC_ORGANIZATION_ID) ni secret ANTHROPIC_API_KEY : rien n'est lu."
+            exit 1
+          fi
+
+      - name: Lire les documents nouveaux
+        run: |
+          set -o pipefail
+          if [ -n "${ANTHROPIC_IDENTITY_TOKEN_FILE:-}" ]; then
+            # Le jeton de GitHub dure environ cinq minutes et ne sert qu'une fois :
+            # on en redemande un toutes les quatre minutes, tant que la lecture dure.
+            jeton() {
+              curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+                | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" \
+                && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+            }
+            jeton
+            ( while sleep 240; do jeton; done ) &
+            renouvellement=$!
+            trap 'kill $renouvellement 2>/dev/null' EXIT
+          fi
+          git fetch -q origin '+refs/heads/deliberations/*:refs/remotes/origin/deliberations/*' || true
+          for b in $(git for-each-ref --format='%(refname)' refs/remotes/origin/deliberations/); do
+            git ls-tree -r --name-only "$b" -- donnees/deliberations
+          done | sort -u > deja-lus.txt
+          echo "$(wc -l < deja-lus.txt) documents déjà lus dans des PR de lecture ouvertes."
+          communes="${{ inputs.communes }}"
+          npx tsx scripts/deliberations-lues-emettre.ts --lire --deja deja-lus.txt --modele "${{ inputs.modele }}" \
+            ${communes:+--communes "$communes"} \
+            --plafond "${{ inputs.plafond }}" --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
+
+      # Même après un échec de la lecture : les documents déjà lus sont payés, ils ne se perdent pas.
+      - name: Contrôler
+        if: ${{ !cancelled() }}
+        run: |
+          npm run verifier-deliberations-lues
+          npm run valider
+
+      - name: Pousser une branche et ouvrir la PR
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ -z "$(git status --porcelain donnees/deliberations)" ]; then
+            echo "::notice::Aucun document nouveau : rien à proposer."
+            exit 0
+          fi
+          jour=$(date -u +%Y-%m-%d)
+          branche="deliberations/$jour-${GITHUB_RUN_ID}"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branche"
+          git add donnees/deliberations
+          git commit -q -m "Délibérations : lecture du $jour"
+          git push -q origin "$branche"
+          {
+            echo "Lecture des délibérations des communes, plafond ${{ inputs.plafond }} \$ ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
+            echo
+            echo "Chaque fichier de \`donnees/deliberations/<commune>/\` est un document lu une fois : les délibérations gardées, ce que le contrôle a retiré et pourquoi, le modèle et le coût. \`commune.json\` dit si le site se laisse lire. La page de commune les montre à l'ingestion suivante."
+            echo
+            echo '```'
+            sed 's/\x1b\[[0-9;]*m//g' lecture.log | tail -60
+            echo '```'
+          } > corps.md
+          cat corps.md >> "$GITHUB_STEP_SUMMARY"
+          if ! gh pr create --base "${BASE}" --head "$branche" \
+               --title "Délibérations : lecture du $jour" --body-file corps.md; then
+            echo "::warning::La PR n'a pas pu être ouverte. La branche est poussée : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${BASE}...$branche?expand=1"
+          fi
+
+      - name: Garder le journal
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: lecture-deliberations
+          path: lecture.log
+          if-no-files-found: ignore

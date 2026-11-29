@@ -136,6 +136,7 @@ import Bio from '../../composants/commune/Bio.astro';
 import Sport from '../../composants/commune/Sport.astro';
 import Rge from '../../composants/commune/Rge.astro';
 import ActesPrefecture from '../../composants/commune/ActesPrefecture.astro';
+import DeliberationsLues from '../../composants/commune/DeliberationsLues.astro';
 import LogementBref from '../../composants/commune/LogementBref.astro';
 import { complementsVie, ouverture, zfe } from '../../modele/fiche-vie.ts';
 
@@ -412,6 +413,7 @@ const sommaire: [string, string, unknown][] = [
   ['logement-social', 'Le logement social', plus.sru],
   ['marches', 'Les marchés', plus.marches.length > 0],
   ['deliberations', 'Les délibérations', plus.deliberations.length > 0],
+  ['conseil-vote', 'Ce que le conseil a voté', vie.deliberationsLues],
   ['subventions', 'Les subventions', plus.subventions.length > 0],
   ['donnees-ouvertes', 'Ses données ouvertes', ouvertureIci],
   ['europe', 'L’Europe', vie.europe],
@@ -474,7 +476,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   {
     id: 'argent',
     nom: 'L’argent',
-    blocs: ['financeurs', 'comptes', 'dotations', 'investissement', 'ccas', 'caf', 'preleve', 'intercommunalite', 'marches', 'deliberations', 'subventions', 'donnees-ouvertes', 'europe'],
+    blocs: ['financeurs', 'comptes', 'dotations', 'investissement', 'ccas', 'caf', 'preleve', 'intercommunalite', 'marches', 'deliberations', 'conseil-vote', 'subventions', 'donnees-ouvertes', 'europe'],
   },
   {
     id: 'habitants',
@@ -1125,6 +1127,13 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
           <p class="mesure"><a href={`/deliberations?dep=${commune.dep}`}>Chercher dans les délibérations du département</a>, par mot, famille d’actes et année.</p>
         )}
         <Demarches bloc="deliberations" />
+      </section>
+    )}
+
+    {vie.deliberationsLues && (
+      <section id="conseil-vote" class="p-marches p-delibs">
+        <h2 class="badge">Ce que le conseil municipal a voté</h2>
+        <DeliberationsLues d={vie.deliberationsLues} commune={commune.nom} />
       </section>
     )}
 

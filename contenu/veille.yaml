@@ -1247,6 +1247,17 @@ surveillances:
     url: "https://www.allier.gouv.fr/Publications/Recueil-des-actes-administratifs-arretes"
     lien: od-raa-allier
 
+  # Lu par un modèle de langue et par Tesseract dans le workflow « Lecture des délibérations »
+  # (payant, plafonné) ; l'ingestion n'émet que ce qui est déjà lu (donnees/deliberations/).
+  - id: deliberations-mayet
+    nom: "Le Mayet-de-Montagne — listes des délibérations du conseil municipal"
+    alimente: "ce que le conseil municipal a voté"
+    type: disponibilite
+    # Le site de la commune ne déclare pas de licence ; ce sont des actes publiés pour l'information des habitants.
+    licence: non-precisee
+    url: "https://www.le-mayet-de-montagne.fr/liste-des-deliberations-de-la-commune"
+    lien: od-deliberations-mayet
+
   # Aucune liste nationale officielle des toilettes publiques : OpenStreetMap est la seule
   # source qui couvre la France. Base collaborative, sous ODbL : les fichiers sont à part.
   - id: osm-toilettes

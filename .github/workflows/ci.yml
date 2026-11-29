@@ -57,6 +57,8 @@ jobs:
         run: npm run verifier-particuliers
       - name: La lecture des recueils d'actes ne garde que ce qui se retrouve dans le fascicule
         run: npm run verifier-recueils
+      - name: La lecture des délibérations ne garde que ce que Tesseract retrouve, et aucun nom
+        run: npm run verifier-deliberations-lues
       - name: Délibérations rangées par compétence
         run: npm run verifier-themes
       - name: Horaires des transports (GTFS)

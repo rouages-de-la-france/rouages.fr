@@ -262,6 +262,12 @@ type RgeDep = { maj: string; c: Record<string, [string | null, string, string[],
 const rgeDep = parDepartement<RgeDep>('rge');
 type RaaDep = { maj: string; fascicules: Record<string, [string, string]>; c: Record<string, [string, string, string, string, string, string, number, 0 | 1, 0 | 1][]> };
 const raaDep = parDepartement<RaaDep>('raa');
+type DelibLuesDep = {
+  maj: string;
+  familles: string[];
+  c: Record<string, { page: string; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+};
+const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
 const baignadeDep = parDepartement<BaignadeDep>('baignade');
 
@@ -1016,6 +1022,33 @@ export interface Rge {
   maj: string;
 }
 
+/** Une délibération lue dans un PDF que la commune publie (`scripts/deliberations-lues-emettre.ts`). */
+export interface DeliberationLue {
+  seance: string;
+  numero: string;
+  /** La famille d'actes (nomenclature ACTES), vide si inconnue. */
+  famille: string;
+  /** L'intitulé tel qu'imprimé, vide s'il n'a pas été retrouvé ou s'il porte sur une personne. */
+  objet: string;
+  /** Le résumé du modèle, contrôlé ; vide sinon. */
+  resume: string;
+  resultat: 'unanimite' | 'adoptee' | 'rejetee' | 'retiree' | '';
+  voix: { pour: number; contre: number; abstention: number } | null;
+  /** Le document : son adresse, sa nature, la page. */
+  url: string;
+  document: 'liste' | 'proces-verbal';
+  page: number;
+}
+
+export interface DeliberationsLues {
+  /** La page du site de la commune où elles se lisent. */
+  page: string;
+  /** Pourquoi le site n'est pas lu : son robots.txt refuse les robots, ou ceux d'intelligence artificielle. */
+  bloque: '' | 'robots' | 'robots-ia';
+  liste: DeliberationLue[];
+  maj: string;
+}
+
 /** Un acte que la préfecture a publié sur la commune, lu dans son recueil (`scripts/raa-emettre.ts`). */
 export interface ActePrefecture {
   numero: string;
@@ -1254,6 +1287,7 @@ export interface ComplementsVie {
   sport: Sport | null;
   rge: Rge | null;
   raa: ActesPrefecture | null;
+  deliberationsLues: DeliberationsLues | null;
   bio: Bio | null;
   zonages: Zonages | null;
   investissement: Investissement | null;
@@ -1868,6 +1902,24 @@ function lieux(c: CommuneFiche): Lieux | null {
   return { patrimoine: patrimoine.map(lieu), nature: nature.map(lieu), itineraires: itineraires.map(lieu), maj: d.maj };
 }
 
+function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
+  const d = delibLuesDep.get(c.dep);
+  const x = d?.c[c.code];
+  if (!d || !x || (!x.d.length && !x.bloque)) return null;
+  const RESULTATS = { u: 'unanimite', a: 'adoptee', r: 'rejetee', w: 'retiree' } as const;
+  return {
+    page: x.page,
+    bloque: x.bloque,
+    liste: x.d.map(([seance, numero, famille, objet, resume, resultat, voix, doc, page]) => ({
+      seance, numero, famille: d.familles[famille] ?? '', objet, resume,
+      resultat: RESULTATS[resultat as keyof typeof RESULTATS] ?? '',
+      voix: voix ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
+      url: x.docs[doc]?.[0] ?? '', document: x.docs[doc]?.[1] === 'l' ? 'liste' : 'proces-verbal', page,
+    })),
+    maj: d.maj,
+  };
+}
+
 function raa(c: CommuneFiche): ActesPrefecture | null {
   const d = raaDep.get(c.dep);
   const l = d?.c[c.code];
@@ -2398,6 +2450,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     sport: sport(c),
     rge: rge(c),
     raa: raa(c),
+    deliberationsLues: deliberationsLues(c),
     bio: bio(c),
     zonages: zonages(c),
     investissement: investissement(c),
