@@ -1,0 +1,110 @@
+{
+  "id": "1766053114-liste-des-deliberations-cm-n6-04-12-2025",
+  "url": "https://www.le-mayet-de-montagne.fr/userfile/fichier-telechargement/1766053114-Liste-des-deliberations-CM-N6-04.12.2025.pdf",
+  "sha256": "8bc9dc66adf5f5969f0b333f6da574d1edbd0d1ca496fbd0540c319f5d767745",
+  "nature": "liste",
+  "seance": "2025-12-04",
+  "lu": "2026-11-29",
+  "modele": "claude-sonnet-5-5",
+  "cout": 0.0206,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "53/2025",
+      "objet": "Projet de dissolution de l’association syndicale autorisée de la Montagne Bourbonnaise",
+      "famille": 8,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "54/2025",
+      "objet": "Mise à jour du tableau des effectifs",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "55/2025",
+      "objet": "Adhésion à la convention de participation « Prévoyance » proposée par le centre de gestion de la fonction publique territoriale 03",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "56/2025",
+      "objet": "Adhésion à la convention de participation « Santé » proposée par le Centre de Gestion de la Fonction Publique Territoriale 03.",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "57/2025",
+      "objet": "Exonération avec possibilité d’option de la TVA sur la location à usage professionnel",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": [
+        0,
+        8,
+        6
+      ],
+      "page": 1
+    },
+    {
+      "numero": "58/2025",
+      "objet": "Motion de soutien pour le cnao",
+      "famille": 8,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "59/2025",
+      "objet": "Pose de panneaux de signalisation",
+      "famille": 5,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "60/2025",
+      "objet": "Fourniture de bureau et articles connexes - Convention de groupements de commandes",
+      "famille": 0,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "61/2025",
+      "objet": "Signature de la CONVENTION DE PARTICIPATION AUX CHARGES DE SCOLARITÉ avec la commune de Chatel Montagne",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "62/2025",
+      "objet": "Motion de soutien pour la ligne ferroviaire bordeaux-lyon via le massif central",
+      "famille": 8,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "57/2025 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
