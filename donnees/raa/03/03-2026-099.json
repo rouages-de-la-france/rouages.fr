@@ -1,0 +1,65 @@
+{
+ "id": "03-2026-099",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20071/136784/file/recueil-03-2026-099-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "c8e33509826b47d10159214ba0b4248dd1eeef9671192ee6255cd57d25a82983",
+ "publie": "2026-05-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0196,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-05-22-00001",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 1155 / 2026 relatif à la fermeture exceptionnelle du Service de Gestion Comptable (SGC) de Gannat",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "03118",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-05-22-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 1156 / 2026 relatif à la fermeture exceptionnelle du Centre des Finances publiques de Cusset",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "03095",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-05-22-00003",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 1157 /2026 relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027 dans le département de l'Allier",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "03241",
+     "texte"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

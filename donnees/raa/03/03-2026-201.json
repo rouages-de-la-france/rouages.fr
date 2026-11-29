@@ -1,0 +1,31 @@
+{
+ "id": "03-2026-201",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21267/144716/file/recueil-03-2026-201-recueil-des-actes-administratifs-special%20ville%20de%20Moulins.pdf",
+ "sha256": "d2ea6d27298df93c2c27f105d67a1f492e0503e650054b05293b9050bd4d07f2",
+ "publie": "2026-10-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.013,
+ "pages": 5,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-10-23-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "interdisant le regroupement à caractère revendicatif de plus de cinq personnes dans le centre-ville de Moulins",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,110 @@
+{
+ "id": "03-2026-155",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20824/141614/file/recueil-03-2026-155-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "a64ee399ecef91e36dff6db6aa26cacf3d5050d62542d8d361c4456cd652ed44",
+ "publie": "2026-08-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0327,
+ "pages": 16,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-08-18-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "relatif à la fermeture exceptionnelle de la Trésorerie des Établissements Publics de Santé (T. EPS) de l’Allier",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-08-18-00003",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "relatif à la fermeture exceptionnelle du Service de la Publicité Foncière et de l’Enregistrement (SPFE) de l’Allier",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "03321",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-08-18-00004",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "relatif à la fermeture exceptionnelle du Service de Gestion Comptable (SGC) de Vichy",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "03095",
+     "texte"
+    ],
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "03-2026-08-18-00001",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "relatif au régime d’ouverture au public des services de la direction départementale des Finances publiques de l’Allier",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "03-2026-08-21-00001",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l’arrêté modificatif n°1987/2026 en date du 21 août 2026 relatif à la limitation provisoire de certains usages de l’eau sur le territoire du département de l’Allier",
+   "source": "texte",
+   "date": "2026-08-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "03-2026-08-21-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Autorisant la surveillance armée de biens sur la voie publique lors de la brocante à Hérisson",
+   "source": "texte",
+   "date": "2026-08-21",
+   "communes": [
+    [
+     "03127",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

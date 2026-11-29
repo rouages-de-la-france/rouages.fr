@@ -1,0 +1,31 @@
+{
+ "id": "03-2026-200",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21266/144711/file/recueil-03-2026-200-recueil-des-actes-administratifs-special%20Vichy.pdf",
+ "sha256": "42facf4836534b60a89f7017847f7d6894d38d97507dbfbd36a4a53f119bde17",
+ "publie": "2026-10-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.013,
+ "pages": 5,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-10-23-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "interdisant le regroupement à caractère revendicatif de plus de cinq personnes dans le centre-ville de Vichy",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

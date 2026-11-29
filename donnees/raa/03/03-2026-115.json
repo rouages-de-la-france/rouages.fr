@@ -1,0 +1,38 @@
+{
+ "id": "03-2026-115",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20251/137967/file/recueil-03-2026-115-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "3b790faa37a0aa235462a2967bf8a1775ce779d2859df2ebb7348579b6ccdd77",
+ "publie": "2026-06-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0473,
+ "pages": 20,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-06-15-00004",
+   "service": "Penitentiaire_Moulins_Yzeure",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-06-15-00003",
+   "service": "Penitentiaire_Moulins_Yzeure",
+   "nature": "autre",
+   "objet": "Tableau délégation de signature",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

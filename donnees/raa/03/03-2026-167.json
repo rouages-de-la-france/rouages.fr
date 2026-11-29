@@ -1,0 +1,55 @@
+{
+ "id": "03-2026-167",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20903/142214/file/recueil-03-2026-167-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6120ae861b7d0131de8a1ac0a81167ad54600e41cee00620f7ae35b5fc3d2777",
+ "publie": "2026-09-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0166,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-08-27-00002",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-08-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-08-31-00023",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant prolongation du Schéma départemental des services aux familles",
+   "source": "texte",
+   "date": "2026-08-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "03-2026-08-25-00007",
+   "service": "Direction régionale des douanes et droits indirects d'Auvergne",
+   "nature": "décision",
+   "objet": "Décision de fermeture 03-149G d'un Débit de tabacs au 1 place Jean Jaurès à MONTLUCON en date du 25/08/2026",
+   "source": "texte",
+   "date": "2026-08-25",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

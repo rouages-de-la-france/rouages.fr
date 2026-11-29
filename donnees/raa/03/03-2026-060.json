@@ -1,0 +1,31 @@
+{
+ "id": "03-2026-060",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19740/134465/file/recueil-03-2026-060-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "c07e56be4e89c69d8f2623e4a55975442999a1ff28a99e423de531af85fb0b9c",
+ "publie": "2026-03-19",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0082,
+ "pages": 4,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-03-17-00005",
+   "service": "Direction régionale des douanes et droits indirects d'Auvergne",
+   "nature": "décision",
+   "objet": "Décision de fermeture d'un débit de tabac ordinaire permanent à BROUT-VERNET (03110).",
+   "source": "texte",
+   "date": "2026-03-17",
+   "communes": [
+    [
+     "03043",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

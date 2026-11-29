@@ -1,0 +1,297 @@
+{
+ "id": "03-2026-104",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20100/137017/file/recueil-03-2026-104-recueil-des-actes-administratifs.pdf",
+ "sha256": "c546292252460f7f3927acc9155d6b4f32d3f3b04e2cfa4d1743ab5e5745d44f",
+ "publie": "2026-06-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.3279,
+ "pages": 134,
+ "scannees": 49,
+ "actes": [
+  {
+   "numero": "03-2026-05-20-00001",
+   "service": "Centre Hospitalié Spécialisé d'Ainay",
+   "nature": "avis",
+   "objet": "Avis concours AS",
+   "source": "texte",
+   "date": "2026-05-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "03-2026-04-29-00006",
+   "service": "Centre Hospitalié Spécialisé d'Ainay",
+   "nature": "avis",
+   "objet": "Avis Examen Prof Ingénieur en Chef",
+   "source": "texte",
+   "date": "2026-04-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "03-2026-05-20-00002",
+   "service": "Centre Hospitalié Spécialisé d'Ainay",
+   "nature": "avis",
+   "objet": "Avis recrutement sans concours - ASHQ",
+   "source": "texte",
+   "date": "2026-05-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "03-2026-05-07-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "autorisant l'organisation de la manifestation « la descente des tacons » dans la réserve naturelle nationale du Val d'Allier",
+   "source": "texte",
+   "date": "2026-05-07",
+   "communes": [
+    [
+     "03065",
+     "image"
+    ],
+    [
+     "03073",
+     "image"
+    ],
+    [
+     "03025",
+     "image"
+    ],
+    [
+     "03114",
+     "image"
+    ],
+    [
+     "03242",
+     "image"
+    ],
+    [
+     "03286",
+     "image"
+    ],
+    [
+     "03040",
+     "image"
+    ],
+    [
+     "03083",
+     "image"
+    ],
+    [
+     "03176",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 47
+  },
+  {
+   "numero": "03-2026-04-30-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "relatif à la constitution de la liste préparatoire du jury d'assises pour l'année 2027",
+   "source": "texte",
+   "date": "2026-04-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 53
+  },
+  {
+   "numero": "03-2026-05-22-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-22",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 55
+  },
+  {
+   "numero": "03-2026-12-06-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant mise en service d'un poste d'avitaillement pour l'hélistation du SDIS à Saint-Pourçain-sur-Sioule",
+   "source": "texte",
+   "date": "2026-05-06",
+   "communes": [
+    [
+     "03254",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 59
+  },
+  {
+   "numero": "03-2026-05-06-00007",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté N°79/2026 Portant mise en service d'une hélisatation à",
+   "source": "titre",
+   "date": "2026-05-06",
+   "communes": [
+    [
+     "03254",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  },
+  {
+   "numero": "03-2026-04-13-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Ré-homologation du circuit de motocross « Le Landier » à Néris-les-Bains",
+   "source": "texte",
+   "date": "2026-04-13",
+   "communes": [
+    [
+     "03195",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 68
+  },
+  {
+   "numero": "03-2026-05-06-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 73
+  },
+  {
+   "numero": "03-2026-04-27-00005",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "2026 02 0008 création 5 LHSS Le Tremplin",
+   "source": "titre",
+   "date": "2026-04-27",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 94
+  },
+  {
+   "numero": "03-2026-04-30-00001",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 100
+  },
+  {
+   "numero": "03-2026-05-18-00005",
+   "service": "Direction interdépartementale des routes du Centre-Est",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-18",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 108
+  },
+  {
+   "numero": "03-2026-05-18-00007",
+   "service": "Direction interdépartementale des routes du Centre-Est",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-18",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 119
+  },
+  {
+   "numero": "03-2026-05-18-00006",
+   "service": "Direction interdépartementale des routes du Centre-Est",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-18",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 122
+  },
+  {
+   "numero": "03-2026-05-19-00001",
+   "service": "Direction territoriale de la protection judiciaire de la jeunesse de l'Auvergne",
+   "nature": "arrêté",
+   "objet": "ARRETE PRIX JOURNEE",
+   "source": "titre",
+   "date": "2026-05-19",
+   "communes": [
+    [
+     "03072",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 126
+  },
+  {
+   "numero": "03-2026-05-13-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur la RN 145 sur le territoire des communes de Auge, Lépaud, Nouhant, Lamaids, Quinssaines, Premilhat, Domerat dans le département de la Creuse et de l'Allier",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "03136",
+     "texte"
+    ],
+    [
+     "03212",
+     "texte"
+    ],
+    [
+     "03211",
+     "texte"
+    ],
+    [
+     "03101",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 129
+  }
+ ],
+ "ecartes": []
+}

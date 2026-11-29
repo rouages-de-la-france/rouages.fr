@@ -1,0 +1,75 @@
+{
+ "id": "03-2026-192",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21233/144505/file/recueil-03-2026-192-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "3bf3b8b0f8e7376bd36476b20948958075a1d718dc7d51a1f44dccae222c53bc",
+ "publie": "2026-10-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0659,
+ "pages": 20,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "03-2026-09-01-00008",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "autre",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-10-19-00003",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-19",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-10-19-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP interdiction trois agglomérations",
+   "source": "titre",
+   "date": "2026-10-19",
+   "communes": [
+    [
+     "03190",
+     "image"
+    ],
+    [
+     "03185",
+     "image"
+    ],
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "03-2026-10-20-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté interdiction ensemble departement",
+   "source": "titre",
+   "date": "2026-10-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

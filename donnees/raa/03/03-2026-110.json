@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-110",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20152/137347/file/recueil-03-2026-110-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "743163f0178fa9ce27c20d939f4a308b60a917dc0e28aeea38840f478a4312cd",
+ "publie": "2026-06-08",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0157,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-06-08-00001",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 1265 / 2026 relatif à la fermeture exceptionnelle du Service des Impôts des Entreprises (SIE) de l'Allier",
+   "source": "texte",
+   "date": "2026-06-08",
+   "communes": [
+    [
+     "03095",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-06-05-00002",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'arrêté préfectoral n°1264bis/2026 du 05 juin 2026 concernant le réglementant de la circulation sur l'autoroute de l'A74 pendant les travaux de chaussée sur l'aire de repos Bedun au PR0+70",
+   "source": "texte",
+   "date": "2026-06-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

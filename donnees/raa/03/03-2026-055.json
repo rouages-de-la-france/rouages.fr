@@ -1,0 +1,31 @@
+{
+ "id": "03-2026-055",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19724/134363/file/recueil-03-2026-055-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "b575a8626ad70ad3aa6c7c9973cf8011fc0f2eb8bbcc4c3297409e47013fdc9d",
+ "publie": "2026-03-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0218,
+ "pages": 7,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "03-2026-03-10-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté d'homologation du circuit de vitesse du Bourbonnais situé à Montbeugny",
+   "source": "titre",
+   "date": "2026-03-10",
+   "communes": [
+    [
+     "03180",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

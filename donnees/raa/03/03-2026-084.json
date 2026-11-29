@@ -1,0 +1,48 @@
+{
+ "id": "03-2026-084",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19933/135854/file/recueil-03-2026-084-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "5ac1e32c517e84fed2edcc2bc3151dd9702de87b5ece1901b2a3d8f1a0f81116",
+ "publie": "2026-04-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0549,
+ "pages": 28,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "03-2026-04-20-00010",
+   "service": "Centre Hospitalier de Vichy",
+   "nature": "décision",
+   "objet": "Décision DG-2026-05 portant délégation de signature",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-04-20-00009",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "Délégations de signature du SGC Vichy",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  }
+ ],
+ "ecartes": []
+}

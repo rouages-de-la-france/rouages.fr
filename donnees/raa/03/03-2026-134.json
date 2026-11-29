@@ -1,0 +1,67 @@
+{
+ "id": "03-2026-134",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20600/140104/file/recueil-03-2026-134-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "4630061f51892cf49b50af98d3cb3e75a6b2c6f7e1ae85db1ebaf661d1d2c062",
+ "publie": "2026-07-10",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0399,
+ "pages": 15,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "03-2026-06-26-00004",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-06-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-07-10-00002",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-07-10-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Portant déplacement d'office du bateau « ELO » Commune de LUNEAU",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [
+    [
+     "03154",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "03-2026-07-10-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant diverses mesures d'interdiction et de restrictions visant à prévenir le départ d'incendie en période de risque élevé du vendredi 10 juillet à 18h au jeudi 16 juillet 2026 à 18h",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

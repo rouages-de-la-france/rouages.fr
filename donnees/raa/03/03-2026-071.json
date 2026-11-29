@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-071",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19851/135280/file/recueil-03-2026-071-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "82e83efe449407bd58fbed2721e1961019a98d7a9a4e2c6076afb98c71f04017",
+ "publie": "2026-04-03",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0772,
+ "pages": 23,
+ "scannees": 17,
+ "actes": [
+  {
+   "numero": "03-2026-04-03-00001",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "autre",
+   "objet": "Appel à candidature pour la désignation d'un opérateur gestionnaire du Service Intégré d'Accueil et d'Orientation (SIAO) incluant le 115 dans le département de l'Allier",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-03-30-00005",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant ré homologation du circuit de motocross « La gare aux bateaux » à Moulins",
+   "source": "texte",
+   "date": "2026-03-30",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 20
+  }
+ ],
+ "ecartes": []
+}

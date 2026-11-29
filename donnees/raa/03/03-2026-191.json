@@ -1,0 +1,92 @@
+{
+ "id": "03-2026-191",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21205/144288/file/recueil-03-2026-191-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "483ffbe6c15f691927654d657d4d1ed665823dcba14025d2b96aab32621a0716",
+ "publie": "2026-10-15",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0495,
+ "pages": 15,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "03-2026-10-15-00002",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP 2434 2026 Arrêté modificatif relatif aux",
+   "source": "titre",
+   "date": "2026-10-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-10-14-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté portant interdiction du rassemblement festif à caractère musical \"le petit",
+   "source": "titre",
+   "date": "2026-10-14",
+   "communes": [
+    [
+     "03003",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-10-15-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrete abrogeant arrete 24032026 diverses interdiction etablissement scolaire second degre",
+   "source": "titre",
+   "date": "2026-10-15",
+   "communes": [
+    [
+     "03095",
+     "image"
+    ],
+    [
+     "03082",
+     "image"
+    ],
+    [
+     "03118",
+     "image"
+    ],
+    [
+     "03185",
+     "image"
+    ],
+    [
+     "03190",
+     "image"
+    ],
+    [
+     "03254",
+     "image"
+    ],
+    [
+     "03298",
+     "image"
+    ],
+    [
+     "03310",
+     "image"
+    ],
+    [
+     "03321",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

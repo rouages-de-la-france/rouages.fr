@@ -1,0 +1,38 @@
+{
+ "id": "03-2026-153",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20793/141404/file/recueil-03-2026-153-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "34c1306eb3d2fa06e39feccd0ef0a3abb3f06a7b8a5024e62b792d6e9e2ec2f8",
+ "publie": "2026-08-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0144,
+ "pages": 7,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-08-07-00002",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant autorisation au titre de l'article L.333-3 du code rural et de la pêche maritime de prise de contrôle de la société GAEC de PIERREFITTE",
+   "source": "texte",
+   "date": "2026-08-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-08-13-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile sur la voie publique dans le département de l'Allier du vendredi 14 août 2026 à 18h00 au lundi 17 août 2026 à 08h00",
+   "source": "texte",
+   "date": "2026-08-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}
