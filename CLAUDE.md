@@ -34,6 +34,8 @@ npm run verifier-liens       une adresse venue d'un registre ne devient un lien 
 npm run verifier-ressources  une ressource data.gouv.fr se trouve par son titre, puis par son adresse
 npm run verifier-geo         la projection Lambert 93 et les lecteurs GML et Shapefile
 npm run verifier-particuliers  les particuliers nommés dans l'objet d'une délibération
+npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui est dans le fascicule
+npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, clé ANTHROPIC_API_KEY)
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr
@@ -84,6 +86,17 @@ CI et ouvre une PR avec les fichiers réécrits et la liste des collectes en
 « auto-hebergee » l'exécute sur le runner de Rouages, qui garde le cache des
 gros fichiers six jours (`ROUAGES_CACHE_JOURS`) : voir
 `docs/08-runner-auto-heberge.md`.
+
+Les recueils des actes administratifs des préfectures se lisent avec un modèle
+de langue, dans le workflow « Lecture des recueils d'actes » (onglet Actions, à
+la main, avec un plafond en dollars) : il faut le secret `ANTHROPIC_API_KEY`,
+et la variable `RAA_MODELE` choisit le modèle (`claude-opus-5-5` par défaut).
+Chaque fascicule lu est gardé dans `donnees/raa/<département>/` avec son coût,
+n'est jamais relu, et arrive par PR ; l'ingestion n'en fait que l'émission,
+gratuite. Une clé d'API Anthropic ne peut pas être un secret réseau de
+l'environnement de développement : l'essai se fait par le workflow. Ajouter
+une préfecture, c'est ajouter son adresse à `PREFECTURES` dans
+`scripts/raa-emettre.ts`.
 
 Chaque collecte de `scripts/*-emettre.ts` se lance aussi seule — `npx tsx
 scripts/dvf-emettre.ts` — et réécrit ses fichiers `dep/XX-<jeu>.json`. Depuis

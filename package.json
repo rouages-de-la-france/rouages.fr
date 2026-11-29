@@ -29,6 +29,8 @@
     "verifier-ressources": "tsx scripts/verifier-ressources.ts",
     "verifier-reseau": "tsx scripts/verifier-reseau.ts",
     "verifier-particuliers": "tsx scripts/verifier-particuliers.ts",
+    "verifier-recueils": "tsx scripts/verifier-recueils.ts",
+    "lire-recueils": "tsx scripts/raa-emettre.ts --lire",
     "verifier-themes": "tsx scripts/verifier-themes.ts",
     "verifier-horaires": "tsx scripts/verifier-horaires.ts",
     "verifier-autorisations": "tsx scripts/verifier-autorisations.ts",
@@ -49,11 +51,13 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@anthropic-ai/sdk": "1.14.0",
     "@astrojs/check": "^0.9.12",
     "@etalab/decoupage-administratif": "^6.0.0",
     "@types/node": "^26.6.6",
     "7zip-min": "^3.0.1",
     "axe-core": "4.14.0",
+    "pdf-lib": "1.17.1",
     "playwright": "1.64.1",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",

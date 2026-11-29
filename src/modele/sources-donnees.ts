@@ -283,6 +283,10 @@ const ENTREES: Entree[] = [
     ],
   },
   {
+    motif: /recueils des actes administratifs de la préfecture/i,
+    liens: [{ titre: 'Préfecture de l’Allier — recueil des actes administratifs', url: 'https://www.allier.gouv.fr/Publications/Recueil-des-actes-administratifs-arretes' }],
+  },
+  {
     motif: /liste des entreprises RGE publiée/i,
     liens: [
       { titre: 'Liste des entreprises RGE (ADEME)', url: dg('62bd63b70ff1edf452b83a6b') },

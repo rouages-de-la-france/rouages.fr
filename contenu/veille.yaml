@@ -1236,6 +1236,17 @@ surveillances:
     url: "https://data.ademe.fr/data-fair/api/v1/datasets/liste-des-entreprises-rge-2"
     lien: od-rge
 
+  # Lu par un modèle de langue dans le workflow « Lecture des recueils d'actes » (payant,
+  # plafonné) ; l'ingestion n'émet que ce qui est déjà lu (donnees/raa/).
+  - id: raa-allier
+    nom: "Préfecture de l'Allier — recueil des actes administratifs"
+    alimente: "les actes que la préfecture a publiés sur la commune"
+    type: disponibilite
+    # Le site ne déclare pas de licence pour les recueils ; ce sont des actes publiés pour être opposables.
+    licence: non-precisee
+    url: "https://www.allier.gouv.fr/Publications/Recueil-des-actes-administratifs-arretes"
+    lien: od-raa-allier
+
   # Aucune liste nationale officielle des toilettes publiques : OpenStreetMap est la seule
   # source qui couvre la France. Base collaborative, sous ODbL : les fichiers sont à part.
   - id: osm-toilettes

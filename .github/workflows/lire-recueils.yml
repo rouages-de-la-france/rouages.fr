@@ -1,0 +1,110 @@
+# La lecture des recueils des actes administratifs des préfectures, par un
+# modèle de langue (scripts/raa-emettre.ts, justification dans
+# docs/07-risques.md). Payante : elle ne lit que les fascicules nouveaux et
+# s'arrête au plafond de dépense donné au lancement. Chaque fascicule lu est
+# gardé dans donnees/raa/, avec le modèle et le coût, et proposé en PR.
+#
+# Il faut le secret ANTHROPIC_API_KEY (Settings → Secrets and variables →
+# Actions). La variable RAA_MODELE, facultative, choisit le modèle
+# (claude-opus-5-5 par défaut ; claude-sonnet-5-5 ou claude-haiku-5-5).
+name: Lecture des recueils d'actes
+
+on:
+  workflow_dispatch:
+    inputs:
+      departements:
+        description: "Départements, séparés par des virgules"
+        default: "03"
+      annees:
+        description: "Années des recueils"
+        default: "2026"
+      plafond:
+        description: "Plafond de dépense, en dollars"
+        default: "2"
+      limite:
+        description: "Nombre maximal de fascicules"
+        default: "1000"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: lecture-recueils
+  cancel-in-progress: false
+
+jobs:
+  lire:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 180
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      RAA_MODELE: ${{ vars.RAA_MODELE }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+
+      - name: La clé est-elle là ?
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Le secret ANTHROPIC_API_KEY manque : rien n'est lu."
+            exit 1
+          fi
+
+      - name: Lire les fascicules nouveaux
+        run: |
+          set -o pipefail
+          npx tsx scripts/raa-emettre.ts --lire \
+            --departements "${{ inputs.departements }}" \
+            --annees "${{ inputs.annees }}" \
+            --plafond "${{ inputs.plafond }}" \
+            --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
+
+      - name: Contrôler
+        run: |
+          npm run verifier-recueils
+          npm run valider
+
+      - name: Pousser une branche et ouvrir la PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ -z "$(git status --porcelain donnees/raa)" ]; then
+            echo "::notice::Aucun fascicule nouveau : rien à proposer."
+            exit 0
+          fi
+          jour=$(date -u +%Y-%m-%d)
+          branche="recueils/$jour-${GITHUB_RUN_ID}"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branche"
+          git add donnees/raa
+          git commit -q -m "Recueils d'actes : lecture du $jour"
+          git push -q origin "$branche"
+          {
+            echo "Lecture des recueils d'actes, départements ${{ inputs.departements }}, plafond ${{ inputs.plafond }} \$ ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
+            echo
+            echo "Chaque fichier de \`donnees/raa/\` est un fascicule lu une fois : les actes gardés, ceux que le contrôle a écartés et pourquoi, le modèle et le coût. La page de commune les montre à l'ingestion suivante."
+            echo
+            echo '```'
+            sed 's/\x1b\[[0-9;]*m//g' lecture.log | tail -60
+            echo '```'
+          } > corps.md
+          cat corps.md >> "$GITHUB_STEP_SUMMARY"
+          if ! gh pr create --base "${BASE}" --head "$branche" \
+               --title "Recueils d'actes : lecture du $jour" --body-file corps.md; then
+            echo "::warning::La PR n'a pas pu être ouverte. La branche est poussée : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${BASE}...$branche?expand=1"
+          fi
+
+      - name: Garder le journal
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: lecture-recueils
+          path: lecture.log
+          if-no-files-found: ignore

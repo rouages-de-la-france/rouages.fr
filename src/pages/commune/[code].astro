@@ -135,6 +135,7 @@ import Carburants from '../../composants/commune/Carburants.astro';
 import Bio from '../../composants/commune/Bio.astro';
 import Sport from '../../composants/commune/Sport.astro';
 import Rge from '../../composants/commune/Rge.astro';
+import ActesPrefecture from '../../composants/commune/ActesPrefecture.astro';
 import LogementBref from '../../composants/commune/LogementBref.astro';
 import { complementsVie, ouverture, zfe } from '../../modele/fiche-vie.ts';
 
@@ -390,6 +391,7 @@ const sommaire: [string, string, unknown][] = [
   ['preleve', 'Ce qui est prélevé ici', fiche?.fiscalite],
   ['intercommunalite', 'L’intercommunalité', plus.fluxPercus.length > 0],
   ['echelons', 'Les échelons', echelonsMontres],
+  ['prefecture', 'Ce que la préfecture a publié', vie.raa],
   ['logement-bref', 'Se loger, en bref', vie.parc || vie.immobilier || vie.loyers],
   ['zonages', 'Programmes et zonages', vie.zonages],
   ['logements', 'Les logements', vie.parc || vie.immobilier],
@@ -468,7 +470,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   // un onglet lui aussi, ouvert d'abord : la barre arrive sous le nom de la
   // commune, sans qu'il faille descendre pour la trouver.
   { id: 'apercu', nom: 'En bref', blocs: ['apercu'] },
-  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons'] },
+  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons', 'prefecture'] },
   {
     id: 'argent',
     nom: 'L’argent',
@@ -830,6 +832,13 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       <section id="intercommunalite" class="p-finances p-flux-percus">
         <h2 class="badge">Ce que perçoit l’intercommunalité</h2>
         <FluxPercus liste={plus.fluxPercus} annees={plus.anneesFlux} />
+      </section>
+    )}
+
+    {vie.raa && (
+      <section id="prefecture">
+        <h2 class="badge">Ce que la préfecture a publié sur la commune</h2>
+        <ActesPrefecture a={vie.raa} />
       </section>
     )}
 

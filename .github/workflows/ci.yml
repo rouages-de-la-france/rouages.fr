@@ -55,6 +55,8 @@ jobs:
         run: npm run verifier-geo
       - name: Particuliers nommés dans les délibérations
         run: npm run verifier-particuliers
+      - name: La lecture des recueils d'actes ne garde que ce qui se retrouve dans le fascicule
+        run: npm run verifier-recueils
       - name: Délibérations rangées par compétence
         run: npm run verifier-themes
       - name: Horaires des transports (GTFS)

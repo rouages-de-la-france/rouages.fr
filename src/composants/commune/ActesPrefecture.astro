@@ -1,0 +1,48 @@
+---
+/**
+ * Ce que la préfecture a publié sur la commune, lu dans les fascicules de son
+ * recueil des actes administratifs (`scripts/raa-emettre.ts`) : la nature de
+ * l'acte, son objet, sa date, le service, et le lien vers le fascicule et sa
+ * page. Rien n'y est jugé ; un acte qui porte sur une personne nommée n'y est
+ * pas.
+ */
+import type { ActesPrefecture } from '../../modele/fiche-vie.ts';
+
+interface Props {
+  a: ActesPrefecture;
+}
+const { a } = Astro.props;
+const MONTRES = 15;
+const jour = (d: string) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
+const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const surImage = a.actes.some((x) => x.surImage);
+const titres = a.actes.some((x) => !x.objetDuTexte);
+---
+<p class="mesure">
+  {`${a.actes.length} acte${a.actes.length > 1 ? 's' : ''} publié${a.actes.length > 1 ? 's' : ''} par la préfecture qui nomme${a.actes.length > 1 ? 'nt' : ''} la commune, du plus récent au plus ancien.`}
+</p>
+<ul class="c-structures">
+  {a.actes.slice(0, MONTRES).map((x) => (
+    <li>
+      <strong>{`${majuscule(x.nature)} du ${jour(x.date)}`}</strong>
+      {` — ${x.objet || 'objet non repris'}`}
+      {x.service && <span class="v-nature">{x.service}</span>}
+      <br />
+      <a href={x.url ? `${x.url}#page=${x.page}` : undefined}>{`Recueil ${x.fascicule}${x.publie ? `, publié le ${jour(x.publie)}` : ''}, page ${x.page}`}</a>
+      {x.surImage && ' (commune lue sur le document scanné)'}
+    </li>
+  ))}
+</ul>
+{a.actes.length > MONTRES && <p class="c-station-detail">{`Et ${a.actes.length - MONTRES} actes plus anciens, dans les recueils de la préfecture.`}</p>}
+<p class="p-strate">
+  Les recueils sont des fascicules PDF sans index par commune. Ils sont lus par un modèle de langue, et rien n’est repris
+  qui ne se retrouve dans le fascicule : le numéro de l’acte et sa commune doivent y figurer, et l’objet y est recopié mot
+  pour mot.
+  {titres && ' Quand il ne se retrouve pas dans le texte, c’est le titre que le recueil imprime en tête de l’acte.'}
+  {surImage && ' Une commune lue sur un document scanné le dit : vérifiez-la sur le fascicule.'}
+  Les fascicules nominatifs et les actes qui portent sur une personne nommée ne sont pas repris. Un acte qui vaut pour
+  tout le département sans nommer la commune n’est pas listé ici.
+</p>
+<p class="p-source-territoire">
+  {`D’après les recueils des actes administratifs de la préfecture, lus par un modèle de langue puis contrôlés (${a.maj}).`}
+</p>

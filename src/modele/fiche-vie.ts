@@ -260,6 +260,8 @@ type SportDep = { maj: string; c: Record<string, [string, string, string, string
 const sportDep = parDepartement<SportDep>('sport');
 type RgeDep = { maj: string; c: Record<string, [string | null, string, string[], 0 | 1, [string, string, string, string][]][]> };
 const rgeDep = parDepartement<RgeDep>('rge');
+type RaaDep = { maj: string; fascicules: Record<string, [string, string]>; c: Record<string, [string, string, string, string, string, string, number, 0 | 1, 0 | 1][]> };
+const raaDep = parDepartement<RaaDep>('raa');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
 const baignadeDep = parDepartement<BaignadeDep>('baignade');
 
@@ -1014,6 +1016,29 @@ export interface Rge {
   maj: string;
 }
 
+/** Un acte que la préfecture a publié sur la commune, lu dans son recueil (`scripts/raa-emettre.ts`). */
+export interface ActePrefecture {
+  numero: string;
+  date: string;
+  nature: string;
+  objet: string;
+  /** L'objet est recopié du texte de l'acte, ou c'est le titre que le recueil imprime en tête. */
+  objetDuTexte: boolean;
+  service: string;
+  /** Le fascicule : son adresse, sa date de publication, et la page de l'acte. */
+  fascicule: string;
+  url: string;
+  publie: string;
+  page: number;
+  /** La commune a été lue sur une page scannée de l'acte, pas dans son texte. */
+  surImage: boolean;
+}
+
+export interface ActesPrefecture {
+  actes: ActePrefecture[];
+  maj: string;
+}
+
 export interface Carburants {
   stations: Station[];
   /**
@@ -1228,6 +1253,7 @@ export interface ComplementsVie {
   carburants: Carburants | null;
   sport: Sport | null;
   rge: Rge | null;
+  raa: ActesPrefecture | null;
   bio: Bio | null;
   zonages: Zonages | null;
   investissement: Investissement | null;
@@ -1842,6 +1868,19 @@ function lieux(c: CommuneFiche): Lieux | null {
   return { patrimoine: patrimoine.map(lieu), nature: nature.map(lieu), itineraires: itineraires.map(lieu), maj: d.maj };
 }
 
+function raa(c: CommuneFiche): ActesPrefecture | null {
+  const d = raaDep.get(c.dep);
+  const l = d?.c[c.code];
+  if (!d || !l?.length) return null;
+  return {
+    actes: l.map(([numero, date, nature, objet, service, fascicule, page, image, duTexte]) => ({
+      numero, date, nature, objet, objetDuTexte: duTexte === 1, service, fascicule,
+      url: d.fascicules[fascicule]?.[0] ?? '', publie: d.fascicules[fascicule]?.[1] ?? '', page, surImage: image === 1,
+    })),
+    maj: d.maj,
+  };
+}
+
 function rge(c: CommuneFiche): Rge | null {
   const d = rgeDep.get(c.dep);
   if (!d) return null;
@@ -2358,6 +2397,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     carburants: carburants(c),
     sport: sport(c),
     rge: rge(c),
+    raa: raa(c),
     bio: bio(c),
     zonages: zonages(c),
     investissement: investissement(c),
