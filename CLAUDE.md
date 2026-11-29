@@ -36,6 +36,7 @@ npm run verifier-geo         la projection Lambert 93 et les lecteurs GML et Sha
 npm run verifier-particuliers  les particuliers nommés dans l'objet d'une délibération
 npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui est dans le fascicule
 npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, accès à l'API d'Anthropic)
+npm run verifier-deliberations-lues  la lecture des délibérations en PDF : contrôle par Tesseract, aucun nom
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr
@@ -99,8 +100,21 @@ Chaque fascicule lu est gardé dans `donnees/raa/<département>/` avec son coût
 n'est jamais relu, et arrive par PR ; l'ingestion n'en fait que l'émission,
 gratuite. Une clé d'API Anthropic ne peut pas être un secret réseau de
 l'environnement de développement : l'essai se fait par le workflow. Ajouter
-une préfecture, c'est ajouter son adresse à `PREFECTURES` dans
-`scripts/raa-emettre.ts`.
+une préfecture, c'est ajouter sa page d'entrée à `PREFECTURES` dans
+`scripts/raa-emettre.ts`, puis vérifier ce que `--lister` en trouve. Le mode
+`essai` du workflow relit les fascicules déjà lus avec un autre modèle et
+compare.
+
+Les délibérations que les communes publient en PDF, souvent scannées, se
+lisent de la même façon : workflow « Lecture des délibérations », qui lit chaque
+document avec le modèle (`DELIB_MODELE`, `claude-sonnet-5-5` par défaut) et
+avec Tesseract, installé dans le job, qui sert au contrôle et n'est jamais
+écrit. Le résultat va dans `donnees/deliberations/<commune>/`, sans aucun nom
+de personne. Un site dont le `robots.txt` refuse les robots, ou ceux
+d'intelligence artificielle, n'est pas lu : la page le dit et invite la
+commune à nous écrire. Ajouter une commune, c'est ajouter ses pages à
+`COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Tesseract s'installe
+ici par `apt-get install tesseract-ocr tesseract-ocr-fra`.
 
 Chaque collecte de `scripts/*-emettre.ts` se lance aussi seule — `npx tsx
 scripts/dvf-emettre.ts` — et réécrit ses fichiers `dep/XX-<jeu>.json`. Depuis

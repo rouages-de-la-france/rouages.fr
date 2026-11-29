@@ -793,6 +793,16 @@ details.p-marche-acheteur[open] > summary { margin-bottom: .45rem; }
    montant — plus large, et pas de chiffres alignés à droite. */
 .p-delibs li.p-delib { grid-template-columns: 5.4rem 1fr; }
 .p-delib-fiches { display: block; font-size: .76rem; color: var(--encre-douce); }
+/* Ce que le conseil a voté, lu dans les PDF de la commune (`DeliberationsLues.astro`). */
+.p-delibs li.p-delib[hidden] { display: none; }
+.p-delib-resume, .p-delib-vote, .p-delib-source { display: block; margin-top: .1rem; }
+.p-delib-resume { font-size: .84rem; }
+.p-delib-vote { font-size: .8rem; }
+.p-delib-source { font-size: .76rem; }
+.p-delib-filtres { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .4rem 0 .8rem; font-size: .9rem; }
+.p-delib-filtres[hidden] { display: none; }
+.p-delib-filtres select { margin-left: .3rem; }
+.p-delib-compte { color: var(--encre-douce); }
 .p-delib-date { font-size: .76rem; color: var(--encre-douce); font-variant-numeric: tabular-nums; }
 .p-delib-familles {
   font-size: .74rem; color: var(--encre-tres-douce); margin: 0 0 .45rem; line-height: 1.4;

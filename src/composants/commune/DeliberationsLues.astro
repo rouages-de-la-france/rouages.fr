@@ -1,0 +1,145 @@
+---
+/**
+ * Ce que le conseil municipal a voté, lu dans les PDF que la commune publie
+ * sur son site (`scripts/deliberations-lues-emettre.ts`) : la séance, la
+ * famille d'actes, l'intitulé, un résumé automatique, le résultat du vote, et le
+ * lien vers le document. Aucun nom de personne. Filtrable par famille d'actes
+ * et par année, sans recharger la page.
+ *
+ * Quand le site de la commune refuse la lecture automatique, le bloc le dit,
+ * renvoie à la page de ses délibérations, et invite la commune à nous écrire.
+ */
+import type { DeliberationsLues } from '../../modele/fiche-vie.ts';
+import { chargerGraphe } from '../../modele/graphe.ts';
+import { THEMES, themesDe } from '../../modele/themes-deliberations.ts';
+
+interface Props {
+  d: DeliberationsLues;
+  commune: string;
+}
+const { d, commune } = Astro.props;
+const g = chargerGraphe();
+const contact = g.editeur?.contact?.includes('@') ? g.editeur.contact : 'contact@rouages.fr';
+const ecrire = `mailto:${contact}?subject=${encodeURIComponent(`Délibérations de ${commune} : lever le blocage`)}`;
+const MONTRES = 25;
+const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const pluriel = (n: number, mot: string) => `${n.toLocaleString('fr-FR')} ${mot}${n > 1 ? 's' : ''}`;
+const RESULTAT = { unanimite: 'adoptée à l’unanimité', adoptee: 'adoptée', rejetee: 'rejetée', retiree: 'retirée', '': '' } as const;
+const voix = (v: NonNullable<DeliberationsLues['liste'][number]['voix']>) =>
+  `${v.pour} pour, ${v.contre} contre, ${pluriel(v.abstention, 'abstention')}`;
+const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+const fiches = (texte: string) => themesDe(texte).map((i) => ({ id: THEMES[i].fiche, nom: g.competences.get(THEMES[i].fiche)?.nom ?? THEMES[i].fiche }));
+
+const familles = [...new Set(d.liste.map((x) => x.famille).filter(Boolean))].sort();
+const annees = [...new Set(d.liste.map((x) => x.seance.slice(0, 4)))].sort().reverse();
+const seances = new Set(d.liste.map((x) => x.seance)).size;
+const resumes = d.liste.some((x) => x.resume);
+---
+{d.bloque ? (
+  <div class="p-delib-bloque">
+    <p class="mesure">
+      {`Le site de la commune n’autorise pas la lecture automatique de ses pages${d.bloque === 'robots-ia' ? ' par les outils d’intelligence artificielle' : ''} : son fichier robots.txt la refuse, et Rouages le respecte. Ses délibérations ne sont donc pas reprises ici.`}
+    </p>
+    <p>
+      <a href={d.page} rel="noopener">Consulter les délibérations sur le site de la commune</a>.
+    </p>
+    <p class="mesure">
+      Vous êtes à la mairie&nbsp;? <a href={ecrire}>Écrivez-nous</a>&nbsp;: nous vous aidons à lever ce blocage
+      technique — une ligne du fichier robots.txt suffit souvent —, pour que vos habitants retrouvent ici ce que le
+      conseil a voté, classé et résumé, avec le lien vers vos documents.
+    </p>
+  </div>
+) : (
+  <div class="p-delib-lues" data-delib-lues>
+    <p class="mesure">
+      {`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}, de la plus récente à la plus ancienne.`}
+    </p>
+    <div class="p-delib-filtres" hidden data-filtres>
+      <label>
+        Famille d’actes
+        <select data-filtre="famille">
+          <option value="">Toutes</option>
+          {familles.map((f) => <option value={f}>{`${f} (${d.liste.filter((x) => x.famille === f).length})`}</option>)}
+        </select>
+      </label>
+      <label>
+        Année
+        <select data-filtre="annee">
+          <option value="">Toutes</option>
+          {annees.map((a) => <option value={a}>{a}</option>)}
+        </select>
+      </label>
+      <span class="p-delib-compte" aria-live="polite" data-compte></span>
+    </div>
+    <ul>
+      {d.liste.map((x, i) => (
+        <li class="p-delib" data-famille={x.famille} data-annee={x.seance.slice(0, 4)} hidden={i >= MONTRES}>
+          <span class="p-delib-date">{jour(x.seance)}{x.numero && <><br />{`n° ${x.numero}`}</>}</span>
+          <span>
+            <span class="p-marche-objet">{x.objet || (x.resume ? '' : 'Intitulé non repris')}</span>
+            {x.famille && <span class="p-marche-detail">{x.famille.toLowerCase()}</span>}
+            {x.resume && <span class="p-delib-resume">{x.resume}</span>}
+            {(x.resultat || x.voix) && (
+              <span class="p-delib-vote">{majuscule([RESULTAT[x.resultat], x.voix && voix(x.voix)].filter(Boolean).join(' : '))}</span>
+            )}
+            {fiches(`${x.objet} ${x.resume}`).length > 0 && (
+              <span class="p-delib-fiches">
+                {'Comprendre : '}
+                {fiches(`${x.objet} ${x.resume}`).map((f, j) => <>{j ? ' · ' : ''}<a href={`/n/${f.id}`}>{f.nom}</a></>)}
+              </span>
+            )}
+            <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">
+              {`${x.document === 'liste' ? 'Liste des délibérations' : 'Procès-verbal'}, page ${x.page}`}
+            </a>
+          </span>
+        </li>
+      ))}
+    </ul>
+    {d.liste.length > MONTRES && (
+      <button type="button" class="p-marche-suite" data-plus hidden>{`Voir les ${d.liste.length - MONTRES} autres`}</button>
+    )}
+    <p class="p-strate">
+      La commune publie ses listes de délibérations et ses procès-verbaux en PDF, souvent scannés. Chacun est lu deux
+      fois&nbsp;: par un modèle de langue, qui en tire les délibérations, et par une reconnaissance de caractères
+      classique, qui sert au contrôle. Un numéro, un nombre de voix ou un montant n’est repris que si les deux lectures
+      le trouvent.
+      {resumes && ' Les résumés sont automatiques : la délibération fait foi, et le lien y mène.'}
+      Aucun nom de personne n’est repris, ni d’élu ni de particulier&nbsp;; une délibération qui porte sur le cas
+      d’une personne est comptée sans intitulé.
+    </p>
+  </div>
+)}
+{!d.bloque && (
+  <p class="p-source-territoire">
+    D’après les délibérations que la commune publie sur <a href={d.page} rel="noopener">son site</a>, lues par un modèle
+    de langue puis contrôlées ({d.maj}).
+  </p>
+)}
+
+<script>
+  /** Les filtres : par famille d'actes et par année ; vingt-cinq lignes, puis « Voir les autres ». */
+  for (const bloc of document.querySelectorAll<HTMLElement>('[data-delib-lues]')) {
+    const filtres = bloc.querySelector<HTMLElement>('[data-filtres]');
+    const lignes = [...bloc.querySelectorAll<HTMLLIElement>('li[data-annee]')];
+    const plus = bloc.querySelector<HTMLButtonElement>('[data-plus]');
+    const compte = bloc.querySelector<HTMLElement>('[data-compte]');
+    const choix = (nom: string) => bloc.querySelector<HTMLSelectElement>(`[data-filtre="${nom}"]`)?.value ?? '';
+    let montres = 25;
+    const appliquer = () => {
+      const f = choix('famille');
+      const a = choix('annee');
+      const retenues = lignes.filter((li) => (!f || li.dataset.famille === f) && (!a || li.dataset.annee === a));
+      for (const li of lignes) li.hidden = true;
+      retenues.slice(0, montres).forEach((li) => (li.hidden = false));
+      if (plus) {
+        plus.hidden = retenues.length <= montres;
+        plus.textContent = `Voir les ${retenues.length - montres} autres`;
+      }
+      if (compte) compte.textContent = f || a ? `${retenues.length} délibération${retenues.length > 1 ? 's' : ''}` : '';
+    };
+    if (filtres) filtres.hidden = false;
+    for (const s of bloc.querySelectorAll('select')) s.addEventListener('change', () => ((montres = 25), appliquer()));
+    plus?.addEventListener('click', () => ((montres += 50), appliquer()));
+    appliquer();
+  }
+</script>

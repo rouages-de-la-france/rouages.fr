@@ -710,6 +710,73 @@ dans la finalité du registre ; et que l'affichage du SIREN seul d'un
 entrepreneur en diffusion partielle, que l'INSEE diffuse lui-même, ne
 contrevient pas à son opposition.
 
+### Les délibérations publiées en PDF par les communes (29 novembre 2026)
+
+Écrit avant la collecte. Le mainteneur a fixé le cadre le 29 novembre 2026 :
+une indexation qui range chaque délibération dans une catégorie, la résume et
+donne le résultat du vote, **sans aucun nom de personne — ni élu, ni
+particulier —**, filtrable sur la page de commune, chaque délibération
+renvoyant à sa source complète.
+
+**La source.** Depuis le 1er juillet 2022 (ordonnance n° 2021-1310 du 7
+octobre 2021), la liste des délibérations examinées en séance est affichée en
+mairie et mise en ligne sur le site de la commune, s'il existe, dans un délai
+d'une semaine (article L2121-25 du code général des collectivités territoriales,
+d'après la fiche de la DGCL sur collectivites-locales.gouv.fr, consultée le 29
+novembre 2026 ; Légifrance n'est pas joignable d'ici). Beaucoup ne le font qu'en PDF, souvent
+scanné : au Mayet-de-Montagne, les listes de délibérations de 2022 à 2026 et les
+procès-verbaux sont des images sans texte (constaté le 29 novembre 2026). La
+publication a pour finalité l'information des habitants ; l'information est
+publique, mais pratiquement introuvable.
+
+**Ce qui est fait.** Le programme (`scripts/deliberations-lues-emettre.ts`,
+workflow « Lecture des délibérations ») lit les pages de délibérations et de
+procès-verbaux déclarées pour chaque commune, et chacun de leurs PDF une fois. Deux lectures indépendantes : un
+modèle de langue (Claude, par l'API d'Anthropic) et une reconnaissance de
+caractères classique (Tesseract). Pour chaque délibération sont gardés :
+
+- la séance (date) et le numéro de la délibération ;
+- la famille d'actes, dans la nomenclature ACTES du contrôle de légalité (celle
+  du bloc des délibérations en données ouvertes), et les compétences que le site
+  explique, d'après les règles de `src/modele/themes-deliberations.ts` ;
+- l'intitulé tel que la liste l'imprime, gardé si ses mots se retrouvent dans
+  la lecture de Tesseract ;
+- pour un procès-verbal, un **résumé** d'une phrase, neutre, sans nom de
+  personne ; un nombre n'y reste que s'il figure dans la lecture de Tesseract, et
+  la moitié au moins de ses mots doivent s'y retrouver ;
+- le résultat du vote : unanimité, adoptée, rejetée, retirée, et les nombres de
+  voix pour, contre et d'abstentions, contrôlés sur la lecture de Tesseract ;
+  quand la liste et le procès-verbal donnent des nombres différents, aucun n'est
+  repris ;
+- le lien vers le PDF et sa page, sur le site de la commune.
+
+La lecture de Tesseract n'est jamais écrite : elle porte les noms des présents.
+Elle sert aussi à les relever — après une civilité, dans les lignes de
+présence — pour retirer un intitulé ou un résumé qui en porterait un, avec les
+noms des élus que le répertoire national donne déjà.
+
+Le résumé est un texte écrit par le modèle : la page le dit (« les résumés sont
+automatiques : la délibération fait foi »), et le lien vers la source est
+toujours à côté.
+
+**Ce qui n'est pas repris.** Aucun nom : ni les élus présents, absents ou qui
+votent contre, ni les particuliers que l'objet cite (« vente à M. … ») — ils
+sont retirés du résumé, et une délibération sur le cas d'une personne est
+comptée sous sa famille d'actes, sans intitulé ni résumé. Pas le contenu des
+débats, ni qui a voté quoi.
+
+**Le respect des sites.** Le fichier `robots.txt` de chaque site est lu et
+suivi ; un site qui refuse les robots, ou les robots d'intelligence
+artificielle, n'est pas lu. La page de la commune le dit alors, renvoie à la
+page de ses délibérations, et invite la commune à nous écrire pour lever le
+blocage. Une seconde entre deux pages d'un même site.
+
+**À valider par un avocat** : qu'un résumé sans nom et des décomptes de vote,
+tirés d'actes que la commune publie elle-même, n'appellent pas d'autre
+précaution au regard du règlement général sur la protection des données. Le
+modèle reçoit le document entier, noms compris, comme tout lecteur ; l'espace
+de travail de l'API est dédié à cette lecture.
+
 ### Les recueils des actes administratifs des préfectures (29 novembre 2026)
 
 Écrit avant la collecte. Le mainteneur a lancé le pilote sur l'Allier le

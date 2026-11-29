@@ -1,0 +1,105 @@
+/**
+ * Le contrôle de la lecture des délibérations (`scripts/deliberations-lues-emettre.ts`),
+ * sans réseau ni modèle : ce qui ne se retrouve pas dans la lecture de
+ * Tesseract est retiré, et aucun nom de personne ne passe.
+ *
+ * `npm run verifier-deliberations-lues`
+ */
+import { acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import type { z } from 'zod';
+
+let echecs = 0;
+const ok = (vrai: boolean, quoi: string) => {
+  console.log(`${vrai ? '✓' : '✗'} ${quoi}`);
+  if (!vrai) echecs++;
+};
+
+// Une liste de délibérations telle que Tesseract la lit (noms inventés).
+const OCR = [
+  `MAIRIE DE SAINT-EXEMPLE
+CONSEIL MUNICIPAL N° 8 du 28 septembre 2026
+Présents : M. Paul TARTEMPION, Mme Lucie MACHINCHOSE, M Denis BIDULE,
+Mme Anne TRUCMUCHE.
+
+Secrétaire de séance : M BIDULE Denis
+DELIBERATION n° 72/2026 | Finances- Décision modificative : amortissement des subventions | Approuvée à l'unanimité
+DELIBERATION n° 75/2026 | Acquisition du 29 et 31 rue Pasteur | Approuvée à l'unanimité
+Vote de l’assemblée délibérante :
+POUR :_ 8
+CONTRE : 7
+ABSTENTION :0
+DELIBERATION n° 80/2026 Fond de soutien aux communes sinistrées des incendies
+Le conseil attribue une aide de 1 500,00 € au fonds départemental.`,
+];
+const lu = (x: Partial<z.infer<typeof Delib>>): z.infer<typeof Delib> => ({
+  numero: '', objet: '', famille: 7, resume: '', resultat: 'non_indique', pour: null, contre: null, abstention: null, sur_une_personne: false, page: 1, ...x,
+});
+const noms = nomsDu(OCR[0], ['Paul', 'TARTEMPION']);
+ok(noms.has('machinchose') && noms.has('trucmuche') && noms.has('bidule'), 'les noms des lignes de présence sont relevés, continuation comprise');
+ok(!noms.has('maire') && !noms.has('seance'), 'les mots courants des lignes de présence ne sont pas des noms');
+
+const { deliberations: d, ecartes } = controler(
+  [
+    lu({ numero: '72/2026', objet: 'Finances- Décision modificative : amortissement des subventions', resultat: 'unanimite' }),
+    lu({ numero: '99/2026', objet: 'Acquisition du 29 et 31 rue Pasteur', resultat: 'unanimite' }),
+    lu({ numero: '80/2026', objet: 'Fond de soutien aux communes sinistrées des incendies', resume: 'Le conseil attribue une aide de 1 500,00 € au fonds départemental.', resultat: 'adoptee', pour: 8, contre: 7, abstention: 0 }),
+    lu({ numero: '80/2026', objet: 'Fond de soutien aux communes sinistrées', resume: 'Le conseil attribue une aide de 2 000 € au fonds.', resultat: 'adoptee', pour: 8, contre: 7, abstention: 0 }),
+    lu({ objet: 'Subvention à Mme Lucie Machinchose', resume: 'Une aide est versée à Mme Machinchose.' }),
+    lu({ objet: 'Indemnité de l’agent', resume: 'Le conseil accorde une indemnité à Lucie TRUCMUCHE pour ses fonctions.', sur_une_personne: false }),
+    lu({ numero: '72/2026', objet: 'Recrutement d’un agent', sur_une_personne: true }),
+    lu({ objet: 'Construction d’une piscine olympique', resultat: 'rejetee', famille: 0 }),
+  ],
+  OCR,
+  noms,
+);
+ok(d[0].numero === '72/2026' && d[0].objet.startsWith('Finances') && d[0].resultat === 'unanimite', 'une délibération retrouvée garde numéro, intitulé et unanimité');
+ok(d[1].numero === '' && d[1].objet.startsWith('Acquisition'), 'un numéro absent de Tesseract est retiré, l’intitulé reste');
+ok(d[2].voix?.join() === '8,7,0' && d[2].resume.includes('1 500,00'), 'un décompte et un montant lus par Tesseract sont gardés (« POUR :_ 8 », « 1 500,00 »)');
+ok(d[3].voix === null, 'un même décompte imprimé une fois ne vaut que pour une délibération');
+ok(d[3].resume === '', 'un montant absent de Tesseract fait retirer le résumé');
+ok(d[4].objet === '' && d[4].resume === '', 'une civilité suivie d’un nom fait retirer intitulé et résumé');
+ok(d[5].resume === '' && ecartes.includes('page 1 : le résumé nomme quelqu\'un, retiré'), 'un nom de la ligne de présence, sans civilité, fait retirer le résumé');
+ok(d[6].objet === '' && d[6].resume === '' && d[6].famille === 6, 'une délibération sur une personne est comptée sous sa famille, sans objet');
+ok(d.length === 7 && ecartes.some((e) => e.includes('rien de vérifiable')), 'une délibération dont rien ne se retrouve est écartée');
+ok(!ecartes.some((e) => /machinchose|trucmuche/i.test(e)), 'les motifs de retrait ne portent aucun nom');
+
+ok(seanceVerifiee('2026-09-28', OCR) === '2026-09-28', 'une date de séance lue en lettres est gardée');
+ok(seanceVerifiee('2026-09-29', OCR) === '', 'une date de séance absente de Tesseract est retirée');
+ok(seanceVerifiee('2026-07-28', ['Liste délibération CM 7 du 28.07.26']) === '2026-07-28', 'une date en chiffres (28.07.26) est retrouvée');
+
+// Le robots.txt : refus général, refus des robots d'intelligence artificielle (comme Châtel-Montagne), ouvert.
+const SQUARESPACE = 'User-agent: AI2Bot\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nDisallow: /config\n';
+ok(acces(SQUARESPACE, '/') === 'robots-ia', 'un site qui refuse les robots d’intelligence artificielle est bloqué');
+ok(acces('User-agent: *\nDisallow: /\n', '/deliberations') === 'robots', 'un site qui refuse tous les robots est bloqué');
+ok(acces('User-agent: *\nDisallow: /modules/\nDisallow: /reservation/\n', '/liste-des-deliberations-de-la-commune') === 'ouvert', 'le robots.txt du Mayet-de-Montagne laisse lire les délibérations');
+ok(acces('', '/') === 'ouvert', 'sans robots.txt, le site est ouvert');
+
+ok(
+  pdfsDe('<a href="/userfile/a.pdf">x</a> <a href=\'https://autre.fr/b.PDF?v=2\'>y</a> <a href="/c.pdf">', 'https://www.exemple.fr/page').join() ===
+    'https://www.exemple.fr/userfile/a.pdf,https://autre.fr/b.PDF,https://www.exemple.fr/c.pdf',
+  'les liens vers des PDF sont relevés en adresses absolues',
+);
+ok(idDe('https://www.exemple.fr/userfile/1790868328-Liste-délibération-CM-8.pdf') === '1790868328-liste-deliberation-cm-8', 'l’identifiant d’un document est son nom de fichier plié');
+
+// La réunion d'une liste et d'un procès-verbal de la même séance.
+const doc = (nature: DocumentLu['nature'], id: string, dl: DocumentLu['deliberations']): DocumentLu => ({
+  id, url: `https://www.exemple.fr/${id}.pdf`, sha256: '', nature, seance: '2026-09-28', lu: '', modele: '', cout: 0, pages: 1, deliberations: dl, ecartes: [],
+});
+const r = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  doc('proces-verbal', 'pv', [
+    { numero: '80/2026', objet: 'Fonds de soutien', famille: 6, resume: 'Le conseil attribue 1 500 €.', resultat: 'adoptee', voix: [8, 7, 0], page: 3 },
+    { numero: '81/2026', objet: 'Retrait', famille: 4, resume: '', resultat: 'unanimite', voix: [14, 0, 1], page: 4 },
+  ]),
+  doc('liste', 'liste', [
+    { numero: '80/2026', objet: 'Fond de soutien aux communes sinistrées', famille: 6, resume: '', resultat: 'adoptee', voix: [8, 7, 0], page: 1 },
+    { numero: '81/2026', objet: 'Retrait de la délibération', famille: 4, resume: '', resultat: 'unanimite', voix: [15, 0, 0], page: 1 },
+  ]),
+]);
+ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' && r.d[0][4] === 'Le conseil attribue 1 500 €.', 'liste et procès-verbal réunis : l’intitulé de la liste, le résumé du procès-verbal');
+ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
+
+if (echecs) {
+  console.error(`\n${echecs} contrôle(s) en échec.`);
+  process.exit(1);
+}
+console.log('\nLe contrôle des délibérations lues tient.');

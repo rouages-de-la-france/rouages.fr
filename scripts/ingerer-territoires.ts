@@ -1306,6 +1306,10 @@ async function principal() {
   const { emettreRaa } = await import('./raa-emettre.ts');
   await tenter('Recueils des actes des préfectures', async () => emettreRaa(SORTIE, grise));
 
+  // Les délibérations des communes publiées en PDF, déjà lues par le workflow « Lecture des délibérations » (donnees/deliberations/) : gratuit ici.
+  const { emettreDeliberationsLues } = await import('./deliberations-lues-emettre.ts');
+  await tenter('Délibérations lues dans les PDF des communes', async () => emettreDeliberationsLues(SORTIE, grise));
+
   // Les stations-service et leurs prix (DGCCRF), placées dans les mêmes contours.
   const { collecterCarburants, ecrireCarburants } = await import('./carburants-emettre.ts');
   const carburants = await tenter('Stations-service et prix des carburants', () =>
