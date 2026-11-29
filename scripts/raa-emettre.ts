@@ -58,6 +58,30 @@ const PRIX: Record<string, [number, number, number]> = {
   'claude-haiku-5-5': [0.1, 0.5, 0.01],
 };
 
+/**
+ * Lit une adresse du site de la préfecture, en HTTP/1.1, avec reprises
+ * espacées. Le `fetch` de Node 26 parle HTTP/2, et le site de la préfecture de
+ * l'Allier y a répondu depuis GitHub par `ENHANCE_YOUR_CALM` (29 novembre
+ * 2026) ; en HTTP/1.1, il répond.
+ */
+export async function lireSite(url: string, essais = 5): Promise<Uint8Array> {
+  const { Agent, fetch: lire } = await import('undici');
+  const agent = new Agent({ allowH2: false });
+  let derniere: unknown;
+  for (let i = 0; i < essais; i++) {
+    try {
+      const r = await lire(url, { dispatcher: agent, headers: { 'user-agent': 'rouages.fr (collecte de données ouvertes)' } });
+      if (r.ok) return new Uint8Array(await r.arrayBuffer());
+      derniere = new Error(`${url} : ${r.status}`);
+      if (r.status === 404) break;
+    } catch (e) {
+      derniere = e;
+    }
+    await new Promise((ok) => setTimeout(ok, 5000 * 3 ** i));
+  }
+  throw derniere;
+}
+
 export interface Fascicule {
   id: string;
   url: string;
@@ -66,9 +90,7 @@ export interface Fascicule {
 /** Les fascicules d'une année, nominatifs écartés, du plus ancien au plus récent. */
 export async function listerFascicules(dep: string, annee: number): Promise<Fascicule[]> {
   const p = PREFECTURES[dep];
-  const r = await fetch(p.annee(annee), { headers: { 'user-agent': 'rouages.fr (collecte de données ouvertes)' } });
-  if (!r.ok) throw new Error(`${p.annee(annee)} : ${r.status}`);
-  const html = await r.text();
+  const html = new TextDecoder().decode(await lireSite(p.annee(annee)));
   const vus = new Map<string, Fascicule>();
   for (const m of html.matchAll(/href="(\/contenu\/telechargement\/[^"]+\.pdf)"/gi)) {
     const chemin = m[1];
@@ -211,9 +233,7 @@ export async function lireFascicule(
   if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
   const client = new Client();
 
-  const r = await fetch(f.url, { headers: { 'user-agent': 'rouages.fr (collecte de données ouvertes)' } });
-  if (!r.ok) throw new Error(`${f.url} : ${r.status}`);
-  const octets = new Uint8Array(await r.arrayBuffer());
+  const octets = await lireSite(f.url);
   const pages = await lirePages(octets);
   const texte = pages.join('\n');
   const publie = /PUBLI[ÉE]\s+LE\s+(\d{1,2})(?:ER)?\s+([A-ZÉÛa-zéû]+)\s+(\d{4})/i.exec(texte);
@@ -347,7 +367,14 @@ export async function lire(deps: string[], annees: number[], plafond: number, li
     const dossier = join(DONNEES, dep);
     mkdirSync(dossier, { recursive: true });
     for (const annee of annees) {
-      const liste = await listerFascicules(dep, annee);
+      let liste: Fascicule[];
+      try {
+        liste = await listerFascicules(dep, annee);
+      } catch (e) {
+        dire(`Recueils ${dep}, ${annee} : la liste des fascicules ne se lit pas (${(e as Error).message}).`);
+        process.exitCode = 1;
+        continue;
+      }
       const nouveaux = liste.filter((f) => !existsSync(join(dossier, `${f.id}.json`))).reverse();
       dire(`Recueils ${dep}, ${annee} : ${liste.length} fascicules non nominatifs, ${nouveaux.length} à lire.`);
       for (const f of nouveaux) {
