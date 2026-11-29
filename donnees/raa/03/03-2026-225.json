@@ -1,0 +1,51 @@
+{
+ "id": "03-2026-225",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21404/145650/file/recueil-03-2026-225-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "8f7dd04de72e4fb00c358f7ee1916f6a2496e2e92e305fb444a501692930c363",
+ "publie": "2026-11-13",
+ "lu": "2026-11-29",
+ "modele": "claude-opus-5-5",
+ "cout": 0.0222,
+ "pages": 5,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-11-13-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant diverses mesures d’interdictions temporaires pour les agglomérations de Moulins, Montluçon, Vichy, Yzeure, Cusset et Bellerive-sur-Allier",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ],
+    [
+     "03185",
+     "texte"
+    ],
+    [
+     "03310",
+     "texte"
+    ],
+    [
+     "03023",
+     "texte"
+    ],
+    [
+     "03095",
+     "texte"
+    ],
+    [
+     "03321",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

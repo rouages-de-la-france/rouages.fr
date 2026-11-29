@@ -1,0 +1,35 @@
+{
+ "id": "03-2026-216",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21331/145121/file/recueil-03-2026-216-recueil-des-actes-administratifs-special_vichy.pdf",
+ "sha256": "a2a0af16c70889b32c6d5c32614c31a4036dc6ab395370d85d95f100707ee0ae",
+ "publie": "2026-10-30",
+ "lu": "2026-11-29",
+ "modele": "claude-opus-5-5",
+ "cout": 0.0276,
+ "pages": 5,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-10-30-00008",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "interdisant le regroupement à caractère revendicatif de plus de cinq personnes à Bellerive-sur-Allier et dans le centre-ville de Vichy le samedi 31 octobre 2026",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "03023",
+     "texte"
+    ],
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "03-2026-224",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21393/145573/file/recueil-03-2026-224-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "2cc923888fe20857ccc08b1227447037f1153aa5b8a9a6694326c686ce2bf937",
+ "publie": "2026-11-10",
+ "lu": "2026-11-29",
+ "modele": "claude-opus-5-5",
+ "cout": 0.1449,
+ "pages": 32,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "03-2026-11-02-00002",
+   "service": "Centre Hospitalier de Vichy",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-02",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-11-10-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 26
+  },
+  {
+   "numero": "03-2026-11-10-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 29
+  }
+ ],
+ "ecartes": []
+}

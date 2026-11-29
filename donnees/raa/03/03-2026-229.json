@@ -1,0 +1,79 @@
+{
+ "id": "03-2026-229",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21465/146109/file/recueil-03-2026-229-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "d417d62d38afa8559e97a9e2c78369b18bd117927d4d9ca4ef10e98a6b69a37b",
+ "publie": "2026-11-26",
+ "lu": "2026-11-29",
+ "modele": "claude-opus-5-5",
+ "cout": 0.0751,
+ "pages": 14,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "03-2026-11-25-00004",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-11-16-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-11-25-00003",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Encadrant la période de dépôt des demandes au titre de l'indemnisation fondée sur la solidarité nationale suite à la sécheresse et les épisodes de canicule entre le 1er mai et le 30 août 2026",
+   "source": "texte",
+   "date": "2026-11-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "03-2026-11-25-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant convocation des électeurs aux élections municipales partielles intégrales pour la commune de Nades.",
+   "source": "texte",
+   "date": "2026-11-25",
+   "communes": [
+    [
+     "03192",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "03-2026-11-25-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}
