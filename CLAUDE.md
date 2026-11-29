@@ -35,7 +35,7 @@ npm run verifier-ressources  une ressource data.gouv.fr se trouve par son titre,
 npm run verifier-geo         la projection Lambert 93 et les lecteurs GML et Shapefile
 npm run verifier-particuliers  les particuliers nommés dans l'objet d'une délibération
 npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui est dans le fascicule
-npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, clé ANTHROPIC_API_KEY)
+npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, accès à l'API d'Anthropic)
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr
@@ -89,8 +89,12 @@ gros fichiers six jours (`ROUAGES_CACHE_JOURS`) : voir
 
 Les recueils des actes administratifs des préfectures se lisent avec un modèle
 de langue, dans le workflow « Lecture des recueils d'actes » (onglet Actions, à
-la main, avec un plafond en dollars) : il faut le secret `ANTHROPIC_API_KEY`,
-et la variable `RAA_MODELE` choisit le modèle (`claude-opus-5-5` par défaut).
+la main, avec un plafond en dollars). L'accès à l'API se fait par fédération
+d'identité, sans clé stockée : un compte de service limité à un espace de
+travail dédié, une règle qui n'accepte que le jeton OIDC de ce dépôt sur
+`main`, et les variables du dépôt `ANTHROPIC_FEDERATION_RULE_ID` et
+`ANTHROPIC_ORGANIZATION_ID` (le secret `ANTHROPIC_API_KEY` reste un repli). La
+variable `RAA_MODELE` choisit le modèle (`claude-opus-5-5` par défaut).
 Chaque fascicule lu est gardé dans `donnees/raa/<département>/` avec son coût,
 n'est jamais relu, et arrive par PR ; l'ingestion n'en fait que l'émission,
 gratuite. Une clé d'API Anthropic ne peut pas être un secret réseau de

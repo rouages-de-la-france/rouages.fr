@@ -4,9 +4,15 @@
 # s'arrête au plafond de dépense donné au lancement. Chaque fascicule lu est
 # gardé dans donnees/raa/, avec le modèle et le coût, et proposé en PR.
 #
-# Il faut le secret ANTHROPIC_API_KEY (Settings → Secrets and variables →
-# Actions). La variable RAA_MODELE, facultative, choisit le modèle
-# (claude-opus-5-5 par défaut ; claude-sonnet-5-5 ou claude-haiku-5-5).
+# L'accès à l'API se fait par fédération d'identité, sans clé stockée : le
+# job demande à GitHub un jeton OIDC de quelques minutes, qu'Anthropic échange
+# contre un jeton d'accès limité à un espace de travail. Variables du dépôt
+# (Settings → Secrets and variables → Actions → Variables ; ce ne sont pas des
+# secrets) : ANTHROPIC_FEDERATION_RULE_ID (fdrl_…), ANTHROPIC_ORGANIZATION_ID,
+# et ANTHROPIC_WORKSPACE_ID si la règle vaut pour plusieurs espaces. À défaut,
+# le secret ANTHROPIC_API_KEY sert de repli. La variable RAA_MODELE, facultative,
+# choisit le modèle (claude-opus-5-5 par défaut ; claude-sonnet-5-5 ou
+# claude-haiku-5-5).
 name: Lecture des recueils d'actes
 
 on:
@@ -28,6 +34,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Le jeton OIDC que la fédération d'identité échange.
+  id-token: write
 
 concurrency:
   group: lecture-recueils
@@ -38,7 +46,6 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     env:
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       RAA_MODELE: ${{ vars.RAA_MODELE }}
     steps:
       - uses: actions/checkout@v5
@@ -48,16 +55,48 @@ jobs:
           cache: npm
       - run: npm ci
 
-      - name: La clé est-elle là ?
+      - name: Choisir l'accès à l'API
+        env:
+          CLE: ${{ secrets.ANTHROPIC_API_KEY }}
+          REGLE: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ORGANISATION: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ESPACE: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
-            echo "::error::Le secret ANTHROPIC_API_KEY manque : rien n'est lu."
+          # Une variable posée vide peut passer avant la fédération : on ne pose que ce qui a une valeur.
+          if [ -n "$REGLE" ] && [ -n "$ORGANISATION" ]; then
+            {
+              echo "ANTHROPIC_FEDERATION_RULE_ID=$REGLE"
+              echo "ANTHROPIC_ORGANIZATION_ID=$ORGANISATION"
+              echo "ANTHROPIC_IDENTITY_TOKEN_FILE=$RUNNER_TEMP/jeton-oidc"
+              [ -z "$ESPACE" ] || echo "ANTHROPIC_WORKSPACE_ID=$ESPACE"
+            } >> "$GITHUB_ENV"
+            echo "::notice::Accès par fédération d'identité (règle $REGLE)."
+          elif [ -n "$CLE" ]; then
+            echo "::add-mask::$CLE"
+            echo "ANTHROPIC_API_KEY=$CLE" >> "$GITHUB_ENV"
+            echo "::notice::Accès par la clé ANTHROPIC_API_KEY."
+          else
+            echo "::error::Ni fédération d'identité (variables ANTHROPIC_FEDERATION_RULE_ID et ANTHROPIC_ORGANIZATION_ID) ni secret ANTHROPIC_API_KEY : rien n'est lu."
             exit 1
           fi
 
       - name: Lire les fascicules nouveaux
         run: |
           set -o pipefail
+          if [ -n "${ANTHROPIC_IDENTITY_TOKEN_FILE:-}" ]; then
+            # Le jeton de GitHub dure environ cinq minutes et ne sert qu'une fois :
+            # on en redemande un toutes les quatre minutes, tant que la lecture dure.
+            jeton() {
+              curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+                | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" \
+                && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+            }
+            jeton
+            ( while sleep 240; do jeton; done ) &
+            renouvellement=$!
+            trap 'kill $renouvellement 2>/dev/null' EXIT
+          fi
           npx tsx scripts/raa-emettre.ts --lire \
             --departements "${{ inputs.departements }}" \
             --annees "${{ inputs.annees }}" \
