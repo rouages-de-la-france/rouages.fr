@@ -1,0 +1,89 @@
+{
+ "id": "36-2026-172",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44859/370427/file/recueil-36-2026-172-recueil-des-actes-administratifs.pdf",
+ "sha256": "cadef2ec0bf373d94b75c3382439ec50541915581aace977f41711040b241686",
+ "publie": "2026-07-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0497,
+ "pages": 24,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "36-2026-07-02-00009",
+   "service": "",
+   "nature": "autre",
+   "objet": "Déclaration_SAP931886253_SarlLeBoisDeBrenne",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [
+    [
+     "36036",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-07-06-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de pénétrer sur des propriétés privées et d'occuper temporairement des terrains privés dans le cadre du projet de création d'un giratoire au niveau du carrefour entre la RD 9A et la RN151 à Saint-Georges-sur-Arnon, pour y réaliser des études et sondages géotechniques",
+   "source": "texte",
+   "date": "2026-07-06",
+   "communes": [
+    [
+     "36195",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "36-2026-07-07-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré] directeur régional adjoint des affaires culturelles de la région Centre-Val de Loire",
+   "source": "texte",
+   "date": "2026-07-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "36-2026-07-03-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT MISE EN DEMEURE D'EVACUER UN SITE OCCUPE ILLEGALEMENT SUR LA COMMUNE DE MIGNE",
+   "source": "texte",
+   "date": "2026-07-03",
+   "communes": [
+    [
+     "36124",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "36-2026-07-06-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 22
+  }
+ ],
+ "ecartes": []
+}

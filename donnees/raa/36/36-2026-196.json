@@ -1,0 +1,51 @@
+{
+ "id": "36-2026-196",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44970/371181/file/recueil-36-2026-196-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "fc85d9d034075e5d640ec4a4df362b92041622f678117acb7a37e1ecc003f6b8",
+ "publie": "2026-07-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0187,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-07-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de certaines activités pour la protection de la forêt et de la végétation contre les incendies en raison d’un risque de niveau 2 dans le département de l’Indre à l’exception des communes figurant en annexe 1 maintenues au niveau 3",
+   "source": "texte",
+   "date": "2026-07-20",
+   "communes": [
+    [
+     "36124",
+     "texte"
+    ],
+    [
+     "36173",
+     "texte"
+    ],
+    [
+     "36204",
+     "texte"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-07-20-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant restrictions des activités relatives aux récoltes comme mesure de prévention contre les incendies en raison d’un risque de niveau 2",
+   "source": "texte",
+   "date": "2026-07-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "36-2026-059",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44319/367169/file/recueil-36-2026-059-recueil-des-actes-administratifs.pdf",
+ "sha256": "8eab930b3de6fa9eb44bf3a62b3c144b720218cd8fb2ed80fa3dfa8f57fa3198",
+ "publie": "2026-03-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0631,
+ "pages": 29,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "36-2026-03-26-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant institution de servitudes d’utilité publique sur l’installation de stockage de déchets non dangereux exploitée par la société PAPREC COVED sur les communes de Châtillon-sur-Indre et Le Tranger et dans la bande de 200 mètres autour de l’installation de stockage",
+   "source": "texte",
+   "date": "2026-03-26",
+   "communes": [
+    [
+     "36045",
+     "texte"
+    ],
+    [
+     "36225",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-03-27-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de la consommation de boissons alcoolisées sur la voie publique sur la commune de Châteauroux",
+   "source": "texte",
+   "date": "2026-03-27",
+   "communes": [
+    [
+     "36044",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 22
+  }
+ ],
+ "ecartes": []
+}

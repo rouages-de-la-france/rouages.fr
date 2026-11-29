@@ -1,0 +1,71 @@
+{
+ "id": "36-2026-235",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45368/373756/file/recueil-36-2026-235-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "b703d5cb50a108243551bba893060662d03e7291d1d46365b165718b3362d25f",
+ "publie": "2026-08-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0191,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-08-21-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de certaines activités pour la protection de la forêt et de la végétation contre les incendies en raison d’un risque de niveau 2",
+   "source": "texte",
+   "date": "2026-08-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-08-21-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de certaines activités pour la protection de la forêt et de la végétation contre les incendies en raison d’un risque de niveau 1 dans le département de l’Indre à l’exception des communes figurant en annexe 1 au niveau 2",
+   "source": "texte",
+   "date": "2026-08-21",
+   "communes": [
+    [
+     "36118",
+     "texte"
+    ],
+    [
+     "36123",
+     "texte"
+    ],
+    [
+     "36124",
+     "texte"
+    ],
+    [
+     "36139",
+     "texte"
+    ],
+    [
+     "36144",
+     "texte"
+    ],
+    [
+     "36173",
+     "texte"
+    ],
+    [
+     "36204",
+     "texte"
+    ],
+    [
+     "36232",
+     "texte"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

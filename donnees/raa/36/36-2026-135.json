@@ -1,0 +1,38 @@
+{
+ "id": "36-2026-135",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44636/368978/file/recueil-36-2026-135-recueil-des-actes-administratifs.pdf",
+ "sha256": "644397b8f3a89f97f9a46d732268f50e280683d2c6adf7127a07db44418b0be3",
+ "publie": "2026-06-15",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0186,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-06-01-00003",
+   "service": "",
+   "nature": "autre",
+   "objet": "DELEGATIONS SIE INDRE 20260601",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-06-15-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant mise en demeure d'évacuer un site occupé illégalement sur la commune de Vendoeuvres",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

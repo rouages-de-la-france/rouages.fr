@@ -1,0 +1,65 @@
+{
+ "id": "36-2025-050",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45233/372834/file/recueil-36-2025-050-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "17c5d25fd6f82a5f698d154da253472ea9a4657d30be8b90a25fc44a44a9a1ae",
+ "publie": "2025-04-14",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0373,
+ "pages": 21,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "36-2025-04-13-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT MISE EN DEMEURE D’ÉVACUER UN SITE OCCUPÉ ILLÉGALEMENT SUR LA COMMUNE DE BUZANCAIS (36500) ROUTE DE SAINT GENOU",
+   "source": "texte",
+   "date": "2025-04-13",
+   "communes": [
+    [
+     "36031",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2025-04-12-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-04-12",
+   "communes": [
+    [
+     "36093",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "36-2025-04-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT MISE EN DEMEURE D’ÉVACUER UN SITE OCCUPÉ ILLÉGALEMENT SUR LA COMMUNE DE LEVROUX (36110) – ETANG DES ORBIDAS",
+   "source": "texte",
+   "date": "2025-04-12",
+   "communes": [
+    [
+     "36093",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

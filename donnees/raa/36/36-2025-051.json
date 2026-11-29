@@ -1,0 +1,50 @@
+{
+ "id": "36-2025-051",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45232/372829/file/recueil-36-2025-051-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "99c6ecec642b700d87a67e97423a74328451b51d3a4a9fce2dff1aec1d284897",
+ "publie": "2025-04-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0107,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2025-04-14-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "décision de désignation des agents chargés du contrôle sur place (dossiers ANAH de subvention et conventionnement)",
+   "source": "texte",
+   "date": "2025-04-14",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2025-04-15-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant interdiction de rassemblements festifs à caractère musical (free-party, rave-party, teknival) NON DÉCLARÉS",
+   "source": "texte",
+   "date": "2025-04-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "36-2025-04-15-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant interdiction temporaire de circulation aux véhicules transportant du matériel de sonorisation ou de production d'électricité à destination d'un rassemblement festif à caractère musical (free-party, rave-party, teknival) NON AUTORISÉ",
+   "source": "texte",
+   "date": "2025-04-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

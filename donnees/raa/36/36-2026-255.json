@@ -1,0 +1,35 @@
+{
+ "id": "36-2026-255",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45601/375333/file/recueil-36-2026-255-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "5b3e4129aeaf92570aa02ccd21fb1aaf4777a4c8b2dabb99e97793505af61058",
+ "publie": "2026-09-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0074,
+ "pages": 4,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-06-29-00005",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de fermeture d'une section de la ligne Châteauroux à la Ville GOZET",
+   "source": "texte",
+   "date": "2026-06-29",
+   "communes": [
+    [
+     "36044",
+     "texte"
+    ],
+    [
+     "36046",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-153",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44748/369716/file/recueil-36-2026-153-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "7a92059c52d663b66bdec0b32396694012b9ed4925b65b57f2b8a2184f4d0896",
+ "publie": "2026-06-25",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0207,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-06-25-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblements automobiles sur la voie publique dans le département de l'Indre du lundi 29 juin à 6h00 au lundi 3 août à 6h00",
+   "source": "texte",
+   "date": "2026-06-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-06-25-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure d'évacuer un site occupé illégalement sur la commune de Déols",
+   "source": "texte",
+   "date": "2026-06-25",
+   "communes": [
+    [
+     "36063",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "36-2026-246",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45413/374050/file/recueil-36-2026-246-recueil-des-actes-administratifs.pdf",
+ "sha256": "aaee2fc93e48be1ed960582ae8e14c7fa85f062053048b1b697b25971897d781",
+ "publie": "2026-09-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0281,
+ "pages": 17,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-09-01-00013",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-09-01-00012",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant désignation des membres de la commission départementale de conciliation",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "36-2026-09-02-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l'arrêté n° 36-2026-08-06-00002 du 06 août 2026 limitant provisoirement les usages de l'eau pour faire face à une menace ou aux conséquences d'une sécheresse ou à un risque de pénurie dans l'Indre",
+   "source": "texte",
+   "date": "2026-09-02",
+   "communes": [
+    [
+     "36242",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-240",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45396/373949/file/recueil-36-2026-240-recueil-des-actes-administratifs.pdf",
+ "sha256": "c54acf828c609bce642661dcb7119c5ea1cf57084740ae9a192fb1f68b93bf98",
+ "publie": "2026-08-28",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0198,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-07-09-00013",
+   "service": "",
+   "nature": "avis",
+   "objet": "avis intégral CNAC recours P 06478 36 26R01 exercé par la société Brico Dépot contre l'avis favorable de la CDAC de l'Indre du 9 mars 2026 autorisant l'extension d'un ensemble commercial à Saint-Maur",
+   "source": "texte",
+   "date": "2026-07-09",
+   "communes": [
+    [
+     "36202",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-08-27-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "délégation signature [nom retiré]-SDJES",
+   "source": "texte",
+   "date": "2026-08-25",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

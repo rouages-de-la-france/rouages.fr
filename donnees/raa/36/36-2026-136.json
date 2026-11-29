@@ -1,0 +1,60 @@
+{
+ "id": "36-2026-136",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44620/368898/file/recueil-36-2026-136-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6c4c8b6bb9281e08271a36a9232a0057f222e9d31102be6ead31efa04b1ee6ea",
+ "publie": "2026-06-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.03,
+ "pages": 16,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-06-01-00004",
+   "service": "",
+   "nature": "autre",
+   "objet": "Liste RDS - DDFiP 36 -juin 2026",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-06-16-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "arrêté de dérogation portant recevabilité de la demande de subvention fonds vert de la commune de Saint-Août",
+   "source": "texte",
+   "date": "2026-06-16",
+   "communes": [
+    [
+     "36180",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "36-2026-06-15-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant sur les prescriptions particulières au récépissé de déclaration n° GUN 0100293385, prises au titre de l'article L. 214-3 du code de l'environnement, concernant le projet de centrale agrivoltaïque du Chênereau, Commune de PARNAC",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [
+    [
+     "36150",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

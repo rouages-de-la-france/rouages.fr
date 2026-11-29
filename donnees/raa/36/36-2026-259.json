@@ -1,0 +1,55 @@
+{
+ "id": "36-2026-259",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45619/375467/file/recueil-36-2026-259-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "bba915b9aca92d9d182e305e4532e90fef621e26dd994c2b98fa0ac4ecc0c3bb",
+ "publie": "2026-09-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0225,
+ "pages": 14,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-09-16-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant habilitation de la SAS SOCLE URBAIN à réaliser les analyses d’impact mentionnées au III de l’article L. 752-6 du code de commerce",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "36-2026-09-21-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant modification de la composition de la Commission de Suivi de Site (CSS) installée auprès de l’établissement AXEREAL exploité sur la commune de SAINT-MAUR",
+   "source": "texte",
+   "date": "2026-09-21",
+   "communes": [
+    [
+     "36202",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "36-2026-09-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant delegation de signature au colonel [nom retiré], commandant Ie groupement de gendarmerie departementale de I'lndre",
+   "source": "texte",
+   "date": "2026-09-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

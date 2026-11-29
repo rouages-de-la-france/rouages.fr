@@ -1,0 +1,60 @@
+{
+ "id": "36-2026-283",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45945/377473/file/recueil-36-2026-283-recueil-des-actes-administratifs-1.pdf",
+ "sha256": "24982b4ef691fc022d9f0a15540606dcc19a684c56759e95df6e6397622ad4e6",
+ "publie": "2026-10-12",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.047,
+ "pages": 21,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "36-2026-09-29-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant modification de l’arrêté du 7 septembre 2026 abrogeant l’arrêté n° 36-2026-07-31-00005 du 31 juillet 2026 portant nomination des membres du comité départemental de l’aide médicale urgente, de la permanence des soins et des transports sanitaires (CODAMUPSTS)",
+   "source": "texte",
+   "date": "2026-09-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-10-08-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-08",
+   "communes": [
+    [
+     "36088",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "36-2026-10-12-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de création d'un centre d'accueil pour demandeurs d'asile (CADA) de 65 places, géré par l'association AIDAPHI",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "36006",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

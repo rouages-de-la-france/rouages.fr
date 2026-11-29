@@ -1,0 +1,64 @@
+{
+ "id": "36-2026-254",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45577/375103/file/recueil-36-2026-254-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "1c44fb445ca3c647b0ec8cb4bdec2f15be541b7516a67f72cb4d408a7c491570",
+ "publie": "2026-09-14",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0279,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-09-11-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant extension du périmètre du Syndicat des Eaux de la Grave",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [
+    [
+     "36200",
+     "texte"
+    ],
+    [
+     "36006",
+     "texte"
+    ],
+    [
+     "36117",
+     "texte"
+    ],
+    [
+     "36154",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-09-14-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant homologation pour l'entraînement et la compétition du circuit indoor de la « Base US karting » pour la mini-moto à titre permanent dans un lieu non ouvert à la circulation, situé sur les communes de Diors et Etrechet",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "36064",
+     "texte"
+    ],
+    [
+     "36071",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

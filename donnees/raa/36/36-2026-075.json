@@ -1,0 +1,55 @@
+{
+ "id": "36-2026-075",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44336/367254/file/recueil-36-2026-075-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "95561dda3ab457d08f4778cfabfab8707193e03b2a12cc7a72a67f38a0f711e3",
+ "publie": "2026-04-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0263,
+ "pages": 12,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "36-2026-04-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-04-17",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-04-17-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-17",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "36-2026-04-03-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure pour la SCEA des Clamarets, représentée par [nom retiré], demeurant 1 rue de la Garenne, 36500 MEOBECQ, de se mettre en conformité",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [
+    [
+     "36118",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}
