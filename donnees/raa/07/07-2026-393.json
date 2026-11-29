@@ -1,0 +1,43 @@
+{
+ "id": "07-2026-393",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/35249/283137/file/recueil-07-2026-393-recueil-du%2020%20novembre%202026.pdf",
+ "sha256": "56af9fe34cdf96ff3d771bba06eaa2603e3a1835f7bf3469ab9b2f89ead159db",
+ "publie": "2026-11-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.087,
+ "pages": 35,
+ "scannees": 14,
+ "actes": [
+  {
+   "numero": "07-2026-11-16-00035",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la modification des statuts du Syndicat Mixte d’Aménagement des Bassins Versants de la Cèze et des Petits Affluents du Rhône « AB Cèze »",
+   "source": "texte",
+   "date": "2026-11-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 18
+  },
+  {
+   "numero": "07-2026-11-18-00008",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Portant prolongation de mesures temporaires sur la navigation intérieure du Rhône concédé au-delà de trente jours dans le cadre de dragages du Quai BAP de Viviers",
+   "source": "texte",
+   "date": "2026-11-18",
+   "communes": [
+    [
+     "07346",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 33
+  }
+ ],
+ "ecartes": []
+}
