@@ -1,0 +1,64 @@
+{
+ "id": "18-2026-recueil-18-2026-05-004-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43724/335220/file/recueil-18-2026-05-004-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "7e16cc8d8ad3d3d3702bd21ceaae3d5f7023f467f54698772bede57a62d949eb",
+ "publie": "2026-05-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0252,
+ "pages": 10,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "18-2026-05-02-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-02",
+   "communes": [
+    [
+     "18072",
+     "image"
+    ],
+    [
+     "18027",
+     "image"
+    ],
+    [
+     "18175",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-05-02-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réquisition des moyens du SMIRTOM du Saint-Amandois",
+   "source": "texte",
+   "date": "2026-05-02",
+   "communes": [
+    [
+     "18072",
+     "texte"
+    ],
+    [
+     "18027",
+     "texte"
+    ],
+    [
+     "18175",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

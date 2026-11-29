@@ -1,0 +1,55 @@
+{
+ "id": "18-2026-recueil-18-2026-10-004-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44938/343486/file/recueil-18-2026-10-004-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2002%20octobre%202026.pdf",
+ "sha256": "f99bdd7d3c517cf91b4112d1a2996c55f7683d425a007beea8aea433766e38c3",
+ "publie": "2026-10-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0336,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-01-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant désignation de l'agent comptable de l'établissement public de coopération culturelle « Maison de la Culture de Bourges »",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-01-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant délégation de signature à [nom retiré], directeur départemental des territoires de la Nièvre, en matière de police de l'eau, de la navigation, de la pêche et de gestion du domaine public fluvial de l'axe ligérien dans le département du Cher",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "18-2026-10-01-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], directeur régional de l'environnement, de l'aménagement et du logement de la région Centre-Val de Loire par intérim",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

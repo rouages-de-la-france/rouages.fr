@@ -1,0 +1,76 @@
+{
+ "id": "18-2026-recueil-18-2026-11-004-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45115/344817/file/recueil-18-2026-11-004-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2004%20novembre%202026.pdf",
+ "sha256": "c1af0173eaca322e913c97f4cb035c5dbdfd523b56f8dc405d010dab92ff6508",
+ "publie": "2026-11-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0649,
+ "pages": 44,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-04-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "constatant le franchissement du seuil d'alerte, d'alerte renforcée ou de crise sur certains cours d'eau et appliquant une limitation provisoire de certains usages de l'eau sur certains bassins versants",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-04-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de TROUY, PLAMPIED-GIVAUDINS, LISSAY-LOCHY, SENNECAY, LEVET et SAINT-GERMAIN DES BOIS",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "18267",
+     "texte"
+    ],
+    [
+     "18129",
+     "texte"
+    ],
+    [
+     "18248",
+     "texte"
+    ],
+    [
+     "18126",
+     "texte"
+    ],
+    [
+     "18212",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 33
+  },
+  {
+   "numero": "18-2026-11-04-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction partielle de la manifestation sur la voie publique déclarée par l'UD CGT du Cher en centre-ville de Bourges, le 05 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 38
+  }
+ ],
+ "ecartes": []
+}

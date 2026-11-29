@@ -1,0 +1,72 @@
+{
+ "id": "18-2026-recueil-18-2026-11-020-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45173/345212/file/recueil-18-2026-11-020-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2013%20novembre%202026.pdf",
+ "sha256": "fa7d392cd3ce29279458ee1d9d6a064fcc568996937ac20c96c33a49c964efc2",
+ "publie": "2026-11-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.027,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-13-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de DAMPIERRE EN CROT et VILLEGENON",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "18084",
+     "texte"
+    ],
+    [
+     "18284",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-13-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes d'ACHERES, MENETOU SALON, MOROGUES, PARASSY, QUANTILLY et SAINT PALAIS",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "18001",
+     "texte"
+    ],
+    [
+     "18145",
+     "texte"
+    ],
+    [
+     "18156",
+     "texte"
+    ],
+    [
+     "18176",
+     "texte"
+    ],
+    [
+     "18189",
+     "texte"
+    ],
+    [
+     "18229",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

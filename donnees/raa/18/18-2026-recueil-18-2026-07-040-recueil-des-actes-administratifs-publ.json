@@ -1,0 +1,67 @@
+{
+ "id": "18-2026-recueil-18-2026-07-040-recueil-des-actes-administratifs-publ",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44498/340440/file/recueil-18-2026-07-040-recueil-des-actes-administratifs%20publi%C3%A9%20le%2030%20juillet%202026.pdf",
+ "sha256": "137fec8c052d12c58aaa852cf9cef16eaa8c6737116a0150d556efe072eccfe0",
+ "publie": "2026-07-30",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1392,
+ "pages": 88,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "18-2026-07-28-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-28",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-07-28-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "constatant la modification des statuts du syndicat mixte de développement du Pays Berry Saint-Amandois",
+   "source": "texte",
+   "date": "2026-07-28",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 62
+  },
+  {
+   "numero": "18-2026-07-23-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Fixant la liste des communes du département du Cher pouvant bénéficier de l’assistance technique départementale au sens de l’article L. 3232-1-1 du code général des collectivités territoriales (CGCT)",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 75
+  },
+  {
+   "numero": "18-2026-07-29-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à la règle du repos dominical",
+   "source": "texte",
+   "date": "2026-07-29",
+   "communes": [
+    [
+     "18026",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 85
+  }
+ ],
+ "ecartes": []
+}

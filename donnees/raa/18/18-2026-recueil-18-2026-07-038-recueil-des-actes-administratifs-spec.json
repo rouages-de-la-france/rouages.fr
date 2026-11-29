@@ -1,0 +1,38 @@
+{
+ "id": "18-2026-recueil-18-2026-07-038-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44474/340244/file/recueil-18-2026-07-038-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2029%20juillet%202026.pdf",
+ "sha256": "bd866e2c4d3facf2537dd982a41afadb4c61d3687aed5befd2bd7da4ec265efc",
+ "publie": "2026-07-29",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0211,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-28-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté N° 2026-1073 accordant délégation de signature à la colonelle [nom retiré], directrice départementale des services d'incendie et de secours du Cher",
+   "source": "texte",
+   "date": "2026-07-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-07-29-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté N° 2026-1079 accordant délégation de signature à [nom retiré], directeur départemental des territoires de la Nièvre, en matière de police de l'eau, de la navigation, de la pêche et de gestion du domaine public fluvial de l'axe ligérien dans le département du Cher",
+   "source": "texte",
+   "date": "2026-07-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

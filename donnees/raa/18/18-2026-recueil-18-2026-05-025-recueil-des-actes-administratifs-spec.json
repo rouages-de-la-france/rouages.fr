@@ -1,0 +1,55 @@
+{
+ "id": "18-2026-recueil-18-2026-05-025-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43874/336378/file/recueil-18-2026-05-025-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2022%20mai%202026.pdf",
+ "sha256": "acbd7188a15b5f76ff11bf2463bd76b1e55107c2cc26c91e9d20a9dffb23fbb0",
+ "publie": "2026-05-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0381,
+ "pages": 18,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-05-22-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à l'ouverture et à la clôture de la chasse pour la campagne 2026-2027 dans le département du Cher",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-05-21-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant dérogation aux heures d’ouverture d’un débit de boissons « le 3310» à Saint Doulchard",
+   "source": "texte",
+   "date": "2026-05-21",
+   "communes": [
+    [
+     "18205",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 11
+  },
+  {
+   "numero": "18-2026-05-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant habilitation d’un service public départemental (SDIS du Cher) pour les formations aux premiers secours",
+   "source": "texte",
+   "date": "2026-05-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

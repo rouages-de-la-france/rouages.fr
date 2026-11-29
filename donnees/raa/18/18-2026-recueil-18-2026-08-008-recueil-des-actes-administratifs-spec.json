@@ -1,0 +1,64 @@
+{
+ "id": "18-2026-recueil-18-2026-08-008-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44629/341334/file/recueil-18-2026-08-008-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2007%20ao%C3%BBt%202026.pdf",
+ "sha256": "fca0b3cbc7a34e063b41d863850a1dff7aae795f8705f85f6d5eba556534c9d5",
+ "publie": "2026-08-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0256,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-08-07-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes d'Avord, Baugy et Bengy sur Craon",
+   "source": "texte",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "18018",
+     "texte"
+    ],
+    [
+     "18023",
+     "texte"
+    ],
+    [
+     "18027",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-07-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de Chezal-Benoit, Saint-Baudel et Mareuil sur Arnon",
+   "source": "texte",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "18065",
+     "texte"
+    ],
+    [
+     "18199",
+     "texte"
+    ],
+    [
+     "18137",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

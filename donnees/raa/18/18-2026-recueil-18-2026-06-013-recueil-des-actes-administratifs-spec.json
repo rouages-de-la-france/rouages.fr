@@ -1,0 +1,55 @@
+{
+ "id": "18-2026-recueil-18-2026-06-013-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44041/337490/file/recueil-18-2026-06-013-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2015%20juin%202026.pdf",
+ "sha256": "30cb697ff992896e7adda84f232f41deab22ae68c16be2385c11960d7ac81046",
+ "publie": "2026-06-15",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0201,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-06-15-00002",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant appel à candidatures en vue de l'établissement des listes d'hydrogéologues agréés en matière d'hygiène publique pour les départements de la région Centre Val de Loire",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-06-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant les agents agréés du service interne de la sécurité de la SNCF à procéder à des palpations de sécurité",
+   "source": "texte",
+   "date": "2026-06-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "18-2026-06-15-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "modifiant l'arrêté préfectoral n° 2025-0353 du 3 avril 2025 portant renouvellement de la composition de la commission de suivi de site (CSS) pour l'établissement BUTAGAZ situé à Aubigny-sur-Nère",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [
+    [
+     "18015",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

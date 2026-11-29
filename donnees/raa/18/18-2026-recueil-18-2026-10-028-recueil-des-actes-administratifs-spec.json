@@ -1,0 +1,68 @@
+{
+ "id": "18-2026-recueil-18-2026-10-028-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45064/344488/file/recueil-18-2026-10-028-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2026%20octobre%202026.pdf",
+ "sha256": "e0d7c8c35c35141479365533043778123928f4085528de9b8445236a3f3af862",
+ "publie": "2026-10-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0963,
+ "pages": 36,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "18-2026-10-05-00007",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-05",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ],
+    [
+     "18241",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-10-23-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant délégation de signature à [nom retiré], directeur de la citoyenneté",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 21
+  },
+  {
+   "numero": "18-2026-10-23-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant désignation de [nom retiré], sous-préfet de Saint-Amand-Montrond, pour assurer l’intérim des fonctions de sous-préfet de Vierzon",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "18197",
+     "texte"
+    ],
+    [
+     "18279",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 33
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-11-019-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45170/345186/file/recueil-18-2026-11-019-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2013%20novembre%202026.pdf",
+ "sha256": "b052a0517891f88baea81ebf792a892fe783dc9e3ce0edaf144b851f97d70c98",
+ "publie": "2026-11-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0573,
+ "pages": 37,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-12-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à une demande d'alignement pour la parcelle cadastrée B 2 sur la commune de Tendron (18350) le long de la voie ferrée de Vierzon à Saincaize",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [
+    [
+     "18260",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Constatant le franchissement du seuil d'alerte, d'alerte renforcée ou de crise sur certains cours d'eau et appliquant une limitation provisoire de certains usages de l'eau sur certains bassins versants",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

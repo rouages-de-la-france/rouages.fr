@@ -1,0 +1,105 @@
+{
+ "id": "18-2026-recueil-18-2026-05-021-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43800/335768/file/recueil-18-2026-05-021-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2018%20mai%202026.pdf",
+ "sha256": "893322243fdb21f0281b0d30cb46348c2051249f4dedc0433553b05636bb2bf2",
+ "publie": "2026-05-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0291,
+ "pages": 14,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "18-2026-04-27-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant composition de la commission départementale de préservation des espaces naturels, agricoles et forestiers",
+   "source": "texte",
+   "date": "2026-04-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-05-13-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant extension de périmètre du syndicat intercommunal des transports scolaires de la Septaine",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "18018",
+     "texte"
+    ],
+    [
+     "18023",
+     "texte"
+    ],
+    [
+     "18092",
+     "texte"
+    ],
+    [
+     "18166",
+     "texte"
+    ],
+    [
+     "18282",
+     "texte"
+    ],
+    [
+     "18286",
+     "texte"
+    ],
+    [
+     "18105",
+     "texte"
+    ],
+    [
+     "18247",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "18-2026-05-18-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant l’honorariat des élus locaux",
+   "source": "texte",
+   "date": "2026-05-18",
+   "communes": [
+    [
+     "18159",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 11
+  },
+  {
+   "numero": "18-2026-05-18-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Accordant l'honorariat des élus locaux",
+   "source": "texte",
+   "date": "2026-05-18",
+   "communes": [
+    [
+     "18208",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

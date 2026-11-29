@@ -1,0 +1,77 @@
+{
+ "id": "18-2026-recueil-18-2026-09-014-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44838/342706/file/recueil-18-2026-09-014-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2015%20septembre%202026.pdf",
+ "sha256": "4e47cea6a64a1a89cf10479faa2f4ec60f686f8499e4632d8682b3daace2b045",
+ "publie": "2026-09-15",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0319,
+ "pages": 16,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-09-14-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant le département du Cher à réduire de manière dérogatoire le débit réservé du barrage de Sidiailles, en application de l'article R.214-44 du code de l'environnement",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "18252",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-09-14-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de SAINT-ELOY-DE-GY et VASSELAY",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "18206",
+     "texte"
+    ],
+    [
+     "18271",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "18-2026-09-14-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la réglementation de la circulation sur RN142",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ],
+    [
+     "18213",
+     "texte"
+    ],
+    [
+     "18205",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

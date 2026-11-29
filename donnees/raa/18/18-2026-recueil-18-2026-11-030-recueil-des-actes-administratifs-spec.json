@@ -1,0 +1,47 @@
+{
+ "id": "18-2026-recueil-18-2026-11-030-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/system/files/2026-11/recueil-18-2026-11-030-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2020%20novembre%202026.pdf",
+ "sha256": "23b92d4edbafa357ab4c226aec3bc21b1824d8f86b5db63617cf9e3776b0aa84",
+ "publie": "2026-11-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0591,
+ "pages": 37,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-19-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Constatant le franchissement du seuil d'alerte, d'alerte renforcée ou de crise sur certains cours d'eau et appliquant une limitation provisoire de certains usages de l'eau sur certains bassins versants",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-19-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de ARGENT SUR SAULDRE et BLANCAFORT",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ],
+    [
+     "18030",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 33
+  }
+ ],
+ "ecartes": []
+}

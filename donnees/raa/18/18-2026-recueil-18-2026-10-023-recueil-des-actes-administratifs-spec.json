@@ -1,0 +1,75 @@
+{
+ "id": "18-2026-recueil-18-2026-10-023-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45036/344245/file/recueil-18-2026-10-023-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2021%20octobre%202026.pdf",
+ "sha256": "a7b12d796f92c83d84cd22a1efc406a078e3ceb7d1f653a7a59e4e43a6d4de31",
+ "publie": "2026-10-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0416,
+ "pages": 31,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-16-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "prescrivant l'organisation de battues administratives de destruction de sangliers sur le territoire de la Réserve Naturelle Nationale du Val-de-Loire au cours de la saison de chasse 2026-2027",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [
+    [
+     "18049",
+     "texte"
+    ],
+    [
+     "18110",
+     "texte"
+    ],
+    [
+     "18074",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-16-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "prescrivant l'organisation de poussées de dispersion et de chasses particulières à l'arc contribuant à l'effort de régulation des sangliers surabondants au sein de la Réserve Naturelle Nationale du Val-de-Loire au cours de la saison de chasse 2026-2027",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "18-2026-10-21-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant subdélégation de signature de [nom retiré], Directrice régionale des affaires culturelles de la région Centre-Val de Loire à Mesdames [nom retiré], respectivement et cheffe et adjointe de I'Unité départementale de I'architecture et du patrimoine du Ch",
+   "source": "texte",
+   "date": "2026-10-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 21
+  },
+  {
+   "numero": "18-2026-10-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de la vente, la cession, le port, le transport et l'utilisation d'artifices de divertissement",
+   "source": "texte",
+   "date": "2026-10-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 25
+  }
+ ],
+ "ecartes": []
+}

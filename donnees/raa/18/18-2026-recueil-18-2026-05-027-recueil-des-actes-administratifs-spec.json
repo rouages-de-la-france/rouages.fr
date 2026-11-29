@@ -1,0 +1,65 @@
+{
+ "id": "18-2026-recueil-18-2026-05-027-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43880/336419/file/recueil-18-2026-05-027-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2022%20mai%202026.pdf",
+ "sha256": "8ba3ee3b8ffae22546ab33353de274c42fb2447c8b3bfbba4364ef65798d7630",
+ "publie": "2026-05-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0088,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-05-22-00002",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un débit de tabac ordinaire permanent sur la commune d'argent sur sauldre",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-05-22-00003",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un débit de tabac ordinaire permanent sur la commune de bourges 18",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "18-2026-05-22-00004",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un débit de tabac ordinaire permanent sur la commune de vierzon",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "18279",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

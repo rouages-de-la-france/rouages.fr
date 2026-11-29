@@ -1,0 +1,87 @@
+{
+ "id": "18-2026-recueil-18-2026-10-016-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44997/343958/file/recueil-18-2026-10-016-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2014%20octobre%202026.pdf",
+ "sha256": "bb6fa439fb4e2cad39665cee1c8cabb218e5212efa73e025bb93755f6910f314",
+ "publie": "2026-10-14",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0255,
+ "pages": 25,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-09-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la modification de la composition de la Commission Locale de l'Eau du Schéma d'Aménagement et de Gestion des Eaux (SAGE) du bassin versant du Cher aval.",
+   "source": "texte",
+   "date": "2026-10-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-09-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la composition de la CDOA restreinte",
+   "source": "texte",
+   "date": "2026-10-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "18-2026-10-14-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de CHEZAL BENOIT, MAREUIL SUR ARNON, SAINT BAUDEL, VILLECELIN, LA CELLE CONDE et SAINT HILAIRE EN LIGNIERES",
+   "source": "texte",
+   "date": "2026-10-14",
+   "communes": [
+    [
+     "18065",
+     "texte"
+    ],
+    [
+     "18137",
+     "texte"
+    ],
+    [
+     "18199",
+     "texte"
+    ],
+    [
+     "18283",
+     "texte"
+    ],
+    [
+     "18043",
+     "texte"
+    ],
+    [
+     "18216",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 18
+  },
+  {
+   "numero": "18-2026-10-09-00010",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif au barème départemental d'indemnisation pour le barème foin, pour l'année 2026",
+   "source": "texte",
+   "date": "2026-10-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 23
+  }
+ ],
+ "ecartes": []
+}

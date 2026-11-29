@@ -1,0 +1,64 @@
+{
+ "id": "18-2026-recueil-18-2026-11-026-recueil-des-actes-administratifs-publ",
+ "url": "https://www.cher.gouv.fr/system/files/2026-11/recueil-18-2026-11-026-recueil-des-actes-administratifs%20publi%C3%A9%20le%2019%20novembre%202026.pdf",
+ "sha256": "c2c97b5deee47084d05b76caee94ae38270d017e2726c0e4de7733b78e65195b",
+ "publie": "2026-11-19",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0278,
+ "pages": 24,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-16-00004",
+   "service": "",
+   "nature": "décision",
+   "objet": "établissant les listes des hydrogéologues agréés en matière d'hygiène publique pour les départements de la région Centre-Val de Loire et désignation de coordonnateurs départementaux et de leurs suppléants",
+   "source": "texte",
+   "date": "2026-11-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-19-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de ARGENT SUR SAULDRE et BLANCAFORT",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ],
+    [
+     "18030",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "18-2026-11-16-00003",
+   "service": "",
+   "nature": "convention",
+   "objet": "Convention de superposition d'affectations du domaine public fluvial au bénéfice de la commune de Marseilles-les-Aubigny",
+   "source": "texte",
+   "date": "2026-11-16",
+   "communes": [
+    [
+     "18139",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

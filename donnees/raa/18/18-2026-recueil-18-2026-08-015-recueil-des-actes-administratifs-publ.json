@@ -1,0 +1,84 @@
+{
+ "id": "18-2026-recueil-18-2026-08-015-recueil-des-actes-administratifs-publ",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44667/341613/file/recueil-18-2026-08-015-recueil-des-actes-administratifs%20publi%C3%A9%20le%2013%20ao%C3%BBt%202026.pdf",
+ "sha256": "0413a9475d99bd956699d7cf602e5f5ee133a73d60ffbcd119dbb6ed7fabd38c",
+ "publie": "2026-08-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0662,
+ "pages": 48,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-08-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Relatif au ban des vendanges A.O.C. SANCERRE",
+   "source": "texte",
+   "date": "2026-08-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-12-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes d'Argent sur Sauldre et Blancafort",
+   "source": "texte",
+   "date": "2026-08-12",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ],
+    [
+     "18030",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "18-2026-08-12-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de Bourges, Plaimpied- Givaudins et Trouy",
+   "source": "texte",
+   "date": "2026-08-12",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ],
+    [
+     "18180",
+     "texte"
+    ],
+    [
+     "18267",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "18-2026-08-13-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Constatant le franchissement du seuil d’alerte, d’alerte renforcée ou de crise sur certains cours d’eau et appliquant une limitation provisoire de certains usages de l’eau sur certains bassins versants",
+   "source": "texte",
+   "date": "2026-08-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

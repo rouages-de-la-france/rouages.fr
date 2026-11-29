@@ -1,0 +1,71 @@
+{
+ "id": "18-2026-recueil-18-2026-09-001-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44774/342327/file/recueil-18-2026-09-001-recueil-des-actes-administratifs-special%20le%2001%20septembre%202026.pdf",
+ "sha256": "d9d55572981bc8a7a7cd0601fc2932c3342de6baba095527c1ba7d8604a35177",
+ "publie": "2026-09-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0219,
+ "pages": 24,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-23-00006",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision n°2026-12 portant délégation de signature des centres hospitaliers Jacques Coeur Bourges-Sancerre",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-31-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes d’ALLOGNY, ENNORDRES, LA CHAPELLE d’ANGILLON, MERY ES BOIS, NEUVY SUR BARANGEON, PRESLY, SAINT PALAIS et VOUZERON",
+   "source": "texte",
+   "date": "2026-08-31",
+   "communes": [
+    [
+     "18004",
+     "texte"
+    ],
+    [
+     "18088",
+     "texte"
+    ],
+    [
+     "18047",
+     "texte"
+    ],
+    [
+     "18149",
+     "texte"
+    ],
+    [
+     "18165",
+     "texte"
+    ],
+    [
+     "18185",
+     "texte"
+    ],
+    [
+     "18229",
+     "texte"
+    ],
+    [
+     "18290",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 20
+  }
+ ],
+ "ecartes": []
+}
