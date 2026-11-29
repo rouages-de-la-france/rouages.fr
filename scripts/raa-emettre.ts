@@ -68,6 +68,19 @@ export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '23': { site: 'https://www.creuse.gouv.fr', entree: '/Publications/Les-Recueils-des-actes-administratifs' },
   '43': { site: 'https://www.haute-loire.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
   '58': { site: 'https://www.nievre.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '01': { site: 'https://www.ain.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
+  '07': { site: 'https://www.ardeche.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '12': { site: 'https://www.aveyron.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '19': { site: 'https://www.correze.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '21': { site: 'https://www.cote-dor.gouv.fr', entree: '/Publications/Recueils-des-Actes-Administratifs' },
+  '26': { site: 'https://www.drome.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
+  '36': { site: 'https://www.indre.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
+  '37': { site: 'https://www.indre-et-loire.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
+  '38': { site: 'https://www.isere.gouv.fr', entree: '/Publications/RAA-Recueil-des-actes-administratifs' },
+  '45': { site: 'https://www.loiret.gouv.fr', entree: '/publications/recueil-des-actes-administratifs' },
+  '48': { site: 'https://www.lozere.gouv.fr', entree: '/Publications/Recueil-des-Actes-Administratifs-R.A.A' },
+  '69': { site: 'https://www.rhone.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-du-Rhone-RAA' },
+  '87': { site: 'https://www.haute-vienne.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
 };
 
 /** Les prix publiés par million de jetons (entrée, sortie, lecture de cache), en dollars. */
