@@ -1,0 +1,62 @@
+{
+ "id": "23-2026-2026-070",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23795/173454/file/2026-070.pdf",
+ "sha256": "f6089fd9446e5516350ff66955543e4acf377c96ca1aec3ebb3fd96581441ef8",
+ "publie": "2026-07-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0405,
+ "pages": 17,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "23-2026-07-16-00009",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "23-2026-07-16-00008",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "23-2026-07-23-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de circulation pour les véhicules utilitaires et les poids lourds de plus de 3,5 tonnes de PTAC transportant du matériel de sons à destination d’un rassemblement festif à caractère musical non autorisé dans le département de la Creuse",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "23-2026-07-23-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de rassemblements festifs à caractère musical dans le département de la Creuse",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 15
+  }
+ ],
+ "ecartes": []
+}

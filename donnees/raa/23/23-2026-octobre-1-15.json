@@ -1,0 +1,215 @@
+{
+ "id": "23-2026-octobre-1-15",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24226/176187/file/Octobre%201-15.pdf",
+ "sha256": "1f5d60d6c6adf38b466d73eeafc9a5507eb24bdf1fb0399c3da163a908358c79",
+ "publie": "2026-10-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1665,
+ "pages": 92,
+ "scannees": 21,
+ "actes": [
+  {
+   "numero": "23-2026-10-13-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-13",
+   "communes": [
+    [
+     "23008",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "23-2026-10-05-00002",
+   "service": "",
+   "nature": "autre",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "23-2026-09-29-00021",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "attribuant l'habilitation sanitaire à [nom retiré]",
+   "source": "texte",
+   "date": "2026-09-29",
+   "communes": [
+    [
+     "23137",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 10
+  },
+  {
+   "numero": "23-2026-10-09-00012",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-09",
+   "communes": [
+    [
+     "23096",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "23-2026-10-01-00001",
+   "service": "",
+   "nature": "autre",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-01",
+   "communes": [
+    [
+     "23176",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "23-2026-09-30-00008",
+   "service": "",
+   "nature": "autre",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-30",
+   "communes": [
+    [
+     "23176",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 43
+  },
+  {
+   "numero": "23-2026-10-09-00011",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "INSTITUANT UNE DÉLÉGATION SPÉCIALE DANS LA COMMUNE DE CHAMBON-SUR-VOUEIZE",
+   "source": "texte",
+   "date": "2026-10-09",
+   "communes": [
+    [
+     "23045",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 58
+  },
+  {
+   "numero": "23-2026-10-06-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation d’ordonnancement secondaire au secrétariat général commun départemental",
+   "source": "texte",
+   "date": "2026-10-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 63
+  },
+  {
+   "numero": "23-2026-10-06-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature au secrétariat général commun départemental",
+   "source": "texte",
+   "date": "2026-10-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 73
+  },
+  {
+   "numero": "23-2026-10-15-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation d’ordonnancement secondaire aux porteurs de cartes achat émargeant sur le budget 354 HT2 de la préfecture de la Creuse",
+   "source": "texte",
+   "date": "2026-10-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 80
+  },
+  {
+   "numero": "23-2026-10-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur les aéronefs",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "23067",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 84
+  },
+  {
+   "numero": "23-2026-09-14-00004",
+   "service": "",
+   "nature": "décision",
+   "objet": "Fermeture de ligne La Courtine - Ussel",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "23067",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 88
+  },
+  {
+   "numero": "23-2026-10-15-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "prorogeant la durée du mandat de la Commission Médicale d’Etablissement du Centre Hospitalier d’Aubusson",
+   "source": "texte",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "23008",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 90
+  }
+ ],
+ "ecartes": []
+}

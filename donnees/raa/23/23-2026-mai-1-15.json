@@ -1,0 +1,113 @@
+{
+ "id": "23-2026-mai-1-15",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23254/170240/file/Mai%201%20-%2015.pdf",
+ "sha256": "e76c04cb9a47f3368276eab5011c9c4b11bfd2614783b21ac6766adf9f5fd23e",
+ "publie": "2026-05-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1215,
+ "pages": 93,
+ "scannees": 14,
+ "actes": [
+  {
+   "numero": "23-2026-05-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "23-2026-05-12-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "23-2026-04-30-00004",
+   "service": "",
+   "nature": "autre",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-30",
+   "communes": [
+    [
+     "23100",
+     "texte"
+    ],
+    [
+     "23068",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "23-2026-05-13-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur la RN 145 sur le territoire des communes de Auge, Lépaud, Nouhant, Lamaids, Quinssaines, Premilhat, Domerat dans le département de la Creuse et de l'Allier",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "23009",
+     "texte"
+    ],
+    [
+     "23106",
+     "texte"
+    ],
+    [
+     "23145",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 52
+  },
+  {
+   "numero": "23-2026-05-06-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l'interdiction de capture, détention, transport, relâcher, prélèvement de matériel biologique de spécimens d'espèces animales protégées d'odonates dans le cadre de la déclinaison Nouvelle-Aquitaine du Plan National d'Actions en faveur des libellules menacées",
+   "source": "texte",
+   "date": "2026-05-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 58
+  },
+  {
+   "numero": "23-2026-04-28-00019",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-28",
+   "communes": [
+    [
+     "23096",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 76
+  }
+ ],
+ "ecartes": []
+}

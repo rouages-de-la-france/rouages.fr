@@ -1,0 +1,65 @@
+{
+ "id": "23-2026-2026-090",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23956/174385/file/2026-090.pdf",
+ "sha256": "29278a287c2e2ece0cc443b55f76470a4dd617951e3cb90a41180d4c23f34adc",
+ "publie": "2026-09-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0182,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-09-01-00030",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-09-03-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant délégation de signature au responsable du pôle unifié de contrôle (PUC) pour le contentieux et le gracieux fiscal",
+   "source": "texte",
+   "date": "2026-09-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "23-2026-09-01-00031",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant délégation de signature du responsable du service des impôts des particuliers (SIP) d'Aubusson",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [
+    [
+     "23008",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 9
+  }
+ ],
+ "ecartes": [
+  [
+   "23-2026-09-01-00030",
+   "objet nominatif dont le nom n’a pas pu être retiré"
+  ]
+ ]
+}

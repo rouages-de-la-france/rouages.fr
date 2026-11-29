@@ -1,0 +1,43 @@
+{
+ "id": "23-2026-2026-127",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24299/176615/file/2026-127.pdf",
+ "sha256": "7b47bd21c6d7098b836630eb71d8dea9c97c206481074f671d7aadf189dc82bd",
+ "publie": "2026-11-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0203,
+ "pages": 9,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "23-2026-11-03-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant modification de la liste des médecins agréés du département de la Creuse",
+   "source": "texte",
+   "date": "2026-11-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-11-04-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur les aéronefs",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

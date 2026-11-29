@@ -1,0 +1,72 @@
+{
+ "id": "23-2026-n41-septembre-16-30",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24144/175632/file/N41%20-%20Septembre%2016-30.pdf",
+ "sha256": "77a83eb1dde7a8267c90fb9c8b38a2018f0aa880cc7c5d2da625e4209f5abd34",
+ "publie": "2026-10-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0799,
+ "pages": 70,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "23-2026-09-18-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-18",
+   "communes": [
+    [
+     "23119",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "23-2026-09-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant nomination des membres du comité départemental d'expertise (CDE)",
+   "source": "texte",
+   "date": "2026-09-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 50
+  },
+  {
+   "numero": "23-2026-09-18-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 54
+  },
+  {
+   "numero": "23-2026-09-16-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-01",
+   "communes": [
+    [
+     "23034",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 66
+  }
+ ],
+ "ecartes": []
+}

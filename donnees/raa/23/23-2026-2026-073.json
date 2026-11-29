@@ -1,0 +1,48 @@
+{
+ "id": "23-2026-2026-073",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23800/173479/file/2026-073.pdf",
+ "sha256": "2f327a31db75bf01e2b452d6c74738f2889f74f378e7546bfe6916d8c9115082",
+ "publie": "2026-07-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.027,
+ "pages": 10,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "23-2026-07-16-00010",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "23-2026-07-16-00011",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

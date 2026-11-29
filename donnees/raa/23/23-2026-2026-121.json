@@ -1,0 +1,51 @@
+{
+ "id": "23-2026-2026-121",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24280/176520/file/2026-121.pdf",
+ "sha256": "d174af5150e8b5fa54924c6238a71435f30ec8d1b85ddc4d4f466f3cb2e85ea3",
+ "publie": "2026-10-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0258,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-10-23-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction du port de certains équipements et du port et du transport sans motif légitime, d'armes par nature, de munitions et de tous objets susceptibles de constituer une arme ET portant interdiction temporaire du port et du transport d'armes, toutes catégories confondues, de munitions e",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-10-23-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de rassemblement sur la voie publique sur les communes de GUERET, AUBUSSON et LA SOUTERRAINE du 23 octobre 2026 au 2 novembre 2026 inclus",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ],
+    [
+     "23008",
+     "texte"
+    ],
+    [
+     "23176",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
