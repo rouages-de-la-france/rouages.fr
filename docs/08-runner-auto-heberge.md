@@ -234,12 +234,15 @@ Le dépôt est public. Un runner auto-hébergé exécute le code qu'on lui donne
 s'il acceptait les workflows déclenchés par une pull request, quelqu'un
 pourrait lui faire exécuter le sien. D'où trois règles :
 
-- **Seul ce workflow, déclenché à la main, vise l'étiquette `rouages`.** Les
+- **Seuls deux workflows, déclenchés à la main, visent l'étiquette
+  `rouages`** : la réingestion et la lecture des recueils d'actes
+  (`lire-recueils.yml`, ajoutée le 29 novembre 2026 sur décision du mainteneur,
+  parce que des préfectures refusent les machines de GitHub). Les
   workflows déclenchés par une pull request (`ci.yml`, `sonder-sources.yml`)
   tournent sur les machines de GitHub (`ubuntu-26.04`) et doivent y rester ; un ajout qui viserait
   `self-hosted` sur `pull_request` est à refuser en relecture.
 - **Le déclenchement manuel demande les droits d'écriture sur le dépôt** :
-  un contributeur extérieur ne peut pas lancer la réingestion.
+  un contributeur extérieur ne peut lancer ni la réingestion ni la lecture.
 - **Le runner tourne sous un utilisateur dédié**, sans `sudo`, sur une
   machine qui ne sert qu'à cela — dans Docker, l'utilisateur `node` du
   conteneur, qui ne voit que ses volumes. Ce que la machine contient d'autre, un
@@ -256,9 +259,9 @@ lire ce qu'elle change dans `.github/workflows/`.** Un workflow déclenché par
 `pull_request_target` tourne sans approbation, dans le contexte de la branche
 de base : le dépôt n'en a aucun, et il ne doit jamais viser le runner.
 
-`npm run valider` refuse un workflow autre que `reingerer.yml` qui viserait
-`self-hosted` ou l'étiquette `rouages`, et un `reingerer.yml` déclenché
-autrement qu'à la main. C'est un garde-fou contre la mégarde, pas contre une
+`npm run valider` refuse un workflow autre que `reingerer.yml` et
+`lire-recueils.yml` qui viserait `self-hosted` ou l'étiquette `rouages`, et
+l'un de ces deux déclenché autrement qu'à la main. C'est un garde-fou contre la mégarde, pas contre une
 PR malveillante, qui tournerait avant ce contrôle : contre elle, c'est
 l'approbation qui protège.
 
