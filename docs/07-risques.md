@@ -807,10 +807,29 @@ communes concernées. Rien n'est publié sur sa seule lecture :
 - chaque acte renvoie au fascicule et à sa page.
 
 **Ce qui n'est pas repris.** Les fascicules « nominatifs », que la préfecture
-publie à part ; et tout acte qui porte sur une personne physique nommée
-(nomination, agrément, habilitation, sanction), que le modèle signale et que le
-filtre des civilités complète : il est compté, jamais décrit. Le site relaie un
-objet, une date et un lien, jamais le contenu de l'acte.
+publie à part. Le site relaie un objet, une date et un lien, jamais le contenu
+de l'acte.
+
+**Les actes qui portent sur une personne** (nomination, agrément,
+habilitation, autorisation individuelle, sanction) — décision du mainteneur du
+29 novembre 2026, qui remplace la règle du même jour qui les comptait sans
+objet : ils sont repris avec leur objet, **le nom retiré** (« portant agrément
+de [nom retiré] en qualité de garde-pêche particulier »). L'information utile
+au lecteur est l'acte — qu'un agrément a été donné, qu'une autorisation de taxi
+a été accordée sur la commune —, pas l'identité de son bénéficiaire. Le nom se
+retire en trois temps : les noms que le modèle relève dans l'objet, une
+civilité et les mots à majuscule qui la suivent, un prénom courant suivi d'un
+nom (`anonymiser`, `src/modele/civilites.ts`). S'il reste un nom que le filtre
+des particuliers repère, l'objet n'est pas publié ; l'émission refait ce
+contrôle avant d'écrire. Le lien mène au fascicule, où la préfecture a publié
+l'acte en entier.
+
+**À valider par un avocat** : un objet sans nom, rattaché à une commune et
+daté, peut encore désigner quelqu'un dans un petit village (le seul
+garde-pêche agréé, le seul taxi autorisé). La question est de savoir si
+reprendre un acte que la préfecture publie elle-même, sans le nom, appelle une
+autre précaution au regard du règlement général sur la protection des
+données.
 
 **Sans conclure.** La page dit que la préfecture a publié tel acte sur la
 commune ; elle ne le qualifie pas.

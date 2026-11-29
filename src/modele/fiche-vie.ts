@@ -260,7 +260,7 @@ type SportDep = { maj: string; c: Record<string, [string, string, string, string
 const sportDep = parDepartement<SportDep>('sport');
 type RgeDep = { maj: string; c: Record<string, [string | null, string, string[], 0 | 1, [string, string, string, string][]][]> };
 const rgeDep = parDepartement<RgeDep>('rge');
-type RaaDep = { maj: string; fascicules: Record<string, [string, string]>; c: Record<string, [string, string, string, string, string, string, number, 0 | 1, 0 | 1][]> };
+type RaaDep = { maj: string; fascicules: Record<string, [string, string]>; c: Record<string, [string, string, string, string, string, string, number, 0 | 1, 0 | 1, (0 | 1)?][]> };
 const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
@@ -1065,6 +1065,8 @@ export interface ActePrefecture {
   page: number;
   /** La commune a été lue sur une page scannée de l'acte, pas dans son texte. */
   surImage: boolean;
+  /** L'acte porte sur une personne : son nom est retiré de l'objet. */
+  nominatif: boolean;
 }
 
 export interface ActesPrefecture {
@@ -1925,8 +1927,8 @@ function raa(c: CommuneFiche): ActesPrefecture | null {
   const l = d?.c[c.code];
   if (!d || !l?.length) return null;
   return {
-    actes: l.map(([numero, date, nature, objet, service, fascicule, page, image, duTexte]) => ({
-      numero, date, nature, objet, objetDuTexte: duTexte === 1, service, fascicule,
+    actes: l.map(([numero, date, nature, objet, service, fascicule, page, image, duTexte, nominatif]) => ({
+      numero, date, nature, objet, objetDuTexte: duTexte === 1, nominatif: nominatif === 1, service, fascicule,
       url: d.fascicules[fascicule]?.[0] ?? '', publie: d.fascicules[fascicule]?.[1] ?? '', page, surImage: image === 1,
     })),
     maj: d.maj,

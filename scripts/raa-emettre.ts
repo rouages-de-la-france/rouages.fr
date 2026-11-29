@@ -25,10 +25,16 @@
  * l'acte ; une commune n'est rattachée que si son nom est celui d'une commune
  * du département, et un rattachement lu sur une page scannée le dit. Les
  * fascicules « nominatifs » ne sont pas lus ; un acte qui porte sur une
- * personne nommée est compté, sans objet.
+ * personne nommée garde son objet, le nom retiré (« [nom retiré] »), ou n'en a
+ * pas si un nom y resterait.
+ *
+ * Les serveurs des préfectures sont ménagés : trois secondes au moins entre deux
+ * requêtes au même site, le `Retry-After` écouté, dix minutes de pause après un
+ * téléchargement en échec.
  *
  * Lancé seul : `tsx scripts/raa-emettre.ts [--lire] [--departements 03]
- * [--annees 2026] [--plafond 2] [--limite 5]`.
+ * [--annees 2026] [--plafond 2] [--limite 5]` ; `--renommer` reprend l'objet,
+ * le nom retiré, des actes sur une personne lus avant le 29 novembre 2026.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -37,7 +43,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
-import { nommeUnePersonne } from '../src/modele/civilites.ts';
+import { anonymiser, nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
 import { appelerApi } from './client-anthropic.ts';
 import { communeDe, ecrireParDepartement } from './par-departement.ts';
 
@@ -82,17 +88,37 @@ export async function lireSite(url: string, essais = 5): Promise<Uint8Array> {
   const agent = new Agent({ allowH2: false });
   let derniere: unknown;
   for (let i = 0; i < essais; i++) {
+    let attente = 5000 * 3 ** i;
     try {
+      await tourDuSite(url);
       const r = await lire(url, { dispatcher: agent, headers: { 'user-agent': 'rouages.fr (collecte de données ouvertes)' } });
       if (r.ok) return new Uint8Array(await r.arrayBuffer());
       derniere = new Error(`${url} : ${r.status}`);
       if (r.status === 404) break;
+      // Un serveur qui demande d'attendre est écouté, un quart d'heure au plus.
+      const apres = Number(r.headers.get('retry-after'));
+      if ((r.status === 429 || r.status === 503) && Number.isFinite(apres) && apres > 0) attente = Math.min(apres * 1000, 15 * 60_000);
     } catch (e) {
       derniere = e;
     }
-    await new Promise((ok) => setTimeout(ok, 5000 * 3 ** i));
+    await pause(attente);
   }
   throw derniere;
+}
+
+/**
+ * Le respect des serveurs : trois secondes au moins entre deux requêtes au même
+ * site, quel que soit l'appelant (découverte, téléchargement, robots.txt). La
+ * lecture du 29 novembre 2026 a fini par trois téléchargements refusés de suite
+ * sur le site de la préfecture de l'Allier.
+ */
+const ESPACEMENT = 3000;
+const dernierAppel = new Map<string, number>();
+async function tourDuSite(url: string): Promise<void> {
+  const hote = new URL(url).host;
+  const attente = (dernierAppel.get(hote) ?? 0) + ESPACEMENT - Date.now();
+  if (attente > 0) await pause(attente);
+  dernierAppel.set(hote, Date.now());
 }
 
 export interface Fascicule {
@@ -240,6 +266,9 @@ export const Acte = z.object({
   personne_nommee: z
     .boolean()
     .describe('Vrai si l’acte porte sur une personne physique nommée : nomination, agrément, habilitation, autorisation individuelle, sanction.'),
+  noms_cites: z
+    .array(z.string())
+    .describe('Les noms de personnes physiques que l’objet cite, recopiés tels qu’écrits (« Jean DUPONT ») ; vide s’il n’en cite pas. Pas les entreprises ni les organismes.'),
   premiere_page: z.number().int().describe('Le numéro de la page du fascicule où l’acte commence.'),
 });
 const Reponse = z.object({ actes: z.array(Acte) });
@@ -249,13 +278,14 @@ Dresse la liste des actes qu'il contient (arrêtés, décisions, avis…), un pa
 Règles :
 - recopie l'objet mot pour mot, sans le reformuler ni le résumer ; s'il est illisible, laisse-le vide ;
 - ne cite une commune que si l'acte la vise expressément ; n'invente rien ;
+- relève dans noms_cites chaque nom de personne physique que l'objet contient, tel qu'écrit : il sera retiré avant publication ;
 - ne liste que les actes qui commencent dans les pages fournies.`;
 
 export interface ActeLu {
   numero: string;
   service: string;
   nature: string;
-  /** Vide pour un acte nominatif. */
+  /** L'objet, les noms de personnes remplacés par « [nom retiré] » ; vide s'il n'a pas pu en être nettoyé. */
   objet: string;
   /** D'où vient l'objet : le texte du fascicule (contrôlé mot pour mot) ou le titre de l'en-tête. */
   source: 'texte' | 'titre';
@@ -406,8 +436,12 @@ export function controler(
     const scanne = pages.some((p, i) => p.includes(numero) && scannees.includes(i + 1));
     const objetLu = a.objet.replace(/\s+/g, ' ').trim().slice(0, 300);
     const objetVerifie = objetLu.length >= 12 && plie.includes(plier(objetLu));
-    const nominatif = a.personne_nommee || nommeUnePersonne(objetLu) || nommeUnePersonne(e?.titre ?? '');
-    const objet = nominatif ? '' : objetVerifie ? objetLu : (e?.titre ?? '').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+    const nominatif = a.personne_nommee || a.noms_cites.length > 0 || nommeUnePersonne(objetLu) || nommeUnePersonne(e?.titre ?? '');
+    // Un acte qui porte sur une personne garde son objet, le nom retiré ; s'il en reste un, l'objet part.
+    const brut = objetVerifie ? objetLu : (e?.titre ?? '').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+    const nettoye = nominatif ? anonymiser(brut, a.noms_cites) : brut;
+    const objet = nominatif && nommeUnParticulier(nettoye) ? '' : nettoye;
+    if (nominatif && !objet && brut) ecartes.push([numero, 'objet nominatif dont le nom n’a pas pu être retiré']);
     const rattachees: [string, 'texte' | 'image'][] = [];
     const plieActe = ` ${plier(pagesActe)} `;
     for (const nom of a.communes) {
@@ -422,7 +456,7 @@ export function controler(
       service: e?.service ?? '',
       nature: a.nature,
       objet,
-      source: objetVerifie && !nominatif ? 'texte' : 'titre',
+      source: objetVerifie ? 'texte' : 'titre',
       date: /^\d{4}-\d{2}-\d{2}$/.test(a.date) && a.date.startsWith(numero.slice(3, 7)) ? a.date : numero.slice(3, 13),
       communes: rattachees,
       toutDepartement: a.tout_departement,
@@ -432,6 +466,8 @@ export function controler(
   }
   return { actes, ecartes };
 }
+
+const PAUSE_APRES_ECHEC = 10 * 60_000;
 
 /** Lit les fascicules nouveaux, jusqu'au plafond de dépense. */
 export async function lire(
@@ -486,11 +522,105 @@ export async function lire(
             process.exitCode = 1;
             return depense;
           }
+          // Un échec laisse le serveur se reposer dix minutes avant le fascicule suivant.
+          dire(`  pause de ${PAUSE_APRES_ECHEC / 60_000} minutes avant le fascicule suivant.`);
+          await pause(PAUSE_APRES_ECHEC);
         }
       }
     }
   }
   dire(`Recueils : ${lus} fascicules lus, ${depense.toFixed(2)} $.`);
+  return depense;
+}
+
+const ObjetNominatif = z.object({
+  actes: z.array(
+    z.object({
+      numero: z.string(),
+      objet: z.string().describe('L’objet de l’acte, recopié mot pour mot (« portant agrément de… »), 300 caractères au plus.'),
+      noms_cites: z.array(z.string()).describe('Les noms de personnes physiques que l’objet cite, tels qu’écrits.'),
+    }),
+  ),
+});
+
+/**
+ * Les actes sur une personne lus avant le 29 novembre 2026 ont été gardés sans
+ * objet. Le mainteneur a décidé ce jour-là de les montrer, le nom retiré : on
+ * ne renvoie au modèle que les pages de ces actes (trois au plus chacun), qui
+ * en recopie l'objet et relève les noms ; le contrôle est celui de la lecture.
+ */
+export async function renommer(modele: string, plafond: number, dire: (m: string) => void): Promise<number> {
+  const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+  const { PDFDocument } = await import('pdf-lib');
+  const prix = PRIX[modele];
+  if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
+  let depense = 0;
+  let repris = 0;
+  for (const dep of existsSync(DONNEES) ? readdirSync(DONNEES) : []) {
+    for (const nom of readdirSync(join(DONNEES, dep)).filter((x) => x.endsWith('.json')).sort()) {
+      const chemin = join(DONNEES, dep, nom);
+      const f = JSON.parse(readFileSync(chemin, 'utf8')) as FasciculeLu;
+      const vides = f.actes.filter((a) => a.nominatif && !a.objet);
+      if (!vides.length) continue;
+      if (depense >= plafond) {
+        dire(`Renommage : arrêt au plafond (${depense.toFixed(2)} $).`);
+        return depense;
+      }
+      try {
+        const octets = await lireSite(f.url);
+        const pages = await lirePages(octets);
+        const debuts = [...new Set(f.actes.map((a) => a.page))].sort((a, b) => a - b);
+        const voulues = new Set<number>();
+        for (const a of vides) {
+          const suivant = debuts.find((p) => p > a.page) ?? pages.length + 1;
+          for (let p = a.page; p < Math.min(suivant, a.page + 3); p++) if (p >= 1 && p <= pages.length) voulues.add(p);
+        }
+        const liste = [...voulues].sort((a, b) => a - b);
+        const extrait = await PDFDocument.create();
+        const source = await PDFDocument.load(octets, { ignoreEncryption: true });
+        for (const pg of await extrait.copyPages(source, liste.map((p) => p - 1))) extrait.addPage(pg);
+        const donnees = Buffer.from(await extrait.save()).toString('base64');
+        const rep = await appelerApi((client) => client.messages.parse({
+          model: modele,
+          max_tokens: 8000,
+          system: CONSIGNE,
+          messages: [{ role: 'user', content: [
+            { type: 'document', source: { type: 'base64', media_type: 'application/pdf', data: donnees } },
+            { type: 'text', text: `Ce PDF contient les pages ${liste.join(', ')} du fascicule ${f.id}. Pour chacun de ces actes — ${vides.map((a) => a.numero).join(', ')} —, recopie l'objet mot pour mot et relève les noms de personnes qu'il cite.` },
+          ] }],
+          output_config: { format: zodOutputFormat(ObjetNominatif), effort: 'low' },
+        }), dire);
+        const u = rep.usage;
+        const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
+        depense += cout;
+        const plie = plier(pages.join('\n'));
+        const entetes = entetesDe(pages.join('\n'));
+        let ici = 0;
+        for (const a of vides) {
+          const lu = rep.parsed_output?.actes.find((x) => x.numero.trim() === a.numero);
+          const objetLu = (lu?.objet ?? '').replace(/\s+/g, ' ').trim().slice(0, 300);
+          const verifie = objetLu.length >= 12 && plie.includes(plier(objetLu));
+          const brut = verifie ? objetLu : (entetes.get(a.numero)?.titre ?? '').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+          const nettoye = anonymiser(brut, lu?.noms_cites ?? []);
+          if (!brut || nommeUnParticulier(nettoye)) continue;
+          a.objet = nettoye;
+          a.source = verifie ? 'texte' : 'titre';
+          ici++;
+        }
+        f.cout = Math.round((f.cout + cout) * 10000) / 10000;
+        writeFileSync(chemin, JSON.stringify(f, null, 1) + '\n');
+        repris += ici;
+        dire(`  ${f.id} : ${ici} objets repris sur ${vides.length}, ${liste.length} pages, ${cout.toFixed(3)} $.`);
+      } catch (e) {
+        dire(`  ${f.id} : ${(e as Error).message}`);
+        if (/401|403|authentication|permission/i.test((e as Error).message)) {
+          process.exitCode = 1;
+          return depense;
+        }
+      }
+    }
+  }
+  dire(`Renommage : ${repris} objets repris, ${depense.toFixed(2)} $.`);
   return depense;
 }
 
@@ -581,10 +711,14 @@ export function comparer(modele: string): string {
   ].join('\n');
 }
 
-/** Un acte sur la page de commune : numéro, date, nature, objet, service, fascicule, page, lu sur une page scannée (1/0), objet contrôlé dans le texte (1/0). */
-export type ActeCommune = [string, string, string, string, string, string, number, 0 | 1, 0 | 1];
+/**
+ * Un acte sur la page de commune : numéro, date, nature, objet, service,
+ * fascicule, page, lu sur une page scannée (1/0), objet contrôlé dans le texte
+ * (1/0), acte qui porte sur une personne, son nom retiré (1/0).
+ */
+export type ActeCommune = [string, string, string, string, string, string, number, 0 | 1, 0 | 1, 0 | 1];
 
-/** Les fichiers gardés, par commune ; les actes nominatifs comptés à part. */
+/** Les fichiers gardés, par commune ; un acte qui porte sur une personne y figure, son nom retiré. */
 export function emettreRaa(sortie: string, dire: (m: string) => void): number {
   if (!existsSync(DONNEES)) return 0;
   const communes = new Map<string, ActeCommune[]>();
@@ -595,10 +729,16 @@ export function emettreRaa(sortie: string, dire: (m: string) => void): number {
       const f = JSON.parse(readFileSync(join(DONNEES, dep, nom), 'utf8')) as FasciculeLu;
       fascicules.set(f.id, { url: f.url, publie: f.publie });
       for (const a of f.actes) {
-        if (a.nominatif) continue;
+        // Une dernière garde : un objet où resterait un nom n'est pas publié.
+        const objet = nommeUnParticulier(a.objet) ? '' : a.objet;
+        // Un acte sur une personne sans objet nettoyé n'apprend rien au lecteur : il attend son renommage.
+        if (a.nominatif && !objet) continue;
         for (const [code, lu] of a.communes) {
           const c = communeDe(code);
-          communes.set(c, [...(communes.get(c) ?? []), [a.numero, a.date, a.nature, a.objet, a.service, f.id, a.page, lu === 'image' ? 1 : 0, a.source === 'texte' ? 1 : 0]]);
+          communes.set(c, [
+            ...(communes.get(c) ?? []),
+            [a.numero, a.date, a.nature, objet, a.service, f.id, a.page, lu === 'image' ? 1 : 0, a.source === 'texte' ? 1 : 0, a.nominatif ? 1 : 0],
+          ]);
           n++;
         }
       }
@@ -631,6 +771,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     process.exit(0);
   }
   const modele = arg('modele', '') || process.env.RAA_MODELE || 'claude-opus-5-5';
+  if (process.argv.includes('--renommer')) {
+    await renommer(modele, Number(arg('plafond', '2')), console.log);
+    emettreRaa(join(RACINE, 'public', 'territoires'), console.log);
+    process.exit();
+  }
   if (process.argv.includes('--essai')) {
     await essayer(modele, Number(arg('plafond', '2')), Number(arg('limite', '1000')), console.log);
     console.log('\n' + comparer(modele));

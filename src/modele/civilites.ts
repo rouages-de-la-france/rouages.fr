@@ -102,3 +102,40 @@ export function nommeUnParticulier(texte: string): boolean {
   }
   return false;
 }
+
+/** Ce qui remplace un nom de personne dans un texte publié. */
+export const NOM_RETIRE = '[nom retiré]';
+
+const echapper = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Le texte sans les noms de personnes qu'il porte : ceux qu'on lui donne (lus
+ * par le modèle), une civilité et les mots à majuscule qui la suivent, un
+ * prénom courant suivi d'un nom — sauf quand il nomme un lieu (`AVANT`). Le
+ * reste du texte est gardé tel quel. Au demandeur de vérifier ensuite, par
+ * `nommeUnParticulier`, qu'il ne reste rien.
+ */
+export function anonymiser(texte: string, noms: string[] = []): string {
+  let t = texte;
+  for (const nom of [...noms].map((n) => n.trim()).filter((n) => n.length >= 3).sort((a, b) => b.length - a.length)) {
+    t = t.replace(new RegExp(`(?<![\\p{L}])${echapper(nom).replace(/\s+/g, '\\s+')}(?![\\p{L}])`, 'giu'), NOM_RETIRE);
+  }
+  t = t.replace(
+    /\b(?:M\.|MM\.|Mme|Mmes|Monsieur|Madame|Maître|Mlle|MME|MMES|MLLE|MONSIEUR|MADAME|MAITRE|MAÎTRE)\s+(?:(?:Le|La|De|Du|Des|Van|Von|D’|D')\s*)?(?:\p{Lu}[\p{L}'’-]*\.?(?:\s+|(?=[,;:)]|$))){1,4}/gu,
+    `${NOM_RETIRE} `,
+  );
+  // Une civilité restée devant un nom déjà retiré.
+  t = t.replace(new RegExp(`\\b(?:M\\.|MM\\.|Mme|Mmes|Monsieur|Madame|Maître|Mlle)\\s+${echapper(NOM_RETIRE)}`, 'gi'), NOM_RETIRE);
+  t = t.replace(MOTIF, (tout, prenom: string, _nom: string, decalage: number, chaine: string) => {
+    const p = plier(prenom);
+    if (!PRENOMS.has(p) && !p.split('-').every((x) => PRENOMS.has(x))) return tout;
+    const debut = chaine.slice(0, decalage);
+    if (AVANT.test(debut) || ARTICLE.test(debut)) return tout;
+    return NOM_RETIRE;
+  });
+  return t
+    .replace(new RegExp(`${echapper(NOM_RETIRE)}(?:\\s*(?:et|,)?\\s*${echapper(NOM_RETIRE)})+`, 'g'), NOM_RETIRE)
+    .replace(/\s+/g, ' ')
+    .replace(/\s+([,.;:)])/g, '$1')
+    .trim();
+}

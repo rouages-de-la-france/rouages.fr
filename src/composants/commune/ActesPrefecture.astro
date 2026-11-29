@@ -17,6 +17,7 @@ const jour = (d: string) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString('
 const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const surImage = a.actes.some((x) => x.surImage);
 const titres = a.actes.some((x) => !x.objetDuTexte);
+const nominatifs = a.actes.some((x) => x.nominatif);
 ---
 <p class="mesure">
   {`${a.actes.length} acte${a.actes.length > 1 ? 's' : ''} publié${a.actes.length > 1 ? 's' : ''} par la préfecture qui nomme${a.actes.length > 1 ? 'nt' : ''} la commune, du plus récent au plus ancien.`}
@@ -40,8 +41,9 @@ const titres = a.actes.some((x) => !x.objetDuTexte);
   pour mot.
   {titres && ' Quand il ne se retrouve pas dans le texte, c’est le titre que le recueil imprime en tête de l’acte.'}
   {surImage && ' Une commune lue sur un document scanné le dit : vérifiez-la sur le fascicule.'}
-  Les fascicules nominatifs et les actes qui portent sur une personne nommée ne sont pas repris. Un acte qui vaut pour
-  tout le département sans nommer la commune n’est pas listé ici.
+  {nominatifs && ' Un acte qui porte sur une personne est repris avec son objet, le nom retiré : « [nom retiré] ».'}
+  Les fascicules nominatifs ne sont pas lus. Un acte qui vaut pour tout le département sans nommer la commune n’est pas
+  listé ici.
 </p>
 <p class="p-source-territoire">
   {`D’après les recueils des actes administratifs de la préfecture, lus par un modèle de langue puis contrôlés (${a.maj}).`}
