@@ -140,8 +140,16 @@ jobs:
           branche="deliberations/$jour-${GITHUB_RUN_ID}"
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branche"
-          git add donnees/deliberations
+          # La branche part de la base à jour et ne reçoit que les données lues : sinon, un
+          # workflow modifié sur la base pendant la lecture fait refuser le push (« without
+          # `workflows` permission ») et la lecture payée est perdue (Allier, 29 novembre 2026).
+          chemins=$(ls -d donnees/deliberations 2>/dev/null || true)
+          git add -A $chemins
+          git stash push -q -- $chemins
+          git fetch -q --depth=1 origin "$BASE"
+          git switch -q -c "$branche" FETCH_HEAD
+          git checkout -q 'stash@{0}' -- $chemins
+          git add $chemins
           git commit -q -m "Délibérations : lecture du $jour"
           git push -q origin "$branche"
           {
