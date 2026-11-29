@@ -57,9 +57,11 @@ export const DONNEES = join(RACINE, 'donnees', 'raa');
  * (`listerFascicules`) s'en accommode. Ajouter une préfecture, c'est ajouter sa
  * page d'entrée ici, puis vérifier la liste qu'elle donne (`--lister`).
  *
- * Essayés le 29 novembre 2026 et laissés de côté : le Puy-de-Dôme (aucun
- * fascicule trouvé) et la Saône-et-Loire (six pour 2026) — leur rangement
- * n'est pas encore lu.
+ * Essayés le 29 novembre 2026 et laissés de côté, leur rangement n'étant pas
+ * encore lu : le Puy-de-Dôme et le Loiret (aucun fascicule trouvé), l'Isère
+ * (aucun), la Lozère (un), la Saône-et-Loire (six) ; l'Indre-et-Loire, dont la
+ * découverte ramène aussi des PDF qui ne sont pas des recueils (accords,
+ * accusés de réception). La Loire et l'Yonne : page des recueils non trouvée.
  */
 export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '03': { site: 'https://www.allier.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-arretes' },
@@ -75,10 +77,6 @@ export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '21': { site: 'https://www.cote-dor.gouv.fr', entree: '/Publications/Recueils-des-Actes-Administratifs' },
   '26': { site: 'https://www.drome.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
   '36': { site: 'https://www.indre.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
-  '37': { site: 'https://www.indre-et-loire.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
-  '38': { site: 'https://www.isere.gouv.fr', entree: '/Publications/RAA-Recueil-des-actes-administratifs' },
-  '45': { site: 'https://www.loiret.gouv.fr', entree: '/publications/recueil-des-actes-administratifs' },
-  '48': { site: 'https://www.lozere.gouv.fr', entree: '/Publications/Recueil-des-Actes-Administratifs-R.A.A' },
   '69': { site: 'https://www.rhone.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-du-Rhone-RAA' },
   '87': { site: 'https://www.haute-vienne.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
 };
