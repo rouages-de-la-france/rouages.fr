@@ -96,11 +96,17 @@ jobs:
           if [ -n "${ANTHROPIC_IDENTITY_TOKEN_FILE:-}" ]; then
             # Le jeton de GitHub dure environ cinq minutes et ne sert qu'une fois :
             # on en redemande un toutes les quatre minutes, tant que la lecture dure.
+            # Un jeton ne remplace le précédent que s'il en est un : une réponse en erreur
+            # écrivait « null » dans le fichier, que l'échange suivant refusait.
             jeton() {
-              curl -sS -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
-                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
-                | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" \
-                && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+              local v
+              v=$(curl -fsS --retry 3 -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+                "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" | jq -r '.value // empty') || true
+              if [ -n "$v" ]; then
+                printf '%s' "$v" > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+              else
+                echo "::warning::Jeton OIDC non renouvelé à $(date -u +%H:%M:%S) ; le précédent reste."
+              fi
             }
             jeton
             ( while sleep 240; do jeton; done ) &
