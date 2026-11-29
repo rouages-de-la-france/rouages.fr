@@ -1,0 +1,43 @@
+{
+ "id": "01-2026-616",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/38061/265512/file/recueil-01-2026-616-recueil-des-actes-administratifs-special%2027-11-2026.pdf",
+ "sha256": "a03b2296de64710212a5224a01f5fc4fcf34127b18ecaa69f1aeeef10edd45dc",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0371,
+ "pages": 18,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "01-2026-11-22-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté modifiant l'arrêté préfectoral du 18 décembre 2024 modifié portant nomination des lieutenants de louveterie du département de l'Ain",
+   "source": "texte",
+   "date": "2026-11-22",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-11-24-00003",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté portant renouvellement d'autorisation d'occupation temporaire du domaine public fluvial par une ligne de distribution d'énergie électrique traversant la rivière d'Ain, sur la commune de PONCIN, au lieu-dit « sur la Loy », par la société ENEDIS",
+   "source": "texte",
+   "date": "2026-11-24",
+   "communes": [
+    [
+     "01303",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}
