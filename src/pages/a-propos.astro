@@ -18,6 +18,8 @@ const editeur = g.editeur;
 const contact = editeur?.contact ?? '';
 const courriel = contact.includes('@') ? contact : null;
 const jeux = g.surveillances.size;
+// Le nom seul : la fonction au sein de MayetCo, que `/mentions` doit donner, n'a pas sa place ici.
+const auteur = editeur?.directeur_publication?.split(',')[0]?.trim() || null;
 ---
 
 <Base
@@ -70,9 +72,9 @@ const jeux = g.surveillances.size;
     <section id="qui">
       <h2 class="badge">Qui le fait</h2>
       <p>
-        Rouages est conçu et développé par {editeur?.directeur_publication ?? 'le président de MayetCo SAS'}, au
-        Mayet-de-Montagne, dans l’Allier. C’est d’ailleurs cette commune qui sert de banc d’essai à chaque page&nbsp;: on y
-        repère une erreur d’un coup d’œil quand on la connaît.
+        Rouages est conçu et développé par {auteur ?? 'son auteur'}, avec le soutien de son entreprise, MayetCo SAS. Le
+        Mayet-de-Montagne, dans l’Allier, sert de banc d’essai à chaque page&nbsp;: on y repère une erreur d’un coup d’œil
+        quand on connaît la commune.
       </p>
       <p>
         Le code est ouvert, sous licence <a href={DEPOT} rel="noopener">AGPL</a>&nbsp;; le contenu est sous CC BY-SA 4.0
