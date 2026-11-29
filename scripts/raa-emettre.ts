@@ -43,13 +43,16 @@ import { communeDe, ecrireParDepartement } from './par-departement.ts';
 const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 export const DONNEES = join(RACINE, 'donnees', 'raa');
 
-/** Les préfectures lues, et où elles publient leurs recueils par année. */
 /**
  * Les préfectures lues : la page d'entrée de leur recueil. Le site des
  * préfectures est le même logiciel partout, mais chacune range ses fascicules à
  * sa façon — une page par année, ou une page par fascicule —, et la découverte
  * (`listerFascicules`) s'en accommode. Ajouter une préfecture, c'est ajouter sa
  * page d'entrée ici, puis vérifier la liste qu'elle donne (`--lister`).
+ *
+ * Essayés le 29 novembre 2026 et laissés de côté : le Puy-de-Dôme (aucun
+ * fascicule trouvé) et la Saône-et-Loire (six pour 2026) — leur rangement
+ * n'est pas encore lu.
  */
 export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '03': { site: 'https://www.allier.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-arretes' },
@@ -58,8 +61,6 @@ export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '23': { site: 'https://www.creuse.gouv.fr', entree: '/Publications/Les-Recueils-des-actes-administratifs' },
   '43': { site: 'https://www.haute-loire.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
   '58': { site: 'https://www.nievre.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
-  '63': { site: 'https://www.puy-de-dome.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
-  '71': { site: 'https://www.saone-et-loire.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
 };
 
 /** Les prix publiés par million de jetons (entrée, sortie, lecture de cache), en dollars. */
