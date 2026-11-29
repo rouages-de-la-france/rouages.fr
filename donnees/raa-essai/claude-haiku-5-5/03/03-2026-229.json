@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-229",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21465/146109/file/recueil-03-2026-229-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "d417d62d38afa8559e97a9e2c78369b18bd117927d4d9ca4ef10e98a6b69a37b",
+ "publie": "2026-11-26",
+ "lu": "2026-11-29",
+ "modele": "claude-haiku-5-5",
+ "cout": 0.0025,
+ "pages": 14,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "03-2026-11-25-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Élections municipales partielles intégrales Nades",
+   "source": "texte",
+   "date": "2026-11-25",
+   "communes": [
+    [
+     "03192",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "03-2026-11-25-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}
