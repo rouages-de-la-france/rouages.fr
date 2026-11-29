@@ -55,6 +55,7 @@ const PAGES = [
   '/mentions',
   '/signaler',
   '/participer',
+  '/a-propos',
   '/remerciements',
   '/fonctionnement',
   '/economie',

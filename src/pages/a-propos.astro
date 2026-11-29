@@ -1,0 +1,113 @@
+---
+/**
+ * À propos : pourquoi Rouages existe, qui le fait, comment il se finance et
+ * ce qui garantit sa neutralité. L'angle (décision du mainteneur, 29 novembre
+ * 2026) : l'information publique n'est pas cachée, elle est en morceaux, et
+ * c'est ce morcellement qui rend la société difficile à comprendre.
+ *
+ * L'identité et la transition vers l'association viennent de
+ * `contenu/editeur.yaml`, comme sur `/mentions` : rien n'est recopié à la main.
+ * Le nombre de jeux de données se compte dans la veille.
+ */
+import Base from '../layouts/Base.astro';
+import { chargerGraphe } from '../modele/graphe.ts';
+import { DEPOT } from '../modele/signalement.ts';
+
+const g = chargerGraphe();
+const editeur = g.editeur;
+const contact = editeur?.contact ?? '';
+const courriel = contact.includes('@') ? contact : null;
+const jeux = g.surveillances.size;
+---
+
+<Base
+  titre="À propos"
+  description="Pourquoi Rouages existe : l’information publique n’est pas cachée, elle est en morceaux. Qui le fait, comment il se finance, et ce qui garantit sa neutralité."
+>
+  <div class="page page--etroite">
+    <h1>À propos</h1>
+    <p class="resume">
+      L’information publique n’est pas cachée. Elle est en morceaux. Rouages les remet ensemble, pour qu’on puisse
+      comprendre qui décide quoi, près de chez soi.
+    </p>
+
+    <section id="pourquoi">
+      <h2 class="badge">Pourquoi ce site</h2>
+      <p>
+        Qui décide de la ligne de bus, de l’école, du permis de construire&nbsp;? Qui paie, et avec quel argent&nbsp;?
+        La réponse existe presque toujours, et elle est publique. Mais elle est éclatée&nbsp;: le budget de la commune
+        sur un portail, les compétences de l’intercommunalité dans un autre, les marchés publics dans un troisième, les
+        élus dans un répertoire national, les textes sur Légifrance. Chaque pièce est accessible&nbsp;; c’est l’ensemble
+        qui ne l’est pas.
+      </p>
+      <p>
+        Rouages est né de ce constat&nbsp;: la société paraît opaque moins par manque de transparence que par sa
+        complexité, parce que ce qui la décrit est dispersé. Le site ne révèle rien de secret. Il assemble ce qui est déjà
+        publié — {jeux > 0 ? <>{jeux.toLocaleString('fr-FR')} jeux de données publics à ce jour, tous listés sur la
+        <a href="/sources">page des sources</a></> : <>des dizaines de jeux de données publics, listés sur la
+        <a href="/sources">page des sources</a></>} — et montre comment les pièces s’emboîtent, commune par commune.
+      </p>
+      <p>
+        Son but est l’éducation civique&nbsp;: donner à chacun les moyens de comprendre l’action publique, de poser la
+        bonne question au bon interlocuteur, et de vérifier par lui-même.
+      </p>
+    </section>
+
+    <section id="neutralite">
+      <h2 class="badge">Un site sans opinion</h2>
+      <p>
+        Rouages ne commente pas et ne note personne. Il montre des faits sourcés&nbsp;: chaque
+        donnée porte sa source, sa date et un lien vers l’original, et chaque recoupement dit sur quels champs il repose.
+        Ce qu’on en conclut appartient au lecteur.
+      </p>
+      <p>
+        Les règles sont écrites et publiques&nbsp;: <a href="/methode">la méthode</a> dit comment le site est construit,
+        <a href="/mentions">les mentions</a> ce qu’il publie sur les personnes et pourquoi. Une erreur se
+        <a href="/signaler">signale</a>, et la correction suit la même procédure pour tous.
+      </p>
+    </section>
+
+    <section id="qui">
+      <h2 class="badge">Qui le fait</h2>
+      <p>
+        Rouages est conçu et développé par {editeur?.directeur_publication ?? 'le président de MayetCo SAS'}, au
+        Mayet-de-Montagne, dans l’Allier. C’est d’ailleurs cette commune qui sert de banc d’essai à chaque page&nbsp;: on y
+        repère une erreur d’un coup d’œil quand on la connaît.
+      </p>
+      <p>
+        Le code est ouvert, sous licence <a href={DEPOT} rel="noopener">AGPL</a>&nbsp;; le contenu est sous CC BY-SA 4.0
+        et les données restent sous la licence de leur producteur. Tout ce que fait le site peut être relu, vérifié et
+        réutilisé.
+      </p>
+    </section>
+
+    <section id="independance">
+      <h2 class="badge">Indépendant, et sans but de profit</h2>
+      <p>
+        Le but de Rouages est de rendre l’information accessible, pas de faire du profit. À ce jour (novembre 2026), le
+        projet n’a reçu aucun financement extérieur&nbsp;: ni subvention, ni investisseur, ni publicité. Il ne dépend
+        d’aucun parti, d’aucune collectivité, d’aucune entreprise dont il publie les données.
+      </p>
+      <p>
+        Pour durer, il lui faut pourtant des ressources. C’est le rôle de <a href="https://pro.rouages.fr">Rouages Pro</a>,
+        encore en phase de test&nbsp;: des services utiles aux professionnels, aux collectivités et aux associations —
+        veille des marchés publics, financements, extraits sur mesure — construits sur les mêmes données. Ces services
+        sont faits pour financer le site&nbsp;; ils ne le commandent pas. Le site public reste entier, gratuit et sans publicité, et un
+        client n’achète aucune influence sur ce qu’il montre.
+      </p>
+      {editeur?.transition && <p>{editeur.transition}</p>}
+      <p>
+        Le détail du financement, et la façon de contribuer, sont sur la page <a href="/participer#financement">Participer</a>.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2 class="badge">Écrire</h2>
+      <p>
+        Une question, une idée, une source à suggérer&nbsp;:
+        {courriel ? <a href={`mailto:${courriel}`}>{courriel}</a> : 'le courriel des mentions légales'}, ou
+        <a href="/participer">la page Participer</a>.
+      </p>
+    </section>
+  </div>
+</Base>
