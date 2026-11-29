@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-230",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21480/146179/file/recueil-03-2026-230-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "0a77f307791284549622b0b44d66072acdbd0332617db06fa4b3bc9f642a33bb",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-opus-5-5",
+ "cout": 0.0582,
+ "pages": 9,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "03-2026-11-27-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté interdisant rassemblement diffusion musique amplifiée decembre 2026",
+   "source": "titre",
+   "date": "2026-11-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-11-27-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction rassemblement festif à caractère musical prévu du 28 au 29 novembre 2026 à Ainay-le-Château",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [
+    [
+     "03003",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
