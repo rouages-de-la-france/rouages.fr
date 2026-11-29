@@ -1,0 +1,39 @@
+{
+ "id": "03-2026-203",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21294/144884/file/recueil-03-2026-203-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "beb0fd13b63af1a7bdb365d81fd340390b8791773088c05a786c6a46f1b2b318",
+ "publie": "2026-10-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0108,
+ "pages": 5,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-10-27-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant abrogation de l’arrêté préfectoral n°2483/2026 portant modification de l’arrêté n°2481/2026 diverses mesures d’interdictions temporaires pour les agglomérations de Moulins, Montluçon et Vichy",
+   "source": "texte",
+   "date": "2026-10-27",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ],
+    [
+     "03185",
+     "texte"
+    ],
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

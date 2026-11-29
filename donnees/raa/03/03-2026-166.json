@@ -1,0 +1,59 @@
+{
+ "id": "03-2026-166",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20879/142083/file/recueil-03-2026-166-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "9c45cbefb402520f91a5007d8b962a9e5f7e4f2693aeee7d4decbe0e0cd9f6f9",
+ "publie": "2026-09-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0356,
+ "pages": 15,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "03-2026-09-01-00003",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "autre",
+   "objet": "DELEGATION DE SIGNATURE DU RESPONSABLE DU SERVICE DE LA PUBLICITE FONCIERE ET DE L'ENREGISTREMENT DE L'ALLIER",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-09-01-00004",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "autre",
+   "objet": "DELEGATION DE SIGNATURE DU RESPONSABLE DU SIP DE MOULINS",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-09-01-00005",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 2077/2026 du 01/09 réglementant",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [
+    [
+     "03102",
+     "image"
+    ],
+    [
+     "03100",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

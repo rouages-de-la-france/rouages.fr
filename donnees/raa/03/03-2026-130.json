@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-130",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20540/139689/file/recueil-03-2026-130-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "d4576560cc45915444fbc4b79b76012fe3f47a0a2743d32774f22bc98dac2506",
+ "publie": "2026-07-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0196,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-07-07-00001",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'arrêté n°1668/2026 en date du 07 juillet 2026 Modifiant l'arrêté préfectoral n°2804/2025 relatif à la réglementation de la pêche en eau douce dans le département de l'Allier pour l'année 2026.",
+   "source": "texte",
+   "date": "2026-07-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-07-03-00008",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure de respecter les prescriptions du Code de l'environnement concernant l'établissement SAS LASSALLE sur le territoire de la commune de Varennes-sur-Allier",
+   "source": "texte",
+   "date": "2026-07-03",
+   "communes": [
+    [
+     "03298",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

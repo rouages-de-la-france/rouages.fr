@@ -1,0 +1,60 @@
+{
+ "id": "03-2026-144",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20661/140529/file/recueil-03-2026-144-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "b164afec882984a057ec559ad928ea71448bbca7712d9083e6b2630430874e21",
+ "publie": "2026-07-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1273,
+ "pages": 48,
+ "scannees": 25,
+ "actes": [
+  {
+   "numero": "03-2026-07-09-00004",
+   "service": "Centre Hospitalier de Vichy",
+   "nature": "décision",
+   "objet": "Décision DG-2026-06 portant délégation de signature",
+   "source": "texte",
+   "date": "2026-07-09",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-07-21-00004",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant limitation provisoire de certains usages de l'eau sur le territoire du département de l'Allier",
+   "source": "texte",
+   "date": "2026-07-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 26
+  },
+  {
+   "numero": "03-2026-07-17-00001",
+   "service": "Direction régionale des douanes et droits indirects d'Auvergne",
+   "nature": "décision",
+   "objet": "Fermeture d'un débit de tabacs ordinaire permanent à RONGERES (03150) au 1 place des Tilleuls à/c du 17/07/26.",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [
+    [
+     "03215",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 47
+  }
+ ],
+ "ecartes": []
+}

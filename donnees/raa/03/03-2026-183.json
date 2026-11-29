@@ -1,0 +1,47 @@
+{
+ "id": "03-2026-183",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21098/143580/file/recueil-03-2026-183-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "cd71466c45240f0d4b3bc0c53d7ad8e70fa8b978f9bdb918ed45a9a0ec1e890e",
+ "publie": "2026-10-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0103,
+ "pages": 4,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-10-01-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant modification des restrictions de circulation sur le réseau routier du département de l’Allier",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [
+    [
+     "03186",
+     "texte"
+    ],
+    [
+     "03118",
+     "texte"
+    ],
+    [
+     "03286",
+     "texte"
+    ],
+    [
+     "03298",
+     "texte"
+    ],
+    [
+     "03254",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

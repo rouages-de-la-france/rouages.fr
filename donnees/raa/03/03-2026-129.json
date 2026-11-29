@@ -1,0 +1,48 @@
+{
+ "id": "03-2026-129",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20531/139622/file/recueil-03-2026-129-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "103e61ff69f58b859bbf2fd96228ee5485d54e56ed8d8a4539ee5312b6f84b94",
+ "publie": "2026-07-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0474,
+ "pages": 19,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "03-2026-07-06-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Instituant une délégation spéciale dans la commune de NÉRIS-LES-BAINS",
+   "source": "texte",
+   "date": "2026-07-06",
+   "communes": [
+    [
+     "03195",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "03-2026-07-06-00005",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral n°1649/2026 du 06 juillet 2026 portant convocation des",
+   "source": "titre",
+   "date": "2026-07-06",
+   "communes": [
+    [
+     "03195",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

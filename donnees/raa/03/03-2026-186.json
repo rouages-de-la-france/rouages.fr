@@ -1,0 +1,92 @@
+{
+ "id": "03-2026-186",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21117/143706/file/recueil-03-2026-186-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "d3c6733b832597534d9b33d948ef169689955219e9dbb01e5347ba4e21c58ca4",
+ "publie": "2026-10-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0246,
+ "pages": 10,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "03-2026-09-29-00003",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d'autorisation du centre d'accueil pour demandeurs d'asile de Montmarault, géré par l'association Forum Réfugiés",
+   "source": "texte",
+   "date": "2026-09-29",
+   "communes": [
+    [
+     "03186",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-09-28-00004",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-10-02-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP 2347 modificatif AP 2336",
+   "source": "titre",
+   "date": "2026-10-02",
+   "communes": [
+    [
+     "03095",
+     "image"
+    ],
+    [
+     "03082",
+     "image"
+    ],
+    [
+     "03310",
+     "image"
+    ],
+    [
+     "03118",
+     "image"
+    ],
+    [
+     "03185",
+     "image"
+    ],
+    [
+     "03190",
+     "image"
+    ],
+    [
+     "03254",
+     "image"
+    ],
+    [
+     "03298",
+     "image"
+    ],
+    [
+     "03321",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

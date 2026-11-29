@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-052",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19682/134062/file/recueil-03-2026-052-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "7eee85a7874e22e4fbb0d1475a6ecd883f8f1d76c896e43e7e8b0e8ed154c452",
+ "publie": "2026-03-12",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0185,
+ "pages": 8,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-03-12-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-03-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-03-10-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Homologation du circuit de Montbeugny à compter du 10 mars 2026",
+   "source": "texte",
+   "date": "2026-03-10",
+   "communes": [
+    [
+     "03180",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

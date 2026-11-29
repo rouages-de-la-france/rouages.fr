@@ -1,0 +1,50 @@
+{
+ "id": "03-2026-068",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19830/135138/file/recueil-03-2026-068-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "a119f0fffa3da6092be89bc0a2727e501af1598cbad1f818e17ff2b6f840f6be",
+ "publie": "2026-04-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0236,
+ "pages": 12,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-04-01-00001",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "décision",
+   "objet": "Décision n° 763/2026 de délégations spéciales de signature pour le Pôle Gestion Locale",
+   "source": "texte",
+   "date": "2026-04-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-04-01-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "décision",
+   "objet": "Décision n° 764/2026 de délégations spéciales de signature pour le Pôle Gestion Fiscale",
+   "source": "texte",
+   "date": "2026-04-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-03-26-00013",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'Arrêté n° 727/26 délimitant jusqu'au 31 décembre 2026 les communes du département de l'Allier dans lesquelles le dispositif d'aide à la protection des troupeaux contre la prédation du loup (Canis lupus) peut être mis en oeuvre",
+   "source": "texte",
+   "date": "2026-03-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

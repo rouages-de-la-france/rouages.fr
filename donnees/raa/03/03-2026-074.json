@@ -1,0 +1,38 @@
+{
+ "id": "03-2026-074",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19867/135392/file/recueil-03-2026-074-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "c48c9aaf1db2cb9159ec9f07b4cccac1e6393916764b77e8eaa9bb706986e933",
+ "publie": "2026-04-09",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0164,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-04-08-00001",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "autre",
+   "objet": "DÉLÉGATION DE SIGNATURE DE LA RESPONSABLE DU SERVICE DES IMPÔTS DES ENTREPRISES DE L'ALLIER",
+   "source": "texte",
+   "date": "2026-04-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-04-09-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de rassemblements de personnes avec diffusion de musique amplifiée dans le département de l’Allier",
+   "source": "texte",
+   "date": "2026-04-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "03-2026-185",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21109/143657/file/recueil-03-2026-185-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "589b39800f49db833fbec4326c7fd53d65fb255afa6749ba3dd02a2987191ef4",
+ "publie": "2026-10-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0105,
+ "pages": 5,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-10-02-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant autorisant de captation, d’enregistrement et de transmission d’images au moyen d’une caméra installée sur des aéronefs sans équipage à bord",
+   "source": "texte",
+   "date": "2026-10-02",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ],
+    [
+     "03321",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  }
+ ],
+ "ecartes": []
+}

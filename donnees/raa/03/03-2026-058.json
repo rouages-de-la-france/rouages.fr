@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-058",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19735/134429/file/recueil-03-2026-058-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "4d7d7ee103e7bbbc5ec7f834c9bcabf9a9370f7e08d05f806a3532e7b4c1db39",
+ "publie": "2026-03-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0117,
+ "pages": 6,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-03-17-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de rassemblements de personnes avec diffusion de musique amplifiée dans le département de l’Allier",
+   "source": "texte",
+   "date": "2026-03-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-03-16-00005",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "autorisant l’enregistrement audiovisuel des interventions des agents de police municipale de la commune de Varennes sur Allier",
+   "source": "texte",
+   "date": "2026-03-16",
+   "communes": [
+    [
+     "03298",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

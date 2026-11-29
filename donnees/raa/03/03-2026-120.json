@@ -1,0 +1,50 @@
+{
+ "id": "03-2026-120",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/20365/138607/file/recueil-03-2026-120-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "dc26233bb801ba04707446ab7c7d981d65120957bf24e32bce5dc2a1404a3bc1",
+ "publie": "2026-06-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0218,
+ "pages": 10,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-06-24-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant restriction des activités physiques et sportives dans le département de l'Allier durant l'épisode de vigilance rouge canicule",
+   "source": "texte",
+   "date": "2026-06-24",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-06-24-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de la consommation ou de la détention sur la voie publique et les terrains publics de toutes boissons alcooliques et alcoolisées dans le département de l'Allier",
+   "source": "texte",
+   "date": "2026-06-24",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-06-24-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire du tir de feux d'artifice et des feux festifs dans le département de l'Allier en raison d'un risque exceptionnel d'incendie lié à l'épisode de canicule",
+   "source": "texte",
+   "date": "2026-06-24",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
