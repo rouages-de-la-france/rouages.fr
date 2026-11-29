@@ -57,9 +57,11 @@ export const DONNEES = join(RACINE, 'donnees', 'raa');
  * (`listerFascicules`) s'en accommode. Ajouter une préfecture, c'est ajouter sa
  * page d'entrée ici, puis vérifier la liste qu'elle donne (`--lister`).
  *
- * Essayés le 29 novembre 2026 et laissés de côté : le Puy-de-Dôme (aucun
- * fascicule trouvé) et la Saône-et-Loire (six pour 2026) — leur rangement
- * n'est pas encore lu.
+ * Essayés le 29 novembre 2026 et laissés de côté, leur rangement n'étant pas
+ * encore lu : le Puy-de-Dôme et le Loiret (aucun fascicule trouvé), l'Isère
+ * (aucun), la Lozère (un), la Saône-et-Loire (six) ; l'Indre-et-Loire, dont la
+ * découverte ramène aussi des PDF qui ne sont pas des recueils (accords,
+ * accusés de réception). La Loire et l'Yonne : page des recueils non trouvée.
  */
 export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '03': { site: 'https://www.allier.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-arretes' },
@@ -68,6 +70,15 @@ export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '23': { site: 'https://www.creuse.gouv.fr', entree: '/Publications/Les-Recueils-des-actes-administratifs' },
   '43': { site: 'https://www.haute-loire.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
   '58': { site: 'https://www.nievre.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '01': { site: 'https://www.ain.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
+  '07': { site: 'https://www.ardeche.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '12': { site: 'https://www.aveyron.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '19': { site: 'https://www.correze.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '21': { site: 'https://www.cote-dor.gouv.fr', entree: '/Publications/Recueils-des-Actes-Administratifs' },
+  '26': { site: 'https://www.drome.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
+  '36': { site: 'https://www.indre.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
+  '69': { site: 'https://www.rhone.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-du-Rhone-RAA' },
+  '87': { site: 'https://www.haute-vienne.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
 };
 
 /** Les prix publiés par million de jetons (entrée, sortie, lecture de cache), en dollars. */
