@@ -95,7 +95,12 @@ curl, unzip, `gh` pour ouvrir la PR, les bibliothèques du runner. Le même
 
 - **`runner`**, le runner auto-hébergé, à l'écoute : le workflow
   « Réingestion des territoires », machine « auto-hebergee », tourne chez
-  vous et ouvre sa PR comme d'habitude. C'est la voie à préférer ;
+  vous et ouvre sa PR comme d'habitude. C'est la voie à préférer. Le workflow
+  « Lecture des recueils d'actes » a le même choix de machine : les sites de
+  certaines préfectures refusent les machines de GitHub (Cantal, Haute-Loire,
+  Nièvre, le 29 novembre 2026) et répondent à une connexion ordinaire. Le
+  runner ne fait qu'un job à la fois : les lectures lancées ensemble y passent
+  l'une après l'autre ;
 - **`ingestion`**, l'ingestion à la main sur le dépôt cloné, suivie du
   contrôle de la CI ; on relit le diff et on committe soi-même ;
 - **`sonde`**, `scripts/sonder-sources.ts` depuis cette connexion : ce

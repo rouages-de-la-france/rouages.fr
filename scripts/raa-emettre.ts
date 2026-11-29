@@ -186,7 +186,14 @@ export async function listerFascicules(dep: string, annee: number): Promise<Fasc
     const { u, profondeur } = file.shift()!;
     if (vues.has(u)) continue;
     vues.add(u);
-    const ici = liens(await lirePage(u), u);
+    // Une page de la liste qui ne répond pas est passée, pas toute la liste : la
+    // lecture suivante la reprendra. Seule la page d'entrée est indispensable.
+    let ici: { url: string; texte: string }[];
+    try {
+      ici = liens(await lirePage(u), u);
+    } catch {
+      continue;
+    }
     const avant = pdfs.size;
     for (const l of ici) ajouterPdf(l);
     const cheminIci = new URL(u).pathname.replace(/\/$/, '').replace(/\/\(offset\)\/\d+$/, '');
