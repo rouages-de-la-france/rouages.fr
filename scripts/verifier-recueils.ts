@@ -21,6 +21,10 @@ const pages = [
   "03_DDT_Direction départementale des territoires - 03-2026-11-27-00002 - AP-eau-Le-Mayet 4\n" +
     "Arrêté portant limitation provisoire des usages de l’eau sur la commune du Mayet-de-Montagne. " +
     "Le préfet de l'Allier arrête : article 1, les prélèvements sont limités sur le territoire de la commune du Mayet-de-Montagne et de Vichy.",
+  "03_Préf_Préfecture de l'Allier - 03-2026-11-27-00003 - Arrêté-agrément-garde-Jean-DUPONT 5\n" +
+    'Arrêté portant agrément de M. Jean DUPONT en qualité de garde-pêche particulier sur la commune de Vichy. Le présent arrêté sera notifié à l’intéressé et publié au recueil des actes administratifs de la préfecture de l’Allier.',
+  "03_Préf_Préfecture de l'Allier - 03-2026-11-27-00004 - Arrêté-taxi 6\n" +
+    'Arrêté autorisant Pierre Lefèvre à exploiter une autorisation de stationnement de taxi à Vichy. Le présent arrêté sera notifié à l’intéressé et publié au recueil des actes administratifs de la préfecture de l’Allier.',
 ];
 const scannees = pagesScannees(pages);
 attendre(scannees.length === 1 && scannees[0] === 3, 'la page qui n’a que l’en-tête est vue comme scannée');
@@ -33,7 +37,7 @@ const communes = new Map([
   [plier('Vichy'), '03310'],
   [plier('Moulins'), '03190'],
 ]);
-const base = { nature: 'arrêté' as const, date: '2026-11-27', tout_departement: false, personne_nommee: false };
+const base = { nature: 'arrêté' as const, date: '2026-11-27', tout_departement: false, personne_nommee: false, noms_cites: [] as string[] };
 const { actes, ecartes } = controler(
   [
     // Lu sur le texte : objet recopié, deux communes nommées dans le texte, une inventée.
@@ -59,14 +63,23 @@ attendre(JSON.stringify(musique?.communes) === JSON.stringify([['03190', 'image'
 attendre(ecartes.some(([n, m]) => n === '03-2026-11-27-00099' && /absent/.test(m)), 'un numéro absent du fascicule est écarté');
 attendre(actes.length === 2, 'un numéro en double n’est gardé qu’une fois');
 
-const nominatif = controler(
-  [{ ...base, numero: '03-2026-11-27-00002', objet: 'portant agrément de M. Dupont', communes: ['Vichy'], personne_nommee: true, premiere_page: 4 }],
+const nominatifs = controler(
+  [
+    { ...base, numero: '03-2026-11-27-00003', objet: 'portant agrément de M. Jean DUPONT en qualité de garde-pêche particulier', communes: ['Vichy'], personne_nommee: true, premiere_page: 5 },
+    // Un prénom que le dictionnaire écarte (« Pierre ») : c'est le nom relevé par le modèle qui le retire.
+    { ...base, numero: '03-2026-11-27-00004', objet: 'autorisant Pierre Lefèvre à exploiter une autorisation de stationnement de taxi', communes: ['Vichy'], personne_nommee: true, noms_cites: ['Pierre Lefèvre'], premiere_page: 6 },
+  ],
   pages,
   scannees,
   entetes,
   communes,
-).actes[0];
-attendre(nominatif.nominatif && nominatif.objet === '', 'un acte sur une personne nommée est gardé sans objet');
+).actes;
+attendre(
+  nominatifs[0].nominatif && nominatifs[0].objet === 'portant agrément de [nom retiré] en qualité de garde-pêche particulier',
+  'un acte sur une personne garde son objet, le nom retiré (civilité)',
+);
+attendre(nominatifs[1].objet === 'autorisant [nom retiré] à exploiter une autorisation de stationnement de taxi', 'le nom relevé par le modèle est retiré');
+attendre(!nominatifs.some((a) => /dupont|lef[eè]vre/i.test(a.objet)), 'aucun nom ne reste dans l’objet');
 
 if (echecs) {
   console.log(`\n${echecs} échec(s).`);

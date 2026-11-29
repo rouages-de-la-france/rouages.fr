@@ -36,9 +36,9 @@ on:
         options: ["", claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
         default: ""
       mode:
-        description: "lire : les fascicules nouveaux ; essai : relire les fascicules déjà lus avec le modèle choisi, et comparer"
+        description: "lire : les fascicules nouveaux ; essai : relire les fascicules déjà lus avec le modèle choisi, et comparer ; renommer : reprendre l'objet des actes sur une personne lus sans, le nom retiré"
         type: choice
-        options: [lire, essai]
+        options: [lire, essai, renommer]
         default: lire
 
 permissions:
@@ -113,7 +113,10 @@ jobs:
             renouvellement=$!
             trap 'kill $renouvellement 2>/dev/null' EXIT
           fi
-          if [ "${{ inputs.mode }}" = "essai" ]; then
+          if [ "${{ inputs.mode }}" = "renommer" ]; then
+            npx tsx scripts/raa-emettre.ts --renommer --modele "${{ inputs.modele }}" \
+              --plafond "${{ inputs.plafond }}" 2>&1 | tee lecture.log
+          elif [ "${{ inputs.mode }}" = "essai" ]; then
             npx tsx scripts/raa-emettre.ts --essai --modele "${{ inputs.modele }}" \
               --plafond "${{ inputs.plafond }}" --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
           else
