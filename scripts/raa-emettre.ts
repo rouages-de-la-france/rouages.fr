@@ -469,6 +469,14 @@ export function controler(
 
 const PAUSE_APRES_ECHEC = 10 * 60_000;
 
+/**
+ * Le temps donné à la lecture (`LECTURE_MINUTES`, posé par le workflow) : passé
+ * ce délai, aucun fascicule nouveau n'est commencé, et le job a le temps de
+ * pousser ce qu'il a lu avant la limite de GitHub. Sans lui, un job coupé à sa
+ * limite perdait toute sa lecture, déjà payée.
+ */
+export const FIN_LECTURE = Date.now() + (Number(process.env.LECTURE_MINUTES) || Infinity) * 60_000;
+
 /** Lit les fascicules nouveaux, jusqu'au plafond de dépense. */
 export async function lire(
   deps: string[],
@@ -504,6 +512,10 @@ export async function lire(
       for (const f of nouveaux) {
         if (depense >= plafond || lus >= limite) {
           dire(`Recueils : arrêt au plafond (${depense.toFixed(2)} $ sur ${plafond} $, ${lus} fascicules).`);
+          return depense;
+        }
+        if (Date.now() > FIN_LECTURE) {
+          dire(`Recueils : temps de lecture écoulé (${lus} fascicules, ${depense.toFixed(2)} $) ; la suite au prochain lancement.`);
           return depense;
         }
         try {

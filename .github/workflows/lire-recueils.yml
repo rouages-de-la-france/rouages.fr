@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       departements:
-        description: "Départements, séparés par des virgules"
+        description: "Départements, séparés par des virgules (des listes disjointes se lisent en parallèle)"
         default: "03"
       annees:
         description: "Années des recueils"
@@ -47,16 +47,24 @@ permissions:
   # Le jeton OIDC que la fédération d'identité échange.
   id-token: write
 
+# Une file par liste de départements : deux préfectures différentes se lisent en
+# parallèle (chacune son serveur, chacune sa PR) ; la même liste lancée deux fois
+# attend son tour. Lancer des listes disjointes : « 03,15 » et « 15,18 » liraient
+# le Cantal deux fois.
 concurrency:
-  group: lecture-recueils
+  group: lecture-recueils-${{ inputs.mode }}-${{ inputs.departements }}
   cancel-in-progress: false
 
 jobs:
   lire:
     runs-on: ubuntu-26.04
-    timeout-minutes: 180
+    # La limite des machines de GitHub est de six heures ; la lecture s'arrête d'elle-même
+    # avant (LECTURE_MINUTES), pour laisser le temps de contrôler et de pousser.
+    timeout-minutes: 350
     env:
       RAA_MODELE: ${{ vars.RAA_MODELE }}
+      # Cinq heures de lecture au plus ; la machine en accorde six.
+      LECTURE_MINUTES: 300
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -135,13 +143,14 @@ jobs:
 
       # Même après un échec de la lecture : les fascicules déjà lus sont payés, ils ne se perdent pas.
       - name: Contrôler
-        if: ${{ !cancelled() }}
+        if: always()
         run: |
           npm run verifier-recueils
           npm run valider
 
       - name: Pousser une branche et ouvrir la PR
-        if: ${{ !cancelled() }}
+        # Même après une annulation : ce qui est lu est payé.
+        if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ github.event.repository.default_branch }}
