@@ -1,0 +1,48 @@
+{
+ "id": "18-2026-recueil-18-2026-02-006-recueil-des-actes-administratifs-publ",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43071/330499/file/recueil-18-2026-02-006-recueil-des-actes-administratifs%20publi%C3%A9%20le%2006%20f%C3%A9vrier%202026.pdf",
+ "sha256": "00943259000f32230143ba01375ffa88329aa8869160db57c8e3fb1180c0f363",
+ "publie": "2026-02-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0549,
+ "pages": 39,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "18-2026-01-28-00004",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-01-28",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "18-2026-02-06-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Accordant une récompense pour acte de courage et de dévouement",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 30
+  }
+ ],
+ "ecartes": []
+}

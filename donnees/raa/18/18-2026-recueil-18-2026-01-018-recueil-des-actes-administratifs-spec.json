@@ -1,0 +1,113 @@
+{
+ "id": "18-2026-recueil-18-2026-01-018-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/42998/329935/file/recueil-18-2026-01-018-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2026%20janvier%202026.pdf",
+ "sha256": "04bd090fe1f7b15064bcda58a4203122027d8d470e491f8423973d81d0834c9f",
+ "publie": "2026-01-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0429,
+ "pages": 18,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-01-19-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation des populations de cervidés et de sangliers sur les communes d'Epineuil-le-Fleuriel, de Saulzais-le-Potier et de La Celette",
+   "source": "texte",
+   "date": "2026-01-19",
+   "communes": [
+    [
+     "18089",
+     "texte"
+    ],
+    [
+     "18245",
+     "texte"
+    ],
+    [
+     "18041",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-01-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de QUINCY, BRINAY et CERBOIS",
+   "source": "texte",
+   "date": "2026-01-21",
+   "communes": [
+    [
+     "18190",
+     "texte"
+    ],
+    [
+     "18036",
+     "texte"
+    ],
+    [
+     "18044",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "18-2026-01-26-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur une partie des communes d'IVOY le PRE, AUBIGNY SUR NERE, DAMPIERRE EN CROT, VILLEGENON, LA CHAPELOTTE, HENRICHEMONT, ENNORDRES, OIZON et LA CHAPELLE d'ANGILLON",
+   "source": "texte",
+   "date": "2026-01-26",
+   "communes": [
+    [
+     "18115",
+     "texte"
+    ],
+    [
+     "18015",
+     "texte"
+    ],
+    [
+     "18084",
+     "texte"
+    ],
+    [
+     "18284",
+     "texte"
+    ],
+    [
+     "18051",
+     "texte"
+    ],
+    [
+     "18109",
+     "texte"
+    ],
+    [
+     "18088",
+     "texte"
+    ],
+    [
+     "18170",
+     "texte"
+    ],
+    [
+     "18047",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  }
+ ],
+ "ecartes": []
+}

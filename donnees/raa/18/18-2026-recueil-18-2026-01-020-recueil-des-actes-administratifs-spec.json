@@ -1,0 +1,118 @@
+{
+ "id": "18-2026-recueil-18-2026-01-020-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43014/330052/file/recueil-18-2026-01-020-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2027%20janvier%202026.pdf",
+ "sha256": "f507df7a120ad66696846558bce41f3a03459546addef2cf3856ccb36eca7dea",
+ "publie": "2026-01-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0378,
+ "pages": 21,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-01-26-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Restriction de consommation de l'eau du robinet pour cause de non-conformité en chlorure de vinyle monomère (CVM) pour une partie des communes d'Henrichemont, Moulins-sur-Yèvre et Neuilly-en-Sancerre",
+   "source": "texte",
+   "date": "2026-01-26",
+   "communes": [
+    [
+     "18109",
+     "texte"
+    ],
+    [
+     "18158",
+     "texte"
+    ],
+    [
+     "18162",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-01-26-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté du directeur départemental des finances publiques fixant le plafond de la délégation de signature dont disposent les responsables de services et les agents en matière de contentieux et gracieux fiscal",
+   "source": "texte",
+   "date": "2026-01-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "18-2026-01-27-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de LURY SUR ARNON, CERBOIS, CHERY et LAZENAY",
+   "source": "texte",
+   "date": "2026-01-27",
+   "communes": [
+    [
+     "18134",
+     "texte"
+    ],
+    [
+     "18044",
+     "texte"
+    ],
+    [
+     "18064",
+     "texte"
+    ],
+    [
+     "18124",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "18-2026-01-27-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de SAINT LAURENT et VIGNOUX SUR BARANGEON",
+   "source": "texte",
+   "date": "2026-01-27",
+   "communes": [
+    [
+     "18219",
+     "texte"
+    ],
+    [
+     "18281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "18-2026-01-27-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant renouvellement de l'habilitation de la chambre funéraire de l'établissement Centre Ouest Funéraire à Vierzon",
+   "source": "texte",
+   "date": "2026-01-27",
+   "communes": [
+    [
+     "18279",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}
