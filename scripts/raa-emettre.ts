@@ -44,11 +44,22 @@ const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 export const DONNEES = join(RACINE, 'donnees', 'raa');
 
 /** Les préfectures lues, et où elles publient leurs recueils par année. */
-export const PREFECTURES: Record<string, { site: string; annee: (a: number) => string }> = {
-  '03': {
-    site: 'https://www.allier.gouv.fr',
-    annee: (a) => `https://www.allier.gouv.fr/Publications/Recueil-des-actes-administratifs-arretes/Recueil-des-actes-administratifs-de-l-annee-${a}`,
-  },
+/**
+ * Les préfectures lues : la page d'entrée de leur recueil. Le site des
+ * préfectures est le même logiciel partout, mais chacune range ses fascicules à
+ * sa façon — une page par année, ou une page par fascicule —, et la découverte
+ * (`listerFascicules`) s'en accommode. Ajouter une préfecture, c'est ajouter sa
+ * page d'entrée ici, puis vérifier la liste qu'elle donne (`--lister`).
+ */
+export const PREFECTURES: Record<string, { site: string; entree: string }> = {
+  '03': { site: 'https://www.allier.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-arretes' },
+  '15': { site: 'https://www.cantal.gouv.fr', entree: '/Publications/Recueil-des-Actes-Administratifs' },
+  '18': { site: 'https://www.cher.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
+  '23': { site: 'https://www.creuse.gouv.fr', entree: '/Publications/Les-Recueils-des-actes-administratifs' },
+  '43': { site: 'https://www.haute-loire.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
+  '58': { site: 'https://www.nievre.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
+  '63': { site: 'https://www.puy-de-dome.gouv.fr', entree: '/Publications/Recueils-des-actes-administratifs' },
+  '71': { site: 'https://www.saone-et-loire.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
 };
 
 /** Les prix publiés par million de jetons (entrée, sortie, lecture de cache), en dollars. */
@@ -87,18 +98,86 @@ export interface Fascicule {
   url: string;
 }
 
-/** Les fascicules d'une année, nominatifs écartés, du plus ancien au plus récent. */
+/** Les liens d'une page : adresse absolue et texte. */
+function liens(html: string, base: string): { url: string; texte: string }[] {
+  const l: { url: string; texte: string }[] = [];
+  for (const m of html.matchAll(/<a\b[^>]*href="([^"#]+)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+    try {
+      const url = new URL(m[1].replace(/&amp;/g, '&').replace(/ /g, '%20'), base).href;
+      l.push({ url, texte: m[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim() });
+    } catch {
+      // Une adresse mal formée n'est pas suivie.
+    }
+  }
+  return l;
+}
+
+const pause = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
+
+/**
+ * Les fascicules d'une année, nominatifs écartés, du plus ancien au plus récent.
+ * Depuis la page d'entrée : les pages de l'année (celles dont l'adresse ou le
+ * titre la nomme, et leurs pages suivantes), puis les PDF qu'elles donnent ; une
+ * page de l'année qui ne donne pas de PDF est suivie un niveau plus bas — une
+ * préfecture fait une page par fascicule. Une seconde entre deux pages.
+ */
 export async function listerFascicules(dep: string, annee: number): Promise<Fascicule[]> {
   const p = PREFECTURES[dep];
-  const html = new TextDecoder().decode(await lireSite(p.annee(annee)));
+  const racine = new URL(p.entree, p.site).href;
+  const chemin = new URL(racine).pathname.replace(/\/$/, '');
+  const lirePage = async (u: string) => {
+    await pause(1000);
+    return new TextDecoder().decode(await lireSite(u));
+  };
+  const sous = (u: string, sousChemin: string) => {
+    const x = new URL(u);
+    return x.origin === new URL(p.site).origin && x.pathname.startsWith(sousChemin) && !/\.pdf$/i.test(x.pathname);
+  };
+  const pdfs = new Map<string, string>();
+  const ajouterPdf = (l: { url: string; texte: string }) => {
+    if (/\.pdf$/i.test(new URL(l.url).pathname) && !/nominatif/i.test(l.url + ' ' + l.texte)) pdfs.set(l.url, l.texte);
+  };
+  const vues = new Set<string>();
+  const accueil = liens(await lirePage(racine), racine);
+  let pagesAnnee = accueil.filter((l) => sous(l.url, chemin) && (l.url.includes(String(annee)) || l.texte.includes(String(annee)))).map((l) => l.url);
+  if (!pagesAnnee.length) pagesAnnee = [racine];
+  for (const l of accueil) if (l.url.includes(String(annee)) || l.texte.includes(String(annee))) ajouterPdf(l);
+  const file = [...new Set(pagesAnnee)].map((u) => ({ u, profondeur: 0 }));
+  while (file.length && vues.size < 1500) {
+    const { u, profondeur } = file.shift()!;
+    if (vues.has(u)) continue;
+    vues.add(u);
+    const ici = liens(await lirePage(u), u);
+    const avant = pdfs.size;
+    for (const l of ici) ajouterPdf(l);
+    const cheminIci = new URL(u).pathname.replace(/\/$/, '').replace(/\/\(offset\)\/\d+$/, '');
+    // La pagination « /(offset)/10 … /(offset)/230 » : toutes les pages, du pas au maximum.
+    const decalages = ici
+      .map((l) => new RegExp(`^${cheminIci.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/\\(offset\\)/(\\d+)$`).exec(new URL(l.url).pathname))
+      .filter((m): m is RegExpExecArray => !!m)
+      .map((m) => Number(m[1]));
+    if (decalages.length) {
+      const pas = Math.min(...decalages);
+      for (let n = pas; n <= Math.max(...decalages); n += pas) {
+        const v = new URL(`${cheminIci}/(offset)/${n}`, p.site).href;
+        if (!vues.has(v)) file.push({ u: v, profondeur });
+      }
+    }
+    for (const l of ici) {
+      if (vues.has(l.url) || !sous(l.url, chemin)) continue;
+      // Les pages suivantes de la même liste, et, une fois, les pages filles.
+      const suivante = new URL(l.url).pathname.replace(/\/$/, '') === cheminIci && /[?&](page|start|debut)=/i.test(l.url);
+      const fille = profondeur === 0 && sous(l.url, cheminIci + '/') && pdfs.size === avant;
+      if (suivante) file.push({ u: l.url, profondeur });
+      else if (fille || (profondeur === 0 && sous(l.url, cheminIci + '/') && l.url.includes(String(annee)))) file.push({ u: l.url, profondeur: profondeur + 1 });
+    }
+  }
   const vus = new Map<string, Fascicule>();
-  for (const m of html.matchAll(/href="(\/contenu\/telechargement\/[^"]+\.pdf)"/gi)) {
-    const chemin = m[1];
-    if (/nominatif/i.test(chemin)) continue;
-    const fichier = decodeURIComponent(chemin.split('/').pop() ?? '');
+  for (const url of pdfs.keys()) {
+    const fichier = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '');
     const num = /recueil-(\d{2}-\d{4}-\d{3})/i.exec(fichier);
     const id = num ? num[1] : `${dep}-${annee}-${fichier.replace(/\.pdf$/i, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase().slice(0, 60)}`;
-    vus.set(id, { id, url: new URL(chemin.replace(/ /g, '%20'), p.site).href });
+    if (!vus.has(id)) vus.set(id, { id, url });
   }
   return [...vus.values()].sort((a, b) => a.id.localeCompare(b.id));
 }
@@ -369,7 +448,16 @@ export function controler(
 }
 
 /** Lit les fascicules nouveaux, jusqu'au plafond de dépense. */
-export async function lire(deps: string[], annees: number[], plafond: number, limite: number, modele: string, dire: (m: string) => void): Promise<number> {
+export async function lire(
+  deps: string[],
+  annees: number[],
+  plafond: number,
+  limite: number,
+  modele: string,
+  dire: (m: string) => void,
+  /** Les fascicules déjà lus ailleurs — dans une PR de lecture pas encore fusionnée — : « 03/03-2026-230 ». */
+  deja: Set<string> = new Set(),
+): Promise<number> {
   let depense = 0;
   let lus = 0;
   let echecs = 0;
@@ -389,7 +477,7 @@ export async function lire(deps: string[], annees: number[], plafond: number, li
         process.exitCode = 1;
         continue;
       }
-      const nouveaux = liste.filter((f) => !existsSync(join(dossier, `${f.id}.json`))).reverse();
+      const nouveaux = liste.filter((f) => !existsSync(join(dossier, `${f.id}.json`)) && !deja.has(`${dep}/${f.id}`)).reverse();
       dire(`Recueils ${dep}, ${annee} : ${liste.length} fascicules non nominatifs, ${nouveaux.length} à lire.`);
       for (const f of nouveaux) {
         if (depense >= plafond || lus >= limite) {
@@ -418,6 +506,93 @@ export async function lire(deps: string[], annees: number[], plafond: number, li
   }
   dire(`Recueils : ${lus} fascicules lus, ${depense.toFixed(2)} $.`);
   return depense;
+}
+
+/**
+ * L'essai d'un autre modèle : il relit des fascicules déjà lus (par le modèle de
+ * référence) et garde sa lecture à part, dans `donnees/raa-essai/<modèle>/`,
+ * pour la comparer. Rien de ce qu'il lit n'est publié.
+ */
+export async function essayer(modele: string, plafond: number, limite: number, dire: (m: string) => void): Promise<number> {
+  let depense = 0;
+  let lus = 0;
+  for (const dep of existsSync(DONNEES) ? readdirSync(DONNEES) : []) {
+    const dossier = join(DONNEES, '..', 'raa-essai', modele, dep);
+    mkdirSync(dossier, { recursive: true });
+    for (const nom of readdirSync(join(DONNEES, dep)).filter((x) => x.endsWith('.json')).sort()) {
+      if (existsSync(join(dossier, nom))) continue;
+      if (depense >= plafond || lus >= limite) return depense;
+      const ref = JSON.parse(readFileSync(join(DONNEES, dep, nom), 'utf8')) as FasciculeLu;
+      if (ref.modele === modele) continue;
+      try {
+        const r = await lireFascicule({ id: ref.id, url: ref.url }, dep, modele, dire);
+        writeFileSync(join(dossier, nom), JSON.stringify(r, null, 1) + '\n');
+        depense += r.cout;
+        lus++;
+      } catch (e) {
+        dire(`  ${ref.id} : ${(e as Error).message}`);
+        if (/401|403|authentication|permission/i.test((e as Error).message)) {
+          process.exitCode = 1;
+          return depense;
+        }
+      }
+    }
+  }
+  dire(`Essai ${modele} : ${lus} fascicules relus, ${depense.toFixed(2)} $.`);
+  return depense;
+}
+
+/**
+ * La comparaison d'un essai à la lecture de référence, fascicule par fascicule :
+ * les actes retrouvés, les communes retrouvées et ajoutées, les objets
+ * identiques, et le coût. En Markdown, pour la PR.
+ */
+export function comparer(modele: string): string {
+  const base = join(DONNEES, '..', 'raa-essai', modele);
+  if (!existsSync(base)) return `Aucun essai de ${modele}.`;
+  let [actesRef, actesTrouves, communesRef, communesTrouvees, communesEnPlus, objetsRef, objetsEgaux, coutRef, coutEssai, n] = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+  const lignes: string[] = [];
+  for (const dep of readdirSync(base)) {
+    for (const nom of readdirSync(join(base, dep)).filter((x) => x.endsWith('.json')).sort()) {
+      const ref = JSON.parse(readFileSync(join(DONNEES, dep, nom), 'utf8')) as FasciculeLu;
+      const e = JSON.parse(readFileSync(join(base, dep, nom), 'utf8')) as FasciculeLu;
+      const parNum = new Map(e.actes.map((a) => [a.numero, a]));
+      let trouves = 0;
+      for (const a of ref.actes) {
+        const b = parNum.get(a.numero);
+        actesRef++;
+        if (!b) continue;
+        trouves++;
+        actesTrouves++;
+        const cr = new Set(a.communes.map(([c]) => c));
+        const ce = new Set(b.communes.map(([c]) => c));
+        communesRef += cr.size;
+        communesTrouvees += [...cr].filter((c) => ce.has(c)).length;
+        communesEnPlus += [...ce].filter((c) => !cr.has(c)).length;
+        if (a.objet && !a.nominatif) {
+          objetsRef++;
+          if (plier(a.objet) === plier(b.objet)) objetsEgaux++;
+        }
+      }
+      coutRef += ref.cout;
+      coutEssai += e.cout;
+      n++;
+      lignes.push(`| ${ref.id} | ${ref.pages} (${ref.scannees}) | ${trouves}/${ref.actes.length} | ${ref.cout.toFixed(3)} $ | ${e.cout.toFixed(3)} $ |`);
+    }
+  }
+  const pc = (a: number, b: number) => (b ? `${Math.round((100 * a) / b)} %` : '—');
+  return [
+    `## ${modele} contre la lecture de référence, sur ${n} fascicules`,
+    '',
+    `- actes retrouvés : ${actesTrouves} sur ${actesRef} (${pc(actesTrouves, actesRef)})`,
+    `- communes retrouvées : ${communesTrouvees} sur ${communesRef} (${pc(communesTrouvees, communesRef)}) ; communes en plus : ${communesEnPlus}`,
+    `- objets identiques : ${objetsEgaux} sur ${objetsRef} (${pc(objetsEgaux, objetsRef)})`,
+    `- coût : ${coutEssai.toFixed(2)} $, contre ${coutRef.toFixed(2)} $ pour la référence`,
+    '',
+    '| Fascicule | Pages (scannées) | Actes retrouvés | Référence | Essai |',
+    '|---|---|---|---|---|',
+    ...lignes,
+  ].join('\n');
 }
 
 /** Un acte sur la page de commune : numéro, date, nature, objet, service, fascicule, page, lu sur une page scannée (1/0), objet contrôlé dans le texte (1/0). */
@@ -458,10 +633,37 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     const i = process.argv.indexOf(`--${n}`);
     return i > 0 ? process.argv[i + 1] : d;
   };
+  if (process.argv.includes('--lister')) {
+    // Pour ajouter une préfecture : ce que la découverte trouve, sans rien lire ni payer.
+    for (const dep of arg('departements', '03').split(',')) {
+      for (const annee of arg('annees', String(new Date().getFullYear())).split(',').map(Number)) {
+        const l = await listerFascicules(dep, annee);
+        console.log(`${dep} ${annee} : ${l.length} fascicules non nominatifs`);
+        for (const f of [...l.slice(0, 3), ...l.slice(-2)]) console.log(`  ${f.id}  ${f.url}`);
+      }
+    }
+    process.exit(0);
+  }
+  const modele = arg('modele', '') || process.env.RAA_MODELE || 'claude-opus-5-5';
+  if (process.argv.includes('--essai')) {
+    await essayer(modele, Number(arg('plafond', '2')), Number(arg('limite', '1000')), console.log);
+    console.log('\n' + comparer(modele));
+    process.exit();
+  }
   if (process.argv.includes('--lire')) {
     const deps = arg('departements', '03').split(',');
     const annees = arg('annees', String(new Date().getFullYear())).split(',').map(Number);
-    await lire(deps, annees, Number(arg('plafond', '2')), Number(arg('limite', '1000')), process.env.RAA_MODELE || 'claude-opus-5-5', console.log);
+    // « --deja fichier » : les fascicules lus dans une PR de lecture pas encore fusionnée, un par ligne.
+    const fichierDeja = arg('deja', '');
+    const deja = new Set(
+      fichierDeja && existsSync(fichierDeja)
+        ? readFileSync(fichierDeja, 'utf8')
+            .split('\n')
+            .map((l) => l.trim().replace(/^donnees\/raa\//, '').replace(/\.json$/, ''))
+            .filter(Boolean)
+        : [],
+    );
+    await lire(deps, annees, Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja);
   }
   emettreRaa(join(RACINE, 'public', 'territoires'), console.log);
 }

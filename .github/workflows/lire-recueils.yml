@@ -30,6 +30,16 @@ on:
       limite:
         description: "Nombre maximal de fascicules"
         default: "1000"
+      modele:
+        description: "Modèle (vide : la variable RAA_MODELE, sinon claude-opus-5-5)"
+        type: choice
+        options: ["", claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
+        default: ""
+      mode:
+        description: "lire : les fascicules nouveaux ; essai : relire les fascicules déjà lus avec le modèle choisi, et comparer"
+        type: choice
+        options: [lire, essai]
+        default: lire
 
 permissions:
   contents: write
@@ -97,11 +107,22 @@ jobs:
             renouvellement=$!
             trap 'kill $renouvellement 2>/dev/null' EXIT
           fi
-          npx tsx scripts/raa-emettre.ts --lire \
-            --departements "${{ inputs.departements }}" \
-            --annees "${{ inputs.annees }}" \
-            --plafond "${{ inputs.plafond }}" \
-            --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
+          if [ "${{ inputs.mode }}" = "essai" ]; then
+            npx tsx scripts/raa-emettre.ts --essai --modele "${{ inputs.modele }}" \
+              --plafond "${{ inputs.plafond }}" --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
+          else
+            # Les fascicules déjà lus dans une PR de lecture pas encore fusionnée : on ne les paie pas deux fois.
+            git fetch -q origin '+refs/heads/recueils/*:refs/remotes/origin/recueils/*' || true
+            for b in $(git for-each-ref --format='%(refname)' refs/remotes/origin/recueils/); do
+              git ls-tree -r --name-only "$b" -- donnees/raa
+            done | sort -u > deja-lus.txt
+            echo "$(wc -l < deja-lus.txt) fascicules déjà lus dans des PR de lecture ouvertes."
+            npx tsx scripts/raa-emettre.ts --lire --deja deja-lus.txt --modele "${{ inputs.modele }}" \
+              --departements "${{ inputs.departements }}" \
+              --annees "${{ inputs.annees }}" \
+              --plafond "${{ inputs.plafond }}" \
+              --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
+          fi
 
       # Même après un échec de la lecture : les fascicules déjà lus sont payés, ils ne se perdent pas.
       - name: Contrôler
@@ -116,7 +137,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ github.event.repository.default_branch }}
         run: |
-          if [ -z "$(git status --porcelain donnees/raa)" ]; then
+          if [ -z "$(git status --porcelain donnees/raa donnees/raa-essai)" ]; then
             echo "::notice::Aucun fascicule nouveau : rien à proposer."
             exit 0
           fi
@@ -125,7 +146,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branche"
-          git add donnees/raa
+          git add donnees/raa donnees/raa-essai 2>/dev/null || git add donnees/raa
           git commit -q -m "Recueils d'actes : lecture du $jour"
           git push -q origin "$branche"
           {
@@ -133,9 +154,13 @@ jobs:
             echo
             echo "Chaque fichier de \`donnees/raa/\` est un fascicule lu une fois : les actes gardés, ceux que le contrôle a écartés et pourquoi, le modèle et le coût. La page de commune les montre à l'ingestion suivante."
             echo
-            echo '```'
-            sed 's/\x1b\[[0-9;]*m//g' lecture.log | tail -60
-            echo '```'
+            if [ "${{ inputs.mode }}" = "essai" ]; then
+              sed -n '/^## /,$p' lecture.log
+            else
+              echo '```'
+              sed 's/\x1b\[[0-9;]*m//g' lecture.log | tail -60
+              echo '```'
+            fi
           } > corps.md
           cat corps.md >> "$GITHUB_STEP_SUMMARY"
           if ! gh pr create --base "${BASE}" --head "$branche" \
