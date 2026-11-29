@@ -1,0 +1,50 @@
+{
+ "id": "03-2026-217",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21348/145228/file/recueil-03-2026-217-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "ea1504625921b0485f6758f9c2b95a46d90d8850495c58d1456663eaad69c519",
+ "publie": "2026-11-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0409,
+ "pages": 17,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-10-20-00011",
+   "service": "Préfecture de l'Allier",
+   "nature": "autre",
+   "objet": "Extrait du décret n° 2026-969 du 20 octobre 2026 accordant à la société IMERYS BEAUVOIR l'octroi de la concession de mines de lithium, étain, tantale et niobium dite de \"Beauvoir\"",
+   "source": "texte",
+   "date": "2026-10-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-10-30-00009",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "fixant le barème départemental des suspensions administratives du permis de conduire",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-11-30-00001",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Extrait de la décision N°2026-23-0065 Portant délégation de signature aux directeurs des délégations départementales",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

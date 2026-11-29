@@ -1,0 +1,47 @@
+{
+ "id": "03-2026-220",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21363/145346/file/recueil-03-2026-220-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "ef05154d4caf72152ee452c346fc25a29d4963082df4b519096d270275a21a0f",
+ "publie": "2026-11-05",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0125,
+ "pages": 6,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-10-29-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "extraits des arrêtés n°2254/2026 à n°2258/2026 autorisant l'enregistrement audiovisuel des interventions des agents de police municipale de la commune de Bellerive sur Allier, Moulins, Saint-Pourçain sur Sioule, Yzeure et Montluçon",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [
+    [
+     "03023",
+     "texte"
+    ],
+    [
+     "03190",
+     "texte"
+    ],
+    [
+     "03254",
+     "texte"
+    ],
+    [
+     "03321",
+     "texte"
+    ],
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "03-2026-211",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21328/145095/file/recueil-03-2026-211-recueil-des-actes-administratifs-special_montlucon.pdf",
+ "sha256": "c2c699a83143c5a6f8ebb8f382f6ca5056d0c1cece7dadb42ab6cf8f733b2afd",
+ "publie": "2026-10-30",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0136,
+ "pages": 5,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "03-2026-10-30-00006",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "interdisant le regroupement à caractère revendicatif de plus de cinq personnes dans le centre-ville de Montluçon le samedi 31 octobre 2026",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

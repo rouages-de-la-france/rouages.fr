@@ -1,0 +1,77 @@
+{
+ "id": "03-2026-219",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21361/145336/file/recueil-03-2026-219-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "83511b026b77d9eae95b1ec094473ba6c509aa50ff9556462e6cbeb4621be84c",
+ "publie": "2026-11-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0976,
+ "pages": 28,
+ "scannees": 26,
+ "actes": [
+  {
+   "numero": "03-2026-11-04-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP Montluçon anti regroupement",
+   "source": "titre",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-11-04-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP Moulins anti regroupement",
+   "source": "titre",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "03-2026-11-04-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP Vichy anti regroupement",
+   "source": "titre",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "03-2026-11-04-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "AP diverses interdictions communaute agglo 8 novembre",
+   "source": "titre",
+   "date": "2026-11-04",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  }
+ ],
+ "ecartes": []
+}

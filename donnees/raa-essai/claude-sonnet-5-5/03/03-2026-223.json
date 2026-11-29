@@ -1,0 +1,65 @@
+{
+ "id": "03-2026-223",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/21378/145476/file/recueil-03-2026-223-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "3dc3bd1ebfde44ef15503b62f5f376e2de4fbf7830666fe88225177d20717301",
+ "publie": "2026-11-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0256,
+ "pages": 11,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "03-2026-11-07-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté interdisant le regroupement à caractère revendicatif dans le centre ville de Montluçon du jeudi 5 au dimanche 8 novembre",
+   "source": "texte",
+   "date": "2026-11-07",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-11-07-00006",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté interdisant le regroupement à caractère revendicatif dans le centre ville de Moulins du jeudi 5 au dimanche 8 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-07",
+   "communes": [
+    [
+     "03190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "03-2026-11-07-00005",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté interdisant le regroupement à caractère revendicatif dans le centre ville de Vichy du jeudi 5 au dimanche 8 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-07",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}
