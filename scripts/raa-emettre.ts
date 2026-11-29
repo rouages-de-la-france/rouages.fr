@@ -177,6 +177,7 @@ export async function listerFascicules(dep: string, annee: number): Promise<Fasc
     if (/\.pdf$/i.test(new URL(l.url).pathname) && !/nominatif/i.test(l.url + ' ' + l.texte)) pdfs.set(l.url, l.texte);
   };
   const vues = new Set<string>();
+  let injoignables = 0;
   const accueil = liens(await lirePage(racine), racine);
   let pagesAnnee = accueil.filter((l) => sous(l.url, chemin) && (l.url.includes(String(annee)) || l.texte.includes(String(annee)))).map((l) => l.url);
   if (!pagesAnnee.length) pagesAnnee = [racine];
@@ -192,6 +193,7 @@ export async function listerFascicules(dep: string, annee: number): Promise<Fasc
     try {
       ici = liens(await lirePage(u), u);
     } catch {
+      injoignables++;
       continue;
     }
     const avant = pdfs.size;
@@ -218,6 +220,10 @@ export async function listerFascicules(dep: string, annee: number): Promise<Fasc
       else if (fille || (profondeur === 0 && sous(l.url, cheminIci + '/') && l.url.includes(String(annee)))) file.push({ u: l.url, profondeur: profondeur + 1 });
     }
   }
+  // Aucun PDF et des pages qui n'ont pas répondu : c'est le site qui refuse, pas une année vide.
+  // Le dire en erreur, sinon la lecture passe pour réussie (Aveyron, Côte-d'Or, Haute-Vienne,
+  // Allier depuis GitHub, le 29 novembre 2026 : « 0 fascicules »).
+  if (!pdfs.size && injoignables) throw new Error(`${injoignables} page(s) de la liste sans réponse, aucun fascicule trouvé`);
   const vus = new Map<string, Fascicule>();
   for (const url of pdfs.keys()) {
     const fichier = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '');
