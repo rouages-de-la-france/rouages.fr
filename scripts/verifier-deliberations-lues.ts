@@ -67,12 +67,19 @@ ok(seanceVerifiee('2026-09-28', OCR) === '2026-09-28', 'une date de séance lue 
 ok(seanceVerifiee('2026-09-29', OCR) === '', 'une date de séance absente de Tesseract est retirée');
 ok(seanceVerifiee('2026-07-28', ['Liste délibération CM 7 du 28.07.26']) === '2026-07-28', 'une date en chiffres (28.07.26) est retrouvée');
 
-// Le robots.txt : refus général, refus des robots d'intelligence artificielle (comme Châtel-Montagne), ouvert.
+// Le robots.txt : refus général, refus des robots d'intelligence artificielle, ouvert.
 const SQUARESPACE = 'User-agent: AI2Bot\nUser-agent: anthropic-ai\nUser-agent: ClaudeBot\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: *\nDisallow: /config\n';
 ok(acces(SQUARESPACE, '/') === 'robots-ia', 'un site qui refuse les robots d’intelligence artificielle est bloqué');
 ok(acces('User-agent: *\nDisallow: /\n', '/deliberations') === 'robots', 'un site qui refuse tous les robots est bloqué');
 ok(acces('User-agent: *\nDisallow: /modules/\nDisallow: /reservation/\n', '/liste-des-deliberations-de-la-commune') === 'ouvert', 'le robots.txt du Mayet-de-Montagne laisse lire les délibérations');
 ok(acces('', '/') === 'ouvert', 'sans robots.txt, le site est ouvert');
+// Châtel-Montagne : les robots d'intelligence artificielle et « * » forment un seul groupe, qui ne refuse que /config…
+ok(acces('User-agent: GPTBot\nUser-agent: ClaudeBot\nUser-agent: *\nDisallow: /config\nDisallow:/*?author=*\n', '/publicite-des-actes') === 'ouvert', 'des robots nommés dans le groupe de « * » ne sont pas refusés pour autant');
+// Des motifs à joker dans le groupe général (« /*?author=* ») ne refusent pas tout le site.
+const JOKERS = SQUARESPACE.replace('Disallow: /config\n', 'Disallow: /config\nDisallow:/*?author=*\nDisallow: /account$\n');
+ok(acces(JOKERS, '/') === 'robots-ia', 'un motif à joker du groupe général ne vaut pas refus de tout le site');
+ok(acces('User-agent: *\nDisallow:/*?author=*\n', '/page?author=3') === 'robots', 'un motif à joker refuse les chemins qu’il décrit');
+ok(acces('User-agent: *\nDisallow: /account$\n', '/account/x') === 'ouvert', '« $ » arrête le motif à la fin du chemin');
 
 ok(
   pdfsDe('<a href="/userfile/a.pdf">x</a> <a href=\'https://autre.fr/b.PDF?v=2\'>y</a> <a href="/c.pdf">', 'https://www.exemple.fr/page').join() ===

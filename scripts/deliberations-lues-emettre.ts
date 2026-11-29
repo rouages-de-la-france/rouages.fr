@@ -60,8 +60,10 @@ export const COMMUNES: Record<string, { site: string; pages: string[] }> = {
     site: 'https://www.le-mayet-de-montagne.fr',
     pages: ['/liste-des-deliberations-de-la-commune', '/proces-verbaux-de-la-commune'],
   },
-  // Châtel-Montagne : son robots.txt refuse les robots d'intelligence artificielle.
-  '03066': { site: 'https://www.chatel-montagne.fr', pages: ['/'] },
+  // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
+  // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
+  // (« /publicite-des-actes ») sont des fichiers Google Drive qu'un script affiche :
+  // la page n'a aucun lien vers un PDF à lire (constaté le 29 novembre 2026).
 };
 
 const PRIX: Record<string, [number, number]> = {
@@ -103,7 +105,10 @@ export function acces(robots: string, chemin: string): Acces {
       if (g && cle === 'disallow' && val) g.refus.push(val);
     }
   }
-  const refuse = (x: { refus: string[] }) => x.refus.some((r) => chemin.startsWith(r.replace(/\*.*$/, '')));
+  // Un motif de robots.txt : un préfixe, où « * » vaut n'importe quelle suite et « $ » la fin du chemin.
+  const motif = (r: string) =>
+    new RegExp('^' + r.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$'));
+  const refuse = (x: { refus: string[] }) => x.refus.some((r) => motif(r).test(chemin));
   if (groupes.some((x) => x.agents.includes('*') && refuse(x))) return 'robots';
   if (groupes.some((x) => x.agents.some((a) => ROBOTS_IA.includes(a)) && refuse(x))) return 'robots-ia';
   return 'ouvert';
@@ -501,7 +506,8 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
     }
   }
-  sortie.d = [...parCle.values()].sort((a, b) => b[0].localeCompare(a[0]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
+  // Dans une séance, par numéro ; une délibération dont le numéro n'a pas été retrouvé, à la fin.
+  sortie.d = [...parCle.values()].sort((a, b) => b[0].localeCompare(a[0]) || Number(!a[1]) - Number(!b[1]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
   return sortie;
 }
 
@@ -512,6 +518,8 @@ export function emettreDeliberationsLues(sortie: string, dire: (m: string) => vo
   for (const code of readdirSync(DONNEES)) {
     const f = join(DONNEES, code, 'commune.json');
     if (!existsSync(f)) continue;
+    // Une commune retirée de COMMUNES ne s'affiche plus, quel que soit son état passé.
+    if (!COMMUNES[code]) continue;
     const fiche = JSON.parse(readFileSync(f, 'utf8')) as CommuneLue;
     const docs = readdirSync(join(DONNEES, code))
       .filter((x) => x.endsWith('.json') && x !== 'commune.json')
