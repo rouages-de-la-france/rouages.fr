@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-11-041-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/system/files/2026-11/recueil-18-2026-11-041-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2027%20novembre%202026.pdf",
+ "sha256": "c22f1f02dcfdb5576535c855189d4413ecd820ce01aa708747f173391d7657da",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0177,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-27-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d'une habilitation d'un opérateur funéraire",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [
+    [
+     "18197",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-27-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblements automobiles non déclarés sur la voie publique dans le département du Cher dès sa publication jusqu'au lundi 30 novembre 2026 à 12h00",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-08-026-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44706/341857/file/recueil-18-2026-08-026-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2020%20ao%C3%BBt%202026.pdf",
+ "sha256": "635ef610553c0ce5580227227c2d0a1e8ec2e77a73942a4abd2392dcb7fb2357",
+ "publie": "2026-08-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0182,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-08-16-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation temporaire au titre de l'article R 1321-9 du Code de la santé publique d'utiliser l'eau du captage n° 2 des Ardillers situé sur la commune de Barlieu pour la production et la distribution au public d'eau destinée à la consommation humaine du SIAEP de Barlieu",
+   "source": "texte",
+   "date": "2026-08-16",
+   "communes": [
+    [
+     "18022",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-20-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire d'un rassemblement festif à caractère musical (teknival, réunion festive, rave ou free-party) et interdiction de circulation des véhicules transportant du matériel de sons à destination de ces rassemblements dans le département du Cher",
+   "source": "texte",
+   "date": "2026-08-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-07-022-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44353/339411/file/recueil-18-2026-07-022-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2016%20juillet%202026.pdf",
+ "sha256": "3cf9265e18be1e91a68515d0245390427c18bed9972170dc162000625972f888",
+ "publie": "2026-07-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0235,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-16-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire d’un rassemblement festif à caractère musical (teknival, réunion festive, rave ou free-party) et interdiction de circulation des véhicules transportant du matériel de sons à destination de ces rassemblements dans le département du Cher",
+   "source": "texte",
+   "date": "2026-07-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-07-16-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-07-16",
+   "communes": [
+    [
+     "18018",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

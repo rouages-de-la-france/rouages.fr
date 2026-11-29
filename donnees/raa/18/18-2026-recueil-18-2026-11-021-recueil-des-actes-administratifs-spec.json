@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-11-021-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45174/345217/file/recueil-18-2026-11-021-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "4146b21ac6fe8e9534efcd9ebcba1774e3edd66ec80e565578ecfeaa9a168436",
+ "publie": "2026-11-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0294,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-13-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblements non déclarés sur la voie publique en centre-ville de Bourges, le 17 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-13-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Interdisant temporairement la vente, le transport et l'utilisation d'articles pyrotechniques, d'hydrocarbure au détail, d'acides, de produits inflammables, chimiques ou explosifs dans le département du Cher le mardi 17 novembre 2026 de 06h00 à 23h00.",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

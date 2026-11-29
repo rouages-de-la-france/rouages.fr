@@ -1,0 +1,97 @@
+{
+ "id": "18-2026-recueil-18-2026-05-008-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43744/335347/file/recueil-18-2026-05-008-recueil-des-actes-administratifs-special-publi%C3%A9%20le%204%20mai%202026.pdf",
+ "sha256": "d2fabe027b7daf022e3fd1d5ed9869b9016ec722c50d1d739859ac974c2599af",
+ "publie": "2026-05-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0484,
+ "pages": 22,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "18-2026-05-04-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant convocation des électeurs de la commune de La Chapelotte les dimanches 14 et 21 juin 2026 et fixant les délais et les modalités de dépôt des candidatures",
+   "source": "texte",
+   "date": "2026-05-04",
+   "communes": [
+    [
+     "18051",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-05-04-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant répartition du nombre des jurés devant composer la liste du jury criminel du département du Cher pour l’année 2027",
+   "source": "texte",
+   "date": "2026-05-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-05-04-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-04",
+   "communes": [
+    [
+     "18027",
+     "image"
+    ],
+    [
+     "18072",
+     "image"
+    ],
+    [
+     "18175",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "18-2026-05-04-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant autorisation de modification d’installation d’un système de vidéoprotection pour la commune de LURY SUR ARNON",
+   "source": "texte",
+   "date": "2026-05-04",
+   "communes": [
+    [
+     "18134",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "18-2026-05-04-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Accordant la médaille d’honneur des sapeurs-pompiers",
+   "source": "texte",
+   "date": "2026-05-04",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 18
+  }
+ ],
+ "ecartes": []
+}

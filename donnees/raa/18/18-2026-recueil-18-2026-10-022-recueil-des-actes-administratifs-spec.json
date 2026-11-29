@@ -1,0 +1,48 @@
+{
+ "id": "18-2026-recueil-18-2026-10-022-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45030/344210/file/recueil-18-2026-10-022-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2020%20octobre%202026.pdf",
+ "sha256": "0725d2e2032b5df717ebc95fb2f90267760c036de07579b2f2350a58d782a3f3",
+ "publie": "2026-10-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0136,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-19-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de pénétrer sur les propriétés privées dans le cadre d’une pour la restauration de la continuité écologique et la restauration morphologique de l’Herbon",
+   "source": "texte",
+   "date": "2026-10-19",
+   "communes": [
+    [
+     "18140",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "délais et les modalités de dépôt des candidatures aux élections municipal partielle intégrale de saint-amand-montrond",
+   "source": "texte",
+   "date": "2026-10-20",
+   "communes": [
+    [
+     "18197",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-08-023-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44688/341745/file/recueil-18-2026-08-023-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2018%20ao%C3%BBt%202026.pdf",
+ "sha256": "b81d26f7cc1a0128c1989c55576d1e0011367dbb06e5ea6b72381bcd13d742e9",
+ "publie": "2026-08-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.018,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-08-14-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation individuelle à titre temporaire à l’interdiction de circulation des véhicules de transport de marchandises à certaines périodes pour les véhicules de plus de 7,5 tonnes de PTAC exploités par l’entreprise SAS ALABEURTHE",
+   "source": "texte",
+   "date": "2026-08-14",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-18-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation temporaire des activités relatives aux travaux forestiers sur la commune de Saint-Georges-de-Poisieux",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "18209",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

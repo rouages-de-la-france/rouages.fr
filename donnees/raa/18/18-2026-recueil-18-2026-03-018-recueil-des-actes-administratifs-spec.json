@@ -1,0 +1,48 @@
+{
+ "id": "18-2026-recueil-18-2026-03-018-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43465/333288/file/recueil-18-2026-03-018-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2025%20mars%202026.pdf",
+ "sha256": "3fe175f4a5be116068438cea54d9eaa8b222b3036184ee228f2db1e33ecf9b30",
+ "publie": "2026-03-25",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0081,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-03-24-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation d'organiser le 30ème Trial national sur la commune de Quantilly",
+   "source": "texte",
+   "date": "2026-03-24",
+   "communes": [
+    [
+     "18189",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-03-24-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation d'organiser la 1ère manche région limousin - SAVIGNY EN SANCERRE",
+   "source": "texte",
+   "date": "2026-03-24",
+   "communes": [
+    [
+     "18246",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

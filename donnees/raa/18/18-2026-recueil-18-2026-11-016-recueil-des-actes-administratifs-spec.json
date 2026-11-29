@@ -1,0 +1,89 @@
+{
+ "id": "18-2026-recueil-18-2026-11-016-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45161/345138/file/recueil-18-2026-11-016-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2010%20novembre%202026.pdf",
+ "sha256": "8e3ba660443dbd503608c2ff9e7113b8ad66a7bb30359eec072db83c391c024d",
+ "publie": "2026-11-10",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0394,
+ "pages": 18,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-10-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de SAINT FLORENT SUR CHER, CIVRAY, SAINT CAPRAIS et VILLENEUVE SUR CHER",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "18207",
+     "texte"
+    ],
+    [
+     "18066",
+     "texte"
+    ],
+    [
+     "18201",
+     "texte"
+    ],
+    [
+     "18285",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-10-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de MASSAY, DAMPIERRE EN GRACAY, GENOUILLY et NOHANT EN GRACAY",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "18140",
+     "texte"
+    ],
+    [
+     "18085",
+     "texte"
+    ],
+    [
+     "18100",
+     "texte"
+    ],
+    [
+     "18167",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-11-10-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de rassemblements non déclarés sur la voie publique en centre-ville de Bourges, le 14 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

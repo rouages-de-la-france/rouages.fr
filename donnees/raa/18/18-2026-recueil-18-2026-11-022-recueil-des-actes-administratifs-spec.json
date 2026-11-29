@@ -1,0 +1,116 @@
+{
+ "id": "18-2026-recueil-18-2026-11-022-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45179/345242/file/recueil-18-2026-11-022-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2016%20novembre%202026.pdf",
+ "sha256": "b49e1de7b74bd009ba6f67bacd0b513df350e428722c9d83bf088073b6c15c8f",
+ "publie": "2026-11-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0365,
+ "pages": 21,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-10-00006",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant délégation de signature au directeur départemental de l'agence régionale de santé du Cher N°2026-DG-DS18-0002",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-16-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de CHATEAUNEUF SUR CHER, CHAVANNES, CORQUOY, CREZANCAY SUR CHER, SAINT LOUP DES CHAUMES, SAINT SYMPHORIEN, SAINTE LUNAISE, SERRUELLES et VENESMES",
+   "source": "texte",
+   "date": "2026-11-16",
+   "communes": [
+    [
+     "18058",
+     "texte"
+    ],
+    [
+     "18063",
+     "texte"
+    ],
+    [
+     "18073",
+     "texte"
+    ],
+    [
+     "18078",
+     "texte"
+    ],
+    [
+     "18221",
+     "texte"
+    ],
+    [
+     "18236",
+     "texte"
+    ],
+    [
+     "18250",
+     "texte"
+    ],
+    [
+     "18273",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "18-2026-11-16-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de BRINAY, CERBOIS, MEREAU, LAZENAY, LIMEUX, LURY-SUR-ARNON, PREUILLY et QUINCY",
+   "source": "texte",
+   "date": "2026-11-16",
+   "communes": [
+    [
+     "18036",
+     "texte"
+    ],
+    [
+     "18044",
+     "texte"
+    ],
+    [
+     "18148",
+     "texte"
+    ],
+    [
+     "18124",
+     "texte"
+    ],
+    [
+     "18128",
+     "texte"
+    ],
+    [
+     "18134",
+     "texte"
+    ],
+    [
+     "18186",
+     "texte"
+    ],
+    [
+     "18190",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

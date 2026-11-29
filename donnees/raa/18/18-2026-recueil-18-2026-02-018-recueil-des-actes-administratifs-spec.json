@@ -1,0 +1,38 @@
+{
+ "id": "18-2026-recueil-18-2026-02-018-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43146/331024/file/recueil-18-2026-02-018-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2017%20f%C3%A9vrier%202026.pdf",
+ "sha256": "93ed673b8b018d7b8b7329de9fdf5f67456f81c8dad45915a6f2bbeaabe23c5a",
+ "publie": "2026-02-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0214,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-02-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant composition de la liste des médecins agréés généralistes et spécialistes du département du Cher",
+   "source": "texte",
+   "date": "2026-02-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-02-17-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant délégation de signature à [nom retiré], directeur départemental des territoires de la Nièvre, en matière de police de l'eau, de la navigation, de la pêche et de gestion du domaine public fluvial de l'axe ligérien dans le département du Cher",
+   "source": "texte",
+   "date": "2026-02-17",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

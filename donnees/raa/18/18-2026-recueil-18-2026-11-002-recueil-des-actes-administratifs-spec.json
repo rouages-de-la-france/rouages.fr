@@ -1,0 +1,39 @@
+{
+ "id": "18-2026-recueil-18-2026-11-002-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45108/344772/file/recueil-18-2026-11-002-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2003%20novembre%202026.pdf",
+ "sha256": "10846e3fc34ddbab24b1f721fdd6fbef5e5f737869d7bf42077cd399759c27c8",
+ "publie": "2026-11-03",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0069,
+ "pages": 7,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-02-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant prolongation de l'autorisation de mesures administratives de régulation de sangliers sur les communes de BOURGES, PLAIMPIED GIVAUDINS et TROUY",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ],
+    [
+     "18180",
+     "texte"
+    ],
+    [
+     "18267",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

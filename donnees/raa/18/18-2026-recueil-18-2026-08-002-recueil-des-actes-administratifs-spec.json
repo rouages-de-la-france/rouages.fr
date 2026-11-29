@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-08-002-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44550/340744/file/recueil-18-2026-08-002-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2003%20ao%C3%BBt%202026.pdf",
+ "sha256": "b72a9f6efceab27620f1187145d8caca4eff6a670da60deb9258ee388d39c6ab",
+ "publie": "2026-08-03",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0244,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-08-03-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "Délégation de signature Pôle de Recouvrement Spécialisé du CHER",
+   "source": "texte",
+   "date": "2026-08-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-07-31-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté 2026 1093 portant convocation des électeurs et déroulement des opérations électorales pour le renouvellement partiel des juges au tribunal de commerce de Bourges",
+   "source": "texte",
+   "date": "2026-07-31",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

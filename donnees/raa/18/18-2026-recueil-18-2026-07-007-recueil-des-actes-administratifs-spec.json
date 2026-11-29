@@ -1,0 +1,67 @@
+{
+ "id": "18-2026-recueil-18-2026-07-007-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44247/338733/file/recueil-18-2026-07-007-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2006%20juillet%202026.pdf",
+ "sha256": "609b018270362bfef764e313b40f563170056a2a131ca2717fdc282c80ac9873",
+ "publie": "2026-07-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0778,
+ "pages": 49,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-06-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant subdélégation de signature à certains agents de la direction départementale des territoires du Cher",
+   "source": "texte",
+   "date": "2026-07-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-07-06-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant subdélégation de signature pour l’ordonnancement secondaire des recettes et des dépenses imputées sur les différents programmes et sur les titres 2, 3, 5 et 6 à certains agents de la direction départementale des territoires du Cher",
+   "source": "texte",
+   "date": "2026-07-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 30
+  },
+  {
+   "numero": "18-2026-07-03-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation pour destruction de gîtes potentiels pour les chiroptères et pour 34 espèces d'oiseaux arboricoles dans le cadre d'abattages d'arbres sur un linéaire d'un kilomètre environ, le long du canal latéral à la Loire, sur la commune de Cuffy, accordé à Voies Navigables de France",
+   "source": "texte",
+   "date": "2026-07-03",
+   "communes": [
+    [
+     "18082",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 36
+  },
+  {
+   "numero": "18-2026-05-19-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], Préfet du CHER, pour l'ordonnancement secondaire des recettes et des dépenses imputées sur les BOP 113 \"Paysages, eau et biodiversité\" plan Loire grandeur nature et 181 \"Prévention des risques\" Plan Loire Grandeur Nature",
+   "source": "texte",
+   "date": "2026-05-19",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 45
+  }
+ ],
+ "ecartes": []
+}

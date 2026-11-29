@@ -1,0 +1,80 @@
+{
+ "id": "18-2026-recueil-18-2026-10-024-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45037/344250/file/recueil-18-2026-10-024-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2022%20octobre%202026.pdf",
+ "sha256": "b1ead7b64965ae7c0c054727c10a641bccb03eaddcb0faeec76015910e5a89f9",
+ "publie": "2026-10-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0226,
+ "pages": 20,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-22-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de CULAN et SIDIAILLES",
+   "source": "texte",
+   "date": "2026-10-22",
+   "communes": [
+    [
+     "18083",
+     "texte"
+    ],
+    [
+     "18252",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-22-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de ARGENT SUR SAULDRE et BLANCAFORT",
+   "source": "texte",
+   "date": "2026-10-22",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ],
+    [
+     "18030",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-10-21-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature du délégué de l'Agence Nationale pour la Rénovation Urbaine à l'un ou plusieurs de ses collaborateurs",
+   "source": "texte",
+   "date": "2026-10-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "18-2026-10-21-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Décision de nomination du délégué adjoint et de délégation de signature du délégué de l'Agence nationale de l'habitat à l'un ou plusieurs de ses collaborateurs",
+   "source": "texte",
+   "date": "2026-10-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

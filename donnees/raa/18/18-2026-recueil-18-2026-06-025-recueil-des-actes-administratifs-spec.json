@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-06-025-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44137/338080/file/recueil-18-2026-06-025-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2024%20juin%202026.pdf",
+ "sha256": "2df708aac261a5c267ad5232b6e8df3113627708948b58105557fd35d133f4d0",
+ "publie": "2026-06-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0206,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-06-24-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant modification d’une autorisation à assurer des missions de gardiennage sur la voie publique à Menetou-Salon, du 26 au 28 juin 2026 dans le cadre du Festival A la Rue",
+   "source": "texte",
+   "date": "2026-06-24",
+   "communes": [
+    [
+     "18145",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-06-24-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Autorisant la captation, l'enregistrement et la transmission d'images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-06-24",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

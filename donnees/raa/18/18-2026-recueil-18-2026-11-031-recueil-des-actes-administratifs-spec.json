@@ -1,0 +1,80 @@
+{
+ "id": "18-2026-recueil-18-2026-11-031-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/system/files/2026-11/recueil-18-2026-11-031-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2020%20novembre%202026.pdf",
+ "sha256": "738eb9693fbc43c3dc9dbd9824f9105650741b81722dfb95085cf34fe5ce8702",
+ "publie": "2026-11-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0411,
+ "pages": 23,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-11-20-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de LE NOYER, JARS et SENS BEAUJEU",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [
+    [
+     "18168",
+     "texte"
+    ],
+    [
+     "18117",
+     "texte"
+    ],
+    [
+     "18249",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-11-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur la commune de SAINT HILAIRE EN LIGNIERES",
+   "source": "texte",
+   "date": "2026-11-20",
+   "communes": [
+    [
+     "18216",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-11-19-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant subdélégation de signature du directeur régional de l'environnement, de l'aménagement et du logement de la région Centre-Val de Loire par intérim [nom retiré]",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "18-2026-11-19-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "modifiant composition de la commission départementale de coopération intercommunale (CDCI)",
+   "source": "texte",
+   "date": "2026-11-19",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

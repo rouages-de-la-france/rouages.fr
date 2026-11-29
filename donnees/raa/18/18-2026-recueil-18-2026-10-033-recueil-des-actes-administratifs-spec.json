@@ -1,0 +1,47 @@
+{
+ "id": "18-2026-recueil-18-2026-10-033-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45098/344700/file/recueil-18-2026-10-033-recueil-des-actes-administratifs-specialpubli%C3%A9%20le%2029%20octobre%202026.pdf",
+ "sha256": "a42ef31462c7641b7331c8629749a34e707f5c99dc96e0ab29b54603748d4aec",
+ "publie": "2026-10-29",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0205,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-28-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes d'AUBIGNY SUR NERE et SAINTE-MONTAINE",
+   "source": "texte",
+   "date": "2026-10-28",
+   "communes": [
+    [
+     "18015",
+     "texte"
+    ],
+    [
+     "18227",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-29-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Interdisant temporairement la vente, le transport et l’utilisation d'articles pyrotechniques, d'hydrocarbure au détail, d'acides, de produits inflammables, chimiques ou explosifs dans le département du Cher du 30 octobre 2026 au 02 novembre 2026.",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-10-013-recueil-des-actes-administratifs-publ",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44978/343798/file/recueil-18-2026-10-013-recueil-des-actes-administratifs%20publi%C3%A9%20le%2008%20octobre%202026.pdf",
+ "sha256": "1ebba337e463a4fdae5d868f60634f04ddb1209106913c58ad7d823a80abb32f",
+ "publie": "2026-10-08",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0147,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-06-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant organisation de la direction départementale des territoires du Cher",
+   "source": "texte",
+   "date": "2026-10-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-01-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant une récompense pour acte de courage et de dévouement pour l'incendie du 14 juillet à LADAPT",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

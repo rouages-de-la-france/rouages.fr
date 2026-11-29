@@ -1,0 +1,69 @@
+{
+ "id": "18-2026-recueil-18-2026-08-021-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44680/341689/file/recueil-18-2026-08-021-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2017%20ao%C3%BBt%202026.pdf",
+ "sha256": "0de8a71f9ae4fb8bff67f2c7e65926fdb06241026899b46a03d87ab428a80ff0",
+ "publie": "2026-08-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0326,
+ "pages": 13,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "18-2026-08-13-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-08-13",
+   "communes": [
+    [
+     "18049",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-08-17-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-08-17",
+   "communes": [
+    [
+     "18255",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-08-14-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation temporaire des activités relatives aux travaux forestiers pour les communes de Nançay et Neuvy-sur-Barangeon",
+   "source": "texte",
+   "date": "2026-08-14",
+   "communes": [
+    [
+     "18159",
+     "texte"
+    ],
+    [
+     "18165",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

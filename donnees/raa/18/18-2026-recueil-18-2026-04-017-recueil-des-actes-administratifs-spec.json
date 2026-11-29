@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-04-017-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43664/334751/file/recueil-18-2026-04-017-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2028%20avril%202026.pdf",
+ "sha256": "d0774efbc3cf2c86376e40e04916e5f14962ce49a1588adb022941174b1c2c14",
+ "publie": "2026-04-28",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0165,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-04-27-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation d'utiliser de l'eau provenant du captage des Romillons en vue de la consommation humaine pour la production et la distribution par un réseau public au bénéfice de la commune d'Argent-sur-Sauldre",
+   "source": "texte",
+   "date": "2026-04-27",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-04-28-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "réglementant la vente, la détention et la consommation de protoxyde d’azote sur la voie publique",
+   "source": "texte",
+   "date": "2026-04-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  }
+ ],
+ "ecartes": []
+}

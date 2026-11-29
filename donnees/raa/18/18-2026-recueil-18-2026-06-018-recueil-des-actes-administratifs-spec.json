@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-06-018-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44087/337729/file/recueil-18-2026-06-018-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2018%20juin%202026.pdf",
+ "sha256": "9fe4da15bb3c20581405cbb48da102359f6d198df51f5ce96f5cd9308431ef73",
+ "publie": "2026-06-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0624,
+ "pages": 35,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-06-18-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Constatant le franchissement du seuil d’alerte ou du seuil d’alerte renforcée sur certains cours d’eau et appliquant une limitation provisoire de certains usages de l’eau sur certains bassins versants",
+   "source": "texte",
+   "date": "2026-06-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-06-16-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "prescrivant l’ouverture d’une enquête publique relative au projet de réalisation d’une centrale photovoltaïque - Commune de Bourges (18000) - Lieu-dit \"Port-Sec\"",
+   "source": "texte",
+   "date": "2026-06-16",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 31
+  }
+ ],
+ "ecartes": []
+}

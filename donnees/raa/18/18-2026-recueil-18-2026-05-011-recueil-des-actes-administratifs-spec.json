@@ -1,0 +1,39 @@
+{
+ "id": "18-2026-recueil-18-2026-05-011-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/43751/335393/file/recueil-18-2026-05-011-recueil-des-actes-administratifs-sp%C3%A9cial%20publi%C3%A9%20le%2005%20mai%202026.pdf",
+ "sha256": "cb5a54c8c8938eca61d0f4865b48488910377a7842944136aba2073aa87abe3f",
+ "publie": "2026-05-05",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0118,
+ "pages": 6,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-05-05-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction temporaire de transport d’aéronefs circulant sans personne à bord et de survol sur le territoire des communes de Cornusse, Bengy-sur-Craon et Ourouer-les Bourdelins du mardi 05 mai 2026 au mercredi 06 mai 2026",
+   "source": "texte",
+   "date": "2026-05-05",
+   "communes": [
+    [
+     "18072",
+     "texte"
+    ],
+    [
+     "18027",
+     "texte"
+    ],
+    [
+     "18175",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  }
+ ],
+ "ecartes": []
+}

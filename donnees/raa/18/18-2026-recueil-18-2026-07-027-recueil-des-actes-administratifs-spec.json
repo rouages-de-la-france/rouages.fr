@@ -1,0 +1,106 @@
+{
+ "id": "18-2026-recueil-18-2026-07-027-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44370/339507/file/recueil-18-2026-07-027-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2017%20juillet%202026.pdf",
+ "sha256": "1b4135ad1a9492af380547dce35402738b55a7bf6172b72d8ca7f89d2a5b5946",
+ "publie": "2026-07-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0399,
+ "pages": 21,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-16-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant abrogation des restrictions des activités relatives aux travaux agricoles dans le département du Cher",
+   "source": "texte",
+   "date": "2026-07-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-07-16-00010",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant abrogation de la fermeture temporaire des espaces forestiers dans le département du Cher",
+   "source": "texte",
+   "date": "2026-07-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "18-2026-07-17-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la société « SÉCURITAS FRANCE SARL » à assurer des missions de gardiennage sur la voie publique à Bourges, sur l’Esplanade de l’hôtel de ville, place Étienne Dolet.",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "18-2026-07-17-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la société « SÉCURITAS FRANCE SARL » à assurer des missions de surveillance et de gardiennage sur la voie publique à l’occasion de concerts organisés square du Cardinal Lefebvre à Bourges, en juillet et août 2026",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "18-2026-07-17-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’une habilitation funéraire",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [
+    [
+     "18279",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  },
+  {
+   "numero": "18-2026-07-17-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "abrogeant la délégation de signature du préfet à [nom retiré], secrétaire général de la préfecture, sous-préfet de Bourges",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

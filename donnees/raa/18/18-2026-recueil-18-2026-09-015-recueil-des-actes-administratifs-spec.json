@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-09-015-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44845/342757/file/recueil-18-2026-09-015-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2016%20septembre%202026.pdf",
+ "sha256": "c0e8e510e19110d0a852eec5267d22534ad2ea5713c397eac9bbc2b0f7fa35c6",
+ "publie": "2026-09-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0343,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-09-15-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant dérogation à l’interdiction de destruction et de déplacement d’orchis pyramidale dans le cadre d’un projet d’aménagement d’une centrale photovoltaïque au sol sur la commune de Morthomiers, accordée à la société SOLEIA 51 SAS",
+   "source": "texte",
+   "date": "2026-09-15",
+   "communes": [
+    [
+     "18157",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-09-11-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "établissant l’état des listes de candidats au premier tour de scrutin des élections sénatoriales du 27 septembre 2026 dans le département du Cher",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

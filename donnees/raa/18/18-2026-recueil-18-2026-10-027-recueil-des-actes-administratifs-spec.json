@@ -1,0 +1,76 @@
+{
+ "id": "18-2026-recueil-18-2026-10-027-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/45039/344260/file/recueil-18-2026-10-027-recueil-des-actes-administratifs-special-publi%C3%A9%20le%2023%20octobre%202026.pdf",
+ "sha256": "d550ccbb9ff6142c0f36fb17d9e9d72c52004ba27f1d9ca8e4d1c54dce4580f3",
+ "publie": "2026-10-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0854,
+ "pages": 51,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-10-16-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté interdépartemental autorisant des battues administratives pour la régulation des sangliers sur la réserve de chasse et de faune sauvage de l'Étang du Puits sur les communes d'Argent-sur-Sauldre, de Clémont (Cher) et de Cerdon (Loiret) pour la saison de chasse 2026-2027",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [
+    [
+     "18011",
+     "texte"
+    ],
+    [
+     "18067",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-10-22-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "constatant le franchissement du seuil d'alerte, d'alerte renforcée ou de crise sur certains cours d'eau et appliquant une limitation provisoire de certains usages de l'eau sur certains bassins versants.",
+   "source": "texte",
+   "date": "2026-10-22",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "18-2026-10-20-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "modifiant l'arrêté portant autorisation d'exploiter un établissement d'enseignement à titre onéreux de la conduite des véhicules à moteur et de la sécurité routière",
+   "source": "texte",
+   "date": "2026-10-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 41
+  },
+  {
+   "numero": "18-2026-10-23-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction de rassemblements sur la voie publique en centre-ville de Bourges, le 24 octobre 2026",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 46
+  }
+ ],
+ "ecartes": []
+}

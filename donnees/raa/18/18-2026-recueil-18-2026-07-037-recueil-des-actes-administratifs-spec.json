@@ -1,0 +1,43 @@
+{
+ "id": "18-2026-recueil-18-2026-07-037-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44462/340168/file/recueil-18-2026-07-037-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2028%20juillet%202026.pdf",
+ "sha256": "05a9ac306c928d96a1e31366c298eb138286ccc525e6c77a6f9793adb173db73",
+ "publie": "2026-07-28",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0208,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-07-27-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant retrait d’un agrément au titre de l’exploitation d’un établissement d’enseignement, à titre onéreux, de la conduite des véhicules à moteur et de la sécurité routière",
+   "source": "texte",
+   "date": "2026-07-27",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "18-2026-07-27-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant interdiction temporaire rassemblements festifs et de transport de matériel de son",
+   "source": "texte",
+   "date": "2026-07-27",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

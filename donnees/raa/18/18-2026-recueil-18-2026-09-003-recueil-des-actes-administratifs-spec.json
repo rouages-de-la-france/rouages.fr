@@ -1,0 +1,77 @@
+{
+ "id": "18-2026-recueil-18-2026-09-003-recueil-des-actes-administratifs-spec",
+ "url": "https://www.cher.gouv.fr/sites/default/files/contenu/telechargement/44776/342337/file/recueil-18-2026-09-003-recueil-des-actes-administratifs-special%20publi%C3%A9%20le%2002%20septembre%202026.pdf",
+ "sha256": "79da6e8847e504b78eb20ec3682186837073a6a6eca02c486648d0265784f291",
+ "publie": "2026-09-02",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0272,
+ "pages": 18,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "18-2026-09-02-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de mesures administratives de régulation de sangliers sur les communes de POISIEUX, LAZENAY, LIMEUX et PLOU",
+   "source": "texte",
+   "date": "2026-09-02",
+   "communes": [
+    [
+     "18182",
+     "texte"
+    ],
+    [
+     "18124",
+     "texte"
+    ],
+    [
+     "18128",
+     "texte"
+    ],
+    [
+     "18181",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "18-2026-08-31-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l'interdiction de destruction de gîtes de Pipistrelle commune (Pipistrellus pipistrellus), de Pipistrelle de Kuhl (Pipistrellus kuhlii) et de Sérotine commune (Cnaphaeus serotinus) dans le cadre de la démolition de l'immeuble Le Colibri, situé 2, 4 et 6 Jean-Baptiste Marcet à Bo",
+   "source": "texte",
+   "date": "2026-08-31",
+   "communes": [
+    [
+     "18033",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "18-2026-09-02-00002",
+   "service": "",
+   "nature": "autre",
+   "objet": "de déclaration d'un établissement professionnel de chasse à caractère commercial sur la commune de BLANCAFORT",
+   "source": "texte",
+   "date": "2026-09-02",
+   "communes": [
+    [
+     "18030",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}
