@@ -1,0 +1,65 @@
+{
+ "id": "69-2026-raa_69-2026-340-231026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70755/476435/file/RAA_69-2026-340-231026.pdf",
+ "sha256": "97740a522bfb3672268acaeba570b3eb6af76cfc1090abdbf9bafb7adfce6643",
+ "publie": "2026-10-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.3385,
+ "pages": 141,
+ "scannees": 94,
+ "actes": [
+  {
+   "numero": "69-2026-10-23-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de circulation des personnes (couvre-feu) dans certains secteurs de la commune de Lyon le vendredi 23 octobre 2026 de 23 heures à 06 heures le lendemain",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 125
+  },
+  {
+   "numero": "69-2026-10-23-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de toute manifestation, tout cortège, défilé, attroupement et rassemblement revendicatifs sur la voie publique dans un secteur de la Presqu'île de Lyon le vendredi 23 octobre 2026 de 16 heures à 23 heures",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 131
+  },
+  {
+   "numero": "69-2026-10-23-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l'enregistrement et la transmission d'images au moyen de caméras installées sur des aéronefs du 23 octobre 2026 à 21h00 au 25 octobre 2026 à 08h00 à Lyon",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 137
+  }
+ ],
+ "ecartes": []
+}

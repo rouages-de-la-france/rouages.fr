@@ -1,0 +1,47 @@
+{
+ "id": "69-2026-raa_69-2026-393-231126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71215/479592/file/RAA_69-2026-393-231126.pdf",
+ "sha256": "8bcae9e93d5ce4b58a96b1006d72d456dc9661e73930f66b6639b6ce05e5cb13",
+ "publie": "2026-11-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0837,
+ "pages": 32,
+ "scannees": 10,
+ "actes": [
+  {
+   "numero": "69-2026-11-23-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Encadrement des loyers sur Lyon et Villeurbanne",
+   "source": "titre",
+   "date": "2026-11-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-11-23-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté CAPL VF signé 2011 1",
+   "source": "titre",
+   "date": "2026-11-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 28
+  }
+ ],
+ "ecartes": []
+}

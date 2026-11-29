@@ -1,0 +1,89 @@
+{
+ "id": "69-2026-raa_69-2026-353-30102026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70927/477328/file/RAA_69-2026-353-30102026.pdf",
+ "sha256": "3bd0c6097a8572cd0164bfedd4b6bba0d7d14ff15f1991125f2d6b6797eea33b",
+ "publie": "2026-10-30",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1037,
+ "pages": 51,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-10-29-00004",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif aux restrictions d’usage des eaux superficielles et souterraines sur la circonscription départementale du Rhône",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-10-28-00005",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant approbation du dossier de sécurité relatif au projet de modification du freinage d’urgence des rames de tramway Citadis LT1 et LT2 du réseau de Lyon",
+   "source": "texte",
+   "date": "2026-10-28",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 38
+  },
+  {
+   "numero": "69-2026-10-30-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur l’autoroute A43 relatif à la pose du portique au PR 8+750 dans le sens Chambéry-Lyon",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 41
+  },
+  {
+   "numero": "69-2026-10-30-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant agrément de [nom retiré] en vue d’exercer la fonction de contrôleur de la caisse des congés et intempéries du bâtiment Rhône-Alpes Auvergne",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 47
+  },
+  {
+   "numero": "69-2026-10-30-00003",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant agrément pour effectuer des transports sanitaires terrestres en faveur de la société AJB SANTE 69 à VENISSIEUX",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 50
+  }
+ ],
+ "ecartes": []
+}

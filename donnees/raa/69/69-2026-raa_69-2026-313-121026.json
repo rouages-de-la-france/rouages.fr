@@ -1,0 +1,31 @@
+{
+ "id": "69-2026-raa_69-2026-313-121026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70588/475425/file/RAA_69-2026-313-121026.pdf",
+ "sha256": "b4474a7bf0075e66474ff6eb2c0c00a756bce42066f0c3c4d7976223a1c3c163",
+ "publie": "2026-10-12",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0169,
+ "pages": 7,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-10-07-00044",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP",
+   "source": "titre",
+   "date": "2026-10-07",
+   "communes": [
+    [
+     "69282",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

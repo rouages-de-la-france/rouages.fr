@@ -1,0 +1,73 @@
+{
+ "id": "69-2026-raa_69-2026-395-241126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71235/479713/file/RAA_69-2026-395-241126.pdf",
+ "sha256": "4b698aa4c422f8dc8b04f625aec1192daf9995645c79272392540e443622adc8",
+ "publie": "2026-11-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0323,
+ "pages": 12,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-11-24-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende suite dépassement constaté pour l'encadrement des loyer à l'encontre de [nom retiré]",
+   "source": "texte",
+   "date": "2026-11-24",
+   "communes": [
+    [
+     "69266",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-11-24-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende suite dépassement constaté sur l'encadrement des loyers à l'encontre de Cosy Home Hermes",
+   "source": "texte",
+   "date": "2026-11-24",
+   "communes": [
+    [
+     "69266",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-11-23-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral du 23 novembre 2026 portant autorisation, pour les agents de la région Auvergne-Rhône-Alpes et les personnels des entreprises mandatées, de pénétrer sur des propriétés privées sur le territoire des communes de Meyzieu, Jonage et Pusignan, dans le cadre des études préalables au pro",
+   "source": "texte",
+   "date": "2026-11-23",
+   "communes": [
+    [
+     "69282",
+     "texte"
+    ],
+    [
+     "69279",
+     "texte"
+    ],
+    [
+     "69285",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

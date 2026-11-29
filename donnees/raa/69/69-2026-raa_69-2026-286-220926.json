@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-286-220926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70320/473689/file/RAA_69-2026-286-220926.pdf",
+ "sha256": "e98e4c10e9ba08b5ca5d0402092058b5ab6fdb517fe99a6094303a17409cc2e1",
+ "publie": "2026-09-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0504,
+ "pages": 18,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "69-2026-09-22-00002",
+   "service": "69_Hôpital Nord-Ouest Villefranche",
+   "nature": "décision",
+   "objet": "2026 57 DELEGATION HNO BEAUJEU BELLEVILLE",
+   "source": "titre",
+   "date": "2026-09-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-09-18-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "déclarant d’utilité publique les travaux à entreprendre pour la mise en œuvre d’un bassin d’orage en amont du poste de refoulement du Perron, sur le territoire de la commune de Soucieu-en-Jarrest, par le Syndicat Intercommunal d’Assainissement de la Haute Vallée du Garon (SIAHVG).",
+   "source": "texte",
+   "date": "2026-09-18",
+   "communes": [
+    [
+     "69176",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

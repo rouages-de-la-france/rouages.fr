@@ -1,0 +1,59 @@
+{
+ "id": "69-2026-raa-69-2026-405-271126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71378/480626/file/RAA-69-2026-405-271126.pdf",
+ "sha256": "e7f2760f27d50516e43ea315c1c5c37e6dfae84923cf3f4551f97a5580f20e67",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0291,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-11-27-00008",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de cortèges, défilés et rassemblements revendicatifs et du port d’équipements de protection individuelle aux abords d’établissements d’enseignement du département du Rhône le lundi 30 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [
+    [
+     "69029",
+     "texte"
+    ],
+    [
+     "69092",
+     "texte"
+    ],
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69259",
+     "texte"
+    ],
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-11-27-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction d’un concert de musique relevant de la mouvance néonazie du samedi 28 novembre 2026 à 18 heures au lundi 30 novembre 2026 à 8 heures dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,81 @@
+{
+ "id": "69-2026-raa_69-2026-243-140826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69913/471105/file/RAA_69-2026-243-140826.pdf",
+ "sha256": "bb545164f75f835e24525e3f1f3b31b54de0917af1983899b040b8821a17251e",
+ "publie": "2026-08-14",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.059,
+ "pages": 23,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-08-12-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "instituant la commission d’organisation de l’élection annuelle des juges consulaires du tribunal des activités économiques de Lyon et celle du tribunal de commerce de Villefranche-Tarare des 7 octobre et 21 octobre 2026",
+   "source": "texte",
+   "date": "2026-08-12",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69264",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-08-13-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile non déclaré sur la voie publique dans le département du Rhône du vendredi 14 août 2026 18h00 au lundi 17 août 2026 à 08h00",
+   "source": "texte",
+   "date": "2026-08-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-08-13-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction d’une manifestation de voie publique le dimanche 16 août 2026 dans la métropole de Lyon",
+   "source": "texte",
+   "date": "2026-08-13",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-08-14-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction d’une manifestation de voie publique le dimanche 16 août 2026 dans la métropole de Lyon",
+   "source": "texte",
+   "date": "2026-08-14",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

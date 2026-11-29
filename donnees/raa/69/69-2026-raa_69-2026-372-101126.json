@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-372-101126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71089/478769/file/RAA_69-2026-372-101126.pdf",
+ "sha256": "ab5852cd6956fc56120da26a3e076e80696f89914c7fc2e402e7b2e02df70cea",
+ "publie": "2026-11-10",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0419,
+ "pages": 21,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-11-10-00002",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "DÉCISION DE DÉLÉGATIONS SPÉCIALES DE SIGNATURE – PÔLE GESTION PUBLIQUE –",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-11-10-00001",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PORTANT DÉLÉGATION DE SIGNATURE – SIP VAULX-EN-VELIN –",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "69256",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "69-2026-10-08-00012",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "autre",
+   "objet": "DÉLÉGATION DE SIGNATURE GÉNÉRALE DONNÉE PAR LE TRÉSORIER À SES MANDATAIRES TEMPORAIRES OU PERMANENTS – MANDATEMENT DE [nom retiré] –",
+   "source": "texte",
+   "date": "2026-10-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 20
+  }
+ ],
+ "ecartes": []
+}

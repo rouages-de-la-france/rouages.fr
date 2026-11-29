@@ -1,0 +1,69 @@
+{
+ "id": "69-2026-raa_69-2026-329-201026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70717/476212/file/RAA_69-2026-329-201026.pdf",
+ "sha256": "2c710e8e24f7b59baec0789f6d9ac089fb7c7fdfc733ced62fd153a674cbbdbd",
+ "publie": "2026-10-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0461,
+ "pages": 19,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-10-20-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de circulation des personnes (couvre-feu) dans certains secteurs de la commune de Lyon",
+   "source": "texte",
+   "date": "2026-10-20",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-10-20-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de toute manifestation, tout cortège, défilé, attroupement et rassemblement revendicatifs non déclarés sur la voie publique dans un secteur de la Presqu'île de Lyon le mardi 20 octobre 2026 de 16 heures à 21 heures",
+   "source": "texte",
+   "date": "2026-10-20",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-10-19-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 20 Octobre 2026 à Vénissieux et à Lyon",
+   "source": "texte",
+   "date": "2026-10-19",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ],
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  }
+ ],
+ "ecartes": []
+}

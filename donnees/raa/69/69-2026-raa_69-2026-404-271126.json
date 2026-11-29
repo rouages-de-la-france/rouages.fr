@@ -1,0 +1,38 @@
+{
+ "id": "69-2026-raa_69-2026-404-271126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71377/480621/file/RAA_69-2026-404-271126.pdf",
+ "sha256": "b47f860e2906ee7f416c6314cb3133b4c0bf332b29a494a4d86f7039cbefafa5",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0386,
+ "pages": 14,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2026-11-27-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP portant interdiction du carburant 27 au 30 novembre",
+   "source": "texte",
+   "date": "2026-11-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-11-27-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP portant interdiction pyrotechnie 27 au 30 novembre",
+   "source": "titre",
+   "date": "2026-11-27",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

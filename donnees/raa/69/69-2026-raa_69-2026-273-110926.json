@@ -1,0 +1,77 @@
+{
+ "id": "69-2026-raa_69-2026-273-110926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70244/473219/file/RAA_69-2026-273-110926.pdf",
+ "sha256": "83dc985021658be228955a2fe2b672874745f52131fd8648a2bb56471aa572d0",
+ "publie": "2026-09-11",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0616,
+ "pages": 35,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-09-10-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à la composition de la section « économie-structures » de la commission départementale d’orientation de l’agriculture (CDOA)",
+   "source": "texte",
+   "date": "2026-09-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-09-09-00007",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature – SIP VILLEURBANNE –",
+   "source": "texte",
+   "date": "2026-09-09",
+   "communes": [
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-09-10-00003",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature – SIP LYON 1 –",
+   "source": "texte",
+   "date": "2026-09-10",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-09-08-00004",
+   "service": "Direction régionale des services pénitentiaires d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-09-08",
+   "communes": [
+    [
+     "69264",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

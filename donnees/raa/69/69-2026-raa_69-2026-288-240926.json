@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-288-240926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70330/473761/file/RAA_69-2026-288-240926.pdf",
+ "sha256": "9866bc2c70323c3fc4a1cc2651cbf8f88adb1ae164e5e9f6af8012415782ef71",
+ "publie": "2026-09-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0253,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-09-21-00002",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PORTANT DÉLÉGATION DE SIGNATURE – SIE CALUIRE –",
+   "source": "texte",
+   "date": "2026-09-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-09-24-00003",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PORTANT DÉLÉGATION DE SIGNATURE – SIP SAINT-GENIS-LAVAL–",
+   "source": "texte",
+   "date": "2026-09-24",
+   "communes": [
+    [
+     "69204",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

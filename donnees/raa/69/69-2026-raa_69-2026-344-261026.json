@@ -1,0 +1,76 @@
+{
+ "id": "69-2026-raa_69-2026-344-261026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70777/476554/file/RAA_69-2026-344-261026.pdf",
+ "sha256": "7f8a06013847c33375cf1175803cde012836ab45b5985bcfa035df54fe7888b5",
+ "publie": "2026-10-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0831,
+ "pages": 26,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "69-2026-10-26-00001",
+   "service": "Direction départementale de la protection des populations",
+   "nature": "arrêté",
+   "objet": "portant organisation des opérations de prophylaxie collective obligatoire dans le Rhône pour les espèces bovine, ovine, caprine et porcine.",
+   "source": "texte",
+   "date": "2026-10-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-10-26-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende à l'encontre de la SCI",
+   "source": "titre",
+   "date": "2026-10-26",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-10-23-00007",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 24 Octobre 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-10-21-00008",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification de l'arrêté n° 2026-10-001 du 04 mars 2026 portant composition du comité départemental de l'aide médicale urgente, de la permanence des soins et des transports sanitaires (CODAMUPS-TS) du Rhône et de ses sous-comités",
+   "source": "texte",
+   "date": "2026-10-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 18
+  }
+ ],
+ "ecartes": []
+}

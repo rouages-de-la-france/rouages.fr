@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-400-261126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71367/480561/file/RAA_69-2026-400-261126.pdf",
+ "sha256": "b4e7328f4bbd9ea2fa572f7873b06bf0484aa60c72c552ab1457a47c16d1696f",
+ "publie": "2026-11-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0455,
+ "pages": 38,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "69-2026-11-23-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "autre",
+   "objet": "MHA publication RAA signé le 23 11 2026",
+   "source": "texte",
+   "date": "2026-11-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 29
+  },
+  {
+   "numero": "69-2026-11-04-00008",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "portant agrément d'un organisme pour la formation du personnel permanent des services de sécurité incendie des établissements recevant du public et des immeubles de grande hauteur",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "69244",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 35
+  }
+ ],
+ "ecartes": []
+}

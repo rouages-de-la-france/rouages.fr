@@ -1,0 +1,125 @@
+{
+ "id": "69-2026-raa_69-2026-237-070826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69771/470031/file/RAA_69-2026-237-070826.pdf",
+ "sha256": "e4f7c2e55bd4d70ccc56abdd0a483ccf843bf123da143498eefc78db26e851c6",
+ "publie": "2026-08-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1024,
+ "pages": 37,
+ "scannees": 17,
+ "actes": [
+  {
+   "numero": "69-2026-08-07-00002",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant composition des conseils de famille « départemental-métropolitain » du département du Rhône",
+   "source": "texte",
+   "date": "2026-08-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-08-06-00007",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral modificatif portant liste préfectorale des mandataires judiciaires à la protection des majeurs et des délégués aux prestations familiales dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-08-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-08-07-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté Conjoint CDMCA 07",
+   "source": "titre",
+   "date": "2026-08-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  },
+  {
+   "numero": "69-2026-08-06-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’un agrément en tant qu’installateur de dispositifs d’antidémarrage par éthylotest électronique",
+   "source": "texte",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "69244",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 23
+  },
+  {
+   "numero": "69-2026-08-06-00008",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "AP 2026 050 GPREV Arrêté",
+   "source": "titre",
+   "date": "2026-08-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  },
+  {
+   "numero": "69-2026-08-06-00009",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "AP 2026 051 GPREV Arrêté",
+   "source": "titre",
+   "date": "2026-08-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  },
+  {
+   "numero": "69-2026-08-06-00010",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "AP 2026 056 GPREV Arrêté",
+   "source": "titre",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 32
+  },
+  {
+   "numero": "69-2026-08-06-00011",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "AP 2026 057 GPREV Arrêté",
+   "source": "titre",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "69155",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 35
+  }
+ ],
+ "ecartes": []
+}

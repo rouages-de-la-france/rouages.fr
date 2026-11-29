@@ -1,0 +1,67 @@
+{
+ "id": "69-2026-raa_69-2026-293-280926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70365/473946/file/RAA_69-2026-293-280926.pdf",
+ "sha256": "df0d734b5a20aa66c7c6c6a655dbf6b9dfcb7a48b1ade711702cb64688997168",
+ "publie": "2026-09-28",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0578,
+ "pages": 19,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2026-09-28-00005",
+   "service": "Direction Interdépartementale des Routes du Massif-Central",
+   "nature": "autre",
+   "objet": "annexe arrêté subdélégation n° 2026DIRMC008",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-09-28-00004",
+   "service": "Direction Interdépartementale des Routes du Massif-Central",
+   "nature": "arrêté",
+   "objet": "Portant subdélégation de signature octroyée par [nom retiré], Directeur interdépartemental des routes Massif-Central, relative à l'exercice des compétences d'ordonnateur secondaire et de pouvoir adjudicateur",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-09-28-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant obligation du port du casque et du gilet de haute visibilité conformes à la réglementation relative aux équipements de protection individuelle pour tout conducteur d’engin de déplacement personnel motorisé (EDPM) dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-09-28-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 29 septembre 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

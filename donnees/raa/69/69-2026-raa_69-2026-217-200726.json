@@ -1,0 +1,52 @@
+{
+ "id": "69-2026-raa_69-2026-217-200726",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69447/467863/file/RAA_69-2026-217-200726.pdf",
+ "sha256": "00e9778b978dca98f3e999785bb189a3fa256ced3833367a46b11ba64375481d",
+ "publie": "2026-07-20",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.029,
+ "pages": 12,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-07-15-00024",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté permanent VL8 et intersections D307 D342 TASSIN-LA-DEMI-LUNE et ECULLY",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [
+    [
+     "69244",
+     "texte"
+    ],
+    [
+     "69081",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-07-15-00025",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’exploitation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [
+    [
+     "69291",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

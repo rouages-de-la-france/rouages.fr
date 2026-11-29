@@ -1,0 +1,47 @@
+{
+ "id": "69-2026-raa_69-2026-362-041126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71004/478042/file/RAA_69-2026-362-041126.pdf",
+ "sha256": "6a3bc0ab047cae05202c839d2f99c44e3b517e0e8b28cd2367fe8b82d530997a",
+ "publie": "2026-11-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0369,
+ "pages": 12,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-11-04-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 5 novembre 2026 sur le périmètre fluvial délimité par le port Édouard Herriot, le pont de Lattre de Tassigny (pour le Rhône) et le pont de la Feuillée (pour la Saône)",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-11-04-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs le jeudi 5 novembre 2026 à Lyon et Villeurbanne",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}
