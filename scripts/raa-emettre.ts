@@ -367,6 +367,8 @@ export async function lire(deps: string[], annees: number[], plafond: number, li
           // Une clé refusée ou trois échecs de suite : inutile de continuer.
           if (/401|403|authentication|permission/i.test(m) || ++echecs >= 3) {
             dire('Recueils : lecture interrompue.');
+            // Un accès refusé ou des échecs en série ne sont pas « rien de nouveau » : le workflow doit échouer.
+            process.exitCode = 1;
             return depense;
           }
         }

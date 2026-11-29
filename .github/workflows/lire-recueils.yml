@@ -103,12 +103,15 @@ jobs:
             --plafond "${{ inputs.plafond }}" \
             --limite "${{ inputs.limite }}" 2>&1 | tee lecture.log
 
+      # Même après un échec de la lecture : les fascicules déjà lus sont payés, ils ne se perdent pas.
       - name: Contrôler
+        if: ${{ !cancelled() }}
         run: |
           npm run verifier-recueils
           npm run valider
 
       - name: Pousser une branche et ouvrir la PR
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
           BASE: ${{ github.event.repository.default_branch }}
