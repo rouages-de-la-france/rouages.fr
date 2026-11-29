@@ -41,6 +41,7 @@ import { fileURLToPath } from 'node:url';
 import type Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 import { nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
+import { appelerApi } from './client-anthropic.ts';
 import { ecrireParDepartement } from './par-departement.ts';
 import { lireSite, plier } from './raa-emettre.ts';
 import { FAMILLES_ACTES } from './deliberations-emettre.ts';
@@ -349,15 +350,6 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   return enLettres || enChiffres ? seance : '';
 }
 
-let client: Anthropic | null = null;
-async function clientApi(): Promise<Anthropic> {
-  if (!client) {
-    const { default: Client } = await import('@anthropic-ai/sdk');
-    client = new Client();
-  }
-  return client;
-}
-
 function elusDe(code: string): string[] {
   const f = join(RACINE, 'public', 'territoires', 'dep', `${code.slice(0, code.startsWith('97') ? 3 : 2)}-elus.json`);
   if (!existsSync(f)) return [];
@@ -371,7 +363,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
   const octets = await lireSite(url);
   const pagesOcr = ocr(octets);
-  const rep = await (await clientApi()).messages.parse({
+  const rep = await appelerApi((client) => client.messages.parse({
     model: modele,
     max_tokens: 16000,
     system: CONSIGNE,
@@ -385,7 +377,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
       },
     ],
     output_config: { format: zodOutputFormat(Reponse), effort: 'low' },
-  });
+  }), dire);
   const u = rep.usage;
   const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
   if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`${url} : réponse inutilisable (${rep.stop_reason}).`);

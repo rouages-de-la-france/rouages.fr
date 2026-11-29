@@ -38,6 +38,7 @@ import { fileURLToPath } from 'node:url';
 import type Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
+import { appelerApi } from './client-anthropic.ts';
 import { communeDe, ecrireParDepartement } from './par-departement.ts';
 
 const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
@@ -299,21 +300,6 @@ function communesDu(dep: string): Map<string, string> {
   return m;
 }
 
-/**
- * Un seul client pour toute la lecture. Avec la fédération d'identité, chaque
- * client échange le jeton OIDC de GitHub, qui ne sert qu'une fois : un client
- * par fascicule faisait refuser le deuxième (401, 29 novembre 2026). Le client
- * renouvelle ensuite son accès avec les jetons que le workflow redemande.
- */
-let client: Anthropic | null = null;
-async function clientApi(): Promise<Anthropic> {
-  if (!client) {
-    const { default: Client } = await import('@anthropic-ai/sdk');
-    client = new Client();
-  }
-  return client;
-}
-
 /** Lit un fascicule avec le modèle et contrôle ce qu'il en dit. */
 export async function lireFascicule(
   f: Fascicule,
@@ -325,7 +311,6 @@ export async function lireFascicule(
   const { PDFDocument } = await import('pdf-lib');
   const prix = PRIX[modele];
   if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
-  const client = await clientApi();
 
   const octets = await lireSite(f.url);
   const pages = await lirePages(octets);
@@ -355,13 +340,13 @@ export async function lireFascicule(
       type: 'text',
       text: `Texte des pages ${debut} à ${fin} du fascicule ${f.id} :\n\n` + pages.slice(debut - 1, fin).map((t, i) => `=== Page ${debut + i} ===\n${t}`).join('\n\n'),
     });
-    const rep = await client.messages.parse({
+    const rep = await appelerApi((client) => client.messages.parse({
       model: modele,
       max_tokens: 16000,
       system: CONSIGNE,
       messages: [{ role: 'user', content: blocs }],
       output_config: { format: zodOutputFormat(Reponse), effort: 'low' },
-    });
+    }), dire);
     const u = rep.usage;
     cout += ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1] + (u.cache_read_input_tokens ?? 0) * prix[2]) / 1e6;
     if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) {
