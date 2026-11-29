@@ -219,6 +219,21 @@ function communesDu(dep: string): Map<string, string> {
   return m;
 }
 
+/**
+ * Un seul client pour toute la lecture. Avec la fédération d'identité, chaque
+ * client échange le jeton OIDC de GitHub, qui ne sert qu'une fois : un client
+ * par fascicule faisait refuser le deuxième (401, 29 novembre 2026). Le client
+ * renouvelle ensuite son accès avec les jetons que le workflow redemande.
+ */
+let client: Anthropic | null = null;
+async function clientApi(): Promise<Anthropic> {
+  if (!client) {
+    const { default: Client } = await import('@anthropic-ai/sdk');
+    client = new Client();
+  }
+  return client;
+}
+
 /** Lit un fascicule avec le modèle et contrôle ce qu'il en dit. */
 export async function lireFascicule(
   f: Fascicule,
@@ -226,12 +241,11 @@ export async function lireFascicule(
   modele: string,
   dire: (m: string) => void,
 ): Promise<FasciculeLu> {
-  const { default: Client } = await import('@anthropic-ai/sdk');
   const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
   const { PDFDocument } = await import('pdf-lib');
   const prix = PRIX[modele];
   if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
-  const client = new Client();
+  const client = await clientApi();
 
   const octets = await lireSite(f.url);
   const pages = await lirePages(octets);
