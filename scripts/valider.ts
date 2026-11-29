@@ -497,9 +497,10 @@ if (!g.editeur) {
  * ------------------------------------------------------------------ */
 
 // Le dépôt est public : un workflow lancé par une pull request qui viserait le runner y ferait exécuter le
-// code d'un inconnu. Seule la réingestion, déclenchée à la main, peut le viser (docs/08-runner-auto-heberge.md,
-// « La sécurité »). Le contrôle ne remplace pas l'approbation des workflows venus d'un fork : il empêche
-// qu'on ouvre la porte par mégarde.
+// code d'un inconnu. Seuls des workflows déclenchés à la main peuvent le viser, et ils sont nommés ici : la
+// réingestion, et la lecture des recueils d'actes, dont certaines préfectures refusent les machines de GitHub
+// (décision du mainteneur, 29 novembre 2026) — docs/08-runner-auto-heberge.md, « La sécurité ». Le contrôle
+// ne remplace pas l'approbation des workflows venus d'un fork : il empêche qu'on ouvre la porte par mégarde.
 // security.txt (RFC 9116) ne vaut plus rien après sa date d'expiration : la
 // validation le rappelle trois mois avant, et refuse de publier un fichier
 // expiré (issue #138). Le contact se vérifie en même temps.
@@ -525,12 +526,14 @@ if (existsSync('.github/workflows')) {
       .filter((l) => !/^\s*#/.test(l))
       .join('\n');
     const vise = /self-hosted|[\s"',[]rouages[\s"',\]]/.test(code);
-    if (vise && f !== 'reingerer.yml') erreurs.push(`.github/workflows/${f} : vise le runner auto-hébergé, que seule la réingestion manuelle peut viser`);
-    if (f === 'reingerer.yml') {
+    const AUTORISES = ['reingerer.yml', 'lire-recueils.yml'];
+    if (vise && !AUTORISES.includes(f))
+      erreurs.push(`.github/workflows/${f} : vise le runner auto-hébergé, que seuls ${AUTORISES.join(' et ')}, lancés à la main, peuvent viser`);
+    if (AUTORISES.includes(f)) {
       const on = /^on:\s*\n((?:[ \t]+.*\n|[ \t]*\n)*)/m.exec(code)?.[1] ?? '';
       const declencheurs = [...on.matchAll(/^ {2}([a-z_]+):/gm)].map((m) => m[1]);
       if (declencheurs.join(',') !== 'workflow_dispatch')
-        erreurs.push(`.github/workflows/reingerer.yml : déclenché par ${declencheurs.join(', ') || '?'} — il vise le runner auto-hébergé, il ne doit l'être qu'à la main (workflow_dispatch)`);
+        erreurs.push(`.github/workflows/${f} : déclenché par ${declencheurs.join(', ') || '?'} — il vise le runner auto-hébergé, il ne doit l'être qu'à la main (workflow_dispatch)`);
     }
   }
 }
