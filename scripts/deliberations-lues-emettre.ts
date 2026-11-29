@@ -43,7 +43,7 @@ import { z } from 'zod';
 import { nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
 import { appelerApi } from './client-anthropic.ts';
 import { ecrireParDepartement } from './par-departement.ts';
-import { lireSite, plier } from './raa-emettre.ts';
+import { FIN_LECTURE, lireSite, plier } from './raa-emettre.ts';
 import { FAMILLES_ACTES } from './deliberations-emettre.ts';
 
 const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
@@ -437,6 +437,10 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     for (const url of nouveaux) {
       if (depense >= plafond || lus >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
+        return lus;
+      }
+      if (Date.now() > FIN_LECTURE) {
+        dire(`Temps de lecture écoulé (${lus} documents, ${depense.toFixed(2)} $) : la suite à la prochaine lecture.`);
         return lus;
       }
       try {
