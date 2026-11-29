@@ -1,0 +1,89 @@
+{
+ "id": "19-2026-179",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35481/250109/file/recueil-19-2026-179-recueil-des-actes-administratifs.pdf",
+ "sha256": "5b4273c5022b764e769c458bea14824976bfc36d70c0b2256b3b3dee3b9e3643",
+ "publie": "2026-11-12",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0182,
+ "pages": 20,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-11-09-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant composition de la commission départementale de la coopération intercommunale (CDCI) dans sa formation plénière",
+   "source": "texte",
+   "date": "2026-11-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-11-12-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "transfert bureau de vote Sioniac",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [
+    [
+     "19260",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "19-2026-11-12-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "transfert bureau vote Curemonte",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [
+    [
+     "19067",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "19-2026-11-12-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "transfert bureau vote Meyssac pour élection départementale partielle",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [
+    [
+     "19138",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "19-2026-11-12-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant habilitation à SGS France pour la réalisation de diagnostics de fonctionnement sur site portant sur les dispositifs de suivi régulier des rejets et de mesure de la pollution évitée par un ouvrage de dépollution",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 18
+  }
+ ],
+ "ecartes": []
+}

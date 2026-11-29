@@ -1,0 +1,50 @@
+{
+ "id": "19-2026-176",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35424/249794/file/recueil-19-2026-176-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "bcf2c09480f0f858f6b86a095ba22918d6fc7241c4c8bdcac45e063560924814",
+ "publie": "2026-11-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0269,
+ "pages": 30,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-11-05-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation temporaire à la règle du repos dominical",
+   "source": "texte",
+   "date": "2026-11-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-11-06-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la limitation provisoire des usages de l'eau dans le département de la Corrèze",
+   "source": "texte",
+   "date": "2026-11-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "19-2026-11-02-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], Directrice des finances publiques adjointe en charge de l'intérim de la Direction départementale des finances publiques de la Dordogne en matière de gestion de successions vacantes de la Corrèze",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 28
+  }
+ ],
+ "ecartes": []
+}

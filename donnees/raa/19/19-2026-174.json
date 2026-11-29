@@ -1,0 +1,43 @@
+{
+ "id": "19-2026-174",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35405/249697/file/recueil-19-2026-174-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "1501276fd6819a05d081ee8c25167b2927680a943b9cb70af7bf11fdabdd4bdf",
+ "publie": "2026-11-04",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0092,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-11-02-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "donnant subdélégation de signature à [nom retiré] Directrice régionale déléguée aux patrimoines et à l'architecture et à [nom retiré] conseillère pour l'architecture",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-11-04-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "modifiant l'arrêté préfectoral du 22 octobre 2026 portant convocation des électeurs de la section d'Espagnagol rattachée à la commune de Beynat",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "19023",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

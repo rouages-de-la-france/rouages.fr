@@ -1,0 +1,113 @@
+{
+ "id": "19-2026-170",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35391/249587/file/recueil-19-2026-170-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "004525f8c71d4540d4fcf898e40a052b5ef47fc9f92dab23bd68549e4c2f3d3c",
+ "publie": "2026-10-30",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0244,
+ "pages": 41,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-10-30-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l'enregistrement et la captation d'images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-10-30-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de l'achat, de la vente, du transport et de l'utilisation des artifices de divertissement, des articles pyrotechniques, des carburants au détail, ainsi que des acides et tous produits inflammables, chimiques ou explosifs sur le département de la Corrèze",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "19-2026-10-30-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de transport et de port d'équipements de protection individuelle sur le département de la Corrèze",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "19-2026-10-30-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de transport et de port, sans motif légitime, d'armes et d'objets pouvant constituer une arme sur le département de la Corrèze",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 18
+  },
+  {
+   "numero": "19-2026-10-30-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire des regroupements dans le centre-ville de la commune d'Ussel",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "19275",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 23
+  },
+  {
+   "numero": "19-2026-10-30-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire des regroupements dans le centre-ville de la commune de Tulle",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 30
+  },
+  {
+   "numero": "19-2026-10-30-00010",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire des regroupements sur la voie publique et à l'intérieur du périmètre de la première ceinture des boulevards de la commune de Brive-la-Gaillarde",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "19031",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 35
+  }
+ ],
+ "ecartes": []
+}

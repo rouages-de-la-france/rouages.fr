@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-159",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35278/248870/file/recueil-19-2026-159-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "7f9d2f9b5c31a9e7e2a08bd816437eabf2fc88883aeabd26206d6afb9e18b4b3",
+ "publie": "2026-10-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.017,
+ "pages": 8,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "19-2026-09-25-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-10-16-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}
