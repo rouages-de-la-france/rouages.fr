@@ -1,0 +1,47 @@
+{
+ "id": "36-2026-003",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44260/366874/file/recueil-36-2026-003-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "b80f53855479007ee44f75a313e54ade098e70388ecf85036d1ea198d597bb00",
+ "publie": "2026-01-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0175,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-01-06-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant restriction de circulation des véhicules dont le poids total en charge est supérieur à 7,5 tonnes sur le réseau routier de l'Indre",
+   "source": "texte",
+   "date": "2026-01-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-01-06-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif aux dispositions pour mettre fin à la divagation des équidés sur les communes de Pouligny-Saint-Pierre et Le Blanc",
+   "source": "texte",
+   "date": "2026-01-06",
+   "communes": [
+    [
+     "36165",
+     "texte"
+    ],
+    [
+     "36018",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

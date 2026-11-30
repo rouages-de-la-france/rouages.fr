@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-066",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44326/367204/file/recueil-36-2026-066-recueil-des-actes-administratifs.pdf",
+ "sha256": "c85601925302a78a98d33d6b6f0469dab4a029e218256cfd546ca3a2648677f4",
+ "publie": "2026-04-09",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0738,
+ "pages": 44,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "36-2026-04-08-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la réglementation temporaire de la circulation sur l’échangeur 14 de l’A20 et sur l’échangeur 13 dans le sens Province-Paris (sens 2)et Paris-Province (sens 1) de circulation dans le département de l’Indre.",
+   "source": "texte",
+   "date": "2026-04-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-04-08-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la réglementation temporaire de la circulation sur l’A20 sur la commune de Vatan",
+   "source": "texte",
+   "date": "2026-04-08",
+   "communes": [
+    [
+     "36230",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

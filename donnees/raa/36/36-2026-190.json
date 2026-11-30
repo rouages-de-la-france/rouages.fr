@@ -1,0 +1,103 @@
+{
+ "id": "36-2026-190",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44939/370995/file/recueil-36-2026-190-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "2648b91103f9a64edad25f8bb4c52fa3a5f75fa1d9a5346bc60772562ec359b1",
+ "publie": "2026-07-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0834,
+ "pages": 46,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-07-10-00009",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant nomination du référent chargé de coordonner la cellule d’urgence médico-psychologique de l’Indre",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "36-2026-07-15-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l’arrêté n° 36-2026-07-09-00005 du 9 juillet 2026 limitant provisoirement les usages de l’eau pour faire face à une menace ou aux conséquences d’une sécheresse ou à un risque de pénurie dans l’Indre",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [
+    [
+     "36149",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "36-2026-07-15-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l’arrêté n° 36-2026-07-09-00005 du 9 juillet 2026 limitant provisoirement les usages de l’eau pour faire face à une menace ou aux conséquences d’une sécheresse ou à un risque de pénurie dans l’Indre",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "36-2026-07-15-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], directrice générale de l'agence régionale de santé Centre-Val de Loire",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "36-2026-07-02-00016",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant la médaille d'honneur du travail",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 27
+  },
+  {
+   "numero": "36-2026-07-02-00015",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Accordant la médaille d'honneur régionale departementale et communale",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 36
+  },
+  {
+   "numero": "36-2026-07-02-00014",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Accordant la médaille d'honneur agricole",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 43
+  }
+ ],
+ "ecartes": []
+}

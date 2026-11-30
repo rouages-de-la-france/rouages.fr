@@ -1,0 +1,103 @@
+{
+ "id": "36-2026-241",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45402/373979/file/recueil-36-2026-241-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "8865bc60c356ae959e97ded78607f2646cd5e3c4620f5158654d5ab67c12e338",
+ "publie": "2026-09-01",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.177,
+ "pages": 101,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-07-31-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant nomination des membres du comité départemental de l’aide médicale urgente, de la permanence des soins et des transports sanitaires (CODAMUPSTS)",
+   "source": "texte",
+   "date": "2026-07-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "36-2026-09-01-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 14
+  },
+  {
+   "numero": "36-2026-09-01-00002",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de délégation spéciale de signature pour les missions rattachées.",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 16
+  },
+  {
+   "numero": "36-2026-09-01-00003",
+   "service": "",
+   "nature": "autre",
+   "objet": "DÉLÉGATIONS DE POUVOIRS ET DE SIGNATURES",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 18
+  },
+  {
+   "numero": "36-2026-09-01-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT DÉLÉGATIONS SPÉCIALES DE SIGNATURE POUR LE PÔLE MÉTIERS.",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 21
+  },
+  {
+   "numero": "36-2026-09-01-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [
+    [
+     "36202",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 23
+  },
+  {
+   "numero": "36-2026-08-28-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "fixant le nombre, l’emplacement et les périmètres des bureaux de vote pour les élections au suffrage universel direct à compter du 1er janvier 2027",
+   "source": "texte",
+   "date": "2026-08-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 40
+  }
+ ],
+ "ecartes": []
+}

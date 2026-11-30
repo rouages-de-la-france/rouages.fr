@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-253",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45526/374771/file/recueil-36-2026-253-recueil-des-actes-administratifs.pdf",
+ "sha256": "93a40a4e3fab9d078f2a20ff73f73faa0ab9bb627be48d43aaa8a3715f0576ed",
+ "publie": "2026-09-11",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0165,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-09-11-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant programmation pluriannuelle des évaluations de la qualité des établissements et services sociaux et médico-sociaux relevant du secteur public et du secteur associatif habilité exclusif État de la protection judiciaire de la jeunesse du département de l'Indre pour la période du 1er janvier 20",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-08-27-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant approbation de la Carte Communale sur la Commune de La Vernelle",
+   "source": "texte",
+   "date": "2026-08-27",
+   "communes": [
+    [
+     "36233",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

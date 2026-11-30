@@ -1,0 +1,60 @@
+{
+ "id": "36-2026-084",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44346/367304/file/recueil-36-2026-084-recueil-des-actes-administratifs.pdf",
+ "sha256": "fefb16fa7485c9fc1215b1a6ccd7eed8df9dc94cba4fbc4cac5d9dc061153c4c",
+ "publie": "2026-04-28",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0238,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-03-23-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "DELEGATION DE SIGNATURE EN MATIERE GRACIEUSE ET CONTENTIEUSE-SIP SUD-INDRE",
+   "source": "texte",
+   "date": "2026-03-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-04-24-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant renouvellement de l’habilitation dans le domaine funéraire de la SARL Colosio pour son établissement principal situé 62 route de Tours à Châtillon-sur-Indre",
+   "source": "texte",
+   "date": "2026-04-24",
+   "communes": [
+    [
+     "36045",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "36-2026-04-27-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant renouvellement de l’habilitation dans le domaine funéraire de la SARL Ballan pour son établissement principal « SAPF Berry Funéraire » situé 12 rue Jean Pacton à Montgivray",
+   "source": "texte",
+   "date": "2026-04-27",
+   "communes": [
+    [
+     "36127",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

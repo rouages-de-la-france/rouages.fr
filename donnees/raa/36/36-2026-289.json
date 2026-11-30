@@ -1,0 +1,68 @@
+{
+ "id": "36-2026-289",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/46002/377920/file/recueil-36-2026-289-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "357fe8031a4adddaf41e6fada04569e8da2f4a0a8c5577a4f08971711f9a89ec",
+ "publie": "2026-10-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0286,
+ "pages": 17,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-10-16-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l'enregistrement et la transmission d'images au moyen de cameras installées sur des aéronefs sans équipage a bord",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [
+    [
+     "36064",
+     "texte"
+    ],
+    [
+     "36071",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-10-16-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de port, de transport d'objets pouvant constituer une arme par destination et d'équipement pouvant mettre en échec tout ou partie des moyens utilisés par les forces de sécurité intérieure pour le maintien de l'ordre",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "36-2026-10-16-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif aux dispositions pour mettre fin à la divagation des équidés sur les communes de Pouligny Saint Pierre et Le Blanc",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [
+    [
+     "36165",
+     "texte"
+    ],
+    [
+     "36018",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

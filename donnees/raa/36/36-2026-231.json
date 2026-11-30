@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-231",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45329/373451/file/recueil-36-2026-231-recueil-des-actes-administratifs.pdf",
+ "sha256": "a0e0b0aba35e636a50850dabe5c042a666dcbf8ec659996dc462c1dbb9f72847",
+ "publie": "2026-08-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0205,
+ "pages": 11,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "36-2026-08-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de la pêche sur tous les cours d’eau de première catégorie piscicole dans le département de l’Indre",
+   "source": "texte",
+   "date": "2026-08-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-08-18-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant dissolution du corps communal des sapeurs-pompiers de Saint-Valentin",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "36209",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

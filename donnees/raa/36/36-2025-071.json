@@ -1,0 +1,72 @@
+{
+ "id": "36-2025-071",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45256/372949/file/recueil-36-2025-071-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "9fa7ce7f8002916d4e995ac10f7bfcf84431daf0a1829d1d0a7c1a2928af49df",
+ "publie": "2025-05-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0707,
+ "pages": 58,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "36-2025-05-23-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-05-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "36-2025-05-20-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-05-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 40
+  },
+  {
+   "numero": "36-2025-05-23-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-05-23",
+   "communes": [
+    [
+     "36179",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 44
+  },
+  {
+   "numero": "36-2025-05-23-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-05-23",
+   "communes": [
+    [
+     "36022",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 47
+  }
+ ],
+ "ecartes": []
+}

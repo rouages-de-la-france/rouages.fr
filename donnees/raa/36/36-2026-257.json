@@ -1,0 +1,84 @@
+{
+ "id": "36-2026-257",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45605/375353/file/recueil-36-2026-257-recueil-des-actes-administratifs.pdf",
+ "sha256": "c1470e416160fac2f90db6d586ded408375ae96770d7e88d9c7a7c9e73627ef3",
+ "publie": "2026-09-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0312,
+ "pages": 15,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "36-2026-09-16-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur RN151 du PR 83+950 au PR 88+600 dans les deux sens de circulation hors agglomération Pour des travaux de dérasement",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [
+    [
+     "36088",
+     "texte"
+    ],
+    [
+     "36195",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-09-16-00007",
+   "service": "",
+   "nature": "autre",
+   "objet": "DELEGATION DE SIGNATURE EN MATIERE GRACIEUSE ET CONTENTIEUSE-SIP SUD-INDRE-2026-09-16 - signé [nom retiré]1",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "36-2026-09-16-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de pénétrer dans les propriétés privées pour effectuer les études nécessaires au projet de raccordement électrique du Centre de données au sein de la ZAC d’Ozans à ETRECHET (36)",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [
+    [
+     "36005",
+     "texte"
+    ],
+    [
+     "36063",
+     "texte"
+    ],
+    [
+     "36064",
+     "texte"
+    ],
+    [
+     "36071",
+     "texte"
+    ],
+    [
+     "36112",
+     "texte"
+    ],
+    [
+     "36211",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  }
+ ],
+ "ecartes": []
+}

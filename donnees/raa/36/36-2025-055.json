@@ -1,0 +1,60 @@
+{
+ "id": "36-2025-055",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45248/372909/file/recueil-36-2025-055-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "1c0647733dc17ec582b8af4d52f86982e9e9e261084d15fc1ebf5ad73e73d5e9",
+ "publie": "2025-04-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0333,
+ "pages": 25,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "36-2025-04-23-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure de la commune de LACS d'élaborer un nouveau plan d'épandage",
+   "source": "texte",
+   "date": "2025-04-23",
+   "communes": [
+    [
+     "36091",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2025-04-24-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-04-24",
+   "communes": [
+    [
+     "36236",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "36-2025-04-24-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réglementation de la circulation routière en période de trafic intense pour l'année 2025 dans l'Indre",
+   "source": "texte",
+   "date": "2025-04-24",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 15
+  }
+ ],
+ "ecartes": []
+}

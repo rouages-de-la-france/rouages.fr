@@ -1,0 +1,105 @@
+{
+ "id": "36-2026-046",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44305/367099/file/recueil-36-2026-046-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "138086391ab77957ba6b5497c652c29712af306edc2468d9267ffef05884324a",
+ "publie": "2026-03-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.3782,
+ "pages": 389,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-03-06-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "modifiant l’arrêté du 27 février 2026 arrêtant la liste des candidats de chaque commune du département de l'Indre en vue du renouvellement général des conseillers municipaux et communautaires les 15 et 22 mars 2026",
+   "source": "texte",
+   "date": "2026-03-06",
+   "communes": [
+    [
+     "36045",
+     "texte"
+    ],
+    [
+     "36062",
+     "texte"
+    ],
+    [
+     "36110",
+     "texte"
+    ],
+    [
+     "36113",
+     "texte"
+    ],
+    [
+     "36220",
+     "texte"
+    ],
+    [
+     "36228",
+     "texte"
+    ],
+    [
+     "36181",
+     "texte"
+    ],
+    [
+     "36185",
+     "texte"
+    ],
+    [
+     "36192",
+     "texte"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-03-06-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif aux dispositions pour mettre fin a la divagation des equides sur les communes de Pouligny-Saint-Pierre et Le Blanc",
+   "source": "texte",
+   "date": "2026-03-06",
+   "communes": [
+    [
+     "36165",
+     "texte"
+    ],
+    [
+     "36018",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 380
+  },
+  {
+   "numero": "36-2026-03-06-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif aux dispositions pour mettre fin a la divagation des equides sur les communes de Tournon-Saint-Martin et Neons-sur-Creuse",
+   "source": "texte",
+   "date": "2026-03-06",
+   "communes": [
+    [
+     "36224",
+     "texte"
+    ],
+    [
+     "36137",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 385
+  }
+ ],
+ "ecartes": []
+}

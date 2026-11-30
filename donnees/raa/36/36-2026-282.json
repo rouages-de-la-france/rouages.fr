@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-282",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45936/377422/file/recueil-36-2026-282-recueil-des-actes-administratifs.pdf",
+ "sha256": "8084feb0cff042d7d26db00d5c26de2e6c2dbad4916212e2ae1ba1bd3ca8e1a8",
+ "publie": "2026-10-09",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0269,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-09-29-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Portant modification de l’arrêté n° 36-2026-06-08-00003 du 8 juin 2026 portant renouvellement et désignation des médecins agréés de l'administration dans le département de l’Indre",
+   "source": "texte",
+   "date": "2026-09-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "36-2026-10-07-00009",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant ouverture d’une enquête publique préalable à l’implantation d’une centrale agrivoltaïque au sol d’une surface d’environ 22,32 ha au lieu-dit «Le Petit Grammont » sur la commune d’ORSENNES",
+   "source": "texte",
+   "date": "2026-10-07",
+   "communes": [
+    [
+     "36146",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

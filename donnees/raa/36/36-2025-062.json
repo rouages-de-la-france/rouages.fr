@@ -1,0 +1,43 @@
+{
+ "id": "36-2025-062",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45242/372879/file/recueil-36-2025-062-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "15862410217d12e4423823597f16588dc6d5369a1ca620def53cfeb86a6fe4e3",
+ "publie": "2025-05-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0248,
+ "pages": 12,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "36-2025-05-07-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté autorisant les agents habilités du service interne de la sécurité de la SNCF à procéder à des palpations de sécurité",
+   "source": "texte",
+   "date": "2025-05-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2025-05-07-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT MISE EN DEMEURE D'ÉVACUER UN SITE OCCUPÉ ILLÉGALEMENT SUR LA COMMUNE DE VALENÇAY",
+   "source": "texte",
+   "date": "2025-05-07",
+   "communes": [
+    [
+     "36228",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

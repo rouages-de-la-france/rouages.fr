@@ -1,0 +1,43 @@
+{
+ "id": "36-2026-041",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44299/367069/file/recueil-36-2026-041-recueil-des-actes-administratifs.pdf",
+ "sha256": "c6feb3e16e7f1c7d4e169dfb7033a8cbd0cd67e38dccf9e8435d753f1309edf2",
+ "publie": "2026-02-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0252,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-02-19-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif aux majorations de l'assiette applicables lors des opérations de construction, d'amélioration ou d'acquisition-amélioration d'immeubles en vue d'y aménager, avec l'aide de l'État, des logements ou des logements-foyers à usage locatif.",
+   "source": "texte",
+   "date": "2026-02-19",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-02-26-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure pour la SCI de Chassincourt représentée par [nom retiré], de procéder à la suppression d'un plan d'eau et la remise en état du site au lieu-dit « Chassincourt » sur la commune de Mouhet",
+   "source": "texte",
+   "date": "2026-02-26",
+   "communes": [
+    [
+     "36134",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

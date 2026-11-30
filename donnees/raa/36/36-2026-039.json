@@ -1,0 +1,55 @@
+{
+ "id": "36-2026-039",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/44297/367059/file/recueil-36-2026-039-recueil-des-actes-administratifs.pdf",
+ "sha256": "b354d483d18505687988f22fb2eba04b7a0951ecf022bebbadfc91585cb35045",
+ "publie": "2026-02-23",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0232,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2026-02-20-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant subdélégation de signature pour l'exercice de la compétence d'ordonnateur secondaire aux agents de la direction départementale des territoires",
+   "source": "texte",
+   "date": "2026-02-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2026-02-23-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté modificatif de l'arrêté de 2023 portant attribution d'une subvention à la communauté d'agglomération Châteauroux Métropole au titre du Fonds vert covoiturage",
+   "source": "texte",
+   "date": "2026-02-23",
+   "communes": [
+    [
+     "36044",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "36-2026-02-19-00014",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant prorogation de l'arrêté n° 36-2021-01-12-003 du 12 janvier 2021 déclarant d'intérêt général les travaux de restauration prévus dans le Contrat Territorial Milieux Aquatiques (CTMA 2021-2026) du bassin versant de la Creuse et de ses affluents",
+   "source": "texte",
+   "date": "2026-02-19",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}
