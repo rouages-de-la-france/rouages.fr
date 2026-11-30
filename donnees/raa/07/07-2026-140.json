@@ -1,0 +1,35 @@
+{
+ "id": "07-2026-140",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31509/257911/file/recueil-07-2026-140-recueil-du%2018%20mai%202026%20special.pdf",
+ "sha256": "6bc4194a5c9fc1d0e842a5795af0ffda5f1c178bd63474b3220acde86ea8b786",
+ "publie": "2026-05-18",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.021,
+ "pages": 8,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-05-07-00012",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la Montée de l’Échelette le dimanche 24 mai 2026.",
+   "source": "texte",
+   "date": "2026-05-07",
+   "communes": [
+    [
+     "07289",
+     "texte"
+    ],
+    [
+     "07145",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

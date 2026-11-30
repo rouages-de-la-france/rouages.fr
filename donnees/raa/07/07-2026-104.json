@@ -1,0 +1,133 @@
+{
+ "id": "07-2026-104",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31075/254355/file/recueil-07-2026-104-recueil-du%208%20avril%202026.pdf",
+ "sha256": "d958ea1fc0827fc2d6b277dd51415f24b2a683b5a7914999ae238fc178cb092f",
+ "publie": "2026-04-08",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.122,
+ "pages": 66,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "07-2026-04-03-00007",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de FREYSSENET",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [
+    [
+     "07092",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 31
+  },
+  {
+   "numero": "07-2026-04-03-00008",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de SAINT-PRIEST",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [
+    [
+     "07288",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 34
+  },
+  {
+   "numero": "07-2026-04-03-00005",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de TAURIERS",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [
+    [
+     "07318",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 37
+  },
+  {
+   "numero": "07-2026-04-07-00009",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’agrément d’un établissement d’enseignement de la conduite",
+   "source": "texte",
+   "date": "2026-04-07",
+   "communes": [
+    [
+     "07281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 40
+  },
+  {
+   "numero": "07-2026-04-03-00009",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant autorisation de pénétrer sur des propriétés privées, sur la commune de VOGÜÉ, afin de mener les opérations nécessaires à la réalisation d’une étude préalable à la création d’un parking",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [
+    [
+     "07348",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 43
+  },
+  {
+   "numero": "07-2026-04-07-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant modification de l'habilitation funéraire de l'établissement \"Pompes Funèbres Générales Baconnier\" sis à Aubenas",
+   "source": "texte",
+   "date": "2026-04-07",
+   "communes": [
+    [
+     "07019",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  },
+  {
+   "numero": "07-2026-04-07-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant modification de l'habilitation funéraire de l'établissement \"Roblot\" sis à Privas",
+   "source": "texte",
+   "date": "2026-04-07",
+   "communes": [
+    [
+     "07186",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 64
+  }
+ ],
+ "ecartes": []
+}

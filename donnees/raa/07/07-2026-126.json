@@ -1,0 +1,52 @@
+{
+ "id": "07-2026-126",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31363/256632/file/recueil-07-2026-126-recueil-du%2028%20avril%202026-%20special.pdf",
+ "sha256": "75d1cfde03b8eef4fb14fca76a90b0bbe25cda50a93729e7efa9caaf6d14baa3",
+ "publie": "2026-04-28",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0342,
+ "pages": 12,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "07-2026-04-28-00009",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant les services de la police nationale à utiliser un dispositif de brouillage déstiné à rendre inopérant un aéronef circulant sans personne à bord à l’occasion de la sécurisation du chantier de la déviation de Saint-Péray le mercredi 29 avril 2026 de 08h00 à 18h00",
+   "source": "texte",
+   "date": "2026-04-28",
+   "communes": [
+    [
+     "07281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-04-28-00008",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-04-28",
+   "communes": [
+    [
+     "07070",
+     "texte"
+    ],
+    [
+     "07281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

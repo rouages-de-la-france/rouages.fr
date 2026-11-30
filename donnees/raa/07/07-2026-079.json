@@ -1,0 +1,77 @@
+{
+ "id": "07-2026-079",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30824/252238/file/recueil-07-2026-079-recueil-du%2013%20mars%202026.pdf",
+ "sha256": "a1f9becf77d69ba372b266213e3ed295a43a79974d3e15982e27a3d117363fc4",
+ "publie": "2026-03-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1758,
+ "pages": 66,
+ "scannees": 63,
+ "actes": [
+  {
+   "numero": "07-2026-03-11-00008",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités, et de la Protection des Populations",
+   "nature": "convention",
+   "objet": "convention sne 2026",
+   "source": "titre",
+   "date": "2026-03-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-03-11-00010",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Arrêté de fermeture SPFE 08 09",
+   "source": "titre",
+   "date": "2026-03-11",
+   "communes": [
+    [
+     "07186",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 35
+  },
+  {
+   "numero": "07-2026-03-12-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AP destruction Sangliers",
+   "source": "titre",
+   "date": "2026-03-12",
+   "communes": [
+    [
+     "07068",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 37
+  },
+  {
+   "numero": "07-2026-03-11-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AP brouillage GN PARIS NICE 2026",
+   "source": "titre",
+   "date": "2026-03-11",
+   "communes": [
+    [
+     "07069",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 40
+  }
+ ],
+ "ecartes": []
+}

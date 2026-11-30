@@ -1,0 +1,39 @@
+{
+ "id": "07-2026-034",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30381/248872/file/recueil-07-2026-034-recueil-du%2004%20f%C3%A9vrier%202026-special-1.pdf",
+ "sha256": "922c9a7c5b22507c31a892bee602dc8b37712ca51ebff49f18ffdc31086eb006",
+ "publie": "2026-02-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0113,
+ "pages": 6,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "07-2026-02-02-00007",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant modification de l’arrêté préfectoral n° 07-2024-01-11-00011 du 11 janvier 2024 modifié portant nomination des membres des commissions de contrôle chargées de la régularité des listes électorales pour les communes de l’arrondissement de Largentière.",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [
+    [
+     "07061",
+     "texte"
+    ],
+    [
+     "07091",
+     "texte"
+    ],
+    [
+     "07105",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

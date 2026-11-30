@@ -1,0 +1,43 @@
+{
+ "id": "07-2026-281",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34496/277292/file/recueil-07-2026-281-recueil-du%209%20septembre%202026.pdf",
+ "sha256": "e2525bdd2fa1c702d59d4b429f003f5b034f5f63ddda15d188da817752d7fe26",
+ "publie": "2026-09-09",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.022,
+ "pages": 7,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-09-01-00017",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "CONSEIL DISCIPLINE FPT 07 AG TITULAIRES 01",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-09-09-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant ouverture d’une participation du public par voie électronique concernant une demande de modification d’installations classées présentée par la société FAUN ENVIRONNEMENT concernant son établissement situé à GUILHERAND GRANGES.",
+   "source": "texte",
+   "date": "2026-09-09",
+   "communes": [
+    [
+     "07102",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

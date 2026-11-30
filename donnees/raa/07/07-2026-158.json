@@ -1,0 +1,118 @@
+{
+ "id": "07-2026-158",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31695/259367/file/recueil-07-2026-158-recueil-du%2029%20mai%202026.pdf",
+ "sha256": "4669d9a712e98726cea1736cfc8b5ab978f4d4b16f7ad23821b3b821104c2453",
+ "publie": "2026-05-29",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1989,
+ "pages": 87,
+ "scannees": 12,
+ "actes": [
+  {
+   "numero": "07-2026-05-28-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers et les chevreuils sur le territoire communal de SAINT-PERAY",
+   "source": "texte",
+   "date": "2026-05-28",
+   "communes": [
+    [
+     "07281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-05-28-00003",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de BIDON",
+   "source": "texte",
+   "date": "2026-05-28",
+   "communes": [
+    [
+     "07034",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "07-2026-05-28-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "autre",
+   "objet": "PROGRAMME D'ACTIONS 2026 Délégation locale de l'ANAH",
+   "source": "texte",
+   "date": "2026-05-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "07-2026-05-27-00004",
+   "service": "Direction Territoriale de la Protection Judiciaire de la Jeunesse de la Drome",
+   "nature": "arrêté",
+   "objet": "2026 251 Arrêté PJ",
+   "source": "titre",
+   "date": "2026-05-27",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 68
+  },
+  {
+   "numero": "07-2026-05-27-00003",
+   "service": "Direction Territoriale de la Protection Judiciaire de la Jeunesse de la Drome",
+   "nature": "arrêté",
+   "objet": "portant extension temporaire de la capacité du service d’assistance éducative en milieu ouvert géré par l’association départementale pour la sauvegarde de l’enfance, de l’adolescence et des adultes de l’Ardèche (ADSEA 07).",
+   "source": "texte",
+   "date": "2026-05-27",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 71
+  },
+  {
+   "numero": "07-2026-05-27-00001",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "AP Barbelle EP VANOSC",
+   "source": "titre",
+   "date": "2026-05-27",
+   "communes": [
+    [
+     "07333",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 75
+  },
+  {
+   "numero": "07-2026-05-22-00012",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "TRAITEMENT DE L’INSALUBRITE DES PARTIES COMMUNES DE L’IMMEUBLE SIS 32 ROUTE DE DUGRADUS PARCELLES AL 67, AL 68 ET AM 36 COMMUNE D’UCEL - 07200",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "07325",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 81
+  }
+ ],
+ "ecartes": []
+}

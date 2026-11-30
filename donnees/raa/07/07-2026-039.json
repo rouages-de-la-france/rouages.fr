@@ -1,0 +1,225 @@
+{
+ "id": "07-2026-039",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30410/249031/file/recueil-07-2026-039-recueil-du%206%20f%C3%A9vrier%202026%20.pdf",
+ "sha256": "7a47196d655ab66f1314ef4adf9092c6a275c5d3209c47ed1a28538314472725",
+ "publie": "2026-02-06",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1405,
+ "pages": 54,
+ "scannees": 10,
+ "actes": [
+  {
+   "numero": "07-2026-02-02-00009",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "décision",
+   "objet": "Délégation de signature de la",
+   "source": "titre",
+   "date": "2026-02-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-02-05-00007",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant application du régime forestier à des terrains appartenant à la la commune de Coucouron",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07071",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "07-2026-02-05-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "relatif à une autorisation de défrichement délivrée à la société ALUNA VACANCES sur la commune de RUOMS",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07201",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "07-2026-02-06-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "relatif à une autorisation de défrichement délivrée à [nom retiré] sur la commune d’ORGNAC-L’AVEN",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "07168",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "07-2026-02-05-00005",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de ALBOUSSIERE",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07007",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 27
+  },
+  {
+   "numero": "07-2026-02-06-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de DARBRES",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "07077",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 30
+  },
+  {
+   "numero": "07-2026-02-06-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de FREYSSENET",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "07092",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 33
+  },
+  {
+   "numero": "07-2026-02-05-00006",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de GILHOC-SUR-ORMEZE",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07095",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 36
+  },
+  {
+   "numero": "07-2026-02-05-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de ROCHEMAURE",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07191",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 39
+  },
+  {
+   "numero": "07-2026-02-05-00003",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de VALS-LES-BAINS",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07331",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 42
+  },
+  {
+   "numero": "07-2026-02-05-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "PORTANT TRANSFERT D’AUTORISATION DE LA CENTRALE HYDROÉLECTRIQUE DE « AULUEYERES » ROE 33816 RIVIÈRE «FONTAULIERE» COMMUNE DE SAINT-PIERRE-DE-COLOMBIER",
+   "source": "texte",
+   "date": "2026-02-05",
+   "communes": [
+    [
+     "07282",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 45
+  },
+  {
+   "numero": "07-2026-02-06-00005",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant habilitation à réaliser les analyses d’impact exigées dans la composition des dossiers de demande d’autorisation d’exploitation commerciale",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 49
+  },
+  {
+   "numero": "07-2026-02-06-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant habilitation d’un établissement dans le domaine funéraire",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "07052",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 52
+  }
+ ],
+ "ecartes": []
+}

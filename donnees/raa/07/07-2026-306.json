@@ -1,0 +1,72 @@
+{
+ "id": "07-2026-306",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34691/279096/file/recueil-07-2026-306-recueil-du%2030%20septembre%202026.pdf",
+ "sha256": "92ead73a8d86be312d97428983d97978a07749fe43b9ffc75a16980bfa355704",
+ "publie": "2026-09-30",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0796,
+ "pages": 41,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-09-28-00006",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant renouvellement de la composition du conseil départemental de l’éducation nationale de l’Ardèche",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 19
+  },
+  {
+   "numero": "07-2026-09-28-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant prescriptions complémentaires pour l’exploitation des silos de la société coopérative Drômoise de Céréales sur la commune de Le Pouzin",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [
+    [
+     "07181",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 30
+  },
+  {
+   "numero": "07-2026-09-28-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AP portant autorisation d'organisation du 29ème rallye de l'Ardèche",
+   "source": "titre",
+   "date": "2026-09-28",
+   "communes": [
+    [
+     "07045",
+     "texte"
+    ],
+    [
+     "07093",
+     "texte"
+    ],
+    [
+     "07120",
+     "texte"
+    ],
+    [
+     "07203",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 37
+  }
+ ],
+ "ecartes": []
+}

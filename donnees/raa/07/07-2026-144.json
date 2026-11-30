@@ -1,0 +1,43 @@
+{
+ "id": "07-2026-144",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31574/258487/file/recueil-07-2026-144-recueil-du%2022%20mai%202026.pdf",
+ "sha256": "748a35f6047162db7146092348dcc952b799b8e2d89abd7f7b3c82456d8710f2",
+ "publie": "2026-05-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.021,
+ "pages": 8,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-05-22-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "fixant la liste des candidatures au premier tour de l’élection municipale de la commune de SAINT-CLÉMENT du 7 juin 2026",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [
+    [
+     "07226",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-05-21-00016",
+   "service": "Mission nationale de contrôle et d'audit des organismes de sécurité sociale (antenne interrégionale de Lyon)",
+   "nature": "arrêté",
+   "objet": "portant modification de l’arrêté nomination des membres du conseil de la caisse primaire d’assurance maladie de l’Ardèche",
+   "source": "texte",
+   "date": "2026-05-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

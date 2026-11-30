@@ -1,0 +1,59 @@
+{
+ "id": "07-2026-134",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31477/257652/file/recueil-07-2026-134-recueil-du%2011%20mai%202026%20special.pdf",
+ "sha256": "932703215a621830e4e05ae6fdf1ddb12fd8eef82ef1c05170b2b209ccc7a1be",
+ "publie": "2026-05-11",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2327,
+ "pages": 85,
+ "scannees": 83,
+ "actes": [
+  {
+   "numero": "07-2026-05-07-00009",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "DS BARTHELON 05 2026",
+   "source": "titre",
+   "date": "2026-05-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "07-2026-05-07-00007",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "autre",
+   "objet": "DS BRONNER 05 2026",
+   "source": "titre",
+   "date": "2026-05-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 42
+  },
+  {
+   "numero": "07-2026-04-15-00008",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AIP interdisant l'accès aux abords du barrage de Donzère",
+   "source": "titre",
+   "date": "2026-04-15",
+   "communes": [
+    [
+     "07346",
+     "image"
+    ],
+    [
+     "07279",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 82
+  }
+ ],
+ "ecartes": []
+}

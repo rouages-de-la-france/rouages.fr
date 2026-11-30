@@ -1,0 +1,50 @@
+{
+ "id": "07-2026-051",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30507/249817/file/recueil-07-2026-051-recueil-du%2016%20f%C3%A9vrier%202026-special-1.pdf",
+ "sha256": "c34cbc37b06dcb9204bcf709e14e3192f9f718acee34c0474d54f6a7a8db5fa6",
+ "publie": "2026-02-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.093,
+ "pages": 36,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-02-16-00007",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "portant délégation de signature aux référents carte d’achat",
+   "source": "texte",
+   "date": "2026-02-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-02-16-00008",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré] directrice départementale des territoires de l’Ardèche",
+   "source": "texte",
+   "date": "2026-02-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "07-2026-02-16-00009",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], directrice départementale adjointe des territoires de l’Ardèche",
+   "source": "texte",
+   "date": "2026-02-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 22
+  }
+ ],
+ "ecartes": []
+}

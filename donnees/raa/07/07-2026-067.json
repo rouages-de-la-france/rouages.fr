@@ -1,0 +1,35 @@
+{
+ "id": "07-2026-067",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30617/250712/file/recueil-07-2026-067-recueil-du%2027%20f%C3%A9vrier%202026-special-1.pdf",
+ "sha256": "eed6dfa82fee074b70c46297077701f17f1c53ca338513f723361f8fa55675c3",
+ "publie": "2026-02-27",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.032,
+ "pages": 9,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "07-2026-02-26-00009",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AP PAC déviation de Saint Peray",
+   "source": "titre",
+   "date": "2026-02-26",
+   "communes": [
+    [
+     "07281",
+     "texte"
+    ],
+    [
+     "07070",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  }
+ ],
+ "ecartes": []
+}

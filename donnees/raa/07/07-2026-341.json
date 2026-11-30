@@ -1,0 +1,111 @@
+{
+ "id": "07-2026-341",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34884/280290/file/recueil-07-2026-341-recueil-du%2013%20octobre%202026%20special-2.pdf",
+ "sha256": "bcd59a52a95114ebccc809eeec5c01ffd60d3fdf96120e4cbfc05a192d9e3afb",
+ "publie": "2026-10-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.081,
+ "pages": 22,
+ "scannees": 20,
+ "actes": [
+  {
+   "numero": "07-2026-10-10-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "2026 arrêté PVD CAPCA",
+   "source": "titre",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "07181",
+     "image"
+    ],
+    [
+     "07349",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-10-10-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "2026 arrêté PVD Gorges de l'Ardèche",
+   "source": "titre",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "07201",
+     "image"
+    ],
+    [
+     "07330",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "07-2026-10-10-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "2026 arrêté PVD Pays des Vans",
+   "source": "titre",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "07334",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "07-2026-10-10-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "2026 arrêté PVD Val de Ligne",
+   "source": "titre",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "07132",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "07-2026-10-10-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "2026 arrêté PVD Val'Eyrieux",
+   "source": "titre",
+   "date": "2026-10-10",
+   "communes": [
+    [
+     "07064",
+     "image"
+    ],
+    [
+     "07204",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

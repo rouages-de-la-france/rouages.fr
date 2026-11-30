@@ -1,0 +1,63 @@
+{
+ "id": "07-2026-150",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31655/259046/file/recueil-07-2026-150-recueil-du%2027%20mai%20special%20pdf.pdf",
+ "sha256": "1d39c238de85730c6dd5c3a114bf8df5dae05a946e4ba7ec79d7ea92cbf8b5db",
+ "publie": "2026-05-27",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0409,
+ "pages": 15,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-05-26-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Réglementant la vente, la détention et la consommation de protoxyde d’azote (N₂O) sur la voie publique dans le département de l’Ardèche",
+   "source": "texte",
+   "date": "2026-05-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-05-26-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire des rassemblements festifs à caractère musical (rave-party) et de la circulation de tout véhicule transportant du matériel de diffusion de musique amplifiée à destination d'un rassemblement festif à caractère musical non autorisé",
+   "source": "texte",
+   "date": "2026-05-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "07-2026-05-26-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Portant prolongation de mesures temporaires de navigation en raison de mesures géophysiques dans le lit du Rhône concédé à la compagnie nationale du Rhône",
+   "source": "texte",
+   "date": "2026-05-26",
+   "communes": [
+    [
+     "07076",
+     "texte"
+    ],
+    [
+     "07157",
+     "texte"
+    ],
+    [
+     "07191",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}
