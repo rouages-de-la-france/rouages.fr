@@ -81,6 +81,12 @@ jobs:
         run: npx astro build
         env:
           ROUAGES_DEPS: '03,29,55,75'
+          # La mesure d'audience dans le build de contrôle, pour vérifier sa balise et son empreinte.
+          PUBLIC_UMAMI_SCRIPT: ${{ vars.UMAMI_SCRIPT }}
+          PUBLIC_UMAMI_SITE: ${{ vars.UMAMI_SITE }}
+      # Script du site seul, aucun script en ligne ni ressource d'un autre site (issue #257).
+      - name: Sécurité (politique de contenu, ressources tierces)
+        run: npm run verifier-securite
       # axe-core sur quelques pages du build, en clair et en sombre : trois défauts
       # relevés à la main le 16 octobre 2026 avaient survécu à toutes les relectures.
       - name: Navigateur pour l'audit d'accessibilité

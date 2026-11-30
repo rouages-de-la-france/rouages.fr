@@ -77,11 +77,15 @@
 
   # Audit du 6 novembre 2026 (pro.rouages.fr, docs/2026-11-06-audit-securite.md).
   # Le site ne s'intègre nulle part : aucune autre origine ne peut l'afficher
-  # dans un cadre, ce qui ferme le détournement de clic. `frame-ancestors` est
-  # la seule directive de politique de contenu posée ici — une politique
-  # complète demanderait l'empreinte de chaque script en ligne d'Astro.
+  # dans un cadre, ce qui ferme le détournement de clic.
+  # Depuis le 30 novembre 2026 (issue #257), aucun script n'est écrit dans les
+  # pages (`assetsInlineLimit: 0`) et la mesure d'audience est servie par le
+  # site (`/mesure.js`, sous son empreinte) : un script ne peut venir que du
+  # site lui-même. `connect-src` reste ouvert, les pages interrogeant les API
+  # publiques (INSEE, Géoplateforme, Wikidata…) ; `npm run verifier-securite`
+  # tient cette politique dans la CI.
   Header set X-Frame-Options "SAMEORIGIN"
-  Header set Content-Security-Policy "frame-ancestors 'self'"
+  Header set Content-Security-Policy "script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
   # Le site ne se sert que de la position (« Là où je suis »), et seulement
   # pour lui-même.
   Header set Permissions-Policy "geolocation=(self), camera=(), microphone=(), payment=(), usb=()"
