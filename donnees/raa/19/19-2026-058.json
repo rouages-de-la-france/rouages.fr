@@ -1,0 +1,55 @@
+{
+ "id": "19-2026-058",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34373/243569/file/recueil-19-2026-058-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "33df4b4b1798adaa1e101f9c946acd4ebe152b18ca011dedf113fa0d92d49d21",
+ "publie": "2026-05-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0155,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-05-13-00013",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté fixant la composition nominative du conseil de surveillance du CH de proximité de BORT LES ORGUES",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "19028",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-05-20-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant réquisition des entreprises de transports sanitaires sur les secteurs de garde de Corrèze",
+   "source": "texte",
+   "date": "2026-05-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "19-2026-05-13-00014",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "arrêté statuant sur la situation du [nom retiré]",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 12
+  }
+ ],
+ "ecartes": []
+}

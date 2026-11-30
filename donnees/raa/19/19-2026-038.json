@@ -1,0 +1,85 @@
+{
+ "id": "19-2026-038",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34039/241660/file/recueil-19-2026-038-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "0dd815f390a9e240bed6a45e1a3579df4dcfe0b44f8e0f7c47532a0ae8ee24ee",
+ "publie": "2026-04-03",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1737,
+ "pages": 67,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-04-01-00002",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration préalable au tir de défense contre le loup n°30364632 - [nom retiré]",
+   "source": "texte",
+   "date": "2026-04-01",
+   "communes": [
+    [
+     "19136",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-04-01-00003",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration préalable au tir de défense contre le loup n°30369070 - GAEC BENEIX",
+   "source": "texte",
+   "date": "2026-04-01",
+   "communes": [
+    [
+     "19164",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "19-2026-04-02-00005",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration préalable au tir de défense contre le loup n°30390652 - GAEC TERRAS COMUNAS",
+   "source": "texte",
+   "date": "2026-04-02",
+   "communes": [
+    [
+     "19265",
+     "texte"
+    ],
+    [
+     "19268",
+     "texte"
+    ],
+    [
+     "19226",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "19-2026-03-31-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral modificatif avril 2026 portant réglementation temporaire de la circulation des véhicules transportant des bois ronds",
+   "source": "texte",
+   "date": "2026-03-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  }
+ ],
+ "ecartes": []
+}

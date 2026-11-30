@@ -1,0 +1,91 @@
+{
+ "id": "19-2026-025",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/33877/240737/file/recueil-19-2026-025-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "424938032f59a642c47a41907fdb3eed3d98429bba3a8e613458d9ee7285731e",
+ "publie": "2026-03-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0198,
+ "pages": 21,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-03-03-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "en matière de transmission aux collectivités locales et établissements publics locaux à fiscalité propre de divers états et informations nécessaires au vote du produit fiscal à [nom retiré], directeur départemental des finances publiques de la Corrèze, par intérim",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-03-03-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré] directeur départemental des Finances publiques de la Corrèze par intérim - Gestion financière de la Cité administrative de Tulle -",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  },
+  {
+   "numero": "19-2026-03-03-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], administrateur de l'État, directeur départemental des Finances publiques de la Corrèze par intérim, en matière d'actes relevant du pouvoir adjudicateur",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "19-2026-03-03-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature en matière domaniale à [nom retiré], directeur départemental des Finances publiques de la Corrèze par intérim",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 11
+  },
+  {
+   "numero": "19-2026-03-03-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature en matière d'ouverture et de fermeture des services déconcentrés de la direction départementale des Finances publiques de la Corrèze",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  },
+  {
+   "numero": "19-2026-03-03-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature en matière d'ordonnancement secondaire et de comptabilité générale de l'État à [nom retiré], inspecteur divisionnaire des Finances publiques, adjoint au directeur du pôle « pilotage et ressources »",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

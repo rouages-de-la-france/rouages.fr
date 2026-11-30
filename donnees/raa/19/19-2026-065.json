@@ -1,0 +1,31 @@
+{
+ "id": "19-2026-065",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34502/244261/file/recueil-19-2026-065-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "c263f2d77427b47e42c95f997971fac8498e345e078875ad653ede45cf0c6478",
+ "publie": "2026-06-02",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1782,
+ "pages": 80,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "19-2026-06-01-00006",
+   "service": "",
+   "nature": "décision",
+   "objet": "Délégation générale de signature - SIP USSEL",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [
+    [
+     "19275",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

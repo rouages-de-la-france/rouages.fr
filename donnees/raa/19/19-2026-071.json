@@ -1,0 +1,115 @@
+{
+ "id": "19-2026-071",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34596/244776/file/recueil-19-2026-071-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "2a7d579e301a086ec4ae6b4f675d1cfb5235f0f341674ccc7ab156fc153e568a",
+ "publie": "2026-06-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0902,
+ "pages": 108,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "19-2026-06-05-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-06-05",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "19-2026-06-08-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-06-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 52
+  },
+  {
+   "numero": "19-2026-06-03-00011",
+   "service": "",
+   "nature": "décision",
+   "objet": "Délégation signature - [nom retiré] - Corrèze",
+   "source": "texte",
+   "date": "2026-06-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 61
+  },
+  {
+   "numero": "19-2026-06-03-00010",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-06-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 62
+  },
+  {
+   "numero": "19-2026-06-03-00009",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision portant délégation de signature à [nom retiré] adjointe au chef d'établissement du centre de détention d'UZERCHE",
+   "source": "texte",
+   "date": "2026-06-03",
+   "communes": [
+    [
+     "19276",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 66
+  },
+  {
+   "numero": "19-2026-06-05-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "arr dde autorisation chateauDeSedières",
+   "source": "texte",
+   "date": "2026-06-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 70
+  },
+  {
+   "numero": "19-2026-06-04-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté constatant la désignation sans élection des représentants des communes et des établissements publics de coopération intercommunale à fiscalité propre du département de la Corrèze au sein de la CTAP de la région Nouvelle-Aquitaine",
+   "source": "texte",
+   "date": "2026-06-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 75
+  },
+  {
+   "numero": "19-2026-06-12-00001",
+   "service": "",
+   "nature": "autre",
+   "objet": "20260613 tableau des electeurs senatoriales 2026",
+   "source": "texte",
+   "date": "2026-06-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 78
+  }
+ ],
+ "ecartes": []
+}

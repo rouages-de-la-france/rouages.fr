@@ -1,0 +1,98 @@
+{
+ "id": "19-2026-013",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/33681/239597/file/recueil-19-2026-013-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "ec09fd3dc5fe9bee3d45ff54e52bcf10212da15fcd321cfd09fb10ed92768a25",
+ "publie": "2026-01-23",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0231,
+ "pages": 22,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "19-2026-01-23-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant modification de la composition de la commission locale de l'eau du schéma d'aménagement et de gestion des eaux du bassin versant Dordogne amont des sources à Limeuil",
+   "source": "texte",
+   "date": "2026-01-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-01-06-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-01-06",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 11
+  },
+  {
+   "numero": "19-2026-01-14-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-01-14",
+   "communes": [
+    [
+     "19276",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "19-2026-01-14-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-01-14",
+   "communes": [
+    [
+     "19276",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 15
+  },
+  {
+   "numero": "19-2026-01-19-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "relatif à la réglementation temporaire de la circulation sur l'A20 Communes d'Ussac et de Brive la Gaillarde",
+   "source": "texte",
+   "date": "2026-01-19",
+   "communes": [
+    [
+     "19274",
+     "texte"
+    ],
+    [
+     "19031",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

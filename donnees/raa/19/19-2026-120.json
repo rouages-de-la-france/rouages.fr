@@ -1,0 +1,77 @@
+{
+ "id": "19-2026-120",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34978/246969/file/recueil-19-2026-120-recueil-des-actes-administratifs.pdf",
+ "sha256": "c6edacdb107501565a2f42aea2bf6ad6492501bd9b75fc3f6e71321eadb7ca89",
+ "publie": "2026-07-31",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0975,
+ "pages": 66,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "19-2026-07-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-21",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "19-2026-07-21-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-21",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "19-2026-07-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant modification d'un système de videoprotection pour le musée de Sarran-20140002",
+   "source": "texte",
+   "date": "2026-07-20",
+   "communes": [
+    [
+     "19251",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  },
+  {
+   "numero": "19-2026-07-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "fixant les modalités des élections pour le renouvellement de la composition de la commission de conciliation en matière d’élaboration de documents d’urbanisme",
+   "source": "texte",
+   "date": "2026-07-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 63
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,87 @@
+{
+ "id": "19-2026-139",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35100/247706/file/recueil-19-2026-139-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6bac708f21f98c2c586e66d3dcdca32daacd31c58b2b0cd73663f3691346ecbe",
+ "publie": "2026-09-08",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2672,
+ "pages": 118,
+ "scannees": 19,
+ "actes": [
+  {
+   "numero": "19-2026-09-03-00001",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration préalable au tir de défense contre le loup n°31039565 annulant et remplaçant le récépissé n°31039565 délivré le 24/07/2026",
+   "source": "texte",
+   "date": "2026-09-03",
+   "communes": [
+    [
+     "19265",
+     "texte"
+    ],
+    [
+     "19008",
+     "texte"
+    ],
+    [
+     "19071",
+     "texte"
+    ],
+    [
+     "19027",
+     "texte"
+    ],
+    [
+     "19159",
+     "texte"
+    ],
+    [
+     "19164",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-09-02-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral modificatif septembre 2026 portant réglementation temporaire de la circulation des véhicules transportant des bois ronds",
+   "source": "texte",
+   "date": "2026-09-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "19-2026-09-03-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant dérogation aux interdictions de destruction d'espèces animales protégées et de leurs habitats dans le cadre du projet de réhabilitation de la ligne électrique aérienne 400 kV « Breuil-Marmagne », pour les portions situées en Corrèze (19) et en Creuse (23)",
+   "source": "texte",
+   "date": "2026-09-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 65
+  },
+  {
+   "numero": "19-2026-08-31-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "20260831 AP fixant la répartition par bureau de vote des électeurs des communes du département de la Corrèze pour l'année 2027",
+   "source": "texte",
+   "date": "2026-08-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 100
+  }
+ ],
+ "ecartes": []
+}

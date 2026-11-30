@@ -1,0 +1,48 @@
+{
+ "id": "19-2026-110",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34905/246570/file/recueil-19-2026-110-recueil-des-actes-administratifs.pdf",
+ "sha256": "fcce46ae60ee84974066df3df4a43813f4601e2af4dce158d7e4c61ed901a59b",
+ "publie": "2026-07-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0274,
+ "pages": 10,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "19-2026-07-16-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [
+    [
+     "19148",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "19-2026-07-16-00002",
+   "service": "",
+   "nature": "décision",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-16",
+   "communes": [
+    [
+     "19148",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

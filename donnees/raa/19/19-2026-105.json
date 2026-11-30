@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-105",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34892/246485/file/recueil-19-2026-105-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "bdb2ac79348df16d687875c1688b4c7e1197d64d510515422824840e72719269",
+ "publie": "2026-07-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0639,
+ "pages": 49,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "19-2026-07-17-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-07-14-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "accordant la Médaille d'Honneur du Travail à l'occasion de la promotion du 14 juillet 2026",
+   "source": "texte",
+   "date": "2026-07-14",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 23
+  }
+ ],
+ "ecartes": []
+}

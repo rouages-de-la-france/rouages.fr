@@ -1,0 +1,79 @@
+{
+ "id": "19-2026-074",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34631/245006/file/recueil-19-2026-074-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "fffea26207cb4e16bfd2e234984ceae2ea01bea88ef6a5afb1eab164f9b53dda",
+ "publie": "2026-06-19",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0279,
+ "pages": 61,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-06-17-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant autorisation d'équipements spéciaux pour les médecins correspondants du SAMU",
+   "source": "texte",
+   "date": "2026-06-17",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-06-18-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ RELATIF À LA LIMITATION PROVISOIRE DES USAGES DE L'EAU DANS LE DÉPARTEMENT DE LA CORRÈZE",
+   "source": "texte",
+   "date": "2026-06-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "19-2026-06-19-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté jury pour l'obtention du certificat de compétences de formateur en premier secours citoyen",
+   "source": "texte",
+   "date": "2026-06-19",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 25
+  },
+  {
+   "numero": "19-2026-06-18-00001",
+   "service": "",
+   "nature": "autre",
+   "objet": "20260618 annexe modifié du tableau des électeurs sénatoriaux",
+   "source": "texte",
+   "date": "2026-06-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 28
+  },
+  {
+   "numero": "19-2026-06-19-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "20260619 AP délégation spéciale Tarnac",
+   "source": "texte",
+   "date": "2026-06-19",
+   "communes": [
+    [
+     "19265",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 59
+  }
+ ],
+ "ecartes": []
+}
