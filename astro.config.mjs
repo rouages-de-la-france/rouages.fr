@@ -16,4 +16,7 @@ export default defineConfig({
   compressHTML: true,
   markdown: { shikiConfig: { theme: 'github-light' } },
   integrations: [nomsFixes(), elaguer(), ponctuation()],
+  // Aucun script écrit dans la page : Astro y inline les petits scripts sous la limite de Vite. À zéro, chacun devient
+  // un fichier de `_astro/`, et la politique de sécurité peut s'en tenir à `script-src 'self'` (issue #257).
+  vite: { build: { assetsInlineLimit: 0 } },
 });

@@ -40,6 +40,7 @@
     "relecture-parcelle": "tsx scripts/relecture-parcelle.ts",
     "relecture-autorisations": "tsx scripts/relecture-autorisations.ts",
     "verifier-accessibilite": "tsx scripts/verifier-accessibilite.ts",
+    "verifier-securite": "tsx scripts/verifier-securite.ts",
     "verifier-geo": "tsx scripts/verifier-geo.ts",
     "verifier-veille-aides": "tsx scripts/verifier-veille-aides.ts",
     "relire": "tsx scripts/relire.ts",

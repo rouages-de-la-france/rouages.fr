@@ -12,10 +12,26 @@
  * fragment des adresses jamais transmis (une référence cadastrale ou un nom
  * cherché n'ont pas à partir), le signal « ne pas me suivre » respecté.
  */
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { RACINE } from './racine.ts';
+
 export interface Audience {
+  /** L'adresse du script de l'instance : n'en sert que l'origine, où partent les mesures. */
   script: string;
   site: string;
   domaine: string;
+  /** L'origine de l'instance (`data-host-url`, et la seule exception de `connect-src`). */
+  hote: string;
+  /** L'empreinte de `public/mesure.js`, la copie du script que le site sert lui-même (issue #257). */
+  empreinte: string;
+}
+
+/** L'empreinte sha384 de la copie servie, que porte l'attribut `integrity`. */
+function empreinteMesure(): string {
+  const code = readFileSync(join(RACINE, 'public', 'mesure.js'));
+  return `sha384-${createHash('sha384').update(code).digest('base64')}`;
 }
 
 function lire(): Audience | null {
@@ -28,7 +44,7 @@ function lire(): Audience | null {
     return null;
   }
   if (!/^[0-9a-f-]{36}$/i.test(site)) return null;
-  return { script, site, domaine: 'rouages.fr' };
+  return { script, site, domaine: 'rouages.fr', hote: new URL(script).origin, empreinte: empreinteMesure() };
 }
 
 export const audience = lire();

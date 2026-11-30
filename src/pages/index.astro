@@ -137,8 +137,6 @@ const exemple = !filtre || filtre.length === 0 || filtre.includes('03');
     </p>
   </div>
 </Base>
-<script is:inline>
-  // L'ancienne adresse de la carte, `/#id`, a pu être partagée : elle mène
-  // désormais au même nœud dans « Fonctionnement ».
-  if (location.hash.length > 1) location.replace('/fonctionnement' + location.hash);
+<script>
+  import '../client/ancienne-ancre.ts';
 </script>
