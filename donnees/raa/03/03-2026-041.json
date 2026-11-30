@@ -1,0 +1,55 @@
+{
+ "id": "03-2026-041",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19561/133359/file/recueil-03-2026-041-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "cbd14a17d47cdc0503a8b5d02ee5eb3307fb0770df8654cedb95e158e9b7556e",
+ "publie": "2026-02-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0201,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-02-19-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "autre",
+   "objet": "DÉLÉGATION DE SIGNATURE DU RESPONSABLE DU SERVICE DES IMPÔTS DES PARTICULIERS DE MONTLUÇON",
+   "source": "texte",
+   "date": "2026-02-19",
+   "communes": [
+    [
+     "03185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-02-20-00004",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblements automobiles sur la voie publique et transport d'artifices dans le département de l'Allier",
+   "source": "texte",
+   "date": "2026-02-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "03-2026-02-20-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblements de personnes avec diffusion de musique amplifiée dans le département de l'Allier",
+   "source": "texte",
+   "date": "2026-02-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

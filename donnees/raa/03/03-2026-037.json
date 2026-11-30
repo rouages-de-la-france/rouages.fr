@@ -1,0 +1,39 @@
+{
+ "id": "03-2026-037",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19533/133167/file/recueil-03-2026-037-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "77a842c1d934383f2b45260e507b067bbccfcf24f0e07e8844008a102f718366",
+ "publie": "2026-02-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0085,
+ "pages": 5,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-02-10-00003",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure de procéder à une mise en sécurité du plan d’eau dit « étang Roux » à BRAIZE",
+   "source": "texte",
+   "date": "2026-02-10",
+   "communes": [
+    [
+     "03037",
+     "texte"
+    ],
+    [
+     "03143",
+     "texte"
+    ],
+    [
+     "03293",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

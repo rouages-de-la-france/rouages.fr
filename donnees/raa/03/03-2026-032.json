@@ -1,0 +1,63 @@
+{
+ "id": "03-2026-032",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19493/132956/file/recueil-03-2026-032-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "a8f5413509e552a99ceeb2ea5664138d349a7a91e7a08d3270f28f2c894f545c",
+ "publie": "2026-02-06",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0449,
+ "pages": 20,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "03-2026-02-06-00001",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'arrêté n°205/2026 du 6 février 2026 conférant subdélégation de signature à ses collaborateurs par le directeur départemental de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Allier",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-02-06-00002",
+   "service": "Direction Interdépartementale des Routes Centre Est",
+   "nature": "arrêté",
+   "objet": "Arrêté 209/2026 : Neutralisation de voies pour des travaux d'entretien courant sur les section à 2x2 voies de la RN7 (03)",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [
+    [
+     "03316",
+     "image"
+    ],
+    [
+     "03290",
+     "image"
+    ],
+    [
+     "03013",
+     "image"
+    ],
+    [
+     "03190",
+     "texte"
+    ],
+    [
+     "03321",
+     "image"
+    ],
+    [
+     "03286",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

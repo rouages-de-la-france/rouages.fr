@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-034",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19515/133077/file/recueil-03-2026-034-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "c06061689249abdc5583ef66228910347056d54850558e4975cc7ba9fac4b93d",
+ "publie": "2026-02-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0154,
+ "pages": 6,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-02-11-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de rassemblements de personnes avec diffusion de musique amplifiée dans le département de l’Allier",
+   "source": "texte",
+   "date": "2026-02-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-02-02-00003",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "autorisant l’enregistrement audiovisuel des interventions des agents de police municipale de la commune de Cusset",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [
+    [
+     "03095",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

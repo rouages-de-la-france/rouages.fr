@@ -1,0 +1,65 @@
+{
+ "id": "03-2026-038",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19538/133203/file/recueil-03-2026-038-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "744386db8caa3755f468eb430aa15a29448f6026f0184086bd3cdbb1b4d02d53",
+ "publie": "2026-02-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0272,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-02-16-00003",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'arrêté n° 299 bis/2026 portant interruption temporaire de la navigation sur le canal latéral à la Loire - bief situé sur la commune de Dompierre-sur-Besbre.",
+   "source": "texte",
+   "date": "2026-02-16",
+   "communes": [
+    [
+     "03102",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-02-13-00001",
+   "service": "Direction Départementale des Territoires de l'Allier",
+   "nature": "arrêté",
+   "objet": "Extrait de l'Arrêté n°295bis/2026 réglementant temporairement la circulation sur les autoroutes A71 et A79 pendant les travaux de reprises ponctuelles d'enrobés",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [
+    [
+     "03092",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "03-2026-02-13-00002",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "Arrêté n° 296/2026 du 13 février 2026 portant mise en demeure de respecter les prescriptions d'un arrêté préfectoral d'autorisation d'exploiter une installation classée pour la protection de l'environnement à l'encontre de la société ENVIRONNEMENT RECYCLING à Domérat",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [
+    [
+     "03101",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
