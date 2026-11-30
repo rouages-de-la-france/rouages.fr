@@ -1,0 +1,64 @@
+{
+ "id": "01-2026-545",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37612/262495/file/recueil-01-2026-545-recueil-des-actes-administratifs-special%2012-10-2026.pdf",
+ "sha256": "297a8fbfe7b2686a187c4505bdaff4d0af94f85fd6759dbfda662a9805918b8e",
+ "publie": "2026-10-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0268,
+ "pages": 12,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "01-2026-10-12-00002",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant diverses interdictions dans le département de l’Ain",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "01053",
+     "texte"
+    ],
+    [
+     "01031",
+     "texte"
+    ],
+    [
+     "01283",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-12-00003",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant interdiction de regroupement aux abords de certains établissements scolaires",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "01053",
+     "texte"
+    ],
+    [
+     "01031",
+     "texte"
+    ],
+    [
+     "01283",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

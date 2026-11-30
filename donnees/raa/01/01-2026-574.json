@@ -1,0 +1,38 @@
+{
+ "id": "01-2026-574",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37776/263665/file/recueil-01-2026-574-recueil-des-actes-administratifs-special%2030-10-2026.pdf",
+ "sha256": "03a666a666356a34cee0bb27b91de307ce19bbdd3b8418147039b4a1cb2771ec",
+ "publie": "2026-10-30",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0253,
+ "pages": 10,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "01-2026-10-29-00002",
+   "service": "Direction départementale des finances publiques de l'Ain",
+   "nature": "décision",
+   "objet": "DECISION DE DELEGATION DE SIGNATURE EN MATIERE D’ORDONNANCEMENT SECONDAIRE",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-28-00004",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant création, composition, organisation et fonctionnement du Conseil départemental de sécurité civile de l’Ain",
+   "source": "texte",
+   "date": "2026-10-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

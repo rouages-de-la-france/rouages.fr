@@ -1,0 +1,39 @@
+{
+ "id": "01-2026-576",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37783/263711/file/recueil-01-2026-576-recueil-des-actes-administratifs-special%2002-11-2026.pdf",
+ "sha256": "6414cfd5f01e5f80a735d4248d9adfba322b8119124bfe56cb1bb62a49f9e823",
+ "publie": "2026-11-02",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0071,
+ "pages": 4,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-11-02-00001",
+   "service": "Centre Hospitalier du Haut-Bugey",
+   "nature": "décision",
+   "objet": "Délégation de signature pour les autorisations de transports de corps avant mise en bière sur les EHPAD",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [
+    [
+     "01283",
+     "texte"
+    ],
+    [
+     "01014",
+     "texte"
+    ],
+    [
+     "01269",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "01-2026-605",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37937/264766/file/recueil-01-2026-605-recueil-des-actes-administratifs-special%2017-11-2026%20N%C2%B02.pdf",
+ "sha256": "635377b354160be25eba34738d7a9bf82f1c73c83fa52dd9b56819fc7f9ebde7",
+ "publie": "2026-11-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0131,
+ "pages": 6,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "01-2026-11-17-00002",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant convocation des électeurs de la commune de Nantua",
+   "source": "texte",
+   "date": "2026-11-17",
+   "communes": [
+    [
+     "01269",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

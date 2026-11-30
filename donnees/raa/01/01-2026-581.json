@@ -1,0 +1,43 @@
+{
+ "id": "01-2026-581",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37817/263988/file/recueil-01-2026-581-recueil-des-actes-administratifs-special%2003-11-2026.pdf",
+ "sha256": "8d26910118a4f89f8fdcdfe7cac77465b233ea23e5d2a7e7bc23693367b190b8",
+ "publie": "2026-11-03",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0123,
+ "pages": 7,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-11-02-00005",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’habilitation pour l’exercice d’activités funéraires de la SARL « BVB THANATOPRAXIE » à Pont d’Ain",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [
+    [
+     "01304",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-11-02-00004",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’habilitation pour l’exercice d’activités funéraires de la SAS « OGF SERVICES FUNERAIRES » à St Julien-sur-Reyssouze",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

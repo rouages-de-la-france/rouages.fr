@@ -1,0 +1,48 @@
+{
+ "id": "01-2026-559",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37712/263181/file/recueil-01-2026-559-recueil-des-actes-administratifs-special%2023-10-2026%20N%C2%B03.pdf",
+ "sha256": "bbb105fe88b8401e33ef9cd73679e3da6bf09e4cd6a237c115d301903b5cfe10",
+ "publie": "2026-10-23",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0268,
+ "pages": 14,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-10-23-00005",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement non déclaré et autres diverses interdictions dans un périmètre délimité sur la commune d’Oyonnax",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "01283",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-23-00004",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement non déclaré et autres diverses interdictions dans un périmètre délimité sur la commune de Bourg-en-Bresse",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "01053",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

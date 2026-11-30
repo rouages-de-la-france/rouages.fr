@@ -1,0 +1,47 @@
+{
+ "id": "01-2026-585",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37828/264063/file/recueil-01-2026-585-recueil-des-actes-administratifs-special%2004-11-2026%20N%C2%B02.pdf",
+ "sha256": "ca6566b01d8267302debd3cbd03f986a60dec33cdb58c80ede9caab7c8365cdc",
+ "publie": "2026-11-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0208,
+ "pages": 7,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "01-2026-11-04-00001",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant diverses interdictions sur les communes d'Ambérieu-en-Bugey, Belley, Bourg-en-Bresse, Oyonnax et Saint-Genis-Pouilly pour le 05 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [
+    [
+     "01004",
+     "texte"
+    ],
+    [
+     "01034",
+     "texte"
+    ],
+    [
+     "01053",
+     "texte"
+    ],
+    [
+     "01283",
+     "texte"
+    ],
+    [
+     "01354",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}
