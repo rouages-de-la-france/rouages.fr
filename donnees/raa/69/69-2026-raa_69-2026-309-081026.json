@@ -1,0 +1,98 @@
+{
+ "id": "69-2026-raa_69-2026-309-081026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70525/475052/file/RAA_69-2026-309-081026.pdf",
+ "sha256": "77fcf52fef98a542c610af3ee52b5b1e870dfcceead3fc3134f39036c2c4548b",
+ "publie": "2026-10-08",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.04,
+ "pages": 19,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-10-08-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant décision d’agrément d’un centre d’examen du code de la route",
+   "source": "texte",
+   "date": "2026-10-08",
+   "communes": [
+    [
+     "69072",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-10-05-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’exploitation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-10-05",
+   "communes": [
+    [
+     "69290",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-10-01-00030",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant dissolution du Syndicat mixte des eaux du Mâconnais-Beaujolais",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-10-07-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 08 Octobre 2026 à Lyon 08 et à Bron",
+   "source": "texte",
+   "date": "2026-10-07",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69029",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-10-07-00003",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant agrément pour effectuer des transports sanitaires terrestres délivré à la société AVENIR AMBULANCE à 69200 VENISSIEUX",
+   "source": "texte",
+   "date": "2026-10-07",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

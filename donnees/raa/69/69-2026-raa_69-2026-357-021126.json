@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-357-021126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70970/477772/file/RAA_69-2026-357-021126.pdf",
+ "sha256": "2eac7721414bdbe8c9f49616c04b49c55dc8bf600cc6b9197c1ccf325c6251e5",
+ "publie": "2026-11-03",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.053,
+ "pages": 18,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2026-11-02-00010",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP portant interdiction du carburant 3 au 6 novembre",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-11-02-00011",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP portant interdiction pyrotechnie 3 au 6 novembre",
+   "source": "titre",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-11-02-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 3 novembre 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

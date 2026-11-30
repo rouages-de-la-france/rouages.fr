@@ -1,0 +1,89 @@
+{
+ "id": "69-2026-raa_69-2026-285-220926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70315/473664/file/RAA_69-2026-285-220926.pdf",
+ "sha256": "34199f2ea5dafe94bc54211f4f6cbab5d2a092e2fe01543faa7333cd3eef5d6c",
+ "publie": "2026-09-22",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.056,
+ "pages": 19,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "69-2026-09-14-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "décision",
+   "objet": "Désignation de la présidente pour siéger au sein de la commission de contrôle des opérations électorales du rectorat de Lyon.",
+   "source": "texte",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-09-14-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "autre",
+   "objet": "RAA Ctrle opérations électorales rectorat Lyon 01",
+   "source": "titre",
+   "date": "2026-09-14",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-09-16-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP quidam PM Rilleux la Pape",
+   "source": "titre",
+   "date": "2026-09-16",
+   "communes": [
+    [
+     "69286",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-09-22-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d’un agrément d’un centre de formation VTC n°VTC-69-18-001",
+   "source": "texte",
+   "date": "2026-09-22",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "69-2026-09-21-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à la réglementation des taxis dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-09-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

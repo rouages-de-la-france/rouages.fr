@@ -1,0 +1,131 @@
+{
+ "id": "69-2026-raa_69-2026-385-171126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71145/479109/file/RAA_69-2026-385-171126.pdf",
+ "sha256": "01132fd855d43b54f9ee3b15de6ccb5ff8267b6af7277154075f7acf12f673a0",
+ "publie": "2026-11-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0622,
+ "pages": 24,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "69-2026-11-10-00013",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP BERARD",
+   "source": "titre",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "69027",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-11-17-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "[nom retiré] Radiation",
+   "source": "titre",
+   "date": "2026-11-17",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  },
+  {
+   "numero": "69-2026-11-09-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "modifiant la composition de la commission consultative de l’environnement de l’aérodrome de Lyon-Corbas",
+   "source": "texte",
+   "date": "2026-11-09",
+   "communes": [
+    [
+     "69270",
+     "texte"
+    ],
+    [
+     "69281",
+     "texte"
+    ],
+    [
+     "69273",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-11-13-00007",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation, pour les agents de Deux Fleuves Rhône Habitat, les agents de l’Institut National de Recherches Archéologiques Préventives et les personnels des entreprises mandatées, d’occuper temporairement des propriétés privées, sur le territoire de la commune de Brindas.",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "69028",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-11-13-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "avis",
+   "objet": "Avis de la commission nationale d’aménagement commercial (CNAC)",
+   "source": "texte",
+   "date": "2026-11-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "69-2026-11-13-00008",
+   "service": "Préfecture du Rhône",
+   "nature": "décision",
+   "objet": "Décision de refus CNAC Leclerc Saint Priest",
+   "source": "titre",
+   "date": "2026-11-13",
+   "communes": [
+    [
+     "69290",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  },
+  {
+   "numero": "69-2026-11-17-00002",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification d'agrément pour effectuer des transports sanitaires délivré à la société MASSENA 69200 VENISSIEUX",
+   "source": "texte",
+   "date": "2026-11-17",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  }
+ ],
+ "ecartes": []
+}

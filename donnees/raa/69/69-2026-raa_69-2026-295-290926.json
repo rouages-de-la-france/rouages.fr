@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-295-290926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70403/474257/file/RAA_69-2026-295-290926.pdf",
+ "sha256": "947a44956e3ac360180e7769e8524504373bce0d89c1f995e4a5d6616def1180",
+ "publie": "2026-09-29",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0797,
+ "pages": 26,
+ "scannees": 20,
+ "actes": [
+  {
+   "numero": "69-2026-09-28-00007",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "202809",
+   "source": "titre",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-09-28-00006",
+   "service": "Hospices civils de Lyon",
+   "nature": "décision",
+   "objet": "portant délégation de signature de la directrice générale adjointe [nom retiré]",
+   "source": "texte",
+   "date": "2026-09-28",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "69-2026-09-24-00007",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "AP 2026 058 GPREV arrêté",
+   "source": "titre",
+   "date": "2026-09-24",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 25
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-248-190826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69937/471225/file/RAA_69-2026-248-190826.pdf",
+ "sha256": "dbbd80d553e976f0d335611124c2f5af869b51f382b8637e2c800babb7857c8d",
+ "publie": "2026-08-19",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.047,
+ "pages": 22,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-08-18-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "déclarant d’utilité publique le projet d’acquisition par la commune de Mornant au profit de l’établissement public foncier de l’Ouest Rhône-Alpes (EPORA) de l’immeuble sis 10 rue Joseph Venet 69440 Mornant, parcelle cadastrée Section BI n°121, se trouvant dans un état d’abandon manifeste.",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "69141",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-08-12-00007",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "Modification de l’arrêté conjoint portant organisation du SDMIS",
+   "source": "texte",
+   "date": "2026-08-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  }
+ ],
+ "ecartes": []
+}

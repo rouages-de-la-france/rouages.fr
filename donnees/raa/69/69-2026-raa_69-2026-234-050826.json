@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-234-050826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69702/469581/file/RAA_69-2026-234-050826.pdf",
+ "sha256": "c3cd61088c7c64725a870b543a7ae400460a490224c70d03b40bf9ade855f0d2",
+ "publie": "2026-08-05",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0197,
+ "pages": 11,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-08-05-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant réglementation",
+   "source": "titre",
+   "date": "2026-08-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-08-05-00001",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification d'agrément pour effectuer des transports sanitaires concernant la société SAGESSE AMBULANCE à SAINT PRIEST",
+   "source": "texte",
+   "date": "2026-08-05",
+   "communes": [
+    [
+     "69290",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

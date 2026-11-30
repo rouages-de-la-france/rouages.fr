@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-345-261026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70780/476569/file/RAA_69-2026-345-261026.pdf",
+ "sha256": "6e1d3fbc02df90d5d65455b9e67acb26e81e8427f5da69bbc2ddf31a4ecbc70f",
+ "publie": "2026-10-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0415,
+ "pages": 15,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-10-26-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 27 octobre 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-10-26",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-10-26-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de la manifestation revendicative non déclarée annoncée le mardi 27 octobre 2026 entre l'Hôtel de Région (Lyon 2e) et la place Jean-Macé (Lyon 7e).",
+   "source": "texte",
+   "date": "2026-10-26",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

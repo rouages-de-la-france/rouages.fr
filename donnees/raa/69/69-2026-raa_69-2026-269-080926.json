@@ -1,0 +1,74 @@
+{
+ "id": "69-2026-raa_69-2026-269-080926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70160/472642/file/RAA_69-2026-269-080926.pdf",
+ "sha256": "ad78ff5f5c2bdd3883e6a3c7836bb6a13bc5fbe5871629ff507eca9a1e78e741",
+ "publie": "2026-09-08",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1108,
+ "pages": 50,
+ "scannees": 15,
+ "actes": [
+  {
+   "numero": "69-2026-09-01-00036",
+   "service": "Ecole Nationale des Finances Publiques",
+   "nature": "décision",
+   "objet": "ENFIP PPR 48 2026 DS Lyon",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-09-08-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende à l'encontre de [nom retiré] suite au manquement constaté sur l'encadrement des loyers",
+   "source": "texte",
+   "date": "2026-09-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-08-31-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "fixant les secteurs où la présence du castor d'Eurasie et de la loutre d'Europe est avérée dans le département du Rhône et la Métropole de Lyon pour la période du 1er septembre 2026 au 31 août 2027",
+   "source": "texte",
+   "date": "2026-08-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-09-01-00035",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté CAPL 2026 VF signé 5",
+   "source": "titre",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 37
+  },
+  {
+   "numero": "69-2026-09-07-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Modification définitive de la ligne frontière au niveau du bâtiment PROLOGIS-WFS de l'aéroport de Lyon Saint-Exupéry",
+   "source": "texte",
+   "date": "2026-09-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 47
+  }
+ ],
+ "ecartes": []
+}

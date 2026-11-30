@@ -1,0 +1,50 @@
+{
+ "id": "69-2026-raa_69-2026-277-150926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70269/473386/file/RAA_69-2026-277-150926.pdf",
+ "sha256": "305509c8869cde56774bd0d0600318e142bb0828336169adf8c3b93d1f16e49d",
+ "publie": "2026-09-15",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0298,
+ "pages": 14,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-09-15-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à l'état des listes de candidats et annexe",
+   "source": "texte",
+   "date": "2026-09-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-09-11-00007",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Délégation de signature SPF1 [2026-01]",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-09-01-00046",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PORTANT DÉLÉGATION DE SIGNATURE – SIE LYON 1 –",
+   "source": "texte",
+   "date": "2026-09-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

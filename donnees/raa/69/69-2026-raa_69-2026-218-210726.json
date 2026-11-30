@@ -1,0 +1,72 @@
+{
+ "id": "69-2026-raa_69-2026-218-210726",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69452/467899/file/RAA_69-2026-218-210726.pdf",
+ "sha256": "da0aa8c1cb1020fa0d710d05e7c75a0fd8d54090db9099a6abfca49e6443bc86",
+ "publie": "2026-07-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0593,
+ "pages": 20,
+ "scannees": 13,
+ "actes": [
+  {
+   "numero": "69-2026-07-21-00001",
+   "service": "69_Centre Hospitalier de Condrieu",
+   "nature": "décision",
+   "objet": "DEC 2026 018 Délégation signature [nom retiré]",
+   "source": "titre",
+   "date": "2026-07-15",
+   "communes": [
+    [
+     "69064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-07-09-00030",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "ARRETE DECONSIGNATION",
+   "source": "titre",
+   "date": "2026-07-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "69-2026-07-09-00031",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "ARRETE DECONSIGNATION FDR",
+   "source": "titre",
+   "date": "2026-07-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "69-2026-07-20-00005",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-07-20",
+   "communes": [
+    [
+     "69091",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

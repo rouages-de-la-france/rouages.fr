@@ -1,0 +1,84 @@
+{
+ "id": "69-2026-raa_69-2026-379-131126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/71124/478993/file/RAA_69-2026-379-131126.pdf",
+ "sha256": "ee7809b80c987abb1891e1601a6614987fd333968af165f978eef03b89c5a9c0",
+ "publie": "2026-11-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1055,
+ "pages": 41,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "69-2026-10-08-00013",
+   "service": "",
+   "nature": "autre",
+   "objet": "20260427 Tableau delegations CE VF actualisé QLCO et anonymisation du 08/10/2026",
+   "source": "texte",
+   "date": "2026-10-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-10-08-00014",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant délégation de signature",
+   "source": "texte",
+   "date": "2026-10-08",
+   "communes": [
+    [
+     "69273",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 19
+  },
+  {
+   "numero": "69-2026-11-10-00011",
+   "service": "69_Centre Hospitalier Saint Cyr",
+   "nature": "décision",
+   "objet": "41 2026 Acquisition de plateaux et de 5 places de parking projet garibaldi",
+   "source": "titre",
+   "date": "2026-11-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 27
+  },
+  {
+   "numero": "69-2026-11-12-00003",
+   "service": "69_Centre Hospitalier Vinatier",
+   "nature": "décision",
+   "objet": "PORTANT DELEGATION DE SIGNATURE",
+   "source": "texte",
+   "date": "2026-10-14",
+   "communes": [
+    [
+     "69029",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 29
+  },
+  {
+   "numero": "69-2026-11-13-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrete CAPL 13",
+   "source": "titre",
+   "date": "2026-11-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 38
+  }
+ ],
+ "ecartes": []
+}

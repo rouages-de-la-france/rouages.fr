@@ -1,0 +1,64 @@
+{
+ "id": "69-2026-raa_69-2026-223-240726",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69493/468119/file/RAA_69-2026-223-240726.pdf",
+ "sha256": "7e4d877f440d9b89866ae2826c31aaae16ee942b365f4648488c56d46b3e9e3b",
+ "publie": "2026-07-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0744,
+ "pages": 43,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "69-2026-07-24-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant amende à l'encontre de [nom retiré] suite au manquement constaté sur le dispositif d'encadrement des loyers",
+   "source": "texte",
+   "date": "2026-07-24",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-07-24-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur l'autoroute A6 et relatif à des travaux d'entretien annuel des diffuseurs",
+   "source": "texte",
+   "date": "2026-07-24",
+   "communes": [
+    [
+     "69019",
+     "image"
+    ],
+    [
+     "69264",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-07-24-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "modifiant l’arrêté n°69-2026-06-26-0007 du 26 juin 2026 prescrivant des élections en vue de la désignation du collège des élus de la commission de conciliation en matière d’élaboration de documents d’urbanisme et prorogeant le délai de dépôt des listes de candidatures du collège des élus.",
+   "source": "texte",
+   "date": "2026-07-24",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

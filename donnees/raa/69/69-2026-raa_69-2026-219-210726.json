@@ -1,0 +1,60 @@
+{
+ "id": "69-2026-raa_69-2026-219-210726",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69453/467904/file/RAA_69-2026-219-210726.pdf",
+ "sha256": "9bd4d59100c668e32c8317bb18fc4415dceb0a61f2497a20888ecf61f0fddb93",
+ "publie": "2026-07-21",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1643,
+ "pages": 68,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "69-2026-07-20-00004",
+   "service": "69_Centre Hospitalier Saint Cyr",
+   "nature": "décision",
+   "objet": "25 2026 Ordonnateur suppléant L",
+   "source": "titre",
+   "date": "2026-07-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-07-20-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant décision d’agrément",
+   "source": "texte",
+   "date": "2026-07-20",
+   "communes": [
+    [
+     "69264",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "69-2026-07-20-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Conv APL",
+   "source": "titre",
+   "date": "2026-07-20",
+   "communes": [
+    [
+     "69266",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 48
+  }
+ ],
+ "ecartes": []
+}

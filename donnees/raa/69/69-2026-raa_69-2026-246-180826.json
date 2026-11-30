@@ -1,0 +1,72 @@
+{
+ "id": "69-2026-raa_69-2026-246-180826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69934/471210/file/RAA_69-2026-246-180826.pdf",
+ "sha256": "7a5c6b4206fdef92950d031578e2120d7d08c4ec880d7fc8fcdd2ce2e63f70f5",
+ "publie": "2026-08-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0779,
+ "pages": 29,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2026-08-18-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "AIP travaux A46N urgent",
+   "source": "titre",
+   "date": "2026-08-18",
+   "communes": [
+    [
+     "69278",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-08-06-00013",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant mesures temporaires de la police de la navigation pour un spectacle pyrotechnique organisé par la commune de Montmerle-sur-Saône (01) et tiré depuis les berges de la Saône à Saint-Georges-de-Reneins (69), le 04 septembre 2026",
+   "source": "texte",
+   "date": "2026-08-06",
+   "communes": [
+    [
+     "69206",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "69-2026-08-18-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant habilitation à la SARL ELLIE, numéro d’immatriculation 751 809 096 RCS COMPIÈGNE, en application de l’article L. 752-23 du Code de commerce.",
+   "source": "texte",
+   "date": "2026-08-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "69-2026-08-17-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à la constitution de la commission départementale d’aménagement commercial",
+   "source": "texte",
+   "date": "2026-08-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 24
+  }
+ ],
+ "ecartes": []
+}

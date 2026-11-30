@@ -1,0 +1,69 @@
+{
+ "id": "69-2026-raa_69-2026-315-131026",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70604/475521/file/RAA_69-2026-315-131026.pdf",
+ "sha256": "6d1b7d4ea6c217134ee2adf666efc9f235408a66edfd006dc4e527c0fe074a19",
+ "publie": "2026-10-13",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0738,
+ "pages": 29,
+ "scannees": 12,
+ "actes": [
+  {
+   "numero": "69-2026-10-13-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "AP conjoint police circulation RD307 route de",
+   "source": "titre",
+   "date": "2026-10-13",
+   "communes": [
+    [
+     "69044",
+     "texte"
+    ],
+    [
+     "69072",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-10-13-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "RRÊTÉ CONJOINT",
+   "source": "titre",
+   "date": "2026-10-13",
+   "communes": [
+    [
+     "69244",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-10-07-00045",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "SDMIS_SDPOS_GACR_2026_",
+   "source": "titre",
+   "date": "2026-10-07",
+   "communes": [
+    [
+     "69199",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 28
+  }
+ ],
+ "ecartes": []
+}

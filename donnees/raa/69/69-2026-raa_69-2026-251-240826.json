@@ -1,0 +1,64 @@
+{
+ "id": "69-2026-raa_69-2026-251-240826",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69980/471445/file/RAA_69-2026-251-240826.pdf",
+ "sha256": "b3f2eaabf9663055e45758a240c7306f7a61740f53af0c34aba69babd5b4a08c",
+ "publie": "2026-08-24",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0363,
+ "pages": 16,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-06-30-00025",
+   "service": "Préfecture du Rhône",
+   "nature": "autre",
+   "objet": "PV Jury PAE FPSC FPSE 30juin2026 Publication",
+   "source": "texte",
+   "date": "2026-06-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-08-21-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant encadrement du déplacement des supporters du Fenerbahçe SK et instaurant un périmètre comportant des mesures d'interdiction de stationnement, de circulation sur la voie publique et d'accès au Groupama Stadium de Décines-Charpieu à l'occasion de la rencontre de football entre les équipes de l",
+   "source": "texte",
+   "date": "2026-08-21",
+   "communes": [
+    [
+     "69275",
+     "texte"
+    ],
+    [
+     "69282",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-08-13-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "autre",
+   "objet": "Autorisation des services de la police/gendarmerie nationale à utiliser un dispositif de brouillage destiné à rendre inopérant un aéronef circulant sans personne à bord à l'occasion de la rencontre de Football OL / FENERBAHCE le 26 août 2026",
+   "source": "texte",
+   "date": "2026-08-13",
+   "communes": [
+    [
+     "69275",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

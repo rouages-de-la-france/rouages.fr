@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-283-180926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70305/473609/file/RAA_69-2026-283-180926.pdf",
+ "sha256": "e9194d45fab9be820b66753c88998128eb152aacb35ac86e02900314657dcf59",
+ "publie": "2026-09-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0227,
+ "pages": 9,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-09-17-00009",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "imposant des prescriptions spécifiques à COFORET concernant le franchissement temporaire par busage d’un affluent de la Turdine pour débardage à JOUX",
+   "source": "texte",
+   "date": "2026-09-17",
+   "communes": [
+    [
+     "69102",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-09-15-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP LAGRANGE",
+   "source": "titre",
+   "date": "2026-09-15",
+   "communes": [
+    [
+     "69127",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

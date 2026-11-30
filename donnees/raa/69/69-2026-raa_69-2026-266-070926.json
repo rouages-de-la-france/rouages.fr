@@ -1,0 +1,60 @@
+{
+ "id": "69-2026-raa_69-2026-266-070926",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/70147/472572/file/RAA_69-2026-266-070926.pdf",
+ "sha256": "949a2d8e6606864aa11173f80c69a79ee77862500628c5dd5472b4d1e8aa48a8",
+ "publie": "2026-09-07",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1056,
+ "pages": 42,
+ "scannees": 20,
+ "actes": [
+  {
+   "numero": "69-2026-09-02-00008",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "Décision DREETS T 2026 55",
+   "source": "titre",
+   "date": "2026-09-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-07-02-00040",
+   "service": "Direction régionale des douanes et droits indirects de Lyon",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un débit de tabac à Larajasse (n°6900090K)",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [
+    [
+     "69110",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "69-2026-07-02-00039",
+   "service": "Direction régionale des douanes et droits indirects de Lyon",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un débit de tabac à Lyon (n° 6900188V)",
+   "source": "texte",
+   "date": "2026-07-02",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 23
+  }
+ ],
+ "ecartes": []
+}
