@@ -1,0 +1,60 @@
+{
+ "id": "36-2025-021",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45209/372714/file/recueil-36-2025-021-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "f1e8628f3095cb1ebe33d07af9b83cbc0d8e731752515f5fb5af20ee72a31570",
+ "publie": "2025-02-14",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0631,
+ "pages": 33,
+ "scannees": 15,
+ "actes": [
+  {
+   "numero": "36-2025-02-13-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-02-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "36-2025-02-14-00004",
+   "service": "",
+   "nature": "autre",
+   "objet": "20250226 ODJ CDAC",
+   "source": "texte",
+   "date": "2025-02-14",
+   "communes": [
+    [
+     "36088",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  },
+  {
+   "numero": "36-2025-02-14-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-02-14",
+   "communes": [
+    [
+     "36088",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  }
+ ],
+ "ecartes": []
+}

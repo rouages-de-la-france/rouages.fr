@@ -1,0 +1,55 @@
+{
+ "id": "36-2021-103",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45188/372609/file/recueil-36-2021-103-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6ef77514fe84ed47d094544ea732df506a318b64760fa83f2a1a748eaefe0dae",
+ "publie": "2021-08-31",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0118,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "36-2021-08-27-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant agrément de l'association des sauveteurs secouristes de Châteauroux pour dispenser les formations aux premiers secours (PSC1-PIC-PAE FPSC)",
+   "source": "texte",
+   "date": "2021-08-27",
+   "communes": [
+    [
+     "36044",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2021-08-25-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à MM [nom retiré]",
+   "source": "texte",
+   "date": "2021-08-25",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "36-2021-07-27-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré].",
+   "source": "texte",
+   "date": "2021-07-27",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

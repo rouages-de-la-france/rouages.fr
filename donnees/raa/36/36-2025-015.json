@@ -1,0 +1,91 @@
+{
+ "id": "36-2025-015",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45211/372724/file/recueil-36-2025-015-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "d4e8cbf8b66f7e5ba1dfe7cd3954c24f765c4705bc40e8099dd879cff1dd2ef0",
+ "publie": "2025-02-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0798,
+ "pages": 41,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "36-2025-01-28-00002",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant délégation de signature à la directrice départementale de l’agence régionale de santé de l’Indre",
+   "source": "texte",
+   "date": "2025-01-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "36-2025-02-01-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2025-02-01",
+   "communes": [
+    [
+     "36044",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "36-2025-01-30-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-01-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 16
+  },
+  {
+   "numero": "36-2025-01-29-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-01-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  },
+  {
+   "numero": "36-2025-02-04-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], directeur de cabinet",
+   "source": "texte",
+   "date": "2025-02-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "36-2025-02-04-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], secrétaire générale de la prfecture de l'Indre au titre de l'article 10 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique",
+   "source": "texte",
+   "date": "2025-02-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 31
+  }
+ ],
+ "ecartes": []
+}
