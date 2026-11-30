@@ -1,0 +1,105 @@
+{
+ "id": "69-2026-raa_69-2026-118-210426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68224/459203/file/RAA_69-2026-118-210426.pdf",
+ "sha256": "0bce982e3161cf74ada770ec2cbc16fa0d5077513db98d9a94bec0a09e2612f2",
+ "publie": "2026-04-21",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0661,
+ "pages": 22,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "69-2026-04-20-00008",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP DIRIK SDMIS",
+   "source": "titre",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-04-20-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP DREVET et COLLOT",
+   "source": "titre",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-04-20-00007",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’exploitation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [
+    [
+     "69113",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-04-20-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AUTORISANT L’ENREGISTREMENT AUDIOVISUEL DES INTERVENTIONS DES AGENTS DE POLICE MUNICIPALE",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [
+    [
+     "69296",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-04-16-00007",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation, pour les agents de SNCF RESEAU et les personnels des entreprises mandatées, d’occuper temporairement des propriétés privées, sur le territoire des communes de Colombier-Saugnieu et de Saint-Laurent-de-Mure",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [
+    [
+     "69299",
+     "texte"
+    ],
+    [
+     "69288",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "69-2026-04-21-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Modifiant l’arrêté préfectoral du 06 août 2025 n° PDDS 2025-08-05-001 relatif aux mesures de sûreté applicables sur l’aérodrome de Lyon Saint-Exupéry",
+   "source": "texte",
+   "date": "2026-04-21",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

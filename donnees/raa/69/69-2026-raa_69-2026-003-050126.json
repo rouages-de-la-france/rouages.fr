@@ -1,0 +1,62 @@
+{
+ "id": "69-2026-raa_69-2026-003-050126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66747/449412/file/RAA_69-2026-003-050126.pdf",
+ "sha256": "40e28329573048248652457305a14430bb6440d2776e898195923d25ed779a76",
+ "publie": "2026-01-05",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1196,
+ "pages": 43,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2025-12-31-00005",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "portant affectation des agents de contrôle dans les unités de contrôle de l’inspection du travail de la direction départementale de l’emploi, du travail et des solidarités du département du Rhône, et gestion des intérims,",
+   "source": "texte",
+   "date": "2025-12-31",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-05-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur M7 Blocage M7 par agriculteurs",
+   "source": "texte",
+   "date": "2026-01-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 20
+  },
+  {
+   "numero": "69-2026-01-03-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "abrogeant les mesures d'urgence socles prises dans le cadre de l'épisode de pollution atmosphérique débuté le 02/12/2025",
+   "source": "texte",
+   "date": "2026-01-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "69-2026-01-05-00001",
+   "service": "Etat major interministériel de zone Sud-Est",
+   "nature": "arrêté",
+   "objet": "portant réglementation exceptionnelle de la circulation sur le réseau routier",
+   "source": "texte",
+   "date": "2026-01-05",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 38
+  }
+ ],
+ "ecartes": []
+}

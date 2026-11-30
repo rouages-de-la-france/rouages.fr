@@ -1,0 +1,60 @@
+{
+ "id": "69-2026-raa_69-2026-015-150126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66944/450649/file/RAA_69-2026-015-150126.pdf",
+ "sha256": "140a5d605b00edd220d6f2b68754423a7d963b3e282f2599662dc432ec19f3cd",
+ "publie": "2026-01-15",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0294,
+ "pages": 9,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "69-2026-01-15-00001",
+   "service": "69_Centre Hospitalier de Condrieu",
+   "nature": "décision",
+   "objet": "DEC - 2026 001 - Délégation signature [nom retiré] les 12 et 13 février 2026",
+   "source": "texte",
+   "date": "2026-01-08",
+   "communes": [
+    [
+     "69064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-15-00002",
+   "service": "69_Centre Hospitalier de Condrieu",
+   "nature": "décision",
+   "objet": "DEC - 2026 002 - Délégation signature [nom retiré] les 18 et 20 février 2026",
+   "source": "texte",
+   "date": "2026-01-08",
+   "communes": [
+    [
+     "69064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  },
+  {
+   "numero": "69-2025-12-16-00005",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "modifiant la composition de la commission de surendettement des particuliers du Rhône",
+   "source": "texte",
+   "date": "2025-12-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

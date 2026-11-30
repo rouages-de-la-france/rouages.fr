@@ -1,0 +1,39 @@
+{
+ "id": "69-2026-raa_69-2026-108-100426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68142/458592/file/RAA_69-2026-108-100426.pdf",
+ "sha256": "314b8079909fdcdc76cc713fa9c4bed031c4b5fe69b22393dc4771a5b8d26ca4",
+ "publie": "2026-04-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0289,
+ "pages": 9,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "69-2026-04-02-00008",
+   "service": "69_centre Hospitalier Givors",
+   "nature": "décision",
+   "objet": "Délégation de signature CH Givors EHPAD Chaponnay et Mornant",
+   "source": "texte",
+   "date": "2026-04-02",
+   "communes": [
+    [
+     "69091",
+     "texte"
+    ],
+    [
+     "69270",
+     "texte"
+    ],
+    [
+     "69141",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

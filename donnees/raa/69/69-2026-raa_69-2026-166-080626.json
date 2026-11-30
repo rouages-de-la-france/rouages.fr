@@ -1,0 +1,82 @@
+{
+ "id": "69-2026-raa_69-2026-166-080626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68870/463403/file/RAA_69-2026-166-080626.pdf",
+ "sha256": "ced08bd18c745863f381193657ef9625b9bef1a2d9ee912bbfb9e519e174858e",
+ "publie": "2026-06-08",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.083,
+ "pages": 33,
+ "scannees": 10,
+ "actes": [
+  {
+   "numero": "69-2026-06-02-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP GEOFFRAY",
+   "source": "titre",
+   "date": "2026-06-02",
+   "communes": [
+    [
+     "69145",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-06-02-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP ROMIER",
+   "source": "titre",
+   "date": "2026-06-02",
+   "communes": [
+    [
+     "69094",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 14
+  },
+  {
+   "numero": "69-2026-06-05-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "arreté drop academy taxi 3",
+   "source": "titre",
+   "date": "2026-06-05",
+   "communes": [
+    [
+     "69259",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "69-2026-06-05-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "arreté drop academy VTC 1",
+   "source": "titre",
+   "date": "2026-06-05",
+   "communes": [
+    [
+     "69259",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 27
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "69-2026-raa_69-2026-145-220526",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68567/461290/file/RAA_69-2026-145-220526.pdf",
+ "sha256": "59efb4a3a5951e0ec9e9f6e316bd34134293e78084aaa21aba8f8fedb077ec5c",
+ "publie": "2026-05-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0103,
+ "pages": 5,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-04-16-00009",
+   "service": "Préfecture du Rhône",
+   "nature": "autre",
+   "objet": "PV Jury 16avril2026 adpc",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

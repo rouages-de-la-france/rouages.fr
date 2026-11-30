@@ -1,0 +1,93 @@
+{
+ "id": "69-2026-raa_69-2026-026-230126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67044/451146/file/RAA_69-2026-026-230126.pdf",
+ "sha256": "b0b517dd66c0dddd1b1169b90ae5d0b13049f55228427eb30fe9820fb702ce76",
+ "publie": "2026-01-23",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0432,
+ "pages": 17,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-01-23-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d'agrément d'un centre de formation taxi FNTI",
+   "source": "texte",
+   "date": "2026-01-23",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-21-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation, pour les agents de SNCF Réseau et les personnels des entreprises mandatées, de pénétrer dans les propriétés privées sur le territoire des communes de Mions, Saint-Fons, Saint-Pierre-de-Chandieu, Saint-Priest et Vénissieux, afin de réaliser les opérations nécessaires à l’étude d",
+   "source": "texte",
+   "date": "2026-01-21",
+   "communes": [
+    [
+     "69283",
+     "texte"
+    ],
+    [
+     "69199",
+     "texte"
+    ],
+    [
+     "69289",
+     "texte"
+    ],
+    [
+     "69290",
+     "texte"
+    ],
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-01-23-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile non déclaré sur la voie publique dans le département du Rhône du vendredi 23 janvier 2026 18h00 au dimanche 25 janvier 2026 08h00",
+   "source": "texte",
+   "date": "2026-01-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-01-22-00003",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification pour effectuer des transports sanitaires terrestres délivré à la société DIRECT AMBULANCES RHONE à SAINT-GENIS-LAVAL",
+   "source": "texte",
+   "date": "2026-01-22",
+   "communes": [
+    [
+     "69204",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  }
+ ],
+ "ecartes": []
+}

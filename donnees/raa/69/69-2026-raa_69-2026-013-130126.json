@@ -1,0 +1,88 @@
+{
+ "id": "69-2026-raa_69-2026-013-130126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66912/450446/file/RAA_69-2026-013-130126.pdf",
+ "sha256": "e8e11e2a3e233deccdc202ca2652c18c8f74f9b2c08591e77ae8ded43097fa7c",
+ "publie": "2026-01-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0553,
+ "pages": 23,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "69-2026-01-13-00003",
+   "service": "69_Centre Hospitalier Vinatier",
+   "nature": "décision",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-01-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-13-00002",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "portant subdélégation de signature en matière d’ordonnancement secondaire et de marchés publics",
+   "source": "texte",
+   "date": "2026-01-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-01-13-00001",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "portant subdélégation en matière d’attributions générales des services de la Direction Départementale de l’Emploi, du Travail et des Solidarités",
+   "source": "texte",
+   "date": "2026-01-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "69-2026-01-12-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "imposant des prescriptions spécifiques à SARL SG BOIS concernant les travaux de franchissement temporaire du cours d’eau Le Boussuivre à SAINT-MARCEL-L’ECLAIRÉ et JOUX",
+   "source": "texte",
+   "date": "2026-01-12",
+   "communes": [
+    [
+     "69225",
+     "texte"
+    ],
+    [
+     "69102",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "69-2026-01-12-00002",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification d'agrément pour effectuer des transports sanitaires relatif à la société MTS AMBULANCES à VILLEURBANNE",
+   "source": "texte",
+   "date": "2026-01-12",
+   "communes": [
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  }
+ ],
+ "ecartes": []
+}

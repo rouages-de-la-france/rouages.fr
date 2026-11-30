@@ -1,0 +1,67 @@
+{
+ "id": "69-2026-raa_69-2026-096-310326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68038/457905/file/RAA_69-2026-096-310326.pdf",
+ "sha256": "a9b30bef6f117abe409e7c92012e48c1ccb0047bd423786cba0dcc08f02f747f",
+ "publie": "2026-03-31",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0372,
+ "pages": 15,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-03-30-00004",
+   "service": "69_Centre Hospitalier Saint Cyr",
+   "nature": "décision",
+   "objet": "13 2026 Délégation temporaire délégation générale de signature du 7 au",
+   "source": "titre",
+   "date": "2026-03-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-03-30-00005",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "Portant agrément de l’Association FJT l’Accueil au titre de l’article L365-4 du code de la construction et de l’habitation",
+   "source": "texte",
+   "date": "2026-03-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "69-2026-03-30-00006",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende à l'encontre",
+   "source": "titre",
+   "date": "2026-03-30",
+   "communes": [
+    [
+     "69123",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-03-30-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif aux critères retenus pour la mise en œuvre du fonds d’urgence visant à soutenir les exploitations les plus fragilisées par la diffusion de la dermatose nodulaire contagieuse",
+   "source": "texte",
+   "date": "2026-03-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

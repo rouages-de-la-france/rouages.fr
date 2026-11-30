@@ -1,0 +1,100 @@
+{
+ "id": "69-2026-raa_69-2026-119-230426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68264/459509/file/RAA_69-2026-119-230426.pdf",
+ "sha256": "38e5b4ff281362bc423cedde4a16528f5bd8f3cf771cd497ef3437b457352595",
+ "publie": "2026-04-23",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0559,
+ "pages": 19,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "69-2026-04-08-00007",
+   "service": "Direction départementale de la protection des populations",
+   "nature": "arrêté",
+   "objet": "portant interdiction temporaire de transport et de cession d'ovins, bovins et caprins vivants dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-04-08",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-04-17-00005",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant application du régime forestier à des parcelles de terrain situées sur les communes de Dième, Létra, Saint-Clément-sur-Valsonne, Saint-Vérand et Ternand et intégrées dans le périmètre de la forêt départementale de Brou",
+   "source": "texte",
+   "date": "2026-04-17",
+   "communes": [
+    [
+     "69075",
+     "texte"
+    ],
+    [
+     "69113",
+     "texte"
+    ],
+    [
+     "69188",
+     "texte"
+    ],
+    [
+     "69239",
+     "texte"
+    ],
+    [
+     "69245",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-04-17-00006",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant application du régime forestier à des parcelles de terrain situées sur les communes de Vauxrenard et intégrées dans le périmètre de la forêt départementale d'Avenas",
+   "source": "texte",
+   "date": "2026-04-17",
+   "communes": [
+    [
+     "69258",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "69-2026-04-20-00010",
+   "service": "Hospices civils de Lyon",
+   "nature": "décision",
+   "objet": "portant délégation de signature n°26-51 du 20 avril 2026 pour le transport de corps avant mise en bière pour réaliser des prélèvements d'organes et de tissus à des fins thérapeutiques",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 17
+  },
+  {
+   "numero": "69-2026-04-20-00011",
+   "service": "Hospices civils de Lyon",
+   "nature": "décision",
+   "objet": "portant habilitation n°26-50 du 20 avril 2026 pour procéder à la demande d'interrogation du Registre national automatisé des refus de prélèvement sur une personne décédée, d'organes, de tissus et de cellules",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 19
+  }
+ ],
+ "ecartes": []
+}

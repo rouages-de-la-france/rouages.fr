@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-011-120126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66890/450285/file/RAA_69-2026-011-120126.pdf",
+ "sha256": "98e20395d15cf259eaabf8e388fe20b3a0928fac703ebdb834c6bff88cec301b",
+ "publie": "2026-01-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0998,
+ "pages": 30,
+ "scannees": 26,
+ "actes": [
+  {
+   "numero": "69-2026-01-06-00039",
+   "service": "Direction régionale des services pénitentiaires d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "délégation de signature chef",
+   "source": "titre",
+   "date": "2026-01-06",
+   "communes": [
+    [
+     "69273",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-01-06-00040",
+   "service": "Direction régionale des services pénitentiaires d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "délégation de signature",
+   "source": "titre",
+   "date": "2026-01-08",
+   "communes": [
+    [
+     "69273",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  }
+ ],
+ "ecartes": []
+}

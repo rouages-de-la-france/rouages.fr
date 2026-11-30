@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-032-300126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67175/452251/file/RAA_69-2026-032-300126.pdf",
+ "sha256": "7ce2553e946fc1d76d9a8a9cc77564ded771fa8176c58398965cb2ac62ed8035",
+ "publie": "2026-01-30",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1013,
+ "pages": 29,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-01-29-00003",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "arrêté",
+   "objet": "Arrêté de modification de la composition de la COMED",
+   "source": "texte",
+   "date": "2026-01-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-28-00002",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "DECISION DREETS/T/2026/05 portant affectation des agents de contrôle dans les unités de contrôle de l'inspection du travail de la direction départementale de l'emploi, du travail et des solidarités du département du Rhône, et gestion des intérims",
+   "source": "texte",
+   "date": "2026-01-28",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-01-15-00013",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "ARRETE N° SDMIS DPOS GPREV 2026 014 portant au renouvellement d'un organisme pour la formation du personnel permanent des services de sécurité incendie des établissements recevant du public et des immeubles de grande hauteur, pour une durée de cinq ans : CFPS - 9/11 avenue Barthélémy Thimonnier - 69",
+   "source": "texte",
+   "date": "2026-01-15",
+   "communes": [
+    [
+     "69034",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  }
+ ],
+ "ecartes": []
+}

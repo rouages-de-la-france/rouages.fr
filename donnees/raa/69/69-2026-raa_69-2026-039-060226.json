@@ -1,0 +1,79 @@
+{
+ "id": "69-2026-raa_69-2026-039-060226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67239/452597/file/RAA_69-2026-039-060226.pdf",
+ "sha256": "ef135ab2d57af583bbf83bec9ece59e80e32814f19498fce32c1c13a55742178",
+ "publie": "2026-02-06",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0735,
+ "pages": 30,
+ "scannees": 10,
+ "actes": [
+  {
+   "numero": "69-2025-08-01-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant nomination des correspondants de l’action sociale pour les services du Ministère de l’Intérieur dans le département du Rhône",
+   "source": "texte",
+   "date": "2025-08-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2025-11-20-00007",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant modification de l’arrêté de composition de la Commission Locale d’Action Sociale dans le département du Rhône",
+   "source": "texte",
+   "date": "2025-11-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-02-01-00002",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "SIP VILLEFRANCHE 2026 22",
+   "source": "titre",
+   "date": "2026-02-01",
+   "communes": [
+    [
+     "69264",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 14
+  },
+  {
+   "numero": "69-2026-02-01-00003",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-02-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 18
+  },
+  {
+   "numero": "69-2026-02-06-00003",
+   "service": "Mission nationale de contrôle et d'audit des organismes de sécurité sociale (antenne interrégionale de Lyon)",
+   "nature": "arrêté",
+   "objet": "portant nomination des membres du conseil d'administration de la caisse d'allocations familiales du Rhône",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 25
+  }
+ ],
+ "ecartes": []
+}

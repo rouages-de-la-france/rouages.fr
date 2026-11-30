@@ -1,0 +1,81 @@
+{
+ "id": "69-2026-raa_69-2026-081-180326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67893/456923/file/RAA_69-2026-081-180326.pdf",
+ "sha256": "3de6c0e0636f9baf83c2617d0a9cc5fc34b7b820ec66a761acd59e4ab6dd9667",
+ "publie": "2026-03-18",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.179,
+ "pages": 78,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-03-18-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté portant amende suite dépassement encadrement des loyers à l'encontre de [nom retiré]",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-03-18-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté portant autorisation d’interruption de navigation sur la Saône dans le cadre d’un spectacle pyrotechnique organisé par l’Association « Les dragons de Saint-Georges » à partir de la passerelle Saint-Georges à Lyon 5ᵉ le 25 avril 2026 entre 22h00 et 22h30",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-03-18-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à l’état des listes de candidats au second tour des élections des conseillers métropolitains de Lyon du 22 mars 2026 pour les circonscriptions métropolitaines concernées et abrogeant l’arrêté préfectoral n°69-2026-03-17-00004 du 17 mars 2026",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-03-18-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à l’état des listes de candidats au second tour des élections des conseillers municipaux et communautaires du 22 mars 2026 dans les communes du département du Rhône et abrogeant l’arrêté préfectoral n°69-2026-03-17-00003 du 17 mars 2026",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 23
+  }
+ ],
+ "ecartes": []
+}

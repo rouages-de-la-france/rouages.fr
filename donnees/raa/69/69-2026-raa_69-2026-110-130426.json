@@ -1,0 +1,60 @@
+{
+ "id": "69-2026-raa_69-2026-110-130426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68155/458667/file/RAA_69-2026-110-130426.pdf",
+ "sha256": "af77e48aac35550b4696d3ad406ddb00e18c27c257435e62863b03648a179cd4",
+ "publie": "2026-04-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0659,
+ "pages": 45,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2026-04-10-00012",
+   "service": "69_Centre Hospitalier Vinatier",
+   "nature": "décision",
+   "objet": "2026 26 délégation de signature service social",
+   "source": "titre",
+   "date": "2026-04-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 30
+  },
+  {
+   "numero": "69-2026-04-09-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "AP_FARU_LYON2025_S2",
+   "source": "titre",
+   "date": "2026-04-09",
+   "communes": [
+    [
+     "69123",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 33
+  },
+  {
+   "numero": "69-2026-04-07-00002",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d'un organisme (POWER FORMATION) pour la formation du personnel permanent des services de sécurité incendie des établissements recevant du public et des immeubles de grande hauteur, pour une durée de cinq ans : POWER FORMATION - 3 chemin du Jubin - Bât 1 - 69570 DARDILLY (agré",
+   "source": "texte",
+   "date": "2026-04-07",
+   "communes": [
+    [
+     "69072",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 42
+  }
+ ],
+ "ecartes": []
+}

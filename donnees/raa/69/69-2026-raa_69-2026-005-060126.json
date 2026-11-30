@@ -1,0 +1,50 @@
+{
+ "id": "69-2026-raa_69-2026-005-060126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66759/449498/file/RAA_69-2026-005-060126.pdf",
+ "sha256": "5384605da4fe84129810faffc815ddb99418a214c92cd6a5434a51e237e5498d",
+ "publie": "2026-01-06",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2641,
+ "pages": 142,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-01-06-00001",
+   "service": "69_Centre Hospitalier Vinatier",
+   "nature": "décision",
+   "objet": "2026 01 Décision délégation signature [nom retiré]",
+   "source": "titre",
+   "date": "2026-01-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-01-05-00005",
+   "service": "Direction régionale des douanes et droits indirects de Lyon",
+   "nature": "décision",
+   "objet": "portant subdélégation de la signature du directeur interrégional à LYON dans les domaines gracieux et contentieux en matière de contributions indirectes ainsi que pour les transactions en matière de douane et d’argent liquide",
+   "source": "texte",
+   "date": "2026-01-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  },
+  {
+   "numero": "69-2025-12-23-00013",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "modifiant l’arrêté du 04 juin 2021 portant dérogation à la protection stricte des espèces délivré à l’association Asters - Conservatoire d’espaces naturels (CEN) de Haute-Savoie",
+   "source": "texte",
+   "date": "2025-12-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 139
+  }
+ ],
+ "ecartes": []
+}

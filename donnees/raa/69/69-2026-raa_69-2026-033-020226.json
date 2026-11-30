@@ -1,0 +1,43 @@
+{
+ "id": "69-2026-raa_69-2026-033-020226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67190/452330/file/RAA_69-2026-033-020226.pdf",
+ "sha256": "bc8a58835cc15aa4e465376cdd1b68d80bf272c2f91cee8bbd13eba4e0ae3be2",
+ "publie": "2026-02-02",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0226,
+ "pages": 9,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-02-02-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant habilitation de la SAS BERENICE POUR LA VILLE ET LE COMMERCE, numéro d’immatriculation 349 799 122 RCS Paris, en application du III de l’article L. 752-6 du Code de commerce",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-02-02-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 03 Février 2026 sur la commune de Lyon 07.",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

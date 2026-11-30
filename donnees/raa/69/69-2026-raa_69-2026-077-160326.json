@@ -1,0 +1,115 @@
+{
+ "id": "69-2026-raa_69-2026-077-160326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67889/456903/file/RAA_69-2026-077-160326.pdf",
+ "sha256": "cfd88809a141008f9bfb9e8ce0008318124126862bc5d94ed6340facd91d1e1e",
+ "publie": "2026-03-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2548,
+ "pages": 134,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "69-2026-03-12-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "260313 AP OuvertureCpteConsignationPPRTADG",
+   "source": "titre",
+   "date": "2026-03-12",
+   "communes": [
+    [
+     "69204",
+     "image"
+    ],
+    [
+     "69043",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 40
+  },
+  {
+   "numero": "69-2026-03-13-00013",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant agrément d'un centre de formation VTC n° VTC69-26-001",
+   "source": "texte",
+   "date": "2026-03-13",
+   "communes": [
+    [
+     "69286",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 116
+  },
+  {
+   "numero": "69-2026-03-13-00016",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant renouvellement de l’agrément départemental de sécurité civile de l’union Départementale et Métropolitaine des Sapeurs Pompiers Rhône et Lyon (UDMSP 69)",
+   "source": "texte",
+   "date": "2026-03-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 119
+  },
+  {
+   "numero": "69-2026-03-12-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation, pour les agents de SYTRAL Mobilités et les personnels des entreprises mandatées, de pénétrer et d’occuper temporairement la propriété privée, référencée AC 5, sur le territoire de la commune de La Mulatière",
+   "source": "texte",
+   "date": "2026-03-12",
+   "communes": [
+    [
+     "69142",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 122
+  },
+  {
+   "numero": "69-2026-03-13-00015",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 14 mars 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-03-13",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 127
+  },
+  {
+   "numero": "69-2026-03-16-00017",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant modification d'agrément pour effectuer des transports sanitaires terrestres en faveur de la société SECTEUR EST AMBULANCES à VENISSIEUX",
+   "source": "texte",
+   "date": "2026-03-16",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 132
+  }
+ ],
+ "ecartes": []
+}

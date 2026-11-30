@@ -1,0 +1,52 @@
+{
+ "id": "69-2026-raa_69-2026-160-030626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68786/462878/file/RAA_69-2026-160-030626.pdf",
+ "sha256": "9f49b3d5a6f5534b259134db1481c3788c88cf1d7ddc121f590980d7c88f33e9",
+ "publie": "2026-06-03",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0307,
+ "pages": 15,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-06-03-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté de dérogation de transport exceptionnel",
+   "source": "titre",
+   "date": "2026-06-03",
+   "communes": [
+    [
+     "69123",
+     "image"
+    ],
+    [
+     "69283",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-06-01-00003",
+   "service": "Direction régionale des services pénitentiaires d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Délégation de signature intérim CE CSL juin 2026, DISP AURA",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

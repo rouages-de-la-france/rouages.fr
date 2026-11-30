@@ -1,0 +1,89 @@
+{
+ "id": "69-2026-raa_69-2026-088-240326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67934/457143/file/RAA_69-2026-088-240326.pdf",
+ "sha256": "e72fe39be5d5d3d73ff3df7f8c2cc166f6c9908e989e24c97f57a480a8c55d91",
+ "publie": "2026-03-24",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.03,
+ "pages": 16,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-03-11-00055",
+   "service": "direction des services départementaux de l'Education nationale du Rhône",
+   "nature": "arrêté",
+   "objet": "DSDEN DIVEL 2026",
+   "source": "titre",
+   "date": "2026-03-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-03-20-00012",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "modifiant l’arrêté préfectoral n° 69-2026-01-20-00005 du 20 janvier 2026 portant habilitation dans le domaine funéraire",
+   "source": "texte",
+   "date": "2026-03-20",
+   "communes": [
+    [
+     "69013",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "69-2026-03-23-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant habilitation de la SAS Bérénice pour la ville et le commerce, numéro d’immatriculation 349 799 122 RCS PARIS, en application de l’article L. 752-23 du Code de commerce.",
+   "source": "texte",
+   "date": "2026-03-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-03-18-00005",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant abrogation d'agrément pour effectuer des transports sanitaires terrestres concernant la société ARIANE AMBULANCE à VENISSIEUX",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "69-2026-03-18-00006",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant agrment pour effectuer des transports sanitaires terrestres en faveur de la société TRANSPORTS LYON SUD 69 à SAINT GENIS LAVAL",
+   "source": "texte",
+   "date": "2026-03-18",
+   "communes": [
+    [
+     "69204",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,67 @@
+{
+ "id": "69-2026-raa_69-2026-129-300426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68358/460025/file/RAA_69-2026-129-300426.pdf",
+ "sha256": "c312dcc791cd3828911a1188cd867fe1bc070830f5f75d6c8748671f25785470",
+ "publie": "2026-04-30",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0599,
+ "pages": 28,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "69-2026-04-23-00009",
+   "service": "69_Centre Hospitalier Saint Cyr",
+   "nature": "décision",
+   "objet": "14 2026 Ordonnateur suppléant Mr Coquet",
+   "source": "titre",
+   "date": "2026-04-23",
+   "communes": [
+    [
+     "69191",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-04-30-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP portant sur des mesures temporaires de navigation Rive gauche Haut Rhône",
+   "source": "titre",
+   "date": "2026-04-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 15
+  },
+  {
+   "numero": "69-2026-04-30-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "interdisant tout rassemblement musical de type free-party non déclaré et interdiction de circulation de tout véhicule transportant du matériel de sonorisation à destination d’un rassemblement de type free-party du jeudi 30 avril 2026 18h00 au lundi 4 mai 2026 12h00 dans le département du Rhône",
+   "source": "texte",
+   "date": "2026-04-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 19
+  },
+  {
+   "numero": "69-2026-04-30-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile non déclaré sur la voie publique dans le département du Rhône du jeudi 30 avril 2026 19h00 au lundi 4 mai 2026 à 8h00",
+   "source": "texte",
+   "date": "2026-04-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 24
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-048-130226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67363/453639/file/RAA_69-2026-048-130226.pdf",
+ "sha256": "095dd1b16d1351610b09566ce4655c76a5bae60ff245f1c1302531c56b4c45d6",
+ "publie": "2026-02-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0352,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "69-2026-02-13-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur l’autoroute A46 relatif à l’autorisation d’une battue administrative de lieutenants de louveterie concernant la destruction de sangliers occasionnant des dégâts sur la commune de Marennes",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [
+    [
+     "69281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-02-13-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Encadrant le délai de dépôt des demandes au titre de l’indemnisation fondée sur la solidarité nationale suite aux orages de grêle, vents et pluies de mai à juillet 2025",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-02-12-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile non déclaré sur la voie publique dans le département du Rhône du vendredi 13 février 2026 18h00 au lundi 16 février 2026 08h00",
+   "source": "texte",
+   "date": "2026-02-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

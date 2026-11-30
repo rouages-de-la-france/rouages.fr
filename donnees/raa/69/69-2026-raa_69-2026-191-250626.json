@@ -1,0 +1,52 @@
+{
+ "id": "69-2026-raa_69-2026-191-250626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69115/464899/file/RAA_69-2026-191-250626.pdf",
+ "sha256": "ccb6120b8ed0223c7c055d465a7590613a439458b5c0005ba8ee70376ca1df1d",
+ "publie": "2026-06-25",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0252,
+ "pages": 9,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "69-2026-06-25-00002",
+   "service": "Direction de la citoyenneté, de l'immigration et de l'intégration",
+   "nature": "arrêté",
+   "objet": "arrêté 2026 signé",
+   "source": "titre",
+   "date": "2026-06-25",
+   "communes": [
+    [
+     "69249",
+     "image"
+    ],
+    [
+     "69154",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-06-01-00006",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [
+    [
+     "69243",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-065-040326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67621/455306/file/RAA_69-2026-065-040326.pdf",
+ "sha256": "356c9989ba2f346612a349fb5f1b1e6fd71a1e5c8f121d755b3db9003717f652",
+ "publie": "2026-03-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.343,
+ "pages": 196,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "69-2026-02-24-00005",
+   "service": "Hospices civils de Lyon",
+   "nature": "décision",
+   "objet": "Décision de délégation de signature n°26-31 du 24 février 2026 pour la direction des affaires techniques des Hospices civils de Lyon",
+   "source": "texte",
+   "date": "2026-02-24",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 48
+  },
+  {
+   "numero": "69-2026-03-04-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté portant renouvellement d'agrément d'un centre de formation taxi CFTE",
+   "source": "texte",
+   "date": "2026-03-04",
+   "communes": [
+    [
+     "69256",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 53
+  },
+  {
+   "numero": "69-2026-03-03-00004",
+   "service": "Direction régionale des douanes et droits indirects de Lyon",
+   "nature": "décision",
+   "objet": "Décision 2026/2 du directeur régional à LYON portant subdélégation de la signature du directeur interrégional à LYON dans les domaines gracieux et contentieux en matière de contributions indirectes ainsi que pour les transactions en matière de douane et d’argent liquide.",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 126
+  }
+ ],
+ "ecartes": []
+}

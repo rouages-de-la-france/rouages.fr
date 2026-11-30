@@ -1,0 +1,94 @@
+{
+ "id": "69-2026-raa_69-2026-067-050326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67636/455381/file/RAA_69-2026-067-050326.pdf",
+ "sha256": "5bdd5d10b35eac42b14fdff5d5de97d2e79e7351a0b9b4c70cf2826e12167c9b",
+ "publie": "2026-03-05",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2417,
+ "pages": 76,
+ "scannees": 20,
+ "actes": [
+  {
+   "numero": "69-2026-03-05-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "11 A89 ParisNice",
+   "source": "titre",
+   "date": "2026-03-05",
+   "communes": [
+    [
+     "69112",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  },
+  {
+   "numero": "69-2026-03-05-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "AIP42 69 A47 course cycliste Paris Nice 5ème",
+   "source": "titre",
+   "date": "2026-03-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 31
+  },
+  {
+   "numero": "69-2026-03-02-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’exploitation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-03-02",
+   "communes": [
+    [
+     "69296",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 62
+  },
+  {
+   "numero": "69-2026-03-04-00003",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Arrêté conjoint n° 2026 10 0021 CODAMUPS TS",
+   "source": "titre",
+   "date": "2026-03-04",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 65
+  },
+  {
+   "numero": "69-2026-03-03-00006",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Modifiant le bénéficiaire de l’arrêté préfectoral ARS_2019_10_239 du 08 octobre 2019 autorisant la société SARL TM Restauration à utiliser l’eau issue d'un forage privé situé sur la commune de Solaize pour l'alimentation en eau de son restaurant \" Chez Paul’O \"",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [
+    [
+     "69296",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 74
+  }
+ ],
+ "ecartes": [
+  [
+   "DDPP-DIR-2026-03-04-001",
+   "numéro de forme inconnue"
+  ]
+ ]
+}

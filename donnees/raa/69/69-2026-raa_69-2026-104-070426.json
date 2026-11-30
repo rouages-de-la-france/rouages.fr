@@ -1,0 +1,47 @@
+{
+ "id": "69-2026-raa_69-2026-104-070426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68102/458330/file/RAA_69-2026-104-070426.pdf",
+ "sha256": "5f06225ff41d0b5c496ce26f27d7fd59d7e4c811713d79381cf2f8ef38515d1b",
+ "publie": "2026-04-07",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1489,
+ "pages": 44,
+ "scannees": 40,
+ "actes": [
+  {
+   "numero": "69-2026-03-12-00008",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant modification des statuts du syndicat mixte d'étude pour le traitement des déchets ménagers et assimilés résiduels du stéphanois et du montbrisonnais (SYDEMER)",
+   "source": "texte",
+   "date": "2026-03-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-03-30-00010",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à la modification des statuts et compétences du syndicat départemental d'exergies du Rhône SYDER",
+   "source": "texte",
+   "date": "2026-03-30",
+   "communes": [
+    [
+     "69007",
+     "image"
+    ],
+    [
+     "69167",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

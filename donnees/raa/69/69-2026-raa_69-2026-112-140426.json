@@ -1,0 +1,86 @@
+{
+ "id": "69-2026-raa_69-2026-112-140426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68174/458778/file/RAA_69-2026-112-140426.pdf",
+ "sha256": "89e239b5994a3c1ae4b20970aad22329327e372c72e108ab36cd6c341ed4b6ab",
+ "publie": "2026-04-14",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0413,
+ "pages": 17,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "69-2026-04-14-00001",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende à l'encontre de [nom retiré] suite dépassement encadrement des loyers",
+   "source": "texte",
+   "date": "2026-04-14",
+   "communes": [
+    [
+     "69123",
+     "image"
+    ],
+    [
+     "69033",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-04-08-00006",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "arrêté portant amende à l'encontre de [nom retiré] suite dépassement encadrement des loyers",
+   "source": "texte",
+   "date": "2026-04-08",
+   "communes": [
+    [
+     "69123",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "69-2026-03-30-00015",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "AP du 30 mars 2026 portant autorisation exploitation système vidéoprotection - EURL MANOUKIAN BOULANGERIE L&B - Villeurbanne",
+   "source": "texte",
+   "date": "2026-03-30",
+   "communes": [
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "69-2026-04-13-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Caméras individuelles - SAINT CYR AU MONT D OR",
+   "source": "texte",
+   "date": "2026-04-13",
+   "communes": [
+    [
+     "69191",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}
