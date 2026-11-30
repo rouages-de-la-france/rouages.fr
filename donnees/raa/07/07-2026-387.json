@@ -1,0 +1,89 @@
+{
+ "id": "07-2026-387",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/35227/282983/file/recueil-07-2026-387-recueil-du%2018%20novembre%202026.pdf",
+ "sha256": "b9dec4705ee5fe10e7da4e386e6ec0369d66624ee57a82caf642bf9218a8f27c",
+ "publie": "2026-11-18",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0653,
+ "pages": 26,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "07-2026-11-12-00006",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités, et de la Protection des Populations",
+   "nature": "arrêté",
+   "objet": "portant déclaration d’un organisme de services à la personne enregistrée sous le N° 108 695 248",
+   "source": "texte",
+   "date": "2026-11-12",
+   "communes": [
+    [
+     "07201",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-11-18-00003",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de TAURIERS",
+   "source": "texte",
+   "date": "2026-11-18",
+   "communes": [
+    [
+     "07318",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "07-2026-11-18-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de TEIL (LE)",
+   "source": "texte",
+   "date": "2026-11-18",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 10
+  },
+  {
+   "numero": "07-2026-11-17-00006",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant MISE EN DEMEURE de la société d’exploitation Scierie Hubert CHARRE, dont le siège social est situé lieu-dit Le Ventalon, sur la commune de LACHAPELLE-GRAILLOUSE (07470) pour les installations situées à la même adresse.",
+   "source": "texte",
+   "date": "2026-11-17",
+   "communes": [
+    [
+     "07121",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "07-2026-10-29-00007",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant autorisation de pénétrer sur les propriétés privées non closes pour réaliser des prospections botaniques dans le cadre des missions d’intérêt général du Conservatoire botanique national du Massif central.",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 18
+  }
+ ],
+ "ecartes": []
+}
