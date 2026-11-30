@@ -1,0 +1,77 @@
+{
+ "id": "23-2026-2026-019",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23158/169660/file/2026-019.pdf",
+ "sha256": "4feff3265885579be791b05248cd37ab6ce2990676515f9cb6e470e2128c80de",
+ "publie": "2026-04-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0265,
+ "pages": 14,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-04-16-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT COMPOSITION DE LA COMMISSION DÉPARTEMENTALE D’AMÉNAGEMENT COMMERCIAL (CDAC) DE LA CREUSE",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "23-2026-04-16-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT COMPOSITION DE LA COMMISSION DÉPARTEMENTALE D’AMÉNAGEMENT COMMERCIAL DE LA CREUSE APPELÉE À STATUER SUR DEUX DOSSIERS N° GEIDA P064202326 ET D064212326 PRÉSENTÉS PAR LA SAS GD REPRESENTÉE PAR [nom retiré]",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 9
+  },
+  {
+   "numero": "23-2026-04-16-00002",
+   "service": "",
+   "nature": "autre",
+   "objet": "Examen de la demande présentée par la SAS GD, dont le siège social est situé 36-40 avenue du Berry 23000 Guéret, en vue d’obtenir une autorisation d’exploitation commerciale pour l’extension (de 409 m²) et le transfert de l’Espace Culturel, à proximité de la Foirfouille à Guéret",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 12
+  },
+  {
+   "numero": "23-2026-04-16-00001",
+   "service": "",
+   "nature": "autre",
+   "objet": "Examen de la demande présentée par la SAS GD, dont le siège social est situé 36-40 avenue du Berry 23000 Guéret, en vue d’obtenir une autorisation d’exploitation commerciale dans le cadre de la création d’une enseigne Nos Animaux E.Leclerc sur le site de l’ex-Flunch, avenue du Berry, à Guéret pour u",
+   "source": "texte",
+   "date": "2026-04-16",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

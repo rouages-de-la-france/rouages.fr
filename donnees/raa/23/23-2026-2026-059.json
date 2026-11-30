@@ -1,0 +1,51 @@
+{
+ "id": "23-2026-2026-059",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23761/173259/file/2026-059.pdf",
+ "sha256": "11e2ffaeb8c0800a9f9a1e22a5aa498592d14a4023fa77d55b31d9f417fedb0e",
+ "publie": "2026-07-08",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0555,
+ "pages": 18,
+ "scannees": 12,
+ "actes": [
+  {
+   "numero": "23-2026-07-08-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "INTERDISANT TEMPORAIREMENT L'EXERCICE DE LA PÊCHE EN EAU DOUCE DANS LE DÉPARTEMENT DE LA CREUSE",
+   "source": "texte",
+   "date": "2026-07-08",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-07-08-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-07",
+   "communes": [
+    [
+     "23215",
+     "image"
+    ],
+    [
+     "23224",
+     "image"
+    ],
+    [
+     "23221",
+     "image"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

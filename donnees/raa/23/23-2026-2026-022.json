@@ -1,0 +1,48 @@
+{
+ "id": "23-2026-2026-022",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23164/169700/file/2026-022.pdf",
+ "sha256": "00d56977e471c8850e1f3965f89e31ea8c7f54d1efb8bd3cce3556c19224ed57",
+ "publie": "2026-04-21",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0231,
+ "pages": 10,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "23-2026-04-20-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant les services du groupement départemental de la Gendarmerie Nationale de la Creuse à utiliser des dispositifs destinés à rendre inopérant l’équipement radioélectrique d’aéronefs circulant sans personne à bord",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [
+    [
+     "23106",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-04-21-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur les aéronefs sans équipage à bord",
+   "source": "texte",
+   "date": "2026-04-21",
+   "communes": [
+    [
+     "23106",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

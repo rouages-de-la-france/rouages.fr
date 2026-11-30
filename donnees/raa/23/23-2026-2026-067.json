@@ -1,0 +1,35 @@
+{
+ "id": "23-2026-2026-067",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23791/173430/file/2026-067.pdf",
+ "sha256": "f5daefff4a6add06989a7548ee36c2557b6a21f45ae2a868d7acc21156cfa113",
+ "publie": "2026-07-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0117,
+ "pages": 5,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "23-2026-06-18-00033",
+   "service": "",
+   "nature": "avis",
+   "objet": "Avis CNAC Intermarché Aubusson du 18062026",
+   "source": "texte",
+   "date": "2026-06-18",
+   "communes": [
+    [
+     "23008",
+     "texte"
+    ],
+    [
+     "23180",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

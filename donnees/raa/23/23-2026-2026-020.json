@@ -1,0 +1,38 @@
+{
+ "id": "23-2026-2026-020",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23160/169681/file/2026-020.pdf",
+ "sha256": "8074baac8653422361ff082f5dcb7e39fa4f053b601a94faaac2e8005fecd28d",
+ "publie": "2026-04-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0132,
+ "pages": 7,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-04-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant délégation de signature à [nom retiré], directrice départementale des territoires de la Creuse, déléguée territoriale adjointe de l'agence nationale pour la rénovation urbaine (ANRU)",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-04-03-00001",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision de la directrice générale de l'agence nationale de la rénovation urbaine (ANRU) portant nomination d'une déléguée territoriale adjointe dans le département de la Creuse",
+   "source": "texte",
+   "date": "2026-04-03",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

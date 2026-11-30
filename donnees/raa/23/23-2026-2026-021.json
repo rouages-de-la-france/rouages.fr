@@ -1,0 +1,65 @@
+{
+ "id": "23-2026-2026-021",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23163/169695/file/2026-021.pdf",
+ "sha256": "041fd0161561c333c729262d39e3fead22568a0161a2584e4c6f5ddf2bf96bf0",
+ "publie": "2026-04-21",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0448,
+ "pages": 17,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "23-2026-04-17-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT CONVOCATION DES ÉLECTEURS DE LA COMMUNE DE PONTARION",
+   "source": "texte",
+   "date": "2026-04-17",
+   "communes": [
+    [
+     "23155",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "23-2026-04-21-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-21",
+   "communes": [
+    [
+     "23104",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "23-2026-04-21-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-21",
+   "communes": [
+    [
+     "23262",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}
