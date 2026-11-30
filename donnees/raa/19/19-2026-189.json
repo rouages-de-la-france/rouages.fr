@@ -1,0 +1,43 @@
+{
+ "id": "19-2026-189",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35570/250598/file/recueil-19-2026-189-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "79028ee017a51d38de9833274fe4b706c6441f47cf535c528f59dc09bbd704b5",
+ "publie": "2026-11-26",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0327,
+ "pages": 12,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "19-2026-11-26-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-11-26",
+   "communes": [
+    [
+     "19031",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "19-2026-11-02-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant subdélégation de signature aux collaborateurs de [nom retiré], Directrice départementale des finances publiques de la Dordogne par intérim en matière de gestion des successions vacantes de la Corrèze",
+   "source": "texte",
+   "date": "2026-11-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

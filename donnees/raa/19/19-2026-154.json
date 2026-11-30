@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-154",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35217/248482/file/recueil-19-2026-154-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "64eb681abd92c586d32c73a6d285a877a5d6a032fe064e4a2d89a47857c81023",
+ "publie": "2026-10-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0114,
+ "pages": 9,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-10-01-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant subdélégation de signature aux collaborateurs de [nom retiré], Directeur départemental des finances publiques de la Dordogne en matière de gestion des successions vacantes de la Corrèze",
+   "source": "texte",
+   "date": "2026-10-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-10-02-00004",
+   "service": "",
+   "nature": "autre",
+   "objet": "délégation de signature concernant la Direction Commune des Hôpitaux de Corrèze",
+   "source": "texte",
+   "date": "2026-10-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

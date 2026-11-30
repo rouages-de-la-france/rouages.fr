@@ -1,0 +1,79 @@
+{
+ "id": "19-2026-178",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/35456/249984/file/recueil-19-2026-178-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6fbabb2e2e540eb15eeea32584741dd5c98a1576e4f0293f548a8756a64edc7c",
+ "publie": "2026-11-10",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.016,
+ "pages": 19,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-11-09-00006",
+   "service": "",
+   "nature": "autre",
+   "objet": "Délégation de signature - Service de gestion comptable de Brive",
+   "source": "texte",
+   "date": "2026-11-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-10-30-00020",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant modification de la composition de la commission locale de l'eau du schéma d'aménagement et de gestion des eaux du bassin de la Vienne",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "19-2026-10-26-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-10-26",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 12
+  },
+  {
+   "numero": "19-2026-10-30-00019",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant composition d'un jury d'examen pour l'association de protection civile de la Corrèze",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  },
+  {
+   "numero": "19-2026-10-29-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "PORTANT APPROBATION DES DISPOSITIONS SPÉCIFIQUES AU DÉPARTEMENT DE LA CORRÈZE DU PLAN PARTICULIER D'INTERVENTION DU BARRAGE DE MONCEAUX LA VIROLE",
+   "source": "texte",
+   "date": "2026-10-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}
