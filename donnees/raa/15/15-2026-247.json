@@ -1,0 +1,72 @@
+{
+ "id": "15-2026-247",
+ "url": "https://www.cantal.gouv.fr/contenu/telechargement/26858/208187/file/recueil-15-2026-247-recueil-des-actes-administratifs.pdf",
+ "sha256": "7a5120845633a6d18b08e501572d1e5fad61ec7ccaea80ba77adf0031b57a141",
+ "publie": "2026-11-27",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0295,
+ "pages": 14,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "15-2026-11-06-00005",
+   "service": "",
+   "nature": "décision",
+   "objet": "Décision 107-2026- délégation de signature [nom retiré] - Directeur de la communication et du mécénat",
+   "source": "texte",
+   "date": "2026-11-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "15-2026-11-12-00006",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration d'un organisme de services à la personne enregistré sous le N° SAP 327853826",
+   "source": "texte",
+   "date": "2026-11-26",
+   "communes": [
+    [
+     "15059",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "15-2026-10-28-00003",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration d'un organisme de services à la personne enregistré sous le N° SAP 947542189",
+   "source": "texte",
+   "date": "2026-11-23",
+   "communes": [
+    [
+     "15185",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "15-2026-11-25-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Modifiant l’arrêté préfectoral n° 2025-0606 du 19 mai 2025 portant renouvellement de la composition de la commission départementale de la nature, des paysages et des sites (CDNPS) dans sa formation spécialisée « sites et paysages »",
+   "source": "texte",
+   "date": "2026-11-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}
