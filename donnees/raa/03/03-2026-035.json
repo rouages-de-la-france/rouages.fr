@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-035",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19524/133122/file/recueil-03-2026-035-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "cb31acbd6af9c487ebc071fc7facdd6caee2f28218a32b5a41f036856e90b21a",
+ "publie": "2026-02-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0189,
+ "pages": 8,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "03-2026-02-11-00002",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "décision",
+   "objet": "DELEGATION DE SIGNATURE DU RESPONSABLE DU SERVICE DES IMPOTS DES PARTICULIERS DE VICHY",
+   "source": "texte",
+   "date": "2026-02-11",
+   "communes": [
+    [
+     "03310",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-02-12-00001",
+   "service": "Préfecture de l'Allier",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile sur la voie publique dans le département de l'Allier du vendredi 13 février 2026 à 18h00 au lundi 16 février 2026 à 08h00",
+   "source": "texte",
+   "date": "2026-02-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

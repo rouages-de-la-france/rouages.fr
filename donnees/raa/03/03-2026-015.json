@@ -1,0 +1,43 @@
+{
+ "id": "03-2026-015",
+ "url": "https://www.allier.gouv.fr/contenu/telechargement/19361/132113/file/recueil-03-2026-015-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "8ba27ecf50cafc65882ea8b3f69bf1356bcd5d027a475d4eb4fde7fcb13242d4",
+ "publie": "2026-01-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.02,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "03-2026-01-16-00003",
+   "service": "Direction Départementale des Finances Publiques de l'Allier",
+   "nature": "décision",
+   "objet": "DELEGATION DE SIGNATURE SIE ALLIER JANVIER 2026",
+   "source": "texte",
+   "date": "2026-01-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "03-2026-01-16-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur la RN 145 pour réduire l’inter-distance entre deux chantiers sur le territoire de la commune sde Lamaids, dans l’Allier (du PR 0+200 au PR 2+000)",
+   "source": "texte",
+   "date": "2026-01-16",
+   "communes": [
+    [
+     "03136",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
