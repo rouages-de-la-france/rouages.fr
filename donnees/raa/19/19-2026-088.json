@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-088",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34719/245543/file/recueil-19-2026-088-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "0f77db826b60ce2ceb7b3264438738a009677d6f2f2f7510fa06bca8fb950976",
+ "publie": "2026-07-01",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0089,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-06-30-00018",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant composition de la commission départementale de présence postale territoriale de la Corrèze",
+   "source": "texte",
+   "date": "2026-06-30",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-07-01-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], Directeur régional de l'environnement, de l'aménagement et du logement de la région Nouvelle-Aquitaine",
+   "source": "texte",
+   "date": "2026-07-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

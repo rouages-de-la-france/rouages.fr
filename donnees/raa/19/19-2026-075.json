@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-075",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34634/245020/file/recueil-19-2026-075-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "2c4d3ceee5a880d22bc0e12863a897415f666a2acd57754b5d4017b2fe1dddcc",
+ "publie": "2026-06-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0076,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-06-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de consommation d'alcool sur la voie publique et interdiction de vente d'alcool à emporter",
+   "source": "texte",
+   "date": "2026-06-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-06-20-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant interdiction de manifestations sportives de plein air en Corrèze",
+   "source": "texte",
+   "date": "2026-06-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

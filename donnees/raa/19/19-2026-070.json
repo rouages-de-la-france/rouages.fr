@@ -1,0 +1,48 @@
+{
+ "id": "19-2026-070",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34588/244736/file/recueil-19-2026-070-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "f093eecda0d82244e24dccc1de2425fdd327a15b6c174057155735b0f83e9589",
+ "publie": "2026-06-11",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0083,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-06-03-00008",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant délégation de signature à [nom retiré] chef d'établissement au centre de détention d'UZERCHE",
+   "source": "texte",
+   "date": "2026-06-03",
+   "communes": [
+    [
+     "19276",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-06-03-00007",
+   "service": "",
+   "nature": "décision",
+   "objet": "portant délégation de signature à [nom retiré] chef d'établissement de la maison d'arrêt de TULLE",
+   "source": "texte",
+   "date": "2026-06-03",
+   "communes": [
+    [
+     "19272",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

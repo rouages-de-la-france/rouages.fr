@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-060",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34397/243688/file/recueil-19-2026-060-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "16c36b93e6dae94128cd15fcff2ff995c390b21060e7f96a8b560d06bae2e535",
+ "publie": "2026-05-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0082,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-05-22-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature temporaire en matière électorale à divers personnels de la sous-préfecture de Brive",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-05-22-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "préfectoral portant délégation de signature à [nom retiré], directeur du service départemental des archives de la Creuse, directeur par intérim du service départemental des archives de la Corrèze",
+   "source": "texte",
+   "date": "2026-05-22",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

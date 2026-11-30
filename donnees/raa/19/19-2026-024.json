@@ -1,0 +1,105 @@
+{
+ "id": "19-2026-024",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/33821/240448/file/recueil-19-2026-024-recueil-des-actes-administratifs.pdf",
+ "sha256": "9231ae0c114f564271c040b22d7a9859643612d22b7fbc6976a8891aa37577e5",
+ "publie": "2026-02-27",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.3659,
+ "pages": 152,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "19-2026-02-17-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-02-17",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 23
+  },
+  {
+   "numero": "19-2026-02-19-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-02-19",
+   "communes": [
+    [
+     "19274",
+     "image"
+    ],
+    [
+     "19031",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 106
+  },
+  {
+   "numero": "19-2026-02-24-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-02-24",
+   "communes": [
+    [
+     "19151",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 111
+  },
+  {
+   "numero": "19-2026-02-20-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant création du comité départemental de sécurité économique de la Corrèze",
+   "source": "texte",
+   "date": "2026-02-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 118
+  },
+  {
+   "numero": "19-2026-02-17-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "AP modificatif commission de controle commune de Tarnac",
+   "source": "texte",
+   "date": "2026-02-17",
+   "communes": [
+    [
+     "19265",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 121
+  },
+  {
+   "numero": "19-2026-02-18-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant renouvellement de la dénomination de commune touristique pour les communes de la CABB",
+   "source": "texte",
+   "date": "2026-02-18",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 124
+  }
+ ],
+ "ecartes": []
+}

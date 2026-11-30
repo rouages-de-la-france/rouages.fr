@@ -1,0 +1,67 @@
+{
+ "id": "19-2026-056",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34321/243279/file/recueil-19-2026-056-recueil-des-actes-administratifs.pdf",
+ "sha256": "f743a03b436d47ffd8e23fe4761127b6db8f298ff766729fb7280d0dee87c60c",
+ "publie": "2026-05-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0627,
+ "pages": 66,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "19-2026-04-13-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-04-13",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "19-2026-01-16-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-01-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "19-2026-05-06-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-05-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "19-2026-04-28-00008",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant renouvellement d'homologation d'un circuit de motocross sur la commune de Voutezac",
+   "source": "texte",
+   "date": "2026-04-28",
+   "communes": [
+    [
+     "19288",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  }
+ ],
+ "ecartes": []
+}

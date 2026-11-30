@@ -1,0 +1,67 @@
+{
+ "id": "19-2026-098",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34802/246096/file/recueil-19-2026-098-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "1e6e68dc31b4110e307d8806806ac7a27b727c450817e6410b2ddd2fbec835d2",
+ "publie": "2026-07-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0619,
+ "pages": 31,
+ "scannees": 10,
+ "actes": [
+  {
+   "numero": "19-2026-07-09-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-07-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-07-09-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant attribution de l'honorariat de maire honoraire",
+   "source": "texte",
+   "date": "2026-07-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 22
+  },
+  {
+   "numero": "19-2026-07-10-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant abrogation de l'arrêté préfectoral n°19-2026-06-16-00001 relatif à l'agrément des dépanneurs-remorqueurs pour les véhicules légers compétents pour intervenir sur l'autoroute A89 (district Massif central)",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "19-2026-07-08-00004",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté portant fixation du tarif 2026 du service d'investigation éducative, sis 7 rue Daniel de Cosnac, 19100 Brive la Gaillarde",
+   "source": "texte",
+   "date": "2026-07-08",
+   "communes": [
+    [
+     "19031",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 27
+  }
+ ],
+ "ecartes": []
+}

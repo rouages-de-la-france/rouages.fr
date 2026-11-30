@@ -1,0 +1,38 @@
+{
+ "id": "19-2026-094",
+ "url": "https://www.correze.gouv.fr/contenu/telechargement/34782/245970/file/recueil-19-2026-094-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "3ace7f97233a0c25a847a972f98bdc9ecf5cd609a55a56c10a0029dea54af2f0",
+ "publie": "2026-07-07",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0075,
+ "pages": 7,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "19-2026-07-07-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté de suppléance",
+   "source": "texte",
+   "date": "2026-07-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "19-2026-07-07-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant délégation de signature à [nom retiré] directrice du service départemental des archives de la Corrèze",
+   "source": "texte",
+   "date": "2026-07-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}
