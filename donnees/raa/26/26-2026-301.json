@@ -1,0 +1,64 @@
+{
+ "id": "26-2026-301",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38833/256171/file/recueil-26-2026-301-recueil-des-actes-administratifs.pdf",
+ "sha256": "faa3afa2e089b8c287e815856ca38d8700a36afac89f4b5346682d0ee6e72e4c",
+ "publie": "2026-09-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0355,
+ "pages": 13,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "26-2026-09-16-00004",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "autre",
+   "objet": "DDFiP de la Drôme_Délégation de signature_SIE Sud Drôme",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-09-16-00001",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant autorisation temporaire de plonger pour le compte de la SNCF dans le cadre d'inspections subaquatiques du viaduc de Donzère",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [
+    [
+     "26116",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "26-2026-09-16-00002",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant prolongation de mesures temporaires sur la navigation intérieure du Rhône concédé au-delà de trente jours dans le cadre des travaux de réhabilitation de la ligne haute tension 63000 Volts Bollène - Plantades",
+   "source": "texte",
+   "date": "2026-09-16",
+   "communes": [
+    [
+     "26324",
+     "texte"
+    ],
+    [
+     "26138",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

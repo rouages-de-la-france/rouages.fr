@@ -1,0 +1,59 @@
+{
+ "id": "26-2026-284",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38730/255482/file/recueil-26-2026-284-recueil-des-actes-administratifs%20special.pdf",
+ "sha256": "b7846510a6394c7e46d9c8cde876c875255b64582c07a5cd15b3370ff28c5237",
+ "publie": "2026-09-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0302,
+ "pages": 11,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "26-2026-08-31-00013",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "décision",
+   "objet": "DDFiP de la Drôme_Décision intérim_SPFE_Mme",
+   "source": "titre",
+   "date": "2026-08-31",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-09-04-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant restriction temporaire de la circulation sur l’A49 pendant la réalisation des travaux de réfection de chaussées entre les PR56-62 dans les deux sens de circulation",
+   "source": "texte",
+   "date": "2026-09-04",
+   "communes": [
+    [
+     "26088",
+     "texte"
+    ],
+    [
+     "26034",
+     "texte"
+    ],
+    [
+     "26004",
+     "texte"
+    ],
+    [
+     "26281",
+     "texte"
+    ],
+    [
+     "26057",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

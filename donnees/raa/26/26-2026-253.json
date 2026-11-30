@@ -1,0 +1,60 @@
+{
+ "id": "26-2026-253",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38472/253847/file/recueil-26-2026-253-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "325e1a972ff9c2e2501fb98494b4cfaa85c171124a8b6abdf50906c08600ce74",
+ "publie": "2026-08-05",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0381,
+ "pages": 12,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "26-2026-08-05-00002",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "FIXANT LES CONDITIONS DE PASSAGE DANS LE DÉPARTEMENT DE LA DRÔME DE L’ « ÉTAPE DU TOUR DE FRANCE FEMMES AVEC SWIFT » JEUDI 6 AOÛT 2026",
+   "source": "texte",
+   "date": "2026-08-05",
+   "communes": [
+    [
+     "26180",
+     "texte"
+    ],
+    [
+     "26256",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-08-05-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "FIXANT LES CONDITIONS DE PASSAGE DANS LE DÉPARTEMENT DE LA DRÔME DU « TOUR DE FRANCE FEMMES AVEC ZWIFT 2026 » VENDREDI 7 AOÛT 2026",
+   "source": "texte",
+   "date": "2026-08-05",
+   "communes": [
+    [
+     "26185",
+     "texte"
+    ],
+    [
+     "26176",
+     "texte"
+    ],
+    [
+     "26203",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

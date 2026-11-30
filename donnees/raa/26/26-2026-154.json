@@ -1,0 +1,51 @@
+{
+ "id": "26-2026-154",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/37472/247368/file/recueil-26-2026-154-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "6d86ddec2e88fbaf8f02590553f8687ee9942e0b20f7fee8aea17c899b3caed3",
+ "publie": "2026-05-18",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0239,
+ "pages": 12,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "26-2026-05-15-00001",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "décision",
+   "objet": "DDFiP de la Drôme_Délégations de signature pour les affaires générales et spéciales_Direction_Mai 2026",
+   "source": "texte",
+   "date": "2026-05-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-05-13-00010",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant Approbation du Projet d'Ouvrage pour la réhabilitation de la ligne à 63 000 volts « Bollène - Gardon - Plantades »",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "26324",
+     "texte"
+    ],
+    [
+     "26138",
+     "texte"
+    ],
+    [
+     "26235",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

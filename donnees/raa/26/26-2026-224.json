@@ -1,0 +1,55 @@
+{
+ "id": "26-2026-224",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38242/252319/file/recueil-26-2026-224-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "80b37548f8cd6036e8b24875b8c1288ea0858f7178a7ef5c2e40d4922dd058cf",
+ "publie": "2026-07-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0668,
+ "pages": 29,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "26-2026-07-08-00003",
+   "service": "Direction Départementale des Territoires de la Drôme",
+   "nature": "arrêté",
+   "objet": "PORTANT RESTRICTION DES USAGES DE L’EAU SUR LE BASSIN VERSANT DE L’ÆYGUES",
+   "source": "texte",
+   "date": "2026-07-08",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "26-2026-07-10-00002",
+   "service": "Direction Départementale des Territoires de la Drôme",
+   "nature": "arrêté",
+   "objet": "PORTANT RESTRICTION PROVISOIRE DE CERTAINS USAGES DE L’EAU DANS LE DÉPARTEMENT DE LA DRÔME, SUR LES BASSINS VERSANTS DE LA PLAINE DE VALENCE, DU ROYANS-VERCORS, DU BASSIN VERSANT DE LA DROME, DU ROUBION-JABRON, DE LA BERRE ET DE LA MEOUGE",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "26-2026-07-10-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "PORTANT RESTRICTION TEMPORAIRE DE LA CIRCULATION SUR L’AUTOROUTE A7 DANS LE DÉPARTEMENT DE LA DRÔME",
+   "source": "texte",
+   "date": "2026-07-10",
+   "communes": [
+    [
+     "26058",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 28
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": "26-2026-295",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38794/255883/file/recueil-26-2026-295-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "f7f4393fe7e55200340fda6ae1bdfba48a7b7f3dfbe0e1ecc264bed32d9664d4",
+ "publie": "2026-09-14",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0239,
+ "pages": 13,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "26-2026-09-11-00003",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "autre",
+   "objet": "DDFiP de la Drôme_Délégation de signature_SGC de Crest",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [
+    [
+     "26108",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-09-11-00004",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PRÉFECTORAL EN DATE DU 11/09/2026 PORTANT AUTORISATION DE SURVOL DE NUIT DANS LE CADRE D'UN SPECTACLE DE DRONES à VINSOBRES",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [
+    [
+     "26377",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "26-2026-09-11-00007",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral n° en date du 11 septembre 2026 fixant les listes de candidats dans le cadre de l'élection des trois sénateurs du 27 septembre 2026",
+   "source": "texte",
+   "date": "2026-09-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

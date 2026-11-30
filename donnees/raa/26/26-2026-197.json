@@ -1,0 +1,96 @@
+{
+ "id": "26-2026-197",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/37910/250210/file/recueil-26-2026-197-recueil-des-actes-administratifs.pdf",
+ "sha256": "e6b761f5a8c0952b98c1ccfc56ab84a01e45f746abb7e354a107bbb20b38b44d",
+ "publie": "2026-06-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2012,
+ "pages": 73,
+ "scannees": 20,
+ "actes": [
+  {
+   "numero": "26-2026-06-10-00008",
+   "service": "26_Hopital de Valence",
+   "nature": "décision",
+   "objet": "PORTANT POUVOIR D’ESTER EN JUSTICE",
+   "source": "texte",
+   "date": "2026-06-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 35
+  },
+  {
+   "numero": "26-2026-06-17-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "AP FA La Roche de Glun",
+   "source": "titre",
+   "date": "2026-06-17",
+   "communes": [
+    [
+     "26271",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 38
+  },
+  {
+   "numero": "26-2026-06-17-00001",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "AP FA St Rambert d'Albon",
+   "source": "titre",
+   "date": "2026-06-17",
+   "communes": [
+    [
+     "26325",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 43
+  },
+  {
+   "numero": "26-2026-06-12-00005",
+   "service": "Service Départemental d'Incendie et de Secours de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant modification de la liste d'aptitude des personnels exerçant une activité dans le domaine des systèmes d'information et de communication année 2026 - avenant n°2",
+   "source": "texte",
+   "date": "2026-06-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 62
+  },
+  {
+   "numero": "26-2026-06-15-00002",
+   "service": "Service Départemental d'Incendie et de Secours de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant modification de la liste d'aptitude des spécialistes formés à l'encadrement des activités physiques - avenant n°1",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 70
+  },
+  {
+   "numero": "26-2026-06-15-00003",
+   "service": "Service Départemental d'Incendie et de Secours de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant modification de la liste d'aptitude des spécialistes formés à l'encadrement des activités physiques - avenant n°2",
+   "source": "texte",
+   "date": "2026-06-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 72
+  }
+ ],
+ "ecartes": []
+}
