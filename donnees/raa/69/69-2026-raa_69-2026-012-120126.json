@@ -1,0 +1,112 @@
+{
+ "id": "69-2026-raa_69-2026-012-120126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66891/450290/file/RAA_69-2026-012-120126.pdf",
+ "sha256": "f91d9c88f4c838c38dba9d5d9ac2ba55f7c1bc735e7c98698356c95d0315ed1c",
+ "publie": "2026-01-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1062,
+ "pages": 40,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-01-08-00005",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], préfet délégué pour la défense et la sécurité auprès de la préfète de la région Auvergne-Rhône-Alpes, préfète de la zone de défense et de sécurité Sud-Est, préfète du Rhône",
+   "source": "texte",
+   "date": "2026-01-08",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-08-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature aux agents de la préfecture",
+   "source": "texte",
+   "date": "2026-01-08",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "69-2026-01-08-00006",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif à la composition du conseil départemental de l’éducation nationale (CDEN) de la circonscription départementale du Rhône",
+   "source": "texte",
+   "date": "2026-01-08",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "69-2026-01-12-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’exploitation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-01-12",
+   "communes": [
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 26
+  },
+  {
+   "numero": "69-2026-01-09-00002",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant réglementation temporaire de la circulation sur M7",
+   "source": "texte",
+   "date": "2026-01-09",
+   "communes": [
+    [
+     "69100",
+     "texte"
+    ],
+    [
+     "69027",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  },
+  {
+   "numero": "69-2026-01-09-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement automobile sur la voie publique dans le département du Rhône du vendredi 09 janvier 2026 18h00 au lundi 12 janvier 2026 06h00",
+   "source": "texte",
+   "date": "2026-01-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 32
+  },
+  {
+   "numero": "69-2026-01-09-00003",
+   "service": "Etat major interministériel de zone Sud-Est",
+   "nature": "arrêté",
+   "objet": "portant dérogation générale exceptionnelle, à titre temporaire, à l’interdiction de circulation, à certaines périodes, des véhicules de transport de marchandises de plus de 7,5 tonne de PTAC, indispensables dans la gestion de crise Influenza Aviaire Hautement Pathogène sur le réseau routier de la zo",
+   "source": "texte",
+   "date": "2026-01-09",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 38
+  }
+ ],
+ "ecartes": []
+}

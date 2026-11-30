@@ -1,0 +1,96 @@
+{
+ "id": "69-2026-raa_69-2026-050-170226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67466/454382/file/RAA_69-2026-050-170226.pdf",
+ "sha256": "1b5634afc0b11eee24fecbbf854d433778064a3a6cf3122d80a2ca20d4875eef",
+ "publie": "2026-02-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.105,
+ "pages": 43,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "69-2026-02-16-00003",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "autre",
+   "objet": "JP absence insertion Toulouse 2024",
+   "source": "texte",
+   "date": "2026-02-16",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-02-10-00004",
+   "service": "Direction départementale de la protection des populations",
+   "nature": "arrêté",
+   "objet": "instituant des servitudes d’utilité publique sur les parcelles cadastrales n°BP 100, 102, 104, 127, 132, 156 site anciennement exploité par la société T.I.S.A (Transactions Immobilières SA), à Feyzin",
+   "source": "texte",
+   "date": "2026-02-10",
+   "communes": [
+    [
+     "69276",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-02-16-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "ArreteDerogationPlafondsQPV26",
+   "source": "titre",
+   "date": "2026-02-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "69-2026-02-17-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef le 18 février 2026 à Lyon",
+   "source": "texte",
+   "date": "2026-02-17",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "69-2026-02-06-00013",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant dérogation aux dispositions de l’article L.411-1 du code de l’environnement pour : capture suivie d’un relâcher immédiat sur place d’espèces animales protégées (amphibiens, insectes, reptiles et mammifères)",
+   "source": "texte",
+   "date": "2026-02-06",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 28
+  },
+  {
+   "numero": "69-2026-02-10-00005",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant dérogation aux dispositions de l’article L.411-1 du code de l’environnement pour : récolte, transport, détention, utilisation et réintroduction d’espèce végétale protégée Orcanette des sables (Onosma arenaria)",
+   "source": "texte",
+   "date": "2026-02-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 38
+  }
+ ],
+ "ecartes": []
+}

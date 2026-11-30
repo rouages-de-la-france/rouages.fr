@@ -1,0 +1,60 @@
+{
+ "id": "69-2026-raa_69-2026-034-030226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67206/452427/file/RAA_69-2026-034-030226.pdf",
+ "sha256": "b8a5ac2ac096cd2dd7feac38171bbcd033669967d69742292b60b685185fa3f5",
+ "publie": "2026-02-03",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.066,
+ "pages": 24,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-02-01-00001",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Décision de délégations spéciales de signature pour le pôle régalien",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-02-02-00004",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Arrêté portant délégation de signature",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [
+    [
+     "69034",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  },
+  {
+   "numero": "69-2026-02-03-00001",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "autre",
+   "objet": "DÉLÉGATION DE SIGNATURE DU RESPONSABLE DE LA TRÉSORERIE SPÉCIALISÉE LYON AMENDES",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  }
+ ],
+ "ecartes": []
+}

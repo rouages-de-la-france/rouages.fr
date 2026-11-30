@@ -1,0 +1,85 @@
+{
+ "id": "69-2026-raa_69-2026-028-270126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67110/451718/file/RAA_69-2026-028-270126.pdf",
+ "sha256": "25e7b08eff69d0b4b724cc77a806f1d52397dab4c63e3007b1127b5c0b1fa091",
+ "publie": "2026-01-27",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0497,
+ "pages": 20,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "69-2025-12-16-00006",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Dérogation artD331 14 CCH",
+   "source": "titre",
+   "date": "2025-12-16",
+   "communes": [
+    [
+     "69127",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-01-27-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "Portant modification de l’agrément d’un centre de formation taxi n° 09-03",
+   "source": "texte",
+   "date": "2026-01-27",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "69-2026-01-26-00004",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant encadrement du déplacement des supporters du PAOK FC et instaurant un périmètre comportant des mesures d’interdiction de stationnement, de circulation sur la voie publique et d’accès au Groupama Stadium de Décines-Charpieu et en centre-ville de Lyon à l’occasion de la rencontre de football l",
+   "source": "texte",
+   "date": "2026-01-26",
+   "communes": [
+    [
+     "69275",
+     "texte"
+    ],
+    [
+     "69123",
+     "texte"
+    ],
+    [
+     "69282",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-01-27-00002",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Arrêté portant agrément pour effectuer des transports sanitaires délivré à la société CONDRIEU AMBULANCES à CONDRIEU",
+   "source": "texte",
+   "date": "2026-01-27",
+   "communes": [
+    [
+     "69064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

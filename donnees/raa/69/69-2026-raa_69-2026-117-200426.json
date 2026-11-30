@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-117-200426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68200/458908/file/RAA_69-2026-117-200426.pdf",
+ "sha256": "a57706bc47ab2bf0e90f8ba1c6d11db840e556042610cac5930277528fc67fe5",
+ "publie": "2026-04-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1468,
+ "pages": 50,
+ "scannees": 23,
+ "actes": [
+  {
+   "numero": "69-2026-04-15-00003",
+   "service": "Direction départementale de l'emploi du travail et des solidarités",
+   "nature": "décision",
+   "objet": "DECISION DREETS/T/2026/30 portant affectation des agents de contrôle dans les unités de contrôle de l’inspection du travail de la direction départementale de l’emploi, du travail et des solidarités du département du Rhône, et gestion des intérims",
+   "source": "texte",
+   "date": "2026-04-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-03-31-00005",
+   "service": "direction des services départementaux de l'Education nationale du Rhône",
+   "nature": "arrêté",
+   "objet": "Arrêté BRONZE",
+   "source": "titre",
+   "date": "2026-03-31",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 23
+  },
+  {
+   "numero": "69-2026-04-10-00013",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant désignation du jury relatif à l’examen de formateur aux premiers secours citoyen du 16 avril 2026 - 14H",
+   "source": "texte",
+   "date": "2026-04-10",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 48
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-137-100526",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68479/460683/file/RAA_69-2026-137-100526.pdf",
+ "sha256": "429df218d9bd9a231d9f11e9c5e06b1b6d93d764aab5eaa522b3ac5996dbf6a1",
+ "publie": "2026-05-11",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0132,
+ "pages": 7,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "69-2026-05-11-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "avis",
+   "objet": "Avis tacite LIDL Lyon 3",
+   "source": "texte",
+   "date": "2026-05-11",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-05-11-00002",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Arrêté portant modification d'agrément pour effectuer des transports sanitaires terrestres concernant la société CONDRIEU AMBULANCES à CONDRIEU",
+   "source": "texte",
+   "date": "2026-05-11",
+   "communes": [
+    [
+     "69064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

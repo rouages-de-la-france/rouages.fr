@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-169-100626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68899/463564/file/RAA_69-2026-169-100626.pdf",
+ "sha256": "82f14598c2dc6c828e2b3f67c13d4de96795034621fe0b86d5554a141f15861c",
+ "publie": "2026-06-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0282,
+ "pages": 12,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-06-01-00005",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Délégation de signature en matière de contentieux, de gracieux fiscal et de recouvrement de l'impôt",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-06-01-00004",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "Délégation de signature en matière de contentieux et de gracieux fiscal et de recouvrement de l’impôt",
+   "source": "texte",
+   "date": "2026-06-01",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

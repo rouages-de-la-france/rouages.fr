@@ -1,0 +1,47 @@
+{
+ "id": "69-2026-raa_69-2026-193-260626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/69135/465131/file/RAA_69-2026-193-260626.pdf",
+ "sha256": "0fd38338f0864d5e70d3febc28c0eb8341174040d563f182906e85f2c36711bb",
+ "publie": "2026-06-26",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0179,
+ "pages": 8,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "69-2026-06-26-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant les opérations de réduction du couvert sur les jachères dans le département du Rhône en raison du risque incendie",
+   "source": "texte",
+   "date": "2026-06-26",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-06-25-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "relatif au report de la course AéroRun Lyon-Bron, initialement prévue le 28-06-2026",
+   "source": "texte",
+   "date": "2026-06-25",
+   "communes": [
+    [
+     "69029",
+     "texte"
+    ],
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

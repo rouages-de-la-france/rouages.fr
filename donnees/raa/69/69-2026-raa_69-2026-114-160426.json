@@ -1,0 +1,38 @@
+{
+ "id": "69-2026-raa_69-2026-114-160426",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68186/458838/file/RAA_69-2026-114-160426.pdf",
+ "sha256": "ca8e825b2a37911fcb807a1595547af3ba14c11ca1f72e1576ecfaed4afdc1fc",
+ "publie": "2026-04-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0834,
+ "pages": 38,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "69-2026-04-13-00004",
+   "service": "69_Centre Hospitalier Vinatier",
+   "nature": "décision",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-01-01",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-04-15-00001",
+   "service": "Etat major interministériel de zone Sud-Est",
+   "nature": "arrêté",
+   "objet": "portant désignation des référents zonaux de spécialités, des référents zonaux fonctionnels des SIS et portant constitution de groupes de travail zonaux",
+   "source": "texte",
+   "date": "2026-04-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 32
+  }
+ ],
+ "ecartes": []
+}

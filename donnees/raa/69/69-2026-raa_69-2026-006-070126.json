@@ -1,0 +1,38 @@
+{
+ "id": "69-2026-raa_69-2026-006-070126",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/66818/449860/file/RAA_69-2026-006-070126.pdf",
+ "sha256": "384e359d164fe39ac729100a637e3450af5adbd3b964c6df7dfe8ad2da8b60f4",
+ "publie": "2026-01-07",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0708,
+ "pages": 26,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "69-2025-12-22-00017",
+   "service": "Hospices civils de Lyon",
+   "nature": "décision",
+   "objet": "Délégation de signature",
+   "source": "texte",
+   "date": "2025-12-22",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  },
+  {
+   "numero": "69-2026-01-07-00001",
+   "service": "Etat major interministériel de zone Sud-Est",
+   "nature": "arrêté",
+   "objet": "RAA APZ 69 2026 01 07 xxxxx",
+   "source": "titre",
+   "date": "2026-01-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 25
+  }
+ ],
+ "ecartes": []
+}

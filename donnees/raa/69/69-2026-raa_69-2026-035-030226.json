@@ -1,0 +1,76 @@
+{
+ "id": "69-2026-raa_69-2026-035-030226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67207/452432/file/RAA_69-2026-035-030226.pdf",
+ "sha256": "4fee753deafe8774b4a25b0571fcb309b9930d5f5c7d1ba3bb58c2b29a6132b0",
+ "publie": "2026-02-03",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0337,
+ "pages": 16,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-02-03-00003",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant autorisation du dossier de sécurité relatif au projet « ligne tramway T10 du réseau de Lyon (Gare de Vénissieux – Gerland) »",
+   "source": "texte",
+   "date": "2026-02-03",
+   "communes": [
+    [
+     "69259",
+     "texte"
+    ],
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-02-03-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "portant approbation du règlement de sécurité de l’exploitation des funiculaires de Lyon",
+   "source": "texte",
+   "date": "2026-02-03",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "69-2026-01-15-00014",
+   "service": "Direction de la citoyenneté, de l'immigration et de l'intégration",
+   "nature": "arrêté",
+   "objet": "Arrêté modificatif programmation",
+   "source": "titre",
+   "date": "2026-01-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "69-2026-02-02-00003",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], directeur régional de l’environnement, de l’aménagement et du logement de la région Auvergne-Rhône-Alpes, dans le ressort du département du Rhône",
+   "source": "texte",
+   "date": "2026-02-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

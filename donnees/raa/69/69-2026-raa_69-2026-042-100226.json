@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-042-100226",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67293/452922/file/RAA_69-2026-042-100226.pdf",
+ "sha256": "181690fead8a28dd913f867397789f0866179196073fa28c8a32ff2f325faea3",
+ "publie": "2026-02-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0265,
+ "pages": 11,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "69-2026-02-09-00004",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature - SIE LYON 1",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "69-2026-02-09-00003",
+   "service": "Direction régionale des finances publiques d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature SIE VILLEURBANNE 2026-02-09",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "69266",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

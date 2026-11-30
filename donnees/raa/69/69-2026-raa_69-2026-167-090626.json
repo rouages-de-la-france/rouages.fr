@@ -1,0 +1,48 @@
+{
+ "id": "69-2026-raa_69-2026-167-090626",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/68883/463470/file/RAA_69-2026-167-090626.pdf",
+ "sha256": "f3317aaade4061bb98497de54f341ba66638d03fa1dbeeea6b8a487bc1c496b2",
+ "publie": "2026-06-09",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0676,
+ "pages": 34,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "69-2026-05-26-00007",
+   "service": "69_Hôpital Nord-Ouest Villefranche",
+   "nature": "décision",
+   "objet": "2026 54 DELEGATION HNO BEAUJEU BELLEVILLE",
+   "source": "titre",
+   "date": "2026-05-26",
+   "communes": [
+    [
+     "69018",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-06-08-00002",
+   "service": "Direction régionale des services pénitentiaires d'Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Délégation de signature chef d'établissement par intérim CSL, DISP AURA",
+   "source": "texte",
+   "date": "2026-06-08",
+   "communes": [
+    [
+     "69123",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

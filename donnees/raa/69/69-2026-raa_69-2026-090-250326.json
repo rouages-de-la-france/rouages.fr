@@ -1,0 +1,55 @@
+{
+ "id": "69-2026-raa_69-2026-090-250326",
+ "url": "https://www.rhone.gouv.fr/contenu/telechargement/67942/457204/file/RAA_69-2026-090-250326.pdf",
+ "sha256": "cd80b6ccbf96495ba424304771469080650decf84b587964fdfd86b91c167264",
+ "publie": "2026-03-25",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1679,
+ "pages": 70,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "69-2026-03-25-00002",
+   "service": "Direction départementale des territoires du Rhône",
+   "nature": "arrêté",
+   "objet": "Anah / Programme d'actions territorial du Rhône",
+   "source": "titre",
+   "date": "2026-03-25",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "69-2026-03-25-00001",
+   "service": "Préfecture du Rhône",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur un aéronef les 25 et 26 mars 2026 à Rillieux-La-Pape",
+   "source": "texte",
+   "date": "2026-03-25",
+   "communes": [
+    [
+     "69286",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 61
+  },
+  {
+   "numero": "69-2026-03-16-00066",
+   "service": "Service départemental et métropolitain d'incendie et de secours",
+   "nature": "arrêté",
+   "objet": "Arrêté prefectoral SDMIS SDGT",
+   "source": "titre",
+   "date": "2026-03-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 65
+  }
+ ],
+ "ecartes": []
+}
