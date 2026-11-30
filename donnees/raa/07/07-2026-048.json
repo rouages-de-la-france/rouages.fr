@@ -1,0 +1,96 @@
+{
+ "id": "07-2026-048",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30500/249760/file/recueil-07-2026-048-recueil-du%2013%20f%C3%A9vrier%202026-1.pdf",
+ "sha256": "5706d0a3ac9ea3c0c8e7bf33b1de5a899f3b3443f70865e4e5900880cf0a5140",
+ "publie": "2026-02-13",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1264,
+ "pages": 36,
+ "scannees": 29,
+ "actes": [
+  {
+   "numero": "07-2026-02-12-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "DG 372 2026 Désignation Intérim en l'absence du directeur Février 2026 M",
+   "source": "titre",
+   "date": "2026-02-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-02-12-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "DG 373 2026 Nomination Dr SELMANI Chef de service SMRG LISP",
+   "source": "titre",
+   "date": "2026-02-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 5
+  },
+  {
+   "numero": "07-2026-02-12-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "PORTANT DELEGATION DE SIGNATURE",
+   "source": "texte",
+   "date": "2026-02-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "07-2026-02-11-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant levée des mises en demeure de l’entreprise LA DUCALE CHIPS ARTISANALES (SIRET 43812616100035) de respecter les prescriptions l’arrêté ministériel du 17 juin 2005 relatif aux prescriptions générales applicables aux installations classées soumises à déclaration sous la rubrique n° 2220",
+   "source": "texte",
+   "date": "2026-02-11",
+   "communes": [
+    [
+     "07035",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 22
+  },
+  {
+   "numero": "07-2026-02-11-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant mise en demeure de l’association SPA LES AMANDIERS (SIRET 42219115500023), de respecter les prescriptions de l’arrêté ministériel du 22 octobre 2018",
+   "source": "texte",
+   "date": "2026-02-11",
+   "communes": [
+    [
+     "07138",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 25
+  },
+  {
+   "numero": "07-2026-01-29-00009",
+   "service": "Service départemental d'incendie et de secours de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "PORTANT LISTE D’APTITUDE OPÉRATIONNELLE COMMUNE DE L’UNITÉ SAUVETAGE APPUI ET RECHERCHE MUTUALISÉE DES SERVICES DÉPARTEMENTAUX D’INCENDIE ET DE SECOURS DE LA DRÔME ET DE L’ARDÈCHE",
+   "source": "texte",
+   "date": "2026-01-29",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  }
+ ],
+ "ecartes": []
+}

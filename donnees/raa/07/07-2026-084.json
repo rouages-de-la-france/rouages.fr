@@ -1,0 +1,72 @@
+{
+ "id": "07-2026-084",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30892/252822/file/recueil-07-2026-084-recueil-du%2018%20mars%202026.pdf",
+ "sha256": "4c215574f1aa0e5cdcaa1e13ec85a7cc63988ff213f6a249cfac2d7a186cb225",
+ "publie": "2026-03-18",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0994,
+ "pages": 58,
+ "scannees": 4,
+ "actes": [
+  {
+   "numero": "07-2026-03-16-00002",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Arrêté de délégation de signature en vue d'autoriser la vente des biens meubles saisis",
+   "source": "texte",
+   "date": "2026-03-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 20
+  },
+  {
+   "numero": "07-2026-03-16-00003",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "décision",
+   "objet": "Décision de délégation de signature pour la responsable du Service Départemental des Impôts Fonciers de Privas",
+   "source": "texte",
+   "date": "2026-03-16",
+   "communes": [
+    [
+     "07186",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 29
+  },
+  {
+   "numero": "07-2026-03-02-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "décision",
+   "objet": "DECISION PREFECTORALE DE RETRAIT D'AGREMENT du GAEC DE CHARRIER",
+   "source": "texte",
+   "date": "2026-03-02",
+   "communes": [
+    [
+     "07095",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 54
+  },
+  {
+   "numero": "07-2026-03-10-00006",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "décision",
+   "objet": "DECISION PREFECTORALE Attestant l’agrément en qualité de GROUPEMENT AGRICOLE D’EXPLOITATION EN COMMUN AGREE GAEC DE SAGNEMORTE",
+   "source": "texte",
+   "date": "2026-03-10",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 56
+  }
+ ],
+ "ecartes": []
+}

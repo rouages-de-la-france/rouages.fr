@@ -1,0 +1,159 @@
+{
+ "id": "07-2026-342",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34897/280421/file/recueil-07-2026-342-recueil-du%2014%20octobre%202026%20pdf.pdf",
+ "sha256": "b087663d6cb5aeec673faa12d20f5bdcde235a1105bff5373bd82bb11e0194e1",
+ "publie": "2026-10-14",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1437,
+ "pages": 67,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "07-2026-10-12-00002",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "autre",
+   "objet": "Liste des responsables de services disposant de la délégation de signature en matière de contentieux et de gracieux fiscal prévue par le III de l'article 408 de l'annexe II au Code général des impôts.",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "07-2026-10-14-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant autorisation à l'ACCA de SAINT-CYR d'effectuer des lâchers de lapins sur son territoire",
+   "source": "texte",
+   "date": "2026-10-14",
+   "communes": [
+    [
+     "07227",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 15
+  },
+  {
+   "numero": "07-2026-10-14-00005",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant autorisation à l'ACCA de SÉCHERAS d'effectuer des lâchers de lapins sur son territoire",
+   "source": "texte",
+   "date": "2026-10-14",
+   "communes": [
+    [
+     "07312",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 20
+  },
+  {
+   "numero": "07-2026-10-13-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de POUZIN (LE)",
+   "source": "texte",
+   "date": "2026-10-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 25
+  },
+  {
+   "numero": "07-2026-10-09-00006",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant modification de l’arrêté préfectoral n°07-2026-04-08-00001 du 8 avril 2026 relatif à une décision attributive de subvention au titre du ministère de la Transition écologique, de l’Énergie, du Climat et de la Prévention des risques (BOP 181-14)",
+   "source": "texte",
+   "date": "2026-10-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 36
+  },
+  {
+   "numero": "07-2026-10-12-00006",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "fixant la composition de la commission départementale de coopération intercommunale de l’Ardèche",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 40
+  },
+  {
+   "numero": "07-2026-10-12-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la création et l’utilisation d’une hélisurface temporaire à Le Teil par la société Jet Systems Hélicoptères Services",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "07319",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 45
+  },
+  {
+   "numero": "07-2026-10-12-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant dérogation aux hauteurs minimales de survol",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 52
+  },
+  {
+   "numero": "07-2026-10-12-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "relatif à l’autorisation d’ouverture d’un parc de présentation au public d’animaux d’espèces non domestiques dénommé le SAFARI PARC DU HAUT VIVARAIS (SIRET 30110180400013) sur la commune de PEAUGRES",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [
+    [
+     "07172",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 59
+  },
+  {
+   "numero": "07-2026-10-13-00003",
+   "service": "Direction Territoriale de la Protection Judiciaire de la Jeunesse de la Drome",
+   "nature": "arrêté",
+   "objet": "portant autorisation d’extension du service d’investigation éducative à Privas",
+   "source": "texte",
+   "date": "2026-10-13",
+   "communes": [
+    [
+     "07186",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 64
+  }
+ ],
+ "ecartes": []
+}

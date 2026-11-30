@@ -1,0 +1,84 @@
+{
+ "id": "07-2026-121",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31318/256276/file/recueil-07-2026-121-recueil-du%2022%20avril%202026.pdf",
+ "sha256": "c2a2eca51dc237c46f9f201267e659d6cf85a7b6d18a5b10563a5c507994db94",
+ "publie": "2026-04-22",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1968,
+ "pages": 92,
+ "scannees": 12,
+ "actes": [
+  {
+   "numero": "07-2026-04-21-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "AP Abrogation",
+   "source": "titre",
+   "date": "2026-04-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 33
+  },
+  {
+   "numero": "07-2026-04-22-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant modification des statuts du syndicat SYDEO, service public de l’eau cœur d’Ardèche",
+   "source": "texte",
+   "date": "2026-04-22",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 46
+  },
+  {
+   "numero": "07-2026-04-01-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant répartition du nombre de jurés d'assises dans le département de l'Ardèche pour l'année 2027",
+   "source": "texte",
+   "date": "2026-04-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 58
+  },
+  {
+   "numero": "07-2026-04-21-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "abrogeant et remplaçant l’arrêté n° 07-2026-04-13-0017 du 13 avril 2026 portant autorisation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-04-21",
+   "communes": [
+    [
+     "07157",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 67
+  },
+  {
+   "numero": "07-2026-04-21-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "abrogeant et remplaçant l’arrêté n° 07-2026-04-13-00012 du 13 avril 2026 portant autorisation d’un système de vidéoprotection",
+   "source": "texte",
+   "date": "2026-04-21",
+   "communes": [
+    [
+     "07346",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 70
+  }
+ ],
+ "ecartes": []
+}

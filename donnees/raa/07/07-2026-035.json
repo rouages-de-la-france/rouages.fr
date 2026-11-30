@@ -1,0 +1,39 @@
+{
+ "id": "07-2026-035",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30382/248877/file/recueil-07-2026-035-recueil-du%2004%20f%C3%A9vrier%202026-special-1.pdf",
+ "sha256": "8fe614439034b5f32d44ce7cc7513090ab0cfb907d53b79ca1fe1d03a3c26500",
+ "publie": "2026-02-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0132,
+ "pages": 5,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-02-04-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "modifiant l’arrêté préfectoral du 30 janvier 2026 portant composition des trois commissions de propagande dans le département de l’Ardèche dans le cadre des élections municipales et communautaires des 15 et 22 mars 2026 et fixant les dates limites de dépôt de la propagande électorale par les candida",
+   "source": "texte",
+   "date": "2026-02-04",
+   "communes": [
+    [
+     "07324",
+     "texte"
+    ],
+    [
+     "07186",
+     "texte"
+    ],
+    [
+     "07132",
+     "texte"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

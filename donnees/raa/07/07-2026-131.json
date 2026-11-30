@@ -1,0 +1,43 @@
+{
+ "id": "07-2026-131",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31441/257372/file/recueil-07-2026-131-recueil-du%2007%20mai%202026-special.pdf",
+ "sha256": "dd07ee4251fa25136e1f8c913da2fdfc8a2a34a9968ba9547ef905567257bd2a",
+ "publie": "2026-05-07",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0149,
+ "pages": 7,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "07-2026-05-07-00004",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant diverses mesures de police administrative applicables du 11 mai 2026 au 18 mai 2026 sur le territoire des communes de : Soyons, Cornas, Guilherand-Granges et Saint-Peray",
+   "source": "texte",
+   "date": "2026-05-07",
+   "communes": [
+    [
+     "07316",
+     "texte"
+    ],
+    [
+     "07070",
+     "texte"
+    ],
+    [
+     "07102",
+     "texte"
+    ],
+    [
+     "07281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

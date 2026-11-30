@@ -1,0 +1,136 @@
+{
+ "id": "07-2026-043",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30474/249559/file/recueil-07-2026-043-recueil-du%2011%20f%C3%A9vrier%202026-1.pdf",
+ "sha256": "f84d07ecd7eb4d1ec8d992d93a4073c3ee160ccbdaf7c35d44b682eb93cd97a2",
+ "publie": "2026-02-11",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1706,
+ "pages": 80,
+ "scannees": 15,
+ "actes": [
+  {
+   "numero": "07-2026-02-01-00004",
+   "service": "Centre hospitalier Ardèche Méridionale - Aubenas",
+   "nature": "décision",
+   "objet": "Décision DIR 006 - 26 Délégation de signature du 1er février 2026",
+   "source": "texte",
+   "date": "2026-01-19",
+   "communes": [
+    [
+     "07019",
+     "texte"
+    ],
+    [
+     "07045",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  },
+  {
+   "numero": "07-2026-02-11-00003",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de GENESTELLE",
+   "source": "texte",
+   "date": "2026-02-11",
+   "communes": [
+    [
+     "07093",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 53
+  },
+  {
+   "numero": "07-2026-02-09-00004",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "réglementant la navigation sur l’Ardèche sur les communes de Vallon Pont d’Arc et Salavas dans le cadre du « Raid Nature du Pont d’Arc » du 5 avril 2026",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "07330",
+     "texte"
+    ],
+    [
+     "07304",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 59
+  },
+  {
+   "numero": "07-2026-02-10-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant dérogation aux hauteurs minimales de survol",
+   "source": "texte",
+   "date": "2026-02-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 65
+  },
+  {
+   "numero": "07-2026-02-09-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant levée de la mise en demeure de l’entreprise GUEZE ETS (SIRET 31780309600047) de respecter les prescriptions de son arrêté d’autorisation daté du 21 juin 2005.",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "07259",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 71
+  },
+  {
+   "numero": "07-2026-02-09-00005",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant levée de la mise en demeure des établissements ANTARTIC II (SIRET 33948294500013) de respecter les prescriptions de l’arrêté ministériel du 2 février 1998 et du code de l’environnement.",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "07055",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 74
+  },
+  {
+   "numero": "07-2026-02-09-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant dérogation à l’article 4 de l’arrêté ministériel du 11 septembre 2003 et fixant des prescriptions spéciales concernant les installations de la société LABORATOIRE AGUETTANT située ZA de Chante Caille à CHAMPAGNE (07340)",
+   "source": "texte",
+   "date": "2026-02-09",
+   "communes": [
+    [
+     "07051",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 77
+  }
+ ],
+ "ecartes": []
+}

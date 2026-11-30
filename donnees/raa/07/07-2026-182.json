@@ -1,0 +1,60 @@
+{
+ "id": "07-2026-182",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/32349/263204/file/recueil-07-2026-182-recueil-du%2017%20juin%202026.pdf",
+ "sha256": "87a47a3d3c30234cbe8ddc489ceccc5e9aaf0490b2775c38f98e00fa0c428b70",
+ "publie": "2026-06-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0211,
+ "pages": 10,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-06-11-00012",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités, et de la Protection des Populations",
+   "nature": "arrêté",
+   "objet": "portant récépissé de déclaration d’un organisme de services à la personne enregistrée sous le N° 943 363 283",
+   "source": "texte",
+   "date": "2026-06-11",
+   "communes": [
+    [
+     "07068",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-06-12-00005",
+   "service": "Direction Départementale de l'Emploi, du Travail, des Solidarités, et de la Protection des Populations",
+   "nature": "arrêté",
+   "objet": "portant récépissé de déclaration d’un organisme de services à la personne enregistrée sous le N° 490 699 048",
+   "source": "texte",
+   "date": "2026-06-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "07-2026-06-02-00007",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "décision",
+   "objet": "DECISION PREFECTORALE DE RETRAIT D'AGREMENT du GAEC ROUX",
+   "source": "texte",
+   "date": "2026-06-02",
+   "communes": [
+    [
+     "07093",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

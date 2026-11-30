@@ -1,0 +1,80 @@
+{
+ "id": "07-2026-363",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/35032/281453/file/recueil-07-2026-363-recueil-du%2030%20octobre%202026-special.pdf",
+ "sha256": "14b7dbe3b172b5861431117fcdf855462cd3f2bb98ee024b65e1e5211a50e8ae",
+ "publie": "2026-10-30",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0547,
+ "pages": 27,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "07-2026-10-30-00010",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "PORTANT INTERDICTION DES MANIFESTATIONS, CORTÈGES, RASSEMBLEMENTS À CARACTÈRE REVENDICATIF DANS CERTAINS SECTEURS DES COMMUNES D’ANNONAY, D’AUBENAS ET DE PRIVAS LE 31 OCTOBRE 2026",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "07010",
+     "texte"
+    ],
+    [
+     "07019",
+     "texte"
+    ],
+    [
+     "07186",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-10-30-00011",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "PORTANT INTERDICTION DES MANIFESTATIONS, CORTÈGES, RASSEMBLEMENTS À CARACTÈRE REVENDICATIF DANS CERTAINS SECTEURS D’ANNONAY, D’AUBENAS, DE BOURG-SAINT-ANDÉOL, DU TEIL, DE LA VOULTE-SUR-RHÔNE, DE PRIVAS ET DE TOURNON-SUR-RHÔNE DANS LA NUIT DU SAMEDI 31 OCTOBRE 2026 AU DIMANCHE 1ER NOVEMBRE 2026",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "07010",
+     "texte"
+    ],
+    [
+     "07019",
+     "texte"
+    ],
+    [
+     "07042",
+     "texte"
+    ],
+    [
+     "07319",
+     "texte"
+    ],
+    [
+     "07349",
+     "texte"
+    ],
+    [
+     "07186",
+     "texte"
+    ],
+    [
+     "07324",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,31 @@
+{
+ "id": "07-2026-346",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34931/280665/file/recueil-07-2026-346-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "1574c2f3eccc22a1bb1cad3f9f95a3c5b9c01299b01e0e9e77cd5b67f7401c13",
+ "publie": "2026-10-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0141,
+ "pages": 6,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-10-17-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l'enregistrement et la transmission d'images au moyen de caméras installées sur des aéronefs dans certains quartiers des communes d'Annonay",
+   "source": "texte",
+   "date": "2026-10-17",
+   "communes": [
+    [
+     "07010",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

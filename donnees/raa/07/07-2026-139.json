@@ -1,0 +1,65 @@
+{
+ "id": "07-2026-139",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/31508/257906/file/recueil-07-2026-139-recueil-du%2015%20mai%202026%20.pdf",
+ "sha256": "43f8bd73c03ea7868b1f70b62d38ad5acc51462f520459cdf5447093136dc032",
+ "publie": "2026-05-15",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0319,
+ "pages": 11,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "07-2026-05-13-00003",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les pigeons ramiers sur le territoire communal de TOULAUD",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "07323",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-05-13-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de CHAMPIS",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "07052",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  },
+  {
+   "numero": "07-2026-05-13-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de LAMASTRE",
+   "source": "texte",
+   "date": "2026-05-13",
+   "communes": [
+    [
+     "07129",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

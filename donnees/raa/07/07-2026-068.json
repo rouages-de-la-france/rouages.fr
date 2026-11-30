@@ -1,0 +1,135 @@
+{
+ "id": "07-2026-068",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30671/251140/file/recueil-07-2026-068-recueil-du%204%20mars%202026.pdf",
+ "sha256": "4a8c695859b8b569ea7cff3a5bdc1829204f959f5c9416743b138ca038cbd389",
+ "publie": "2026-03-04",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.103,
+ "pages": 47,
+ "scannees": 11,
+ "actes": [
+  {
+   "numero": "07-2025-09-01-00026",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Délégation de signature SGC",
+   "source": "titre",
+   "date": "2025-09-01",
+   "communes": [
+    [
+     "07010",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "07-2026-03-01-00002",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Délégation de signature SGC",
+   "source": "titre",
+   "date": "2026-03-01",
+   "communes": [
+    [
+     "07010",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "07-2026-03-01-00001",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "autre",
+   "objet": "Délégation signature Responsable",
+   "source": "titre",
+   "date": "2026-03-01",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 27
+  },
+  {
+   "numero": "07-2026-03-03-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de MIRABEL",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [
+    [
+     "07159",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 30
+  },
+  {
+   "numero": "07-2026-03-03-00002",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de VILLENEUVE-DE-BERG",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [
+    [
+     "07341",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 33
+  },
+  {
+   "numero": "07-2026-03-02-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Arrêté portant subdélégation de signature",
+   "source": "texte",
+   "date": "2026-03-02",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 36
+  },
+  {
+   "numero": "07-2026-02-27-00002",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "modifiant, pour la commune de CHARMES-SUR-RHÔNE (07800), l'arrêté préfectoral n° 07-2025-08-29-00006 du 29 août 2025, portant désignation des bureaux de vote des communes de l'arrondissement de TOURNON-SUR-RHÔNE",
+   "source": "texte",
+   "date": "2026-02-27",
+   "communes": [
+    [
+     "07055",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 39
+  },
+  {
+   "numero": "07-2026-03-03-00003",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "PORTANT APPROBATION DES DISPOSITIONS GÉNÉRALES ORSEC RETAP RÉSEAUX : HYDROCARBURES",
+   "source": "texte",
+   "date": "2026-03-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 43
+  }
+ ],
+ "ecartes": []
+}

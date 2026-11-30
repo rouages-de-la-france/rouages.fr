@@ -1,0 +1,55 @@
+{
+ "id": "07-2026-191",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/33470/269187/file/recueil-07-2026-191-recueil-du%2024%20juin%202026.pdf",
+ "sha256": "ec07d1854fc2ebf2932070da5217390d02fe356ef1f5d50134bf50d63b763f4c",
+ "publie": "2026-06-24",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1226,
+ "pages": 59,
+ "scannees": 7,
+ "actes": [
+  {
+   "numero": "07-2026-06-22-00010",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Portant transfert d’une reconnaissance d’antériorité et prescriptions complémentaires au titre des articles L.214-1 à L.214-6 du code de l’environnement d’une retenue sur cours d’eau ID549 et de prélèvements à usage d’irrigation",
+   "source": "texte",
+   "date": "2026-06-22",
+   "communes": [
+    [
+     "07166",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 42
+  },
+  {
+   "numero": "07-2026-06-09-00008",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "décision",
+   "objet": "Yves PERRIN Delegation de signature",
+   "source": "titre",
+   "date": "2026-06-09",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 52
+  },
+  {
+   "numero": "07-2026-06-20-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "portant approbation des dispositions spécifiques ORSEC \"FEUX DE FORÊTS ET D'ESPACES NATURELS\"",
+   "source": "texte",
+   "date": "2026-06-20",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 57
+  }
+ ],
+ "ecartes": []
+}

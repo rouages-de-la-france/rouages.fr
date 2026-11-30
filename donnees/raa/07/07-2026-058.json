@@ -1,0 +1,39 @@
+{
+ "id": "07-2026-058",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/30557/250237/file/recueil-07-2026-058-recueil-du%2020%20f%C3%A9vrier%202026.pdf",
+ "sha256": "2e97d08b4e7475d81c7f62c6e62a931f6ce4ce635144f2496276cfb81788826f",
+ "publie": "2026-02-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0164,
+ "pages": 8,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-02-20-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Autorisant l’organisation d’un concours de meutes dans la voie du sanglier par [nom retiré] sur les territoires de chasse des associations communales de chasse agréées de BORÉE, LA ROCHETTE et SAINT-CLÉMENT les 28 février et 01 mars 2026.",
+   "source": "texte",
+   "date": "2026-02-20",
+   "communes": [
+    [
+     "07037",
+     "texte"
+    ],
+    [
+     "07195",
+     "texte"
+    ],
+    [
+     "07226",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

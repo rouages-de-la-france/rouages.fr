@@ -1,0 +1,127 @@
+{
+ "id": "07-2026-302",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34631/278479/file/recueil-07-2026-302-recueil-du%2025%20septembre%202026.pdf",
+ "sha256": "9cdcee9d46f8513b601ac2295833c3d960ce658ee7a183b7bd77b1f6cdcd9f56",
+ "publie": "2026-09-25",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.1632,
+ "pages": 76,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "07-2026-09-23-00006",
+   "service": "Direction départementale des finances publiques de l'Ardèche",
+   "nature": "décision",
+   "objet": "Délégation de service PUC 23 09 2026",
+   "source": "texte",
+   "date": "2026-09-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  },
+  {
+   "numero": "07-2026-09-23-00007",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de BOGY",
+   "source": "texte",
+   "date": "2026-09-23",
+   "communes": [
+    [
+     "07036",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 36
+  },
+  {
+   "numero": "07-2026-09-23-00008",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de VERNON",
+   "source": "texte",
+   "date": "2026-09-23",
+   "communes": [
+    [
+     "07336",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 39
+  },
+  {
+   "numero": "07-2026-09-24-00001",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "chargeant [nom retiré] de détruire les sangliers sur le territoire communal de LAMASTRE",
+   "source": "texte",
+   "date": "2026-09-24",
+   "communes": [
+    [
+     "07129",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 42
+  },
+  {
+   "numero": "07-2026-09-24-00007",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "RELATIF À LA MISE EN PLACE D'UNE SIGNALISATION DES OUVRAGES HYDRAULIQUES SUR LA RIVIÈRE CHASSEZAC AFIN D'ASSURER LA SÉCURITÉ DE LA CIRCULATION DES ENGINS NAUTIQUES NON MOTORISÉS À PROXIMITÉ",
+   "source": "texte",
+   "date": "2026-09-24",
+   "communes": [
+    [
+     "07050",
+     "texte"
+    ],
+    [
+     "07334",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 45
+  },
+  {
+   "numero": "07-2026-09-25-00001",
+   "service": "Préfecture de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-09-25",
+   "communes": [
+    [
+     "07004",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 51
+  },
+  {
+   "numero": "07-2026-09-23-00009",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant subdélégation de signature aux agents de la DREAL Auvergne-Rhône-Alpes pour les compétences générales et techniques pour le département de l’Ardèche",
+   "source": "texte",
+   "date": "2026-09-23",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 61
+  }
+ ],
+ "ecartes": []
+}

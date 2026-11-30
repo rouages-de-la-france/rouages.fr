@@ -1,0 +1,65 @@
+{
+ "id": "07-2026-243",
+ "url": "https://www.ardeche.gouv.fr/contenu/telechargement/34034/273697/file/recueil-07-2026-243-recueil-du%2024%20juillet%202026.pdf",
+ "sha256": "e43c345d1d870fa1e4b23e15325a45dd0670d4a4f8c13384398694566a848b78",
+ "publie": "2026-07-24",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0564,
+ "pages": 20,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "07-2026-07-22-00016",
+   "service": "Direction Départementale des Territoires de l'Ardèche",
+   "nature": "arrêté",
+   "objet": "Portant approbation de la carte communale révisée de la commune de Saint-Maurice-en-Chalencon",
+   "source": "texte",
+   "date": "2026-07-22",
+   "communes": [
+    [
+     "07274",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "07-2026-07-23-00006",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "TRAITEMENT DE L’INSALUBRITÉ DE L’IMMEUBLE SIS 125 RUE BARRY-EST - PARCELLE AP 444 - COMMUNE DE SAINT-MARCEL-D’ARDÈCHE",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [
+    [
+     "07264",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "07-2026-07-23-00007",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "TRAITEMENT DE L’INSALUBRITÉ DU LOGEMENT AU 1ER ET 2E ÉTAGE - IMMEUBLE SIS 60, RUE DES PLACETTES - PARCELLE A 804 - COMMUNE DE SAINT-MARTIN-D’ARDÈCHE",
+   "source": "texte",
+   "date": "2026-07-23",
+   "communes": [
+    [
+     "07268",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}
