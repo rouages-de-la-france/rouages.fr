@@ -1,0 +1,43 @@
+{
+ "id": "01-2026-565",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37745/263412/file/recueil-01-2026-565-recueil-des-actes-administratif%20du%2027-10-2026s.pdf",
+ "sha256": "3781aca76edf59cf92756f08587f24b391c31126af472f77888ee483bdf89ddb",
+ "publie": "2026-10-27",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0881,
+ "pages": 30,
+ "scannees": 17,
+ "actes": [
+  {
+   "numero": "01-2026-10-27-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté d'autorisation de circulation d'un petit train",
+   "source": "titre",
+   "date": "2026-10-27",
+   "communes": [
+    [
+     "01283",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "01-2026-10-15-00004",
+   "service": "Agence Régionale de Santé Auvergne-Rhône-Alpes",
+   "nature": "décision",
+   "objet": "Portant autorisation de la structure responsable de la coordination du parcours coordonné renforcé « ENFANCE PROTEGEE » du département de l’Ain.",
+   "source": "texte",
+   "date": "2026-10-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 27
+  }
+ ],
+ "ecartes": []
+}

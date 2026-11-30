@@ -1,0 +1,48 @@
+{
+ "id": "01-2026-577",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37805/263920/file/recueil-01-2026-577-recueil-des-actes-administratifs-special%2002-11-2026%20N%C2%B02.pdf",
+ "sha256": "b050fdebe1ebbc7c3941567c4e4816f0727b57a7302f9d65ec04a40166d0ae76",
+ "publie": "2026-11-02",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0267,
+ "pages": 13,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "01-2026-10-28-00005",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PORTANT ATTRIBUTION D’UNE SUBVENTION AU TITRE DU FONDS VERT 2026 AXE 2 - ADAPTATION AU CHANGEMENT CLIMATIQUE PRÉVENTION DES INONDATIONS",
+   "source": "texte",
+   "date": "2026-10-28",
+   "communes": [
+    [
+     "01246",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-30-00003",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant dissolution de l’Association Syndicale Autorisée (A.S.A.) du Vignoble de Cerdon",
+   "source": "texte",
+   "date": "2026-10-30",
+   "communes": [
+    [
+     "01068",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "01-2026-544",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37594/262372/file/recueil-01-2026-544-recueil-des-actes-administratifs-special%2012-10-2026%20.pdf",
+ "sha256": "2629a1a5308ca395db3dc6b63c5419a32fc571c5e79a47e9814a35900708f922",
+ "publie": "2026-10-12",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0141,
+ "pages": 8,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-10-12-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant habilitation à réaliser les certificats de conformité attestant du respect d'une autorisation d'exploitation commerciale",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-06-00014",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant autorisation d'acquisition, de détention et de conservation d'armes de catégories B et D pour la commune de Saint-Genis-Pouilly",
+   "source": "texte",
+   "date": "2026-10-06",
+   "communes": [
+    [
+     "01354",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}

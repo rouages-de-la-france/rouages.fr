@@ -1,0 +1,31 @@
+{
+ "id": "01-2026-591",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37855/264219/file/recueil-01-2026-591-recueil-des-actes-administratifs-special%2006-11-2026%20n%C2%B03.pdf",
+ "sha256": "bf1b601cadb3f93671ba730995e24d5ef46f2555ce10e78bf0e0d0fc5d6dec9b",
+ "publie": "2026-11-06",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0268,
+ "pages": 9,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "01-2026-11-06-00002",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "portant interdiction de rassemblement non déclaré et autres diverses interdictions dans un périmètre délimité sur la commune de Bourg-en-Bresse",
+   "source": "texte",
+   "date": "2026-11-06",
+   "communes": [
+    [
+     "01053",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  }
+ ],
+ "ecartes": []
+}

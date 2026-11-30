@@ -1,0 +1,68 @@
+{
+ "id": "01-2026-560",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37718/263222/file/recueil-01-2026-560-recueil-des-actes-administratifs-special-2.pdf",
+ "sha256": "3fe1e9685e23ee35dec86e42d3e67347bf9863b7490c23b5322a47658e2743ee",
+ "publie": "2026-10-24",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0356,
+ "pages": 11,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "01-2026-10-24-00001",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-10-24",
+   "communes": [
+    [
+     "01053",
+     "texte"
+    ],
+    [
+     "01344",
+     "texte"
+    ],
+    [
+     "01451",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-24-00002",
+   "service": "Préfecture de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur des aéronefs",
+   "source": "texte",
+   "date": "2026-10-24",
+   "communes": [
+    [
+     "01031",
+     "texte"
+    ],
+    [
+     "01014",
+     "texte"
+    ],
+    [
+     "01171",
+     "texte"
+    ],
+    [
+     "01283",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

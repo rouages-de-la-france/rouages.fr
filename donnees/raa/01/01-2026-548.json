@@ -1,0 +1,43 @@
+{
+ "id": "01-2026-548",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37623/262561/file/recueil-01-2026-548-recueil-des-actes-administratifs-special%2014-10-2026.pdf",
+ "sha256": "17a949a092f31af9f818b09259899a8655adf534e09ff5c0228d26f60f3888d7",
+ "publie": "2026-10-14",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0232,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-10-12-00004",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ MODIFIANT L'ARRÊTÉ du 1er OCTOBRE 2026 RELATIF AUX MODALITÉS DE MISE EN OEUVRE DU FONDS DE RÉARMEMENT AGRICOLE DANS LE DÉPARTEMENT DE L'AIN, DANS LE CADRE DU PLAN CLIMAT, ADAPTATION, SÉCHERESSE, INCENDIE (CASI)",
+   "source": "texte",
+   "date": "2026-10-12",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-09-10-00002",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Relatif à l'approbation du document d'aménagement de la forêt communale de Mijoux 2020-2039",
+   "source": "texte",
+   "date": "2026-09-10",
+   "communes": [
+    [
+     "01247",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  }
+ ],
+ "ecartes": []
+}

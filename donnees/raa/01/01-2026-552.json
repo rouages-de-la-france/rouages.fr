@@ -1,0 +1,31 @@
+{
+ "id": "01-2026-552",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37642/262689/file/recueil-01-2026-552-recueil-des-actes-administratifs-special%2016-10-2026.pdf",
+ "sha256": "d3ef09fd260db323d9fc227ce5fa6fbc694af9837a0b4849cb146eb90f93daec",
+ "publie": "2026-10-16",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.01,
+ "pages": 4,
+ "scannees": 1,
+ "actes": [
+  {
+   "numero": "01-2026-10-15-00003",
+   "service": "Préfecture de l'Ain",
+   "nature": "décision",
+   "objet": "Décision n°2026-05 de fermeture définitive du débit de tabac n°0100544L.",
+   "source": "texte",
+   "date": "2026-10-15",
+   "communes": [
+    [
+     "01281",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  }
+ ],
+ "ecartes": []
+}

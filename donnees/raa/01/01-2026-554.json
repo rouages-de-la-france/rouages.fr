@@ -1,0 +1,38 @@
+{
+ "id": "01-2026-554",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37682/262979/file/recueil-01-2026-554-recueil-des-actes-administratifs-special%2020-10-2026.pdf",
+ "sha256": "90d80711b575838070ac24e40049dc75c3bf56022d38cdfa8eedbe282f3acc95",
+ "publie": "2026-10-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0738,
+ "pages": 40,
+ "scannees": 5,
+ "actes": [
+  {
+   "numero": "01-2026-10-19-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral portant renouvellement de la mise en exploitation du tunnel du Peney situé sur la RD55d sur la commune de Le Poizat-Lallyeriat",
+   "source": "texte",
+   "date": "2026-10-19",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-10-16-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "Arrêté portant restrictions temporaires de certains usages de l'eau dans le département de l'Ain",
+   "source": "texte",
+   "date": "2026-10-16",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

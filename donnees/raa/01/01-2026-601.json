@@ -1,0 +1,52 @@
+{
+ "id": "01-2026-601",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/37932/264730/file/recueil-01-2026-601-recueil-des-actes-administratifs-special%2017-11-2026.pdf",
+ "sha256": "1e5cdf908e0aed283d5a726c00ff45aca33581deaa36557f8df8c6dc626b8f8d",
+ "publie": "2026-11-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0208,
+ "pages": 10,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-11-17-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "décision",
+   "objet": "Décision de la commission départementale d'aménagement commercial du 15 novembre 2026",
+   "source": "texte",
+   "date": "2026-11-15",
+   "communes": [
+    [
+     "01043",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-11-10-00003",
+   "service": "Direction régionale de l'environnement, de l'aménagement et du logement d'Auvergne-Rhône-Alpes",
+   "nature": "arrêté",
+   "objet": "portant dérogation aux dispositions de l’article L.411-1 du code de l’environnement pour capture suivie d’un relâcher immédiat sur place d’espèces animales protégées (amphibiens) Bénéficiaire : Laboratoire d’écologie des hydrosystèmes naturels et anthropisés (LEHNA) - Université Lyon 1",
+   "source": "texte",
+   "date": "2026-11-10",
+   "communes": [
+    [
+     "01443",
+     "texte"
+    ],
+    [
+     "01362",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 5
+  }
+ ],
+ "ecartes": []
+}

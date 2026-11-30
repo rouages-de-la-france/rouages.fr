@@ -1,0 +1,47 @@
+{
+ "id": "01-2026-607",
+ "url": "https://www.ain.gouv.fr/contenu/telechargement/38001/265195/file/recueil-01-2026-607-recueil-des-actes-administratifs-special%2024-11-2026.pdf",
+ "sha256": "4a32912bc992c89bbb511e6485a40653553115286882d9ad9bf7ddbb962b4aba",
+ "publie": "2026-11-24",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.023,
+ "pages": 14,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "01-2026-11-23-00002",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "prolongeant l’arrêté préfectoral n°2026-23 réglementant la circulation pendant les travaux d’aménagement de chemin d’accès SNCF sur l’autoroute A42",
+   "source": "texte",
+   "date": "2026-11-23",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "01-2026-11-23-00001",
+   "service": "Direction départementale des territoires de l'Ain",
+   "nature": "arrêté",
+   "objet": "réglementant la circulation sur l’autoroute A40 pendant les travaux de remplacement d’un accélérateur dans le tunnel de saint-Germain sens 2 Mâcon-Genève",
+   "source": "texte",
+   "date": "2026-11-23",
+   "communes": [
+    [
+     "01033",
+     "texte"
+    ],
+    [
+     "01357",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}
