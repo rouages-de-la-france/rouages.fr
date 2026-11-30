@@ -1,0 +1,55 @@
+{
+ "id": "36-2025-018",
+ "url": "https://www.indre.gouv.fr/sites/default/files/contenu/telechargement/45210/372719/file/recueil-36-2025-018-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "fe8d12cac86870fb94c49345ac07eebb84b19c8b671554e2c822280d0819b5d3",
+ "publie": "2025-02-10",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0682,
+ "pages": 38,
+ "scannees": 16,
+ "actes": [
+  {
+   "numero": "36-2025-02-07-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant autorisation de détention, de transport et d'exposition de diverses espèces animales naturalisées",
+   "source": "texte",
+   "date": "2025-02-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "36-2025-02-10-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-02-10",
+   "communes": [
+    [
+     "36088",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 32
+  },
+  {
+   "numero": "36-2025-02-07-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2025-02-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 35
+  }
+ ],
+ "ecartes": []
+}
