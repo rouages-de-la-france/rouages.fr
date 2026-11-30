@@ -1,0 +1,79 @@
+{
+ "id": "23-2026-2026-128",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24315/176715/file/2026-128.pdf",
+ "sha256": "b6bb8b74f013d06b21c7c6c4e526447e43d2dc3b32ecb979ab341c5ef7ca94c7",
+ "publie": "2026-11-06",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0308,
+ "pages": 18,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-11-04-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature de la comptable, responsable de la Trésorerie Santé Publique",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-11-04-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature du responsable du Pôle de Recouvrement Spécialisé de la Creuse",
+   "source": "texte",
+   "date": "2026-11-04",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 7
+  },
+  {
+   "numero": "23-2026-11-03-00005",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], en charge de l'intérim de la direction départementale des Finances publiques de la Dordogne, en matière de successions vacantes ou en déshérence dans le département de la Creuse",
+   "source": "texte",
+   "date": "2026-11-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 10
+  },
+  {
+   "numero": "23-2026-11-03-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant désignation des délégués territoriaux adjoints de l'Agence Nationale de Cohésion des Territoires dans le département de la Creuse",
+   "source": "texte",
+   "date": "2026-11-03",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 13
+  },
+  {
+   "numero": "23-2026-11-06-00011",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "autorisant la captation, l’enregistrement et la transmission d’images au moyen de caméras installées sur les aéronefs",
+   "source": "texte",
+   "date": "2026-11-06",
+   "communes": [
+    [
+     "23096",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 16
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": "23-2026-n37-aout-1-15",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/23855/173786/file/N37%20-%20Ao%C3%BBt%201-15.pdf",
+ "sha256": "a474dde27081f18e7f170a600a7829ac95e097759f993487d514fea7d6abbc35",
+ "publie": "2026-08-17",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0244,
+ "pages": 39,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "23-2026-08-05-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant liquidation partielle d'une astreinte administrative journalière prise à l'encontre de [nom retiré] pour non respect de l'arrêté préfectoral n° DDT-2025-1003-PE du 27 mars 2025 portant mise en demeure",
+   "source": "texte",
+   "date": "2026-08-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-08-05-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant liquidation partielle d'une astreinte administrative journalière prise à l'encontre de [nom retiré] pour non respect de l'article 1 de l'arrêté préfectoral n° DDT-2025-1003-PE du 27 mars 2025 portant mise en demeure",
+   "source": "texte",
+   "date": "2026-08-05",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 8
+  },
+  {
+   "numero": "23-2026-08-14-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant prescriptions complémentaires à déclaration relatif à la régularisation administrative d'un plan d'eau cadastré BR 114 et BR 144, situé au lieu-dit \"La Chézotte\" sur la commune de Lupersat",
+   "source": "texte",
+   "date": "2026-08-14",
+   "communes": [
+    [
+     "23113",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 13
+  },
+  {
+   "numero": "23-2026-08-14-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant prescriptions complémentaires au plan d'eau cadastré BO 1, BR 117 et BR 152, situé au lieu-dit « La Chézotte » sur la commune de Lupersat",
+   "source": "texte",
+   "date": "2026-08-14",
+   "communes": [
+    [
+     "23113",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 24
+  },
+  {
+   "numero": "23-2026-08-03-00002",
+   "service": "",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration du 03 08 2026 portant régularisation d'un plan d'eau sur la commune de Lupersat au lieu dit \"Les chezottes\" parcelles cadatrées BR 114 et 144",
+   "source": "texte",
+   "date": "2026-08-03",
+   "communes": [
+    [
+     "23113",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 35
+  }
+ ],
+ "ecartes": []
+}

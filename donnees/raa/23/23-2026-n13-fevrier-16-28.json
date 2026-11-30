@@ -1,0 +1,67 @@
+{
+ "id": "23-2026-n13-fevrier-16-28",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/22904/168177/file/N13-F%C3%A9vrier%2016%20-%2028.pdf",
+ "sha256": "31a94f73b2428d4c2d6cf804d1b63eca6da563629a861b8dbf9e0b2dad42c2f9",
+ "publie": "2026-03-03",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0363,
+ "pages": 23,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "23-2026-02-13-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant liquidation partielle d'une astreinte administrative journalière prise à l'encontre de [nom retiré] pour non respect de l'arrêté préfectoral n° DDT-2025-1003-PE du 27 mars 2025 portant mise en demeure",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-02-13-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "rendant [nom retiré] redevable d'une astreinte administrative journalière pour non respect de l'article 1er de l'arrêté n°DDT-2025-1003-PE du 27 mars 2025",
+   "source": "texte",
+   "date": "2026-02-13",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "23-2026-02-24-00002",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-02-24",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 11
+  },
+  {
+   "numero": "23-2026-02-18-00003",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "portant déclaration d'utilité publique et cessibilité dans le cadre d'une procédure d'abandon manifeste de la parcelle cadastrée n° AN 213, sise au lieu-dit « La Forêt » 28, route des Hêtres sur le territoire de la commune de MONTBOUCHER",
+   "source": "texte",
+   "date": "2026-02-18",
+   "communes": [
+    [
+     "23133",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 17
+  }
+ ],
+ "ecartes": []
+}

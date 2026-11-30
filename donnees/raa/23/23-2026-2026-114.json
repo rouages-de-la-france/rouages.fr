@@ -1,0 +1,43 @@
+{
+ "id": "23-2026-2026-114",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24166/175794/file/2026-114.pdf",
+ "sha256": "3642479ce49b760bdeb7730b26fb376e0ee2db998e848652cb17ca4d5c23dbcb",
+ "publie": "2026-10-08",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0275,
+ "pages": 10,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "23-2026-09-25-00007",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-25",
+   "communes": [
+    [
+     "23246",
+     "image"
+    ]
+   ],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "23-2026-10-07-00001",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-10-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 8
+  }
+ ],
+ "ecartes": []
+}

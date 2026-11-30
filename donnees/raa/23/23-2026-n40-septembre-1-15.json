@@ -1,0 +1,43 @@
+{
+ "id": "23-2026-n40-septembre-1-15",
+ "url": "https://www.creuse.gouv.fr/contenu/telechargement/24007/174744/file/N40%20-%20Septembre%201%20-%2015.pdf",
+ "sha256": "122fda87aa35fa62594d9e71898b1ac0520bf8daeb977135858dcb32797988cd",
+ "publie": "2026-09-16",
+ "lu": "2026-11-29",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0491,
+ "pages": 36,
+ "scannees": 9,
+ "actes": [
+  {
+   "numero": "23-2026-09-10-00011",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-09-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 21
+  },
+  {
+   "numero": "23-2026-06-10-00006",
+   "service": "",
+   "nature": "arrêté",
+   "objet": "",
+   "source": "titre",
+   "date": "2026-06-10",
+   "communes": [
+    [
+     "23008",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 32
+  }
+ ],
+ "ecartes": []
+}
