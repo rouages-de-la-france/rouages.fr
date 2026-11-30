@@ -1,0 +1,112 @@
+{
+ "id": "26-2026-raa-n-26-2026-084",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/36882/243513/file/RAA%20N%C2%B026-2026-084.pdf",
+ "sha256": "1495166c41ed23dc1eb8a0486b57f7d0c11aa4df7a0341486fa6cf3b01a6e16a",
+ "publie": "2026-03-17",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.219,
+ "pages": 100,
+ "scannees": 8,
+ "actes": [
+  {
+   "numero": "26-2026-03-10-00002",
+   "service": "Direction Départementale de l'Emploi, du Travail, et des Solidarités",
+   "nature": "arrêté",
+   "objet": "Arrêté modificatif",
+   "source": "titre",
+   "date": "2026-03-10",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 29
+  },
+  {
+   "numero": "26-2026-03-12-00007",
+   "service": "Direction Départementale des Territoires de la Drôme",
+   "nature": "arrêté",
+   "objet": "2026 SATR 48 Arrêté Préfectoral",
+   "source": "titre",
+   "date": "2026-03-12",
+   "communes": [
+    [
+     "26001",
+     "image"
+    ],
+    [
+     "26025",
+     "image"
+    ],
+    [
+     "26036",
+     "image"
+    ],
+    [
+     "26055",
+     "image"
+    ],
+    [
+     "26204",
+     "image"
+    ],
+    [
+     "26205",
+     "image"
+    ],
+    [
+     "26291",
+     "image"
+    ],
+    [
+     "26299",
+     "image"
+    ],
+    [
+     "26327",
+     "image"
+    ],
+    [
+     "26086",
+     "image"
+    ],
+    [
+     "26136",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 34
+  },
+  {
+   "numero": "26-2026-03-11-00006",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant dissolution du SIVU SYRAVAL.",
+   "source": "texte",
+   "date": "2026-03-11",
+   "communes": [
+    [
+     "26347",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 78
+  },
+  {
+   "numero": "26-2026-03-11-00005",
+   "service": "Service Départemental d'Incendie et de Secours de la Drôme",
+   "nature": "arrêté",
+   "objet": "PORTANT MODIFICATION DE LA LISTE D'APTITUDE DES SPÉCIALISTES FORMÉS AUX INTERVENTIONS EN MILIEU AQUATIQUE – AVENANT N°2",
+   "source": "texte",
+   "date": "2026-03-11",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 89
+  }
+ ],
+ "ecartes": []
+}

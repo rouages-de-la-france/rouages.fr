@@ -1,0 +1,62 @@
+{
+ "id": "26-2026-229",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38259/252414/file/recueil-26-2026-229-recueil-des-actes-administratifs-special.pdf",
+ "sha256": "edb6c8b60e969fb334c47741608a632a7e0f90443fe059950aadf5c977603845",
+ "publie": "2026-07-15",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.2836,
+ "pages": 109,
+ "scannees": 3,
+ "actes": [
+  {
+   "numero": "26-2026-07-15-00008",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "arrêté",
+   "objet": "Arrêté relatif à la fermeture exceptionnelle du Service de la Publicité Foncière et de l’Enregistrement de la Direction départementale des Finances publiques de la Drôme",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "26-2026-07-15-00006",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré] sous-préfet, directeur de cabinet de la préfète de la Drôme",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": true,
+   "page": 94
+  },
+  {
+   "numero": "26-2026-07-15-00007",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], sous-préfète de Nyons",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 100
+  },
+  {
+   "numero": "26-2026-07-15-00009",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature en matière d'ordonnancement secondaire à [nom retiré], sous-préfète de Nyons",
+   "source": "texte",
+   "date": "2026-07-15",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 106
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "26-2026-355",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/39220/258723/file/recueil-26-2026-355-recueil-des-actes-administratifs%20special.pdf",
+ "sha256": "bb4839d54fcd05c58a49c89e62758b290a52b42c36c72e654d8926446b50c6c4",
+ "publie": "2026-10-23",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0305,
+ "pages": 15,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "26-2026-10-23-00004",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "AUTORISANT LA CAPTATION, L’ENREGISTREMENT ET LA TRANSMISSION D’IMAGES AU MOYEN DE CAMÉRAS INSTALLÉES SUR DES AÉRONEFS LE 24 OCTOBRE 2026 DANS DES ZONES COMMERCIALES DE VALENCE ET DE SAINT-MARCEL-LES-VALENCE DE 7H00 A 22H00",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "26362",
+     "texte"
+    ],
+    [
+     "26313",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-10-23-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "AUTORISANT LA CAPTATION, L’ENREGISTREMENT ET LA TRANSMISSION D’IMAGES AU MOYEN DE CAMÉRAS INSTALLÉES SUR DES AÉRONEFS LE 24 OCTOBRE 2026 DANS LE SECTEUR DE MONTÉLIMAR SUD DE 7H00 A 22H00",
+   "source": "texte",
+   "date": "2026-10-23",
+   "communes": [
+    [
+     "26198",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 10
+  }
+ ],
+ "ecartes": []
+}

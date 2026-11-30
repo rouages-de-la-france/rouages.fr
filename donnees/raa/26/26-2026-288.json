@@ -1,0 +1,67 @@
+{
+ "id": "26-2026-288",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/38738/255533/file/recueil-26-2026-288-recueil-des-actes-administratifs.pdf",
+ "sha256": "c25df87caab2d2b3c5be53c495015b831137d39e545f94d9690ba54d0f63b211",
+ "publie": "2026-09-07",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.032,
+ "pages": 14,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "26-2026-09-07-00007",
+   "service": "Direction Départementale de la Protection des Populations de la Drôme",
+   "nature": "arrêté",
+   "objet": "ATTRIBUANT L'HABILITATION SANITAIRE À [nom retiré]",
+   "source": "texte",
+   "date": "2026-09-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 4
+  },
+  {
+   "numero": "26-2026-09-07-00009",
+   "service": "Direction Départementale de la Protection des Populations de la Drôme",
+   "nature": "arrêté",
+   "objet": "ATTRIBUANT L'HABILITATION SANITAIRE À [nom retiré]",
+   "source": "texte",
+   "date": "2026-09-07",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 7
+  },
+  {
+   "numero": "26-2026-09-07-00008",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "PORTANT SUBDÉLÉGATION DE SIGNATURE AUX AGENTS DU SECRÉTARIAT GÉNÉRAL COMMUN",
+   "source": "texte",
+   "date": "2026-09-07",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 10
+  },
+  {
+   "numero": "26-2026-07-07-00007",
+   "service": "Direction régionale des douanes et droits indirects de Lyon",
+   "nature": "décision",
+   "objet": "Décision de fermeture définitive d'un",
+   "source": "titre",
+   "date": "2026-07-07",
+   "communes": [
+    [
+     "26064",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 14
+  }
+ ],
+ "ecartes": []
+}

@@ -1,0 +1,60 @@
+{
+ "id": "26-2026-156",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/37481/247435/file/recueil-26-2026-156-recueil-des-actes-administratifs-1.pdf",
+ "sha256": "8aba9d337d6ea593b03566aac5043b28e3df38044759932753afbe492262910e",
+ "publie": "2026-05-19",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0203,
+ "pages": 11,
+ "scannees": 0,
+ "actes": [
+  {
+   "numero": "26-2026-05-07-00007",
+   "service": "Direction Départementale de l'Emploi, du Travail, et des Solidarités",
+   "nature": "autre",
+   "objet": "Récépissé de déclaration de service à la personne de l'organisme [nom retiré] à Montélimar",
+   "source": "texte",
+   "date": "2026-05-07",
+   "communes": [
+    [
+     "26198",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-05-12-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "ARRÊTÉ PRÉFECTORAL AUTORISANT L'ENREGISTREMENT AUDIOVISUEL DES INTERVENTIONS DES AGENTS DE POLICE MUNICIPALE DE LA COMMUNE DE BOURG-LÈS-VALENCE",
+   "source": "texte",
+   "date": "2026-05-12",
+   "communes": [
+    [
+     "26058",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 6
+  },
+  {
+   "numero": "26-2026-05-12-00002",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "Arrêté préfectoral modifiant temporairement l'arrêté °26_2021_02_22_001 relatif aux mesures de sûreté applicables sur l'aérodrome de Valence-Chabeuil",
+   "source": "texte",
+   "date": "2026-05-12",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 9
+  }
+ ],
+ "ecartes": []
+}

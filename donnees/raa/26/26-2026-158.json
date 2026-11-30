@@ -1,0 +1,55 @@
+{
+ "id": "26-2026-158",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/37529/247779/file/recueil-26-2026-158-recueil-des-actes-administratifs.pdf",
+ "sha256": "4d123c6221d451454b71362e044ab49859eb05f2b963560af46b0c6afb185c50",
+ "publie": "2026-05-21",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0905,
+ "pages": 41,
+ "scannees": 6,
+ "actes": [
+  {
+   "numero": "26-2026-05-20-00008",
+   "service": "Direction Départementale des Finances Publiques",
+   "nature": "décision",
+   "objet": "DDFiP de la Drôme_David",
+   "source": "titre",
+   "date": "2026-05-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 4
+  },
+  {
+   "numero": "26-2026-05-21-00004",
+   "service": "Direction Départementale des Territoires de la Drôme",
+   "nature": "autre",
+   "objet": "Programme d'Actions Territorial 2026",
+   "source": "texte",
+   "date": "2026-04-21",
+   "communes": [],
+   "toutDepartement": true,
+   "nominatif": false,
+   "page": 8
+  },
+  {
+   "numero": "26-2026-05-12-00010",
+   "service": "Préfecture de la Drôme",
+   "nature": "décision",
+   "objet": "DECISION DE DECLASSEMENT DU DOMAINE PUBLIC",
+   "source": "texte",
+   "date": "2026-05-12",
+   "communes": [
+    [
+     "26277",
+     "texte"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": false,
+   "page": 39
+  }
+ ],
+ "ecartes": []
+}

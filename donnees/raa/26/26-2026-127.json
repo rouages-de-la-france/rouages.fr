@@ -1,0 +1,43 @@
+{
+ "id": "26-2026-127",
+ "url": "https://www.drome.gouv.fr/contenu/telechargement/37221/245805/file/recueil-26-2026-127-recueil-des-actes-administratifs-special-1.pdf",
+ "sha256": "1416ab6ce9e74fe85c22b99c01c4f3361708e16647f97f038d2a95dafa33fbd4",
+ "publie": "2026-04-20",
+ "lu": "2026-11-30",
+ "modele": "claude-sonnet-5-5",
+ "cout": 0.0167,
+ "pages": 7,
+ "scannees": 2,
+ "actes": [
+  {
+   "numero": "26-2026-04-20-00002",
+   "service": "Préfecture de la Drôme",
+   "nature": "arrêté",
+   "objet": "portant délégation de signature à [nom retiré], Général, commandant du groupement de gendarmerie de l’Isère",
+   "source": "texte",
+   "date": "2026-04-20",
+   "communes": [],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 3
+  },
+  {
+   "numero": "26-2026-04-15-00003",
+   "service": "Préfecture de la Drôme",
+   "nature": "décision",
+   "objet": "portant délégation de signature",
+   "source": "texte",
+   "date": "2026-04-15",
+   "communes": [
+    [
+     "26362",
+     "image"
+    ]
+   ],
+   "toutDepartement": false,
+   "nominatif": true,
+   "page": 6
+  }
+ ],
+ "ecartes": []
+}
