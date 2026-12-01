@@ -80,7 +80,7 @@
   # dans un cadre, ce qui ferme le détournement de clic.
   # Depuis le 30 novembre 2026 (issue #257), aucun script n'est écrit dans les
   # pages (`assetsInlineLimit: 0`) et la mesure d'audience est servie par le
-  # site (`/mesure.js`, sous son empreinte) : un script ne peut venir que du
+  # site (`/ct.js`, sous son empreinte) : un script ne peut venir que du
   # site lui-même. `connect-src` reste ouvert, les pages interrogeant les API
   # publiques (INSEE, Géoplateforme, Wikidata…) ; `npm run verifier-securite`
   # tient cette politique dans la CI.
