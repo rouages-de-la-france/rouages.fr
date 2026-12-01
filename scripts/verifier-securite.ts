@@ -10,7 +10,7 @@
  * 3. aucune page ne charge de script, de feuille de style, de police ou de
  *    cadre depuis un autre site ;
  * 4. le script de mesure d'audience est la copie servie par le site
- *    (`/mesure.js`), et son `integrity` est bien l'empreinte de ce fichier.
+ *    (`/ct.js`), et son `integrity` est bien l'empreinte de ce fichier.
  *
  * Lancé après `astro build` : `npm run verifier-securite`.
  */
@@ -51,7 +51,7 @@ else {
 }
 
 // 2 à 4. Les pages.
-const mesure = join(DIST, 'mesure.js');
+const mesure = join(DIST, 'ct.js');
 const empreinte = existsSync(mesure) ? `sha384-${createHash('sha384').update(readFileSync(mesure)).digest('base64')}` : null;
 const DONNEES = new Set(['application/json', 'application/ld+json']);
 
@@ -78,11 +78,11 @@ for (const fichier of pages(DIST)) {
       continue;
     }
     if (!src.startsWith('/') || src.startsWith('//')) faute(`${p} : script d’un autre site : ${src}`);
-    if (src === '/mesure.js') {
+    if (src === '/ct.js') {
       mesurees++;
       const integrite = /\sintegrity="([^"]*)"/i.exec(attributs)?.[1];
-      if (!empreinte) faute(`${p} : /mesure.js chargé mais absent de dist/`);
-      else if (integrite !== empreinte) faute(`${p} : integrity de /mesure.js ${integrite ?? 'absent'}, ${empreinte} attendu`);
+      if (!empreinte) faute(`${p} : /ct.js chargé mais absent de dist/`);
+      else if (integrite !== empreinte) faute(`${p} : integrity de /ct.js ${integrite ?? 'absent'}, ${empreinte} attendu`);
     }
   }
   for (const [balise] of html.matchAll(/<(?:link|iframe|embed|object)\b[^>]*>/gi)) {
