@@ -24,13 +24,13 @@ export interface Audience {
   domaine: string;
   /** L'origine de l'instance (`data-host-url`, et la seule exception de `connect-src`). */
   hote: string;
-  /** L'empreinte de `public/mesure.js`, la copie du script que le site sert lui-même (issue #257). */
+  /** L'empreinte de `public/ct.js`, la copie du script que le site sert lui-même (issue #257). */
   empreinte: string;
 }
 
 /** L'empreinte sha384 de la copie servie, que porte l'attribut `integrity`. */
 function empreinteMesure(): string {
-  const code = readFileSync(join(RACINE, 'public', 'mesure.js'));
+  const code = readFileSync(join(RACINE, 'public', 'ct.js'));
   return `sha384-${createHash('sha384').update(code).digest('base64')}`;
 }
 
