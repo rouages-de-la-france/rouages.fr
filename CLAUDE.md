@@ -147,6 +147,9 @@ Rejected », connexions coupées. Ils répondent depuis l'hébergement français
 (constaté le 8 octobre 2026). `scripts/georisques-emettre.ts` ne produit donc
 ses fichiers que lancé de là ; partout ailleurs il échoue et laisse les
 précédents en place.
+Le service cartographique de Géorisques (`www.georisques.gouv.fr/services`)
+répond en revanche à cet environnement depuis le 3 décembre 2026 : les
+pollutions instruites (ex-BASOL) s'y lisent, par `scripts/ssp-instructions-emettre.ts`.
 
 Les API de France Travail (`francetravail.io`) demandent un compte gratuit :
 `FRANCETRAVAIL_IDENTIFIANT` et `FRANCETRAVAIL_SECRET`, dans GitHub Actions et

@@ -1,7 +1,8 @@
 ---
 /**
- * Les sites et sols pollués : la mémoire des activités qui ont pu polluer, et
- * les pollutions connues. Les deux ne se confondent pas, et la page le dit.
+ * Les sites et sols pollués : les pollutions que l'administration instruit
+ * (ex-BASOL), avec l'état de chaque instruction, puis la mémoire des activités
+ * qui ont pu polluer (CASIAS). Les deux ne se confondent pas, et la page le dit.
  */
 import type { SolsPollues } from '../../modele/fiche-vie.ts';
 
@@ -11,6 +12,7 @@ interface Props {
 const { s } = Astro.props;
 const MONTRES = 20;
 const nf = (v: number) => v.toLocaleString('fr-FR');
+const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 /** Ce que chaque inventaire désigne ; un code inconnu reste tel que la source l'écrit. */
 const SENS: Record<string, [string, string]> = {
   BASIAS: ['ancienne activité industrielle ou de service', 'anciennes activités industrielles ou de service'],
@@ -20,44 +22,90 @@ const SENS: Record<string, [string, string]> = {
 const sens = (inv: string, n: number) => (SENS[inv] ? SENS[inv][n > 1 ? 1 : 0] : `inventaire ${inv}`);
 const court: Record<string, string> = { BASIAS: 'CASIAS', BASOL: 'ex-BASOL', SIS: 'SIS' };
 const sis = s.parInventaire.find((x) => x.inventaire === 'SIS')?.n ?? 0;
-const nonNommes = s.liste.filter((x) => !x.nom).length;
+const nonNommes = s.liste.filter((x) => !x.nom).length + (s.instructions ?? []).filter((x) => !x.nom).length;
+
+const ins = s.instructions;
+// Les instructions sont la liste des pollutions connues ; la carte des anciens
+// sites n'en étiquette qu'une petite part, qu'on ne recompte pas à côté.
+const parInventaire = ins ? s.parInventaire.filter((x) => x.inventaire !== 'BASOL') : s.parInventaire;
+const parStatut = ins ? [...new Set(ins.map((x) => x.statut))].map((statut) => ({ statut, n: ins.filter((x) => x.statut === statut).length })) : [];
+const statut = (t: string, n: number) => {
+  const l = t.toLowerCase();
+  return l === 'clôturée' ? `clôturée${n > 1 ? 's' : ''}` : l;
+};
 ---
-{s.total === 0 ? (
-  <p class="mesure">
-    Aucun site de la commune n’est recensé à la carte des anciens sites industriels et activités de services, ni parmi
-    les pollutions connues des sols. L’inventaire ne dit que ce qui a été recensé&nbsp;: une activité ancienne peut lui
-    avoir échappé.
-  </p>
-) : (
+{ins && (
   <>
-    <p class="mesure">
-      {`${nf(s.total)} site${s.total > 1 ? 's' : ''} recensé${s.total > 1 ? 's' : ''} aux inventaires des sols : ` +
-        s.parInventaire.map((x) => `${nf(x.n)} ${sens(x.inventaire, x.n)}`).join(', ') +
-        '. Un même site peut figurer à plusieurs inventaires.'}
-    </p>
-    <ul class="c-structures">
-      {s.liste.slice(0, MONTRES).map((x) => {
-        const libelle = x.nom ?? x.activite ?? `Site ${x.code}`;
-        return (
-          <li>
-            {x.fiche ? <a href={x.fiche} target="_blank" rel="noopener">{libelle}</a> : <span>{libelle}</span>}
-            <span class="v-nature">
-              {[x.inventaires.map((i) => court[i] ?? i).join(', '), x.etat ? x.etat.toLowerCase() : ''].filter(Boolean).join(' · ')}
-            </span>
-          </li>
-        );
-      })}
-    </ul>
-    {s.total > Math.min(MONTRES, s.liste.length) && (
-      <p class="p-strate">{`Et ${nf(s.total - Math.min(MONTRES, s.liste.length))} autres, sur Géorisques.`}</p>
+    {ins.length === 0 ? (
+      <p class="mesure">
+        Aucune pollution des sols de la commune n’est instruite par l’administration, ni ne l’a été (inventaire
+        ex-BASOL). L’inventaire ne dit que ce qu’elle sait&nbsp;: une pollution peut lui avoir échappé.
+      </p>
+    ) : (
+      <>
+        <p class="mesure">
+          {`${nf(ins.length)} pollution${ins.length > 1 ? 's' : ''} des sols, suspectée${ins.length > 1 ? 's' : ''} ou avérée${ins.length > 1 ? 's' : ''}, ` +
+            `instruite${ins.length > 1 ? 's' : ''} par l’administration (ex-BASOL) : ` +
+            parStatut.map((x) => `${nf(x.n)} ${x.statut === 'Non renseigné' ? 'à l’état non renseigné' : statut(x.statut, x.n)}`).join(', ') +
+            '.'}
+        </p>
+        <ul class="c-structures">
+          {ins.slice(0, MONTRES).map((x) => (
+            <li>
+              <a href={x.fiche} target="_blank" rel="noopener">{x.nom ?? `Site ${x.code}`}</a>
+              <span class="v-nature">
+                {[x.statut === 'Non renseigné' ? 'état non renseigné' : `instruction ${x.statut.toLowerCase()}`, x.date ? `mise à jour le ${jour(x.date)}` : '']
+                  .filter(Boolean)
+                  .join(' · ')}
+              </span>
+            </li>
+          ))}
+        </ul>
+        {ins.length > MONTRES && <p class="p-strate">{`Et ${nf(ins.length - MONTRES)} autres, sur Géorisques.`}</p>}
+        <p class="p-strate">
+          L’état, «&nbsp;en cours&nbsp;» ou «&nbsp;clôturée&nbsp;», est repris tel que l’administration le publie&nbsp;;
+          la fiche du BRGM dit ce qui a été constaté et fait sur le site.
+        </p>
+      </>
     )}
   </>
 )}
-{s.total > 0 && (
+{s.maj && (
+  s.total === 0 ? (
+    <p class="mesure">
+      {`Aucun site de la commune n’est recensé à la carte des anciens sites industriels et activités de services${ins ? '' : ', ni parmi les pollutions connues des sols'}. L’inventaire ne dit que ce qui a été recensé : une activité ancienne peut lui avoir échappé.`}
+    </p>
+  ) : (
+    <>
+      <p class="mesure">
+        {`${nf(s.total)} site${s.total > 1 ? 's' : ''} recensé${s.total > 1 ? 's' : ''} aux inventaires des sols : ` +
+          parInventaire.map((x) => `${nf(x.n)} ${sens(x.inventaire, x.n)}`).join(', ') +
+          '. Un même site peut figurer à plusieurs inventaires.'}
+      </p>
+      <ul class="c-structures">
+        {s.liste.slice(0, MONTRES).map((x) => {
+          const libelle = x.nom ?? x.activite ?? `Site ${x.code}`;
+          return (
+            <li>
+              {x.fiche ? <a href={x.fiche} target="_blank" rel="noopener">{libelle}</a> : <span>{libelle}</span>}
+              <span class="v-nature">
+                {[x.inventaires.map((i) => court[i] ?? i).join(', '), x.etat ? x.etat.toLowerCase() : ''].filter(Boolean).join(' · ')}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+      {s.total > Math.min(MONTRES, s.liste.length) && (
+        <p class="p-strate">{`Et ${nf(s.total - Math.min(MONTRES, s.liste.length))} autres, sur Géorisques.`}</p>
+      )}
+    </>
+  )
+)}
+{s.maj && s.total > 0 && (
   <p class="mesure">
     Figurer à la carte des anciens sites industriels et activités de services (CASIAS) ne dit pas que le sol est
     pollué&nbsp;: elle garde la mémoire des activités qui ont pu le polluer, un ancien garage comme une usine chimique.
-    Une pollution connue figure à l’ancien inventaire BASOL.
+    {ins ? ' Les pollutions connues sont celles que l’administration instruit, plus haut.' : ' Une pollution connue figure à l’ancien inventaire BASOL.'}
   </p>
 )}
 <p class="p-strate">
@@ -74,5 +122,11 @@ const nonNommes = s.liste.filter((x) => !x.nom).length;
   </p>
 )}
 <p class="p-source-territoire">
-  {`D’après la carte des anciens sites industriels et activités de services (CASIAS) et les inventaires des sites et sols pollués du BRGM, publiés sur Géorisques (téléchargés le ${s.maj}).`}
+  {[
+    ins && `D’après les informations de l’administration concernant une pollution suspectée ou avérée (ex-BASOL), publiées sur Géorisques (téléchargées le ${s.majInstructions})`,
+    s.maj && `d’après la carte des anciens sites industriels et activités de services (CASIAS) et les inventaires des sites et sols pollués du BRGM, publiés sur Géorisques (téléchargés le ${s.maj})`,
+  ]
+    .filter(Boolean)
+    .map((t, i) => (i === 0 ? t!.charAt(0).toUpperCase() + t!.slice(1) : t))
+    .join(' ; ') + '.'}
 </p>

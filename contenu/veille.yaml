@@ -1051,6 +1051,15 @@ surveillances:
     ressource: "fichier csv casias"
     lien: od-brgm-casias
 
+  - id: brgm-instructions-ssp
+    nom: "BRGM — pollutions des sols instruites par l'administration (ex-BASOL)"
+    alimente: "les pollutions instruites dans la commune et l'état de chaque instruction"
+    type: datagouv-ressource
+    licence: licence-ouverte-2.0
+    url: "666028129ef292c03b9fc8f5"
+    ressource: "SSP_INSTR_GE_POINT"
+    lien: od-brgm-instructions-ssp
+
   # Ajoutées du 17 au 20 novembre 2026.
   - id: lovac
     nom: "LOVAC — logements vacants du parc privé"

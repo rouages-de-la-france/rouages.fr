@@ -3520,9 +3520,15 @@ développement : la collecte ne tourne que depuis l'hébergement français, et
 ses fichiers n'existent pas encore. Ni le nombre de sites ni celui des
 installations n'est donc écrit ici : il le sera d'après la première
 ingestion. Les exploitants sont nommés tels que le registre les publie,
-anciennes entreprises comprises (`docs/07-risques.md`). Reste à faire : les
-instructions des pollutions ex-BASOL (leur état, « en cours » ou
-« terminée »).
+anciennes entreprises comprises (`docs/07-risques.md`).
+
+Les pollutions instruites par l'administration (ex-BASOL), avec leur état,
+se lisent à part, sur le service cartographique de Géorisques
+(`scripts/ssp-instructions-emettre.ts`) : 11 882 instructions rattachées à
+5 166 communes le 3 décembre 2026, dont 7 024 en cours et 4 855 clôturées. La
+carte des anciens sites n'en étiquetait que 261 ; la page de la commune ne
+recompte plus celles-là à côté. Au Mayet-de-Montagne, une instruction
+clôturée, « Remblai uranifère », mise à jour le 30 septembre 2026.
 
 ### La date de chaque source — en attente de la prochaine ingestion
 
