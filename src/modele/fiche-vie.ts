@@ -203,6 +203,8 @@ type SolsPolluesDep = {
   c: Record<string, { n: number; i: number[]; s: [string, string | null, number, number[], string, number][] }>;
 };
 const solsPolluesDep = parDepartement<SolsPolluesDep>('sols-pollues');
+type InstructionsSspDep = { maj: string; statuts: string[]; c: Record<string, [string, string | null, number, string][]> };
+const instructionsSspDep = parDepartement<InstructionsSspDep>('instructions-ssp');
 type IcpeDep = {
   maj: string;
   regimes: string[];
@@ -797,6 +799,12 @@ export interface SolsPollues {
   parInventaire: { inventaire: string; n: number }[];
   liste: { code: string; nom: string | null; etat: string; inventaires: string[]; fiche: string | null; activite: string | null }[];
   maj: string;
+  /**
+   * Les pollutions que l'administration instruit (ex-BASOL), d'après InfoSols :
+   * null quand le fichier manque, une liste vide quand la commune n'en a pas.
+   */
+  instructions: { code: string; nom: string | null; statut: string; date: string; fiche: string }[] | null;
+  majInstructions: string | null;
 }
 
 /** Les projets de la politique de cohésion localisés dans la commune, d'après Kohesio, période par période. */
@@ -1845,20 +1853,31 @@ function mairies(c: CommuneFiche): Mairies | null {
 
 function solsPollues(c: CommuneFiche): SolsPollues | null {
   const d = solsPolluesDep.get(c.dep);
-  if (!d) return null;
-  const x = d.c[c.code];
+  const ins = instructionsSspDep.get(c.dep);
+  if (!d && !ins) return null;
+  const x = d?.c[c.code];
   return {
     total: x?.n ?? 0,
-    parInventaire: x ? d.inventaires.map((inventaire, k) => ({ inventaire, n: x.i[k] ?? 0 })).filter((v) => v.n > 0) : [],
+    parInventaire: x && d ? d.inventaires.map((inventaire, k) => ({ inventaire, n: x.i[k] ?? 0 })).filter((v) => v.n > 0) : [],
     liste: (x?.s ?? []).map(([code, nom, etat, inv, fiche, act]) => ({
       code,
       nom,
-      etat: d.etats[etat] ?? '',
-      inventaires: inv.map((k) => d.inventaires[k]),
+      etat: d!.etats[etat] ?? '',
+      inventaires: inv.map((k) => d!.inventaires[k]),
       fiche: fiche ? `https://fiches-risques.brgm.fr/georisques/${fiche}` : null,
-      activite: act >= 0 ? d.activites[act] : null,
+      activite: act >= 0 ? d!.activites[act] : null,
     })),
-    maj: d.maj,
+    maj: d?.maj ?? '',
+    instructions: ins
+      ? (ins.c[c.code] ?? []).map(([code, nom, statut, date]) => ({
+          code,
+          nom,
+          statut: ins.statuts[statut] ?? '',
+          date,
+          fiche: `https://fiches-risques.brgm.fr/georisques/infosols/instruction/${code}`,
+        }))
+      : null,
+    majInstructions: ins?.maj ?? null,
   };
 }
 

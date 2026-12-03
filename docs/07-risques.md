@@ -308,6 +308,19 @@ inspection, l'activité. Ce qui ne l'est pas : l'adresse, les coordonnées,
 les rubriques de la nomenclature, la description des pollutions — la fiche
 d'origine les donne.
 
+**Les pollutions instruites par l'administration (ex-BASOL)**, ajoutées le
+3 décembre 2026 (`scripts/ssp-instructions-emettre.ts`) : les informations de
+l'administration concernant une pollution suspectée ou avérée, que l'État
+publie sur Géorisques pour informer le public et les acteurs locaux. Ce qui
+est retenu : le code de l'instruction, le nom du site tel que publié, son état
+(« En cours », « Clôturée ») et sa date de mise à jour, le lien vers la fiche.
+Ce qui ne l'est pas : la description, un texte libre que rien ne garantit sans
+nom de personne, l'adresse et les coordonnées. La couche ne donne pas de
+SIRET : le statut de diffusion ne peut pas y être relu, et une opposition
+s'inscrit par le code de l'instruction sous `sites` dans `retraits.yaml`. Le
+nom publié est presque toujours celui d'un site (« Remblai uranifère »,
+« Ancienne décharge ») plutôt que d'un exploitant.
+
 Le nom de l'exploitant est repris tel que le registre le publie, anciennes
 entreprises comprises : c'est la trace historique que la CASIAS est faite
 pour garder (décision du mainteneur, 8 octobre 2026). Deux exceptions :

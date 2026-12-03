@@ -1113,6 +1113,15 @@ async function principal() {
   );
   if (georisques) grise(`${ecrireGeorisques(SORTIE, georisques)} départements de sols pollués et d’installations classées écrits.`);
 
+  // Les pollutions instruites par l'administration (ex-BASOL), avec leur état :
+  // un autre service de Géorisques, qui répondait à l'environnement de
+  // développement le 3 décembre 2026 quand celui du BRGM le refusait.
+  const { collecterInstructions, ecrireInstructions } = await import('./ssp-instructions-emettre.ts');
+  const instructions = await tenter('Pollutions des sols instruites (ex-BASOL)', () =>
+    collecterInstructions(lireJson as <T>(url: string) => Promise<T>, grise),
+  );
+  if (instructions) grise(`${ecrireInstructions(SORTIE, instructions)} départements d’instructions des sols pollués écrits.`);
+
   // Les départements de l'ingestion précédente : l'index de celle-ci n'est
   // écrit que plus bas, et l'ADEME s'interroge département par département.
   const { collecterDpe, ecrireDpe } = await import('./dpe-emettre.ts');
