@@ -62,7 +62,10 @@ export async function collecterStations(cache: string, dire: (m: string) => void
     let echecs = 0;
     for (let debut = 0; ; ) {
       try {
-        const r = await fetch(`${WFS}&COUNT=${PAGE}&STARTINDEX=${debut}`, { signal: AbortSignal.timeout(300_000) });
+        // Un ordre imposé : sans SORTBY, le serveur pagine dans un ordre instable, et une station passe d'une page
+        // à l'autre entre deux requêtes — la réingestion du 3 décembre 2026 a perdu treize communes du Loiret d'un
+        // bloc, la précédente avait compté trois stations de Guyane deux fois.
+        const r = await fetch(`${WFS}&COUNT=${PAGE}&STARTINDEX=${debut}&SORTBY=gid`, { signal: AbortSignal.timeout(300_000) });
         if (!r.ok) throw new Error(`${r.status}`);
         const page = lireMembres(await r.text());
         membres.push(...page);
@@ -81,9 +84,19 @@ export async function collecterStations(cache: string, dire: (m: string) => void
   const { actuelles, reports } = reportsDuDecoupage();
   const actuelle = (brut: string) => communeDe(actuelles.has(brut) ? brut : (reports.get(brut) ?? ''));
   const communes = new Map<string, Station[]>();
+  const vues = new Set<string>();
+  let doublons = 0;
   let horsService = 0;
   let sansCommune = 0;
   for (const s of membres) {
+    // Une ligne du référentiel par `gid` : une page relue en double n'ajoute rien.
+    if (s.gid) {
+      if (vues.has(s.gid)) {
+        doublons++;
+        continue;
+      }
+      vues.add(s.gid);
+    }
     if (s.DateMiseHorServiceOuvrageDepollution) {
       horsService++;
       continue;
@@ -108,7 +121,7 @@ export async function collecterStations(cache: string, dire: (m: string) => void
   const n = [...communes.values()].reduce((s, l) => s + l.length, 0);
   dire(
     `Stations d’épuration (Sandre) : ${n.toLocaleString('fr-FR')} en service dans ${communes.size.toLocaleString('fr-FR')} communes ; ` +
-      `${horsService} hors service, ${sansCommune} sans commune actuelle.`,
+      `${horsService} hors service, ${sansCommune} sans commune actuelle` + (doublons ? `, ${doublons} lignes en double écartées.` : '.'),
   );
   return { maj: new Date().toISOString().slice(0, 10), communes };
 }
