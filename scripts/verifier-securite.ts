@@ -9,7 +9,9 @@
  *    données JSON le sont), ni de gestionnaire d'événement (`onclick=`…) ;
  * 3. aucune page ne charge de script, de feuille de style, de police ou de
  *    cadre depuis un autre site ;
- * 4. le script de mesure d'audience est la copie servie par le site
+ * 4. `connect-src` est limité, et tout service qu'appelle le code des pages
+ *    (`fetch` dans `src/client/` et `src/modele/`) y figure ;
+ * 5. le script de mesure d'audience est la copie servie par le site
  *    (`/ct.js`), et son `integrity` est bien l'empreinte de ce fichier.
  *
  * Lancé après `astro build` : `npm run verifier-securite`.
@@ -48,9 +50,28 @@ else {
       if (["'unsafe-inline'", "'unsafe-eval'", "'unsafe-hashes'", '*'].includes(v)) faute(`CSP : ${nom} ${v}`);
       if (/^(https?:|\*\.)/.test(v) && nom !== 'connect-src') faute(`CSP : ${v} hors de connect-src (${nom})`);
     }
+  // 4. Les services que les pages appellent : chacun déclaré, et rien d'ouvert à tous.
+  const connect = d.get('connect-src');
+  if (!connect) faute('CSP : connect-src absent — les pages pourraient appeler n’importe quel site');
+  else {
+    if (!connect.includes("'self'")) faute("CSP : connect-src sans 'self'");
+    // Les adresses qu'un fichier qui appelle `fetch` ne cite que comme lien, jamais appelées.
+    const LIENS = new Set(['https://annuaire-entreprises.data.gouv.fr']);
+    const fichiers = (dossier: string): string[] =>
+      readdirSync(dossier).flatMap((n) => {
+        const c = join(dossier, n);
+        return statSync(c).isDirectory() ? fichiers(c) : /\.ts$/.test(n) ? [c] : [];
+      });
+    for (const f of [...fichiers(join(process.cwd(), 'src', 'client')), ...fichiers(join(process.cwd(), 'src', 'modele'))]) {
+      const code = readFileSync(f, 'utf8');
+      if (!/\bfetch\(/.test(code)) continue;
+      for (const m of code.matchAll(/['`](https:\/\/[a-z0-9.-]+)/g))
+        if (!connect.includes(m[1]) && !LIENS.has(m[1])) faute(`${relative(process.cwd(), f)} : ${m[1]} appelé par le code, absent de connect-src`);
+    }
+  }
 }
 
-// 2 à 4. Les pages.
+// 2, 3 et 5. Les pages.
 const mesure = join(DIST, 'ct.js');
 const empreinte = existsSync(mesure) ? `sha384-${createHash('sha384').update(readFileSync(mesure)).digest('base64')}` : null;
 const DONNEES = new Set(['application/json', 'application/ld+json']);

@@ -81,11 +81,15 @@
   # Depuis le 30 novembre 2026 (issue #257), aucun script n'est écrit dans les
   # pages (`assetsInlineLimit: 0`) et la mesure d'audience est servie par le
   # site (`/ct.js`, sous son empreinte) : un script ne peut venir que du
-  # site lui-même. `connect-src` reste ouvert, les pages interrogeant les API
-  # publiques (INSEE, Géoplateforme, Wikidata…) ; `npm run verifier-securite`
-  # tient cette politique dans la CI.
+  # site lui-même. Depuis le 4 décembre 2026, les pages ne peuvent appeler que
+  # les services qu'elles interrogent vraiment (`connect-src`) : la
+  # Géoplateforme et le Géoportail de l'urbanisme (ma parcelle, le règlement en
+  # PDF), l'API Géo (là où je suis), l'API Recherche d'entreprises (le plus
+  # proche), Wikidata et Wikimedia Commons (les photos), Rouages Pro (la preuve
+  # d'un rapport) et l'instance Umami. Un nouveau service se déclare ici :
+  # `npm run verifier-securite` refuse une adresse du code qui n'y figure pas.
   Header set X-Frame-Options "SAMEORIGIN"
-  Header set Content-Security-Policy "script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+  Header set Content-Security-Policy "script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; connect-src 'self' https://ct.mayetco.fr https://data.geopf.fr https://www.geoportail-urbanisme.gouv.fr https://geo.api.gouv.fr https://recherche-entreprises.api.gouv.fr https://query.wikidata.org https://commons.wikimedia.org https://pro.rouages.fr"
   # Le site ne se sert que de la position (« Là où je suis »), et seulement
   # pour lui-même.
   Header set Permissions-Policy "geolocation=(self), camera=(), microphone=(), payment=(), usb=()"

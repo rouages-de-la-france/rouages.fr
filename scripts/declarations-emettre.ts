@@ -188,11 +188,22 @@ export function lireListe(texte: string): LigneListe[] | null {
       mandat: (v[jMandat] ?? '').trim(),
       qualite: (v[jQualite] ?? '').trim(),
       type,
-      dep: (v[jDep] ?? '').trim().padStart(2, '0'),
+      dep: (v[jDep] ?? '').trim() ? (v[jDep] ?? '').trim().padStart(2, '0') : '',
       date: ((jPub === -1 ? '' : (v[jPub] ?? '').trim()) || (jDepot === -1 ? '' : (v[jDepot] ?? '').trim())).slice(0, 10),
       url: (v[jUrl] ?? '').trim(),
       statut: (v[jStatut] ?? '').trim(),
     });
+  }
+  // La liste laisse souvent le département vide sur une déclaration récente — près d'une ligne sur cinq pour les
+  // mandats communaux et intercommunaux en décembre 2026 —, alors que les autres lignes du même déclarant le
+  // donnent. On le reprend d'elles quand elles en donnent un seul ; sinon la ligne reste sans département, et donc
+  // sans rattachement.
+  const depsParPage = new Map<string, Set<string>>();
+  for (const l of out) if (l.dep && l.url) (depsParPage.get(l.url) ?? depsParPage.set(l.url, new Set()).get(l.url)!).add(l.dep);
+  for (const l of out) {
+    if (l.dep || !l.url) continue;
+    const deps = depsParPage.get(l.url);
+    if (deps?.size === 1) l.dep = [...deps][0];
   }
   return out;
 }
