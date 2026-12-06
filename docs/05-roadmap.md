@@ -3746,7 +3746,9 @@ prochaine collecte des marchés.
 Cartofriches, l'inventaire national des friches du Cerema, sous Licence
 ouverte 2.0, lu sur l'API Données foncières (`apidf-preprod.cerema.fr`)
 département par département (`scripts/friches-emettre.ts`) : 32 729 sites le
-6 décembre. Le site cartofriches.cerema.fr refuse les robots ; la collecte ne
+6 décembre, 31 756 unités foncières dans 9 902 communes une fois les doubles
+signalements réunis ; un site marqué « A supprimer » par le Cerema est écarté,
+et les collectivités d'outre-mer, que l'API refuse, ne sont pas lues. Le site cartofriches.cerema.fr refuse les robots ; la collecte ne
 le parcourt pas, la page y renvoie par un lien. Sur la page de commune, à côté
 des sols pollués : le statut (avec projet, sans projet, potentielle,
 reconvertie), le type, la source et la surface de l'unité foncière, sans nom

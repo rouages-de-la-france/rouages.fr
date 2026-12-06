@@ -69,7 +69,8 @@ const nonVerifie = (source: string) => /non v[ée]rifi[ée]/i.test(source);
  * `commune` ramène un code au découpage en vigueur, ou rien.
  */
 export function ranger(sites: SiteBrut[], commune: (brut: string) => string | undefined): Omit<Friches, 'maj'> & { sansCommune: number; doublons: number } {
-  const statuts = [...new Set(sites.map((s) => (s.site_statut ?? '').trim()).filter(Boolean))].sort(
+  // « A supprimer » : un site que le Cerema a marqué pour être retiré (un seul le 6 décembre 2026).
+  const statuts = [...new Set(sites.map((s) => (s.site_statut ?? '').trim()).filter((s) => s && !/supprimer/i.test(s)))].sort(
     (a, b) => (ORDRE_STATUTS.indexOf(a) + 1 || 99) - (ORDRE_STATUTS.indexOf(b) + 1 || 99) || a.localeCompare(b, 'fr'),
   );
   const types = [...new Set(sites.map((s) => (s.site_type ?? '').trim()).filter((t) => t && t !== 'inconnu'))].sort((a, b) => a.localeCompare(b, 'fr'));
@@ -125,7 +126,8 @@ export async function collecterFriches(json: <T>(url: string) => Promise<T>, dir
   };
   const sites: SiteBrut[] = [];
   const vus = new Set<string>();
-  for (const dep of departementsFrance()) {
+  // Les 101 départements : l'API refuse les collectivités d'outre-mer (975 répond 403).
+  for (const dep of departementsFrance().filter((d) => d.length === 2 || /^97[1-46]$/.test(d))) {
     let url: string | null = `${API}?${new URLSearchParams({ coddep: dep, page_size: String(PAGE) })}`;
     let annonce = 0;
     let lus = 0;
