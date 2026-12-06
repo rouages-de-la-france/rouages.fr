@@ -3727,6 +3727,20 @@ leur est rattaché que par son SIRET, jamais par le nom.
 `attributions.json` de 5,6 à 8,6 Mo ; la collecte relit au répertoire
 98 637 titulaires au lieu de 75 030, et 2 490 SIRET d'acheteurs de plus.
 
+**Ce que chaque acheteur commande, par division CPV** (6 décembre 2026). Les
+marchés d'une commune ou d'un groupement sont comptés par division du code
+CPV déclaré — ses deux premiers chiffres —, sous l'intitulé que lui donne
+l'annexe I du règlement (CE) n° 213/2008 (`src/vues/divisions-cpv.ts`) : les
+quatre plus fréquentes nommées, les autres comptées, et ceux dont le code ne
+se lit pas. Compté comme le total de l'acheteur, ligne par ligne, et jamais
+en montants. Le partage en travaux, fournitures et services n'est pas fait :
+le règlement ne le fait pas par division. Le code reste celui de l'acheteur :
+au Mayet-de-Montagne, 9 marchés sur 12 en « Travaux de construction », mais
+des travaux de voirie de juillet 2026 rangés en division 90, et un tracteur
+déclaré « INX 29370000-3 », une division que la nomenclature de 2008 n’a pas, compté sans
+code lisible. Le décompte (`d` dans `dep/XX-marches.json`) arrive avec la
+prochaine collecte des marchés.
+
 ### Les lieux culturels — en attente de la prochaine ingestion
 
 Sur la page de chaque commune, onglet « Environnement et patrimoine » : les

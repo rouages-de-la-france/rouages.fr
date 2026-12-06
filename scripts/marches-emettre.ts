@@ -263,6 +263,12 @@ export interface Marches {
   suites: Map<string, Marche[]>;
   /** SIREN -> nombre total de marchés notifiés depuis `DEPUIS`, avant troncature. */
   totaux: Map<string, number>;
+  /**
+   * SIREN -> combien de ces marchés dans chaque division CPV (les deux premiers
+   * chiffres du code), comptés comme `totaux` : un marché sans code lisible
+   * n'est dans aucune division.
+   */
+  divisions: Map<string, Map<string, number>>;
   /** SIREN -> ses marchés à échéance dans la fenêtre, du plus proche au plus lointain. */
   echeances: Map<string, Echeance[]>;
   /** SIREN -> ses marchés notifiés depuis `recentsDepuis`, du plus récent au plus ancien. */
@@ -506,6 +512,7 @@ export async function collecterMarches(
   // date. Les afficher sept fois ferait passer une commande pour sept.
   const brut = new Map<string, Map<string, Attribution & { fin?: string }>>();
   const totaux = new Map<string, number>();
+  const divisions = new Map<string, Map<string, number>>();
   const parSiret = new Map<string, Map<string, number>>();
   const inconnues = new Set<string>();
   // Les titulaires de chaque marché regroupé : un SIREN, ou « ? » pour un
@@ -564,6 +571,12 @@ export async function collecterMarches(
       titulaires.set(m.get(cle)!, new Set(ids));
     }
     totaux.set(siren, (totaux.get(siren) ?? 0) + 1);
+    const division = cpv(l.codecpv).cpv?.slice(0, 2);
+    if (division) {
+      const d = divisions.get(siren) ?? new Map<string, number>();
+      d.set(division, (d.get(division) ?? 0) + 1);
+      divisions.set(siren, d);
+    }
   }
 
   // Les autres lots de la même consultation : même acheteur, même jour, même
@@ -727,6 +740,7 @@ export async function collecterMarches(
     parAcheteur,
     suites,
     totaux,
+    divisions,
     echeances,
     recents,
     recentsDepuis,
@@ -774,17 +788,21 @@ export function ecrireMarches(
   /** Le département puis la région : `echelonsDuDepartement(dep)`. */
   echelons: string[] = [],
 ): number {
-  const h: Record<string, { n: number; m: Marche[]; s?: string; ne?: number; e?: Echeance[] }> = {};
+  const h: Record<string, { n: number; m: Marche[]; s?: string; ne?: number; e?: Echeance[]; d?: [string, number][] }> = {};
   let n = 0;
   for (const siren of [...new Set([...sirens, ...echelons])].sort()) {
     const liste = marches.parAcheteur.get(siren);
     if (!liste || liste.length === 0) continue;
     const ech = marches.echeances.get(siren) ?? [];
     const siret = marches.sirets.get(siren);
+    // Les divisions CPV, de la plus fréquente à la plus rare : ce que
+    // l'acheteur commande, compté en marchés et jamais en montants.
+    const d = [...(marches.divisions.get(siren) ?? [])].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
     h[siren] = {
       n: marches.totaux.get(siren) ?? liste.length,
       m: liste,
       ...(siret ? { s: siret } : {}),
+      ...(d.length > 0 ? { d } : {}),
       ...(ech.length > 0 ? { ne: ech.length, e: ech.slice(0, ECHEANCES) } : {}),
     };
     n++;

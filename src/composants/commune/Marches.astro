@@ -21,6 +21,7 @@ import type { Rapprochement } from '../../modele/recoupements.ts';
 import { moisAnnee, montantCourt } from '../../vues/graphiques.ts';
 import { procedureAffichee } from '../../vues/sigles-marches.ts';
 import { detailMarcheHtml } from '../../vues/detail-marche.ts';
+import { DIVISIONS_CPV } from '../../vues/divisions-cpv.ts';
 
 interface Props {
   liste: AcheteurMarches[];
@@ -57,6 +58,23 @@ const detail = (m: AcheteurMarches['liste'][number]) => [
 // s'affiche « février » partout à l'ouest de Greenwich.
 const mois = (aaaamm: string) => moisAnnee(`${aaaamm}-15`) ?? aaaamm;
 const AFFICHEES = 12;
+/**
+ * Ce que l'acheteur commande, par division du code CPV : les plus fréquentes
+ * nommées, les autres comptées. En nombre de marchés, jamais en montants.
+ */
+const DIVISIONS_NOMMEES = 4;
+const natures = (a: AcheteurMarches) => {
+  const nommees = a.divisions.slice(0, DIVISIONS_NOMMEES);
+  const reste = a.divisions.slice(DIVISIONS_NOMMEES);
+  const nReste = reste.reduce((t, x) => t + x.n, 0);
+  const sansCode = a.total - a.divisions.reduce((t, x) => t + x.n, 0);
+  const nf = (n: number) => n.toLocaleString('fr-FR');
+  return [
+    ...nommees.map((x) => `${DIVISIONS_CPV[x.code] ?? `division ${x.code}`} : ${nf(x.n)}`),
+    ...(nReste > 0 ? [`${nf(nReste)} dans ${reste.length} autre${reste.length > 1 ? 's' : ''} division${reste.length > 1 ? 's' : ''}`] : []),
+    ...(sansCode > 0 ? [`${nf(sansCode)} sans code lisible`] : []),
+  ];
+};
 const echeances = liste
   .flatMap((a) => a.echeances)
   .sort((a, b) => a.fin.localeCompare(b.fin) || (b.montant ?? 0) - (a.montant ?? 0));
@@ -175,6 +193,12 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
             (a.total > a.liste.length ? `, les ${a.liste.length} plus récents` : '')}
         </span>
       </Titre>
+      {a.divisions.length > 0 && (
+        <p class="p-marche-natures">
+          <span class="p-marche-natures-titre">{'Ce qu’il commande, d’après le code CPV des marchés'}</span>
+          {natures(a).map((x) => <span>{x}</span>)}
+        </p>
+      )}
       <ul>
         {a.liste.map((m) => (
           <li>
@@ -228,6 +252,13 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
     </Groupe>
   );
 })}
+{liste.some((a) => a.divisions.length > 0) && (
+  <p class="p-strate">
+    {'Le code CPV est celui que l’acheteur a déclaré pour chaque marché, dans le vocabulaire commun aux marchés publics ' +
+      'européens ; ses deux premiers chiffres font la division, sous l’intitulé que lui donne le règlement (CE) n° 213/2008. ' +
+      'Les marchés sont comptés, pas leurs montants ; le code est celui que l’acheteur a choisi, la page ne le corrige pas.'}
+  </p>
+)}
 <p class="p-source-territoire">
   {'D’après les données essentielles de la commande publique, publiées par le ministère de l’Économie. ' +
     'Le titulaire y figure par son SIRET ; son nom vient du répertoire SIRENE, et chaque nom mène à sa ' +

@@ -226,6 +226,11 @@ export interface AcheteurMarches {
   echeances: EcheanceMarche[];
   /** Combien il en a dans la fenêtre, avant troncature. */
   totalEcheances: number;
+  /**
+   * Ses marchés par division CPV (deux chiffres), de la plus fréquente à la
+   * plus rare, comptés sur `total` ; vide avant le 6 décembre 2026.
+   */
+  divisions: { code: string; n: number }[];
 }
 
 /**
@@ -700,7 +705,7 @@ type MarchesDep = {
   com: Record<string, string>;
   /** Le département puis la région, quand ils ont des marchés. Absent avant le 9 octobre 2026. */
   echelons?: string[];
-  h: Record<string, { n: number; s?: string; m: MarcheBrut[]; ne?: number; e?: (MarcheBrut & { fin: string })[] }>;
+  h: Record<string, { n: number; s?: string; m: MarcheBrut[]; ne?: number; e?: (MarcheBrut & { fin: string })[]; d?: [string, number][] }>;
 };
 interface FichierFlux {
   annees: number[];
@@ -1094,6 +1099,7 @@ function acheteurMarches(d: MarchesDep, siren: string, nom: string, natureLibell
     liste: e.m.map(lire),
     echeances: (e.e ?? []).map((m) => ({ ...lire(m), fin: m.fin, acheteur: nom })),
     totalEcheances: e.ne ?? 0,
+    divisions: (e.d ?? []).map(([code, n]) => ({ code, n })),
   };
 }
 
