@@ -24,7 +24,12 @@
  *   — Auvergne-Rhône-Alpes : les contours des 13 GAL de 2023-2027
  *     (Licence ouverte 2.0), sur le service WFS du CRAIG pour la Région. Les
  *     métropoles en sont exclues. Les noms sont en capitales, tels que la
- *     couche les écrit.
+ *     couche les écrit ;
+ *   — Grand Est : les contours des 35 GAL (Licence ouverte), sur le service
+ *     WFS de DataGrandEst pour la Région, fusion des communes de GéoFLA 2016.
+ *     La fiche ne dit pas la programmation : 31 noms sont ceux que LEADER
+ *     France publie pour 2023-2027, et Localtis compte 35 GAL dans la région
+ *     pour 2023-2027 (13 octobre 2023).
  *
  * Chaque région est facultative : celle qui échoue n'emporte pas les autres.
  *
@@ -86,6 +91,22 @@ export const REGIONS = {
       }),
     licence: 'Licence ouverte 2.0',
     deps: ['01', '03', '07', '15', '26', '38', '42', '43', '63', '69', '73', '74'],
+  },
+  '44': {
+    nom: 'Grand Est',
+    jeu: 'FR-200052264-GAL_Grand_Est',
+    url:
+      'https://www.datagrandest.fr/geoserver/region-grand-est/ows?' +
+      new URLSearchParams({
+        service: 'WFS',
+        version: '2.0.0',
+        request: 'GetFeature',
+        typeNames: 'region-grand-est:gal',
+        outputFormat: 'application/json',
+        srsName: 'EPSG:4326',
+      }),
+    licence: 'Licence ouverte (Etalab, 2011)',
+    deps: ['08', '10', '51', '52', '54', '55', '57', '67', '68', '88'],
   },
 } as const;
 
@@ -194,9 +215,9 @@ export async function collecterLeader(
     dire(`LEADER : Hauts-de-France non lus (${(e as Error).message}).`);
   }
 
-  // Pays de la Loire et Normandie : les contours des GAL, croisés avec ceux des communes.
+  // Les autres régions : les contours des GAL, croisés avec ceux des communes.
   let contours: ReturnType<typeof contoursDesCommunes> | null = null;
-  const parContours = async (reg: '52' | '28' | '84', fichier: string, nomDe: (p: Record<string, unknown>) => string, prefixe: string, minimum = 15) => {
+  const parContours = async (reg: '52' | '28' | '84' | '44', fichier: string, nomDe: (p: Record<string, unknown>) => string, prefixe: string, minimum = 15) => {
     const r = REGIONS[reg];
     try {
       const vers = join(cache, `leader-${fichier}-${jour}.geojson`);
@@ -247,6 +268,10 @@ export async function collecterLeader(
   }, '');
   // Treize grands GAL depuis 2023, un ou deux par département.
   await parContours('84', 'auvergne-rhone-alpes', (p) => String(p.GAL_2327 ?? ''), '', 12);
+  // Trente-cinq GAL, sous leur libellé en capitales ; la couche ne dit pas sa
+  // programmation, mais 31 de ses noms sont ceux que LEADER France donne pour
+  // 2023-2027, et 35 est le nombre de GAL de la région pour 2023-2027.
+  await parContours('44', 'grand-est', (p) => String(p.lib_gal ?? ''), '', 30);
 
   if (Object.keys(regions).length === 0) {
     return indisponible(dire, 'LEADER : aucune région lue, on garde l’ingestion précédente.');

@@ -3935,12 +3935,30 @@ dans le GAL « des Terroirs bourbonnais », avec Vichy et Moulins.
 Le tour des autres régions (même jour) : la Bourgogne-Franche-Comté et la
 Corse ne publient que leurs GAL de 2014-2020 ; le Grand Est publie 35 GAL
 sous Licence ouverte, dont les noms correspondent à ceux de 2023-2027, mais
-avec des métadonnées de 2016-2019 — la programmation n'est pas confirmée ;
+avec des métadonnées de 2016-2019 — la programmation n'est pas confirmée
+(voir plus bas : elle l'a été le 6 décembre) ;
 le Centre-Val de Loire (23 GAL, « périmètre de candidature 2023-2027 ») et
 la Nouvelle-Aquitaine (54 GAL) ont des services cartographiques publics
 sans licence nommée, et le second ne dit pas sa programmation. Rien de
 trouvé pour l'Île-de-France, la Bretagne, l'Occitanie, PACA et les
 outre-mer.
+
+**LEADER dans le Grand Est** (6 décembre 2026). La couche
+`region-grand-est:gal` de DataGrandEst (fiche `FR-200052264-GAL_Grand_Est`,
+Licence ouverte Etalab, mise à jour quotidienne, fiche datée du 3 décembre
+2026) ne dit pas sa programmation ; elle se recoupe de deux côtés. Ses 35
+GAL sont le nombre que la Banque des Territoires (Localtis, 13 octobre 2023)
+donne pour la région en 2023-2027 ; 31 de ses noms sont ceux de la carte
+2023-2027 de LEADER France, qui n'en montre que 31 ; les quatre autres sont
+Alsace centrale, Pays de Briey, Épernay et Plaine des Vosges. Les contours sont tracés sur GéoFLA 2016 : croisés par
+le point intérieur, 3 892 communes. La population de nos communes, pour les
+dix-sept GAL entièrement lus dans les Ardennes, l'Aube, la Marne, la Meuse et
+les Vosges que LEADER France chiffre, est à moins de 6 % de la sienne pour
+quatorze d'entre eux ; trois s'en écartent (Pays d'Épinal, 134 000 contre 168 000 ;
+Cœur de Lorraine, 25 000 contre 35 000 ; PNR des Ardennes, 58 000 contre
+86 000 pour un GAL « Ardennes ») — un périmètre redessiné depuis 2016 ou un
+chiffre de candidature, que la page ne tranche pas. La Normandie était déjà
+lue (14 novembre).
 
 **Rouages Pro dans l'en-tête, et une page « Participer »** (16 novembre
 2026, demande du mainteneur). Un menu discret, « Rouages Pro », ouvert au
