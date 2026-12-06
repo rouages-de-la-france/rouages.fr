@@ -1122,6 +1122,12 @@ async function principal() {
   );
   if (instructions) grise(`${ecrireInstructions(SORTIE, instructions)} départements d’instructions des sols pollués écrits.`);
 
+  // Les friches de Cartofriches (Cerema), lues département par département sur
+  // l'API Données foncières : collecte facultative, comme les autres.
+  const { collecterFriches, ecrireFriches } = await import('./friches-emettre.ts');
+  const friches = await tenter('Friches (Cartofriches)', () => collecterFriches(lireJson as <T>(url: string) => Promise<T>, grise));
+  if (friches) grise(`${ecrireFriches(SORTIE, friches)} départements de friches écrits.`);
+
   // Les départements de l'ingestion précédente : l'index de celle-ci n'est
   // écrit que plus bas, et l'ADEME s'interroge département par département.
   const { collecterDpe, ecrireDpe } = await import('./dpe-emettre.ts');

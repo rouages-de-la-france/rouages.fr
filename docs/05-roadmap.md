@@ -3741,6 +3741,27 @@ déclaré « INX 29370000-3 », une division que la nomenclature de 2008 n’a p
 code lisible. Le décompte (`d` dans `dep/XX-marches.json`) arrive avec la
 prochaine collecte des marchés.
 
+### Les friches (6 décembre 2026)
+
+Cartofriches, l'inventaire national des friches du Cerema, sous Licence
+ouverte 2.0, lu sur l'API Données foncières (`apidf-preprod.cerema.fr`)
+département par département (`scripts/friches-emettre.ts`) : 32 729 sites le
+6 décembre, 31 756 unités foncières dans 9 902 communes une fois les doubles
+signalements réunis ; un site marqué « A supprimer » par le Cerema est écarté,
+et les collectivités d'outre-mer, que l'API refuse, ne sont pas lues. Le site cartofriches.cerema.fr refuse les robots ; la collecte ne
+le parcourt pas, la page y renvoie par un lien. Sur la page de commune, à côté
+des sols pollués : le statut (avec projet, sans projet, potentielle,
+reconvertie), le type, la source et la surface de l'unité foncière, sans nom
+de site (voir `docs/07-risques.md`). Deux sources signalent parfois le même
+terrain : les sites d'une commune aux mêmes parcelles sont comptés une fois.
+Au Mayet-de-Montagne, cinq sites pour quatre unités foncières : une friche
+sans projet de l'étude de l'ADEME de 2021 (3,5 ha, la même que l'ancienne
+carrière de granite de BASIAS) et trois friches potentielles tirées de
+BASIAS sans vérification du Cerema (ancienne carrière du Bizin, ancienne
+décharge communale, ancienne carrière de granite). Dans l'Allier, 247 des
+449 sites sont des friches potentielles non vérifiées : la page le dit, pour
+qu'on n'y lise pas un constat d'abandon.
+
 ### Les lieux culturels — en attente de la prochaine ingestion
 
 Sur la page de chaque commune, onglet « Environnement et patrimoine » : les

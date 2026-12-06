@@ -126,6 +126,7 @@ import Production from '../../composants/commune/Production.astro';
 import Monuments from '../../composants/commune/Monuments.astro';
 import Culture from '../../composants/commune/Culture.astro';
 import SolsPollues from '../../composants/commune/SolsPollues.astro';
+import Friches from '../../composants/commune/Friches.astro';
 import Installations from '../../composants/commune/Installations.astro';
 import Lieux from '../../composants/commune/Lieux.astro';
 import Hebergements from '../../composants/commune/Hebergements.astro';
@@ -410,6 +411,7 @@ const sommaire: [string, string, unknown][] = [
   ['risques', 'Les risques', risquesMontres],
   ['installations', 'Les installations classées', vie.installations],
   ['sols-pollues', 'Les sols pollués', vie.solsPollues],
+  ['friches', 'Les friches', vie.friches],
   ['logement-social', 'Le logement social', plus.sru],
   ['marches', 'Les marchés', plus.marches.length > 0],
   ['deliberations', 'Les délibérations', plus.deliberations.length > 0],
@@ -496,7 +498,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   {
     id: 'environnement',
     nom: 'Environnement et patrimoine',
-    blocs: ['risques', 'installations', 'sols-pollues', 'secheresse', 'baignade', 'nature', 'forets', 'production', 'culture', 'monuments', 'a-voir', 'hebergements'],
+    blocs: ['risques', 'installations', 'sols-pollues', 'friches', 'secheresse', 'baignade', 'nature', 'forets', 'production', 'culture', 'monuments', 'a-voir', 'hebergements'],
   },
   { id: 'suivre', nom: 'Suivre la commune', blocs: ['journal', 'ailleurs'] },
 ];
@@ -1077,6 +1079,13 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       <section id="sols-pollues">
         <h2 class="badge">Les sites et sols pollués</h2>
         <SolsPollues s={vie.solsPollues} />
+      </section>
+    )}
+
+    {vie.friches && (
+      <section id="friches">
+        <h2 class="badge">Les friches</h2>
+        <Friches f={vie.friches} />
       </section>
     )}
 

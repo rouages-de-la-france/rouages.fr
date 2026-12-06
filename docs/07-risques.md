@@ -321,6 +321,17 @@ s'inscrit par le code de l'instruction sous `sites` dans `retraits.yaml`. Le
 nom publié est presque toujours celui d'un site (« Remblai uranifère »,
 « Ancienne décharge ») plutôt que d'un exploitant.
 
+**Les friches de Cartofriches (Cerema)**, ajoutées le 6 décembre 2026
+(`scripts/friches-emettre.ts`) : **aucun nom n'est repris.** Le nom d'un site
+y reprend une ancienne raison sociale de BASIAS (« Ent. … »), un titre de
+dossier du Fonds friches (« friche : Maison … ») ou celui d'une étude, et il
+contient parfois le nom d'une personne, sans SIRET qui permette de relire sa
+diffusion. Le propriétaire, que la fiche détaillée donne en clair pour une
+personne morale et masque pour une personne physique, n'est pas repris non
+plus, ni les références cadastrales, qui permettraient de le retrouver, ni le
+producteur de la fiche. Restent l'identifiant, le statut, le type, la source
+et la surface de l'unité foncière, avec un lien vers la fiche du Cerema.
+
 Le nom de l'exploitant est repris tel que le registre le publie, anciennes
 entreprises comprises : c'est la trace historique que la CASIAS est faite
 pour garder (décision du mainteneur, 8 octobre 2026). Deux exceptions :
