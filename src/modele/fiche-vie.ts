@@ -205,6 +205,8 @@ type SolsPolluesDep = {
 const solsPolluesDep = parDepartement<SolsPolluesDep>('sols-pollues');
 type InstructionsSspDep = { maj: string; statuts: string[]; c: Record<string, [string, string | null, number, string][]> };
 const instructionsSspDep = parDepartement<InstructionsSspDep>('instructions-ssp');
+type FrichesDep = { maj: string; statuts: string[]; types: string[]; sources: string[]; c: Record<string, [string, number, number, number, number | null][]> };
+const frichesDep = parDepartement<FrichesDep>('friches');
 type IcpeDep = {
   maj: string;
   regimes: string[];
@@ -807,6 +809,16 @@ export interface SolsPollues {
   majInstructions: string | null;
 }
 
+/**
+ * Les friches que Cartofriches (Cerema) recense dans la commune, une unité
+ * foncière comptée une fois. Null quand le fichier du département manque ;
+ * une liste vide quand la commune n'en a pas.
+ */
+export interface Friches {
+  sites: { id: string; statut: string; type: string | null; source: string | null; surface: number | null; fiche: string }[];
+  maj: string;
+}
+
 /** Les projets de la politique de cohésion localisés dans la commune, d'après Kohesio, période par période. */
 export interface Europe {
   /** 2021-2027 d'abord, puis 2014-2020. */
@@ -1286,6 +1298,7 @@ export interface ComplementsVie {
   monuments: Monuments | null;
   culture: Culture | null;
   solsPollues: SolsPollues | null;
+  friches: Friches | null;
   mairies: Mairies | null;
   europe: Europe | null;
   installations: Installations | null;
@@ -1846,6 +1859,22 @@ function mairies(c: CommuneFiche): Mairies | null {
       precision: precision || null,
       fiche: fiche || null,
       applis: (applis ?? []).map(([n, url, nature]) => ({ nom: n, url, nature })),
+    })),
+    maj: d.maj,
+  };
+}
+
+function friches(c: CommuneFiche): Friches | null {
+  const d = frichesDep.get(c.dep);
+  if (!d) return null;
+  return {
+    sites: (d.c[c.code] ?? []).map(([id, statut, type, source, surface]) => ({
+      id,
+      statut: d.statuts[statut] ?? '',
+      type: type >= 0 ? (d.types[type] ?? null) : null,
+      source: source >= 0 ? (d.sources[source] ?? null) : null,
+      surface,
+      fiche: `https://cartofriches.cerema.fr/?site=${encodeURIComponent(id)}`,
     })),
     maj: d.maj,
   };
@@ -2460,6 +2489,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     monuments: monuments(c),
     culture: culture(c),
     solsPollues: solsPollues(c),
+    friches: friches(c),
     mairies: mairies(c),
     europe: europe(c),
     installations: installations(c),

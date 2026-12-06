@@ -1060,6 +1060,14 @@ surveillances:
     ressource: "SSP_INSTR_GE_POINT"
     lien: od-brgm-instructions-ssp
 
+  - id: cerema-cartofriches
+    nom: "Cerema — Cartofriches, inventaire national des friches"
+    alimente: "les friches de la commune, leur statut et la source qui les a signalées"
+    type: disponibilite
+    licence: licence-ouverte-2.0
+    url: "https://apidf-preprod.cerema.fr/cartofriches/friches/?code_insee=03165"
+    lien: od-cerema-cartofriches
+
   # Ajoutées du 17 au 20 novembre 2026.
   - id: lovac
     nom: "LOVAC — logements vacants du parc privé"

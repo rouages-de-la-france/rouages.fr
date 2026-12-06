@@ -1,0 +1,64 @@
+---
+/**
+ * Les friches de la commune, d'après Cartofriches (Cerema) : le statut tel que
+ * le Cerema l'écrit, le type, la source qui a signalé le site et la surface de
+ * l'unité foncière. Pas de nom de site : la liste n'en garantit aucun sans nom
+ * de personne (voir `scripts/friches-emettre.ts`).
+ */
+import type { Friches } from '../../modele/fiche-vie.ts';
+
+interface Props {
+  f: Friches;
+}
+const { f } = Astro.props;
+const MONTRES = 20;
+const nf = (v: number) => v.toLocaleString('fr-FR');
+const n = f.sites.length;
+const statuts = [...new Set(f.sites.map((x) => x.statut))];
+/** « friche sans projet » → « sans projet », accordé au nombre. */
+const court = (statut: string, k: number) => {
+  const s = statut.replace(/^friche\s+/i, '');
+  return k > 1 ? s.replace(/^(potentielle|reconvertie)$/, '$1s') : s;
+};
+const majuscule = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+const surface = (ha: number) => `unité foncière de ${ha.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} ha`;
+const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+{n === 0 ? (
+  <p class="mesure">
+    Aucune friche de la commune n’est recensée dans Cartofriches. L’inventaire ne dit que ce qui lui a été
+    signalé&nbsp;: un terrain abandonné peut lui avoir échappé.
+  </p>
+) : (
+  <>
+    <p class="mesure">
+      {`${nf(n)} friche${n > 1 ? 's' : ''} recensée${n > 1 ? 's' : ''} par le Cerema : ` +
+        statuts.map((s) => {
+          const k = f.sites.filter((x) => x.statut === s).length;
+          return `${nf(k)} ${court(s, k)}`;
+        }).join(', ') +
+        '.'}
+    </p>
+    <ul class="c-structures">
+      {f.sites.slice(0, MONTRES).map((x) => (
+        <li>
+          <a href={x.fiche} target="_blank" rel="noopener">{majuscule(x.statut)}</a>
+          <span class="v-nature">
+            {[x.type, x.surface !== null ? surface(x.surface) : null, x.source].filter(Boolean).join(' · ')}
+          </span>
+        </li>
+      ))}
+    </ul>
+    {n > MONTRES && <p class="p-strate">{`Et ${nf(n - MONTRES)} autres, sur Cartofriches.`}</p>}
+    <p class="p-strate">
+      Le statut et la source sont repris tels que le Cerema les publie&nbsp;; une source «&nbsp;non vérifiée par
+      le Cerema&nbsp;» signale un site des anciens inventaires d’activités, pas un terrain dont on sait qu’il est
+      abandonné. La surface est celle de l’unité foncière qui porte le site, pas forcément celle de la friche. Un
+      même terrain signalé par deux sources est compté une fois. Le nom du site n’est pas repris&nbsp;: il est sur
+      la fiche.
+    </p>
+  </>
+)}
+<p class="p-source-territoire">
+  {`D’après Cartofriches, l’inventaire national des friches du Cerema (« Cerema, Cartofriches », Licence ouverte 2.0), téléchargé le ${jour(f.maj)}.`}
+</p>
