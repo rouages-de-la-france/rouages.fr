@@ -80,6 +80,7 @@ import Forets from '../../composants/commune/Forets.astro';
 import Zfe from '../../composants/commune/Zfe.astro';
 import Marche from '../../composants/commune/Marche.astro';
 import Agriculture from '../../composants/commune/Agriculture.astro';
+import Terres from '../../composants/commune/Terres.astro';
 import Votes from '../../composants/commune/Votes.astro';
 import Sols from '../../composants/commune/Sols.astro';
 import ChambreComptes from '../../composants/ChambreComptes.astro';
@@ -456,6 +457,7 @@ const sommaire: [string, string, unknown][] = [
   ['carburants', 'Les stations-service', vie.carburants],
   ['recharge', 'Recharge et covoiturage', vie.recharge],
   ['agriculture', 'L’agriculture', vie.agriculture],
+  ['terres', 'Les terres cultivées', vie.terres],
   ['bio', 'L’agriculture biologique', vie.bio],
   ['appellations', 'Les appellations', vie.appellations],
   ['ailleurs', 'Ailleurs', true],
@@ -487,7 +489,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   {
     id: 'habitants',
     nom: 'Habitants et économie',
-    blocs: ['habitants', 'niveaux', 'travail', 'france-travail', 'entreprises', 'zones-activite', 'representants', 'associations', 'agriculture', 'bio', 'appellations'],
+    blocs: ['habitants', 'niveaux', 'travail', 'france-travail', 'entreprises', 'zones-activite', 'representants', 'associations', 'agriculture', 'terres', 'bio', 'appellations'],
   },
   {
     id: 'logement',
@@ -1488,6 +1490,13 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       <section id="agriculture">
         <h2 class="badge">Sa surface agricole</h2>
         <Agriculture a={vie.agriculture} />
+      </section>
+    )}
+
+    {vie.terres && (
+      <section id="terres">
+        <h2 class="badge">Ses terres cultivées</h2>
+        <Terres t={vie.terres} />
       </section>
     )}
 
