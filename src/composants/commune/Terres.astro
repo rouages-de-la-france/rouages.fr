@@ -1,0 +1,35 @@
+---
+/**
+ * Les surfaces agricoles déclarées dans la commune, par groupe de cultures,
+ * d'après le registre parcellaire graphique (RPG) de l'IGN. À l'inverse du
+ * recensement agricole, compté au siège de l'exploitation, c'est la terre
+ * qui est comptée là où elle est. Voir `scripts/rpg-emettre.ts`.
+ */
+import type { Terres } from '../../modele/fiche-vie.ts';
+
+interface Props {
+  t: Terres;
+}
+const { t } = Astro.props;
+const ha = (v: number) => `${(v < 10 ? Math.round(v * 10) / 10 : Math.round(v)).toLocaleString('fr-FR')} ha`;
+const pc = (v: number) => (v / t.ha < 0.005 ? 'moins de 1 %' : `${Math.round((v / t.ha) * 100).toLocaleString('fr-FR')} %`);
+// Les groupes de moins d'un pour cent sont réunis.
+const visibles = t.groupes.filter((g) => g.ha / t.ha >= 0.01);
+const reste = t.groupes.filter((g) => g.ha / t.ha < 0.01).reduce((s, g) => s + g.ha, 0);
+---
+<p class="mesure">
+  {`${ha(t.ha)} de terres agricoles étaient déclarées dans la commune à la PAC en ${t.millesime}, en ${t.parcelles.toLocaleString('fr-FR')} parcelle${t.parcelles > 1 ? 's' : ''}` +
+    (t.bio > 0 ? `, dont ${ha(t.bio)} en agriculture biologique (${pc(t.bio)}).` : '.')}
+</p>
+<ul class="c-structures">
+  {visibles.map((g) => <li>{`${g.nom} : ${ha(g.ha)} (${pc(g.ha)})`}</li>)}
+  {reste > 0 && <li>{`Autres cultures, chacune sous 1 % : ${ha(reste)}`}</li>}
+</ul>
+<p class="p-strate">
+  Ce sont les parcelles que les exploitants ont déclarées pour les aides de la politique agricole commune, comptées dans la
+  commune où elles se trouvent, quel que soit le siège de l’exploitation&nbsp;; une parcelle à cheval sur deux communes
+  compte entière dans celle qui en a le centre. Une terre cultivée sans demande d’aide n’y figure pas.
+</p>
+<p class="p-source-territoire">
+  {`D’après le registre parcellaire graphique ${t.millesime} de l’IGN (Licence ouverte 2.0), tiré des déclarations de la PAC.`}
+</p>

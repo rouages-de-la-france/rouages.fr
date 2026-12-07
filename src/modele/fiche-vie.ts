@@ -111,6 +111,8 @@ const dvfDep = parDepartement<DvfDep>('dvf');
 const ipsDep = parDepartement<IpsDep>('ips');
 const delinquanceDep = parDepartement<DelinquanceDep>('delinquance');
 const agricultureDep = parDepartement<AgricultureDep>('agriculture');
+type RpgDep = { m: string; groupes: Record<string, string>; c: Record<string, [number, number, number, [number, number][]]> };
+const rpgDep = parDepartement<RpgDep>('rpg');
 const energieDep = parDepartement<EnergieDep>('energie');
 export type Participation = [number, number, number, number, number];
 /** Les premiers candidats ou listes [libellé, voix], les voix des autres, le nombre de circonscriptions. */
@@ -546,6 +548,16 @@ export interface Agriculture {
   prairies: number;
   permanentes: number;
   maj: string;
+}
+
+/** Les surfaces agricoles déclarées dans la commune, d'après le RPG de l'IGN (`scripts/rpg-emettre.ts`). */
+export interface Terres {
+  millesime: string;
+  /** En hectares. */
+  ha: number;
+  bio: number;
+  parcelles: number;
+  groupes: { nom: string; ha: number }[];
 }
 
 export interface FiliereEnergie {
@@ -1311,6 +1323,7 @@ export interface ComplementsVie {
   police: Police | null;
   cantines: Cantines | null;
   agriculture: Agriculture | null;
+  terres: Terres | null;
   energie: Energie | null;
   votes: Votes | null;
   artificialisation: Artificialisation | null;
@@ -1598,6 +1611,14 @@ function agriculture(c: CommuneFiche): Agriculture | null {
   if (!d || !x) return null;
   const [sau, cereales, prairies, permanentes] = x;
   return { recensement: d.recensement, sau, cereales, prairies, permanentes, maj: d.maj };
+}
+
+function terres(c: CommuneFiche): Terres | null {
+  const d = rpgDep.get(c.dep);
+  const x = d?.c[c.code];
+  if (!d || !x) return null;
+  const [ha, bio, parcelles, groupes] = x;
+  return { millesime: d.m, ha, bio, parcelles, groupes: groupes.map(([g, h]) => ({ nom: d.groupes[String(g)] ?? '', ha: h })) };
 }
 
 function filiere(x: FiliereLigne | null): FiliereEnergie | null {
@@ -2538,6 +2559,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     police: police(c),
     cantines: cantines(c),
     agriculture: agriculture(c),
+    terres: terres(c),
     energie: energie(c),
     votes: votes(c),
     artificialisation: artificialisation(c),

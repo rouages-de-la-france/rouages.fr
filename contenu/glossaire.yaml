@@ -222,6 +222,12 @@ sigles:
     definition: "La politique agricole de l'Union : aides aux revenus des agriculteurs (premier pilier) et développement rural, par le FEADER (second pilier)."
     liens: [psn-feader-regions]
 
+  - id: sigle-rpg
+    sigle: RPG
+    developpe: "Registre parcellaire graphique"
+    definition: "La carte des parcelles agricoles que les exploitants déclarent chaque année pour les aides de la PAC, publiée par l'IGN avec la culture de chaque parcelle, sans le nom de l'exploitant."
+    liens: [od-ign-rpg]
+
   - id: sigle-feaga
     sigle: FEAGA
     developpe: "Fonds européen agricole de garantie"

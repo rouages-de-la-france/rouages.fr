@@ -3784,6 +3784,28 @@ entreprises, une donnée fiscale, et la loi n'impose pas de le publier. La
 page le dit. Quand une intercommunalité publie son inventaire en données
 ouvertes, il faudra le préférer pour son territoire.
 
+### Les terres cultivées (7 décembre 2026)
+
+Le registre parcellaire graphique de l'IGN, tiré des déclarations de la PAC
+(Licence ouverte 2.0), lu région par région en GeoPackage
+(`scripts/rpg-emettre.ts`) : chaque parcelle compte, par sa surface déclarée,
+dans la commune qui contient le barycentre de son contour, sous son groupe de
+cultures (les 24 groupes de la table de référence de l'IGN), avec la part en
+agriculture biologique. Sur la page de commune, après la surface agricole du
+recensement : celle-ci compte au siège de l'exploitation, le RPG là où est la
+terre. Le millésime 2025 (campagne PAC 2025) : en Auvergne-Rhône-Alpes,
+1 329 756 parcelles, 3 059 950 ha dans 4 008 communes, 21 952 ha (0,7 %)
+hors des contours simplifiés des communes de la région. Au
+Mayet-de-Montagne, 1 497,7 ha en 572 parcelles, dont 1 172,3 ha de
+prairies permanentes, 177,1 ha de prairies temporaires et 3,3 ha en bio ;
+le relevé par l'API Carto de l'IGN (parcelles qui touchent la commune) donnait
+1 494 ha le 6 décembre. Seule l'archive des parcelles est extraite (les îlots
+et les surfaces non agricoles pèsent 2,7 Go dans cette région) ; le calcul
+prend une minute par région et n'est refait qu'à un nouveau millésime. Le
+dernier millésime se cherche par le nom de la ressource `RPG_4-0__…` : si
+l'IGN change de version de produit, la veille le verra, et il faudra changer
+ce nom.
+
 ### Les contrôles sanitaires (7 décembre 2026)
 
 Alim'confiance, les résultats des contrôles officiels sanitaires que le

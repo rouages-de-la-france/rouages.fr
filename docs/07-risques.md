@@ -967,7 +967,8 @@ vers la fiche de l'annuaire des entreprises. Le nom est le libellé
 qu'Alim'confiance publie quand l'exploitant est une personne morale ou un
 entrepreneur individuel diffusible au répertoire SIRENE — c'est le plus
 souvent l'enseigne, que SIRENE diffuse aussi, et plus utile qu'un nom de
-personne pour reconnaître un commerce — ; le **SIREN seul** pour un
+personne pour reconnaître un commerce (choix confirmé par le mainteneur le
+7 décembre 2026 : c'est le nom que les gens connaissent) — ; le **SIREN seul** pour un
 entrepreneur en diffusion partielle, un SIREN inconnu de SIRENE ou une
 opposition. La commune est celle que le fichier donne à l'établissement.
 

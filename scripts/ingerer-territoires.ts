@@ -1352,6 +1352,13 @@ async function principal() {
   );
   if (couverture) grise(`${ecrireCouverture(SORTIE, couverture)} départements de couverture mobile écrits.`);
 
+  // Les surfaces agricoles déclarées (RPG de l'IGN), sur les mêmes contours ; recalculées seulement à un nouveau millésime.
+  const { collecterRpg, ecrireRpg } = await import('./rpg-emettre.ts');
+  const rpg = await tenter('Surfaces agricoles (RPG)', () =>
+    collecterRpg(SORTIE, async (url) => (await fetch(url, { signal: AbortSignal.timeout(60_000) }).catch(() => null))?.ok === true, telecharger, CACHE, grise),
+  );
+  if (rpg) grise(`${ecrireRpg(SORTIE, rpg)} départements de surfaces agricoles écrits.`);
+
   // Les habitants près d'un arrêt desservi et d'un généraliste : le carroyage, les arrêts que les horaires ont gardés, la base des équipements géolocalisée.
   const { collecterAcces, ecrireAcces } = await import('./acces-emettre.ts');
   const acces = await tenter('Habitants à distance', () => collecterAcces(SORTIE, telecharger, CACHE, grise));
