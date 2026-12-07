@@ -1128,6 +1128,14 @@ async function principal() {
   const friches = await tenter('Friches (Cartofriches)', () => collecterFriches(lireJson as <T>(url: string) => Promise<T>, grise));
   if (friches) grise(`${ecrireFriches(SORTIE, friches)} départements de friches écrits.`);
 
+  // Les zones d'activité de la BD TOPO, avec les établissements de SIRENE et
+  // les friches de Cartofriches qui tombent dans leur périmètre.
+  const { collecterZonesActivite, ecrireZonesActivite } = await import('./zones-activite-emettre.ts');
+  const zonesActivite = await tenter('Zones d’activité (BD TOPO)', () =>
+    collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, async (url) => (await obstine(url)).text(), grise),
+  );
+  if (zonesActivite) grise(`${ecrireZonesActivite(SORTIE, zonesActivite)} départements de zones d’activité écrits.`);
+
   // Les départements de l'ingestion précédente : l'index de celle-ci n'est
   // écrit que plus bas, et l'ADEME s'interroge département par département.
   const { collecterDpe, ecrireDpe } = await import('./dpe-emettre.ts');
@@ -1316,6 +1324,11 @@ async function principal() {
   const { collecterRge, ecrireRge } = await import('./rge-emettre.ts');
   const rge = await tenter('Entreprises RGE (ADEME)', () => collecterRge(SORTIE, lireJson, async (url) => (await obstine(url)).text(), grise));
   if (rge) grise(`${ecrireRge(SORTIE, rge)} départements d’entreprises RGE écrits.`);
+
+  // Les contrôles sanitaires d'Alim'confiance, nommés selon la même règle (décision du 7 décembre 2026).
+  const { collecterAlimconfiance, ecrireAlimconfiance } = await import('./alimconfiance-emettre.ts');
+  const alim = await tenter('Contrôles sanitaires (Alim’confiance)', () => collecterAlimconfiance(async (url) => (await obstine(url)).text(), grise));
+  if (alim) grise(`${ecrireAlimconfiance(SORTIE, alim)} départements de contrôles sanitaires écrits.`);
 
   // Les actes des préfectures, déjà lus par le workflow « Lecture des recueils d'actes » (donnees/raa/) : gratuit ici.
   const { emettreRaa } = await import('./raa-emettre.ts');

@@ -332,6 +332,18 @@ plus, ni les références cadastrales, qui permettraient de le retrouver, ni le
 producteur de la fiche. Restent l'identifiant, le statut, le type, la source
 et la surface de l'unité foncière, avec un lien vers la fiche du Cerema.
 
+**Les zones d'activité de la BD TOPO (IGN)**, ajoutées le 7 décembre 2026
+(`scripts/zones-activite-emettre.ts`) : le nom affiché est le toponyme que
+l'IGN donne à la zone (« Za de Mornier »), un nom de lieu. Dans le périmètre,
+les établissements de SIRENE et les friches de Cartofriches sont **comptés,
+jamais nommés** : aucun SIRET, aucune raison sociale, aucun nom de site. Seuls
+comptent les établissements dont SIRENE publie la position ; un
+établissement en diffusion partielle, dont l'adresse est masquée, n'en a
+pas. Ce n'est pas l'inventaire
+des zones d'activité économique de l'article L. 318-8-2 du code de
+l'urbanisme, ni son taux de vacance, calculé sur des données fiscales que la
+loi ne rend pas publiques : la page le dit.
+
 Le nom de l'exploitant est repris tel que le registre le publie, anciennes
 entreprises comprises : c'est la trace historique que la CASIAS est faite
 pour garder (décision du mainteneur, 8 octobre 2026). Deux exceptions :
@@ -911,6 +923,77 @@ l'entreprise est alors montrée par son seul SIREN.
 
 **À valider par un avocat** : la republication du nom d'un entrepreneur
 individuel hors de l'annuaire de France Rénov'.
+
+### Les contrôles sanitaires d'Alim'confiance (7 décembre 2026)
+
+Écrit avant la collecte. Le mainteneur a tranché le 7 décembre 2026 : les
+établissements alimentaires contrôlés sont nommés sur la page de commune, avec
+la règle de diffusion des opérateurs bio et des entreprises RGE, et le fichier
+se lit malgré le robots.txt du portail qui le sert.
+
+**Le registre.** Le ministère de l'Agriculture publie les résultats des
+contrôles sanitaires officiels des établissements de la chaîne alimentaire
+(data.gouv.fr, « Résultats des contrôles officiels sanitaires : dispositif
+d'information Alim'confiance », jeu 5593aab9c751df35d8a453ba, Licence Ouverte ;
+données sur dgal.opendatasoft.com, mises à jour chaque semaine). La
+publication est prévue par les articles D. 231-3-8 à D. 231-3-12 du code rural
+et de la pêche maritime, créés par le décret n° 2016-1750 du 15 décembre 2016
+(JORFTEXT000033623846), en vigueur au 7 décembre 2026 d'après Légifrance
+(D. 231-3-8 modifié par le décret n° 2021-1858 du 28 décembre 2021) :
+
+- D. 231-3-9 : sont rendus publics le nom de l'établissement, son adresse, la
+  date du dernier contrôle et la mention du niveau d'hygiène, attribuée à
+  l'exploitant identifié par son SIRET ;
+- D. 231-3-10 : ces données restent disponibles **un an** à compter du
+  contrôle ;
+- D. 231-3-11 : quatre niveaux — très satisfaisant, satisfaisant, à
+  améliorer, à corriger de manière urgente — et, avant que l'un des trois
+  derniers soit attribué, l'exploitant dispose de quinze jours pour faire
+  valoir ses observations sur la mention et sur sa publication.
+
+La base légale du décret est l'article L. 231-1 du même code, modifié par
+l'article 45 de la loi n° 2014-1170 du 13 octobre 2014 ; son texte en vigueur
+n'a pas pu être relu (Légifrance refuse cet environnement). La finalité du
+registre est celle de la page : qu'un habitant sache comment l'hygiène d'un
+établissement a été jugée à son dernier contrôle.
+
+**Ce qu'un exploitant peut en attendre.** La publication est une obligation
+réglementaire qu'il connaît, sur laquelle il a pu présenter ses observations ;
+le site officiel publie déjà le nom et l'adresse.
+
+**Ce qui est repris.** Pour chaque établissement contrôlé depuis moins d'un
+an : son nom, son activité, la date du contrôle et le niveau, avec le lien
+vers la fiche de l'annuaire des entreprises. Le nom est le libellé
+qu'Alim'confiance publie quand l'exploitant est une personne morale ou un
+entrepreneur individuel diffusible au répertoire SIRENE — c'est le plus
+souvent l'enseigne, que SIRENE diffuse aussi, et plus utile qu'un nom de
+personne pour reconnaître un commerce — ; le **SIREN seul** pour un
+entrepreneur en diffusion partielle, un SIREN inconnu de SIRENE ou une
+opposition. La commune est celle que le fichier donne à l'établissement.
+
+**Ce qui ne l'est pas.** Ni l'adresse, ni les suites administratives
+(avertissement, mise en demeure, fermeture) que le fichier contient mais que
+le décret ne fait pas publier, ni le numéro d'inspection. Un contrôle de plus
+d'un an n'est pas repris, et il est aussi retiré au build si l'ingestion date.
+
+**Sans conclure.** La page dit que le niveau décrit l'état constaté le jour du
+contrôle, qu'un établissement a pu corriger depuis, et que tous ne sont pas
+contrôlés chaque année.
+
+**Le téléchargement.** Le robots.txt de dgal.opendatasoft.com refuse aux
+robots les chemins `/api/` et `/explore/dataset/*/download`. Le fichier est
+pourtant la ressource principale que le producteur déclare sur data.gouv.fr
+pour qu'on le réutilise. La collecte ne parcourt aucune page : elle télécharge
+ce seul fichier, une fois par ingestion. Décision du mainteneur ; cela ne
+change pas la règle des délibérations, où un site qui refuse les robots n'est
+pas lu.
+
+**Le retrait.** Par le SIREN, sous `entreprises` dans `retraits.yaml` :
+l'établissement est alors montré par son seul SIREN.
+
+**À valider par un avocat** : la republication des résultats hors du site
+officiel, sous le nom d'un entrepreneur individuel, et l'usage d'un chemin que
+le robots.txt refuse aux robots.
 
 ### Les noms qui rendent hommage (28 novembre 2026)
 

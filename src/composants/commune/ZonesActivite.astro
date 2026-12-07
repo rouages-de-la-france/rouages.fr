@@ -1,0 +1,68 @@
+---
+/**
+ * Les zones d'activité de la commune : le périmètre de la BD TOPO de l'IGN, et
+ * ce qu'on y trouve — les établissements actifs que SIRENE y situe, dont les
+ * employeurs, et les friches de Cartofriches. Ce n'est pas l'inventaire que
+ * la loi fait dresser par l'intercommunalité, ni son taux de vacance, et la
+ * page le dit (voir `scripts/zones-activite-emettre.ts`).
+ */
+import type { ZonesActivite } from '../../modele/fiche-vie.ts';
+
+interface Props {
+  z: ZonesActivite;
+}
+const { z } = Astro.props;
+const nf = (v: number) => v.toLocaleString('fr-FR');
+const ha = (v: number) => `${v.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} ha`;
+const pl = (n: number, s: string, p = `${s}s`) => `${nf(n)} ${n > 1 ? p : s}`;
+const n = z.zones.length;
+const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+/** « friche sans projet » → « sans projet », accordé. */
+const statut = (s: string, k: number) => {
+  const c = s.replace(/^friche\s+/i, '');
+  return k > 1 ? c.replace(/^(potentielle|reconvertie)$/, '$1s') : c;
+};
+---
+{n === 0 ? (
+  <p class="mesure">
+    La BD TOPO de l’IGN ne cartographie aucune zone d’activité dans la commune.
+  </p>
+) : (
+  <>
+    <p class="mesure">{`${pl(n, 'zone d’activité', 'zones d’activité')} cartographiée${n > 1 ? 's' : ''} par l’IGN dans la commune.`}</p>
+    <ul class="c-structures">
+      {z.zones.map((x) => {
+        const friches = x.friches.reduce((t, f) => t + f.n, 0);
+        return (
+          <li>
+            <span>{x.nom ?? 'Zone sans nom'}</span>
+            <span class="v-nature">
+              {[
+                x.nature ? x.nature.toLowerCase() : null,
+                ha(x.hectares),
+                `${pl(x.actifs, 'établissement actif', 'établissements actifs')}${x.actifs > 0 ? `, dont ${pl(x.employeurs, 'employeur')}` : ''}`,
+                friches > 0
+                  ? `${pl(friches, 'friche recensée', 'friches recensées')} (${x.friches.map((f) => `${nf(f.n)} ${statut(f.statut, f.n)}`).join(', ')})`
+                  : 'aucune friche recensée',
+              ]
+                .filter(Boolean)
+                .join(' · ')}
+            </span>
+          </li>
+        );
+      })}
+    </ul>
+    <p class="p-strate">
+      Ce n’est pas l’inventaire que la loi Climat et résilience fait dresser par l’intercommunalité (code de
+      l’urbanisme, art. L.&nbsp;318-8-2), ni son taux de vacance&nbsp;: celui-ci se calcule sur la cotisation
+      foncière des entreprises, une donnée fiscale que l’intercommunalité est seule à obtenir, et la loi n’en impose
+      pas la publication. Les établissements sont ceux que le répertoire SIRENE dit actifs et situe dans le
+      périmètre, ceux dont il ne publie pas la position n’étant pas comptés&nbsp;; un établissement actif au répertoire n’est pas forcément ouvert, et un employeur est celui qui
+      a déclaré au moins un salarié. Les friches sont celles de Cartofriches, rattachées à la zone qui contient un
+      point de leur contour.
+    </p>
+  </>
+)}
+<p class="p-source-territoire">
+  {`D’après la BD TOPO de l’IGN (zones d’activité, Licence ouverte 2.0), le répertoire SIRENE de l’INSEE et Cartofriches du Cerema, lus le ${jour(z.maj)}.`}
+</p>

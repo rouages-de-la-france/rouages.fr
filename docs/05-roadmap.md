@@ -3762,6 +3762,45 @@ décharge communale, ancienne carrière de granite). Dans l'Allier, 247 des
 449 sites sont des friches potentielles non vérifiées : la page le dit, pour
 qu'on n'y lise pas un constat d'abandon.
 
+### Les zones d'activité (7 décembre 2026)
+
+Les zones de nature « Zone industrielle » de la BD TOPO de l'IGN (zones
+d'activités, zones artisanales, parcs d'activités tertiaires), en service,
+lues sur le WFS de la Géoplateforme sous Licence ouverte 2.0
+(`scripts/zones-activite-emettre.ts`). Pour chacune : sa nature, sa surface
+(le contour moins ses trous), les établissements actifs que SIRENE situe dans
+le périmètre, dont les employeurs, et les friches de Cartofriches dont un
+point du contour y tombe, par statut. Une zone incluse dans une autre prend
+ce qui tombe en elle. Le 7 décembre : 14 513 zones dans 7 507 communes,
+704 960 établissements actifs et 2 375 friches dans leurs périmètres. Au
+Mayet-de-Montagne, la zone artisanale de Mornier : 5,9 ha, 8 établissements
+actifs dont 5 employeurs, aucune friche. Dans l'Allier, 116 zones dans
+72 communes.
+
+Ce n'est pas l'inventaire des zones d'activité économique que l'article
+L. 318-8-2 du code de l'urbanisme fait dresser par l'intercommunalité, ni
+son taux de vacance : celui-ci repose sur la cotisation foncière des
+entreprises, une donnée fiscale, et la loi n'impose pas de le publier. La
+page le dit. Quand une intercommunalité publie son inventaire en données
+ouvertes, il faudra le préférer pour son territoire.
+
+### Les contrôles sanitaires (7 décembre 2026)
+
+Alim'confiance, les résultats des contrôles officiels sanitaires que le
+ministère de l'Agriculture publie chaque semaine (articles D. 231-3-8 à
+D. 231-3-12 du code rural), lus par le fichier que data.gouv.fr donne comme
+ressource principale (`scripts/alimconfiance-emettre.ts`). Le 7 décembre :
+70 425 contrôles du 8 décembre 2025 au 4 décembre 2026, dont 70 197 retenus
+dans 11 856 communes ; 228 écartés faute de SIRET français ou de commune.
+Sur la page de commune, onglet « Au quotidien », après les cantines : chaque
+établissement, son activité, la date et le niveau d'hygiène du dernier
+contrôle, nommé selon la règle des opérateurs bio (544 sous leur SIREN seul),
+un an au plus. Rien au Mayet-de-Montagne, où aucun contrôle n'est publié
+depuis un an ; 36 contrôles à Vichy, 35 à Montluçon, 344 dans l'Allier. La
+justification du nom et du téléchargement malgré le robots.txt du portail
+est dans `docs/07-risques.md`. Un export temporaire de data.gouv.fr existe
+mais il est archivé et s'arrête au 6 mai 2025 : il n'est pas lu.
+
 ### Les lieux culturels — en attente de la prochaine ingestion
 
 Sur la page de chaque commune, onglet « Environnement et patrimoine » : les
