@@ -188,6 +188,17 @@ jobs:
             echo "::warning::La PR n'a pas pu être ouverte (réglage « Allow GitHub Actions to create and approve pull requests » ?). La branche est poussée : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${BASE}...$branche?expand=1"
           fi
 
+          # Une collecte des marchés encore en revue est remplacée par celle-ci, qui
+          # réécrit les mêmes fichiers : fusionnées l'une après l'autre, elles se
+          # heurteraient (PR #278 et #279, 7 décembre 2026).
+          for n in $(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+                       --jq '.[] | select(.head.ref | startswith("marches/")) | .number'); do
+            gh api "repos/$GITHUB_REPOSITORY/issues/$n/comments" \
+              -f body="Remplacée par la réingestion du $jour, qui réécrit les mêmes fichiers de marchés." > /dev/null
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/pulls/$n" -f state=closed > /dev/null
+            echo "::notice::Collecte des marchés #$n fermée : la réingestion la remplace."
+          done
+
       - name: Garder le journal
         if: always()
         uses: actions/upload-artifact@v6

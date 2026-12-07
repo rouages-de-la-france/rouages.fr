@@ -41,19 +41,40 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     steps:
+      # Une réingestion complète réécrit aussi les marchés. Si sa PR attend
+      # encore la revue, une collecte partie du même état de `main` heurterait
+      # ses fichiers, qui tiennent sur une ligne et ne se fusionnent pas
+      # (PR #278 et #279, 7 décembre 2026) : on attend sa fusion.
+      - name: Attendre une réingestion en revue
+        id: garde
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ouvertes=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+            --jq '[.[] | select(.head.ref | startswith("reingestion/")) | .number] | join(", #")')
+          if [ -n "$ouvertes" ]; then
+            echo "::notice::La réingestion #$ouvertes attend la revue et porte déjà les marchés : pas de collecte cette fois."
+            echo "passer=oui" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v5
+        if: steps.garde.outputs.passer != 'oui'
       - uses: actions/setup-node@v5
+        if: steps.garde.outputs.passer != 'oui'
         with:
           node-version: 26
           cache: npm
       - run: npm ci
+        if: steps.garde.outputs.passer != 'oui'
 
       - name: Collecter les marchés
+        if: steps.garde.outputs.passer != 'oui'
         run: |
           set -o pipefail
           npx tsx scripts/marches-emettre.ts 2>&1 | tee collecte.log
 
       - name: Contrôler comme la CI
+        if: steps.garde.outputs.passer != 'oui'
         run: |
           npm run valider
           npm run verifier-journal
@@ -61,6 +82,7 @@ jobs:
           ROUAGES_DEPS='03,29,55,75' npx astro build
 
       - name: Pousser une branche et ouvrir la PR
+        if: steps.garde.outputs.passer != 'oui'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
