@@ -1325,6 +1325,11 @@ async function principal() {
   const rge = await tenter('Entreprises RGE (ADEME)', () => collecterRge(SORTIE, lireJson, async (url) => (await obstine(url)).text(), grise));
   if (rge) grise(`${ecrireRge(SORTIE, rge)} départements d’entreprises RGE écrits.`);
 
+  // Les contrôles sanitaires d'Alim'confiance, nommés selon la même règle (décision du 7 décembre 2026).
+  const { collecterAlimconfiance, ecrireAlimconfiance } = await import('./alimconfiance-emettre.ts');
+  const alim = await tenter('Contrôles sanitaires (Alim’confiance)', () => collecterAlimconfiance(async (url) => (await obstine(url)).text(), grise));
+  if (alim) grise(`${ecrireAlimconfiance(SORTIE, alim)} départements de contrôles sanitaires écrits.`);
+
   // Les actes des préfectures, déjà lus par le workflow « Lecture des recueils d'actes » (donnees/raa/) : gratuit ici.
   const { emettreRaa } = await import('./raa-emettre.ts');
   await tenter('Recueils des actes des préfectures', async () => emettreRaa(SORTIE, grise));

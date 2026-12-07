@@ -306,7 +306,15 @@ Ce qui est autorisé à ce jour :
   (personne morale par sa dénomination, entrepreneur diffusible par son nom
   SIRENE, sinon le SIREN seul), les domaines de travaux, les qualifications
   et leur échéance, le lien vers l'attestation et vers l'annuaire des
-  entreprises. Ni adresse, ni téléphone, ni courriel.
+  entreprises. Ni adresse, ni téléphone, ni courriel ;
+- **les établissements alimentaires contrôlés**, d'après Alim'confiance
+  (articles D. 231-3-8 à D. 231-3-12 du code rural) — décision du 7 décembre
+  2026, justifiée dans `docs/07-risques.md` : le libellé publié pour une
+  personne morale ou un entrepreneur diffusible, sinon le SIREN seul ;
+  l'activité, la date et le niveau d'hygiène du dernier contrôle, **un an au
+  plus**, comme le registre. Ni adresse, ni suites administratives. Le
+  fichier se lit par le lien que donne data.gouv.fr, malgré le robots.txt du
+  portail : un téléchargement ciblé, aucune page parcourue.
 
 Le nom d'un lieu, d'un équipement, d'un objet protégé ou d'une association
 est montré tel que son registre le publie, même s'il porte le nom de

@@ -209,6 +209,8 @@ type FrichesDep = { maj: string; statuts: string[]; types: string[]; sources: st
 const frichesDep = parDepartement<FrichesDep>('friches');
 type ZonesActiviteDep = { maj: string; natures: string[]; statutsFriches: string[]; c: Record<string, [string | null, number, number, number, number, number[]][]> };
 const zonesActiviteDep = parDepartement<ZonesActiviteDep>('zones-activite');
+type AlimconfianceDep = { maj: string; activites: string[]; niveaux: string[]; c: Record<string, [string | null, string, number, string, number][]> };
+const alimconfianceDep = parDepartement<AlimconfianceDep>('alimconfiance');
 type IcpeDep = {
   maj: string;
   regimes: string[];
@@ -1049,6 +1051,23 @@ export interface EntrepriseRge {
   qualifications: { nom: string; organisme: string; fin: string; attestation: string | null }[];
 }
 
+/** Le dernier contrôle sanitaire d'un établissement alimentaire, d'après Alim'confiance (`scripts/alimconfiance-emettre.ts`). */
+export interface ControleSanitaire {
+  /** Null quand l'établissement n'est montré que par son SIREN. */
+  nom: string | null;
+  siren: string;
+  activite: string;
+  date: string;
+  /** 0 très satisfaisant, 1 satisfaisant, 2 à améliorer, 3 à corriger de manière urgente. */
+  niveau: number;
+  libelle: string;
+}
+
+export interface Alimconfiance {
+  controles: ControleSanitaire[];
+  maj: string;
+}
+
 export interface Rge {
   entreprises: EntrepriseRge[];
   maj: string;
@@ -1312,6 +1331,7 @@ export interface ComplementsVie {
   solsPollues: SolsPollues | null;
   friches: Friches | null;
   zonesActivite: ZonesActivite | null;
+  alimconfiance: Alimconfiance | null;
   mairies: Mairies | null;
   europe: Europe | null;
   installations: Installations | null;
@@ -1873,6 +1893,24 @@ function mairies(c: CommuneFiche): Mairies | null {
       fiche: fiche || null,
       applis: (applis ?? []).map(([n, url, nature]) => ({ nom: n, url, nature })),
     })),
+    maj: d.maj,
+  };
+}
+
+/**
+ * Un contrôle de plus d'un an n'est plus publié (code rural, art. D. 231-3-10) :
+ * on le retire aussi au build, quand l'ingestion date un peu.
+ */
+function alimconfiance(c: CommuneFiche): Alimconfiance | null {
+  const d = alimconfianceDep.get(c.dep);
+  if (!d) return null;
+  const limite = new Date();
+  limite.setUTCFullYear(limite.getUTCFullYear() - 1);
+  const depuis = limite.toISOString().slice(0, 10);
+  return {
+    controles: (d.c[c.code] ?? [])
+      .filter((x) => x[3] >= depuis)
+      .map(([nom, siren, activite, date, niveau]) => ({ nom, siren, activite: d.activites[activite] ?? '', date, niveau, libelle: d.niveaux[niveau] ?? '' })),
     maj: d.maj,
   };
 }
@@ -2520,6 +2558,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     solsPollues: solsPollues(c),
     friches: friches(c),
     zonesActivite: zonesActivite(c),
+    alimconfiance: alimconfiance(c),
     mairies: mairies(c),
     europe: europe(c),
     installations: installations(c),

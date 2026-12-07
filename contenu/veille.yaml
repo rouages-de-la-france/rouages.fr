@@ -1068,6 +1068,14 @@ surveillances:
     url: "https://apidf-preprod.cerema.fr/cartofriches/friches/?code_insee=03165"
     lien: od-cerema-cartofriches
 
+  - id: agriculture-alimconfiance
+    nom: "Ministère de l'Agriculture — Alim'confiance"
+    alimente: "les contrôles sanitaires des établissements alimentaires de la commune"
+    type: disponibilite
+    licence: licence-ouverte-1.0
+    url: "https://www.data.gouv.fr/api/1/datasets/r/fff0cc27-977b-40d5-9c11-f7e4e79a0b72"
+    lien: od-agriculture-alimconfiance
+
   - id: ign-bdtopo-zones-activite
     nom: "IGN — base topographique (BdTopo), zones d'activité"
     alimente: "les zones d'activité de la commune, et ce que SIRENE et Cartofriches y situent"

@@ -3784,6 +3784,23 @@ entreprises, une donnée fiscale, et la loi n'impose pas de le publier. La
 page le dit. Quand une intercommunalité publie son inventaire en données
 ouvertes, il faudra le préférer pour son territoire.
 
+### Les contrôles sanitaires (7 décembre 2026)
+
+Alim'confiance, les résultats des contrôles officiels sanitaires que le
+ministère de l'Agriculture publie chaque semaine (articles D. 231-3-8 à
+D. 231-3-12 du code rural), lus par le fichier que data.gouv.fr donne comme
+ressource principale (`scripts/alimconfiance-emettre.ts`). Le 7 décembre :
+70 425 contrôles du 8 décembre 2025 au 4 décembre 2026, dont 70 197 retenus
+dans 11 856 communes ; 228 écartés faute de SIRET français ou de commune.
+Sur la page de commune, onglet « Au quotidien », après les cantines : chaque
+établissement, son activité, la date et le niveau d'hygiène du dernier
+contrôle, nommé selon la règle des opérateurs bio (544 sous leur SIREN seul),
+un an au plus. Rien au Mayet-de-Montagne, où aucun contrôle n'est publié
+depuis un an ; 36 contrôles à Vichy, 35 à Montluçon, 344 dans l'Allier. La
+justification du nom et du téléchargement malgré le robots.txt du portail
+est dans `docs/07-risques.md`. Un export temporaire de data.gouv.fr existe
+mais il est archivé et s'arrête au 6 mai 2025 : il n'est pas lu.
+
 ### Les lieux culturels — en attente de la prochaine ingestion
 
 Sur la page de chaque commune, onglet « Environnement et patrimoine » : les

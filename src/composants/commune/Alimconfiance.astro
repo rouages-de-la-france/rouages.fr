@@ -1,0 +1,64 @@
+---
+/**
+ * Les résultats des contrôles sanitaires des établissements alimentaires de la
+ * commune, d'après Alim'confiance (ministère de l'Agriculture) : le dernier
+ * contrôle de moins d'un an, son niveau d'hygiène, sa date. Nommés selon la
+ * décision du 7 décembre 2026 (`docs/07-risques.md`) ; un entrepreneur qui a
+ * demandé que son nom ne soit pas diffusé apparaît par son seul SIREN. Voir
+ * `scripts/alimconfiance-emettre.ts`.
+ */
+import type { Alimconfiance } from '../../modele/fiche-vie.ts';
+
+interface Props {
+  a: Alimconfiance;
+}
+const { a } = Astro.props;
+const FICHE = 'https://annuaire-entreprises.data.gouv.fr/entreprise/';
+const SITE = 'https://www.alim-confiance.gouv.fr/';
+const entier = (v: number) => v.toLocaleString('fr-FR');
+const n = a.controles.length;
+const parNiveau = [0, 1, 2, 3].map((k) => a.controles.filter((c) => c.niveau === k).length);
+const LIBELLES = ['très satisfaisant', 'satisfaisant', 'à améliorer', 'à corriger de manière urgente'];
+const resume = parNiveau
+  .map((v, k) => (v ? `${entier(v)} ${LIBELLES[k]}` : ''))
+  .filter(Boolean)
+  .join(', ');
+const seuls = a.controles.some((c) => !c.nom);
+const jour = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+{n === 0 ? (
+  <p class="mesure">Aucun contrôle sanitaire d’établissement alimentaire de moins d’un an n’est publié dans la commune.</p>
+) : (
+  <>
+    <p class="mesure">
+      {`${entier(n)} établissement${n > 1 ? 's' : ''} alimentaire${n > 1 ? 's' : ''} contrôlé${n > 1 ? 's' : ''} depuis un an dans la commune. Niveau d’hygiène du dernier contrôle : ${resume}.`}
+    </p>
+    <details class="p-service-groupe" open={n <= 8}>
+      <summary class="p-service-famille">{`Les ${entier(n)} contrôle${n > 1 ? 's' : ''}, du plus récent au plus ancien`}</summary>
+      <ul class="c-structures">
+        {a.controles.map((c) => (
+          <li>
+            <a href={`${FICHE}${c.siren}`}>{c.nom ?? `SIREN ${c.siren}`}</a>
+            {` — ${c.activite.toLowerCase()} · contrôlé le ${jour(c.date)} · niveau d’hygiène ${c.libelle.toLowerCase()}`}
+          </li>
+        ))}
+      </ul>
+      {seuls && (
+        <p class="c-station-detail">
+          Un établissement montré par son seul numéro SIREN est tenu par un entrepreneur individuel qui a demandé que son nom
+          ne soit pas diffusé, ou que le répertoire des entreprises ne permet pas de nommer.
+        </p>
+      )}
+    </details>
+  </>
+)}
+<p class="p-strate">
+  Les services de l’État contrôlent l’hygiène des restaurants, cantines, commerces de bouche, abattoirs et ateliers de
+  transformation ; ils ne les contrôlent pas tous chaque année. Le niveau publié est celui du dernier contrôle, l’un des
+  quatre que fixe le code rural (art. D.&nbsp;231-3-11)&nbsp;: très satisfaisant, satisfaisant, à améliorer, à corriger de
+  manière urgente. Il reste en ligne un an (art. D.&nbsp;231-3-10) et dit l’état constaté ce jour-là&nbsp;; un
+  établissement a pu corriger depuis. Le site officiel est <a href={SITE}>Alim’confiance</a>.
+</p>
+<p class="p-source-territoire">
+  {`D’après Alim’confiance, les résultats des contrôles sanitaires publiés par le ministère de l’Agriculture (Licence ouverte), lus le ${a.maj} ; le nom d’un entrepreneur individuel d’après le répertoire SIRENE.`}
+</p>
