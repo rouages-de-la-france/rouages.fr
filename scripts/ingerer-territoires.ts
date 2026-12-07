@@ -1128,6 +1128,14 @@ async function principal() {
   const friches = await tenter('Friches (Cartofriches)', () => collecterFriches(lireJson as <T>(url: string) => Promise<T>, grise));
   if (friches) grise(`${ecrireFriches(SORTIE, friches)} départements de friches écrits.`);
 
+  // Les zones d'activité de la BD TOPO, avec les établissements de SIRENE et
+  // les friches de Cartofriches qui tombent dans leur périmètre.
+  const { collecterZonesActivite, ecrireZonesActivite } = await import('./zones-activite-emettre.ts');
+  const zones = await tenter('Zones d’activité (BD TOPO)', () =>
+    collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, async (url) => (await obstine(url)).text(), grise),
+  );
+  if (zones) grise(`${ecrireZonesActivite(SORTIE, zones)} départements de zones d’activité écrits.`);
+
   // Les départements de l'ingestion précédente : l'index de celle-ci n'est
   // écrit que plus bas, et l'ADEME s'interroge département par département.
   const { collecterDpe, ecrireDpe } = await import('./dpe-emettre.ts');

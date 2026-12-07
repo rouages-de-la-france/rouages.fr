@@ -1068,6 +1068,14 @@ surveillances:
     url: "https://apidf-preprod.cerema.fr/cartofriches/friches/?code_insee=03165"
     lien: od-cerema-cartofriches
 
+  - id: ign-bdtopo-zones-activite
+    nom: "IGN — base topographique (BdTopo), zones d'activité"
+    alimente: "les zones d'activité de la commune, et ce que SIRENE et Cartofriches y situent"
+    type: disponibilite
+    licence: licence-ouverte-2.0
+    url: "https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=BDTOPO_V3:zone_d_activite_ou_d_interet&resultType=hits&cql_filter=nature%3D%27Zone%20industrielle%27"
+    lien: od-ign-bdtopo-zones-activite
+
   # Ajoutées du 17 au 20 novembre 2026.
   - id: lovac
     nom: "LOVAC — logements vacants du parc privé"

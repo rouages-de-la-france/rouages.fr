@@ -127,6 +127,7 @@ import Monuments from '../../composants/commune/Monuments.astro';
 import Culture from '../../composants/commune/Culture.astro';
 import SolsPollues from '../../composants/commune/SolsPollues.astro';
 import Friches from '../../composants/commune/Friches.astro';
+import ZonesActivite from '../../composants/commune/ZonesActivite.astro';
 import Installations from '../../composants/commune/Installations.astro';
 import Lieux from '../../composants/commune/Lieux.astro';
 import Hebergements from '../../composants/commune/Hebergements.astro';
@@ -421,6 +422,7 @@ const sommaire: [string, string, unknown][] = [
   ['europe', 'L’Europe', vie.europe],
   ['associations', 'Les associations', (plus.associations && (plus.associations.total > 0 || plus.associations.existantes > 0)) || droitLocal],
   ['entreprises', 'Les entreprises', plus.presentes || plus.entreprises],
+  ['zones-activite', 'Les zones d’activité', vie.zonesActivite && vie.zonesActivite.zones.length > 0],
   ['representants', 'Les représentants d’intérêts', plus.representants],
   ['travail', 'Le travail', vie.travail],
   ['france-travail', 'France Travail', franceTravailIci],
@@ -483,7 +485,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   {
     id: 'habitants',
     nom: 'Habitants et économie',
-    blocs: ['habitants', 'niveaux', 'travail', 'france-travail', 'entreprises', 'representants', 'associations', 'agriculture', 'bio', 'appellations'],
+    blocs: ['habitants', 'niveaux', 'travail', 'france-travail', 'entreprises', 'zones-activite', 'representants', 'associations', 'agriculture', 'bio', 'appellations'],
   },
   {
     id: 'logement',
@@ -1207,6 +1209,13 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
           </>
         )}
         <Ailleurs sites={SITES_VERIFIER_ENTREPRISE} titre="Vérifier une entreprise aux registres publics" />
+      </section>
+    )}
+
+    {vie.zonesActivite && vie.zonesActivite.zones.length > 0 && (
+      <section id="zones-activite">
+        <h2 class="badge">Les zones d’activité</h2>
+        <ZonesActivite z={vie.zonesActivite} />
       </section>
     )}
 

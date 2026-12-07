@@ -207,6 +207,8 @@ type InstructionsSspDep = { maj: string; statuts: string[]; c: Record<string, [s
 const instructionsSspDep = parDepartement<InstructionsSspDep>('instructions-ssp');
 type FrichesDep = { maj: string; statuts: string[]; types: string[]; sources: string[]; c: Record<string, [string, number, number, number, number | null][]> };
 const frichesDep = parDepartement<FrichesDep>('friches');
+type ZonesActiviteDep = { maj: string; natures: string[]; statutsFriches: string[]; c: Record<string, [string | null, number, number, number, number, number[]][]> };
+const zonesActiviteDep = parDepartement<ZonesActiviteDep>('zones-activite');
 type IcpeDep = {
   maj: string;
   regimes: string[];
@@ -819,6 +821,16 @@ export interface Friches {
   maj: string;
 }
 
+/**
+ * Les zones d'activité de la commune d'après la BD TOPO de l'IGN, avec les
+ * établissements actifs que SIRENE situe dans leur périmètre et les friches
+ * que Cartofriches y recense. Null quand le fichier du département manque.
+ */
+export interface ZonesActivite {
+  zones: { nom: string | null; nature: string | null; hectares: number; actifs: number; employeurs: number; friches: { statut: string; n: number }[] }[];
+  maj: string;
+}
+
 /** Les projets de la politique de cohésion localisés dans la commune, d'après Kohesio, période par période. */
 export interface Europe {
   /** 2021-2027 d'abord, puis 2014-2020. */
@@ -1299,6 +1311,7 @@ export interface ComplementsVie {
   culture: Culture | null;
   solsPollues: SolsPollues | null;
   friches: Friches | null;
+  zonesActivite: ZonesActivite | null;
   mairies: Mairies | null;
   europe: Europe | null;
   installations: Installations | null;
@@ -1859,6 +1872,22 @@ function mairies(c: CommuneFiche): Mairies | null {
       precision: precision || null,
       fiche: fiche || null,
       applis: (applis ?? []).map(([n, url, nature]) => ({ nom: n, url, nature })),
+    })),
+    maj: d.maj,
+  };
+}
+
+function zonesActivite(c: CommuneFiche): ZonesActivite | null {
+  const d = zonesActiviteDep.get(c.dep);
+  if (!d) return null;
+  return {
+    zones: (d.c[c.code] ?? []).map(([nom, nature, hectares, actifs, employeurs, friches]) => ({
+      nom,
+      nature: nature >= 0 ? (d.natures[nature] ?? null) : null,
+      hectares,
+      actifs,
+      employeurs,
+      friches: d.statutsFriches.map((statut, k) => ({ statut, n: friches[k] ?? 0 })).filter((x) => x.n > 0),
     })),
     maj: d.maj,
   };
@@ -2490,6 +2519,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     culture: culture(c),
     solsPollues: solsPollues(c),
     friches: friches(c),
+    zonesActivite: zonesActivite(c),
     mairies: mairies(c),
     europe: europe(c),
     installations: installations(c),

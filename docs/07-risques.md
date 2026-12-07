@@ -332,6 +332,18 @@ plus, ni les références cadastrales, qui permettraient de le retrouver, ni le
 producteur de la fiche. Restent l'identifiant, le statut, le type, la source
 et la surface de l'unité foncière, avec un lien vers la fiche du Cerema.
 
+**Les zones d'activité de la BD TOPO (IGN)**, ajoutées le 7 décembre 2026
+(`scripts/zones-activite-emettre.ts`) : le nom affiché est le toponyme que
+l'IGN donne à la zone (« Za de Mornier »), un nom de lieu. Dans le périmètre,
+les établissements de SIRENE et les friches de Cartofriches sont **comptés,
+jamais nommés** : aucun SIRET, aucune raison sociale, aucun nom de site. Seuls
+comptent les établissements dont SIRENE publie la position ; un
+établissement en diffusion partielle, dont l'adresse est masquée, n'en a
+pas. Ce n'est pas l'inventaire
+des zones d'activité économique de l'article L. 318-8-2 du code de
+l'urbanisme, ni son taux de vacance, calculé sur des données fiscales que la
+loi ne rend pas publiques : la page le dit.
+
 Le nom de l'exploitant est repris tel que le registre le publie, anciennes
 entreprises comprises : c'est la trace historique que la CASIAS est faite
 pour garder (décision du mainteneur, 8 octobre 2026). Deux exceptions :
