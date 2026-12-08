@@ -161,6 +161,7 @@ async function telechargerEnCache(
   vers: string,
   reutiliser: boolean,
   annonce: string,
+  entier?: (chemin: string) => boolean,
 ): Promise<void> {
   const provenance = `${vers}.source`;
   const sourceConnue = existsSync(provenance) ? readFileSync(provenance, 'utf8').trim() : null;
@@ -186,7 +187,7 @@ async function telechargerEnCache(
   dire(`${GRIS}${annonce}…${RAZ}`);
   const partiel = `${vers}.partiel`;
   try {
-    await telecharger(url, partiel);
+    await telecharger(url, partiel, entier);
     renameSync(partiel, vers);
     writeFileSync(provenance, `${url}\n`);
     garderVersion(url, vers);
@@ -239,7 +240,14 @@ const SILENCE_SANS_REPRISE = 180_000;
  * demi-heure au téléchargement, et une archive zip n'est gardée que si sa fin
  * est là.
  */
-async function telecharger(url: string, vers: string): Promise<void> {
+/*
+ * `entier`, quand la collecte le donne, juge sur son contenu un fichier servi
+ * sans taille annoncée. DiDo, qui sert Sitadel, ferme la connexion sans
+ * terminer le découpage en morceaux (« other side closed »), que le fichier
+ * soit complet ou non, et souvent il ne l'est pas : il perd ses derniers blocs
+ * (voir `logements-emettre.ts`). Seul le contenu les sépare.
+ */
+async function telecharger(url: string, vers: string, entier?: (chemin: string) => boolean): Promise<void> {
   const { Readable } = await import('node:stream');
   // La reprise : après une coupure, si le serveur accepte les plages d'octets,
   // on ne redemande que la suite, avec l'etag pour s'assurer que le fichier
@@ -307,6 +315,14 @@ async function telecharger(url: string, vers: string): Promise<void> {
     // Une source coupée ne ferme pas sa destination : on la ferme, pour que les octets reçus soient écrits avant la suite.
     if (coupe) await new Promise<void>((ok) => (flux.closed ? ok() : (flux.once('close', () => ok()), flux.end())));
     const recu = existsSync(vers) ? statSync(vers).size : 0;
+    // Sans taille annoncée, c'est le contenu qui dit si le fichier est entier, que le flux ait fini proprement ou non.
+    if (!attendu && entier && recu > 0) {
+      if (entier(vers)) {
+        if (coupe) dire(`${GRIS}  flux fermé sans sa fin après ${recu} octets, mais le fichier est complet d'après son contenu${RAZ}`);
+        return;
+      }
+      coupe = true;
+    }
     // Une réponse compressée à la volée n'annonce que sa taille compressée.
     const compresse = !!r.headers.get('content-encoding');
     if (!coupe && existsSync(vers) && !zipEntier(vers)) {
@@ -779,11 +795,11 @@ async function principal() {
 
   // Ce qui sort du plan d'urbanisme : les logements autorisés et commencés,
   // commune par commune, depuis 2013. L'autre moitié du bloc précédent.
-  const { collecterLogements } = await import('./logements-emettre.ts');
+  const { collecterLogements, sitadelEntier } = await import('./logements-emettre.ts');
   const logements = await tenter('Logements autorisés', () =>
     collecterLogements(
       (url, vers) =>
-        telechargerEnCache(url, vers, reutiliser, 'Sitadel — séries communales, une année (environ 35 Mo)'),
+        telechargerEnCache(url, vers, reutiliser, 'Sitadel — séries communales, une année (environ 35 Mo)', sitadelEntier),
       CACHE,
       // DiDo sépare par des points-virgules : lu à la virgule, le fichier ne donnait aucune ligne
       // (réingestion du 14 novembre 2026, « aucune ligne lue »).
@@ -1355,7 +1371,7 @@ async function principal() {
   // Les surfaces agricoles déclarées (RPG de l'IGN), sur les mêmes contours ; recalculées seulement à un nouveau millésime.
   const { collecterRpg, ecrireRpg } = await import('./rpg-emettre.ts');
   const rpg = await tenter('Surfaces agricoles (RPG)', () =>
-    collecterRpg(SORTIE, async (url) => (await fetch(url, { signal: AbortSignal.timeout(60_000) }).catch(() => null))?.ok === true, telecharger, CACHE, grise),
+    collecterRpg(SORTIE, async (url) => (await obstine(url)).text(), telecharger, CACHE, grise),
   );
   if (rpg) grise(`${ecrireRpg(SORTIE, rpg)} départements de surfaces agricoles écrits.`);
 

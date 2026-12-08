@@ -19,7 +19,7 @@
  * pas construire : l'écart entre les deux colonnes est une information en soi,
  * que le site montre plutôt que de la moyenner.
  */
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ressourcesDuJeu } from './donnees-ouvertes.ts';
 import { indisponible } from './echecs.ts';
@@ -61,6 +61,50 @@ export interface Logements {
   total: number;
 }
 
+/**
+ * Le type de logement demandé en dernier, pour rien : DiDo perd la fin de
+ * ses exports. Il écrit par blocs de dix mille lignes, un type de logement
+ * après l'autre dans l'ordre de la demande, et ferme souvent la connexion
+ * avant les derniers blocs : l'année 2022 est arrivée à 820 000 lignes sur
+ * 839 616, une année et un type à 410 000 sur 419 808, un mois et un type à
+ * 30 000 sur 34 984, en CSV comme en JSON, plusieurs fois de suite (mesuré
+ * le 8 décembre 2026). C'est ce qui a fait renoncer la réingestion du
+ * 7 décembre. Les résidences, qu'on ne lit pas, ferment donc la marche :
+ * c'est elles que la coupure emporte.
+ */
+const SACRIFIE = 'Residence';
+
+/**
+ * Une année de Sitadel reçue entière, d'après son contenu — DiDo ne donne
+ * pas la taille de ce qu'il envoie, et un fichier complet arrive aussi mal
+ * fermé qu'un fichier coupé.
+ *
+ * Chaque commune a une ligne par mois et par type de logement, même à zéro :
+ * en 2022, 34 984 lignes « Tous Logements » et autant « Individuel pur »
+ * chaque mois. Les deux types arrivent l'un après l'autre ; une coupure
+ * avant la fin du second laisse donc moins de lignes « Individuel pur » que
+ * de « Tous Logements » pour au moins un mois. On demande : la dernière ligne
+ * terminée, des mois qui se suivent depuis janvier, au moins trente mille
+ * communes par mois, et autant de lignes des deux types chaque mois.
+ */
+export function sitadelEntier(chemin: string): boolean {
+  const texte = readFileSync(chemin, 'utf8');
+  if (!texte.endsWith('\n')) return false;
+  const tous = new Map<string, number>();
+  const individuel = new Map<string, number>();
+  for (const ligne of texte.split('\n')) {
+    // L'ordre des colonnes est celui de la demande : ANNEE, MOIS, CODE_INSEE, TYPE_LGT…
+    const champs = ligne.split(';', 4).map((c) => c.replace(/^"|"$/g, ''));
+    const table = champs[3] === TOUS ? tous : champs[3] === INDIVIDUEL ? individuel : null;
+    if (table) table.set(champs[1]!, (table.get(champs[1]!) ?? 0) + 1);
+  }
+  const mois = [...tous.keys()].sort();
+  if (mois.length === 0) return false;
+  if (mois.some((m, i) => m !== String(i + 1).padStart(2, '0'))) return false;
+  if (individuel.size !== tous.size) return false;
+  return mois.every((m) => tous.get(m)! >= 30_000 && individuel.get(m) === tous.get(m));
+}
+
 export async function collecterLogements(
   telecharger: (url: string, vers: string) => Promise<void>,
   cache: string,
@@ -93,7 +137,7 @@ export async function collecterLogements(
       withColumnUnit: 'false',
       columns: 'ANNEE,MOIS,CODE_INSEE,TYPE_LGT,LOG_AUT,LOG_COM',
       ANNEE: `eq:${annee}`,
-      TYPE_LGT: `in:${TOUS},${INDIVIDUEL}`,
+      TYPE_LGT: `in:${TOUS},${INDIVIDUEL},${SACRIFIE}`,
     });
     const fichier = join(cache, `sitadel-logements-${annee}.csv`);
     try {

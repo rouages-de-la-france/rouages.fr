@@ -109,14 +109,53 @@ export interface Rpg {
   communes: Map<string, RpgCommune>;
 }
 
-/** Le nom de la ressource d'une région pour un millésime. */
-const ressource = (r: Region, millesime: string) => `RPG_4-0__GPKG_${r.srs}_${r.code}_${millesime}-01-01`;
+/** Une ressource du flux de l'IGN : `RPG_4-0__GPKG_LAMB93_R84_2025-01-01`. */
+const RESSOURCE = /^RPG_(\d+)-(\d+)__GPKG_([A-Z0-9]+)_(R\d\d)_(\d{4})-(\d\d-\d\d)$/;
 
-/** Le dernier millésime publié : la première année, en remontant, dont la ressource de l'Auvergne-Rhône-Alpes existe. */
-export async function dernierMillesime(existe: (url: string) => Promise<boolean>): Promise<string> {
-  const ara = REGIONS.find((r) => r.code === 'R84')!;
-  for (let a = new Date().getUTCFullYear(); a >= 2023; a--) if (await existe(`${FLUX}/${ressource(ara, String(a))}`)) return String(a);
-  throw new Error('aucun millésime du RPG trouvé');
+/** Les noms de toutes les ressources que le flux Atom du RPG annonce, page après page. */
+export async function ressourcesPubliees(lire: (url: string) => Promise<string>): Promise<string[]> {
+  const noms: string[] = [];
+  let pages = 1;
+  for (let page = 1; page <= pages && page <= 50; page++) {
+    const xml = await lire(`${FLUX}?page=${page}&limit=50`);
+    pages = Number(/gpf_dl:pagecount="(\d+)"/.exec(xml)?.[1] ?? 1);
+    for (const m of xml.matchAll(/<entry>[\s\S]*?<title>([^<]+)<\/title>/g)) noms.push(m[1]!.trim());
+  }
+  return noms;
+}
+
+/**
+ * Le dernier millésime et la ressource de chaque région, d'après les noms
+ * publiés. Le millésime est la dernière année que toutes les régions ont en
+ * GeoPackage ; pour chaque région, on prend la ressource de cette
+ * année à la version de produit et à la date d'édition les plus récentes.
+ * Le nom n'est plus deviné : une version 5 du produit, ou une réédition en
+ * cours d'année, se lit telle que l'IGN la publie, au lieu de laisser le site
+ * sur l'ancien millésime sans rien dire.
+ */
+export function choisirRessources(noms: string[]): { millesime: string; parRegion: Map<string, string> } {
+  const lues = noms
+    .map((n) => RESSOURCE.exec(n))
+    .filter((m): m is RegExpExecArray => !!m)
+    .map((m) => ({ nom: m[0], version: Number(m[1]) * 1000 + Number(m[2]), srs: m[3]!, region: m[4]!, annee: m[5]!, edition: m[6]! }));
+  // Une année que toutes les régions n'ont pas encore attend : l'IGN publie région par région.
+  const millesime = [...new Set(lues.map((l) => l.annee))]
+    .filter((a) => REGIONS.every((r) => lues.some((l) => l.region === r.code && l.annee === a)))
+    .sort()
+    .at(-1);
+  if (!millesime) throw new Error('aucun millésime du RPG publié pour toutes les régions dans le flux de l’IGN');
+  const parRegion = new Map<string, string>();
+  for (const r of REGIONS) {
+    const choix = lues
+      .filter((l) => l.region === r.code && l.annee === millesime)
+      .sort((x, y) => x.version - y.version || x.edition.localeCompare(y.edition))
+      .at(-1);
+    if (!choix) throw new Error(`RPG ${millesime} : la région ${r.code} manque`);
+    // La projection vient du nom ; une autre que celle qu'on sait lire fausserait les communes.
+    if (choix.srs !== r.srs) throw new Error(`RPG ${millesime} : ${choix.nom} n’est plus en ${r.srs}`);
+    parRegion.set(r.code, choix.nom);
+  }
+  return { millesime, parRegion };
 }
 
 /** Les fichiers publiés portent-ils tous ce millésime et cette méthode ? */
@@ -192,14 +231,14 @@ export function barycentreGpkg(g: Uint8Array): [number, number] | null {
 
 export async function collecterRpg(
   sortie: string,
-  existe: (url: string) => Promise<boolean>,
+  lire: (url: string) => Promise<string>,
   telecharger: (url: string, vers: string) => Promise<void>,
   cache: string,
   dire: (m: string) => void,
   /** Pour un essai : les régions de ces départements seulement. */
   deps?: string[],
 ): Promise<Rpg | null> {
-  const millesime = await dernierMillesime(existe);
+  const { millesime, parRegion } = choisirRessources(await ressourcesPubliees(lire));
   if (!process.env.ROUAGES_RPG_FORCER && !deps && dejaCalcule(sortie, millesime)) {
     dire(`  RPG : déjà calculé pour ${millesime}, dernier millésime de l’IGN ; rien à refaire.`);
     return null;
@@ -217,7 +256,7 @@ export async function collecterRpg(
   let total = 0;
   for (const r of REGIONS) {
     if (deps && !deps.some(r.deps)) continue;
-    const nom = ressource(r, millesime);
+    const nom = parRegion.get(r.code)!;
     const archive = join(dossier, `${nom}.7z`);
     if (!existsSync(archive)) {
       // Par un fichier temporaire : un transfert coupé ne doit pas passer pour une archive en cache.
@@ -317,13 +356,7 @@ export function ecrireRpg(sortie: string, x: Rpg): number {
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const { sortie, telecharger, cache } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
   const deps = process.env.ROUAGES_DEPS?.split(',').map((d) => d.trim()).filter(Boolean);
-  const existe = async (url: string) => {
-    try {
-      return (await fetch(url, { signal: AbortSignal.timeout(60_000) })).ok;
-    } catch {
-      return false;
-    }
-  };
-  const x = await collecterRpg(sortie, existe, telecharger, cache, console.log, deps);
+  const lire = async (url: string) => (await fetch(url, { signal: AbortSignal.timeout(60_000) })).text();
+  const x = await collecterRpg(sortie, lire, telecharger, cache, console.log, deps);
   if (x) console.log(`${ecrireRpg(sortie, x)} départements écrits.`);
 }
