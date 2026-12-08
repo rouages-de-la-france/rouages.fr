@@ -558,6 +558,8 @@ export interface Terres {
   bio: number;
   parcelles: number;
   groupes: { nom: string; ha: number }[];
+  /** La surface de la commune, en hectares, d'après le Cerema, pour situer la part cultivée. */
+  surface: number | null;
 }
 
 export interface FiliereEnergie {
@@ -1618,7 +1620,15 @@ function terres(c: CommuneFiche): Terres | null {
   const x = d?.c[c.code];
   if (!d || !x) return null;
   const [ha, bio, parcelles, groupes] = x;
-  return { millesime: d.m, ha, bio, parcelles, groupes: groupes.map(([g, h]) => ({ nom: d.groupes[String(g)] ?? '', ha: h })) };
+  const surface = consoDep.get(c.dep)?.c[c.code]?.[3] ?? null;
+  return {
+    millesime: d.m,
+    ha,
+    bio,
+    parcelles,
+    groupes: groupes.map(([g, h]) => ({ nom: d.groupes[String(g)] ?? '', ha: h })),
+    surface: surface && surface > 0 ? surface : null,
+  };
 }
 
 function filiere(x: FiliereLigne | null): FiliereEnergie | null {

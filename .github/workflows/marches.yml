@@ -17,6 +17,12 @@ name: Collecte des marchés
 # isolées : si elle échoue, les fichiers s'écrivent sans contact, et
 # `avis.json` reste tel qu'il était.
 #
+# Depuis le 8 décembre 2026, elle relit aussi Alim'confiance : le ministère
+# publie les contrôles sanitaires chaque semaine, et un contrôle récent n'a
+# de sens que tant qu'il est récent. La collecte est isolée de la même façon :
+# si elle échoue, les fichiers `dep/XX-alimconfiance.json` restent tels
+# qu'ils étaient — le build retire de toute façon ce qui a plus d'un an.
+#
 # Comme `reingerer.yml`, le résultat part dans une branche et une pull
 # request : on relit le diff avant qu'il n'arrive en ligne, et le contrôle de
 # `ci.yml` est refait ici, puisqu'une PR ouverte avec le jeton du workflow ne
@@ -73,6 +79,18 @@ jobs:
           set -o pipefail
           npx tsx scripts/marches-emettre.ts 2>&1 | tee collecte.log
 
+      - name: Collecter Alim'confiance
+        if: steps.garde.outputs.passer != 'oui'
+        env:
+          # Le statut de diffusion des entrepreneurs, relu à l'INSEE : un entrepreneur opposé n'est pas nommé.
+          INSEE_SIRENE_CLE: ${{ secrets.INSEE_SIRENE_CLE }}
+        run: |
+          set -o pipefail
+          if ! npx tsx scripts/alimconfiance-emettre.ts 2>&1 | tee -a collecte.log; then
+            echo "::warning::Alim'confiance n'a pas abouti : les fichiers précédents restent en place."
+            git checkout -- 'public/territoires/dep/*-alimconfiance.json' 2>/dev/null || true
+          fi
+
       - name: Contrôler comme la CI
         if: steps.garde.outputs.passer != 'oui'
         run: |
@@ -96,20 +114,20 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branche"
           git add public/territoires
-          git commit -q -m "Marchés : collecte du $jour"
+          git commit -q -m "Marchés et contrôles sanitaires : collecte du $jour"
           git push -q origin "$branche"
           {
-            echo "Collecte des marchés du $jour ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
+            echo "Collecte des marchés et d'Alim'confiance du $jour ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
             echo
             echo '```'
-            sed 's/\x1b\[[0-9;]*m//g' collecte.log | tail -6
+            sed 's/\x1b\[[0-9;]*m//g' collecte.log | tail -8
             echo '```'
             echo
             echo "Le contrôle de la CI (validation, journal, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job."
           } > corps.md
           cat corps.md >> "$GITHUB_STEP_SUMMARY"
           if ! gh pr create --base "${GITHUB_REF_NAME}" --head "$branche" \
-               --title "Marchés : collecte du $jour" --body-file corps.md; then
+               --title "Marchés et contrôles sanitaires : collecte du $jour" --body-file corps.md; then
             echo "::warning::La PR n'a pas pu être ouverte. Ouvrez-la à la main :"
             echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$branche?expand=1"
           fi

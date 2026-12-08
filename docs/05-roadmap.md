@@ -3784,6 +3784,23 @@ entreprises, une donnée fiscale, et la loi n'impose pas de le publier. La
 page le dit. Quand une intercommunalité publie son inventaire en données
 ouvertes, il faudra le préférer pour son territoire.
 
+**État des inventaires publiés (relevé du 8 décembre 2026).** Le format
+existe : le standard CNIG « Sites économiques » (version 2024-10), décliné
+en schémas sur schema.data.gouv.fr (`cnigfr/sites-economiques-site-eco`,
+v1.0.1), avec un champ `site_taux_vacance` facultatif. Les inventaires,
+eux, manquent : sur data.gouv.fr, deux jeux seulement disent être
+l'inventaire de la loi Climat et résilience — la Métropole de Lyon et
+Montfort Communauté —, deux déclarent le schéma — Grand Besançon et la base
+FUSAC du Cerema —, et aucun ne publie le taux de vacance. Vichy Communauté a
+lancé le sien par une délibération du 11 décembre 2025, dix-neuf zones dont
+celle de Mornier au Mayet-de-Montagne, avec un atlas de cartes en PDF et
+le registre consultable au siège : aucune donnée à lire. Sa couche de
+périmètres de 2024 (CRAIG) n'est pas l'inventaire. Un lecteur pour trois
+fichiers ne vaut pas encore son code ; à revoir quand une région ou le
+Cerema consolidera les inventaires. FUSAC (Cerema, Licence ouverte 2.0,
+annuelle) est la piste nationale la plus proche, mais elle est construite
+depuis les sources nationales — la BD TOPO comprise — et sans la vacance.
+
 ### Les terres cultivées (7 décembre 2026)
 
 Le registre parcellaire graphique de l'IGN, tiré des déclarations de la PAC

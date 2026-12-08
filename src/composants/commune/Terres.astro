@@ -16,11 +16,19 @@ const pc = (v: number) => (v / t.ha < 0.005 ? 'moins de 1 %' : `${Math.round((v 
 // Les groupes de moins d'un pour cent sont réunis.
 const visibles = t.groupes.filter((g) => g.ha / t.ha >= 0.01);
 const reste = t.groupes.filter((g) => g.ha / t.ha < 0.01).reduce((s, g) => s + g.ha, 0);
+// La part de la commune : une parcelle à cheval compte entière d'un seul côté, et les deux surfaces ne sont pas
+// mesurées de la même façon. Au-delà de la surface de la commune, le rapport ne voudrait plus rien dire : on le tait.
+const part = t.surface && t.ha <= t.surface ? t.ha / t.surface : null;
 ---
 <p class="mesure">
   {`${ha(t.ha)} de terres agricoles étaient déclarées dans la commune à la PAC en ${t.millesime}, en ${t.parcelles.toLocaleString('fr-FR')} parcelle${t.parcelles > 1 ? 's' : ''}` +
     (t.bio > 0 ? `, dont ${ha(t.bio)} en agriculture biologique (${pc(t.bio)}).` : '.')}
 </p>
+{part !== null && t.surface !== null && (
+  <p class="mesure">
+    {`C’est ${part < 0.01 ? 'moins de 1 %' : `environ ${Math.round(part * 100).toLocaleString('fr-FR')} %`} de la surface de la commune, ${Math.round(t.surface).toLocaleString('fr-FR')} ha.`}
+  </p>
+)}
 <ul class="c-structures">
   {visibles.map((g) => <li>{`${g.nom} : ${ha(g.ha)} (${pc(g.ha)})`}</li>)}
   {reste > 0 && <li>{`Autres cultures, chacune sous 1 % : ${ha(reste)}`}</li>}
@@ -28,8 +36,10 @@ const reste = t.groupes.filter((g) => g.ha / t.ha < 0.01).reduce((s, g) => s + g
 <p class="p-strate">
   Ce sont les parcelles que les exploitants ont déclarées pour les aides de la politique agricole commune, comptées dans la
   commune où elles se trouvent, quel que soit le siège de l’exploitation&nbsp;; une parcelle à cheval sur deux communes
-  compte entière dans celle qui en a le centre. Une terre cultivée sans demande d’aide n’y figure pas.
+  compte entière dans celle qui en a le centre. Une terre cultivée sans demande d’aide n’y figure pas. La part de la
+  commune est donc un ordre de grandeur.
 </p>
 <p class="p-source-territoire">
-  {`D’après le registre parcellaire graphique ${t.millesime} de l’IGN (Licence ouverte 2.0), tiré des déclarations de la PAC.`}
+  {`D’après le registre parcellaire graphique ${t.millesime} de l’IGN (Licence ouverte 2.0), tiré des déclarations de la PAC` +
+    (part !== null ? ', et la surface de la commune publiée par le Cerema avec la consommation d’espaces.' : '.')}
 </p>
