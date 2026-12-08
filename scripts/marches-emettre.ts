@@ -80,7 +80,7 @@
  * Lancé seul — `npx tsx scripts/marches-emettre.ts` —, il réécrit les
  * fichiers des acheteurs que la dernière ingestion complète a retenus.
  */
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collecterContacts, contactDe, prenomsConnus, type Contact, type FicheAnnuaire } from './acheteurs-contacts.ts';
@@ -787,6 +787,8 @@ export function ecrireMarches(
   marches: Marches,
   /** Le département puis la région : `echelonsDuDepartement(dep)`. */
   echelons: string[] = [],
+  /** Reçoit chaque acheteur écrit : seuls ceux-là ont une suite à écrire (`ecrireSuitesMarches`). */
+  ecrits?: Set<string>,
 ): number {
   const h: Record<string, { n: number; m: Marche[]; s?: string; ne?: number; e?: Echeance[]; d?: [string, number][] }> = {};
   let n = 0;
@@ -805,6 +807,7 @@ export function ecrireMarches(
       ...(d.length > 0 ? { d } : {}),
       ...(ech.length > 0 ? { ne: ech.length, e: ech.slice(0, ECHEANCES) } : {}),
     };
+    ecrits?.add(siren);
     n++;
   }
   if (n === 0) return 0;
@@ -842,15 +845,29 @@ export function ecrireMarches(
  * 6 708 fichiers, 47 Mo au total, 2 ko dans le cas médian. Seuls les acheteurs
  * qui ont plus de cinq marchés en ont un : pour les autres, le fichier du
  * département dit déjà tout.
+ *
+ * `ecrits` : les acheteurs que les fichiers des départements portent. Une
+ * suite n'a de sens qu'à côté de ses cinq premiers marchés ; sans eux, aucune
+ * page ne la lit, et la comparaison des ingestions y voyait disparaître les
+ * marchés qui remontaient parmi les cinq premiers (227 fichiers orphelins au
+ * 8 décembre 2026, surtout des groupements que les pages ne nomment pas).
+ * Avec `ecrits`, la suite d'un autre acheteur n'est pas écrite, et un ancien
+ * fichier orphelin est effacé.
  */
-export function ecrireSuitesMarches(sortie: string, marches: Marches): number {
+export function ecrireSuitesMarches(sortie: string, marches: Marches, ecrits?: Set<string>): number {
   const dossier = join(sortie, 'marches');
   mkdirSync(dossier, { recursive: true });
   let n = 0;
   for (const [siren, liste] of marches.suites) {
-    if (liste.length === 0) continue;
+    if (liste.length === 0 || (ecrits && !ecrits.has(siren))) continue;
     writeFileSync(join(dossier, `${siren}.json`), JSON.stringify({ m: liste }));
     n++;
+  }
+  if (ecrits) {
+    for (const f of readdirSync(dossier)) {
+      const siren = /^(\d{9})\.json$/.exec(f)?.[1];
+      if (siren && !(ecrits.has(siren) && marches.suites.get(siren)?.length)) rmSync(join(dossier, f));
+    }
   }
   return n;
 }
@@ -1134,8 +1151,9 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   );
   if (m) {
     let n = 0;
-    for (const [dep, d] of parDep) n += ecrireMarches(sortie, dep, d.sirens, d.com, m, echelonsDuDepartement(dep));
-    const suites = ecrireSuitesMarches(sortie, m);
+    const ecrits = new Set<string>();
+    for (const [dep, d] of parDep) n += ecrireMarches(sortie, dep, d.sirens, d.com, m, echelonsDuDepartement(dep), ecrits);
+    const suites = ecrireSuitesMarches(sortie, m, ecrits);
     const nationales = ecrireEcheancesNationales(sortie, m);
     const attributions = ecrireAttributionsNationales(sortie, m);
     const avis = ecrireAvisNationaux(sortie, m);

@@ -294,6 +294,8 @@ export function emettre(o: {
   let ecolesEcrites = 0;
   let elusEcrits = 0;
   let marchesEcrits = 0;
+  /** Les acheteurs que portent les fichiers des départements : seuls ceux-là ont une suite. */
+  const acheteursEcrits = new Set<string>();
   let sruEcrits = 0;
   let risquesEcrits = 0;
   let assoEcrites = 0;
@@ -409,7 +411,7 @@ export function emettre(o: {
     const echelonsSubv = o.subventions ? echelonsDe(o.subventions.parCollectivite.keys()) : [];
 
     if (o.marches) {
-      marchesEcrits += ecrireMarches(sortie, dep, sirens, sirenDeCommune, o.marches, echelons);
+      marchesEcrits += ecrireMarches(sortie, dep, sirens, sirenDeCommune, o.marches, echelons, acheteursEcrits);
       if (o.deliberations) {
         delibEcrites += ecrireDeliberations(
           sortie,
@@ -741,7 +743,7 @@ export function emettre(o: {
   if (o.marches) {
     // La suite des listes, un fichier par acheteur, écrite une fois pour tout
     // le pays : un acheteur peut servir plusieurs départements.
-    const suites = ecrireSuitesMarches(sortie, o.marches);
+    const suites = ecrireSuitesMarches(sortie, o.marches, acheteursEcrits);
     // Après les fichiers par département, qu'il relit pour nommer les acheteurs.
     const nationales = ecrireEcheancesNationales(sortie, o.marches);
     const attributions = ecrireAttributionsNationales(sortie, o.marches);
