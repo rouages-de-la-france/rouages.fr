@@ -10,8 +10,10 @@ import type { ZonesActivite } from '../../modele/fiche-vie.ts';
 
 interface Props {
   z: ZonesActivite;
+  /** L'intercommunalité à fiscalité propre de la commune, pour dire à qui demander l'inventaire. */
+  epci?: { siren: string; nom: string } | null;
 }
-const { z } = Astro.props;
+const { z, epci = null } = Astro.props;
 const nf = (v: number) => v.toLocaleString('fr-FR');
 const ha = (v: number) => `${v.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} ha`;
 const pl = (n: number, s: string, p = `${s}s`) => `${nf(n)} ${n > 1 ? p : s}`;
@@ -60,6 +62,15 @@ const statut = (s: string, k: number) => {
       périmètre, ceux dont il ne publie pas la position n’étant pas comptés&nbsp;; un établissement actif au répertoire n’est pas forcément ouvert, et un employeur est celui qui
       a déclaré au moins un salarié. Les friches sont celles de Cartofriches, rattachées à la zone qui contient un
       point de leur contour.
+    </p>
+    <p class="p-strate">
+      {'L’inventaire officiel existe pourtant, ou devrait exister : c’est '}
+      {epci ? <a href={`/intercommunalite/${epci.siren}`}>{epci.nom}</a> : 'l’intercommunalité'}
+      {' qui le dresse, ou la commune si elle a gardé la compétence des zones d’activité. Il donne, zone par zone, les parcelles et leurs propriétaires, les occupants et le taux de vacance ; il est soumis trente jours aux propriétaires et aux occupants, puis arrêté et transmis aux autorités chargées des documents d’urbanisme et du programme local de l’habitat. La loi n’impose pas de le mettre en ligne, et presque aucune intercommunalité ne l’a versé en données ouvertes. C’est un document administratif : on peut en demander la communication à '}
+      {epci ? 'l’intercommunalité' : 'elle'}
+      {', par courrier ou par courriel. Sans réponse dans le mois, ou devant un refus, on peut saisir la '}
+      <a href="https://www.cada.fr/" target="_blank" rel="noopener">Commission d’accès aux documents administratifs</a>
+      {'.'}
     </p>
   </>
 )}
