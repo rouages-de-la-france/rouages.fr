@@ -480,11 +480,11 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   // un onglet lui aussi, ouvert d'abord : la barre arrive sous le nom de la
   // commune, sans qu'il faille descendre pour la trouver.
   { id: 'apercu', nom: 'En bref', blocs: ['apercu'] },
-  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons', 'prefecture'] },
+  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons', 'prefecture', 'deliberations', 'conseil-vote'] },
   {
     id: 'argent',
     nom: 'L’argent',
-    blocs: ['financeurs', 'comptes', 'dotations', 'investissement', 'ccas', 'caf', 'preleve', 'intercommunalite', 'marches', 'deliberations', 'conseil-vote', 'subventions', 'donnees-ouvertes', 'europe'],
+    blocs: ['financeurs', 'comptes', 'dotations', 'investissement', 'ccas', 'caf', 'preleve', 'intercommunalite', 'marches', 'subventions', 'donnees-ouvertes', 'europe'],
   },
   {
     id: 'habitants',
@@ -658,7 +658,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       </p>
     )}
 
-    {vie.mairies && <Mairies m={vie.mairies} population={commune.population} delibs={plus.deliberations.length > 0} />}
+    {vie.mairies && <Mairies m={vie.mairies} population={commune.population} delibs={plus.deliberations.length > 0} lues={!!vie.deliberationsLues} />}
 
     </section>
 
@@ -1219,7 +1219,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     {vie.zonesActivite && vie.zonesActivite.zones.length > 0 && (
       <section id="zones-activite">
         <h2 class="badge">Les zones d’activité</h2>
-        <ZonesActivite z={vie.zonesActivite} />
+        <ZonesActivite z={vie.zonesActivite} epci={epciFp ? { siren: epciFp.siren, nom: epciFp.nom } : null} />
       </section>
     )}
 
