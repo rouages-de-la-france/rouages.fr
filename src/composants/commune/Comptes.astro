@@ -23,8 +23,10 @@ import TableauComptes from './TableauComptes.astro';
 
 interface Props {
   f: Finances;
+  /** Le code INSEE, pour renvoyer à la fiche de la commune sur TranspaRép. */
+  code?: string;
 }
-const { f } = Astro.props;
+const { f, code } = Astro.props;
 const lignes = f.reperes.filter((r) => r.valeur !== null);
 const entier = (v: number) => `${Math.round(Math.abs(v)).toLocaleString('fr-FR')} €`;
 
@@ -74,3 +76,8 @@ const phraseImpots =
 <p class="p-source-territoire">
   {`D’après les comptes des communes publiés par l’OFGL, de ${f.annees[0]} à ${f.annee}, budgets annexes compris. Ce que chaque poste comprend : `}<a href="https://data.ofgl.fr/pages/methodologie-agregats-financiers/" target="_blank" rel="noopener">les définitions de l’OFGL</a>{'.'}
 </p>
+{code && /^\d[\dAB]\d{3}$/.test(code) && (
+  <p class="p-source-territoire">
+    Les mêmes comptes, lus autrement, sur <a href={`https://transparep.fr/communes/${code}`} target="_blank" rel="noopener">la fiche de la commune sur TranspaRép</a>, un site indépendant.
+  </p>
+)}

@@ -791,7 +791,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       <section id="comptes" class="p-finances">
         <h2 class="badge">{`Ses comptes, en ${plus.finances.annee}`}</h2>
         <CentEuros lignes={plus.finances.lignes} annee={plus.finances.annee} qui="la commune" />
-        <Comptes f={plus.finances} />
+        <Comptes f={plus.finances} code={commune.code} />
         <Demarches bloc="comptes" />
         <ChambreComptes codeRegion={meta?.codesRegion?.[commune.dep]} nom={commune.nom} />
       </section>
