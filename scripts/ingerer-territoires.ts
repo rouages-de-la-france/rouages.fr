@@ -522,6 +522,17 @@ async function principal() {
   dire(`${GRIS}Repères financiers (${reperes.length}) :${RAZ}`);
   const finances = await collecterFinances(reperes, obstine, (m) => dire(`${GRIS}${m}${RAZ}`));
 
+  // Les comptes des communes depuis 2000, d'après la DGFiP : une série à part, budget principal seul.
+  const { collecterComptesLongs, ecrireComptesLongs } = await import('./comptes-longs-emettre.ts');
+  const comptesLongs = await tenter('Comptes des communes depuis 2000', () =>
+    collecterComptesLongs(
+      async (u) => (await obstine(u)).text(),
+      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      (m) => dire(`${GRIS}${m}${RAZ}`),
+    ),
+  );
+  if (comptesLongs) dire(`${GRIS}${ecrireComptesLongs(SORTIE, comptesLongs)} départements de comptes depuis 2000 écrits.${RAZ}`);
+
   // Les flux perçus par l'intercommunalité. Ils suivent le même exercice que
   // les comptes communaux : deux millésimes différents sur la même page ne se
   // compareraient pas, et personne ne verrait pourquoi.

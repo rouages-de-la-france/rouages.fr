@@ -175,12 +175,18 @@ function graphique(p: Panneau, annees: number[], ruptures: Rupture[]): string {
 }
 
 /** Les quatre graphiques, la note des ruptures et le tableau ; `null` quand la série est trop courte. */
-export function evolutionComptes(panneaux: Panneau[], annees: number[], ruptures: Rupture[] = []): string | null {
+export function evolutionComptes(
+  panneaux: Panneau[],
+  annees: number[],
+  ruptures: Rupture[] = [],
+  /** Le nom du tableau : deux tableaux d'une même page ne portent pas le même. */
+  nom = 'L’évolution des comptes',
+): string | null {
   if (annees.length < 3 || panneaux.length === 0) return null;
   const graphiques = panneaux.map((p) => graphique(p, annees, ruptures)).join('');
   const colonnes = panneaux.flatMap((p) => p.series.map((s) => ({ titre: p.series.length > 1 ? `${p.titre} — ${s.nom}` : p.titre, s })));
   const tableau =
-    `<details class="sm evc-tableau"><summary>Le même en tableau</summary><div class="cpt-defile" role="region" tabindex="0" aria-label="L’évolution des comptes, en tableau">` +
+    `<details class="sm evc-tableau"><summary>Le même en tableau</summary><div class="cpt-defile" role="region" tabindex="0" aria-label="${echapper(nom)}, en tableau">` +
     `<table><caption>En euros par habitant, chaque année</caption><thead><tr><th scope="col">Année</th>` +
     colonnes.map((c) => `<th scope="col">${echapper(c.titre)}</th>`).join('') +
     `</tr></thead><tbody>` +
