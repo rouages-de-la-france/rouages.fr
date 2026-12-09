@@ -31,6 +31,8 @@ function corps(s: HTMLElement, nom: string): DocumentFragment {
   const f = document.createDocumentFragment();
   for (const n of [...s.childNodes]) {
     if (n instanceof HTMLElement && n.tagName === 'H2') continue;
+    // « Vous cherchez… » renvoie aux blocs de la page de la commune, pas à ceux d'ici.
+    if (n instanceof HTMLElement && n.matches('.c-questions')) continue;
     const copie = document.importNode(n, true);
     if (copie instanceof HTMLElement) {
       copie.querySelectorAll('script').forEach((x) => x.remove());

@@ -1,0 +1,44 @@
+---
+/**
+ * Toutes les délibérations du conseil municipal lues dans les PDF de la
+ * commune, filtrables par famille d'actes et par année. La page de la commune
+ * n'en garde que les dernières : la liste entière en faisait le bloc le plus
+ * lourd (321 Ko sur 790 au Mayet-de-Montagne, 9 décembre 2026).
+ *
+ * Engendrée seulement pour les communes dont on a lu les délibérations.
+ */
+import Base from '../../../layouts/Base.astro';
+import DeliberationsLues from '../../../composants/commune/DeliberationsLues.astro';
+import { communes } from '../../../modele/territoires.ts';
+import { complementsVie } from '../../../modele/fiche-vie.ts';
+
+export function getStaticPaths() {
+  const filtre = process.env.ROUAGES_DEPS?.split(',').map((d) => d.trim()).filter(Boolean);
+  return communes()
+    .filter((c) => !filtre || filtre.includes(c.dep))
+    .map((c) => ({ c, d: complementsVie(c).deliberationsLues }))
+    .filter((x) => x.d && !x.d.bloque && x.d.liste.length > 0)
+    .map(({ c }) => ({ params: { code: c.code }, props: { commune: c } }));
+}
+
+const { commune } = Astro.props as { commune: ReturnType<typeof communes>[number] };
+const d = complementsVie(commune).deliberationsLues!;
+---
+
+<Base
+  titre={`Ce que le conseil municipal de ${commune.nom} a voté`}
+  description={`Les ${d.liste.length} délibérations du conseil municipal de ${commune.nom} lues dans les documents publiés par la commune, par famille d’actes et par année.`}
+  section="chez-moi"
+>
+  <div class="page page--etroite">
+    <p class="badge">Commune · {commune.depNom}</p>
+    <h1>Ce que le conseil municipal a voté</h1>
+    <p class="resume">
+      <a href={`/commune/${commune.code}`}>{commune.nom}</a> · {commune.population.toLocaleString('fr-FR')} habitants
+    </p>
+    <section id="conseil-vote" class="p-marches p-delibs">
+      <DeliberationsLues d={d} commune={commune.nom} />
+    </section>
+    <p class="mesure"><a href={`/commune/${commune.code}#conseil-vote`}>Retour à la page de {commune.nom}</a></p>
+  </div>
+</Base>
