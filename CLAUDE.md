@@ -44,7 +44,7 @@ npm run relecture-autorisations  réécrit la fiche de relecture du praticien (d
 npm run verifier-parcelle    le test d'appartenance de la lecture du PLU, sans réseau
 npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (docs/11-…), en lisant le Géoportail
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
-npm run verifier-accessibilite  axe-core sur vingt-sept pages du build, en clair, en sombre et à 390 px
+npm run verifier-accessibilite  axe-core sur vingt-neuf pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)

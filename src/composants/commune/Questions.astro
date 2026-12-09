@@ -1,0 +1,41 @@
+---
+/**
+ * Entrer par une question plutôt que par l'inventaire des blocs : chacune
+ * mène au bloc qui y répond, s'il existe pour cette commune — sinon elle
+ * n'est pas posée. Le lien change d'onglet (`client/onglets-commune.ts`).
+ */
+interface Props {
+  /** Les identifiants des blocs présents sur la page. */
+  presents: Set<string>;
+}
+const { presents } = Astro.props;
+
+/** La question, puis les blocs qui y répondent, dans l'ordre de préférence. */
+const QUESTIONS: [string, string[]][] = [
+  ['Qui dirige la commune ?', ['conseil']],
+  ['Qu’a voté le conseil municipal ?', ['conseil-vote', 'deliberations']],
+  ['Qui s’occupe de l’eau, des routes, des déchets ?', ['qui-exerce']],
+  ['D’où vient l’argent de la commune ?', ['financeurs', 'comptes']],
+  ['Où trouver un médecin ?', ['sante']],
+  ['Quelle école pour les enfants ?', ['ecoles', 'petite-enfance']],
+  ['Combien coûte une maison ici ?', ['marche', 'vente']],
+  ['Quelles aides pour rénover un logement ?', ['aides-locales']],
+  ['Quels risques naturels ?', ['risques']],
+  ['Comment se déplacer sans voiture ?', ['transports', 'gares', 'recharge']],
+  ['Qui travaille ici, et où ?', ['travail', 'entreprises']],
+  ['Qu’est-ce qui a changé récemment ?', ['journal']],
+];
+const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b))] as const).filter(
+  (x): x is readonly [string, string] => !!x[1],
+);
+---
+{liens.length >= 4 && (
+  <nav class="c-questions" aria-labelledby="questions-titre">
+    <h3 id="questions-titre" class="c-questions-titre">Vous cherchez…</h3>
+    <ul>
+      {liens.map(([q, id]) => (
+        <li><a href={`#${id}`}>{q}</a></li>
+      ))}
+    </ul>
+  </nav>
+)}

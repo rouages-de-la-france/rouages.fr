@@ -16,8 +16,15 @@ import { THEMES, themesDe } from '../../modele/themes-deliberations.ts';
 interface Props {
   d: DeliberationsLues;
   commune: string;
+  /**
+   * Sur la page de la commune : le compte et les dernières délibérations
+   * seulement, avec le lien vers la page du conseil, qui les donne toutes. La
+   * liste entière pesait 321 Ko sur les 790 de la page du Mayet-de-Montagne
+   * (419 délibérations, 9 décembre 2026).
+   */
+  apercu?: { n: number; page: string };
 }
-const { d, commune } = Astro.props;
+const { d, commune, apercu } = Astro.props;
 const g = chargerGraphe();
 const contact = g.editeur?.contact?.includes('@') ? g.editeur.contact : 'contact@rouages.fr';
 const ecrire = `mailto:${contact}?subject=${encodeURIComponent(`Délibérations de ${commune} : lever le blocage`)}`;
@@ -52,9 +59,9 @@ const resumes = d.liste.some((x) => x.resume);
 ) : (
   <div class="p-delib-lues" data-delib-lues>
     <p class="mesure">
-      {`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}, de la plus récente à la plus ancienne.`}
+      {`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}${apercu ? `. Les ${Math.min(apercu.n, d.liste.length)} plus récentes :` : ', de la plus récente à la plus ancienne.'}`}
     </p>
-    <div class="p-delib-filtres" hidden data-filtres>
+    {!apercu && (<div class="p-delib-filtres" hidden data-filtres>
       <label>
         Famille d’actes
         <select data-filtre="famille">
@@ -70,9 +77,9 @@ const resumes = d.liste.some((x) => x.resume);
         </select>
       </label>
       <span class="p-delib-compte" aria-live="polite" data-compte></span>
-    </div>
+    </div>)}
     <ul>
-      {d.liste.map((x, i) => (
+      {(apercu ? d.liste.slice(0, apercu.n) : d.liste).map((x, i) => (
         <li class="p-delib" data-famille={x.famille} data-annee={x.seance.slice(0, 4)} hidden={i >= MONTRES}>
           <span class="p-delib-date">{jour(x.seance)}{x.numero && <><br />{`n° ${x.numero}`}</>}</span>
           <span>
@@ -95,7 +102,13 @@ const resumes = d.liste.some((x) => x.resume);
         </li>
       ))}
     </ul>
-    {d.liste.length > MONTRES && (
+    {apercu && d.liste.length > apercu.n && (
+      <p class="mesure">
+        <a href={apercu.page}>{`Les ${d.liste.length.toLocaleString('fr-FR')} délibérations`}</a>
+        {', à trier par famille d’actes et par année, sur la page du conseil municipal.'}
+      </p>
+    )}
+    {!apercu && d.liste.length > MONTRES && (
       <button type="button" class="p-marche-suite" data-plus hidden>{`Voir les ${d.liste.length - MONTRES} autres`}</button>
     )}
     <p class="p-strate">

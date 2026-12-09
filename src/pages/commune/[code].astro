@@ -17,6 +17,7 @@
  * propre fichier, chargé à la demande.
  */
 import Base from '../../layouts/Base.astro';
+import Questions from '../../composants/commune/Questions.astro';
 import { construireReseau } from '../../modele/reseau.ts';
 import {
   communes,
@@ -508,6 +509,16 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   },
   { id: 'suivre', nom: 'Suivre la commune', blocs: ['journal', 'ailleurs'] },
 ];
+/**
+ * Le nom court d'un onglet, sur un téléphone : avec les noms entiers, trois
+ * onglets sur huit tenaient dans la largeur et les autres se cachaient hors de
+ * l'écran (mesuré le 9 décembre 2026 à 390 px). Les noms courts tiennent sur
+ * deux lignes ; le nom entier reste celui que lisent les lecteurs d'écran.
+ */
+const COURT: Record<string, string> = {
+  apercu: 'En bref', decider: 'Décider', argent: 'Argent', habitants: 'Économie',
+  logement: 'Logement', quotidien: 'Quotidien', environnement: 'Nature', suivre: 'Suivre',
+};
 const familleDe = new Map(FAMILLES.flatMap((f) => f.blocs.map((b) => [b, f.id] as const)));
 const famillesPresentes = FAMILLES.map((f) => ({ ...f, n: entrees.filter(([id]) => familleDe.get(id) === f.id).length })).filter((f) => f.n > 0 || f.id === 'apercu');
 const eau = plus.eau && plus.eau.prix !== null ? plus.eau : null;
@@ -549,6 +560,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
             <button type="button" role="tab" class="c-onglet" id={`onglet-${f.id}`} data-famille={f.id} aria-selected="false" tabindex="-1">
               {ICONE_FAMILLE[f.id] && <Icone nom={ICONE_FAMILLE[f.id]} />}
               <span class="c-onglet-nom">{f.nom}</span>
+              {COURT[f.id] && <span class="c-onglet-court" aria-hidden="true">{COURT[f.id]}</span>}
               <span class="c-onglet-nombre" data-trouves></span>
             </button>
           ))}
@@ -573,6 +585,8 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
 
     <section id="apercu">
       <h2 class="visuellement-cache">En bref</h2>
+    <Questions presents={new Set(entrees.map(([id]) => id))} />
+
     {carte && <CarteSituation carte={carte} nom={commune.nom} depNom={commune.depNom} />}
 
     {carte && <EnTrenteSecondes code={commune.code} nom={commune.nom} />}
@@ -1148,7 +1162,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     {vie.deliberationsLues && (
       <section id="conseil-vote" class="p-marches p-delibs">
         <h2 class="badge">Ce que le conseil municipal a voté</h2>
-        <DeliberationsLues d={vie.deliberationsLues} commune={commune.nom} />
+        <DeliberationsLues d={vie.deliberationsLues} commune={commune.nom} apercu={{ n: 5, page: `/commune/${commune.code}/conseil` }} />
       </section>
     )}
 

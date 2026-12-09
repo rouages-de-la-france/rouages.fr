@@ -36,6 +36,7 @@ if (!existsSync(racine)) {
 const PAGES = [
   '/',
   '/commune/03165',
+  '/commune/03165/conseil',
   '/commune/75056',
   '/departement/03',
   '/region/84',

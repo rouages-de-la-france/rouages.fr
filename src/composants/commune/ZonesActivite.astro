@@ -14,6 +14,36 @@ interface Props {
   epci?: { siren: string; nom: string } | null;
 }
 const { z, epci = null } = Astro.props;
+
+/**
+ * Les inventaires qu'on sait publiés, par SIREN de l'intercommunalité. Pas de
+ * recherche systématique — il n'existe pas de catalogue national (relevé du
+ * 8 décembre 2026, `docs/05-roadmap.md`) — : on dit seulement qu'il est en
+ * ligne là où on le sait. Ajouter une ligne quand on en trouve un.
+ */
+const INVENTAIRES: Record<string, { quoi: string; liens: { texte: string; url: string }[] }> = {
+  '200046977': {
+    quoi: 'publie son inventaire en données ouvertes',
+    liens: [{ texte: 'sur data.gouv.fr', url: 'https://www.data.gouv.fr/datasets/zones-dactivite-economique-zae-de-la-metropole-de-lyon' }],
+  },
+  '243500550': {
+    quoi: 'publie les périmètres de son inventaire en données ouvertes',
+    liens: [
+      {
+        texte: 'sur data.gouv.fr',
+        url: 'https://www.data.gouv.fr/datasets/perimetres-des-zones-dactivites-economiques-zae-sur-le-territoire-de-montfort-communaute',
+      },
+    ],
+  },
+  '200071363': {
+    quoi: 'a mis son projet d’inventaire en consultation par une délibération du 11 décembre 2025, avec un atlas des zones en PDF',
+    liens: [
+      { texte: 'la délibération', url: 'https://www.vichy-communaute.fr/wp-content/uploads/2026/01/DELIB-IZAE-11-12-2025-VISEE.pdf' },
+      { texte: 'l’atlas', url: 'https://www.vichy-communaute.fr/wp-content/uploads/2026/01/ANNEXE-DELIB-IZAE_11-12-2025_ATLAS.pdf' },
+    ],
+  },
+};
+const connu = epci ? INVENTAIRES[epci.siren] ?? null : null;
 const nf = (v: number) => v.toLocaleString('fr-FR');
 const ha = (v: number) => `${v.toLocaleString('fr-FR', { maximumFractionDigits: 1 })} ha`;
 const pl = (n: number, s: string, p = `${s}s`) => `${nf(n)} ${n > 1 ? p : s}`;
@@ -35,6 +65,21 @@ const statut = (s: string, k: number) => {
     <ul class="c-structures">
       {z.zones.map((x) => {
         const friches = x.friches.reduce((t, f) => t + f.n, 0);
+        // Un contour de quelques mètres carrés n'est pas une zone mais un repère : l'IGN a placé la zone sans
+        // tracer son périmètre (1 145 zones sur 14 513, à 0 ha arrondi, le 7 décembre 2026). Ni surface, ni compte.
+        const repere = x.hectares < 0.05;
+        if (repere) {
+          return (
+            <li>
+              <span>{x.nom ?? 'Zone sans nom'}</span>
+              <span class="v-nature">
+                {[x.nature ? x.nature.toLowerCase() : null, 'périmètre non tracé par l’IGN : ni surface ni établissements comptés']
+                  .filter(Boolean)
+                  .join(' · ')}
+              </span>
+            </li>
+          );
+        }
         return (
           <li>
             <span>{x.nom ?? 'Zone sans nom'}</span>
@@ -72,6 +117,18 @@ const statut = (s: string, k: number) => {
       <a href="https://www.cada.fr/" target="_blank" rel="noopener">Commission d’accès aux documents administratifs</a>
       {'.'}
     </p>
+    {connu && epci && (
+      <p class="mesure">
+        {`${epci.nom} ${connu.quoi} : `}
+        {connu.liens.map((l, i) => (
+          <>
+            {i > 0 && ', '}
+            <a href={l.url} target="_blank" rel="noopener">{l.texte}</a>
+          </>
+        ))}
+        {'.'}
+      </p>
+    )}
   </>
 )}
 <p class="p-source-territoire">

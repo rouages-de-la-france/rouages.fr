@@ -6,6 +6,9 @@
  * famille — `familles-commune` dit laquelle, et un bloc qui n'y figure pas
  * suit celle du bloc qui le précède — et un seul onglet est montré à la fois.
  *
+ * Chaque bloc ne montre d'abord que son premier constat ; le reste se déplie
+ * par « Tout le bloc », et s'ouvre seul quand une recherche ou un lien y mène.
+ *
  * Un lien vers un bloc (`#risques`), depuis le sommaire, « L'essentiel » ou
  * une adresse partagée, ouvre l'onglet qui le contient avant d'y descendre.
  *
@@ -36,6 +39,59 @@ if (conteneur && carte) {
   }
   const familleDuBloc = (el: Element) => blocs.find((b) => b.section.contains(el))?.famille;
 
+  // Un constat par bloc, le détail sur demande. Sous le titre reste le premier
+  // élément qui dit quelque chose — « Sources et méthode » et les intertitres
+  // ne comptent pas —, et d'une longue liste ses trois premières lignes ; le
+  // reste se replie derrière un bouton. Rien n'est retiré de la page : la
+  // recherche y lit toujours, et y conduire déplie.
+  const NEUTRES = 'details.sm, script, style, h3, h4';
+  const LIGNES = 3;
+  type Pli = { bouton: HTMLButtonElement; caches: HTMLElement[]; titre: string };
+  const pliDe = new Map<Element, Pli>();
+  const longueur = (els: Element[]) =>
+    els.filter((e) => !e.matches('details.sm, script')).reduce((n, e) => n + (e.textContent?.trim().length ?? 0), 0);
+  let numero = 0;
+  for (const { section, famille } of blocs) {
+    if (famille === 'apercu') continue;
+    const enfants = [...section.children].filter((e) => !e.matches('h2')) as HTMLElement[];
+    const premier = enfants.findIndex((e) => !e.matches(NEUTRES));
+    if (premier === -1) continue;
+    const tete = enfants[premier];
+    const reste = enfants.slice(premier + 1);
+    const lignes = tete.matches('ul, ol, dl') ? ([...tete.children] as HTMLElement[]).slice(LIGNES) : [];
+    const lignesCachees = lignes.length > 1 ? lignes : [];
+    // Ne replier que ce qui en vaut la peine : un encadré de sources seul, ou deux lignes, restent.
+    if (longueur(reste) + longueur(lignesCachees) < 250) continue;
+    const suite = document.createElement('div');
+    suite.className = 'c-bloc-suite';
+    suite.id = `${section.id || 'bloc'}-suite-${++numero}`;
+    const bouton = document.createElement('button');
+    bouton.type = 'button';
+    bouton.className = 'c-bloc-deplier';
+    bouton.setAttribute('aria-controls', suite.id);
+    bouton.append(document.createElement('span'));
+    if (reste.length) {
+      reste[0].before(bouton);
+      suite.append(...reste);
+    } else tete.after(bouton);
+    bouton.after(suite);
+    const pli: Pli = { bouton, caches: [suite, ...lignesCachees], titre: section.querySelector('h2')?.textContent?.trim() ?? '' };
+    for (const e of pli.caches) {
+      pliDe.set(e, pli);
+      e.classList.add('c-pli-cache');
+    }
+    bouton.addEventListener('click', () => deplier(pli, bouton.getAttribute('aria-expanded') !== 'true'));
+    deplier(pli, false);
+  }
+
+  function deplier(pli: Pli, ouvrir: boolean) {
+    for (const e of pli.caches) e.hidden = !ouvrir;
+    const libelle = ouvrir ? 'Replier le bloc' : 'Tout le bloc';
+    pli.bouton.setAttribute('aria-expanded', String(ouvrir));
+    pli.bouton.firstElementChild!.textContent = libelle;
+    if (pli.titre) pli.bouton.setAttribute('aria-label', `${libelle} « ${pli.titre} »`);
+  }
+
   function activer(famille: string, focaliser = false) {
     for (const b of boutons) {
       const actif = b.dataset.famille === famille;
@@ -58,8 +114,10 @@ if (conteneur && carte) {
   function montrer(el: HTMLElement, centrer = false) {
     const famille = familleDuBloc(el);
     if (famille) activer(famille);
-    for (let p: HTMLElement | null = el.parentElement; p; p = p.parentElement) {
+    for (let p: HTMLElement | null = el; p; p = p.parentElement) {
       if (p instanceof HTMLDetailsElement) p.open = true;
+      const pli = pliDe.get(p);
+      if (pli) deplier(pli, true);
     }
     el.scrollIntoView({ block: centrer ? 'center' : 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
