@@ -1107,6 +1107,16 @@ async function principal() {
     collecterProgrammes(lireJson, async (url) => (await obstine(url)).arrayBuffer(), SORTIE, grise),
   );
   if (programmesEtat) ecrireProgrammes(SORTIE, programmesEtat);
+  // Toute la dépense publique par fonction, d'après les comptes nationaux de l'INSEE.
+  const { collecterDepenseFonction, ecrireDepenseFonction } = await import('./depense-fonction-emettre.ts');
+  const parFonction = await tenter('Dépense publique par fonction', () =>
+    collecterDepenseFonction(
+      async (url) => (await obstine(url)).arrayBuffer(),
+      async (url) => (await obstine(url)).text(),
+      grise,
+    ),
+  );
+  if (parFonction) ecrireDepenseFonction(SORTIE, parFonction);
 
   // Les plans climat-air-énergie des intercommunalités, d'après le registre de l'ADEME (sans noms de personnes).
   const { collecterPcaet, ecrirePcaet } = await import('./pcaet-emettre.ts');

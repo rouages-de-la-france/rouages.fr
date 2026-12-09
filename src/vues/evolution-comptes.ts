@@ -39,6 +39,24 @@ export interface Panneau {
   series: Serie[];
 }
 
+/** L'unité des graphiques : les euros par habitant par défaut. */
+export interface Unite {
+  /** Une valeur écrite, « 1 234 € », « 8,9 % ». */
+  valeur: (v: number) => string;
+  /** Ce qui suit la valeur dans le survol et la description : « par habitant », « du PIB ». */
+  suite: string;
+  /** La légende du tableau. */
+  legende: string;
+  /** La phrase sous les graphiques. */
+  lecture: (debut: number, fin: number) => string;
+}
+export const EUROS_PAR_HABITANT: Unite = {
+  valeur: eur,
+  suite: 'par habitant',
+  legende: 'En euros par habitant, chaque année',
+  lecture: (d, f) => `En euros par habitant et en euros courants, sans correction de l’inflation, de ${d} à ${f}. Le survol d’une année donne ses chiffres.`,
+};
+
 /** Les repères tracés, dans l'ordre des panneaux. Le premier panneau en porte deux. */
 export const PANNEAUX: { titre: string; reperes: { id: string; nom: string }[] }[] = [
   {
@@ -70,7 +88,7 @@ function pasRond(max: number): number {
   return [1, 2, 2.5, 5, 10].map((m) => m * puissance).find((p) => p >= brut) ?? 10 * puissance;
 }
 
-function graphique(p: Panneau, annees: number[], ruptures: Rupture[]): string {
+function graphique(p: Panneau, annees: number[], ruptures: Rupture[], u: Unite): string {
   const L = 320;
   const H = 168;
   const gauche = 42;
@@ -149,21 +167,21 @@ function graphique(p: Panneau, annees: number[], ruptures: Rupture[]): string {
   // Une bande par année : son survol dit les chiffres.
   const bandes = annees
     .map((a, i) => {
-      const morceaux = p.series.map((s) => (s.valeurs[i] == null ? null : `${s.nom} ${eur(s.valeurs[i]!)}`)).filter(Boolean);
+      const morceaux = p.series.map((s) => (s.valeurs[i] == null ? null : `${s.nom} ${u.valeur(s.valeurs[i]!)}`)).filter(Boolean);
       if (!morceaux.length) return '';
       const larg = (droite - gauche) / Math.max(1, etendue);
-      return `<rect class="evc-cible" x="${(x(a) - larg / 2).toFixed(1)}" y="${haut}" width="${larg.toFixed(1)}" height="${bas - haut}"><title>${echapper(`${a} : ${morceaux.join(' · ')} par habitant`)}</title></rect>`;
+      return `<rect class="evc-cible" x="${(x(a) - larg / 2).toFixed(1)}" y="${haut}" width="${larg.toFixed(1)}" height="${bas - haut}"><title>${echapper(`${a} : ${morceaux.join(' · ')} ${u.suite}`)}</title></rect>`;
     })
     .join('');
   const resume = p.series
     .map((s) => {
       const pts = s.valeurs.map((v, i) => ({ v, a: annees[i] })).filter((q) => q.v !== null);
-      return `${s.nom} : ${eur(pts[0].v!)} en ${pts[0].a}, ${eur(pts.at(-1)!.v!)} en ${pts.at(-1)!.a}`;
+      return `${s.nom} : ${u.valeur(pts[0].v!)} en ${pts[0].a}, ${u.valeur(pts.at(-1)!.v!)} en ${pts.at(-1)!.a}`;
     })
     .join(' ; ');
   return (
     `<figure class="evc-panneau"><figcaption class="evc-titre">${echapper(p.titre)}</figcaption>` +
-    `<svg class="evc-svg" viewBox="0 0 ${L} ${H}" role="img" aria-label="${echapper(`${p.titre}, en euros par habitant — ${resume}`)}">` +
+    `<svg class="evc-svg" viewBox="0 0 ${L} ${H}" role="img" aria-label="${echapper(`${p.titre}, ${u.legende.replace(/, chaque année$/, '').toLowerCase()} — ${resume}`)}">` +
     grille.join('') +
     bandes +
     traits +
@@ -181,20 +199,21 @@ export function evolutionComptes(
   ruptures: Rupture[] = [],
   /** Le nom du tableau : deux tableaux d'une même page ne portent pas le même. */
   nom = 'L’évolution des comptes',
+  u: Unite = EUROS_PAR_HABITANT,
 ): string | null {
   if (annees.length < 3 || panneaux.length === 0) return null;
-  const graphiques = panneaux.map((p) => graphique(p, annees, ruptures)).join('');
+  const graphiques = panneaux.map((p) => graphique(p, annees, ruptures, u)).join('');
   const colonnes = panneaux.flatMap((p) => p.series.map((s) => ({ titre: p.series.length > 1 ? `${p.titre} — ${s.nom}` : p.titre, s })));
   const tableau =
     `<details class="sm evc-tableau"><summary>Le même en tableau</summary><div class="cpt-defile" role="region" tabindex="0" aria-label="${echapper(nom)}, en tableau">` +
-    `<table><caption>En euros par habitant, chaque année</caption><thead><tr><th scope="col">Année</th>` +
+    `<table><caption>${echapper(u.legende)}</caption><thead><tr><th scope="col">Année</th>` +
     colonnes.map((c) => `<th scope="col">${echapper(c.titre)}</th>`).join('') +
     `</tr></thead><tbody>` +
     annees
       .map(
         (a, i) =>
           `<tr><th scope="row">${a}</th>` +
-          colonnes.map((c) => `<td>${c.s.valeurs[i] == null ? '—' : eur(c.s.valeurs[i]!)}</td>`).join('') +
+          colonnes.map((c) => `<td>${c.s.valeurs[i] == null ? '—' : u.valeur(c.s.valeurs[i]!)}</td>`).join('') +
           `</tr>`,
       )
       .join('') +
@@ -202,7 +221,7 @@ export function evolutionComptes(
   const notes = ruptures.length
     ? `<ol class="evc-ruptures">${ruptures.map((r) => `<li><strong>${r.annee}</strong> — ${echapper(r.texte)}</li>`).join('')}</ol>`
     : '';
-  const lecture = `<p class="evc-lecture">En euros par habitant et en euros courants, sans correction de l’inflation, de ${annees[0]} à ${annees[annees.length - 1]}. Le survol d’une année donne ses chiffres.</p>`;
+  const lecture = `<p class="evc-lecture">${echapper(u.lecture(annees[0], annees[annees.length - 1]))}</p>`;
   return `<div class="evc">${graphiques}</div>${lecture}${notes}${tableau}`;
 }
 

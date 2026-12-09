@@ -122,6 +122,10 @@ async function afficherPerformance(zone: HTMLElement, numero: number, encore: ()
     }
     table.append(thead, tbody);
     const cadre = el('div', 'rq-cadre');
+    // Le tableau défile sur les petits écrans : la zone doit se joindre au clavier.
+    cadre.tabIndex = 0;
+    cadre.setAttribute('role', 'region');
+    cadre.setAttribute('aria-label', `Indicateurs : ${o.libelle}`);
     cadre.append(table);
     details.append(cadre);
     bloc.append(details);
@@ -205,6 +209,10 @@ export function brancherProgrammesExecution(): void {
     tbody.append(tr);
     table.append(thead, tbody);
     const cadre = el('div', 'rq-cadre');
+    // Le tableau défile sur les petits écrans : la zone doit se joindre au clavier.
+    cadre.tabIndex = 0;
+    cadre.setAttribute('role', 'region');
+    cadre.setAttribute('aria-label', 'Le chemin des crédits, en tableau');
     cadre.append(table);
     zone.append(phrase, cadre);
     // Ce que la table ne montre pas : les années sans source, et celles qui n'ont que deux étapes.

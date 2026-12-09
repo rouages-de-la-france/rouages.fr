@@ -1701,8 +1701,10 @@ a.p-sommaire-lien { text-decoration: none; }
 /* Un seul exercice à la fois. Sans :has(), la page montre le voté 2025. */
 .b-montant > span { display: none; }
 .b-montant > .b-c1 { display: inline; }
-.b-tuile { opacity: .6; }
-.b-tuile-1 { opacity: 1; border-color: var(--trait-fort); }
+/* L'exercice choisi se lit à son cadre et à son nombre ; les autres restent lisibles (pas d'opacité, qui ferait tomber le contraste). */
+.b-tuile .b-tuile-nombre { color: var(--encre-douce); }
+.b-tuile-1 { border-color: var(--trait-fort); box-shadow: inset 3px 0 0 var(--barre-budget); }
+.b-tuile-1 .b-tuile-nombre { color: var(--encre); }
 .b-vue:has(#b-col-0:checked) .b-montant > .b-c1,
 .b-vue:has(#b-col-2:checked) .b-montant > .b-c1 { display: none; }
 .b-vue:has(#b-col-0:checked) .b-montant > .b-c0,
@@ -1710,9 +1712,13 @@ a.p-sommaire-lien { text-decoration: none; }
 .b-vue:has(#b-col-0:checked) .b-barre i { width: var(--l0); }
 .b-vue:has(#b-col-2:checked) .b-barre i { width: var(--l2); }
 .b-vue:has(#b-col-0:checked) .b-tuile-1,
-.b-vue:has(#b-col-2:checked) .b-tuile-1 { opacity: .6; border-color: var(--trait); }
+.b-vue:has(#b-col-2:checked) .b-tuile-1 { border-color: var(--trait); box-shadow: none; }
+.b-vue:has(#b-col-0:checked) .b-tuile-1 .b-tuile-nombre,
+.b-vue:has(#b-col-2:checked) .b-tuile-1 .b-tuile-nombre { color: var(--encre-douce); }
 .b-vue:has(#b-col-0:checked) .b-tuile-0,
-.b-vue:has(#b-col-2:checked) .b-tuile-2 { opacity: 1; border-color: var(--trait-fort); }
+.b-vue:has(#b-col-2:checked) .b-tuile-2 { border-color: var(--trait-fort); box-shadow: inset 3px 0 0 var(--barre-budget); }
+.b-vue:has(#b-col-0:checked) .b-tuile-0 .b-tuile-nombre,
+.b-vue:has(#b-col-2:checked) .b-tuile-2 .b-tuile-nombre { color: var(--encre); }
 @media (prefers-reduced-motion: reduce) { .b-barre i, .b-ligne > summary .b-nom::before { transition: none; } }
 
 /* Le voté et l'exécuté : un haltère par année. */

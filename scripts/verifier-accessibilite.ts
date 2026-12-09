@@ -50,6 +50,7 @@ const PAGES = [
   '/simulateurs/frais-achat',
   '/simulateurs/estimation-precision',
   '/sources',
+  '/argent-public',
   '/simulateurs/autorisation?travaux=extension',
   '/simulateurs/ma-parcelle',
   '/n/du-ble-a-la-baguette',
