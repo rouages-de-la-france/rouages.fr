@@ -132,12 +132,14 @@ export function anneesParcelles(cache: string, dep: string): Map<string, number>
   }
 }
 
-function dejaCalcule(sortie: string, millesime: string, cache: string): boolean {
+function dejaCalcule(sortie: string, millesime: string): boolean {
   const dossier = join(sortie, 'dep');
   const fichiers = readdirSync(dossier).filter((f) => f.endsWith('-batiments.json'));
   if (fichiers.length < 90) return false;
-  // Les années des parcelles, ajoutées après les fichiers des communes : leur absence suffit à tout relire.
-  if (!fichiers.every((f) => existsSync(fichierAnnees(cache, f.replace('-batiments.json', ''))))) return false;
+  // Les années des parcelles ne vivent que dans le cache. Leur absence ne fait plus tout relire :
+  // sur les machines de GitHub, le cache part vide, et relire 40 Go dépassait le délai du job
+  // (réingestion du 9 décembre 2026). Le simulateur garde alors ses fichiers précédents ;
+  // ROUAGES_BDNB_FORCER=1 relit tout, sur le runner auto-hébergé qui garde le cache.
   return fichiers.every((f) => {
     try {
       return (JSON.parse(readFileSync(join(dossier, f), 'utf8')) as { millesime?: string }).millesime === millesime;
@@ -237,8 +239,12 @@ export async function collecterBatiments(
   seuls?: string[],
 ): Promise<{ millesime: string; departements: number } | null> {
   const millesime = await dernierMillesime(json);
-  if (!process.env.ROUAGES_BDNB_FORCER && !seuls && dejaCalcule(sortie, millesime, cache)) {
-    dire(`  Bâtiments : déjà calculés pour le millésime ${millesime} de la BDNB ; rien à refaire.`);
+  if (!process.env.ROUAGES_BDNB_FORCER && !seuls && dejaCalcule(sortie, millesime)) {
+    const sansAnnees = readdirSync(join(sortie, 'dep')).filter((f) => f.endsWith('-batiments.json') && !existsSync(fichierAnnees(cache, f.replace('-batiments.json', '')))).length;
+    dire(
+      `  Bâtiments : déjà calculés pour le millésime ${millesime} de la BDNB ; rien à refaire.` +
+        (sansAnnees ? ` Années des parcelles absentes du cache pour ${sansAnnees} départements : le simulateur d'estimation y garde ses fichiers.` : ''),
+    );
     return null;
   }
   const reports = reportsDuDecoupage();
@@ -264,6 +270,7 @@ export async function collecterBatiments(
         JSON.stringify({ maj: new Date().toISOString().slice(0, 10), millesime, periodes: PERIODES, usages: USAGES, argile: ARGILE, c }),
       );
       ecrits++;
+      dire(`  Bâtiments : ${dep} lu (${ecrits}/${deps.length}).`);
     } catch (e) {
       manques.push(`${dep} (${(e as Error).message.slice(0, 80)})`);
     } finally {

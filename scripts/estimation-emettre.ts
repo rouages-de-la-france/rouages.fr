@@ -641,8 +641,16 @@ export function ecrireEstimation(sortie: string, biens: Bien[], annees: number[]
   const effets = cache ? effetsParRegion(sortie, biens, deps, cache) : new Map<string, EffetsDpe>();
   const periodes = cache ? periodesParRegion(sortie, biens, deps, cache) : new Map<string, EffetsPeriode>();
   let n = 0;
+  const gardes: string[] = [];
   for (const dep of deps) {
     const c = parDep.get(dep)!;
+    const periodeCalculee = periodes.get(dep) ?? null;
+    // Sans les années des parcelles (cache vide, sur les machines de GitHub), l'effet de la
+    // période ne se mesure pas : on garde le fichier précédent plutôt qu'un simulateur appauvri.
+    if (cache && !periodeCalculee && !existsSync(fichierAnnees(cache, dep)) && periodePubliee(join(dossier, `${dep}.json`))) {
+      gardes.push(dep);
+      continue;
+    }
     const dpe = effets.get(dep) ?? null;
     if (dpe) {
       const m = melanges(sortie, dep, dpe.multiplicateurs);
@@ -666,5 +674,16 @@ export function ecrireEstimation(sortie: string, biens: Bien[], annees: number[]
     );
     n++;
   }
+  if (gardes.length)
+    console.log(`  Estimation : ${gardes.length} départements gardés tels quels, faute des années de la BDNB en cache (${gardes.slice(0, 8).join(', ')}${gardes.length > 8 ? '…' : ''}).`);
   return n;
+}
+
+/** Le fichier publié d'un département mesure-t-il déjà l'effet de la période de construction ? */
+function periodePubliee(fichier: string): boolean {
+  try {
+    return existsSync(fichier) && (JSON.parse(readFileSync(fichier, 'utf8')) as { periode?: unknown }).periode != null;
+  } catch {
+    return false;
+  }
 }
