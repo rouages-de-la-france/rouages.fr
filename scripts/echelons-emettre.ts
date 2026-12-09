@@ -103,6 +103,9 @@ function strateGfp(nature: string, financement: string): string | null {
   return null;
 }
 
+/** Le premier exercice que l'OFGL publie pour les départements et les régions. */
+export const DEBUT_DEPARTEMENTS_REGIONS = 2012;
+
 /** En dessous, une médiane ne décrit plus une norme mais quelques cas. */
 const EFFECTIF_MINIMUM = 10;
 
@@ -128,9 +131,10 @@ async function collecterUn(
   json: <T>(url: string) => Promise<T>,
   dire: (m: string) => void,
   strates?: Map<string, string>,
+  debut = annee - PROFONDEUR + 1,
 ): Promise<ComptesEchelon | null> {
   const annees: number[] = [];
-  for (let a = annee - PROFONDEUR + 1; a <= annee; a++) annees.push(a);
+  for (let a = debut; a <= annee; a++) annees.push(a);
   const rang = new Map(annees.map((a, i) => [a, i]));
   const dernier = annees.length - 1;
   const serie = aSerie(reperes);
@@ -160,6 +164,16 @@ async function collecterUn(
       if (!b) {
         const n = () => new Array<number | null>(annees.length).fill(null);
         bruts[i].set(code, (b = { m: n(), e: n(), p: n() }));
+      }
+      // Avant la réforme de 2016, l'OFGL range les anciennes régions sous le code de la
+      // nouvelle : trois lignes pour le Grand Est en 2014. On les additionne, et les euros
+      // par habitant se recalculent sur la somme.
+      if (b.m[j] != null && l.montant != null) {
+        b.m[j]! += l.montant;
+        // La population arrive parfois en texte (« 1139258 ») : sans Number, elle se concatène.
+        b.p[j] = Number(b.p[j] ?? 0) + Number(l.ptot ?? 0);
+        b.e[j] = b.p[j] ? b.m[j]! / b.p[j]! : null;
+        continue;
       }
       b.m[j] = l.montant;
       b.e[j] = l.euros_par_habitant;
@@ -258,8 +272,9 @@ export async function collecterEchelons(
     }
   }
   const intercommunalites = await collecterUn('ofgl-base-gfp', 'siren', epci, tous, annee, json, dire, strates);
-  const departements = await collecterUn('ofgl-base-departements', 'dep_code', dep, tous, annee, json, dire);
-  const regions = await collecterUn('ofgl-base-regions', 'reg_code', reg, tous, annee, json, dire);
+  // L'OFGL publie les départements et les régions depuis 2012, les intercommunalités depuis 2018.
+  const departements = await collecterUn('ofgl-base-departements', 'dep_code', dep, tous, annee, json, dire, undefined, DEBUT_DEPARTEMENTS_REGIONS);
+  const regions = await collecterUn('ofgl-base-regions', 'reg_code', reg, tous, annee, json, dire, undefined, DEBUT_DEPARTEMENTS_REGIONS);
   if (!intercommunalites && !departements && !regions) return null;
   return { intercommunalites, departements, regions, maj: new Date().toISOString().slice(0, 10) };
 }

@@ -18,6 +18,7 @@
 import type { Finances } from '../../modele/fiche-commune.ts';
 import { debutSerie } from '../../modele/fiche-commune.ts';
 import { euros, evolutionDepuis } from '../../vues/graphiques.ts';
+import { evolutionComptes, panneauxDe } from '../../vues/evolution-comptes.ts';
 import Repere from './Repere.astro';
 import TableauComptes from './TableauComptes.astro';
 
@@ -28,6 +29,7 @@ interface Props {
 }
 const { f, code } = Astro.props;
 const lignes = f.reperes.filter((r) => r.valeur !== null);
+const evolution = evolutionComptes(panneauxDe(f.reperes), f.annees);
 const entier = (v: number) => `${Math.round(Math.abs(v)).toLocaleString('fr-FR')} €`;
 
 // La phrase sur les impôts locaux, quand la fiscalité reversée n'est pas nulle.
@@ -50,6 +52,7 @@ const phraseImpots =
       'Ses comptes ne se comparent à ceux d’aucune autre — les montants sont donnés seuls.'
     : `Par habitant — sinon rien n’est comparable — et rapportés aux communes ${f.strate}. Le montant en euros suit.`}
 </p>
+{evolution && <Fragment set:html={evolution} />}
 <dl class="p-reperes">
   {lignes.map((r) => (
     <Repere

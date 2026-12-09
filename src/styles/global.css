@@ -2009,3 +2009,25 @@ a.p-sommaire-lien { text-decoration: none; }
 .c-station-titre { font-size: 1rem; margin: 0 0 .3rem; }
 .c-station-detail { margin: .3rem 0; font-size: .95rem; }
 .c-sport-equipements { margin: .2rem 0 .4rem 1.1rem; padding: 0; font-size: .92rem; }
+
+/* --- l'évolution des comptes, en grand (vues/evolution-comptes.ts) --- */
+.evc { display: grid; gap: .6rem 1.2rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: .6rem 0 .3rem; }
+.evc-panneau { margin: 0; }
+.evc-titre { font-size: .85rem; font-weight: 600; margin-bottom: .1rem; }
+.evc-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.evc-grille { stroke: var(--trait); stroke-width: 1; }
+.evc-zero { stroke: var(--trait-fort); }
+.evc-tick { font-size: 10.5px; fill: var(--encre-tres-douce); font-variant-numeric: tabular-nums; }
+.evc-trait { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.evc-trait.evc-a { stroke: var(--barre-budget); }
+.evc-trait.evc-b { stroke: var(--budget-vote); }
+.evc-point.evc-a { fill: var(--barre-budget); }
+.evc-point.evc-b { fill: var(--budget-vote); }
+.evc-nom { font-size: 11px; fill: var(--encre-douce); }
+.evc-rupture { stroke: var(--encre-tres-douce); stroke-width: 1; stroke-dasharray: 3 3; }
+.evc-rupture-num { font-size: 10px; font-weight: 600; fill: var(--encre-douce); }
+.evc-cible { fill: transparent; }
+.evc-cible:hover { fill: var(--fond-doux); fill-opacity: .6; }
+.evc-lecture, .evc-ruptures { font-size: .82rem; color: var(--encre-douce); margin: .2rem 0; }
+.evc-ruptures { padding-left: 1.2rem; }
+@media (forced-colors: active) { .evc-trait { stroke: CanvasText; } .evc-trait.evc-b { stroke-dasharray: 5 3; } }
