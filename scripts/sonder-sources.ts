@@ -68,15 +68,18 @@ const SONDES: Sonde[] = [
   // répond-elle, et que permet robots.txt ? Si c'est encore la vérification,
   // on s'arrête là : on ne la contourne pas, on écrit à la direction du Budget.
   // On cherche les documents des lois de règlement 2006-2009, par action.
-  { url: 'https://www.budget.gouv.fr/robots.txt', motifs: [/^(User-agent|Disallow|Allow|Sitemap):.*$/gim, /Incapsula|captcha|challenge/gi] },
+  // Depuis GitHub, la vraie page répond (le 10 décembre 2026) : « Incapsula »
+  // n'y est que le nom du script de l'hébergeur. Reste à trouver les archives.
+  { url: 'https://www.budget.gouv.fr/robots.txt', motifs: [/^(Disallow|Sitemap):.*$/gim] },
   {
     url: 'https://www.budget.gouv.fr/documentation/documents-budgetaires',
-    motifs: [/Incapsula|captcha|challenge/gi, /href="[^"]*(?:exercice-200[6-9]|reglement|rap-?200[6-9])[^"]*"/gi],
+    motifs: [/href="[^"]*(?:exercice|archive|reglement|annee|millesime)[^"]*"/gi, /<option[^>]*>[^<]*200[6-9][^<]*</gi, /<form[^>]*>/g],
   },
   {
-    url: 'https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2008',
-    motifs: [/Incapsula|captcha|challenge/gi, /href="[^"]*(?:reglement|rap|\.xlsx?|\.csv|\.zip|\.pdf)[^"]*"/gi],
+    url: 'https://www.budget.gouv.fr/reperes/loi_de_finances/articles/les-rapports-annuels-de-performances',
+    motifs: [/href="[^"]*(?:documentation|exercice|archive|reglement|rap)[^"]*"/gi],
   },
+  { url: 'https://www.budget.gouv.fr/sitemap.xml', motifs: [/<loc>[^<]*(?:200[6-9]|reglement|archive)[^<]*<\/loc>/gi, /<loc>[^<]*sitemap[^<]*<\/loc>/gi] },
 ];
 
 export {};
