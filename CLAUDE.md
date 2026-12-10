@@ -53,6 +53,7 @@ npm run veille               l'état des sources surveillées
 npm run territoires -- --cache   réingère tout en réutilisant les gros fichiers
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)
 npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (DGFiP, budget principal)
+npx tsx scripts/comptes-longs-echelons-emettre.ts  intercommunalités, départements, régions depuis 2007-2008 (DGFiP)
 npx tsx scripts/depense-fonction-emettre.ts  la dépense publique par fonction (INSEE) ; l'édition est à changer chaque année
 npx tsx scripts/budget-actions-emettre.ts  le dépensé de l'État par action depuis 2010 (lois de règlement)
 docker compose up -d runner      le runner auto-hébergé, dans Docker (PC du mainteneur)

@@ -533,6 +533,17 @@ async function principal() {
   );
   if (comptesLongs) dire(`${GRIS}${ecrireComptesLongs(SORTIE, comptesLongs)} départements de comptes depuis 2000 écrits.${RAZ}`);
 
+  // Les intercommunalités, départements et régions avant l'OFGL, d'après la DGFiP.
+  const { collecterComptesLongsEchelons, ecrireComptesLongsEchelons } = await import('./comptes-longs-echelons-emettre.ts');
+  const longsEchelons = await tenter('Comptes des intercommunalités, départements et régions (DGFiP)', () =>
+    collecterComptesLongsEchelons(
+      async (u) => (await obstine(u)).text(),
+      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      (m) => dire(`${GRIS}${m}${RAZ}`),
+    ),
+  );
+  if (longsEchelons) ecrireComptesLongsEchelons(SORTIE, longsEchelons);
+
   // Les flux perçus par l'intercommunalité. Ils suivent le même exercice que
   // les comptes communaux : deux millésimes différents sur la même page ne se
   // compareraient pas, et personne ne verrait pourquoi.

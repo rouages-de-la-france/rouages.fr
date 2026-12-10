@@ -106,14 +106,19 @@ const PART_DU_PIB: Unite = {
   lecture: (d, f) =>
     `En part du produit intérieur brut de chaque année, de ${d} à ${f} : les euros courants rapportés à la richesse produite la même année, ce qui efface l’inflation et la croissance. Chaque graphique a son échelle. Le survol d’une année donne son chiffre.`,
 };
+const dfTotalEvolution = df
+  ? evolutionComptes(
+      [{ titre: 'Toute la dépense publique', series: [{ nom: 'Total', valeurs: df.total.map((v, k) => partPib(v, k)), classe: 'a' }] }],
+      df.annees,
+      [],
+      'Toute la dépense publique depuis 1995',
+      PART_DU_PIB,
+    )
+  : null;
+// Les dix fonctions, repliées : sur un téléphone, dix graphiques font une très longue colonne.
 const dfEvolution = df
   ? evolutionComptes(
-      [
-        { titre: 'Toute la dépense publique', series: [{ nom: 'Total', valeurs: df.total.map((v, k) => partPib(v, k)), classe: 'a' }] },
-        ...dfFonctions.map(
-          (f): Panneau => ({ titre: f.nom, series: [{ nom: f.nom, valeurs: f.v.map((v, k) => partPib(v, k)), classe: 'a' }] }),
-        ),
-      ],
+      dfFonctions.map((f): Panneau => ({ titre: f.nom, series: [{ nom: f.nom, valeurs: f.v.map((v, k) => partPib(v, k)), classe: 'a' }] })),
       df.annees,
       [],
       'La dépense publique par fonction depuis 1995',
@@ -597,11 +602,17 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
                 );
               })}
             </ul>
-            {dfEvolution && (
+            {dfTotalEvolution && (
               <>
                 <h3>{`Depuis ${df.annees[0]}, en part de la richesse produite`}</h3>
-                <Fragment set:html={dfEvolution} />
+                <div class="pa-evolution"><Fragment set:html={dfTotalEvolution} /></div>
               </>
+            )}
+            {dfEvolution && (
+              <details class="sm pf-fonctions">
+                <summary>{`Voir les ${dfFonctions.length} fonctions, une par graphique`}</summary>
+                <Fragment set:html={dfEvolution} />
+              </details>
             )}
             <p class="mesure p-source-territoire">
               {`Les groupes de moins de 50 M€ ne sont pas listés. « Qui la dépense » vient d’un second tableau de l’INSEE, la répartition consolidée entre sous-secteurs, publiée depuis ${df.secteurs.debut}${df.secteurs.ecarts.length ? ` ; de ${df.secteurs.ecarts[0]?.annee} à ${df.secteurs.ecarts.at(-1)?.annee}, son total diffère de celui des fonctions (de ${md(Math.min(...df.secteurs.ecarts.map((e) => e.t3307 - e.t3301)))} à ${md(Math.max(...df.secteurs.ecarts.map((e) => e.t3307 - e.t3301)))}), sans que l’INSEE dise pourquoi : la page ne s’en sert que pour la dernière année, où les deux concordent` : ''}. Les comptes des dernières années sont provisoires et révisés à chaque édition.`}

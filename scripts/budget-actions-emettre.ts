@@ -41,12 +41,21 @@
  *   une ligne de total sans `typeBudget` (748 Md€) : elle est écartée.
  * - **2022 à 2024** : la colonne `execution_N_cp` du budget vert le plus
  *   récent qui donne l'année (PLF 2024, 2025, 2026). Ce sont des montants
- *   **retraités au format du PLF suivant** ; le budget vert ne porte ni les
- *   remboursements et dégrèvements (programme 200), ni la charge de la dette
- *   (117), et il retire les contributions au CAS Pensions des programmes. Son
- *   total ne peut donc pas tomber sur celui des comptes, et le contrôle
- *   ci-dessous l'écarte tant qu'il en est ainsi : l'année passe dans
- *   `absentes` avec l'écart.
+ *   **retraités au format du PLF suivant**. Les lignes par action portent le
+ *   titre 2 entier : la contribution au CAS Pensions est retirée à part, sur
+ *   des lignes sans action (`code_depense` « T2_CAS » par programme en 2023
+ *   et 2024, une ligne globale de −43,7 Md€ en 2022), comme les mesures de
+ *   périmètre (« MP/MT ») et les fonds de concours (« FDC/ADP »). Le budget
+ *   vert ne porte pas les remboursements et dégrèvements (200, 201) ni la
+ *   dette (117, 355, 369). Rapprochées des annexes 1 des PLRG (dépenses
+ *   constatées), ces cinq programmes mis à part, les actions restent en
+ *   dessous des comptes de 2,1 % en 2023 et de 1,9 % en 2024, et une
+ *   vingtaine de programmes s'écartent de plus de 1 % (203 : −4,3 Md€ ;
+ *   345 : −2,3 et −3,2 ; 174 ; 217 ; 135 : +1,2 et +1,4…). Ni les mesures de
+ *   périmètre, ni les fonds de concours du budget vert ou du PLRG ne
+ *   referment ces écarts (essais du 10 décembre 2026), et 2022 n'a pas de
+ *   comptes par programme en données ouvertes. Ces années restent donc dans
+ *   `absentes`.
  *
  * Le budget général se distingue, dans les jeux qui mêlent les budgets, par
  * le numéro de programme : sous 600 le budget général, 6xx les budgets
@@ -406,7 +415,7 @@ export async function collecterActions(lireJson: LireJson, lireOctets: LireOctet
     const reference = a.reference ?? brutes(a.annee);
     const ecart = reference === undefined ? undefined : (totalBG - reference) / reference;
     if (ecart !== undefined && Math.abs(ecart) > TOLERANCE) {
-      const motif = `le total par action (${Math.round(totalBG / 1e9)} Md€) ne retrouve pas celui des comptes de l’année (${Math.round(reference! / 1e9)} Md€, écart de ${Math.abs(Math.round(ecart * 100))} %)${/budget vert/i.test(a.nature) ? ' : ces chiffres viennent du budget vert, retraités sans la charge de la dette, les remboursements d’impôts ni les pensions' : ''}`;
+      const motif = `le total par action (${Math.round(totalBG / 1e9)} Md€) ne retrouve pas celui des comptes de l’année (${Math.round(reference! / 1e9)} Md€, écart de ${Math.abs(Math.round(ecart * 100))} %)${/budget vert/i.test(a.nature) ? ' : ces chiffres viennent du budget vert, qui laisse de côté la dette et les remboursements d’impôts et range autrement une vingtaine de programmes, sans que l’écart se mesure' : ''}`;
       absentes.push({ annee: a.annee, motif });
       dire(`${a.annee} : ${motif}`);
       continue;

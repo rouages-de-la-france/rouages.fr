@@ -14,6 +14,7 @@ import CarteCommunes from './CarteCommunes.astro';
 import { carteDeCommunes } from '../modele/carte.ts';
 import Base from '../layouts/Base.astro';
 import ComptesCollectivite from './ComptesCollectivite.astro';
+import ComptesLongsEchelon from './ComptesLongsEchelon.astro';
 import FluxPercus from './commune/FluxPercus.astro';
 import Glose from './Glose.astro';
 import ChambreComptes from './ChambreComptes.astro';
@@ -163,6 +164,7 @@ const rapprochementsMarches = parTitulaire([...rapprochementsParElu.values()].fl
             </p>
           )}
         </ComptesCollectivite>
+        <ComptesLongsEchelon echelon="intercommunalite" code={e.siren} depuis={comptes.annees[0]} />
         <ChambreComptes codeRegion={metaTerritoires()?.codesRegion?.[e.deps[0]]} nom={e.nom.replace(/^(CC|CA|CU)\s+/, '')} />
       </section>
     ) : (
