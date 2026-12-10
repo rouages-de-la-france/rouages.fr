@@ -63,23 +63,12 @@ const SONDES: Sonde[] = [
   { url: 'https://www.ccomptes.fr/jsonapi', motifs: [/"[a-z_]+--[a-z_]+"/g] },
   { url: 'https://www.ccomptes.fr/fr/rss.xml', motifs: [/<item>[\s\S]{0,300}/g] },
   { url: 'https://www.ccomptes.fr/fr/publications/rss', motifs: [/<item>[\s\S]{0,300}/g] },
-  // budget.gouv.fr sert à l'environnement de développement une page de
-  // vérification (Incapsula), robots.txt compris. Depuis GitHub, la page
-  // répond-elle, et que permet robots.txt ? Si c'est encore la vérification,
-  // on s'arrête là : on ne la contourne pas, on écrit à la direction du Budget.
-  // On cherche les documents des lois de règlement 2006-2009, par action.
-  // Depuis GitHub, la vraie page répond (le 10 décembre 2026) : « Incapsula »
-  // n'y est que le nom du script de l'hébergeur. Reste à trouver les archives.
-  { url: 'https://www.budget.gouv.fr/robots.txt', motifs: [/^(Disallow|Sitemap):.*$/gim] },
-  {
-    url: 'https://www.budget.gouv.fr/documentation/documents-budgetaires',
-    motifs: [/href="[^"]*(?:exercice|archive|reglement|annee|millesime)[^"]*"/gi, /<option[^>]*>[^<]*200[6-9][^<]*</gi, /<form[^>]*>/g],
-  },
-  {
-    url: 'https://www.budget.gouv.fr/reperes/loi_de_finances/articles/les-rapports-annuels-de-performances',
-    motifs: [/href="[^"]*(?:documentation|exercice|archive|reglement|rap)[^"]*"/gi],
-  },
-  { url: 'https://www.budget.gouv.fr/sitemap.xml', motifs: [/<loc>[^<]*(?:200[6-9]|reglement|archive)[^<]*<\/loc>/gi, /<loc>[^<]*sitemap[^<]*<\/loc>/gi] },
+  // budget.gouv.fr (10 décembre 2026) : depuis GitHub, la première sonde a reçu
+  // les vraies pages et robots.txt, qui ne ferme que l'administration du site ;
+  // la seconde, quelques minutes plus tard, a reçu la page de vérification
+  // d'Incapsula (212 caractères) sur les pages HTML. On ne la contourne pas :
+  // les lois de règlement 2006-2009 par action se demandent à la direction du
+  // Budget. Les sondes ont été retirées pour ne plus solliciter le site.
 ];
 
 export {};
