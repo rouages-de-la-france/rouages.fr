@@ -522,6 +522,28 @@ async function principal() {
   dire(`${GRIS}Repères financiers (${reperes.length}) :${RAZ}`);
   const finances = await collecterFinances(reperes, obstine, (m) => dire(`${GRIS}${m}${RAZ}`));
 
+  // Les comptes des communes depuis 2000, d'après la DGFiP : une série à part, budget principal seul.
+  const { collecterComptesLongs, ecrireComptesLongs } = await import('./comptes-longs-emettre.ts');
+  const comptesLongs = await tenter('Comptes des communes depuis 2000', () =>
+    collecterComptesLongs(
+      async (u) => (await obstine(u)).text(),
+      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      (m) => dire(`${GRIS}${m}${RAZ}`),
+    ),
+  );
+  if (comptesLongs) dire(`${GRIS}${ecrireComptesLongs(SORTIE, comptesLongs)} départements de comptes depuis 2000 écrits.${RAZ}`);
+
+  // Les intercommunalités, départements et régions avant l'OFGL, d'après la DGFiP.
+  const { collecterComptesLongsEchelons, ecrireComptesLongsEchelons } = await import('./comptes-longs-echelons-emettre.ts');
+  const longsEchelons = await tenter('Comptes des intercommunalités, départements et régions (DGFiP)', () =>
+    collecterComptesLongsEchelons(
+      async (u) => (await obstine(u)).text(),
+      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      (m) => dire(`${GRIS}${m}${RAZ}`),
+    ),
+  );
+  if (longsEchelons) ecrireComptesLongsEchelons(SORTIE, longsEchelons);
+
   // Les flux perçus par l'intercommunalité. Ils suivent le même exercice que
   // les comptes communaux : deux millésimes différents sur la même page ne se
   // compareraient pas, et personne ne verrait pourquoi.
@@ -1096,6 +1118,22 @@ async function principal() {
     collecterProgrammes(lireJson, async (url) => (await obstine(url)).arrayBuffer(), SORTIE, grise),
   );
   if (programmesEtat) ecrireProgrammes(SORTIE, programmesEtat);
+  // Par action depuis 2010, d'après les lois de règlement : contrôlé contre les deux fichiers qu'on vient d'écrire.
+  const { collecterActions, ecrireActions } = await import('./budget-actions-emettre.ts');
+  const actionsEtat = await tenter('Budget exécuté, par action, depuis 2010', () =>
+    collecterActions(lireJson, async (url) => (await obstine(url)).arrayBuffer(), grise, SORTIE),
+  );
+  if (actionsEtat) ecrireActions(SORTIE, actionsEtat);
+  // Toute la dépense publique par fonction, d'après les comptes nationaux de l'INSEE.
+  const { collecterDepenseFonction, ecrireDepenseFonction } = await import('./depense-fonction-emettre.ts');
+  const parFonction = await tenter('Dépense publique par fonction', () =>
+    collecterDepenseFonction(
+      async (url) => (await obstine(url)).arrayBuffer(),
+      async (url) => (await obstine(url)).text(),
+      grise,
+    ),
+  );
+  if (parFonction) ecrireDepenseFonction(SORTIE, parFonction);
 
   // Les plans climat-air-énergie des intercommunalités, d'après le registre de l'ADEME (sans noms de personnes).
   const { collecterPcaet, ecrirePcaet } = await import('./pcaet-emettre.ts');

@@ -15,8 +15,10 @@
  * actions : une action de 2 Md€ fait la même longueur qu'une mission de 2 Md€.
  */
 import Base from '../layouts/Base.astro';
-import { budgetEtat, budgetExecution, budgetProgrammes, DANS_LE_RESEAU, indexPerformance, montantBudget, type Montants } from '../modele/budget-etat.ts';
+import { budgetActions, budgetEtat, budgetExecution, budgetProgrammes, DANS_LE_RESEAU, indexPerformance, montantBudget, type Montants } from '../modele/budget-etat.ts';
 import { voteExecute } from '../vues/vote-execute.ts';
+import { evolutionComptes, type Panneau, type Unite } from '../vues/evolution-comptes.ts';
+import { depenseFonction } from '../modele/depense-fonction.ts';
 import { chargerGraphe, formaterDate } from '../modele/graphe.ts';
 
 const b = budgetEtat();
@@ -68,6 +70,61 @@ const programmeParDefaut = ecarts[0] ? `Budget général|${ecarts[0].x.numero}` 
 const pct = (e: number, v: number) => (v ? `${e > 0 ? '+' : '−'}${Math.abs((e / v) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %` : 'rien de voté');
 const derniere = ex?.annees.at(-1);
 const g = chargerGraphe();
+const ba = budgetActions();
+
+// Toute la dépense publique par fonction, d'après les comptes nationaux de l'INSEE.
+const df = depenseFonction();
+const dfK = df ? df.annees.length - 1 : -1;
+const dfAnnee = df?.annees[dfK];
+const md = (v: number | null | undefined) => (v == null ? '—' : `${v.toLocaleString('fr-FR', { maximumFractionDigits: v >= 100 ? 0 : 1 })} Md€`);
+const partPib = (v: number | null | undefined, k: number) =>
+  v == null || !df?.pib[k] ? null : (v / df.pib[k]!) * 100;
+const pc1 = (v: number | null) => (v == null ? '—' : `${v.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`);
+const dfFonctions = df ? [...df.fonctions].sort((a, b) => (b.v[dfK] ?? 0) - (a.v[dfK] ?? 0)) : [];
+const dfMax = Math.max(1, ...dfFonctions.map((f) => f.v[dfK] ?? 0));
+const dfBarre = (v: number | null) => {
+  const l = v == null || v <= 0 ? 0 : Math.max(0.4, (v / dfMax) * 100);
+  return `--l0:${l.toFixed(1)}%;--l1:${l.toFixed(1)}%;--l2:${l.toFixed(1)}%`;
+};
+const dfSecteur = (code: string) => df?.secteurs.liste.find((x) => x.code === code);
+/** Qui dépense pour une fonction, la dernière année, d'après la répartition consolidée entre sous-secteurs. */
+const quiDepense = (f: string) => {
+  const parts = [
+    ['S13111', 'l’État'],
+    ['S13112', 'les organismes divers d’administration centrale'],
+    ['S1313', 'les administrations locales'],
+    ['S1314', 'la Sécurité sociale'],
+  ] as const;
+  const v = parts.map(([c, nom]) => ({ nom, v: dfSecteur(c)?.fonctions[f]?.[dfK] ?? null }));
+  if (v.some((x) => x.v == null)) return null;
+  return v.filter((x) => x.v! >= 0.05).map((x) => `${x.nom} ${md(x.v)}`).join(', ');
+};
+const PART_DU_PIB: Unite = {
+  valeur: (v) => `${v.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`,
+  suite: 'du PIB',
+  legende: 'En part du produit intérieur brut, chaque année',
+  lecture: (d, f) =>
+    `En part du produit intérieur brut de chaque année, de ${d} à ${f} : les euros courants rapportés à la richesse produite la même année, ce qui efface l’inflation et la croissance. Chaque graphique a son échelle. Le survol d’une année donne son chiffre.`,
+};
+const dfTotalEvolution = df
+  ? evolutionComptes(
+      [{ titre: 'Toute la dépense publique', series: [{ nom: 'Total', valeurs: df.total.map((v, k) => partPib(v, k)), classe: 'a' }] }],
+      df.annees,
+      [],
+      'Toute la dépense publique depuis 1995',
+      PART_DU_PIB,
+    )
+  : null;
+// Les dix fonctions, repliées : sur un téléphone, dix graphiques font une très longue colonne.
+const dfEvolution = df
+  ? evolutionComptes(
+      dfFonctions.map((f): Panneau => ({ titre: f.nom, series: [{ nom: f.nom, valeurs: f.v.map((v, k) => partPib(v, k)), classe: 'a' }] })),
+      df.annees,
+      [],
+      'La dépense publique par fonction depuis 1995',
+      PART_DU_PIB,
+    )
+  : null;
 
 /** Les trois exercices, dans l'ordre du fichier. */
 const EXERCICES = [
@@ -249,6 +306,11 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
                                   <a href={`?programme=${encodeURIComponent(`Budget général|${p.numero}`)}#par-programme`}>{`Le voté et le dépensé de ce programme, de ${bp!.annees[0]} à ${anneePlrg}`}</a>
                                 </p>
                               )}
+                              {ba?.programmes[p.numero] && (
+                                <p class="v-nature">
+                                  <a href={`/argent-public/programme/${p.numero}`}>{`Ses actions dans la durée, depuis ${ba.annees[0]}`}</a>
+                                </p>
+                              )}
                               {acteursDe(String(p.numero)).length > 0 && (
                                 <p class="v-nature">
                                   {'Dans le réseau : '}
@@ -384,10 +446,10 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             {figures.map((x) => (
               <figure class="ve-figure" data-ve={x.id} hidden={x.l.ligne !== PAR_DEFAUT_EX}>
                 <figcaption class="ve-titre">{`${x.l.ligne}, en milliards d’euros`}</figcaption>
-                <div class="ve-cadre" set:html={x.f!.svg} />
+                <div class="ve-cadre" tabindex="0" role="region" aria-label={`${x.l.ligne} : le graphique défile sur les petits écrans`} set:html={x.f!.svg} />
                 <details class="equivalent">
                   <summary>Le même en tableau</summary>
-                  <div class="rq-cadre" set:html={x.f!.tableau} />
+                  <div class="rq-cadre" tabindex="0" role="region" aria-label={`${x.l.ligne}, en tableau`} set:html={x.f!.tableau} />
                 </details>
               </figure>
             ))}
@@ -417,6 +479,12 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             <p class="mesure">
               {`Entre le vote de la loi de finances et la fin de l’année, les crédits d’un programme bougent : une loi rectificative, des reports de l’année précédente, des virements, des fonds de concours ; puis une part est annulée ou reportée, et le reste est dépensé. Le chemin de chaque programme, de ${bp.annees[0]} à ${anneePlrg}, d’après les projets de loi qui arrêtent les comptes de l’année : leurs annexes donnent toutes les étapes depuis ${plrgDepuis} ; avant, la synthèse des rapports annuels de performances ne donne que le voté et le dépensé.`}
             </p>
+            {ba && (
+              <p class="mesure">
+                <a href="/argent-public/programmes">{`Chaque programme dans la durée, action par action, depuis ${ba.annees[0]}`}</a>
+                {` : le dépensé d’après les lois de règlement, ${ba.annees.join(', ')}.`}
+              </p>
+            )}
             <h3 class="p-titre-echelon">{`Les ${ECARTS_MONTRES} plus gros écarts en ${anneePlrg}, au budget général`}</h3>
             <p class="v-nature">Dépensé moins voté : à droite, plus dépensé que voté ; à gauche, moins. Une seule échelle.</p>
             <ul class="pe-ecarts">
@@ -497,6 +565,61 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
           </section>
         )}
 
+        {df && (
+          <section id="par-fonction">
+            <h2 class="badge">Toute la dépense publique, fonction par fonction</h2>
+            <p class="mesure">
+              {`Au-delà du budget de l’État : ce que dépensent toutes les administrations publiques — l’État, ses organismes, les collectivités et la Sécurité sociale —, rangé par fonction selon la classification internationale des fonctions des administrations publiques. En ${dfAnnee}, ${md(df.total[dfK])}, soit ${pc1(partPib(df.total[dfK], dfK))} du produit intérieur brut. Ce sont les comptes nationaux de l’INSEE : un autre périmètre et une autre comptabilité que les crédits plus haut, qui ne s’additionnent pas avec eux. Les versements d’une administration à une autre n’y sont comptés qu’une fois, chez celle qui dépense.`}
+            </p>
+            <ul class="b-liste">
+              {dfFonctions.map((f) => {
+                const qui = quiDepense(f.code);
+                return (
+                  <li>
+                    <details class="b-ligne b-mission">
+                      <summary>
+                        <span class="b-nom">{f.nom}</span>
+                        <span class="b-montant">{`${md(f.v[dfK])} · ${pc1(partPib(f.v[dfK], dfK))} du PIB`}</span>
+                        <span class="b-barre" style={dfBarre(f.v[dfK])} title={`${f.nom} : ${md(f.v[dfK])} en ${dfAnnee}`}><i></i></span>
+                      </summary>
+                      <div class="b-detail">
+                        {qui && <span class="b-texte">{`Qui la dépense, en ${dfAnnee} : ${qui}.`}</span>}
+                        <ul class="b-liste b-actions">
+                          {[...(f.groupes ?? [])]
+                            .filter((x) => (x.v[dfK] ?? 0) >= 0.05)
+                            .sort((a, b) => (b.v[dfK] ?? 0) - (a.v[dfK] ?? 0))
+                            .map((x) => (
+                              <li class="b-ligne b-action">
+                                <span class="b-nom">{x.nom}</span>
+                                <span class="b-montant">{md(x.v[dfK])}</span>
+                                <span class="b-barre" style={dfBarre(x.v[dfK])}><i></i></span>
+                              </li>
+                            ))}
+                        </ul>
+                      </div>
+                    </details>
+                  </li>
+                );
+              })}
+            </ul>
+            {dfTotalEvolution && (
+              <>
+                <h3>{`Depuis ${df.annees[0]}, en part de la richesse produite`}</h3>
+                <div class="pa-evolution"><Fragment set:html={dfTotalEvolution} /></div>
+              </>
+            )}
+            {dfEvolution && (
+              <details class="sm pf-fonctions">
+                <summary>{`Voir les ${dfFonctions.length} fonctions, une par graphique`}</summary>
+                <Fragment set:html={dfEvolution} />
+              </details>
+            )}
+            <p class="mesure p-source-territoire">
+              {`Les groupes de moins de 50 M€ ne sont pas listés. « Qui la dépense » vient d’un second tableau de l’INSEE, la répartition consolidée entre sous-secteurs, publiée depuis ${df.secteurs.debut}${df.secteurs.ecarts.length ? ` ; de ${df.secteurs.ecarts[0]?.annee} à ${df.secteurs.ecarts.at(-1)?.annee}, son total diffère de celui des fonctions (de ${md(Math.min(...df.secteurs.ecarts.map((e) => e.t3307 - e.t3301)))} à ${md(Math.max(...df.secteurs.ecarts.map((e) => e.t3307 - e.t3301)))}), sans que l’INSEE dise pourquoi : la page ne s’en sert que pour la dernière année, où les deux concordent` : ''}. Les comptes des dernières années sont provisoires et révisés à chaque édition.`}
+            </p>
+          </section>
+        )}
+
         <h2 class="badge" id="lire">Lire ces chiffres</h2>
         <ul class="mesure">
           <li>
@@ -553,6 +676,14 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             <li>
               <a href="https://data.economie.gouv.fr/explore/dataset/situations-mensuelles-budgetaires-series-longues/" target="_blank" rel="noopener">Situations mensuelles budgétaires de l’État, en série longue</a>
               {`, Licence Ouverte 2.0${ex.version ? `, mis à jour le ${formaterDate(new Date(ex.version))}` : ''}, lu le ${formaterDate(new Date(ex.maj))} : le voté (loi de finances initiale, dernière loi rectificative) et l’exécuté, année par année, d’après les fichiers des textes législatifs et la série mensuelle.`}
+            </li>
+          )}
+          {df && (
+            <li>
+              <a href={df.source} target="_blank" rel="noopener">{`INSEE — ${df.edition}`}</a>
+              {`, tableaux 3.301 (les dépenses des administrations publiques par fonction) et 3.307 (leur répartition par sous-secteur), et `}
+              <a href="https://www.insee.fr/fr/statistiques/serie/011779992" target="_blank" rel="noopener">le produit intérieur brut en valeur (série 011779992)</a>
+              {`, lus le ${formaterDate(new Date(df.maj))}.`}
             </li>
           )}
           <li>

@@ -477,6 +477,7 @@ export const Surveillance = z.object({
     'melodi-periode',
     'opendatasoft-fraicheur',
     'opendatasoft-catalogue',
+    'insee-bdm-annee',
   ]),
   url: z.string().min(3),
   /**

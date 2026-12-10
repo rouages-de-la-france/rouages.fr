@@ -16,8 +16,9 @@
  * compte communal.
  */
 import type { Finances } from '../../modele/fiche-commune.ts';
-import { debutSerie } from '../../modele/fiche-commune.ts';
+import { comptesLongs, debutSerie } from '../../modele/fiche-commune.ts';
 import { euros, evolutionDepuis } from '../../vues/graphiques.ts';
+import { evolutionComptes, panneauxDe, type Panneau } from '../../vues/evolution-comptes.ts';
 import Repere from './Repere.astro';
 import TableauComptes from './TableauComptes.astro';
 
@@ -28,6 +29,27 @@ interface Props {
 }
 const { f, code } = Astro.props;
 const lignes = f.reperes.filter((r) => r.valeur !== null);
+const evolution = evolutionComptes(panneauxDe(f.reperes), f.annees);
+
+// Depuis 2000, d'après la DGFiP : budget principal seul, d'autres postes que ceux de l'OFGL.
+const longs = code ? comptesLongs(code) : null;
+const serieLongue = (k: number) => longs!.s[k] ?? [];
+const evolutionLongue = longs
+  ? evolutionComptes(
+      [
+        { titre: 'Fonctionnement', series: [{ nom: 'produits', valeurs: serieLongue(0), classe: 'a' }, { nom: 'charges', valeurs: serieLongue(1), classe: 'b' }] },
+        { titre: 'Dotation globale de fonctionnement', series: [{ nom: 'dotation', valeurs: serieLongue(2), classe: 'a' }] },
+        { titre: 'Dépenses d’équipement', series: [{ nom: 'équipement', valeurs: serieLongue(3), classe: 'a' }] },
+        { titre: 'Encours de la dette', series: [{ nom: 'dette', valeurs: serieLongue(4), classe: 'a' }] },
+      ].filter((p) => p.series.some((x) => x.valeurs.filter((v) => v !== null).length >= 3)) as Panneau[],
+      longs.annees,
+      [
+        { annee: 2009, texte: 'La population légale passe à celle du recensement rénové : les euros par habitant changent de base.' },
+        ...(longs.fusion ? [{ annee: longs.fusion, texte: 'Fusion de communes : avant, les comptes des communes réunies sont additionnés.' }] : []),
+      ].sort((a, b) => a.annee - b.annee),
+      'Les comptes depuis 2000',
+    )
+  : null;
 const entier = (v: number) => `${Math.round(Math.abs(v)).toLocaleString('fr-FR')} €`;
 
 // La phrase sur les impôts locaux, quand la fiscalité reversée n'est pas nulle.
@@ -50,6 +72,7 @@ const phraseImpots =
       'Ses comptes ne se comparent à ceux d’aucune autre — les montants sont donnés seuls.'
     : `Par habitant — sinon rien n’est comparable — et rapportés aux communes ${f.strate}. Le montant en euros suit.`}
 </p>
+{evolution && <Fragment set:html={evolution} />}
 <dl class="p-reperes">
   {lignes.map((r) => (
     <Repere
@@ -76,6 +99,18 @@ const phraseImpots =
 <p class="p-source-territoire">
   {`D’après les comptes des communes publiés par l’OFGL, de ${f.annees[0]} à ${f.annee}, budgets annexes compris. Ce que chaque poste comprend : `}<a href="https://data.ofgl.fr/pages/methodologie-agregats-financiers/" target="_blank" rel="noopener">les définitions de l’OFGL</a>{'.'}
 </p>
+{evolutionLongue && longs && (
+  <>
+    <h3 class="p-titre-echelon">{`Depuis ${longs.annees[0]}`}</h3>
+    <p class="p-strate">
+      {`Les comptes de la commune sur ${longs.annees.length} ans, d’après la DGFiP. Ce ne sont pas les mêmes chiffres que plus haut : le budget principal seul, sans les budgets annexes, et les totaux comptables de la DGFiP — produits et charges de fonctionnement —, que l’OFGL ne reprend pas tels quels.`}
+    </p>
+    <Fragment set:html={evolutionLongue} />
+    <p class="p-source-territoire">
+      {`D’après les comptes individuels des communes publiés par la DGFiP sur data.economie.gouv.fr, de ${longs.annees[0]} à ${longs.annees.at(-1)}, en euros par habitant de la population légale de chaque année. Les communes fusionnées depuis sont additionnées sous le code actuel.`}
+    </p>
+  </>
+)}
 {code && /^\d[\dAB]\d{3}$/.test(code) && (
   <p class="p-source-territoire">
     Les mêmes comptes, lus autrement, sur <a href={`https://transparep.fr/communes/${code}`} target="_blank" rel="noopener">la fiche de la commune sur TranspaRép</a>, un site indépendant.

@@ -9,6 +9,7 @@
 import PhotosCommunes from './PhotosCommunes.astro';
 import Base from '../layouts/Base.astro';
 import ComptesCollectivite from './ComptesCollectivite.astro';
+import ComptesLongsEchelon from './ComptesLongsEchelon.astro';
 import ChambreComptes from './ChambreComptes.astro';
 import {
   COLLECTIVITES_UNIQUES,
@@ -24,6 +25,7 @@ import Secours from './Secours.astro';
 import ZonagesGroupe from './ZonagesGroupe.astro';
 import CarteCommunes from './CarteCommunes.astro';
 import CentEuros from './CentEuros.astro';
+import { rupturesCollectivite } from '../vues/evolution-comptes.ts';
 import { carteDeCommunes } from '../modele/carte.ts';
 import { thematiquesDepartement } from '../modele/carte-thematique.ts';
 import Investissement from './commune/Investissement.astro';
@@ -206,6 +208,13 @@ const titre = c.echelon === 'departement' ? c.nom : `${c.nom}${unique ? '' : ' (
           c={comptes}
           echelon={c.echelon === 'departement' ? 'collectivités départementales' : 'collectivités régionales'}
           maj={null}
+          ruptures={rupturesCollectivite(c.echelon === 'region' ? 'region' : 'departement', c.code)}
+        />
+        <ComptesLongsEchelon
+          echelon={c.echelon === 'region' ? 'region' : 'departement'}
+          code={c.code}
+          depuis={comptes.annees[0]}
+          ruptures={rupturesCollectivite(c.echelon === 'region' ? 'region' : 'departement', c.code)}
         />
         <ChambreComptes codeRegion={c.echelon === 'region' ? c.code : meta?.codesRegion?.[deps[0]]} nom={c.nom} />
       </section>

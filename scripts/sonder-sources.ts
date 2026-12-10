@@ -63,6 +63,12 @@ const SONDES: Sonde[] = [
   { url: 'https://www.ccomptes.fr/jsonapi', motifs: [/"[a-z_]+--[a-z_]+"/g] },
   { url: 'https://www.ccomptes.fr/fr/rss.xml', motifs: [/<item>[\s\S]{0,300}/g] },
   { url: 'https://www.ccomptes.fr/fr/publications/rss', motifs: [/<item>[\s\S]{0,300}/g] },
+  // budget.gouv.fr (10 décembre 2026) : depuis GitHub, la première sonde a reçu
+  // les vraies pages et robots.txt, qui ne ferme que l'administration du site ;
+  // la seconde, quelques minutes plus tard, a reçu la page de vérification
+  // d'Incapsula (212 caractères) sur les pages HTML. On ne la contourne pas :
+  // les lois de règlement 2006-2009 par action se demandent à la direction du
+  // Budget. Les sondes ont été retirées pour ne plus solliciter le site.
 ];
 
 export {};

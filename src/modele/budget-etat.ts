@@ -224,3 +224,26 @@ export interface IndexPerformance {
 
 /** L'index de la performance des programmes, ou null s'il n'a pas encore été collecté. */
 export const indexPerformance = national<IndexPerformance>('performance/index.json');
+
+/** Le dépensé d'une action, en euros, par année, et ses libellés successifs. */
+export interface ActionCredits {
+  libelles: Record<number, string>;
+  cp: Record<number, number>;
+}
+export interface ProgrammeActions {
+  mission: string;
+  libelles: Record<number, string>;
+  actions: Record<string, ActionCredits>;
+}
+/** Le dépensé de l'État par action, d'après les lois de règlement (`scripts/budget-actions-emettre.ts`). */
+export interface BudgetActions {
+  maj: string;
+  annees: number[];
+  natures: Record<number, string>;
+  sources: Record<number, { jeu: string; piece?: string }>;
+  /** Les années sans chiffres par action, et pourquoi. */
+  absentes: { annee: number; motif: string }[];
+  programmes: Record<number, ProgrammeActions>;
+  controles: Record<number, { totalBG: number; reference?: number; ecart?: number }>;
+}
+export const budgetActions = national<BudgetActions>('budget-etat-actions.json');

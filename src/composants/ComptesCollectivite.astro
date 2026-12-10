@@ -18,6 +18,7 @@
 import type { ComptesEchelon } from '../modele/fiche-commune.ts';
 import { debutSerie } from '../modele/fiche-commune.ts';
 import { euros, evolutionDepuis } from '../vues/graphiques.ts';
+import { evolutionComptes, panneauxDe, type Rupture } from '../vues/evolution-comptes.ts';
 import Repere from './commune/Repere.astro';
 import TableauComptes from './commune/TableauComptes.astro';
 
@@ -28,8 +29,11 @@ interface Props {
   maj: string | null;
   /** La note sur la fraction de TVA des départements et des régions. */
   noteTva?: boolean;
+  /** Les fusions et changements de statut qui coupent la série. */
+  ruptures?: Rupture[];
 }
-const { c, maj, noteTva = true } = Astro.props;
+const { c, maj, noteTva = true, ruptures = [] } = Astro.props;
+const evolution = evolutionComptes(panneauxDe(c.reperes), c.annees, ruptures);
 const echelon = c.strate ?? Astro.props.echelon;
 const sansMediane = c.effectif === 0;
 const lignes = c.reperes.filter((r) => r.valeur !== null);
@@ -41,6 +45,7 @@ const entier = (v: number) => `${v < 0 ? '−' : ''}${Math.round(Math.abs(v)).to
     ? 'Par habitant, puis en euros. Seule de son espèce, la collectivité n’a pas de médiane à laquelle se comparer.'
     : `Par habitant, et rapportés aux ${c.effectif.toLocaleString('fr-FR')} ${echelon} dont l’OFGL publie les comptes. Le montant en euros suit.`}
 </p>
+{evolution && <Fragment set:html={evolution} />}
 <dl class="p-reperes">
   {lignes.map((r) => {
     // Quand le repère n'est pas renseigné partout, la médiane ne porte que

@@ -402,6 +402,29 @@ const controles: Record<
   },
 
   /**
+   * La dernière année d'une série de la banque de données macro-économiques de
+   * l'INSEE. Sert de témoin pour une publication qui change d'adresse à chaque
+   * édition : les comptes nationaux annuels paraissent avec le PIB de l'année,
+   * et les tableaux de la dépense par fonction avec eux. `ressource` est la
+   * dernière année que lit le collecteur.
+   */
+  async 'insee-bdm-annee'(s) {
+    const xml = await (await obstine(s.url)).text();
+    const annees = [...xml.matchAll(/TIME_PERIOD="(\d{4})"/g)].map((m) => Number(m[1]));
+    if (!annees.length) return { gravite: 'alerte', message: 'la série ne donne plus aucune année' };
+    const fin = Math.max(...annees);
+    const lu = Number(s.ressource ?? 0);
+    if (fin > lu) {
+      return {
+        gravite: 'a-regarder',
+        message: `l'INSEE publie ${fin} (le collecteur lit jusqu'à ${lu}) : une nouvelle édition des comptes nationaux est parue, changer son adresse dans le collecteur`,
+        millesime: String(fin),
+      };
+    }
+    return { gravite: 'ok', message: `à jour jusqu'à ${fin}`, millesime: String(fin) };
+  },
+
+  /**
    * La date de la dernière parution d'un jeu quotidien. Son total grossit de
    * quinze mille lignes par jour : un écart au total attendu alerterait sans
    * cesse, et ne dirait rien de ce qui compte — que la publication s'arrête.

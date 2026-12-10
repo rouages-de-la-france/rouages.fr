@@ -726,6 +726,20 @@ const dmtoFichier = national<DmtoNational>('dmto.json');
 const echelonsFichier = national<EchelonsFichier>('echelons.json');
 
 const financesDep = parDepartement<FinancesDep>('finances');
+
+/** Les comptes de la DGFiP depuis 2000, budget principal (`scripts/comptes-longs-emettre.ts`). */
+interface ComptesLongsDep {
+  annees: number[];
+  postes: string[];
+  c: Record<string, [(number | null)[][], number?]>;
+}
+const comptesLongsDep = parDepartement<ComptesLongsDep>('comptes-longs');
+export function comptesLongs(code: string): { annees: number[]; postes: string[]; s: (number | null)[][]; fusion: number | null } | null {
+  const d = comptesLongsDep.get(code.startsWith('97') ? code.slice(0, 3) : code.slice(0, 2));
+  const x = d?.c[code];
+  if (!d || !x) return null;
+  return { annees: d.annees, postes: d.postes, s: x[0], fusion: x[1] ?? null };
+}
 const eauDep = parDepartement<EauDep>('eau');
 const sruDep = parDepartement<SruDep>('sru');
 const assoDep = parDepartement<AssoDep>('associations');

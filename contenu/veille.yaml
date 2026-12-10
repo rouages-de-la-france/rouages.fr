@@ -1310,6 +1310,22 @@ surveillances:
     url: "https://overpass-api.de/api/status"
     lien: od-osm-toilettes
 
+
+  # Les tableaux de la dépense publique par fonction changent d'adresse à
+  # chaque édition des comptes nationaux (`EDITION` dans
+  # scripts/depense-fonction-emettre.ts), et l'ancienne reste en ligne : rien
+  # ne casse, la page vieillit. Le PIB de l'année paraît avec la nouvelle
+  # édition ; quand la série dépasse `ressource`, il est temps de changer
+  # l'adresse, puis `ressource`.
+  - id: insee-comptes-nationaux
+    nom: "INSEE — comptes nationaux annuels (dépense publique par fonction)"
+    alimente: "la dépense publique par fonction, sur la page L'argent public"
+    type: insee-bdm-annee
+    licence: licence-ouverte-2.0
+    url: "https://bdm.insee.fr/series/sdmx/data/SERIES_BDM/011779992"
+    ressource: "2025"
+    lien: od-insee-depense-fonction
+
 decouverte:
   mots_cles:
     - "intercommunalité compétences"
