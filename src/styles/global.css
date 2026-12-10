@@ -2037,3 +2037,6 @@ a.p-sommaire-lien { text-decoration: none; }
 .evc-lecture, .evc-ruptures { font-size: .82rem; color: var(--encre-douce); margin: .2rem 0; }
 .evc-ruptures { padding-left: 1.2rem; }
 @media (forced-colors: active) { .evc-trait { stroke: CanvasText; } .evc-trait.evc-b { stroke-dasharray: 5 3; } }
+
+/* Un programme dans la durée : un seul graphique, qui ne s'étire pas sur toute la page. */
+.pa-evolution { max-width: 36rem; }

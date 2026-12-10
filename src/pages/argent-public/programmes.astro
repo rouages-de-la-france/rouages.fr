@@ -1,0 +1,53 @@
+---
+/**
+ * Les programmes du budget général de l'État dans la durée : la liste, mission
+ * par mission, de ceux dont on a le dépensé par action
+ * (`scripts/budget-actions-emettre.ts`), chacun vers sa page.
+ */
+import Base from '../../layouts/Base.astro';
+import { budgetActions } from '../../modele/budget-etat.ts';
+
+const d = budgetActions();
+const dernier = (r: Record<number, string>) => r[Math.max(...Object.keys(r).map(Number))];
+const parMission = new Map<string, { numero: number; nom: string; de: number; a: number }[]>();
+for (const [n, p] of Object.entries(d?.programmes ?? {})) {
+  const annees = Object.keys(p.libelles).map(Number);
+  const liste = parMission.get(p.mission || 'Programmes supprimés avant d’être rattachés') ?? [];
+  liste.push({ numero: Number(n), nom: dernier(p.libelles), de: Math.min(...annees), a: Math.max(...annees) });
+  parMission.set(p.mission || 'Programmes supprimés avant d’être rattachés', liste);
+}
+const missions = [...parMission].sort((x, y) => x[0].localeCompare(y[0], 'fr'));
+---
+
+<Base
+  titre="Les programmes de l’État dans la durée"
+  description="Ce que l'État a dépensé, programme par programme et action par action, depuis 2010, d'après les lois de règlement."
+  section="argent-public"
+>
+  <div class="page page--argent">
+    <p class="v-nature"><a href="/argent-public">L’argent public</a></p>
+    <h1>Les programmes de l’État dans la durée</h1>
+    {!d ? (
+      <p class="mesure">Les crédits par action n’ont pas encore été collectés : lancer <code>npx tsx scripts/budget-actions-emettre.ts</code>.</p>
+    ) : (
+      <>
+        <p class="resume">
+          {`Ce que l’État a dépensé, action par action, pour chacun des ${Object.keys(d.programmes).length} programmes de son budget général rencontrés de ${d.annees[0]} à ${d.annees.at(-1)} : ${d.annees.join(', ')}. Les autres années n’ont pas de chiffres par action en données ouvertes, ou pas de chiffres qui retrouvent les comptes ; chaque page dit pourquoi.`}
+        </p>
+        {missions.map(([m, liste]) => (
+          <section>
+            <h2 class="badge">{m}</h2>
+            <ul class="mesure">
+              {liste.sort((x, y) => x.numero - y.numero).map((x) => (
+                <li>
+                  <a href={`/argent-public/programme/${x.numero}`}>{`${x.numero} — ${x.nom}`}</a>
+                  <span class="b-numero">{x.de === x.a ? ` ${x.de}` : ` ${x.de}-${x.a}`}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    )}
+  </div>
+</Base>

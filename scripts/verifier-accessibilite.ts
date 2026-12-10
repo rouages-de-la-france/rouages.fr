@@ -51,6 +51,7 @@ const PAGES = [
   '/simulateurs/estimation-precision',
   '/sources',
   '/argent-public',
+  '/argent-public/programme/105',
   '/simulateurs/autorisation?travaux=extension',
   '/simulateurs/ma-parcelle',
   '/n/du-ble-a-la-baguette',

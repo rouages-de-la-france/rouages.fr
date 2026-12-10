@@ -1107,6 +1107,12 @@ async function principal() {
     collecterProgrammes(lireJson, async (url) => (await obstine(url)).arrayBuffer(), SORTIE, grise),
   );
   if (programmesEtat) ecrireProgrammes(SORTIE, programmesEtat);
+  // Par action depuis 2010, d'après les lois de règlement : contrôlé contre les deux fichiers qu'on vient d'écrire.
+  const { collecterActions, ecrireActions } = await import('./budget-actions-emettre.ts');
+  const actionsEtat = await tenter('Budget exécuté, par action, depuis 2010', () =>
+    collecterActions(lireJson, async (url) => (await obstine(url)).arrayBuffer(), grise, SORTIE),
+  );
+  if (actionsEtat) ecrireActions(SORTIE, actionsEtat);
   // Toute la dépense publique par fonction, d'après les comptes nationaux de l'INSEE.
   const { collecterDepenseFonction, ecrireDepenseFonction } = await import('./depense-fonction-emettre.ts');
   const parFonction = await tenter('Dépense publique par fonction', () =>

@@ -1,0 +1,174 @@
+---
+/**
+ * Un programme du budget de l'État, dans la durée : ce qui a été dépensé,
+ * action par action, d'après les lois de règlement
+ * (`scripts/budget-actions-emettre.ts`), et le total du programme d'après les
+ * PLRG pour les années où l'action manque (`scripts/budget-programmes-emettre.ts`).
+ *
+ * Un numéro de programme n'est pas une politique : il arrive qu'un même numéro
+ * change de nom et de contenu. Chaque changement de nom est un trait sur le
+ * graphique, et la note dit lequel. Un trou dans les années est un trou : la
+ * page dit pourquoi, et ne relie pas les points.
+ */
+import Base from '../../../layouts/Base.astro';
+import { budgetActions, budgetEtat, budgetProgrammes } from '../../../modele/budget-etat.ts';
+import { evolutionComptes, type Rupture, type Unite } from '../../../vues/evolution-comptes.ts';
+import { formaterDate } from '../../../modele/graphe.ts';
+
+export function getStaticPaths() {
+  const d = budgetActions();
+  return d ? Object.keys(d.programmes).map((numero) => ({ params: { numero } })) : [];
+}
+
+const d = budgetActions()!;
+const numero = Number(Astro.params.numero);
+const p = d.programmes[numero];
+const plrg = budgetProgrammes()?.programmes.find((x) => x.numero === numero && x.categorie === 'Budget général');
+
+const dernier = <T,>(r: Record<number, T>) => {
+  const a = Math.max(...Object.keys(r).map(Number));
+  return r[a];
+};
+const nom = plrg?.nom ?? dernier(p.libelles);
+const anneesActions = d.annees;
+// Le total du programme : la somme des actions, puis le dépensé des PLRG pour les années suivantes.
+const total: Record<number, number> = {};
+for (const a of anneesActions) {
+  const v = Object.values(p.actions).reduce((s, x) => s + (x.cp[a] ?? 0), 0);
+  if (Object.values(p.actions).some((x) => x.cp[a] !== undefined)) total[a] = v;
+}
+const anneesPlrg: number[] = [];
+for (const [a, c] of Object.entries(plrg?.annees ?? {})) {
+  const an = Number(a);
+  if (total[an] === undefined && typeof c[7] === 'number') {
+    total[an] = c[7];
+    anneesPlrg.push(an);
+  }
+}
+const connues = Object.keys(total).map(Number).sort((a, b) => a - b);
+const etendue = connues.length ? Array.from({ length: connues.at(-1)! - connues[0] + 1 }, (_, k) => connues[0] + k) : [];
+
+// Les changements de nom du programme, année connue après année connue ; accents, apostrophes et casse ne comptent pas.
+const plie = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’'`]/g, "'").replace(/\s+/g, ' ').trim().toLowerCase();
+const ruptures: Rupture[] = [];
+const libellesConnus = Object.entries(p.libelles).map(([a, l]) => [Number(a), l] as const).sort((x, y) => x[0] - y[0]);
+for (let k = 1; k < libellesConnus.length; k++) {
+  const [a, l] = libellesConnus[k];
+  const avant = libellesConnus[k - 1][1];
+  if (plie(l) !== plie(avant))
+    ruptures.push({ annee: a, texte: `Le programme change de nom : « ${avant} » devient « ${l} ». Son contenu a pu changer avec.` });
+}
+
+const mEur = (v: number) =>
+  `${(v / 1e6).toLocaleString('fr-FR', { maximumFractionDigits: Math.abs(v) < 1e7 ? 1 : 0 })} M€`;
+const EN_MILLIONS: Unite = {
+  valeur: (v) => `${v.toLocaleString('fr-FR', { maximumFractionDigits: Math.abs(v) < 10 ? 1 : 0 })} M€`,
+  suite: 'dépensés',
+  legende: 'En millions d’euros, chaque année',
+  lecture: (a, b) =>
+    `Le dépensé du programme, en crédits de paiement et en millions d’euros courants, de ${a} à ${b}. Un trou est une année sans source. Le survol d’une année donne son chiffre.`,
+};
+const graphique = etendue.length >= 3
+  ? evolutionComptes(
+      [{ titre: 'Dépensé par le programme', series: [{ nom: 'Dépensé', valeurs: etendue.map((a) => (total[a] === undefined ? null : total[a] / 1e6)), classe: 'a' }] }],
+      etendue,
+      ruptures,
+      `Le programme ${numero} dans la durée`,
+      EN_MILLIONS,
+    )
+  : null;
+
+// Les actions, de la plus grosse à la plus petite selon la dernière année qui les connaît.
+const actions = Object.entries(p.actions)
+  .map(([code, a]) => {
+    const libelles = [...new Set(Object.entries(a.libelles).sort((x, y) => Number(x[0]) - Number(y[0])).map(([, l]) => l))];
+    const derniere = Math.max(...Object.keys(a.cp).map(Number));
+    return { code, a, nom: libelles.at(-1) ?? code, anciens: libelles.slice(0, -1), derniere, poids: a.cp[derniere] ?? 0 };
+  })
+  .filter((x) => Object.values(x.a.cp).some((v) => v !== 0))
+  .sort((x, y) => y.derniere - x.derniere || y.poids - x.poids);
+const dansExplorateur = (budgetEtat()?.credits ?? []).some((m) => m.programmes.some((x) => x.numero === numero));
+// Les années sans chiffres, regroupées quand elles se suivent pour le même motif.
+const absentes: { de: number; a: number; motif: string }[] = [];
+for (const x of d.absentes.filter((x) => !anneesPlrg.includes(x.annee)).sort((u, v) => u.annee - v.annee)) {
+  const der = absentes.at(-1);
+  if (der && der.motif === x.motif && der.a === x.annee - 1) der.a = x.annee;
+  else absentes.push({ de: x.annee, a: x.annee, motif: x.motif });
+}
+---
+
+<Base
+  titre={`Programme ${numero} — ${nom}`}
+  description={`Ce que l'État a dépensé pour le programme ${numero} « ${nom} », action par action, depuis ${anneesActions[0]}, d'après les lois de règlement.`}
+  section="argent-public"
+>
+  <div class="page page--argent">
+    <p class="v-nature"><a href="/argent-public/programmes">Les programmes de l’État dans la durée</a>{` · mission ${p.mission}`}</p>
+    <h1>{`Programme ${numero} — ${nom}`}</h1>
+    <p class="resume">
+      {`Ce que l’État a dépensé pour ce programme, en crédits de paiement, ${anneesPlrg.length ? `action par action de ${anneesActions[0]} à ${anneesActions.at(-1)}, et pour le programme entier en ${anneesPlrg.join(', ')}` : `action par action de ${anneesActions[0]} à ${anneesActions.at(-1)}`}. Ce sont les comptes de l’année, tels que la loi de règlement les arrête : pas retraités, donc pas toujours comparables d’une année à l’autre quand le programme a changé de contenu.`}
+    </p>
+
+    {graphique && <div class="pa-evolution"><Fragment set:html={graphique} /></div>}
+
+    <h2 class="badge">Action par action</h2>
+    <div class="cpt-defile" role="region" tabindex="0" aria-label={`Les actions du programme ${numero}, en tableau`}>
+      <table class="rq-table">
+        <caption>{`Dépensé, en millions d’euros, d’après les lois de règlement`}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Action</th>
+            {anneesActions.map((a) => <th scope="col" class="rq-nombre">{a}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {actions.map((x) => (
+            <tr>
+              <th scope="row">
+                {`${x.code} — ${x.nom}`}
+                {x.anciens.length > 0 && <span class="b-numero">{` (auparavant : ${x.anciens.join(' ; ')})`}</span>}
+              </th>
+              {anneesActions.map((a) => <td class="rq-nombre">{x.a.cp[a] === undefined ? '—' : mEur(x.a.cp[a])}</td>)}
+            </tr>
+          ))}
+          <tr>
+            <th scope="row">Total du programme</th>
+            {anneesActions.map((a) => <td class="rq-nombre"><strong>{total[a] === undefined ? '—' : mEur(total[a])}</strong></td>)}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="mesure">
+      {anneesPlrg.length > 0 && (
+        <li>{`${anneesPlrg.join(', ')} : le total du programme seulement, d’après le projet de loi relatif aux résultats de la gestion, qui ne descend pas à l’action.`}</li>
+      )}
+      {absentes.length > 0 && (
+        <li>
+          {'Sans chiffres : '}
+          {absentes.map((x, i) => (
+            <>{i > 0 && ' ; '}<strong>{x.de === x.a ? x.de : `${x.de} à ${x.a}`}</strong>{` : ${x.motif}${i === absentes.length - 1 ? '.' : ''}`}</>
+          ))}
+        </li>
+      )}
+      {dansExplorateur && <li>
+        {'Pour les années les plus récentes, action par action, voir '}
+        <a href={`/argent-public#programme-${numero}`}>l’explorateur du budget</a>
+        {' : ses chiffres sont ceux du budget vert, retraités au format du dernier projet de loi de finances et sans la charge de la dette ni les remboursements d’impôts. Ils ne se mettent pas bout à bout avec ceux-ci.'}
+      </li>}
+      <li>{`Une action d’une ligne vide ou à zéro toutes les années n’est pas listée. Les sous-actions sont additionnées à leur action.`}</li>
+    </ul>
+
+    <h2 class="badge">Sources</h2>
+    <ul class="mesure b-sources">
+      {anneesActions.map((a) => (
+        <li>
+          <a href={`https://data.economie.gouv.fr/explore/dataset/${d.sources[a]?.jeu}/`} target="_blank" rel="noopener">{`Exécution ${a}`}</a>
+          {`${d.sources[a]?.piece ? `, pièce « ${d.sources[a]!.piece} »` : ''}, Licence Ouverte 2.0 : budget général, contrôlé contre ${a <= 2012 ? 'une autre pièce de la même loi de règlement' : 'la situation mensuelle budgétaire de décembre'}.`}
+        </li>
+      ))}
+      {anneesPlrg.length > 0 && <li>Projets de loi relatifs aux résultats de la gestion (PLRG), annexe 1 : voir la page <a href="/argent-public#par-programme">L’argent public</a>.</li>}
+      <li>{`Lu le ${formaterDate(new Date(d.maj))}.`}</li>
+    </ul>
+  </div>
+</Base>

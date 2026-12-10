@@ -44,7 +44,7 @@ npm run relecture-autorisations  réécrit la fiche de relecture du praticien (d
 npm run verifier-parcelle    le test d'appartenance de la lecture du PLU, sans réseau
 npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (docs/11-…), en lisant le Géoportail
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
-npm run verifier-accessibilite  axe-core sur trente pages du build, en clair, en sombre et à 390 px
+npm run verifier-accessibilite  axe-core sur trente et une pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)
@@ -54,6 +54,7 @@ npm run territoires -- --cache   réingère tout en réutilisant les gros fichie
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)
 npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (DGFiP, budget principal)
 npx tsx scripts/depense-fonction-emettre.ts  la dépense publique par fonction (INSEE) ; l'édition est à changer chaque année
+npx tsx scripts/budget-actions-emettre.ts  le dépensé de l'État par action depuis 2010 (lois de règlement)
 docker compose up -d runner      le runner auto-hébergé, dans Docker (PC du mainteneur)
 docker compose run --rm ingestion  l'ingestion à la main dans Docker, puis le contrôle de la CI
 docker compose run --rm sonde    ce que la connexion de la machine joint

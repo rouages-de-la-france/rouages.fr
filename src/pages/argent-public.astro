@@ -15,7 +15,7 @@
  * actions : une action de 2 Md€ fait la même longueur qu'une mission de 2 Md€.
  */
 import Base from '../layouts/Base.astro';
-import { budgetEtat, budgetExecution, budgetProgrammes, DANS_LE_RESEAU, indexPerformance, montantBudget, type Montants } from '../modele/budget-etat.ts';
+import { budgetActions, budgetEtat, budgetExecution, budgetProgrammes, DANS_LE_RESEAU, indexPerformance, montantBudget, type Montants } from '../modele/budget-etat.ts';
 import { voteExecute } from '../vues/vote-execute.ts';
 import { evolutionComptes, type Panneau, type Unite } from '../vues/evolution-comptes.ts';
 import { depenseFonction } from '../modele/depense-fonction.ts';
@@ -70,6 +70,7 @@ const programmeParDefaut = ecarts[0] ? `Budget général|${ecarts[0].x.numero}` 
 const pct = (e: number, v: number) => (v ? `${e > 0 ? '+' : '−'}${Math.abs((e / v) * 100).toLocaleString('fr-FR', { maximumFractionDigits: 1 })} %` : 'rien de voté');
 const derniere = ex?.annees.at(-1);
 const g = chargerGraphe();
+const ba = budgetActions();
 
 // Toute la dépense publique par fonction, d'après les comptes nationaux de l'INSEE.
 const df = depenseFonction();
@@ -300,6 +301,11 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
                                   <a href={`?programme=${encodeURIComponent(`Budget général|${p.numero}`)}#par-programme`}>{`Le voté et le dépensé de ce programme, de ${bp!.annees[0]} à ${anneePlrg}`}</a>
                                 </p>
                               )}
+                              {ba?.programmes[p.numero] && (
+                                <p class="v-nature">
+                                  <a href={`/argent-public/programme/${p.numero}`}>{`Ses actions dans la durée, depuis ${ba.annees[0]}`}</a>
+                                </p>
+                              )}
                               {acteursDe(String(p.numero)).length > 0 && (
                                 <p class="v-nature">
                                   {'Dans le réseau : '}
@@ -468,6 +474,12 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             <p class="mesure">
               {`Entre le vote de la loi de finances et la fin de l’année, les crédits d’un programme bougent : une loi rectificative, des reports de l’année précédente, des virements, des fonds de concours ; puis une part est annulée ou reportée, et le reste est dépensé. Le chemin de chaque programme, de ${bp.annees[0]} à ${anneePlrg}, d’après les projets de loi qui arrêtent les comptes de l’année : leurs annexes donnent toutes les étapes depuis ${plrgDepuis} ; avant, la synthèse des rapports annuels de performances ne donne que le voté et le dépensé.`}
             </p>
+            {ba && (
+              <p class="mesure">
+                <a href="/argent-public/programmes">{`Chaque programme dans la durée, action par action, depuis ${ba.annees[0]}`}</a>
+                {` : le dépensé d’après les lois de règlement, ${ba.annees.join(', ')}.`}
+              </p>
+            )}
             <h3 class="p-titre-echelon">{`Les ${ECARTS_MONTRES} plus gros écarts en ${anneePlrg}, au budget général`}</h3>
             <p class="v-nature">Dépensé moins voté : à droite, plus dépensé que voté ; à gauche, moins. Une seule échelle.</p>
             <ul class="pe-ecarts">
