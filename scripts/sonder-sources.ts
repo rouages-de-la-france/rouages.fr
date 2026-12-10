@@ -63,6 +63,20 @@ const SONDES: Sonde[] = [
   { url: 'https://www.ccomptes.fr/jsonapi', motifs: [/"[a-z_]+--[a-z_]+"/g] },
   { url: 'https://www.ccomptes.fr/fr/rss.xml', motifs: [/<item>[\s\S]{0,300}/g] },
   { url: 'https://www.ccomptes.fr/fr/publications/rss', motifs: [/<item>[\s\S]{0,300}/g] },
+  // budget.gouv.fr sert à l'environnement de développement une page de
+  // vérification (Incapsula), robots.txt compris. Depuis GitHub, la page
+  // répond-elle, et que permet robots.txt ? Si c'est encore la vérification,
+  // on s'arrête là : on ne la contourne pas, on écrit à la direction du Budget.
+  // On cherche les documents des lois de règlement 2006-2009, par action.
+  { url: 'https://www.budget.gouv.fr/robots.txt', motifs: [/^(User-agent|Disallow|Allow|Sitemap):.*$/gim, /Incapsula|captcha|challenge/gi] },
+  {
+    url: 'https://www.budget.gouv.fr/documentation/documents-budgetaires',
+    motifs: [/Incapsula|captcha|challenge/gi, /href="[^"]*(?:exercice-200[6-9]|reglement|rap-?200[6-9])[^"]*"/gi],
+  },
+  {
+    url: 'https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2008',
+    motifs: [/Incapsula|captcha|challenge/gi, /href="[^"]*(?:reglement|rap|\.xlsx?|\.csv|\.zip|\.pdf)[^"]*"/gi],
+  },
 ];
 
 export {};
