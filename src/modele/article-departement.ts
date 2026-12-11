@@ -18,3 +18,8 @@ export function avecArticle(dep: string, nom: string): string {
     .replace(/^d’/, '')
     .replace(/^de /, '');
 }
+
+/** « de l’Allier », « du Cantal », « des Landes » : le complément tel que le nom officiel l'écrit. */
+export function deDepartement(dep: string, nom: string): string {
+  return officiels.get(dep)?.replace(/^Département /, '') ?? `de ${nom}`;
+}

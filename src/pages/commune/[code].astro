@@ -32,7 +32,9 @@ import { urlSignaler } from '../../modele/signalement.ts';
 import { parTitulaire, rapprocher, type Rapprochement } from '../../modele/recoupements.ts';
 import Glose from '../../composants/Glose.astro';
 import { ARTICLE_DOCUMENT, enFrancais, NOM_DOCUMENT } from '../../modele/urbanisme.ts';
-import { complementsFiche } from '../../modele/fiche-commune.ts';
+import { complementsFiche, nomDepartement } from '../../modele/fiche-commune.ts';
+import { zonageCommune } from '../../modele/zonage.ts';
+import { deDepartement } from '../../modele/article-departement.ts';
 import { moisAnnee } from '../../vues/graphiques.ts';
 import Habitants from '../../composants/commune/Habitants.astro';
 import NiveauDeVie from '../../composants/commune/NiveauDeVie.astro';
@@ -95,6 +97,7 @@ import Route from '../../composants/commune/Route.astro';
 import Gares from '../../composants/commune/Gares.astro';
 import Transports from '../../composants/commune/Transports.astro';
 import ZonagePlu from '../../composants/commune/ZonagePlu.astro';
+import PartsZonage from '../../composants/commune/PartsZonage.astro';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { RACINE } from '../../modele/graphe.ts';
@@ -263,6 +266,7 @@ const urb = fiche?.urbanisme ?? null;
 // La recherche dans les délibérations, quand l'index du département est publié.
 const rechercheDelib = existsSync(join(RACINE, 'public', 'territoires', 'recherche-deliberations', commune.dep, 'meta.json'));
 // Le zonage se charge à la demande ; une commune au règlement national n'en a pas.
+const zonage = zonageCommune(commune.code);
 const contourZonage = urb && urb.document !== 'RNU' ? contourDe(commune) : null;
 
 // Les jalons de la frise : des dates que la page donne déjà, chacune vers son bloc.
@@ -985,6 +989,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
             </span>
           </p>
         )}
+        {zonage && <PartsZonage z={zonage} nom={commune.nom} departement={deDepartement(commune.dep, nomDepartement(commune.dep) ?? commune.dep)} />}
         {contourZonage && <ZonagePlu contour={contourZonage} nom={commune.nom} />}
         {urb.totalPartout > 0 && (
           <p class="c-urbanisme-repere">

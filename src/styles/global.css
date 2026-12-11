@@ -1899,6 +1899,12 @@ a.p-sommaire-lien { text-decoration: none; }
 .zp-cle-a { background: var(--plu-a); }
 .zp-cle-n { background: var(--plu-n); }
 .zp-cle-autre { background: var(--encre-douce); opacity: .4; }
+/* La part de chaque usage, en barre empilée (PartsZonage.astro). */
+.pz-barre { display: flex; gap: 2px; height: 1rem; max-width: 46rem; margin: .5rem 0 .2rem; }
+.pz-seg { flex-basis: 0; min-width: 2px; }
+.pz-seg:first-child { border-radius: 4px 0 0 4px; }
+.pz-seg:last-child { border-radius: 0 4px 4px 0; }
+.pz-seg:only-child { border-radius: 4px; }
 
 /* La recherche dans les délibérations (src/client/recherche-deliberations.ts). */
 .rd-liste { list-style: none; padding: 0; margin: .6rem 0; max-width: 46rem; }

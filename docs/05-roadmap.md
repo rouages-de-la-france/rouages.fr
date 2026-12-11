@@ -46,6 +46,15 @@ Reste :
   171 documents que la Géoplateforme sert dans le cadre de l'Allier, 170 sont
   en vigueur et le dernier n'a pas d'état d'application ; aucun plan approuvé
   mais pas encore applicable ne s'y superpose.
+  Depuis le 11 décembre 2026, la part du territoire par usage (urbaine, à
+  urbaniser, agricole, naturelle ; secteurs d'une carte communale) est en
+  plus ingérée par `scripts/zonage-emettre.ts` et visible sans clic, avec la
+  médiane du département et les principales zones liées à leur règlement.
+  Seul un document en vigueur est retenu. Les parts sont mesurées par une
+  grille de points ; recoupées par une intersection exacte des surfaces sur
+  21 communes de l'Allier, dont six sous carte communale, elles s'en écartent
+  de deux points au plus. Le reste « sans zone publiée » (1 à 2 %) est un
+  effet des contours : il n'est affiché qu'à partir de 3 %.
 
 **Fini quand** — le critère tenait en une phrase et n'avait jamais été
 mesuré&nbsp;: « partir de n'importe quel nœud et atteindre n'importe quel autre
