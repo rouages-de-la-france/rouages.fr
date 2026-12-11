@@ -5050,6 +5050,22 @@ Ce qui reste à trancher à la relecture :
   DrômArdèche, ARCHE Agglo, Villefranche Beaujolais Saône) : relevées dans
   le lot de leur siège.
 
+**Les sites qu'on n'a pas pu lire (11 décembre 2026) ✔.** Dix-sept porteurs
+refusent la lecture automatique (403 ou 418, défi anti-robot) ou ne répondent
+pas (certificat, connexion) : le Département de l'Ain, onze intercommunalités
+et cinq villes. Ils sont listés sous `sites_non_lus` dans
+`contenu/aides-locales.yaml`. La page de commune le dit, avec le lien vers
+leur site : « ses aides éventuelles ne sont pas relevées ici », ou
+« relevées en partie » quand un document lu ailleurs en a donné. La protection
+n'est jamais contournée. L'adresse est celle de l'annuaire de
+service-public.fr. Six porteurs signalés par les lots n'y sont pas, faute
+d'avoir essayé la bonne adresse : COPAMO (l'annuaire donne
+`cc-paysmornantais.fr`), Entre Bièvre et Rhône, Collines Isère Nord, Bièvre
+Est, Haute Maurienne Vanoise et Chalon-sur-Saône. Ils sont à relire à la
+prochaine passe. Ni le Rhône, ni les Vallons du Lyonnais, ni les Gorges de
+l'Ardèche, ni Dombes Saône Vallée n'y figurent non plus : leur page d'accueil
+répond, et le refus ne portait que sur certaines pages.
+
 **La veille des textes (15 octobre 2026).** Chaque lundi, la veille des
 sources relit les 79 textes du registre (`scripts/veille-aides.ts`). Elle
 cherche dans chacun les citations qui fondent les montants et les

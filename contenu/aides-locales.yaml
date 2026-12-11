@@ -33351,3 +33351,82 @@ aides_locales:
   anil: https://www.anil.org/aides-locales-travaux/details/haute-savoie-exoneration-taxe-fonciere-3637/
   verifie_le: 2026-12-11
   notes: "Avantage fiscal, pas une subvention. Délibération (2021 selon l'ANIL) non trouvée ni lue : taux et durée non repris. Site de la commune non essayé."
+
+# Les sites qu'on n'a pas pu lire, le 11 décembre 2026 : ils refusent la
+# lecture automatique (défi anti-robot, pare-feu : réponses 403 ou 418) ou ne
+# répondent pas (certificat, connexion coupée). La protection n'est jamais
+# contournée. La page de commune le dit, avec le lien, pour qu'une aide non
+# relevée ne passe pas pour une aide qui n'existe pas. L'adresse est celle que
+# l'annuaire de service-public.fr donne pour la collectivité (ou, pour la
+# Vallée de Chamonix-Mont-Blanc, la page des aides qui a répondu 403). Un
+# porteur dont l'adresse essayée n'était pas celle de l'annuaire n'est pas
+# listé : on ne sait pas si son vrai site se lit.
+sites_non_lus:
+- porteur: { nom: Département de l'Ain, siren: '220100010', niveau: departement, code: '01' }
+  url: https://www.ain.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Haut-Bugey Agglomération, siren: '200042935', niveau: epci, code: '200042935' }
+  url: https://www.hautbugey-agglomeration.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Bresse et Saône, siren: '200071371', niveau: epci, code: '200071371' }
+  url: https://www.ccbresseetsaone.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Terre Valserhône, siren: '240100891', niveau: epci, code: '240100891' }
+  url: https://terrevalserhone.fr/
+  motif: injoignable
+  constate_le: 2026-12-11
+- porteur: { nom: Valence Romans Agglo, siren: '200068781', niveau: epci, code: '200068781' }
+  url: https://www.valenceromansagglo.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Commune de Valence, siren: '212603625', niveau: commune, code: '26362' }
+  url: https://www.valence.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Commune de Pierrelatte, siren: '212602353', niveau: commune, code: '26235' }
+  url: https://www.ville-pierrelatte.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Les Balcons du Dauphiné, siren: '200068542', niveau: epci, code: '200068542' }
+  url: https://www.balconsdudauphine.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Rumilly Terre de Savoie, siren: '247400740', niveau: epci, code: '247400740' }
+  url: https://www.rumilly-terredesavoie.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes de la Vallée de Chamonix-Mont-Blanc, siren: '200023372', niveau: epci, code: '200023372' }
+  url: https://www.cc-valleedechamonixmontblanc.fr/demarches/logement-et-renovation-energetique/aides-a-la-renovation-energetique-pour-les-particuliers/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Pays du Mont-Blanc, siren: '200034882', niveau: epci, code: '200034882' }
+  url: https://www.ccpmb.fr/
+  motif: injoignable
+  constate_le: 2026-12-11
+- porteur: { nom: Ville d'Annemasse, siren: '217400126', niveau: commune, code: '74012' }
+  url: https://www.annemasse.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Ville de Thonon-les-Bains, siren: '217402817', niveau: commune, code: '74281' }
+  url: https://www.ville-thonon.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Ville d'Évian-les-Bains, siren: '217401199', niveau: commune, code: '74119' }
+  url: https://ville-evian.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Roannais Agglomération, siren: '200035731', niveau: epci, code: '200035731' }
+  url: https://www.aggloroanne.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Communauté d'agglomération Le Grand Chalon, siren: '247100589', niveau: epci, code: '247100589' }
+  url: https://www.legrandchalon.fr/
+  motif: refus
+  constate_le: 2026-12-11
+- porteur: { nom: Ville de Bourges, siren: '211800339', niveau: commune, code: '18033' }
+  url: https://www.ville-bourges.fr/
+  motif: refus
+  constate_le: 2026-12-11

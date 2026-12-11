@@ -89,7 +89,7 @@ import Sols from '../../composants/commune/Sols.astro';
 import ChambreComptes from '../../composants/ChambreComptes.astro';
 import Dpe from '../../composants/commune/Dpe.astro';
 import AidesLocales from '../../composants/commune/AidesLocales.astro';
-import { aidesDeCommune, aidesHorsPerimetre } from '../../modele/aides-locales.ts';
+import { aidesDeCommune, aidesHorsPerimetre, sitesNonLusDeCommune } from '../../modele/aides-locales.ts';
 import Dotations from '../../composants/commune/Dotations.astro';
 import Caf from '../../composants/commune/Caf.astro';
 import Defibrillateurs from '../../composants/commune/Defibrillateurs.astro';
@@ -385,6 +385,7 @@ const ZONES_RADON = ['', 'potentiel faible', 'potentiel faible, mais des facteur
 // Les aides locales à la rénovation : celles qui valent ici, et celles d'un porteur de la commune dont elle est hors du périmètre.
 const aidesIci = aidesDeCommune(commune.code, commune.dep);
 const aidesAilleurs = aidesHorsPerimetre(commune.code, commune.dep);
+const aidesNonLues = sitesNonLusDeCommune(commune.code, commune.dep);
 const sommaire: [string, string, unknown][] = [
   ['habitants', 'Les habitants', plus.histoire || plus.etatCivil || plus.ages],
   ['niveaux', 'Revenus, emploi, diplômes', plus.niveauDeVie || plus.diplomes || vie.emploi],
@@ -411,7 +412,7 @@ const sommaire: [string, string, unknown][] = [
   ['loyers', 'Les loyers', vie.loyers],
   ['dpe', 'Les étiquettes énergétiques', vie.dpe],
   ['rge', 'Les entreprises RGE', vie.rge],
-  ['aides-locales', 'Les aides à la rénovation', aidesIci.length > 0 || aidesAilleurs.length > 0],
+  ['aides-locales', 'Les aides à la rénovation', aidesIci.length > 0 || aidesAilleurs.length > 0 || aidesNonLues.length > 0],
   ['vente', 'Une vente immobilière', dmtoDernier >= 0],
   ['urbanisme', 'Ce qui peut s’y construire', fiche?.urbanisme],
   ['construit', 'Ce qui s’y construit', fiche?.logements],
@@ -933,10 +934,10 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       </section>
     )}
 
-    {(aidesIci.length > 0 || aidesAilleurs.length > 0) && (
+    {(aidesIci.length > 0 || aidesAilleurs.length > 0 || aidesNonLues.length > 0) && (
       <section id="aides-locales" class="p-aides-locales">
         <h2 class="badge">Les aides locales à la rénovation</h2>
-        <AidesLocales aides={aidesIci} horsPerimetre={aidesAilleurs} commune={{ code: commune.code, nom: commune.nom }} />
+        <AidesLocales aides={aidesIci} horsPerimetre={aidesAilleurs} nonLus={aidesNonLues} commune={{ code: commune.code, nom: commune.nom }} />
       </section>
     )}
 
