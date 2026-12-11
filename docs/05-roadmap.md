@@ -40,7 +40,12 @@ Reste :
   le douzième processus l'écrit, et `npm run valider` ne signale plus rien.
 - ~~l'ingestion du Géoportail de l'urbanisme~~ — faite pour ce qu'elle apporte
   sans risque&nbsp;: le document approuvé que l'enquête annuelle ne peut pas
-  connaître. Le zonage reste à faire, et le coût en est mesuré plus bas.
+  connaître. Le zonage est sur la page de commune depuis le 16 octobre 2026,
+  chargé à la demande plutôt qu'ingéré (voir « Le zonage d'urbanisme sur la
+  page de commune, à la demande »). Vérifié le 11 décembre 2026 : sur les
+  171 documents que la Géoplateforme sert dans le cadre de l'Allier, 170 sont
+  en vigueur et le dernier n'a pas d'état d'application ; aucun plan approuvé
+  mais pas encore applicable ne s'y superpose.
 
 **Fini quand** — le critère tenait en une phrase et n'avait jamais été
 mesuré&nbsp;: « partir de n'importe quel nœud et atteindre n'importe quel autre
