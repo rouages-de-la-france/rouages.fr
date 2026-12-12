@@ -1,12 +1,12 @@
 /**
  * Pour le simulateur de rénovation, par département : les aides locales du
  * registre (`contenu/aides-locales.yaml`) qui valent dans chaque commune, et
- * celles dont la commune est hors du périmètre. Seuls les départements où le
- * registre a des aides ont un fichier ; ailleurs, le simulateur n'affiche
- * rien de plus.
+ * celles dont la commune est hors du périmètre, et les porteurs dont le site
+ * n'a pas pu être lu. Seuls les départements où le registre a l'un ou l'autre
+ * ont un fichier ; ailleurs, le simulateur n'affiche rien de plus.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
-import { aidesDeCommune, aidesHorsPerimetre, aidesLocales, etatAide, type AideLocale } from '../../../modele/aides-locales.ts';
+import { aidesDeCommune, aidesHorsPerimetre, aidesLocales, etatAide, LIBELLE_MOTIF, sitesNonLusDeCommune, type AideLocale, type SiteNonLu } from '../../../modele/aides-locales.ts';
 import { communes } from '../../../modele/territoires.ts';
 
 const RENOVER = new Set(['energie', 'isolation', 'chauffage', 'indigne', 'toiture']);
@@ -17,7 +17,7 @@ export const getStaticPaths: GetStaticPaths = () => {
   if (aidesLocales().length === 0) return [];
   const deps = [...new Set(communes().map((c) => c.dep))].filter((d) => !filtre?.length || filtre.includes(d));
   return deps
-    .filter((dep) => enDep(dep).some((c) => aidesDeCommune(c.code, dep).length + aidesHorsPerimetre(c.code, dep).length > 0))
+    .filter((dep) => enDep(dep).some((c) => aidesDeCommune(c.code, dep).length + aidesHorsPerimetre(c.code, dep).length + sitesNonLusDeCommune(c.code, dep).length > 0))
     .map((dep) => ({ params: { dep } }));
 };
 
@@ -33,16 +33,29 @@ const vue = (a: AideLocale) => ({
   pour: a.beneficiaires.includes('proprietaire-occupant') && a.travaux.some((t) => RENOVER.has(t)) ? 1 : 0,
 });
 
+/** Un porteur dont le site n'a pas pu être lu : le motif en clair, et si une de ses aides est quand même au registre. */
+const vueNonLu = (s: SiteNonLu) => ({
+  porteur: s.porteur.nom,
+  url: s.url,
+  motif: LIBELLE_MOTIF[s.motif],
+  le: s.constate_le,
+  enPartie: aidesLocales().some((a) => a.porteur.niveau === s.porteur.niveau && a.porteur.code === s.porteur.code) ? 1 : 0,
+});
+
 export const GET: APIRoute = ({ params }) => {
   const dep = params.dep!;
   const aides: Record<string, ReturnType<typeof vue>> = {};
-  const c: Record<string, [string[], string[]]> = {};
+  const nonLus: Record<string, ReturnType<typeof vueNonLu>> = {};
+  // Par commune : les aides qui valent, celles hors périmètre, et les porteurs dont le site n'a pas été lu.
+  const c: Record<string, [string[], string[], string[]]> = {};
   for (const x of enDep(dep)) {
     const ici = aidesDeCommune(x.code, dep).filter((a) => etatAide(a) !== 'fermee');
     const hors = aidesHorsPerimetre(x.code, dep).filter((a) => etatAide(a) !== 'fermee');
-    if (ici.length + hors.length === 0) continue;
+    const sites = sitesNonLusDeCommune(x.code, dep);
+    if (ici.length + hors.length + sites.length === 0) continue;
     for (const a of [...ici, ...hors]) aides[a.id] ??= vue(a);
-    c[x.code.slice(2)] = [ici.map((a) => a.id), hors.map((a) => a.id)];
+    for (const s of sites) nonLus[`${s.porteur.niveau}-${s.porteur.code}`] ??= vueNonLu(s);
+    c[x.code.slice(2)] = [ici.map((a) => a.id), hors.map((a) => a.id), sites.map((s) => `${s.porteur.niveau}-${s.porteur.code}`)];
   }
-  return new Response(JSON.stringify({ aides, c }), { headers: { 'Content-Type': 'application/json' } });
+  return new Response(JSON.stringify({ aides, nonLus, c }), { headers: { 'Content-Type': 'application/json' } });
 };

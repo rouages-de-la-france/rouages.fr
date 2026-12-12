@@ -5056,7 +5056,9 @@ pas (certificat, connexion) : le Département de l'Ain, onze intercommunalités
 et cinq villes. Ils sont listés sous `sites_non_lus` dans
 `contenu/aides-locales.yaml`. La page de commune le dit, avec le lien vers
 leur site : « ses aides éventuelles ne sont pas relevées ici », ou
-« relevées en partie » quand un document lu ailleurs en a donné. La protection
+« relevées en partie » quand un document lu ailleurs en a donné. Le
+simulateur de rénovation le dit de même, depuis le fichier
+`/simulateurs/aides-locales/<département>.json`, qui porte aussi ces sites. La protection
 n'est jamais contournée. L'adresse est celle de l'annuaire de
 service-public.fr. Six porteurs signalés par les lots n'y sont pas, faute
 d'avoir essayé la bonne adresse : COPAMO (l'annuaire donne
