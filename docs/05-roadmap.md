@@ -40,7 +40,21 @@ Reste :
   le douzième processus l'écrit, et `npm run valider` ne signale plus rien.
 - ~~l'ingestion du Géoportail de l'urbanisme~~ — faite pour ce qu'elle apporte
   sans risque&nbsp;: le document approuvé que l'enquête annuelle ne peut pas
-  connaître. Le zonage reste à faire, et le coût en est mesuré plus bas.
+  connaître. Le zonage est sur la page de commune depuis le 16 octobre 2026,
+  chargé à la demande plutôt qu'ingéré (voir « Le zonage d'urbanisme sur la
+  page de commune, à la demande »). Vérifié le 11 décembre 2026 : sur les
+  171 documents que la Géoplateforme sert dans le cadre de l'Allier, 170 sont
+  en vigueur et le dernier n'a pas d'état d'application ; aucun plan approuvé
+  mais pas encore applicable ne s'y superpose.
+  Depuis le 11 décembre 2026, la part du territoire par usage (urbaine, à
+  urbaniser, agricole, naturelle ; secteurs d'une carte communale) est en
+  plus ingérée par `scripts/zonage-emettre.ts` et visible sans clic, avec la
+  médiane du département et les principales zones liées à leur règlement.
+  Seul un document en vigueur est retenu. Les parts sont mesurées par une
+  grille de points ; recoupées par une intersection exacte des surfaces sur
+  21 communes de l'Allier, dont six sous carte communale, elles s'en écartent
+  de deux points au plus. Le reste « sans zone publiée » (1 à 2 %) est un
+  effet des contours : il n'est affiché qu'à partir de 3 %.
 
 **Fini quand** — le critère tenait en une phrase et n'avait jamais été
 mesuré&nbsp;: « partir de n'importe quel nœud et atteindre n'importe quel autre
@@ -5005,6 +5019,54 @@ Ce qui reste à trancher à la relecture :
   transcrits depuis l'image ;
 - **à Hautes Terres**, le périmètre des aides aux bailleurs est retenu sur les
   39 communes, celui des toitures sur les quatre communes à périmètre ORT.
+
+**Le reste d'Auvergne-Rhône-Alpes (11 décembre 2026) ✔.** Sept lots en
+parallèle, un par département, sur la même méthode ; chaque lot a passé
+`controlerAidesLocales`, et ses citations ont été comparées au texte
+extrait de leur source. À la fusion, une aide de Vienne Condrieu
+Agglomération relevée par deux lots a été bornée aux communes de l'Isère,
+le dépliant du Rhône ayant sa propre entrée. Le registre passe de 359 à
+632 aides :
+
+| Lot | Aides | Avec montant | Ce qui manque encore |
+| --- | --- | --- | --- |
+| Ain | 22 | 22 | le Département, Haut-Bugey Agglomération, Bresse et Saône, Dombes Saône Vallée et Pont-de-Vaux opposent un défi anti-robot, non contourné ; Terre Valserhône injoignable ; l'OPAH Bugey Sud et ses opérations façades closes le 31 octobre 2026, sans suite publiée |
+| Ardèche | 32 | 25 | le Département n'a aucune aide aux travaux ; le règlement en vigueur d'ARCHE Agglo (le plus récent trouvé porte « PROJET ») ; les barèmes d'Annonay Rhône Agglo, de Privas Centre Ardèche, de Val'Eyrieux, Berg et Coiron, Val de Ligne et Pays des Vans, non publiés ; Rhône Crussol, sur Calaméo seulement |
+| Drôme | 37 | 27 | Valence Romans Agglo, Valence et Pierrelatte opposent un défi anti-robot ; les aides des communes de Montélimar Agglomération sans règlement en ligne ; le règlement façades des Pilles se contredit (25 % ou 3 000 €) ; les aides « à la carte » du Département, sans les conventions qui en fixent le périmètre |
+| Isère | 54 | 41 | les Balcons du Dauphiné (pare-feu), Entre Bièvre et Rhône, Bièvre Est et Collines Isère Nord, injoignables ; Mur Mur maisons de la Métropole, chiffres discordants entre la Métropole et l'ALEC, laissé sans montant ; les barèmes du Pays Voironnais et de Vienne Condrieu, non publiés |
+| Rhône | 50 | 34 | le Département (défi anti-robot) : ses aides énergie arrêtées au 1er janvier 2025, connues par un avenant ; les Vallons du Lyonnais (anti-robot) ; la Métropole de Lyon, sans programme d'actions 2026 trouvé ; le règlement de l'Écopass de la COR |
+| Savoie | 51 | 47 | Savoie Rénov'énergie du Département, « temporairement suspendu » : barème repris, à confirmer ; les montants de la Ville de Chambéry dans son OPAH-RU ; Haute Maurienne Vanoise (403) ; rien trouvé en Tarentaise |
+| Haute-Savoie | 27 | 14 | Annemasse, Thonon-les-Bains, Évian-les-Bains et Rumilly Terre de Savoie opposent un défi anti-robot ; Chamonix (pare-feu) ; le Pays du Mont-Blanc injoignable ; les OPAH du Pays Rochois et des Vallées de Thônes sans montant publié |
+
+Ce qui reste à trancher à la relecture :
+- **les tableaux recomposés** : quand `pdftotext` mêle les colonnes, la
+  citation reprend les cellules dans l'ordre de lecture, séparées par
+  « […] » ou « | », et la condition le dit ; la veille les retrouve mot à
+  mot, pas dans l'ordre ;
+- **les aides marquées « à confirmer » malgré un montant** (36 sur les 210 qui en ont un) :
+  un dispositif suspendu, un dépliant sans délibération, un règlement sans
+  date ;
+- **les intercommunalités à cheval sur deux départements** (Porte de
+  DrômArdèche, ARCHE Agglo, Villefranche Beaujolais Saône) : relevées dans
+  le lot de leur siège.
+
+**Les sites qu'on n'a pas pu lire (11 décembre 2026) ✔.** Dix-sept porteurs
+refusent la lecture automatique (403 ou 418, défi anti-robot) ou ne répondent
+pas (certificat, connexion) : le Département de l'Ain, onze intercommunalités
+et cinq villes. Ils sont listés sous `sites_non_lus` dans
+`contenu/aides-locales.yaml`. La page de commune le dit, avec le lien vers
+leur site : « ses aides éventuelles ne sont pas relevées ici », ou
+« relevées en partie » quand un document lu ailleurs en a donné. Le
+simulateur de rénovation le dit de même, depuis le fichier
+`/simulateurs/aides-locales/<département>.json`, qui porte aussi ces sites. La protection
+n'est jamais contournée. L'adresse est celle de l'annuaire de
+service-public.fr. Six porteurs signalés par les lots n'y sont pas, faute
+d'avoir essayé la bonne adresse : COPAMO (l'annuaire donne
+`cc-paysmornantais.fr`), Entre Bièvre et Rhône, Collines Isère Nord, Bièvre
+Est, Haute Maurienne Vanoise et Chalon-sur-Saône. Ils sont à relire à la
+prochaine passe. Ni le Rhône, ni les Vallons du Lyonnais, ni les Gorges de
+l'Ardèche, ni Dombes Saône Vallée n'y figurent non plus : leur page d'accueil
+répond, et le refus ne portait que sur certaines pages.
 
 **La veille des textes (15 octobre 2026).** Chaque lundi, la veille des
 sources relit les 79 textes du registre (`scripts/veille-aides.ts`). Elle

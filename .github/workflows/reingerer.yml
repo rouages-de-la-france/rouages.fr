@@ -35,6 +35,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Lancer `ci.yml` sur la branche de la PR (scripts/ouvrir-pr.sh).
+  actions: write
 
 concurrency:
   group: reingestion
@@ -130,6 +132,8 @@ jobs:
       - name: Pousser une branche et ouvrir la PR
         env:
           GH_TOKEN: ${{ github.token }}
+          # À qui la PR est assignée et demandée en relecture : la variable du dépôt, sinon qui a lancé le workflow.
+          RELECTEUR: ${{ vars.ROUAGES_RELECTEUR || github.triggering_actor }}
           # La PR vise toujours la branche par défaut, même lancée depuis une branche de travail qui
           # corrige le workflow : sinon les données atterriraient dans cette branche.
           BASE: ${{ github.event.repository.default_branch }}
@@ -154,7 +158,7 @@ jobs:
           {
             echo "Réingestion complète lancée à la main, sur la machine « ${{ inputs.machine }} » ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
             echo
-            echo "Le contrôle de la CI (validation, recherche, journal, rattachement, lecteurs géographiques, particuliers, veille des aides, réseau, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job : une PR ouverte par le workflow ne relance pas \`ci.yml\`."
+            echo "Le contrôle de la CI (validation, recherche, journal, rattachement, lecteurs géographiques, particuliers, veille des aides, réseau, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job, et \`ci.yml\` est relancé sur la branche à l'ouverture de la PR."
             echo
             if [ -s echecs.txt ]; then
               echo "## Collectes en échec"
@@ -183,8 +187,7 @@ jobs:
             mv corps-court.md corps.md
           fi
 
-          if ! gh pr create --base "${BASE}" --head "$branche" \
-               --title "Territoires : réingestion du $jour" --body-file corps.md; then
+          if ! bash scripts/ouvrir-pr.sh "${BASE}" "$branche" "Territoires : réingestion du $jour" corps.md; then
             echo "::warning::La PR n'a pas pu être ouverte (réglage « Allow GitHub Actions to create and approve pull requests » ?). La branche est poussée : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${BASE}...$branche?expand=1"
           fi
 

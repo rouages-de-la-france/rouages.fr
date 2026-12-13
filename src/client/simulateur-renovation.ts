@@ -32,7 +32,9 @@ type AideVue = {
   /** 1 : une aide aux propriétaires occupants pour rénover, le cas du simulateur. */
   pour: 0 | 1;
 };
-type FichierAides = { aides: Record<string, AideVue>; c: Record<string, [string[], string[]]> };
+/** Un porteur dont le site n'a pas pu être lu. */
+type NonLuVue = { porteur: string; url: string; motif: string; le: string; enPartie: 0 | 1 };
+type FichierAides = { aides: Record<string, AideVue>; nonLus?: Record<string, NonLuVue>; c: Record<string, [string[], string[], string[]?]> };
 const LIBELLE_ETAT = { ouverte: 'en vigueur', a_confirmer: 'à confirmer auprès du guichet', a_reverifier: 'à revérifier' } as const;
 
 const LIEUX: OptionsLieu = { source: '/jeux/territoires.json', genres: ['commune'] };
@@ -174,8 +176,8 @@ export function brancherRenovation(): void {
     } catch {
       return;
     }
-    const [ici, hors] = fa.c[cle.slice(4)] ?? [[], []];
-    if (ici.length + hors.length === 0) return;
+    const [ici, hors, sites = []] = fa.c[cle.slice(4)] ?? [[], []];
+    if (ici.length + hors.length + sites.length === 0) return;
     const liste = $('sr-locales-liste');
     liste.innerHTML = '';
     const el = (tag: string, cls: string, texte = '') => Object.assign(document.createElement(tag), { className: cls, textContent: texte });
@@ -210,7 +212,35 @@ export function brancherRenovation(): void {
     p.textContent = hors.length
       ? `Ne valent pas ici, la commune étant hors de leur périmètre : ${hors.map((id) => `${fa.aides[id].intitule} (${fa.aides[id].porteur})`).join(' ; ')}.`
       : '';
-    if (pertinentes.length === 0) liste.append(el('li', 'al-montant--inconnu', 'Aucune aide locale à la rénovation des propriétaires occupants n’est recensée pour cette commune.'));
+    if (pertinentes.length === 0)
+      liste.append(
+        el(
+          'li',
+          'al-montant--inconnu',
+          sites.length > 0
+            ? 'Aucune aide locale à la rénovation des propriétaires occupants n’a pu être relevée pour cette commune.'
+            : 'Aucune aide locale à la rénovation des propriétaires occupants n’est recensée pour cette commune.',
+        ),
+      );
+    // Les sites qu'on n'a pas pu lire : le lien, pour qu'une aide non relevée ne passe pas pour une aide absente.
+    const nl = $('sr-locales-nonlus');
+    nl.innerHTML = '';
+    nl.hidden = sites.length === 0;
+    const jour = (iso: string) =>
+      new Date(`${iso}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
+    for (const k of sites) {
+      const n = fa.nonLus?.[k];
+      if (!n) continue;
+      const li = el(
+        'li',
+        '',
+        `${n.porteur} : son site ${n.motif} (constaté le ${jour(n.le)}) ; ${
+          n.enPartie ? 'ses aides ne sont relevées ici qu’en partie, depuis les documents qu’on a pu lire ailleurs. ' : 'ses aides éventuelles ne sont pas relevées ici. '
+        }`,
+      );
+      li.append(Object.assign(document.createElement('a'), { href: n.url, textContent: 'Aller sur son site' }), '.');
+      nl.append(li);
+    }
     bloc.hidden = false;
   };
 

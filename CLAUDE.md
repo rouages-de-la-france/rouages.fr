@@ -56,13 +56,14 @@ npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (
 npx tsx scripts/comptes-longs-echelons-emettre.ts  intercommunalités, départements, régions depuis 2007-2008 (DGFiP)
 npx tsx scripts/depense-fonction-emettre.ts  la dépense publique par fonction (INSEE) ; l'édition est à changer chaque année
 npx tsx scripts/budget-actions-emettre.ts  le dépensé de l'État par action depuis 2010 (lois de règlement)
+npx tsx scripts/zonage-emettre.ts  la part de chaque commune par usage du PLU (Géoportail de l’urbanisme)
 docker compose up -d runner      le runner auto-hébergé, dans Docker (PC du mainteneur)
 docker compose run --rm ingestion  l'ingestion à la main dans Docker, puis le contrôle de la CI
 docker compose run --rm sonde    ce que la connexion de la machine joint
 ```
 
 `npm run territoires` dure une quarantaine de minutes et touche plus de trente
-sources — dont quatre-vingt-douze collectes facultatives, isolées : celle qui échoue laisse en
+sources — dont quatre-vingt-treize collectes facultatives, isolées : celle qui échoue laisse en
 place les fichiers de l'ingestion précédente plutôt que de tout emporter. Ce qui
 reste fatal, ce sont les référentiels dont dépend la structure du réseau,
 BANATIC et le découpage.
@@ -93,6 +94,13 @@ CI et ouvre une PR avec les fichiers réécrits et la liste des collectes en
 « auto-hebergee » l'exécute sur le runner de Rouages, qui garde le cache des
 gros fichiers six jours (`ROUAGES_CACHE_JOURS`) : voir
 `docs/08-runner-auto-heberge.md`.
+
+Les quatre workflows qui ouvrent une PR (réingestion, marchés, recueils,
+délibérations) passent par `scripts/ouvrir-pr.sh`. Le script assigne la PR à la variable du
+dépôt `ROUAGES_RELECTEUR`, ou à défaut à qui a lancé le workflow, et lui en
+demande la relecture. Puis il lance `ci.yml` sur la branche : une PR ouverte par
+`github-actions[bot]` met la CI en attente d'approbation, alors qu'un lancement
+par le workflow part seul.
 
 Les recueils des actes administratifs des préfectures se lisent avec un modèle
 de langue, dans le workflow « Lecture des recueils d'actes » (onglet Actions, à

@@ -10,15 +10,19 @@
  * Les aides d'un porteur dont la commune est hors du périmètre sont dites à
  * part : c'est souvent la vraie réponse — l'OPAH de l'agglomération ne couvre
  * que certaines communes —, et la taire laisserait chercher en vain.
+ *
+ * Les porteurs dont le site n'a pas pu être lu sont dits aussi, avec le lien :
+ * sans quoi une aide non relevée passerait pour une aide qui n'existe pas.
  */
-import { BENEFICIAIRES, etatAide, LIBELLE_ETAT, TRAVAUX, type AideLocale } from '../../modele/aides-locales.ts';
+import { BENEFICIAIRES, etatAide, LIBELLE_ETAT, LIBELLE_MOTIF, TRAVAUX, type AideLocale, type SiteNonLu } from '../../modele/aides-locales.ts';
 
 interface Props {
   aides: AideLocale[];
   horsPerimetre: AideLocale[];
+  nonLus?: SiteNonLu[];
   commune: { code: string; nom: string };
 }
-const { aides, horsPerimetre, commune } = Astro.props;
+const { aides, horsPerimetre, nonLus = [], commune } = Astro.props;
 const date = (iso: string) =>
   new Date(`${iso}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }).replace(/^1 /, '1er ');
 const liste = <T extends string>(xs: T[], noms: Record<T, string>) => xs.map((x) => noms[x]).join(', ');
@@ -30,12 +34,31 @@ const parPorteur = [...new Set(enCours.map((a) => a.porteur.nom))].map((nom) => 
 const fermees = aides.filter((a) => etatAide(a) === 'fermee');
 const horsOuvertes = horsPerimetre.filter((a) => etatAide(a) !== 'fermee');
 const ouvertes = enCours.filter((a) => etatAide(a) === 'ouverte').length;
+// Un porteur dont une aide figure quand même au registre : relevée depuis un document lu ailleurs (PDF, convention).
+const enPartie = (s: SiteNonLu) => [...aides, ...horsPerimetre].some((a) => a.porteur.niveau === s.porteur.niveau && a.porteur.code === s.porteur.code);
 ---
+<div class="al-tete-bloc">
 <p class="al-intro">
   {enCours.length === 0
-    ? `Aucune aide locale à la rénovation en vigueur n’est recensée pour ${commune.nom}.`
+    ? nonLus.length > 0
+      ? `Aucune aide locale à la rénovation en vigueur n’a pu être relevée pour ${commune.nom}.`
+      : `Aucune aide locale à la rénovation en vigueur n’est recensée pour ${commune.nom}.`
     : `${ouvertes} aide${ouvertes > 1 ? 's' : ''} en vigueur${enCours.length > ouvertes ? `, ${enCours.length - ouvertes} à confirmer auprès du guichet` : ''}. Chaque montant est celui du texte de la collectivité, à la date dite.`}
 </p>
+{nonLus.length > 0 && (
+  <ul class="al-nonlus">
+    {nonLus.map((n) => (
+      <li>
+        {`${n.porteur.nom} : son site ${LIBELLE_MOTIF[n.motif]} (constaté le ${date(n.constate_le)}) ; `}
+        {enPartie(n)
+          ? 'ses aides ne sont relevées ici qu’en partie, depuis les documents qu’on a pu lire ailleurs. '
+          : 'ses aides éventuelles ne sont pas relevées ici. '}
+        <a href={n.url}>Aller sur son site</a>.
+      </li>
+    ))}
+  </ul>
+)}
+</div>
 {parPorteur.map((g) => (
   <>
     <h3 class="al-porteur">{g.nom}</h3>

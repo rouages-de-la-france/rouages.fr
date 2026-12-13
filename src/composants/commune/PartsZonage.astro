@@ -1,0 +1,60 @@
+---
+/**
+ * Ce que le document d'urbanisme en vigueur destine à chaque partie de la
+ * commune : une barre empilée aux couleurs de la carte du zonage, la part de
+ * chaque usage écrite en clair, la médiane du département pour se situer, et
+ * les principales zones avec la page du règlement qui les décrit.
+ *
+ * Les parts sont approchées par une grille de points (`scripts/zonage-emettre.ts`),
+ * recoupées à deux points près par un calcul exact des surfaces sur 21
+ * communes de l'Allier : la page le dit.
+ */
+import type { ZonageCommune } from '../../modele/zonage.ts';
+import { enFrancais } from '../../modele/urbanisme.ts';
+
+interface Props {
+  z: ZonageCommune;
+  nom: string;
+  departement: string;
+}
+const { z, nom, departement } = Astro.props;
+const urbaine = z.parts.find((p) => p.id === (z.carteCommunale ? 'cc-constructible' : 'u'))?.part ?? 0;
+const quoi = z.carteCommunale ? 'en secteur ouvert à la construction' : 'en zone urbaine';
+const segments = z.parts.map((p) => `${p.nom} : ${p.part} %`).join(', ');
+---
+<div class="pz">
+  <h3 class="p-titre-echelon">Ce que le document destine à chaque partie de la commune</h3>
+  <p class="c-urbanisme">
+    {`${urbaine < 1 ? 'Moins de 1 %' : `${urbaine} %`} du territoire de la commune est ${quoi}` +
+      (z.repere ? `, pour une médiane de ${z.repere.mediane} % parmi les ${z.repere.communes.toLocaleString('fr-FR')} communes ${departement} sous ${z.carteCommunale ? 'carte communale' : 'PLU ou PLUi'}.` : '.')}
+  </p>
+  <div class="pz-barre" role="img" aria-label={`Répartition du territoire de ${nom} : ${segments}.`}>
+    {z.parts.map((p) => <span class={`pz-seg zp-cle-${p.cle}`} style={`flex-grow: ${p.part}`} title={`${p.nom} : ${p.part} %`}></span>)}
+  </div>
+  <ul class="zp-legende">
+    {z.parts.map((p) => (
+      <li><span class={`zp-cle zp-cle-${p.cle}`} aria-hidden="true"></span>{`${p.nom} : ${p.part < 1 ? 'moins de 1' : p.part} %`}</li>
+    ))}
+    {z.horsZone >= 3 && <li>{`Sans zone publiée : ${z.horsZone} %`}</li>}
+  </ul>
+  {z.zones.length > 0 && (
+    <details class="sm pz-zones">
+      <summary>{`Les ${z.zones.length} principales zones, avec leur règlement`}</summary>
+      <ul class="zp-zones-liste">
+        {z.zones.map((x) => (
+          <li>
+            <strong>{x.libelle}</strong>
+            {x.long ? ` — ${x.long}` : ''}
+            {(x.redit ? '' : ` (${x.nom.toLowerCase()})`) + ` : ${x.part} %`}
+            {x.lien && <> · <a href={x.lien}>{/#page=(\d+)/.test(x.lien) ? `règlement, p. ${/#page=(\d+)/.exec(x.lien)![1]}` : 'règlement'}</a></>}
+          </li>
+        ))}
+      </ul>
+    </details>
+  )}
+  <p class="p-source-territoire">
+    {`D’après le Géoportail de l’urbanisme, servi par la Géoplateforme de l’IGN (lu le ${enFrancais(z.maj)}) : ` +
+      z.documents.map((d) => d.titre + (d.procedure ? `, dernière procédure du ${enFrancais(d.procedure)}` : '')).join(' ; ') +
+      '. Seul un document en vigueur est retenu. Les parts sont mesurées par une grille de points posée sur la commune, à un ou deux points près ; un tracé exact se lit sur la carte ci-dessous.'}
+  </p>
+</div>

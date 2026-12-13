@@ -32,7 +32,9 @@ import { urlSignaler } from '../../modele/signalement.ts';
 import { parTitulaire, rapprocher, type Rapprochement } from '../../modele/recoupements.ts';
 import Glose from '../../composants/Glose.astro';
 import { ARTICLE_DOCUMENT, enFrancais, NOM_DOCUMENT } from '../../modele/urbanisme.ts';
-import { complementsFiche } from '../../modele/fiche-commune.ts';
+import { complementsFiche, nomDepartement } from '../../modele/fiche-commune.ts';
+import { zonageCommune } from '../../modele/zonage.ts';
+import { deDepartement } from '../../modele/article-departement.ts';
 import { moisAnnee } from '../../vues/graphiques.ts';
 import Habitants from '../../composants/commune/Habitants.astro';
 import NiveauDeVie from '../../composants/commune/NiveauDeVie.astro';
@@ -87,7 +89,7 @@ import Sols from '../../composants/commune/Sols.astro';
 import ChambreComptes from '../../composants/ChambreComptes.astro';
 import Dpe from '../../composants/commune/Dpe.astro';
 import AidesLocales from '../../composants/commune/AidesLocales.astro';
-import { aidesDeCommune, aidesHorsPerimetre } from '../../modele/aides-locales.ts';
+import { aidesDeCommune, aidesHorsPerimetre, sitesNonLusDeCommune } from '../../modele/aides-locales.ts';
 import Dotations from '../../composants/commune/Dotations.astro';
 import Caf from '../../composants/commune/Caf.astro';
 import Defibrillateurs from '../../composants/commune/Defibrillateurs.astro';
@@ -95,6 +97,7 @@ import Route from '../../composants/commune/Route.astro';
 import Gares from '../../composants/commune/Gares.astro';
 import Transports from '../../composants/commune/Transports.astro';
 import ZonagePlu from '../../composants/commune/ZonagePlu.astro';
+import PartsZonage from '../../composants/commune/PartsZonage.astro';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { RACINE } from '../../modele/graphe.ts';
@@ -263,6 +266,7 @@ const urb = fiche?.urbanisme ?? null;
 // La recherche dans les délibérations, quand l'index du département est publié.
 const rechercheDelib = existsSync(join(RACINE, 'public', 'territoires', 'recherche-deliberations', commune.dep, 'meta.json'));
 // Le zonage se charge à la demande ; une commune au règlement national n'en a pas.
+const zonage = zonageCommune(commune.code);
 const contourZonage = urb && urb.document !== 'RNU' ? contourDe(commune) : null;
 
 // Les jalons de la frise : des dates que la page donne déjà, chacune vers son bloc.
@@ -381,6 +385,7 @@ const ZONES_RADON = ['', 'potentiel faible', 'potentiel faible, mais des facteur
 // Les aides locales à la rénovation : celles qui valent ici, et celles d'un porteur de la commune dont elle est hors du périmètre.
 const aidesIci = aidesDeCommune(commune.code, commune.dep);
 const aidesAilleurs = aidesHorsPerimetre(commune.code, commune.dep);
+const aidesNonLues = sitesNonLusDeCommune(commune.code, commune.dep);
 const sommaire: [string, string, unknown][] = [
   ['habitants', 'Les habitants', plus.histoire || plus.etatCivil || plus.ages],
   ['niveaux', 'Revenus, emploi, diplômes', plus.niveauDeVie || plus.diplomes || vie.emploi],
@@ -407,7 +412,7 @@ const sommaire: [string, string, unknown][] = [
   ['loyers', 'Les loyers', vie.loyers],
   ['dpe', 'Les étiquettes énergétiques', vie.dpe],
   ['rge', 'Les entreprises RGE', vie.rge],
-  ['aides-locales', 'Les aides à la rénovation', aidesIci.length > 0 || aidesAilleurs.length > 0],
+  ['aides-locales', 'Les aides à la rénovation', aidesIci.length > 0 || aidesAilleurs.length > 0 || aidesNonLues.length > 0],
   ['vente', 'Une vente immobilière', dmtoDernier >= 0],
   ['urbanisme', 'Ce qui peut s’y construire', fiche?.urbanisme],
   ['construit', 'Ce qui s’y construit', fiche?.logements],
@@ -929,10 +934,10 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       </section>
     )}
 
-    {(aidesIci.length > 0 || aidesAilleurs.length > 0) && (
+    {(aidesIci.length > 0 || aidesAilleurs.length > 0 || aidesNonLues.length > 0) && (
       <section id="aides-locales" class="p-aides-locales">
         <h2 class="badge">Les aides locales à la rénovation</h2>
-        <AidesLocales aides={aidesIci} horsPerimetre={aidesAilleurs} commune={{ code: commune.code, nom: commune.nom }} />
+        <AidesLocales aides={aidesIci} horsPerimetre={aidesAilleurs} nonLus={aidesNonLues} commune={{ code: commune.code, nom: commune.nom }} />
       </section>
     )}
 
@@ -985,6 +990,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
             </span>
           </p>
         )}
+        {zonage && <PartsZonage z={zonage} nom={commune.nom} departement={deDepartement(commune.dep, nomDepartement(commune.dep) ?? commune.dep)} />}
         {contourZonage && <ZonagePlu contour={contourZonage} nom={commune.nom} />}
         {urb.totalPartout > 0 && (
           <p class="c-urbanisme-repere">

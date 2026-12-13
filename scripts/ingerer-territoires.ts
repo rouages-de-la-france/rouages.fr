@@ -1339,6 +1339,11 @@ async function principal() {
   const espaces = await tenter('Espaces naturels', () => collecterEspaces(SORTIE, CACHE, grise));
   if (espaces) grise(`${ecrireEspaces(SORTIE, espaces)} départements d’espaces naturels écrits.`);
 
+  // La part de chaque commune par usage du document d'urbanisme en vigueur, sur les mêmes contours.
+  const { collecterZonage, ecrireZonage } = await import('./zonage-emettre.ts');
+  const zonage = await tenter('Zonage des documents d’urbanisme', () => collecterZonage(SORTIE, CACHE, grise));
+  if (zonage) grise(`${ecrireZonage(SORTIE, zonage)} départements de zonage écrits.`);
+
   // Les forêts publiques de l'ONF et le taux de boisement (Géoplateforme), sur les contours des communes.
   const { collecterForets, ecrireForets } = await import('./forets-emettre.ts');
   const forets = await tenter('Forêts', () => collecterForets(SORTIE, CACHE, grise));

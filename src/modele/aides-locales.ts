@@ -155,7 +155,7 @@ export function intercosDe(code: string): Set<string> {
 }
 
 /** Vrai si la commune est sur le territoire du porteur. */
-function surLeTerritoire(a: AideLocale, code: string, dep: string): boolean {
+function surLeTerritoire(a: { porteur: { niveau: Niveau; code: string } }, code: string, dep: string): boolean {
   switch (a.porteur.niveau) {
     case 'region':
       return metaTerritoires()?.codesRegion?.[dep] === a.porteur.code;
@@ -179,6 +179,43 @@ export function aidesDeCommune(code: string, dep: string, registre = aidesLocale
 /** Les aides d'un porteur qui ne valent pas ici, faute d'être dans leur périmètre : à dire, pour qu'on ne les cherche pas. */
 export function aidesHorsPerimetre(code: string, dep: string, registre = aidesLocales()): AideLocale[] {
   return registre.filter((a) => surLeTerritoire(a, code, dep) && a.perimetre.communes !== null && !a.perimetre.communes.includes(code));
+}
+
+/**
+ * Les sites qu'on n'a pas pu lire : ceux qui refusent la lecture automatique
+ * (défi anti-robot, pare-feu) ou qu'on ne joint pas (certificat, connexion).
+ * On ne contourne jamais une protection ; on le dit, avec le lien, pour que
+ * l'absence d'aide relevée ne passe pas pour une absence d'aide.
+ *
+ * L'adresse est celle que l'annuaire de service-public.fr donne pour la
+ * collectivité, et non une adresse devinée.
+ */
+export type MotifNonLu = 'refus' | 'injoignable';
+
+export const LIBELLE_MOTIF: Record<MotifNonLu, string> = {
+  refus: 'refuse la lecture automatique',
+  injoignable: 'n’a pas pu être joint',
+};
+
+export interface SiteNonLu {
+  porteur: { nom: string; siren: string; niveau: Niveau; code: string };
+  url: string;
+  motif: MotifNonLu;
+  constate_le: string;
+}
+
+let cacheNonLus: SiteNonLu[] | undefined;
+
+export function sitesNonLus(racine = process.cwd()): SiteNonLu[] {
+  if (cacheNonLus) return cacheNonLus;
+  const brut = parse(readFileSync(join(racine, 'contenu', 'aides-locales.yaml'), 'utf8')) as { sites_non_lus?: SiteNonLu[] } | null;
+  cacheNonLus = (brut?.sites_non_lus ?? []).map((s) => ({ ...s, constate_le: enDate(s.constate_le) ?? '' }));
+  return cacheNonLus;
+}
+
+/** Les porteurs de la commune dont le site n'a pas pu être lu. */
+export function sitesNonLusDeCommune(code: string, dep: string, liste = sitesNonLus()): SiteNonLu[] {
+  return liste.filter((s) => surLeTerritoire(s, code, dep));
 }
 
 /**
@@ -261,6 +298,24 @@ export function controlerAidesLocales(registre = aidesLocales(), jour = aujourdh
     // Le contenu ne nomme aucune personne physique.
     const textes = [a.intitule, a.montant, a.ressources, a.cumul, a.perimetre.precision, a.demarche?.guichet, ...a.conditions.flatMap((c) => [c.texte, c.citation])];
     for (const t of textes) if (t && nommeUnePersonne(t)) err(`semble nommer une personne : « ${t.slice(0, 80)} »`);
+  }
+
+  const porteursVus = new Set<string>();
+  for (const s of sitesNonLus()) {
+    const err = (m: string) => erreurs.push(`contenu/aides-locales.yaml → sites_non_lus → ${s.porteur?.nom ?? '(sans nom)'} : ${m}`);
+    const p = s.porteur;
+    if (!p?.nom || !/^\d{9}$/.test(p?.siren ?? '')) err('nom et SIREN à neuf chiffres attendus');
+    if (!['region', 'departement', 'epci', 'commune'].includes(p?.niveau)) err('niveau inconnu');
+    if (p?.niveau === 'epci' && (!intercommunalite(p.code) || p.code !== p.siren)) err(`${p.code} : le SIREN d'une intercommunalité connue attendu`);
+    if (p?.niveau === 'commune' && !codes.has(p.code)) err(`commune ${p.code} inconnue`);
+    if (p?.niveau === 'departement' && !communes().some((c) => c.dep === p.code)) err(`département ${p.code} inconnu`);
+    if (!https(s.url)) err('adresse https attendue');
+    if (!(s.motif in LIBELLE_MOTIF)) err('motif inconnu : refus ou injoignable');
+    if (!date.test(s.constate_le)) err('date du constat AAAA-MM-JJ attendue');
+    const cle = `${p?.niveau}:${p?.code}`;
+    if (porteursVus.has(cle)) err('porteur en double');
+    porteursVus.add(cle);
+    if (p?.nom && nommeUnePersonne(p.nom)) err('semble nommer une personne');
   }
   return { erreurs, avertissements };
 }

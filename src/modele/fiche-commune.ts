@@ -1414,6 +1414,11 @@ export const COLLECTIVITES_UNIQUES = new Set(['02', '03', '94']);
 /** Le nom de chaque département, d'après l'index des communes. */
 const nomsDepartements = national<{ deps: Record<string, string> }>('index.json');
 
+/** Le nom d'un département, ou null. */
+export function nomDepartement(code: string): string | null {
+  return nomDe('departement', code);
+}
+
 function nomDe(echelon: Echelon, code: string): string | null {
   if (echelon === 'departement') return NOMS_PARTICULIERS[code] ?? nomsDepartements()?.deps?.[code] ?? null;
   const meta = metaFichier();

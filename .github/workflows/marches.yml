@@ -37,6 +37,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Lancer `ci.yml` sur la branche de la PR (scripts/ouvrir-pr.sh).
+  actions: write
 
 concurrency:
   group: reingestion
@@ -103,6 +105,8 @@ jobs:
         if: steps.garde.outputs.passer != 'oui'
         env:
           GH_TOKEN: ${{ github.token }}
+          # À qui la PR est assignée et demandée en relecture : la variable du dépôt, sinon qui a lancé le workflow.
+          RELECTEUR: ${{ vars.ROUAGES_RELECTEUR || github.triggering_actor }}
         run: |
           if [ -z "$(git status --porcelain public/territoires)" ]; then
             echo "::notice::Aucun marché n'a changé : rien à proposer."
@@ -123,11 +127,10 @@ jobs:
             sed 's/\x1b\[[0-9;]*m//g' collecte.log | tail -8
             echo '```'
             echo
-            echo "Le contrôle de la CI (validation, journal, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job."
+            echo "Le contrôle de la CI (validation, journal, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job, et \`ci.yml\` est relancé sur la branche à l'ouverture de la PR."
           } > corps.md
           cat corps.md >> "$GITHUB_STEP_SUMMARY"
-          if ! gh pr create --base "${GITHUB_REF_NAME}" --head "$branche" \
-               --title "Marchés et contrôles sanitaires : collecte du $jour" --body-file corps.md; then
+          if ! bash scripts/ouvrir-pr.sh "${GITHUB_REF_NAME}" "$branche" "Marchés et contrôles sanitaires : collecte du $jour" corps.md; then
             echo "::warning::La PR n'a pas pu être ouverte. Ouvrez-la à la main :"
             echo "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$branche?expand=1"
           fi
