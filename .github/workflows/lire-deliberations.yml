@@ -33,6 +33,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  # Lancer `ci.yml` sur la branche de la PR (scripts/ouvrir-pr.sh).
+  actions: write
   # Le jeton OIDC que la fédération d'identité échange.
   id-token: write
 
@@ -130,6 +132,8 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
+          # À qui la PR est assignée et demandée en relecture : la variable du dépôt, sinon qui a lancé le workflow.
+          RELECTEUR: ${{ vars.ROUAGES_RELECTEUR || github.triggering_actor }}
           BASE: ${{ github.event.repository.default_branch }}
         run: |
           if [ -z "$(git status --porcelain donnees/deliberations)" ]; then
@@ -162,8 +166,7 @@ jobs:
             echo '```'
           } > corps.md
           cat corps.md >> "$GITHUB_STEP_SUMMARY"
-          if ! gh pr create --base "${BASE}" --head "$branche" \
-               --title "Délibérations : lecture du $jour" --body-file corps.md; then
+          if ! bash scripts/ouvrir-pr.sh "${BASE}" "$branche" "Délibérations : lecture du $jour" corps.md; then
             echo "::warning::La PR n'a pas pu être ouverte. La branche est poussée : $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/${BASE}...$branche?expand=1"
           fi
 

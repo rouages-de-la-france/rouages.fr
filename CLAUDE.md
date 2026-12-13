@@ -95,6 +95,13 @@ CI et ouvre une PR avec les fichiers réécrits et la liste des collectes en
 gros fichiers six jours (`ROUAGES_CACHE_JOURS`) : voir
 `docs/08-runner-auto-heberge.md`.
 
+Les quatre workflows qui ouvrent une PR (réingestion, marchés, recueils,
+délibérations) passent par `scripts/ouvrir-pr.sh`. Le script assigne la PR à la variable du
+dépôt `ROUAGES_RELECTEUR`, ou à défaut à qui a lancé le workflow, et lui en
+demande la relecture. Puis il lance `ci.yml` sur la branche : une PR ouverte par
+`github-actions[bot]` met la CI en attente d'approbation, alors qu'un lancement
+par le workflow part seul.
+
 Les recueils des actes administratifs des préfectures se lisent avec un modèle
 de langue, dans le workflow « Lecture des recueils d'actes » (onglet Actions, à
 la main, avec un plafond en dollars). L'accès à l'API se fait par fédération
