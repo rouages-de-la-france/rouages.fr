@@ -20,8 +20,9 @@
  * **Un lot que l'API refuse** (400, 413, 414 : requête trop longue, ou trop de
  * termes) est coupé en deux et relu, jusqu'à `LOT_MIN` SIREN. Du 30 novembre
  * au 13 décembre 2026, chaque ingestion échouait au premier lot de deux cents
- * sans dire pourquoi : le message d'échec dit désormais le dernier code HTTP
- * et le début de la réponse, ou l'erreur réseau.
+ * sans dire pourquoi. C'était un 414 de l'INSEE, qui juge trop grand l'en-tête
+ * de sa propre réponse : les lots sont passés à cent. Le message d'échec dit
+ * désormais le dernier code HTTP et le début de la réponse, ou l'erreur réseau.
  *
  * **Sans la clé**, ou si l'API ne répond pas, rien n'est retiré de plus : la
  * copie mensuelle reste seule juge, et la ligne qui le dit est comptée parmi
@@ -30,8 +31,12 @@
 import { noterEchec } from './echecs.ts';
 
 export const INSEE_SIRENE = 'https://api.insee.fr/api-sirene/3.11/siren';
-/** SIREN par requête : l'adresse reste sous 4 Ko. */
-export const LOT = 200;
+/**
+ * SIREN par requête. À deux cents, l'INSEE refusait un lot sur six ou sept
+ * (414, « Taille du header de la réponse dépassée », collecte du 13 décembre
+ * 2026) ; toutes les moitiés de cent sont passées.
+ */
+export const LOT = 100;
 /** En deçà, un lot refusé n'est plus coupé : le refus ne tient pas à sa taille. */
 export const LOT_MIN = 25;
 /** 30 requêtes par minute : une toutes les deux secondes et demie, avec de la marge. */
