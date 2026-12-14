@@ -141,6 +141,43 @@ const numeroProgramme = (brut: unknown) => {
 };
 const budgetGeneral = (p: number) => p > 0 && p < 600;
 
+/**
+ * Les rangs d'un CSV à point-virgule. Un champ entre guillemets peut contenir
+ * un point-virgule, un guillemet doublé ou un saut de ligne : l'en-tête du PLR
+ * 2017 écrit « "EXEC CP 2017⏎RAP 2017" » sur deux lignes.
+ */
+export function rangsCsv(texte: string): string[][] {
+  const rangs: string[][] = [];
+  let rang: string[] = [];
+  let champ = '';
+  let cite = false;
+  for (let i = 0; i < texte.length; i++) {
+    const c = texte[i];
+    if (cite) {
+      if (c === '"' && texte[i + 1] === '"') {
+        champ += '"';
+        i++;
+      } else if (c === '"') cite = false;
+      else champ += c;
+    } else if (c === '"' && champ === '') cite = true;
+    else if (c === ';') {
+      rang.push(champ);
+      champ = '';
+    } else if (c === '\n' || c === '\r') {
+      if (c === '\r' && texte[i + 1] === '\n') i++;
+      rang.push(champ);
+      rangs.push(rang);
+      rang = [];
+      champ = '';
+    } else champ += c;
+  }
+  if (champ || rang.length) {
+    rang.push(champ);
+    rangs.push(rang);
+  }
+  return rangs;
+}
+
 /** Un CSV de PLR : cp1252, point-virgule, l'en-tête quelque part dans les premières lignes. */
 function tableauCsv(octets: ArrayBuffer): Record<string, string>[] {
   const b = Buffer.from(octets);
@@ -150,28 +187,40 @@ function tableauCsv(octets: ArrayBuffer): Record<string, string>[] {
   } catch {
     texte = new TextDecoder('windows-1252').decode(b);
   }
-  const rangs = texte.split(/\r?\n/).filter((l) => l.trim()).map((l) => l.split(';').map(propre));
+  const rangs = rangsCsv(texte).filter((r) => r.some((c) => c.trim())).map((r) => r.map(propre));
   const i = rangs.findIndex((r) => r.includes('Programme') && r.some((c) => /^Action$/i.test(c)));
   if (i < 0) throw new Error('en-tête introuvable (colonnes « Programme » et « Action »)');
   const tete = rangs[i];
   return rangs.slice(i + 1).map((r) => Object.fromEntries(tete.map((h, j) => [h, r[j] ?? ''])));
 }
 
-/** Les pièces 2013-2017 : Mission ; Programme ; Libellé programme ; Action ; Libellé action ; T1…T7 ; Total général. */
-function lireCsvPlr(octets: ArrayBuffer): { lignes: Ligne[]; ecartees: number } {
+/**
+ * Les pièces 2013-2016 : Mission ; Programme ; Libellé programme ; Action ;
+ * Libellé action ; T1…T7 ; Total général. Celle de 2017 met les codes à part
+ * (« Code Programme », « Code Action », le libellé sous « Programme » et
+ * « Action ») et descend à la sous-action et à la catégorie, avec une seule
+ * colonne de montant, « EXEC CP 2017 RAP 2017 » : ses lignes s'additionnent
+ * par action.
+ */
+export function lireCsvPlr(octets: ArrayBuffer): { lignes: Ligne[]; ecartees: number } {
   const lignes: Ligne[] = [];
   let ecartees = 0;
   for (const r of tableauCsv(octets)) {
-    const p = numeroProgramme(r.Programme);
-    const a = p === null ? null : codeAction(r.Action, p);
+    const codes = 'Code Programme' in r;
+    const p = numeroProgramme(codes ? r['Code Programme'] : r.Programme);
+    const a = p === null ? null : codeAction(codes ? r['Code Action'] : r.Action, p);
     // Une ligne de total ou de sous-total n'a pas de numéro de programme lisible.
     if (p === null || a === null) {
       ecartees++;
       continue;
     }
     if (!budgetGeneral(p)) continue;
-    const total = 'Total général' in r ? nombre(r['Total général']) : ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'].reduce((s, t) => s + nombre(r[t]), 0);
-    lignes.push({ programme: p, libelleProgramme: propre(r['Libellé programme']) || null, mission: propre(r.Mission) || null, action: a, libelleAction: propre(r['Libellé action']) || null, cp: total });
+    const exec = Object.keys(r).find((k) => /^EXEC CP\b/i.test(k));
+    const total =
+      'Total général' in r ? nombre(r['Total général']) : exec ? nombre(r[exec]) : ['T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'].reduce((s, t) => s + nombre(r[t]), 0);
+    const libelleProgramme = propre(codes ? r.Programme : r['Libellé programme']) || null;
+    const libelleAction = propre(codes ? r.Action : r['Libellé action']) || null;
+    lignes.push({ programme: p, libelleProgramme, mission: propre(r.Mission) || null, action: a, libelleAction, cp: total });
   }
   return { lignes, ecartees };
 }
