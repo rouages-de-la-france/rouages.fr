@@ -5984,3 +5984,70 @@ pharmacie, 71 % à un kilomètre ou moins et une médiane de 435 mètres
 écarts tiennent aux carreaux de bordure, pris par leur commune INSEE d'un
 côté, par le contour de l'autre. La collecte lit toute la France en deux
 minutes et quart.
+
+### Les comptes en séries longues relus sur les vraies données (14 décembre 2026)
+
+Après la réingestion du 13 décembre, les fichiers ont été relus contre leur
+source :
+
+- **les comptes des communes (DGFiP)** : ceux du Mayet-de-Montagne pour 2025
+  retrouvent le jeu de la DGFiP à l'euro par habitant près (produits 1 204,
+  charges 1 004, dépenses d'équipement 405, dette 1 406). Les 317 communes de
+  l'Allier ont une valeur pour chaque année de 2001 à 2025, et 314 pour 2000 ;
+- **les intercommunalités, départements et régions** : aucun trou. Le nombre
+  d'intercommunalités tombe en 2017 avec les fusions de la loi NOTRe, celui
+  des départements avec les collectivités uniques : c'est attendu ;
+- **l'État par action** : 2010 à 2016 et 2018 à 2020 retrouvent leur
+  référence à l'euro près. **2017 était lu à zéro.** Sa pièce
+  (`PLR2017-Exec-Msn_CP-BG.csv`) ne ressemble pas à celles de 2013 à 2016 :
+  les codes sont dans « Code Programme » et « Code Action », les libellés sous
+  « Programme » et « Action », une seule colonne de montant descend à la
+  sous-action et à la catégorie, et son en-tête « EXEC CP 2017 / RAP 2017 »
+  tient sur deux lignes, entre guillemets. Le lecteur de CSV prend désormais
+  les champs entre guillemets. Relue ici, la pièce donne 2 854 lignes,
+  562 actions de 115 programmes et 439,35 Md€, pour une référence de 439 Md€ :
+  2017 entrera à la prochaine réingestion.
+
+### Les nouveautés du site, et leur flux (14 décembre 2026)
+
+Une page `/nouveautes` dit ce qui change pour le lecteur : les données qui
+arrivent, les pages qui changent, les erreurs corrigées. Elle a son flux
+Atom, `/nouveautes.xml`, et elle est liée depuis le pied de chaque page. Les
+entrées s'écrivent à la main dans `contenu/nouveautes.yaml`, dans la PR qui
+fait le changement. La validation contrôle que l'identifiant est stable et
+unique, que la date n'est pas à venir, que le lien reste sur le site et
+qu'aucune personne n'est nommée.
+
+Le flux suffit pour un lecteur de flux, et pour un service qui relaie un
+flux par courriel. **Si un tel service est installé pour rouages.fr, il
+recueillera des adresses**, ce que le site ne fait pas aujourd'hui (seul
+Rouages Pro en demande une, et `src/modele/flux.ts` part du principe
+inverse) : `/mentions` devra le dire avant l'ouverture — qui garde les
+adresses, pour quoi, combien de temps, comment se désinscrire.
+
+### Les six porteurs relus à leur adresse (14 décembre 2026)
+
+Les six porteurs laissés de côté le 11 décembre ont été essayés à l'adresse
+que donne l'annuaire de service-public.fr :
+
+- **la COPAMO** (`www.cc-paysmornantais.fr`) se lit. Ses deux aides, qu'on
+  n'avait lues que dans la brochure 2024 de Mornant, sont réécrites d'après
+  ses règlements de 2026 : la rénovation énergétique vaut désormais sur toute
+  la COPAMO, en points, jusqu'à 8 000 € ; l'adaptation plafonne les travaux
+  à 15 000 € HT. Deux aides de plus : les logements conventionnés et la
+  sortie de vacance ;
+- **Collines Isère Nord Communauté** se lit : trois aides, d'après ses
+  délibérations (primes « Habiter Mieux » énergie et autonomie, fonds pour
+  les situations exceptionnelles), prolongées avec le PLH jusqu'au 13 avril
+  2028 ;
+- **Bièvre Est** se lit : la Prime Air Bois ;
+- **Haute Maurienne Vanoise** se lit, mais sa seule aide au logement
+  résidentiel, l'ORIS (logements de saisonniers), n'a pas de montant publié
+  et sa délibération est un scan : elle n'est pas reprise ;
+- **la Ville de Chalon-sur-Saône** refuse la lecture (418, pare-feu
+  anti-DDoS) et **Entre Bièvre et Rhône** coupe la connexion : tous deux sont
+  ajoutés à `sites_non_lus`.
+
+Le registre passe à 638 aides. Toutes les citations des neuf aides sont
+retrouvées par la veille dans leurs seize textes en ligne.
+

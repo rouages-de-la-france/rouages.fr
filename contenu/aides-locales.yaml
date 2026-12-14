@@ -29428,82 +29428,172 @@ aides_locales:
     siren: "246900740"
     niveau: epci
     code: "246900740"
-  intitule: Aide de la COPAMO à la rénovation énergétique (OPAH-RU de Mornant et Soucieu-en-Jarrest)
+  intitule: Aide de la COPAMO à la rénovation énergétique des logements
   travaux:
   - energie
   - isolation
   - chauffage
+  - copropriete
   beneficiaires:
   - proprietaire-occupant
-  ressources: Selon le niveau de ressources.
+  - proprietaire-bailleur
+  - copropriete
+  ressources: Ménages très modestes, modestes et intermédiaires selon les plafonds de l’Anah ; les ménages aux revenus supérieurs n’ont droit qu’au bonus « Mon Accompagnateur Rénov ».
   perimetre:
-    communes:
-    - "69141"
-    - "69176"
-    precision: Mornant et Soucieu-en-Jarrest, selon le guide des aides de Mornant (2024).
-  montant: null
+    communes: null
+    precision: 'Règlement, article 3 : « Les logements doivent se trouver sur le territoire de la COPAMO. »'
+  montant: Aide calculée en points par poste de travaux (de 50 à 300 points), au niveau de 100 % (très modestes), 80 % (modestes) ou 60 % (intermédiaires) ; au plus 8 000 €, 6 000 € ou 4 000 €, dont un bonus précarité énergétique forfaitaire de 1 500 € (modestes et très modestes, 5 000 € HT de travaux au moins). En plus, bonus Accompagnateur Rénov de 20 % de la facture (plafonnée à 3 000 € TTC). Copropriété plafonnée à 20 000 €.
   conditions:
-  - texte: Taux et plafond annoncés (guide d’une commune).
-    citation: "Aides : Mornant et Soucieu-en-Jarrest : une subvention de 20% du montant des travaux HT. Le montant des travaux est plafonné à 30 000 € HT."
+  - texte: Calcul en points, niveau d'aide selon les revenus.
+    citation: 'La valeur du point et le montant de l’aide varieront suivant les catégories de revenus ci-dessous : Classement du Foyer selon Revenu Fiscal de Référence* Ménage au revenu très modeste Ménage au revenu modeste Ménage au revenu Intermédiaire Niveau d’aide 100 % 80 % 60 %'
     source: 1
-  - texte: Conditions annoncées.
-    citation: "Conditions : logement de plus de 15 ans à la date d’acceptation de l’aide, selon le niveau de ressources, ne pas avoir eu de prêt à taux zéro pour l’accession à la propriété dans les 5 dernières années, aide accordée pour les résidences principales."
+  - texte: Seuil et plafond en points.
+    citation: L’aide est octroyée à partir de l’obtention de 50 points minimum et plafonnée à 300 points.
     source: 1
-  cumul: null
-  ouverture: null
+  - texte: Montants maximaux selon les revenus.
+    citation: 'Ainsi, le montant de l’aide à la rénovation énergétique est de maximum (pour 300 points) : - 8 000 € pour des ménages à revenus très modestes ; 6 000 € pour des ménages à revenus modestes ; 4 000 € pour des ménages à revenus intermédiaires.'
+    source: 1
+  - texte: Bonus précarité énergétique, inclus dans les plafonds.
+    citation: 'BONUS PRECARITE ENERGETIQUE : Une somme forfaitaire de 1 500 € sera versée aux ménages aux revenus modestes et très modestes à condition d’avoir réalisé un minimum 5 000€ HT de travaux. Ce bonus n’est donc pas soumis au seuil minimum de 50 points. En revanche, il est inclus dans les plafonds maximums d’aide (8000 € /6000€ /4000 €).'
+    source: 1
+  - texte: Bonus Accompagnateur Rénov, en plus des plafonds.
+    citation: 'BONUS (AMO) : Dans le cadre d’une rénovation globale, les ménages qui devront recourir à un accompagnateur rénov bénéficieront d’un bonus (uniquement dans le cas où l’accompagnateur rénov est obligatoire pour bénéficier d’une aide ANAH). Ce bonus représentera 20% du montant de la facture (montant des factures prises en charge plafonné à 3 000€ TTC).'
+    source: 1
+  - texte: Le bonus Accompagnateur Rénov est le seul à dépasser les plafonds.
+    citation: Ce bonus est le seul à s’appliquer en plus des plafonds maximum d’aide.
+    source: 1
+  - texte: Ménages aux revenus supérieurs exclus, sauf le bonus.
+    citation: Les ménages aux revenus supérieurs (selon les plafonds de l’Anah en vigueur) sont exclus du dispositif à l’exception du bonus « Mon Accompagnateur Rénov » (voir détails en annexe 1).
+    source: 1
+  - texte: Plafond pour une copropriété.
+    citation: cette aide financière à la copropriété est plafonnée à 20 000 €.
+    source: 1
+  - texte: Reste à charge minimal.
+    citation: 'NB : Un autofinancement minimum est requis : la Copamo ne pourra intervenir que si l’opération présente, après cumul de toutes les aides accordées, un reste à charge pour le bénéficiaire d’au moins 10 % du montant total du projet.'
+    source: 1
+  - texte: Logement achevé depuis au moins 15 ans.
+    citation: Les logements aidés doivent être achevés depuis au moins 15 ans.
+    source: 1
+  - texte: Résidence principale ; engagement de location de 6 ans pour un bailleur.
+    citation: 'Le logement concerné doit être occupé à titre de résidence principale (dans un délai maximum d''un an suivant la date de demande du solde de la subvention). NB : Les propriétaires bailleurs doivent s’engager à louer leur bien en tant que résidence principale sur une durée d’au moins 6 ans et dans un délai d’un an suivant la demande du solde de la subvention.'
+    source: 1
+  - texte: Pas de travaux engagés avant le dépôt du dossier.
+    citation: Les travaux ne doivent pas être engagés avant le dépôt du dossier ou avant le dépôt du dossier sur la plateforme nationale, le cas échéant.
+    source: 1
+  - texte: Entreprise RGE (sauf auto-réhabilitation accompagnée).
+    citation: 'Les travaux doivent être réalisés par des professionnels labellisés Reconnu Garant de l’Environnement (RGE) sauf en cas d’auto-réhabilitation accompagnée par un organisme, approuvé par la COPAMO : Oïkos, les CASTORS, les Compagnons bâtisseurs.'
+    source: 1
+  - texte: Montant minimal de travaux.
+    citation: Le montant minimum des travaux éligibles est de 5 000 € HT.
+    source: 1
+  - texte: Accompagnement obligatoire par un partenaire de la COPAMO.
+    citation: Tous les bénéficiaires de l’aide doivent être accompagnés par un partenaire COPAMO.
+    source: 1
+  - texte: Délai de carence entre deux demandes pour un même logement.
+    citation: Entre deux demandes de subvention pour un même logement, un délai de carence de deux ans est à respecter, à partir l’émission du certificat administratif de paiement
+    source: 1
+  - texte: Entrée en vigueur.
+    citation: Ce règlement entrera en vigueur le 1er janvier 2026.
+    source: 1
+  cumul: 'Cumulable avec les aides nationales : « Les aides financières sont cumulables avec les aides nationales existantes. » La page de la COPAMO ajoute : « Cette aide financière est cumulable avec les aides nationales existantes ainsi que les aides Communales potentielles. »'
+  ouverture: 2026-01-01
   fermeture: null
-  statut: a_confirmer
+  statut: ouverte
   demarche:
-    url: null
-    guichet: "COPAMO, service habitat : 04 78 44 73 83, habitat@copamo.fr"
-    avant_travaux: null
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3164
+    guichet: "Agence Locale de la Transition Énergétique du Rhône (ALTE 69) : 04 37 48 25 90 (tapez 2), du mardi au jeudi ; COPAMO, service Habitat : 04 78 44 73 83 (taper 1 puis 1), habitat@copamo.fr"
+    avant_travaux: true
   sources:
-  - titre: Ville de Mornant, « Guide des aides », édition 2024 (aides de la Ville et de la COPAMO)
-    url: https://ville-mornant.fr/images/BrochureOPVMornant2.pdf
-    date_texte: 2024-01-01
-    lu_le: 2026-12-11
+  - titre: COPAMO, « Règlement d’intervention des aides relatives à la rénovation énergétique des logements » (version du 10/12/2025, en vigueur le 1er janvier 2026), art. 1 à 7 et annexe 1
+    url: https://www.cc-paysmornantais.fr/images/2025/Re%CC%80glement_2026_daide_a%CC%80_la_re%CC%81novation_e%CC%81nerge%CC%81tique_des_logements.pdf
+    date_texte: 2025-12-10
+    lu_le: 2026-12-14
+  - titre: COPAMO, page « Aide à la rénovation énergétique des logements »
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3164
+    date_texte: null
+    lu_le: 2026-12-14
+  - titre: COPAMO, « Tableau récapitulatif des critères d’éligibilité Copamo » (2026)
+    url: https://www.cc-paysmornantais.fr/images/2026/tableau_re%CC%81cap_aides_Copamo.pdf
+    date_texte: null
+    lu_le: 2026-12-14
   anil: null
-  verifie_le: 2026-12-11
-  notes: "Le site de la COPAMO (copamo.fr) présente un certificat TLS non valide : non lu. Taux connu par le guide 2024 de la Ville de Mornant, pas par un texte de la COPAMO : montant laissé à null."
+  verifie_le: 2026-12-14
+  notes: "Entrée réécrite le 14/12/2026 depuis le site de la COPAMO (cc-paysmornantais.fr, lisible ; l’ancienne adresse copamo.fr avait un certificat non valide). L’ancienne version reprenait du guide 2024 de la Ville de Mornant une aide de 20 % des travaux plafonnés à 30 000 € HT limitée à Mornant et Soucieu-en-Jarrest (OPAH-RU) : le site de la COPAMO n’en parle plus (le règlement des logements vacants évoque l’OPAH-RU au passé) ; l’aide en vigueur est celle du règlement 2026, sur tout le territoire. La « date du texte » est celle de la version (10/12/2025), sans doute le bureau communautaire de ce jour, délibération non lue. Le règlement exige l’accompagnement par un « partenaire COPAMO » dont il ne donne pas le nom. Le tableau récapitulatif 2026 (source 3) donne le bonus Accompagnateur Rénov « aide plafonnée à 600 € », ouvert aussi aux revenus supérieurs."
 - id: copamo-adaptation-perte-mobilite
   porteur:
     nom: Communauté de communes du Pays Mornantais (COPAMO)
     siren: "246900740"
     niveau: epci
     code: "246900740"
-  intitule: Aide de la COPAMO à l’adaptation du logement (perte de mobilité, handicap)
+  intitule: Aide de la COPAMO à l’adaptation des logements à la perte de mobilité
   travaux:
   - adaptation
   beneficiaires:
   - proprietaire-occupant
-  ressources: Selon le niveau de ressources.
+  - locataire
+  ressources: Ménages très modestes, modestes et intermédiaires selon les grilles de l’Anah.
   perimetre:
     communes: null
-    precision: null
-  montant: null
+    precision: 'Règlement, article 2 : « L’intégralité du territoire de la COPAMO est concernée. »'
+  montant: 20 % du montant hors taxes des travaux, plafonné à 15 000 € HT de travaux, soit 3 000 € au plus ; 3 000 € HT de travaux au minimum ; reste à charge d’au moins 10 % exigé.
   conditions:
-  - texte: Taux et plafond annoncés (guide d’une commune).
-    citation: "Aides : Une subvention de 20% du montant des travaux HT. Le montant des travaux est plafonné à 20 000 € HT."
+  - texte: Taux et plafond.
+    citation: 'Dans le cadre de l’aide à l’adaptation des logements à la perte de mobilité, l’aide de la COPAMO s’élève à : 20% du montant hors taxes des travaux Le montant des travaux éligible étant plafonné à 15 000€ HT, l’aide ne peut dépasser 3 000 €.'
     source: 1
-  - texte: Conditions annoncées.
-    citation: "Conditions : logement de plus de 15 ans à la date d’acceptation de l’aide, selon le niveau de ressources, ne pas avoir eu de prêt à taux zéro dans les 5 dernières années, aide accordée pour les résidences principales."
+  - texte: Reste à charge minimal.
+    citation: 'NB : Un autofinancement minimum est requis : la Copamo ne pourra intervenir que si l’opération présente, après cumul de toutes les aides accordées, un reste à charge pour le bénéficiaire d’au moins 10 % du montant total du projet.'
     source: 1
-  cumul: null
-  ouverture: null
+  - texte: Montant minimal de travaux.
+    citation: Le montant minimum des travaux est de 3 000 € HT.
+    source: 1
+  - texte: Ressources.
+    citation: Ne pas dépasser les niveaux de ressources fixés nationalement et correspondants aux revenus très modestes, modestes et intermédiaires dans les grilles de l’ANAH.
+    source: 1
+  - texte: Résidence principale.
+    citation: Le logement concerné doit être occupé à titre de résidence principale.
+    source: 1
+  - texte: Conditions d’âge ou de handicap (l’une d’elles).
+    citation: 'Remplir une des conditions ci-dessous : ➢ Être âgé de 70 ans et plus, ➢ Avoir entre 60 et 69 ans et disposer d’une attestation de GIR 1 à 6, ➢ Bénéficier de la PCH (prestation de compensation du handicap), ➢ Être en situation de handicap justifiant un taux d’incapacité supérieur ou égal à 50%.'
+    source: 1
+  - texte: Locataire avec l’accord du propriétaire ; autres occupants admis.
+    citation: • Locataire (sous réserve de l’accord du propriétaire bailleur) ;
+    source: 1
+  - texte: Travaux après le dépôt de la demande.
+    citation: Les travaux peuvent commencer après le dépôt de la demande de subvention auprès de l’Anah et/ou de la Copamo. Il est toutefois recommandé d’attendre la décision définitive avant d’engager des travaux afin de connaitre le montant potentiel de l’aide.
+    source: 1
+  - texte: Nomenclature de l’Anah.
+    citation: Les travaux prévus doivent entrer dans la nomenclature des travaux de l’Anah
+    source: 1
+  - texte: Délai d’achèvement.
+    citation: Les travaux doivent être achevés dans un délai de 3 ans à compter de la notification des aides par la COPAMO.
+    source: 1
+  - texte: Entrée en vigueur.
+    citation: Ce règlement entrera en vigueur le 1er Janvier 2026.
+    source: 1
+  cumul: 'La page de la COPAMO : « À cela peuvent s’ajouter les aides de l’État (MaPrimeAdapt’) ainsi que, selon votre commune, des aides complémentaires. »'
+  ouverture: 2026-01-01
   fermeture: null
-  statut: a_confirmer
+  statut: ouverte
   demarche:
-    url: null
-    guichet: "COPAMO, service habitat : 04 78 44 73 83, habitat@copamo.fr"
-    avant_travaux: null
+    url: https://www.cc-paysmornantais.fr/aide-et-accompagnement-pour-l-adaptation-du-logement.html
+    guichet: "Urbanis, accompagnement gratuit mandaté par la COPAMO : 04 82 91 85 03 (permanences le matin), contact69@urbanis.fr ; COPAMO, service Habitat : 04 78 44 73 83"
+    avant_travaux: true
   sources:
-  - titre: Ville de Mornant, « Guide des aides », édition 2024 (aides de la Ville et de la COPAMO)
-    url: https://ville-mornant.fr/images/BrochureOPVMornant2.pdf
-    date_texte: 2024-01-01
-    lu_le: 2026-12-11
+  - titre: COPAMO, « Règlement d’intervention de l’aide à l’adaptation des logements à la perte de mobilité » (bureau communautaire du 10/12/2025, en vigueur le 1er janvier 2026)
+    url: https://www.cc-paysmornantais.fr/images/2025/Re%CC%80glement_2026_daide_adaptation_perte_dautonomie.pdf
+    date_texte: 2025-12-10
+    lu_le: 2026-12-14
+  - titre: COPAMO, page « Aide et accompagnement pour l’adaptation du logement »
+    url: https://www.cc-paysmornantais.fr/aide-et-accompagnement-pour-l-adaptation-du-logement.html
+    date_texte: null
+    lu_le: 2026-12-14
+  - titre: COPAMO, « Tableau récapitulatif des critères d’éligibilité Copamo » (2026)
+    url: https://www.cc-paysmornantais.fr/images/2026/tableau_re%CC%81cap_aides_Copamo.pdf
+    date_texte: null
+    lu_le: 2026-12-14
   anil: null
-  verifie_le: 2026-12-11
-  notes: "Même réserve : copamo.fr inaccessible (TLS), montant connu seulement par le guide 2024 de Mornant. Le guide ne dit pas si l’aide vaut sur toute la COPAMO."
+  verifie_le: 2026-12-14
+  notes: "Entrée corrigée le 14/12/2026 depuis le site de la COPAMO. L’ancienne version (guide 2024 de Mornant) donnait 20 % de travaux plafonnés à 20 000 € HT, des conditions d’ancienneté du logement et de prêt à taux zéro : le règlement 2026 plafonne les travaux à 15 000 € HT (aide de 3 000 € au plus), ouvre l’aide aux revenus intermédiaires, et ne reprend pas ces deux conditions. Écart à signaler : le tableau récapitulatif 2026 (source 3) dit « 1500 € HT Travaux minimum », le règlement « 3 000 € HT » ; on retient le règlement. Le règlement admet aussi d’autres occupants (usufruitier, indivisaire, viager, associé d’une société, descendant ou ascendant qui porte les travaux, propriétaire qui loge gratuitement un ménage modeste). Urbanis est une société, pas une personne."
 - id: mornant-plan-facades
   porteur:
     nom: Commune de Mornant
@@ -33352,7 +33442,408 @@ aides_locales:
   verifie_le: 2026-12-11
   notes: "Avantage fiscal, pas une subvention. Délibération (2021 selon l'ANIL) non trouvée ni lue : taux et durée non repris. Site de la commune non essayé."
 
-# Les sites qu'on n'a pas pu lire, le 11 décembre 2026 : ils refusent la
+- id: bievre-est-prime-air-bois
+  porteur:
+    nom: Communauté de communes de Bièvre Est
+    siren: "243801073"
+    niveau: epci
+    code: "243801073"
+  intitule: "Prime Air Bois : remplacement d’un foyer ouvert ou d’un appareil de chauffage au bois antérieur à 2005"
+  travaux:
+  - chauffage
+  beneficiaires:
+  - proprietaire-occupant
+  - proprietaire-bailleur
+  ressources: toutes ressources ; prime bonifiée sous les plafonds Anah « modestes »
+  perimetre:
+    communes: null
+    precision: Les 14 communes de Bièvre Est.
+  montant: 500 €, porté à 1 000 € si le revenu fiscal de référence est sous les plafonds Anah « modestes » ; au plus 50 % des dépenses éligibles (80 % pour la prime bonifiée).
+  conditions:
+  - texte: Montant de la prime.
+    citation: est de 500€ et peut atteindre 1 000€ sous conditions de revenus.
+    source: 1
+  - texte: Plafond en part des dépenses éligibles (note 1 du dossier).
+    citation: Le montant de l’aide est plafonné à 50 % des dépenses éligibles ou à 80 % en cas de prime bonifiée
+    source: 1
+  - texte: Condition de la prime bonifiée.
+    citation: Pour pouvoir bénéficier de la prime bonifiée de 1000 € (au lieu de 500€), le revenu fiscal de référence doit être inférieur aux plafonds de l’ANAH pour les ménages aux ressources modestes.
+    source: 1
+  - texte: Être propriétaire d'un logement situé dans la communauté de communes.
+    citation: Être propriétaire d’un logement situé sur la communauté de communes de Bièvre Est
+    source: 1
+  - texte: Résidence principale achevée depuis plus de deux ans ; appareil antérieur à 2005 ou foyer ouvert.
+    citation: Appareil se trouvant dans un logement occupé à titre de résidence principale, achevée depuis plus de deux ans. L’appareil date d’avant 2005 (ou il s’agit d’un foyer ouvert).
+    source: 1
+  - texte: Un seul dossier par an et par foyer fiscal.
+    citation: Ne pas avoir déjà déposé un dossier (un seul dossier par an et par foyer fiscal).
+    source: 1
+  - texte: Nouvel appareil labellisé Flamme verte 7 étoiles au moins ou inscrit au registre de l'ADEME.
+    citation: Le nouveau matériel doit disposer du label Flamme verte minimum 7 étoiles ou être inscrit au registre de l’ADEME
+    source: 1
+  - texte: Installateur qualifié RGE.
+    citation: L’installateur est qualifié RGE (Reconnu Garant de l’Environnement), Quali’Bois par Qualit’EnR ou Qualibat’EnR Bois.
+    source: 1
+  - texte: Destruction de l'ancien appareil.
+    citation: La destruction de l’ancien appareil est obligatoire (sauf pour les foyers ouverts lorsqu’un insert y est intégré).
+    source: 1
+  - texte: Fourniture et pose par un professionnel.
+    citation: Les équipements doivent être fournis et posés par un professionnel ou son sous-traitant déclaré.
+    source: 1
+  - texte: Dossier avant de valider le devis ; travaux seulement après l'autorisation de démarrage.
+    citation: J'adresse à l'AGEDEN mon dossier de demande d'aide avant de valider le devis
+    source: 1
+  - texte: Délai de réalisation et de demande de versement.
+    citation: J’ai 18 mois pour réaliser mes travaux et envoyer ma demande de versement
+    source: 1
+  cumul: « la Prime Air Bois de Bièvre Est peut être cumulable avec les primes nationales pour la transition énergétique (MaPrimeRénov'), les aides du dispositif ANAH pour les ménages modestes et très modestes. Elle est également cumulable avec les Certificats d’Économie d’Énergie (CEE) pour ce poste. » (dossier, p. 2)
+  ouverture: null
+  fermeture: null
+  statut: ouverte
+  demarche:
+    url: https://www.bievre-est.fr/quotidien/logement-habitat/
+    guichet: "AGEDEN, instruction pour la communauté de communes : Prime Air Bois – Communauté de communes de Bièvre Est, 14, avenue Benoit Frachon, 38400 Saint-Martin-d’Hères ; 04 76 23 53 50 ; primeairbois-ccbe@ageden38.org"
+    avant_travaux: true
+  sources:
+  - titre: Communauté de communes de Bièvre Est, « Dossier de demande Prime Air Bois », version dossier janvier 2026 (conditions p. 2-3, étapes p. 4)
+    url: https://www.bievre-est.fr/wp-content/uploads/2026/07/CCBE-2026-Dossier-de-demande-Prime-air-bois-2026-VF-0726.pdf
+    date_texte: null
+    lu_le: 2026-12-14
+  - titre: bievre-est.fr, page « Logement et habitat »
+    url: https://www.bievre-est.fr/quotidien/logement-habitat/
+    date_texte: null
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: 'Aide décidée par délibération du conseil communautaire du 8 juillet 2024 (citée par le dossier et la page ; la délibération elle-même n''a pas été lue), cofinancée par l''ADEME. Dossier « version janvier 2026 », mis en ligne en juillet 2026 ; aucune date de fin. Les plafonds de ressources reproduits dans le dossier sont ceux de l''Anah au 1er janvier 2026, « pour information ». Le dossier prévoit les cases « Propriétaire occupant » et « Propriétaire bailleur » (fiche 1) et la déclaration sur l''honneur vise « une résidence principale achevée depuis plus de 2 ans dont je suis le propriétaire occupant ou bailleur ». Avant travaux : « M’engage à ce que les travaux n’aient pas démarré avant réception de l’autorisation de démarrage de travaux envoyée par l’AGEDEN par courriel. » (fiche 2). Versement par la communauté de communes sur facture acquittée et justificatif de destruction de l''ancien appareil. Le contexte est l''interdiction des foyers ouverts dans le périmètre du plan de protection de l''atmosphère Grenoble Alpes Dauphiné (communiqué de presse en ligne sur la même page).'
+
+- id: copamo-logements-conventionnes
+  porteur:
+    nom: Communauté de communes du Pays Mornantais (COPAMO)
+    siren: "246900740"
+    niveau: epci
+    code: "246900740"
+  intitule: Primes de la COPAMO à la production de logements à loyer conventionné avec l’Anah (propriétaires bailleurs)
+  travaux:
+  - energie
+  - autre
+  beneficiaires:
+  - proprietaire-bailleur
+  ressources: null
+  perimetre:
+    communes: null
+    precision: 'Règlement, article 2 : « Les aides au conventionnement sont ouvertes aux projets situés sur tout le territoire des communes de la Copamo sous réserve d’un accord de l’Anah. »'
+  montant: Logement conventionné avec travaux subventionnés par l’Anah, 50 € par m² de surface utile, 80 m² au plus ; sans travaux subventionnés, 3 000 € par logement ; prime à l’amélioration énergétique, 1 600 € par logement.
+  conditions:
+  - texte: Montants des trois primes.
+    citation: 'Dans le cadre des aides à la production de logements conventionnés la COPAMO apporte : 5.1 - Prime de réduction pour la production de logements à loyers conventionnés avec travaux subventionnés par l’Anah : - Une prime de 50 €/m² de surface utile. Le plafond est fixé à 80m². 5.2 - Prime de réduction de loyers pour la production de logements à loyers conventionnés sans travaux subventionnés par l’Anah : - Une prime de 3 000 € par logement. 5.3 - Prime à la réalisation de travaux d’amélioration énergétique du logement - Une prime de 1 600 € par logement.'
+    source: 1
+  - texte: Montants repris dans le tableau 2026.
+    citation: 'Prime pour la production de logements à loyers conventionnés avec travaux subventionnés par l’Anah 50 €/m² plafond 80 m² (aide plafonnée à 4 000 €)'
+    source: 2
+  - texte: Loyer conventionné pendant au moins 6 ans.
+    citation: Les propriétaires bailleurs doivent s’engager à pratiquer un loyer intermédiaire, social ou très social pendant une durée minimum de 6 ans.
+    source: 1
+  - texte: Location vide, en résidence principale, logement décent.
+    citation: Le bien doit être loué non meublé à titre de résidence principale, et répondre aux obligations de décence des logements.
+    source: 1
+  - texte: 'Avec travaux : logement de plus de 15 ans, entreprise RGE, classe D au moins après travaux.'
+    citation: Logement de plus de 15 ans à la date où est acceptée la demande d’aide. - Les travaux doivent être faits obligatoirement par une entreprise ou un artisan qualifié RGE (reconnu garant de l’environnement).
+    source: 1
+  - texte: Performance énergétique après travaux (prime avec travaux).
+    citation: Le bien doit respecter un niveau de performance énergétique correspondant à la classe D minimum après travaux.
+    source: 1
+  - texte: 'Sans travaux : classe E au moins.'
+    citation: Le bien doit respecter un niveau de performance énergétique correspondant à la classe E minimum.
+    source: 1
+  - texte: Commencement des travaux.
+    citation: Les travaux peuvent commencer après réception de l’agrément de l’Anah et le dépôt du dossier à la Copamo. Il est toutefois recommandé d’attendre la décision définitive avant d’engager des travaux.
+    source: 1
+  - texte: Entrée en vigueur.
+    citation: Ce règlement entrera en vigueur le 2 septembre 2024.
+    source: 1
+  cumul: 'La page de la COPAMO : « Cette aide financière est cumulable avec le dispositif national « Loc’Avantages » ainsi que les aides Communales potentielles. »'
+  ouverture: 2024-09-02
+  fermeture: null
+  statut: ouverte
+  demarche:
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3166
+    guichet: "COPAMO, service Habitat : 04 78 44 73 83 (taper 1 puis 1), muni du dernier avis d’imposition"
+    avant_travaux: true
+  sources:
+  - titre: COPAMO, « Règlement d’intervention des aides à la production de logements conventionnés » (bureau communautaire du 02/07/2024, en vigueur le 2 septembre 2024)
+    url: https://www.cc-paysmornantais.fr/images/2024/habitat/RI_aide_au_conventionnement_pour_loyer_mod%C3%A9r%C3%A9.pdf
+    date_texte: 2024-07-02
+    lu_le: 2026-12-14
+  - titre: COPAMO, « Tableau récapitulatif des critères d’éligibilité Copamo » (2026)
+    url: https://www.cc-paysmornantais.fr/images/2026/tableau_re%CC%81cap_aides_Copamo.pdf
+    date_texte: null
+    lu_le: 2026-12-14
+  - titre: COPAMO, page « Aide à la production de logements conventionnés »
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3166
+    date_texte: null
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: "Règlement de 2024 toujours seul en ligne ; le tableau récapitulatif 2026 reprend les mêmes montants, d’où le statut « ouverte ». La prime à l’amélioration énergétique (5.3) suppose les conditions de la prime avec travaux (article 4.3). La délibération du 02/07/2024 n’a pas été lue. Le règlement renvoie aux conditions de l’Anah « sous réserve de modification par l’Anah »."
+- id: copamo-sortie-vacance
+  porteur:
+    nom: Communauté de communes du Pays Mornantais (COPAMO)
+    siren: "246900740"
+    niveau: epci
+    code: "246900740"
+  intitule: Primes de la COPAMO à la remise sur le marché locatif des logements vacants (sortie de vacance, travaux lourds)
+  travaux:
+  - vacance
+  - indigne
+  beneficiaires:
+  - proprietaire-bailleur
+  ressources: null
+  perimetre:
+    communes: null
+    precision: 'Règlement, article 2 : « L’intégralité du territoire de la COPAMO est concernée. »'
+  montant: Prime à la sortie de vacance de 5 000 € par logement ; prime travaux lourds de 10 % du montant HT des travaux, plafonnés à 45 000 € HT (logement indigne ou très dégradé).
+  conditions:
+  - texte: Prime travaux lourds.
+    citation: '5.1 - Prime Travaux lourds - Une subvention de 10% du montant des travaux HT. Le montant des travaux est plafonné à 45 000 € HT.'
+    source: 1
+  - texte: Prime à la sortie de vacance.
+    citation: '5.2 - Prime à la sortie de vacance - Une prime de 5 000 € par logement.'
+    source: 1
+  - texte: Vacance de plus de deux ans.
+    citation: Le logement doit être vacant depuis plus de deux ans à la date du dépôt de demande des aides ;
+    source: 1
+  - texte: Pas de travaux engagés avant le dépôt du dossier.
+    citation: Les travaux ne doivent pas être engagés avant le dépôt du dossier ;
+    source: 1
+  - texte: Location en résidence principale après travaux, entreprise RGE.
+    citation: Le logement devra être loué à titre de résidence principale après travaux ; - Les travaux devront être réalisés par un professionnel RGE ;
+    source: 1
+  - texte: 'Travaux lourds : rapport qui certifie un logement indigne ou très dégradé.'
+    citation: 'Uniquement pour la prime « Travaux lourds » : Un rapport d’évaluation réalisé par un professionnel doit certifier l’existence d’un logement indigne ou très dégradé.'
+    source: 1
+  - texte: Commencement des travaux.
+    citation: Les travaux peuvent commencer après obtention du courrier d’attribution des aides COPAMO.
+    source: 1
+  - texte: Versement sur justificatif de location.
+    citation: 'La subvention sera payée en une fois, à l’achèvement des travaux et sous justificatifs de remise sur le marché : Le bail d’habitation attestant de la sortie de la vacance ainsi qu’un justificatif de domicile du locataire en place.'
+    source: 1
+  - texte: Entrée en vigueur.
+    citation: Ce règlement entrera en vigueur le 2 septembre 2024.
+    source: 1
+  - texte: Montants repris dans le tableau 2026.
+    citation: Prime à la sortie de vacance 5 000 €/lgt Prime travaux lourds 10 % HT travaux plafonnés à 45 000 € HT (max 4500 €)
+    source: 2
+  cumul: 'La page de la COPAMO : « Elle est cumulable avec les aides à la rénovation énergétique des logements (Anah, Copamo, Communes). »'
+  ouverture: 2024-09-02
+  fermeture: null
+  statut: ouverte
+  demarche:
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3168
+    guichet: "COPAMO, service Habitat : 04 78 44 73 83 (taper 1 puis 1), muni du dernier avis d’imposition"
+    avant_travaux: true
+  sources:
+  - titre: COPAMO, « Règlement d’intervention des aides à la remise sur le marché des logements vacants » (conseil communautaire du 02/07/2024, en vigueur le 2 septembre 2024)
+    url: https://www.cc-paysmornantais.fr/images/2024/habitat/RI_aide_aux_logements_vacants.pdf
+    date_texte: 2024-07-02
+    lu_le: 2026-12-14
+  - titre: COPAMO, « Tableau récapitulatif des critères d’éligibilité Copamo » (2026)
+    url: https://www.cc-paysmornantais.fr/images/2026/tableau_re%CC%81cap_aides_Copamo.pdf
+    date_texte: null
+    lu_le: 2026-12-14
+  - titre: COPAMO, page « Aide à la remise sur le marché des logements vacants »
+    url: https://www.cc-paysmornantais.fr/component/sppagebuilder/?view=page&id=3168
+    date_texte: null
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: "Le règlement ne pose pas de condition de ressources ; il prévoit l’assistance d’un assistant à maîtrise d’ouvrage pour les ménages modestes et très modestes. Bénéficiaires du règlement : propriétaire, copropriétaire, usufruitier ou titulaire d’un droit réel, société, association ou indivision ; le logement doit être loué après travaux, d’où « propriétaire bailleur ». Le tableau 2026 donne la prime travaux lourds « (max 4500 €) ». Règlement de 2024 toujours seul en ligne, montants repris dans le tableau 2026."
+- id: collines-habiter-mieux-energie
+  porteur:
+    nom: Collines Isère Nord Communauté (COLL’in Communauté)
+    siren: "243801255"
+    niveau: epci
+    code: "243801255"
+  intitule: Prime « Habiter Mieux Énergie » de COLL’in Communauté, en complément de l’aide de l’Anah (propriétaires occupants modestes et très modestes)
+  travaux:
+  - energie
+  - isolation
+  - chauffage
+  beneficiaires:
+  - proprietaire-occupant
+  ressources: Ménages modestes et très modestes (plafonds de l’Anah).
+  perimetre:
+    communes: null
+    precision: null
+  montant: 1 000 € au plus, en complément de l’aide de l’Anah, versés après le paiement de l’Anah.
+  conditions:
+  - texte: Montant et objet de la prime.
+    citation: 'L’aide communautaire « Habiter Mieux Energie » a été fixée et plafonnée à 1 000€. Elle apporte un soutien financier afin d’accompagner la réalisation de travaux d’amélioration de la performance énergétiques des logements (exemples : isolation des murs ou des combles, chauffage performant, sortie de passoire énergétique).'
+    source: 1
+  - texte: Bénéficiaires et complément de l’Anah.
+    citation: COLL’in Communauté, par délibérations n°20-113 et n° 23-67, a instauré deux subventions communautaires complémentaires au régime d’aides de l’ANAH, pour mieux soutenir les propriétaires occupants modestes et très modestes dans leur projet de travaux de rénovation énergétique et d’adaptation de leur logement.
+    source: 1
+  - texte: Versement après celui de l’Anah.
+    citation: L’ANAH ayant déjà effectué le versement de son aide aux propriétaires concernés sur la base des factures acquittées, COLL’in Communauté peut maintenant verser les subventions pour les dossiers présentés en annexe.
+    source: 2
+  - texte: Aides poursuivies pendant la prorogation du PLH, jusqu’au 13 avril 2028.
+    citation: DE DONNER UN AVIS FAVORABLE à la prorogation du PLH en cours, pour deux années supplémentaires, jusqu’au 13 avril 2028 - D’APPROUVER la poursuite des aides mises en place dans le cadre du PLH 2020-2026 par les délibérations n°20-113, 22-054, 23-038, 23-067, 23-113, D24-068, D24-069, D24-095,
+    source: 3
+  cumul: Complément de l’aide de l’Anah, qu’il suppose.
+  ouverture: null
+  fermeture: 2028-04-13
+  statut: ouverte
+  demarche:
+    url: https://www.collines.org/vie-pratique/habitat/aides-renovation/
+    guichet: "Conseiller France Rénov’ de l’AGEDEN : 04 76 14 00 10 ; COLL’in Communauté, 316 rue du Colombier, 38540 Heyrieux : 04 72 48 19 89"
+    avant_travaux: null
+  sources:
+  - titre: COLL’in Communauté, délibération D26-114 du 12 novembre 2026, « Habiter mieux – attribution d’une subvention »
+    url: https://www.collines.org/app/uploads/2026/11/D26-114.pdf
+    date_texte: 2026-11-12
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D26-084 du 18 juin 2026, « Habiter mieux – versement de subventions »
+    url: https://www.collines.org/app/uploads/2026/06/D26-084.pdf
+    date_texte: 2026-06-18
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D26-035 du 26 février 2026, « Programme local de l’habitat (PLH) 2020-2026 – prorogation jusqu’en 2028 »
+    url: https://www.collines.org/app/uploads/2026/03/D26-035.pdf
+    date_texte: 2026-02-26
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, page « Accompagnement en faveur de l’amélioration de votre logement »
+    url: https://www.collines.org/vie-pratique/habitat/aides-renovation/
+    date_texte: null
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: "La délibération d’origine n° 20-113 du 19 novembre 2020 n’est pas en ligne (le site ne publie les actes que depuis 2022) : montant et conditions lus dans les délibérations de 2026 qui la visent. D23-068 (27 juin 2023) dit que le conseil a décidé « de poursuivre son soutien financier de 1 000€ aux demandeurs éligibles ». Les textes parlent du programme « Habiter Mieux » de l’Anah, remplacé depuis par MaPrimeRénov’ : à confirmer auprès du guichet quelle aide de l’Anah ouvre droit à la prime. Pas de condition de dépôt avant travaux écrite dans les textes lus (c’est l’Anah qui la pose). Fin : celle du PLH prorogé, le 13 avril 2028. L’accompagnement des ménages modestes est assuré par SOLIHA (convention), l’information par l’AGEDEN (France Rénov’)."
+- id: collines-habiter-mieux-autonomie
+  porteur:
+    nom: Collines Isère Nord Communauté (COLL’in Communauté)
+    siren: "243801255"
+    niveau: epci
+    code: "243801255"
+  intitule: Prime « Habiter Mieux Autonomie » de COLL’in Communauté, en complément de l’aide de l’Anah à l’adaptation du logement
+  travaux:
+  - adaptation
+  beneficiaires:
+  - proprietaire-occupant
+  ressources: Ménages modestes et très modestes (plafonds de l’Anah).
+  perimetre:
+    communes: null
+    precision: null
+  montant: 1 500 € au plus, plafonnés au montant des travaux subventionnables réalisés, en complément de l’aide de l’Anah.
+  conditions:
+  - texte: Montant maximal, plafonné aux travaux réalisés.
+    citation: DE PRECISER que le montant de cette subvention, fixé à 1 500€, est un montant maximum plafonné au montant des travaux subventionnables effectivement réalisés.
+    source: 1
+  - texte: Bénéficiaires et objet.
+    citation: L’aide communautaire « Habiter Mieux Autonomie », apportée aux propriétaires modestes et très modestes, a été fixée sous forme de forfait, à hauteur de 1 500 €, pour les travaux d’adaptation du logement face à la perte d’autonomie ou au handicap.
+    source: 1
+  - texte: Être bénéficiaire de l’aide de l’Anah.
+    citation: DE FIXER le montant de la subvention communautaire à 1 500 €, pour tout bénéficiaire de l’aide « Adaptation Autonomie » de l’Anah, sur présentation d’un justificatif de versement de subvention par cet organisme,
+    source: 2
+  - texte: Pièces pour l’attribution puis le versement.
+    citation: 'DE PRECISER que l’aide communautaire « Habiter Mieux Autonomie » sera attribuée, puis versée, sur présentation des justificatifs suivants : o Pour attribution de l’aide communautaire : ▪ courrier de l’Anah confirmant l’éligibilité du projet au financement Anah, ▪ dossier de présentation du projet de travaux avec son plan de financement prévisionnel. o Pour versement de l’aide communautaire : ▪ courrier de l’Anah confirmant le versement de la subvention Anah au vu des factures acquittées produites.'
+    source: 3
+  - texte: Montant rappelé en 2026.
+    citation: 'L’aide communautaire « Habiter Mieux Autonomie » a été fixée et plafonnée à 1 500 €. Elle contribue à adapter les logements pour le maintien à domicile des personnes âgées ou handicapées (exemples : remplacement de la baignoire par une douche, aménagement d’un monte-escalier).'
+    source: 4
+  - texte: Aides poursuivies pendant la prorogation du PLH, jusqu’au 13 avril 2028.
+    citation: DE DONNER UN AVIS FAVORABLE à la prorogation du PLH en cours, pour deux années supplémentaires, jusqu’au 13 avril 2028 - D’APPROUVER la poursuite des aides mises en place dans le cadre du PLH 2020-2026 par les délibérations n°20-113, 22-054, 23-038, 23-067, 23-113, D24-068, D24-069, D24-095,
+    source: 5
+  cumul: Complément de l’aide de l’Anah, qu’il suppose.
+  ouverture: null
+  fermeture: 2028-04-13
+  statut: ouverte
+  demarche:
+    url: https://www.collines.org/vie-pratique/habitat/aides-renovation/
+    guichet: "Conseiller de SOLIHA 38 : 04 76 47 82 45 ; COLL’in Communauté, 316 rue du Colombier, 38540 Heyrieux : 04 72 48 19 89"
+    avant_travaux: null
+  sources:
+  - titre: COLL’in Communauté, délibération D24-068 du 20 juin 2024, « Habiter Mieux Autonomie – subvention communautaire – modulation »
+    url: https://www.collines.org/app/uploads/2024/06/D24-068.pdf
+    date_texte: 2024-06-20
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération n° 23-067 du 27 juin 2023, « Programme Habiter Mieux Autonomie de l’Anah – mise en place d’une subvention communautaire complémentaire »
+    url: https://www.collines.org/app/uploads/2023/07/23-067_PROGRAMME-HABITER-MIEUX-AUTONOMIE_ANAH–SUBVENTION_COMMUNAUTAIRE_COMPLEMENTAIRE.pdf
+    date_texte: 2023-06-27
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D23-113 du 14 décembre 2023, « Habiter Mieux Autonomie – subvention communautaire – modalités d’octroi et de versement »
+    url: https://www.collines.org/app/uploads/2023/12/D23-113.pdf
+    date_texte: 2023-12-14
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D26-114 du 12 novembre 2026, « Habiter mieux – attribution d’une subvention »
+    url: https://www.collines.org/app/uploads/2026/11/D26-114.pdf
+    date_texte: 2026-11-12
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D26-035 du 26 février 2026, « Programme local de l’habitat (PLH) 2020-2026 – prorogation jusqu’en 2028 »
+    url: https://www.collines.org/app/uploads/2026/03/D26-035.pdf
+    date_texte: 2026-02-26
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, page « Accompagnement en faveur de l’amélioration de votre logement »
+    url: https://www.collines.org/vie-pratique/habitat/aides-renovation/
+    date_texte: null
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: "Instaurée « jusqu’à la fin du PLH en cours » (23-067), PLH prorogé jusqu’au 13 avril 2028 (D26-035, D26-114). L’adresse de la délibération 23-067 contient un tiret long (–) tel que le site la publie. Les textes parlent de l’aide « Adaptation Autonomie » / « Habiter Mieux Autonomie » de l’Anah, remplacée depuis par MaPrimeAdapt’ : à confirmer auprès du guichet. D26-114 et D26-084 versent des montants inférieurs à 1 500 € (1 146 €, 410 €, 1 255 €), conformes au plafond de D24-068."
+- id: collines-fonds-habiter-mieux-situations-exceptionnelles
+  porteur:
+    nom: Collines Isère Nord Communauté (COLL’in Communauté)
+    siren: "243801255"
+    niveau: epci
+    code: "243801255"
+  intitule: Fonds d’aides spécifique « Habiter Mieux » de COLL’in Communauté pour les situations exceptionnelles (habitat dégradé ou indigne, travaux lourds liés au handicap)
+  travaux:
+  - indigne
+  - adaptation
+  - energie
+  beneficiaires:
+  - proprietaire-occupant
+  ressources: Propriétaires modestes et très modestes.
+  perimetre:
+    communes: null
+    precision: null
+  montant: null
+  conditions:
+  - texte: Objet du fonds.
+    citation: 'Face à certaines situations jugées plus difficiles que d’autres (par exemple : habitat dégradé / indigne, travaux lourds liés au handicap) et pour aider au déblocage de ces projets complexes, la Commission Habitat et Logement propose la création d’un fonds « exceptionnel » pour permettre de financer tout ou partie des restes à charge de certains propriétaires confrontés à ces situations de blocage.'
+    source: 1
+  - texte: Montant étudié au cas par cas, sur dossier de l’opérateur.
+    citation: 'Le montant de l’aide complémentaire ne serait pas défini à l’avance : il serait étudié au cas par cas au regard de la situation individuelle et du dossier soumis à COLL’in Communauté. Il reviendrait aux élus de la Commission Habitat et Logement de donner un avis quant à l’attribution d’une aide par le conseil communautaire et de proposer un montant, au vu du dossier présenté par l’opérateur Soliha.'
+    source: 1
+  - texte: Complément des primes Habiter Mieux.
+    citation: Ainsi, ce fonds spécifique viendrait en complément des aides communautaires existantes « Habiter Mieux » (Energie et Autonomie).
+    source: 1
+  - texte: Enveloppe du fonds.
+    citation: DE FIXER l’enveloppe budgétaire de ce fonds à 25 000 € pour la durée du PLH 2020-2026, à prendre sur l’action 1 du PLH « Mettre en place un fonds social de lutte contre l’habitat indigne »;
+    source: 1
+  - texte: Aides poursuivies pendant la prorogation du PLH, jusqu’au 13 avril 2028.
+    citation: DE DONNER UN AVIS FAVORABLE à la prorogation du PLH en cours, pour deux années supplémentaires, jusqu’au 13 avril 2028 - D’APPROUVER la poursuite des aides mises en place dans le cadre du PLH 2020-2026 par les délibérations n°20-113, 22-054, 23-038, 23-067, 23-113, D24-068, D24-069, D24-095,
+    source: 2
+  cumul: En complément des primes « Habiter Mieux Énergie » et « Habiter Mieux Autonomie ».
+  ouverture: null
+  fermeture: 2028-04-13
+  statut: a_confirmer
+  demarche:
+    url: https://www.collines.org/vie-pratique/habitat/aides-renovation/
+    guichet: "Conseiller de SOLIHA 38 : 04 76 47 82 45 ; COLL’in Communauté, 316 rue du Colombier, 38540 Heyrieux : 04 72 48 19 89"
+    avant_travaux: null
+  sources:
+  - titre: COLL’in Communauté, délibération D24-069 du 20 juin 2024, « Habiter Mieux – mise en place d’un fonds d’aides spécifique »
+    url: https://www.collines.org/app/uploads/2024/06/D24-069.pdf
+    date_texte: 2024-06-20
+    lu_le: 2026-12-14
+  - titre: COLL’in Communauté, délibération D26-035 du 26 février 2026, « Programme local de l’habitat (PLH) 2020-2026 – prorogation jusqu’en 2028 »
+    url: https://www.collines.org/app/uploads/2026/03/D26-035.pdf
+    date_texte: 2026-02-26
+    lu_le: 2026-12-14
+  anil: null
+  verifie_le: 2026-12-14
+  notes: "Aucun montant fixé : aide décidée au cas par cas par le conseil communautaire, sur dossier de SOLIHA, dans une enveloppe de 25 000 € pour la durée du PLH (chiffre d’enveloppe, pas un montant d’aide : non repris dans « montant »). Le texte parle de « propriétaires » sans dire occupants ; le dispositif « Habiter Mieux » qu’il complète vise les propriétaires occupants modestes et très modestes : à confirmer. Le reliquat de l’enveloppe en 2026 n’est pas connu."
+
+# Les sites qu'on n'a pas pu lire, constatés les 11 et 14 décembre 2026 : ils refusent la
 # lecture automatique (défi anti-robot, pare-feu : réponses 403 ou 418) ou ne
 # répondent pas (certificat, connexion coupée). La protection n'est jamais
 # contournée. La page de commune le dit, avec le lien, pour qu'une aide non
@@ -33430,3 +33921,11 @@ sites_non_lus:
   url: https://www.ville-bourges.fr/
   motif: refus
   constate_le: 2026-12-11
+- porteur: { nom: Communauté de communes Entre Bièvre et Rhône, siren: '200085751', niveau: epci, code: '200085751' }
+  url: https://www.entre-bievreetrhone.fr/
+  motif: injoignable
+  constate_le: 2026-12-14
+- porteur: { nom: Ville de Chalon-sur-Saône, siren: '217100767', niveau: commune, code: '71076' }
+  url: https://www.chalon.fr/
+  motif: refus
+  constate_le: 2026-12-14

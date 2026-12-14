@@ -1,0 +1,114 @@
+# Les nouveautés du site — voir src/modele/nouveautes.ts.
+#
+# Ce qui change pour le lecteur, écrit pour lui : une donnée qui arrive, une
+# page qui change, une erreur corrigée. Pas l'outillage (la CI, les
+# collectes, les workflows) : le journal des commits le garde déjà.
+#
+# Chaque entrée devient une entrée du flux Atom `/nouveautes.xml`, auquel un
+# lecteur s'abonne. Règles, contrôlées par `npm run valider` :
+# - `id` ne change jamais une fois publié : c'est lui qui dit à un agrégateur
+#   ce qu'il a déjà montré. Une entrée se corrige, elle ne se renomme pas ;
+# - `date` : le jour où le changement est en ligne, pas celui où il a été écrit ;
+# - `genre` : donnees, page ou correction ;
+# - `lien` : une page du site, en chemin (« /simulateurs/renovation ») ;
+# - un chiffre ne s'écrit que vérifié, comme partout ailleurs ;
+# - aucune personne nommée.
+# Les plus récentes en tête.
+nouveautes:
+- id: aides-locales-rhone-isere-decembre
+  date: 2026-12-14
+  genre: donnees
+  titre: Neuf aides à la rénovation relues dans le Rhône et en Isère
+  texte: >-
+    Les aides de la COPAMO (Pays Mornantais), de Collines Isère Nord
+    Communauté et de Bièvre Est sont maintenant lues sur leur propre site :
+    sept nouvelles, et deux de la COPAMO corrigées d’après ses règlements de
+    2026. Le registre compte 638 aides.
+  lien: /simulateurs/renovation
+- id: nouveautes
+  date: 2026-12-14
+  genre: page
+  titre: Les nouveautés du site, et leur flux
+  texte: >-
+    Cette page dit ce qui change sur Rouages : les données qui arrivent, les
+    pages qui changent, les erreurs corrigées. Son flux Atom permet de le
+    suivre dans un lecteur de flux.
+  lien: /nouveautes
+- id: aides-locales-auvergne-rhone-alpes
+  date: 2026-12-13
+  genre: donnees
+  titre: Les aides locales à la rénovation dans toute l’Auvergne-Rhône-Alpes
+  texte: >-
+    Le registre des aides locales à la rénovation du logement couvre
+    désormais toute la région Auvergne-Rhône-Alpes : 632 aides au total,
+    chacune écrite depuis le texte de la collectivité qui la porte. Quand le
+    site d’un porteur refuse la lecture automatique ou ne répond pas, la page
+    de la commune et le simulateur de rénovation le disent, avec le lien vers
+    ce site.
+  lien: /simulateurs/renovation
+- id: argent-public-series-longues
+  date: 2026-12-10
+  genre: donnees
+  titre: L’argent public en séries longues
+  texte: >-
+    Les comptes des communes depuis 2000, ceux des intercommunalités, des
+    départements et des régions depuis 2007 ou 2008, d’après la DGFiP ; la
+    dépense publique par fonction, d’après l’INSEE ; et ce que l’État a
+    dépensé, action par action, depuis 2010.
+  lien: /argent-public
+- id: commune-telephone-questions
+  date: 2026-12-09
+  genre: page
+  titre: La page de commune, plus lisible sur téléphone
+  texte: >-
+    Les onglets restent visibles sur un petit écran, la page s’ouvre sur des
+    questions, et chaque bloc montre d’abord son constat, le détail sur
+    demande.
+  lien: /commune/03165
+- id: zones-activite
+  date: 2026-12-09
+  genre: donnees
+  titre: Les zones d’activité
+  texte: >-
+    Sur la page de commune, les zones d’activité : leur périmètre d’après
+    l’IGN, les friches et les établissements qui s’y trouvent.
+  lien: /commune/03165#zones-activite
+- id: terres-cultivees
+  date: 2026-12-07
+  genre: donnees
+  titre: Les terres cultivées
+  texte: >-
+    Les surfaces cultivées de chaque commune, d’après le registre parcellaire
+    graphique, tiré des déclarations de la politique agricole commune.
+  lien: /commune/03165#terres
+- id: controles-sanitaires
+  date: 2026-12-07
+  genre: donnees
+  titre: Les contrôles sanitaires des établissements alimentaires
+  texte: >-
+    Le niveau d’hygiène constaté au dernier contrôle des restaurants,
+    commerces et autres établissements alimentaires, d’après Alim’confiance,
+    sur un an comme le registre.
+  lien: /commune/03165#alimentation
+- id: friches
+  date: 2026-12-06
+  genre: donnees
+  titre: Les friches
+  texte: >-
+    Les friches recensées par Cartofriches, du Cerema, commune par commune.
+  lien: /commune/03165#friches
+- id: marches-par-cpv
+  date: 2026-12-06
+  genre: donnees
+  titre: Ce que chaque acheteur public commande
+  texte: >-
+    Les marchés publics de chaque acheteur, rangés par grande famille de la
+    nomenclature européenne des marchés (CPV).
+- id: sols-pollues-instructions
+  date: 2026-12-03
+  genre: donnees
+  titre: Les sols pollués et l’état de leur instruction
+  texte: >-
+    Les sites dont la pollution est instruite par l’administration (l’ancienne
+    base BASOL), avec l’état de leur instruction, d’après Géorisques.
+  lien: /commune/03165#sols-pollues
