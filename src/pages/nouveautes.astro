@@ -1,0 +1,54 @@
+---
+/**
+ * Les nouveautés : ce qui change sur le site, d'après `contenu/nouveautes.yaml`,
+ * mois par mois, avec le flux Atom pour s'abonner.
+ */
+import Base from '../layouts/Base.astro';
+import { GENRES, nouveautes } from '../modele/nouveautes.ts';
+
+const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const jour = (d: string) => {
+  const [a, m, j] = d.split('-').map(Number);
+  return `${j === 1 ? '1er' : j} ${MOIS[m - 1]} ${a}`;
+};
+const parMois = new Map<string, ReturnType<typeof nouveautes>>();
+for (const n of nouveautes()) {
+  const [a, m] = n.date.split('-').map(Number);
+  const cle = `${MOIS[m - 1]} ${a}`;
+  parMois.set(cle, [...(parMois.get(cle) ?? []), n]);
+}
+---
+
+<Base
+  titre="Nouveautés"
+  description="Ce qui change sur Rouages : les données qui arrivent, les pages qui changent, les erreurs corrigées."
+  flux="/nouveautes.xml"
+>
+  <div class="page page--etroite">
+    <h1>Nouveautés</h1>
+    <p class="resume">
+      Ce qui change sur Rouages&nbsp;: les données qui arrivent, les pages qui changent, les erreurs corrigées.
+      Les données elles-mêmes se rafraîchissent régulièrement sans être annoncées ici&nbsp;; la date de chacune est
+      sur la page où elle paraît.
+    </p>
+    <p class="v-nature">
+      Pour suivre ces nouveautés, <a href="/nouveautes.xml">abonnez-vous au flux</a> dans un lecteur de flux (Atom).
+      Ce qui bouge dans une commune a son propre flux, proposé sur la page de la commune.
+    </p>
+
+    {[...parMois].map(([mois, liste]) => (
+      <section class="nv-mois">
+        <h2 class="badge">{mois}</h2>
+        <ul class="nv-liste">
+          {liste.map((n) => (
+            <li id={n.id}>
+              <h3 class="nv-titre">{n.lien ? <a href={n.lien}>{n.titre}</a> : n.titre}</h3>
+              <p class="nv-meta">{jour(n.date)} · {GENRES[n.genre]}</p>
+              <p class="nv-texte">{n.texte}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

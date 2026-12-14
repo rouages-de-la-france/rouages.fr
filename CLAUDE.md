@@ -137,6 +137,16 @@ téléchargeur autonome compare à la longueur annoncée, mais un fichier de
 l'INSEE servi compressé n'en annonce pas. En cas de doute, `curl -C -` dans
 `.cache/`, puis `unzip -t`.
 
+## Les nouveautés
+
+Un changement que le lecteur voit — une donnée qui arrive, une page qui
+change, une erreur corrigée — s'annonce dans `contenu/nouveautes.yaml`, dans
+la PR qui le fait : la page `/nouveautes` et son flux Atom `/nouveautes.xml`
+en sont tirés. Pas l'outillage. L'`id` d'une entrée ne change plus une fois
+publiée : c'est lui qui dit à un lecteur de flux ce qu'il a déjà vu. La date
+est celle de la mise en ligne ; une donnée qui n'arrive qu'à la réingestion
+suivante s'annonce quand elle est en ligne, pas avant.
+
 ## Ce que l'environnement de développement ne joint pas
 
 `www.data.gouv.fr` ne répond que par intermittence — les grosses réponses font
