@@ -67,7 +67,7 @@ const etroite = async (url: string) => {
 };
 const coupe = await refusesAJour(beaucoup, muet, 'cle', etroite, sansPause);
 attendre(coupe?.size, LOT + 1, 'un 414 : le lot est coupé en deux et relu, et tous les SIREN sont vérifiés');
-attendre(tailles, [200, 100, 50, 50, 100, 50, 50, 1], 'deux cents, puis deux fois cent, puis des lots de cinquante qui passent ; le second lot, d’un SIREN, passe seul');
+attendre(tailles, [100, 50, 50, 1], 'cent, refusé, puis deux lots de cinquante qui passent ; le second lot, d’un SIREN, passe seul');
 
 // Un refus qui ne tient pas à la taille : le message dit le code et la réponse.
 const lignes: string[] = [];
