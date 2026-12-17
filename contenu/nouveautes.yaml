@@ -15,52 +15,32 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
-- id: commune-canton
-  date: 2026-12-17
-  genre: donnees
-  titre: Le canton de chaque commune
-  texte: >-
-    La page de commune donne son canton, d’après le Code officiel géographique
-    de l’INSEE, avec un lien vers ses conseillers départementaux. Le canton est
-    recoupé avec le répertoire national des élus : quand les deux sources ne
-    l’écrivent pas de la même façon, la page le dit. Une commune qui s’étend
-    sur plusieurs cantons est signalée comme telle.
-  lien: /commune/03165
-- id: euros-constants
+- id: deliberations-seances
   date: 2026-12-17
   genre: page
-  titre: Les programmes de l’État en euros constants
+  titre: Les séances du conseil municipal, avec leurs procès-verbaux
   texte: >-
-    La page de chaque programme de l’État montre, sous le dépensé en euros
-    courants, le même dépensé en euros constants, selon deux indices de
-    l’INSEE : les prix à la consommation, et le prix du produit intérieur
-    brut. La note dit ce que chacun mesure.
-  lien: /argent-public/programmes
-- id: telephone-liste-et-menu
+    La page du conseil municipal du Mayet-de-Montagne liste ses 42 séances,
+    chacune avec le nombre de délibérations reprises et les liens vers le
+    procès-verbal intégral et la liste des délibérations que la commune
+    publie, le jour où chacun a été mis en ligne et le délai depuis la
+    séance. Chaque délibération mène au procès-verbal de sa séance, à la
+    page quand elle y a été retrouvée ; quand la commune n’a pas publié de
+    procès-verbal, la ligne le dit.
+  lien: /commune/03165/conseil#seances
+- id: deliberations-source-proces-verbaux
   date: 2026-12-17
-  genre: page
-  titre: "Au téléphone : la carte en liste, un en-tête plus court"
+  genre: correction
+  titre: Délibérations du conseil municipal, résumés remis à leur place
   texte: >-
-    Sur un téléphone, la carte des institutions s’ouvre en liste par étage,
-    avec un bouton pour voir le graphe. Le menu du site se replie derrière un
-    bouton, et les onglets d’une page de commune tiennent sur une ligne qui
-    défile. La collecte et le traitement des déchets sont distingués, chacun
-    avec les structures que le registre déclare.
-  lien: /fonctionnement
-- id: chez-vous-et-recherche
-  date: 2026-12-17
-  genre: page
-  titre: De la fiche nationale à votre commune, et une recherche plus tolérante
-  texte: >-
-    Les fiches de compétence proposent « Et chez vous ? » : on tape sa commune
-    et on arrive sur la ligne qui dit qui l’exerce. Sur la page de commune, la
-    ligne des déchets rappelle la taxe d’enlèvement des ordures ménagères, les
-    questions « Vous cherchez… » ouvrent le bloc visé, et la recherche dans la
-    page comprend « poubelle » ou « carte scolaire ». La recherche de la carte
-    des institutions ignore les accents et ouvre le premier résultat avec
-    Entrée. Un signalement peut partir par courriel, sans compte GitHub, et
-    les sigles des aides locales s’expliquent au survol.
-  lien: /n/dechets-menagers
+    Au Mayet-de-Montagne, le procès-verbal de certaines séances avait été lu
+    avec des numéros décalés d’un cran. Une cinquantaine de résumés, dans
+    onze séances, se trouvaient ainsi sous l’intitulé d’une autre
+    délibération. Chacun est maintenant rapproché par son intitulé, et le
+    lien mène au procès-verbal, qui dit ce qui a été décidé, plutôt qu’à la
+    liste des titres. La source cite aussi les deux pages lues sur le site de
+    la commune : les listes des délibérations et les procès-verbaux.
+  lien: /commune/03165/conseil
 - id: fonctionnement-etages
   date: 2026-12-17
   genre: page

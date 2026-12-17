@@ -29,7 +29,7 @@ const g = chargerGraphe();
 const contact = g.editeur?.contact?.includes('@') ? g.editeur.contact : 'contact@rouages.fr';
 const ecrire = `mailto:${contact}?subject=${encodeURIComponent(`Délibérations de ${commune} : lever le blocage`)}`;
 const MONTRES = 25;
-const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/^1 /, '1er ');
 const pluriel = (n: number, mot: string) => `${n.toLocaleString('fr-FR')} ${mot}${n > 1 ? 's' : ''}`;
 const RESULTAT = { unanimite: 'adoptée à l’unanimité', adoptee: 'adoptée', rejetee: 'rejetée', retiree: 'retirée', '': '' } as const;
 const voix = (v: NonNullable<DeliberationsLues['liste'][number]['voix']>) =>
@@ -41,6 +41,12 @@ const familles = [...new Set(d.liste.map((x) => x.famille).filter(Boolean))].sor
 const annees = [...new Set(d.liste.map((x) => x.seance.slice(0, 4)))].sort().reverse();
 const seances = new Set(d.liste.map((x) => x.seance)).size;
 const resumes = d.liste.some((x) => x.resume);
+const horodates = d.seances.some((s) => s.pv?.enLigne || s.liste?.enLigne);
+/** « 66 jours après la séance », « le jour même de la séance », « 2 jours avant la séance suivante ». */
+const apres = (de: string, a: string, quoi: string) => {
+  const n = Math.round((Date.parse(`${a}T12:00:00Z`) - Date.parse(`${de}T12:00:00Z`)) / 864e5);
+  return n === 0 ? `le jour même de ${quoi}` : `${pluriel(Math.abs(n), 'jour')} ${n > 0 ? 'après' : 'avant'} ${quoi}`;
+};
 ---
 {d.bloque ? (
   <div class="p-delib-bloque">
@@ -95,9 +101,15 @@ const resumes = d.liste.some((x) => x.resume);
                 {fiches(`${x.objet} ${x.resume}`).map((f, j) => <>{j ? ' · ' : ''}<a href={`/n/${f.id}`}>{f.nom}</a></>)}
               </span>
             )}
-            <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">
-              {`${x.document === 'liste' ? 'Liste des délibérations' : 'Procès-verbal'}, page ${x.page}`}
-            </a>
+            {x.document === 'proces-verbal' ? (
+              <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Procès-verbal, page ${x.page}`}</a>
+            ) : (
+              <span class="p-delib-source">
+                {x.pv ? <a href={x.pv} rel="noopener">Procès-verbal de la séance</a> : 'Procès-verbal non publié sur le site de la commune'}
+                {' · '}
+                <a href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Liste des délibérations, page ${x.page}`}</a>
+              </span>
+            )}
           </span>
         </li>
       ))}
@@ -120,12 +132,69 @@ const resumes = d.liste.some((x) => x.resume);
       Aucun nom de personne n’est repris, ni d’élu ni de particulier&nbsp;; une délibération qui porte sur le cas
       d’une personne est comptée sans intitulé.
     </p>
+    {!apercu && d.seances.length > 0 && (
+      <>
+        <h2 id="seances">Les séances</h2>
+        <p class="mesure">
+          {`${pluriel(d.seances.length, 'séance')}, avec les documents intégraux que la commune publie : le procès-verbal, qui rend compte des débats et des votes, et la liste des délibérations.`}
+          {horodates && ' Pour chacun, le jour de sa mise en ligne et le délai qui la sépare de la séance.'}
+        </p>
+        {horodates && (
+          <p class="mesure p-strate">
+            Depuis le 1er juillet 2022, la loi prévoit la mise en ligne de la liste des délibérations dans la semaine
+            qui suit la séance (article L.&nbsp;2121-25 du code général des collectivités territoriales), et celle du
+            procès-verbal dans la semaine qui suit la séance où il est arrêté, c’est-à-dire la séance suivante
+            (article L.&nbsp;2121-15). Le jour de mise en ligne est celui du dépôt du fichier sur le site de la
+            commune, que donne le nom du fichier&nbsp;; la séance suivante est la suivante parmi celles que la commune
+            publie.
+          </p>
+        )}
+        <div class="cpt-defile" tabindex="0" role="region" aria-label="Les séances du conseil municipal">
+          <table class="v-tableau p-seances">
+            <thead>
+              <tr><th scope="col">Séance</th><th scope="col">Délibérations reprises</th><th scope="col">Procès-verbal</th><th scope="col">Liste des délibérations</th></tr>
+            </thead>
+            <tbody>
+              {d.seances.map((s) => (
+                <tr>
+                  <th scope="row">{jour(s.date)}</th>
+                  <td class="nombre">{s.n.toLocaleString('fr-FR')}</td>
+                  <td>
+                    {s.pv ? (
+                      <>
+                        <a href={s.pv.url} rel="noopener" aria-label={`Procès-verbal du ${jour(s.date)}`}>Procès-verbal</a>
+                        {s.pv.enLigne && (
+                          <span class="p-seance-delai">
+                            {`En ligne le ${jour(s.pv.enLigne)} : ${[apres(s.date, s.pv.enLigne, 'la séance'), s.suivante && apres(s.suivante, s.pv.enLigne, 'la séance suivante')].filter(Boolean).join(', ')}.`}
+                          </span>
+                        )}
+                        {s.pv.anterieur && <span class="p-seance-delai">{`Le nom du fichier garde aussi un dépôt antérieur, le ${jour(s.pv.anterieur)}.`}</span>}
+                      </>
+                    ) : 'Non publié'}
+                  </td>
+                  <td>
+                    {s.liste ? (
+                      <>
+                        <a href={s.liste.url} rel="noopener" aria-label={`Liste des délibérations du ${jour(s.date)}`}>Liste</a>
+                        {s.liste.enLigne && <span class="p-seance-delai">{`En ligne le ${jour(s.liste.enLigne)} : ${apres(s.date, s.liste.enLigne, 'la séance')}.`}</span>}
+                        {s.liste.anterieur && <span class="p-seance-delai">{`Le nom du fichier garde aussi un dépôt antérieur, le ${jour(s.liste.anterieur)}.`}</span>}
+                      </>
+                    ) : 'Non publiée'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
   </div>
 )}
 {!d.bloque && (
   <p class="p-source-territoire">
-    D’après les délibérations que la commune publie sur <a href={d.page} rel="noopener">son site</a>, lues par un modèle
-    de langue puis contrôlées ({d.maj}).
+    {'D’après ce que la commune publie sur son site — '}
+    {d.sources.map((s, i) => <>{i ? (i === d.sources.length - 1 ? ' et ' : ', ') : ''}<a href={s.url} rel="noopener">{s.quoi}</a></>)}
+    {` —, lu par un modèle de langue puis contrôlé (${d.maj}).`}
   </p>
 )}
 

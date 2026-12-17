@@ -275,7 +275,7 @@ const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
   familles: string[];
-  c: Record<string, { page: string; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
 };
 const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
@@ -1103,14 +1103,39 @@ export interface DeliberationLue {
   url: string;
   document: 'liste' | 'proces-verbal';
   page: number;
+  /** Le procès-verbal de la séance, quand la délibération y renvoie par la liste ; vide si la commune n'en a pas publié. */
+  pv: string;
+}
+
+/** Un document intégral d'une séance : son adresse, le jour de sa mise en ligne, et celui d'un dépôt antérieur. */
+export interface DocumentSeance {
+  url: string;
+  /** Vides quand le site ne les fait pas connaître. */
+  enLigne: string;
+  anterieur: string;
+}
+
+/** Une séance du conseil : la date, le nombre de délibérations reprises, et ses documents intégraux. */
+export interface SeanceConseil {
+  date: string;
+  /** La séance suivante connue, où le procès-verbal est arrêté ; vide pour la dernière. */
+  suivante: string;
+  n: number;
+  /** Le procès-verbal et la liste des délibérations ; null quand la commune ne les a pas publiés. */
+  pv: DocumentSeance | null;
+  liste: DocumentSeance | null;
 }
 
 export interface DeliberationsLues {
   /** La page du site de la commune où elles se lisent. */
   page: string;
+  /** Les pages lues, chacune avec ce qu'elle publie (« les procès-verbaux ») : les sources citées. */
+  sources: { url: string; quoi: string }[];
   /** Pourquoi le site n'est pas lu : son robots.txt refuse les robots, ou ceux d'intelligence artificielle. */
   bloque: '' | 'robots' | 'robots-ia';
   liste: DeliberationLue[];
+  /** Les séances, de la plus récente à la plus ancienne. */
+  seances: SeanceConseil[];
   maj: string;
 }
 
@@ -2055,15 +2080,28 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
   const x = d?.c[c.code];
   if (!d || !x || (!x.d.length && !x.bloque)) return null;
   const RESULTATS = { u: 'unanimite', a: 'adoptee', r: 'rejetee', w: 'retiree' } as const;
+  // Les documents de chaque séance : la date que l'émission porte, sinon celle des délibérations qui y renvoient.
+  const seanceDoc = x.docs.map(([, , s]) => s ?? '');
+  for (const l of x.d) if (!seanceDoc[l[7]]) seanceDoc[l[7]] = l[0];
+  const indexDe = (seance: string, nature: string) => x.docs.findIndex((t, i) => t[1] === nature && seanceDoc[i] === seance);
+  const docDe = (seance: string, nature: string) => x.docs[indexDe(seance, nature)]?.[0] ?? '';
+  const documentDe = (seance: string, nature: string): DocumentSeance | null => {
+    const t = x.docs[indexDe(seance, nature)];
+    return t ? { url: t[0], enLigne: t[3] ?? '', anterieur: t[4] ?? '' } : null;
+  };
+  const dates = [...new Set([...x.d.map((l) => l[0]), ...seanceDoc.filter(Boolean)])].sort().reverse();
   return {
     page: x.page,
+    sources: (x.sources ?? [[x.page, 'ses délibérations']]).map(([url, quoi]) => ({ url, quoi })),
     bloque: x.bloque,
     liste: x.d.map(([seance, numero, famille, objet, resume, resultat, voix, doc, page]) => ({
       seance, numero, famille: d.familles[famille] ?? '', objet, resume,
       resultat: RESULTATS[resultat as keyof typeof RESULTATS] ?? '',
       voix: voix ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
       url: x.docs[doc]?.[0] ?? '', document: x.docs[doc]?.[1] === 'l' ? 'liste' : 'proces-verbal', page,
+      pv: docDe(seance, 'p'),
     })),
+    seances: dates.map((date, i) => ({ date, suivante: i ? dates[i - 1] : '', n: x.d.filter((l) => l[0] === date).length, pv: documentDe(date, 'p'), liste: documentDe(date, 'l') })),
     maj: d.maj,
   };
 }
