@@ -238,8 +238,26 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
           n’y sont pas, sauf ce que l’État leur verse.
         </p>
 
+        {/* Les onglets : une catégorie à la fois. Sans JavaScript, la barre reste cachée et la page entière. */}
+        <div class="c-onglets ap-onglets" data-ap-onglets hidden>
+          <div class="c-onglets-barre" role="tablist" aria-label="Les catégories de l’argent public">
+            {[
+              ['credits', 'Les missions'],
+              ['taxes', 'Les taxes affectées'],
+              ['fiscales', 'Les dépenses fiscales'],
+              ['execution', 'Le voté et l’exécuté'],
+              ['fonction', 'Par fonction'],
+              ['lire', 'Lire ces chiffres'],
+            ].map(([id, nom]) => (
+              <button type="button" role="tab" class="c-onglet" id={`ap-onglet-${id}`} data-ap-onglet={id} aria-selected="false" tabindex="-1">
+                <span class="c-onglet-nom">{nom}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
         {/* La barre « Montrer » ne colle qu’à l’explorateur : crédits, taxes affectées, dépenses fiscales. */}
-        <div class="b-explorateur">
+        <div class="b-explorateur" data-ap="credits taxes fiscales">
         <fieldset class="b-choix">
           <legend>Montrer</legend>
           {EXERCICES.map((e, i) => (
@@ -250,6 +268,7 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
           ))}
         </fieldset>
 
+        <div data-ap="credits">
         <h2 class="badge" id="credits">Les crédits, mission par mission</h2>
         <p class="mesure">
           {`${b.credits.length} missions, rangées de la plus grosse à la plus petite pour l’exercice choisi. Ouvrir une mission montre ses programmes, et un programme ses actions. Le ministère d’un programme est celui que nomment les comptes de l’État de ${b.anneeMinisteres ?? 'l’exercice le plus récent'}.`}
@@ -344,7 +363,9 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             {`Le fichier retranche aussi du total une ligne négative qu’il nomme « ${r.nom} », sans la détailler : ${trois(r.v).toLowerCase()}. Les totaux en tête de page en tiennent compte.`}
           </p>
         ))}
+        </div>
 
+        <div data-ap="taxes">
         <h2 class="badge" id="taxes-affectees">Les taxes affectées</h2>
         <p class="mesure">
           {`Des impôts dont le produit va directement à un organisme — une agence, un établissement public —, sans passer par les missions, dans la limite d’un plafond fixé par la loi de finances. ${b.taxes.length} organismes en reçoivent.`}
@@ -374,7 +395,9 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             </li>
           ))}
         </ul>
+        </div>
 
+        <div data-ap="fiscales">
         <h2 class="badge" id="depenses-fiscales">Les dépenses fiscales</h2>
         <p class="mesure">
           {`Les exonérations, réductions et crédits d’impôt : de l’argent que l’État ne perçoit pas plutôt que de l’argent qu’il verse. Leur coût est une estimation — chiffré pour ${N - 2}, prévu pour ${N - 1} et ${N} —, à comportements inchangés, et il ne s’ajoute pas aux crédits : supprimer une mesure ne rapporterait pas forcément ce montant. La direction du Budget en analyse ${b.fiscales.reduce((s, f) => s + f.mesures.length, 0)}, pour ${montant(totalFiscales(2))} prévus en ${N}. Ici, par impôt.`}
@@ -417,14 +440,15 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             </li>
           ))}
         </ul>
+        </div>
 
         </div>
 
         {ex && figures.length > 0 && (
-          <section id="vote-execute" class="ve">
+          <section id="vote-execute" class="ve" data-ap="execution">
             <h2 class="badge">Le voté et l’exécuté, année par année</h2>
             <p class="mesure">
-              {`Ce que la loi de finances initiale prévoyait, et ce que l’État a réellement dépensé ou perçu, de ${premiere} à ${derniere}, d’après les situations mensuelles budgétaires de l’État. Ce sont les chiffres de sa comptabilité budgétaire — le solde, les dépenses nettes du budget général par nature, les prélèvements sur recettes, les recettes par impôt —, pas le périmètre des dépenses présenté plus haut : ils ne s’additionnent pas avec les montants par mission.`}
+              {`Ce que la loi de finances initiale prévoyait, et ce que l’État a réellement dépensé ou perçu, de ${premiere} à ${derniere}, d’après les situations mensuelles budgétaires de l’État. Ce sont les chiffres de sa comptabilité budgétaire — le solde, les dépenses nettes du budget général par nature, les prélèvements sur recettes, les recettes par impôt —, pas le périmètre des dépenses de l’onglet « Les missions » : ils ne s’additionnent pas avec les montants par mission.`}
             </p>
             <div class="ve-choix">
               <label for="ve-ligne">Ligne</label>
@@ -474,7 +498,7 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
         )}
 
         {bp && anneePlrg && ecarts.length > 0 && (
-          <section id="par-programme" class="ve">
+          <section id="par-programme" class="ve" data-ap="execution">
             <h2 class="badge">Le voté et l’exécuté, programme par programme</h2>
             <p class="mesure">
               {`Entre le vote de la loi de finances et la fin de l’année, les crédits d’un programme bougent : une loi rectificative, des reports de l’année précédente, des virements, des fonds de concours ; puis une part est annulée ou reportée, et le reste est dépensé. Le chemin de chaque programme, de ${bp.annees[0]} à ${anneePlrg}, d’après les projets de loi qui arrêtent les comptes de l’année : leurs annexes donnent toutes les étapes depuis ${plrgDepuis} ; avant, la synthèse des rapports annuels de performances ne donne que le voté et le dépensé.`}
@@ -566,10 +590,10 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
         )}
 
         {df && (
-          <section id="par-fonction">
+          <section id="par-fonction" data-ap="fonction">
             <h2 class="badge">Toute la dépense publique, fonction par fonction</h2>
             <p class="mesure">
-              {`Au-delà du budget de l’État : ce que dépensent toutes les administrations publiques — l’État, ses organismes, les collectivités et la Sécurité sociale —, rangé par fonction selon la classification internationale des fonctions des administrations publiques. En ${dfAnnee}, ${md(df.total[dfK])}, soit ${pc1(partPib(df.total[dfK], dfK))} du produit intérieur brut. Ce sont les comptes nationaux de l’INSEE : un autre périmètre et une autre comptabilité que les crédits plus haut, qui ne s’additionnent pas avec eux. Les versements d’une administration à une autre n’y sont comptés qu’une fois, chez celle qui dépense.`}
+              {`Au-delà du budget de l’État : ce que dépensent toutes les administrations publiques — l’État, ses organismes, les collectivités et la Sécurité sociale —, rangé par fonction selon la classification internationale des fonctions des administrations publiques. En ${dfAnnee}, ${md(df.total[dfK])}, soit ${pc1(partPib(df.total[dfK], dfK))} du produit intérieur brut. Ce sont les comptes nationaux de l’INSEE : un autre périmètre et une autre comptabilité que les crédits de l’onglet « Les missions », qui ne s’additionnent pas avec eux. Les versements d’une administration à une autre n’y sont comptés qu’une fois, chez celle qui dépense.`}
             </p>
             <ul class="b-liste">
               {dfFonctions.map((f) => {
@@ -620,6 +644,7 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
           </section>
         )}
 
+        <div data-ap="lire">
         <h2 class="badge" id="lire">Lire ces chiffres</h2>
         <ul class="mesure">
           <li>
@@ -641,7 +666,7 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
           <li>
             <strong>Ce qui n’y est pas.</strong> La charge de la dette, les remboursements et dégrèvements
             d’impôts, les budgets de la Sécurité sociale et des collectivités. Le voté et l’exécuté d’une même
-            année sont plus haut, sur l’autre périmètre de la comptabilité budgétaire.
+            année sont dans l’onglet « Le voté et l’exécuté », sur l’autre périmètre de la comptabilité budgétaire.
           </li>
           <li>
             <strong>Une seule échelle.</strong> Toutes les barres de la page se mesurent à la même règle, des
@@ -703,17 +728,22 @@ const NOTES: Record<string, string> = { 'ε': 'moins de 0,5 M€', nc: `non chif
             {' : la dotation globale de fonctionnement parmi les prélèvements sur recettes.'}
           </li>
         </ul>
+        </div>
       </div>
     )}
   </div>
 </Base>
 
 <script>
-  // Une ancre (#programme-152, #psr-collectivites) ouvre la ligne qu'elle vise, et celles qui la contiennent.
+  import { brancherOngletsArgent } from '../client/onglets-argent.ts';
+  const montrerOnglet = brancherOngletsArgent();
+
+  // Une ancre (#programme-152, #psr-collectivites) ouvre l'onglet qui la contient, la ligne qu'elle vise, et celles qui la contiennent.
   function ouvrir() {
     const id = decodeURIComponent(location.hash.slice(1));
     const cible = id ? document.getElementById(id) : null;
-    if (!cible) return;
+    if (!cible) return montrerOnglet(id);
+    montrerOnglet(cible);
     for (let e: HTMLElement | null = cible; e; e = e.parentElement) if (e instanceof HTMLDetailsElement) e.open = true;
     cible.scrollIntoView();
   }

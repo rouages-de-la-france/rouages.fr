@@ -110,6 +110,33 @@ function demarrer(reseau: Reseau) {
   /** Sur la carte de l'économie : la filière retenue par le filtre, ou toutes. */
   const filiereDemandee = new URL(location.href).searchParams.get('filiere');
   let filiere: string | null = reseau.filieres?.some((f) => f.id === filiereDemandee) ? filiereDemandee : null;
+  /**
+   * Sur la carte des acteurs publics : les étages montrés. Elle s'ouvre sur
+   * l'État seul — tout montrer d'un coup noyait le lecteur —, et chacun ajoute
+   * les étages qu'il veut ; « Tout afficher » et « L'État seul » y ramènent.
+   * L'adresse garde le choix (`?etages=etat,region`, ou `tout`).
+   */
+  const etagesCarte = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => c.echelon as string);
+  const ETAGE_INITIAL = etagesCarte.includes('etat') ? ['etat'] : etagesCarte;
+  const etagesDemandes = new URL(location.href).searchParams.get('etages');
+  let etages = new Set<string>(
+    etagesDemandes === 'tout' ? etagesCarte : (etagesDemandes ?? '').split(',').filter((e) => etagesCarte.includes(e)),
+  );
+  if (etages.size === 0) etages = new Set(ETAGE_INITIAL);
+  const toutesLesEtages = () => etages.size >= etagesCarte.length;
+  /** L'étage d'une position : la colonne la plus proche. */
+  const etageDe = (x: number) => {
+    let meilleur = '';
+    let ecart = Infinity;
+    for (const c of reseau.carte.colonnes) {
+      if (Math.abs(c.x - x) < ecart) {
+        ecart = Math.abs(c.x - x);
+        meilleur = c.echelon;
+      }
+    }
+    return meilleur;
+  };
+  const etageVisible = (x: number) => reseau.filieres !== undefined || toutesLesEtages() || etages.has(etageDe(x));
 
   /* ---------------------------------------------------------------- *
    * Fabrication d'éléments SVG
@@ -343,6 +370,31 @@ function demarrer(reseau: Reseau) {
     history.replaceState(history.state, '', url);
     if (etat.mode === 'carte') rendreCarte();
   }
+  const boutonsEtage = [...document.querySelectorAll<HTMLButtonElement>('.filtre-etage')];
+  function choisirEtages(choix: Iterable<string>) {
+    etages = new Set(choix);
+    if (etages.size === 0) etages = new Set(ETAGE_INITIAL);
+    for (const b of boutonsEtage) b.setAttribute('aria-pressed', String(etages.has(b.dataset.etage!)));
+    const url = new URL(location.href);
+    const initial = etages.size === ETAGE_INITIAL.length && ETAGE_INITIAL.every((e) => etages.has(e));
+    if (initial) url.searchParams.delete('etages');
+    else url.searchParams.set('etages', toutesLesEtages() ? 'tout' : etagesCarte.filter((e) => etages.has(e)).join(','));
+    history.replaceState(history.state, '', url);
+    rendreCarte();
+  }
+  for (const b of boutonsEtage) {
+    b.setAttribute('aria-pressed', String(etages.has(b.dataset.etage!)));
+    b.addEventListener('click', () => {
+      const choix = new Set(etages);
+      if (choix.has(b.dataset.etage!)) choix.delete(b.dataset.etage!);
+      else choix.add(b.dataset.etage!);
+      choisirEtages(choix);
+    });
+  }
+  for (const b of document.querySelectorAll<HTMLButtonElement>('.raccourci-etages')) {
+    b.addEventListener('click', () => choisirEtages(b.dataset.etages === 'tout' ? etagesCarte : ETAGE_INITIAL));
+  }
+
   for (const b of boutonsFiliere) {
     b.setAttribute('aria-pressed', String((b.dataset.filiere || null) === filiere));
     b.addEventListener('click', () => {
@@ -411,8 +463,6 @@ function demarrer(reseau: Reseau) {
     rallumer();
     const carte = carteActive();
     const { colonnes, aretes, hautNoeuds } = carte;
-    cadrerCarte();
-    appliquerVue();
 
     toile.append(defsFleches());
     const gBandes = el('g', { class: 'couche-bandes' });
@@ -423,6 +473,7 @@ function demarrer(reseau: Reseau) {
     // l'en-tête. Les pointillés disent « présent ici, mais relève d'ailleurs » ;
     // les branches du pouvoir subdivisent la boîte de l'État.
     for (const k of carte.boites) {
+      if (!etageVisible(k.x + k.l / 2)) continue;
       gBandes.append(
         el('rect', {
           class: `c-boite c-boite--${k.style}`,
@@ -441,6 +492,7 @@ function demarrer(reseau: Reseau) {
       }
     }
     colonnes.forEach((col) => {
+      if (!etageVisible(col.x)) return;
       const t = el('text', { class: 'c-colonne', x: col.x, y: hautNoeuds - 12, 'text-anchor': 'middle', ...(col.filiere ? { 'data-filiere': col.filiere } : {}) });
       t.textContent = col.libelle;
       gBandes.append(t);
@@ -458,6 +510,7 @@ function demarrer(reseau: Reseau) {
     } else {
       for (const n of reseau.noeuds) {
         if (n.type !== 'acteur' || n.x === undefined || n.y === undefined) continue;
+        if (!etageVisible(n.x)) continue;
         boites.set(n.id, { noeud: n, x: n.x, y: n.y, l: largeurPastille(n.court), h: 34 });
       }
     }
@@ -498,6 +551,9 @@ function demarrer(reseau: Reseau) {
       gNoeuds.append(g);
     }
     toile.append(gBandes, gAretes, gNoeuds);
+    // Cadré une fois dessiné : avec une partie des étages, sur ce qui est montré.
+    cadrerCarte();
+    appliquerVue();
     appliquerFiliere();
     retour?.setAttribute('hidden', '');
     ecrirePanneauAccueil();
@@ -899,7 +955,7 @@ function demarrer(reseau: Reseau) {
         'p-intro',
         reseau.filieres
           ? 'La première colonne réunit les organismes publics que les circuits croisent ; chaque autre colonne est une filière, chaque boîte un circuit, ses acteurs dans l’ordre des étapes. Un trait relie chaque acteur au suivant. Choisissez une filière pour ne garder qu’elle.'
-          : 'Chaque colonne est un échelon, chaque pastille un acteur. Une boîte réunit une entité — la commune, la région, l’État, l’Union — et ses organes : l’en-tête est l’entité elle-même ; en pointillés, ce qui relève d’une autre colonne mais agit dans celle-ci. Survolez une famille de relations dans la légende pour ne garder qu’elle ; survolez un acteur pour ne garder que son voisinage.',
+          : 'La carte s’ouvre sur l’État ; les « Étages » au-dessus ajoutent l’Europe, la région, le département, l’intercommunalité, la commune — ou tout à la fois. Chaque colonne est un échelon, chaque pastille un acteur. Une boîte réunit une entité — la commune, la région, l’État, l’Union — et ses organes : l’en-tête est l’entité elle-même ; en pointillés, ce qui relève d’une autre colonne mais agit dans celle-ci. Survolez une famille de relations dans la légende pour ne garder qu’elle ; survolez un acteur pour ne garder que son voisinage.',
       ),
       ligne('p', 'p-intro', 'Cliquez sur un acteur pour déplier ses rouages.'),
     );
@@ -1308,6 +1364,11 @@ function demarrer(reseau: Reseau) {
     const carte = carteActive();
     const { largeur, hauteur, colonnes } = carte;
     const r = toile.getBoundingClientRect();
+    if (!reseau.filieres && !toutesLesEtages() && r.width >= 760) {
+      // Une partie des étages : le cadre se resserre sur eux.
+      cadrerSurContenu();
+      return;
+    }
     if (r.width >= 760 || r.width === 0) {
       // Cadré sur ce qui est réellement dessiné : la hauteur nominale de la
       // carte inclut des marges que personne n'a besoin de voir.
@@ -1317,7 +1378,8 @@ function demarrer(reseau: Reseau) {
     }
     const l = 620;
     const h = l * (r.height / r.width);
-    const cible = colonnes.find((c) => c.echelon === 'commune') ?? colonnes[colonnes.length - 1];
+    const montrees = reseau.filieres ? colonnes : colonnes.filter((c) => etages.has(c.echelon) || toutesLesEtages());
+    const cible = montrees.find((c) => c.echelon === 'commune') ?? montrees.find((c) => c.echelon === 'etat') ?? montrees[0] ?? colonnes[colonnes.length - 1];
     vue = { x: cible.x - l / 2, y: hauteur / 2 - h / 2, l, h };
   }
 

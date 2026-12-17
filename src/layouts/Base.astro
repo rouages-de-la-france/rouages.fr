@@ -147,26 +147,55 @@ const datesDonnees = ingestion
     </script>
 
     {!plein && (
-      <footer>
-        <p>
-          Rouages ne réécrit pas ce que Wikipédia, Légifrance ou l’open data
-          disent déjà&nbsp;: il montre les liens entre eux. Ce site n’est ni une
-          source de droit, ni un conseil juridique.
-        </p>
-        <p>
-          Contenu sous licence CC BY-SA 4.0, données publiques sous Licence
-          Ouverte. Chaque nœud porte sa date de vérification.
-          <a href="/a-propos">À propos</a> · <a href="/nouveautes">Nouveautés</a> · <a href="/sources">Les sources</a> · <a href="/mentions">Mentions légales</a>.
-        </p>
-        <p>
-          Une erreur&nbsp;? <a href="/signaler">Signalez-la</a> — les référentiels
-          ont des trous, et vous connaissez peut-être votre commune mieux qu’eux.
-          Une source à suggérer, un avis&nbsp;: <a href="/participer">participez</a>.
-        </p>
-        <p class="pied-versions">
-          Site déployé le {jourParis(version.construit)}{version.commit && <> (version <a href={`${DEPOT}/commit/${version.commit}`} rel="noopener">{version.commit.slice(0, 7)}</a>)</>}{datesDonnees}.
-          <a href="/methode#mises-a-jour">Ce que disent ces dates</a>.
-        </p>
+      <footer class="pied">
+        <div class="pied-int">
+          <div class="pied-marque">
+            <p class="pied-nom">Rouages</p>
+            <p>
+              Rouages ne réécrit pas ce que Wikipédia, Légifrance ou l’open data
+              disent déjà&nbsp;: il montre les liens entre eux. Ce site n’est ni une
+              source de droit, ni un conseil juridique.
+            </p>
+          </div>
+          <nav class="pied-colonne" aria-labelledby="pied-explorer">
+            <p class="pied-titre" id="pied-explorer">Explorer</p>
+            <ul>
+              <li><a href="/fonctionnement">Le fonctionnement des institutions</a></li>
+              <li><a href="/chez-moi">Les données de chez moi</a></li>
+              <li><a href="/argent-public">L’argent public</a></li>
+              <li><a href="/simulateurs">Les simulateurs</a></li>
+              <li><a href="/glossaire">Le glossaire</a></li>
+            </ul>
+          </nav>
+          <nav class="pied-colonne" aria-labelledby="pied-comprendre">
+            <p class="pied-titre" id="pied-comprendre">Comprendre le site</p>
+            <ul>
+              <li><a href="/a-propos">À propos</a></li>
+              <li><a href="/methode">La méthode</a></li>
+              <li><a href="/sources">Les sources</a></li>
+              <li><a href="/nouveautes">Les nouveautés</a> · <a href="/nouveautes.xml">flux Atom</a></li>
+            </ul>
+          </nav>
+          <nav class="pied-colonne" aria-labelledby="pied-contribuer">
+            <p class="pied-titre" id="pied-contribuer">Contribuer</p>
+            <ul>
+              <li><a href="/signaler">Signaler une erreur</a></li>
+              <li><a href="/participer">Participer, suggérer une source</a></li>
+              <li><a href={DEPOT} rel="noopener">Le code source</a></li>
+              <li><a href="/remerciements">Remerciements</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="pied-bas">
+          <p>
+            Contenu sous licence CC BY-SA 4.0, données publiques sous Licence
+            Ouverte. Chaque nœud porte sa date de vérification. <a href="/mentions">Mentions légales</a>.
+          </p>
+          <p class="pied-versions">
+            Site déployé le {jourParis(version.construit)}{version.commit && <> (version <a href={`${DEPOT}/commit/${version.commit}`} rel="noopener">{version.commit.slice(0, 7)}</a>)</>}{datesDonnees}.
+            <a href="/methode#mises-a-jour">Ce que disent ces dates</a>.
+          </p>
+        </div>
       </footer>
     )}
   </body>

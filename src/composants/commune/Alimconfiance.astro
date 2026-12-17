@@ -33,23 +33,30 @@ const jour = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR
     <p class="mesure">
       {`${entier(n)} établissement${n > 1 ? 's' : ''} alimentaire${n > 1 ? 's' : ''} contrôlé${n > 1 ? 's' : ''} depuis un an dans la commune. Niveau d’hygiène du dernier contrôle : ${resume}.`}
     </p>
-    <details class="p-service-groupe" open={n <= 8}>
-      <summary class="p-service-famille">{`Les ${entier(n)} contrôle${n > 1 ? 's' : ''}, du plus récent au plus ancien`}</summary>
-      <ul class="c-structures">
-        {a.controles.map((c) => (
-          <li>
-            <a href={`${FICHE}${c.siren}`}>{c.nom ?? `SIREN ${c.siren}`}</a>
-            {` — ${c.activite.toLowerCase()} · contrôlé le ${jour(c.date)} · niveau d’hygiène ${c.libelle.toLowerCase()}`}
-          </li>
-        ))}
-      </ul>
-      {seuls && (
-        <p class="c-station-detail">
-          Un établissement montré par son seul numéro SIREN est tenu par un entrepreneur individuel qui a demandé que son nom
-          ne soit pas diffusé, ou que le répertoire des entreprises ne permet pas de nommer.
-        </p>
-      )}
-    </details>
+    <div class="cpt-defile" tabindex="0" role="region" aria-label="Les contrôles sanitaires — le tableau défile sur les petits écrans">
+      <table class="v-tableau sp-tableau">
+        <caption>{`Les ${entier(n)} contrôle${n > 1 ? 's' : ''}, du plus récent au plus ancien`}</caption>
+        <thead>
+          <tr><th scope="col">Établissement</th><th scope="col">Activité</th><th scope="col">Contrôlé le</th><th scope="col">Niveau d’hygiène</th></tr>
+        </thead>
+        <tbody>
+          {a.controles.map((c) => (
+            <tr>
+              <th scope="row"><a href={`${FICHE}${c.siren}`}>{c.nom ?? `SIREN ${c.siren}`}</a></th>
+              <td>{c.activite}</td>
+              <td>{jour(c.date)}</td>
+              <td>{c.libelle}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {seuls && (
+      <p class="c-station-detail">
+        Un établissement montré par son seul numéro SIREN est tenu par un entrepreneur individuel qui a demandé que son nom
+        ne soit pas diffusé, ou que le répertoire des entreprises ne permet pas de nommer.
+      </p>
+    )}
   </>
 )}
 <p class="p-strate">

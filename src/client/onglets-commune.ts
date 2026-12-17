@@ -8,6 +8,7 @@
  *
  * Chaque bloc ne montre d'abord que son premier constat ; le reste se déplie
  * par « Tout le bloc », et s'ouvre seul quand une recherche ou un lien y mène.
+ * Ce qui se déplie avec le bloc ne se replie pas une seconde fois.
  *
  * Un lien vers un bloc (`#risques`), depuis le sommaire, « L'essentiel » ou
  * une adresse partagée, ouvre l'onglet qui le contient avant d'y descendre.
@@ -75,6 +76,11 @@ if (conteneur && carte) {
       suite.append(...reste);
     } else tete.after(bouton);
     bouton.after(suite);
+    // Un seul repli par bloc : qui a demandé « Tout le bloc » voit tout, sans
+    // avoir à rouvrir une liste repliée dedans. Restent fermés les encadrés de
+    // sources, les tableaux qui doublent un graphique, et ce qui le demande
+    // (`data-replie`).
+    for (const d of suite.querySelectorAll<HTMLDetailsElement>(':scope > details:not(.sm):not(.pyr-tableau):not([data-replie])')) d.open = true;
     const pli: Pli = { bouton, caches: [suite, ...lignesCachees], titre: section.querySelector('h2')?.textContent?.trim() ?? '' };
     for (const e of pli.caches) {
       pliDe.set(e, pli);

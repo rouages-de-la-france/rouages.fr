@@ -15,6 +15,34 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: fonctionnement-etages
+  date: 2026-12-17
+  genre: page
+  titre: La carte des institutions s’ouvre sur l’État
+  texte: >-
+    La carte du fonctionnement des institutions ne montre d’abord que l’État.
+    Les boutons « Étages » ajoutent l’Europe, la région, le département,
+    l’intercommunalité ou la commune. « Tout afficher » et « L’État seul » y
+    ramènent, et l’adresse de la page garde le choix fait.
+  lien: /fonctionnement
+- id: argent-public-onglets
+  date: 2026-12-17
+  genre: page
+  titre: L’argent public, par onglets
+  texte: >-
+    La page de l’argent public se lit par onglets : les missions, les taxes
+    affectées, les dépenses fiscales, le voté et l’exécuté, la dépense par
+    fonction. Elle ne les empile plus les uns sous les autres.
+  lien: /argent-public
+- id: commune-un-seul-repli
+  date: 2026-12-17
+  genre: page
+  titre: "Pages de commune : un seul clic pour tout un bloc"
+  texte: >-
+    Sur la page d’une commune, « Tout le bloc » montre le bloc en entier,
+    sans liste à rouvrir à l’intérieur. Les équipements sportifs, les
+    contrôles sanitaires et les entreprises RGE se lisent en tableaux. Le pied
+    de page est rangé en colonnes.
 - id: aides-locales-rhone-isere-decembre
   date: 2026-12-14
   genre: donnees

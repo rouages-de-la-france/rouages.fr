@@ -87,6 +87,17 @@ const parEchelon = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => ({
     <button type="button" class="plat rond" id="zoom-plus" aria-label="Zoomer">+</button>
     <button type="button" class="plat" id="ajuster">Recadrer</button>
   </span>
+  {/* Les étages : la carte s'ouvre sur l'État seul, et on ajoute ceux qu'on veut voir. */}
+  {!reseau.filieres && (
+    <fieldset class="legende filtres-etages">
+      <legend>Étages</legend>
+      <button type="button" class="cle raccourci-etages" data-etages="etat">L’État seul</button>
+      {reseau.carte.colonnes.map((c) => (
+        <button type="button" class="cle filtre-etage" data-etage={c.echelon} aria-pressed={c.echelon === 'etat' ? 'true' : 'false'}>{c.libelle}</button>
+      ))}
+      <button type="button" class="cle raccourci-etages" data-etages="tout">Tout afficher</button>
+    </fieldset>
+  )}
   {reseau.filieres && (
     <fieldset class="legende filtres-filiere">
       <legend>Filières</legend>
