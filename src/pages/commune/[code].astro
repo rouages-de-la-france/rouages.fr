@@ -147,6 +147,9 @@ import ActesPrefecture from '../../composants/commune/ActesPrefecture.astro';
 import DeliberationsLues from '../../composants/commune/DeliberationsLues.astro';
 import LogementBref from '../../composants/commune/LogementBref.astro';
 import { complementsVie, ouverture, zfe } from '../../modele/fiche-vie.ts';
+import { parDepartement } from '../../modele/fiche-commune.ts';
+const circosDep = parDepartement<{ scrutin: string; c: Record<string, [string, 'ok' | 'absent' | 'sans'][]> }>('circonscriptions');
+const cantonsDep = parDepartement<{ c: Record<string, [string, string, string, 'ok' | 'nom' | 'absent' | 'sans', string?]> }>('cantons');
 
 export function getStaticPaths() {
   // `ROUAGES_DEPS` restreint la génération à quelques départements : engendrer
@@ -336,6 +339,16 @@ const PLAFOND_JOURNAL = 40;
 const faits = journalCommune(commune, PLAFOND_JOURNAL).length;
 
 const region = meta?.regions?.[commune.dep];
+const codeRegion = meta?.codesRegion?.[commune.dep];
+// Le canton (COG de l'INSEE), recoupé avec le répertoire des élus : `scripts/cantons-emettre.ts`.
+const canton = cantonsDep.get(commune.dep)?.c[commune.code] ?? null;
+// La circonscription (législatives 2024, recoupée avec le répertoire des élus) : `scripts/circonscriptions-emettre.ts`.
+const circos = circosDep.get(commune.dep)?.c[commune.code] ?? [];
+const nCirco = (code: string) => {
+  const n = Number(code.slice(-2));
+  return n === 1 ? '1re' : `${n}e`;
+};
+const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`;
 // « 1er adjoint au Maire » → « 1er adjoint » ; « Maire délégué » reste tel quel.
 /** « 13eme Vice-président du conseil communautaire » → « 13e vice-président du conseil communautaire ». */
 const siegeCc = (f: string) => {
@@ -392,7 +405,8 @@ const sommaire: [string, string, unknown][] = [
   ['election', 'L’élection', plus.scrutin],
   ['conseil', 'Le conseil', fiche?.conseil && fiche.conseil.elus > 0],
   ['votes', 'Les votes nationaux', vie.votes],
-  ['qui-exerce', 'Qui exerce quoi', lignes.length > 0],
+  ['qui-exerce', 'Les structures', !!fiche && fiche.structures.length > 0],
+  ['competences', 'Qui exerce quoi', lignes.length > 0],
   ['financeurs', 'Qui la finance', plus.finances || vie.investissement || vie.europe],
   ['comptes', 'Ses comptes', plus.finances],
   ['dotations', 'Les dotations de l’État', vie.dotations],
@@ -486,7 +500,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   // un onglet lui aussi, ouvert d'abord : la barre arrive sous le nom de la
   // commune, sans qu'il faille descendre pour la trouver.
   { id: 'apercu', nom: 'En bref', blocs: ['apercu'] },
-  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons', 'prefecture', 'deliberations', 'conseil-vote'] },
+  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'competences', 'echelons', 'prefecture', 'deliberations', 'conseil-vote'] },
   {
     id: 'argent',
     nom: 'L’argent',
@@ -527,10 +541,13 @@ const COURT: Record<string, string> = {
 const familleDe = new Map(FAMILLES.flatMap((f) => f.blocs.map((b) => [b, f.id] as const)));
 const famillesPresentes = FAMILLES.map((f) => ({ ...f, n: entrees.filter(([id]) => familleDe.get(id) === f.id).length })).filter((f) => f.n > 0 || f.id === 'apercu');
 const eau = plus.eau && plus.eau.prix !== null ? plus.eau : null;
+// La taxe d'enlèvement des ordures ménagères par habitant, pour la ligne « Déchets ménagers ».
+const teom = plus.fluxPercus.find((f) => /ordures/i.test(f.nom)) ?? null;
 // Rouages Pro collecte les financements de tous les départements depuis le
 // 17 novembre 2026 (`scripts/financements-emettre.ts` du dépôt pro) : pas les
 // collectivités d'outre-mer hors départements (975, 977, 978, 98x).
 const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
+import Synonymes from '../../composants/Synonymes.astro';
 ---
 
 <Base
@@ -540,7 +557,32 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
   section="chez-moi"
 >
   <div class="page page--etroite">
-    <p class="badge">Commune · {commune.depNom}{region ? ` · ${region}` : ''}</p>
+    {/* Un fil vers les échelons au-dessus, comme sur la page de l'intercommunalité. */}
+    <p class="badge">
+      Commune · <a href={pageDep}>{commune.depNom}</a>
+      {region && (codeRegion ? <>{' · '}<a href={`/region/${codeRegion}`}>{region}</a></> : ` · ${region}`)}
+    </p>
+    {(canton || circos.length > 0) && (
+      <p class="c-canton">
+        {canton && (canton[2] !== 'C'
+          ? 'Pour l’INSEE, la commune s’étend sur plusieurs cantons : ses conseillers départementaux dépendent du quartier.'
+          : canton[3] === 'ok'
+            ? <>Canton de <a href={`${pageDep}#canton-${canton[0]}`}>{canton[1]}</a> — ses conseillers départementaux.</>
+            : canton[3] === 'nom'
+              ? <>{`Canton de ${canton[1]} selon l’INSEE, « ${canton[4]} » selon le répertoire national des élus : les deux sources ne l’écrivent pas de la même façon. `}<a href={`${pageDep}#canton-${canton[0]}`}>Ses conseillers départementaux</a>.</>
+              : canton[3] === 'absent'
+                ? `Canton de ${canton[1]} selon l’INSEE ; le répertoire national des élus ne lui connaît pas de conseiller départemental.`
+                : `Canton de ${canton[1]} selon l’INSEE.`)}
+        {circos.length > 0 && (
+          <>
+            {canton && ' '}
+            {circos.length === 1
+              ? <>{`${nCirco(circos[0][0])} circonscription législative`} — <a href={`${pageDep}#deputes`}>{'son député'}</a>{circos[0][1] === 'absent' ? ', que le répertoire national des élus ne connaît pas sous ce code' : ''}.</>
+              : <>{`Partagée entre ${circos.length} circonscriptions législatives (${circos.map(([c]) => nCirco(c)).join(', ')}) — `}<a href={`${pageDep}#deputes`}>leurs députés</a>.</>}
+          </>
+        )}
+      </p>
+    )}
     <h1>{commune.nom}</h1>
     <p class="resume">
       {commune.population.toLocaleString('fr-FR')} habitants · code postal {commune.cp} ·
@@ -584,13 +626,14 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       </nav>
     )}
     <script is:inline type="application/json" id="familles-commune" set:html={JSON.stringify(Object.fromEntries(familleDe))} />
+    <Synonymes />
     <script>
       import '../../client/onglets-commune.ts';
     </script>
 
     <section id="apercu">
       <h2 class="visuellement-cache">En bref</h2>
-    <Questions presents={new Set(entrees.map(([id]) => id))} />
+    <Questions presents={new Set([...entrees.map(([id]) => id), ...(fiche?.maire ? ['elus'] : [])])} />
 
     {carte && <CarteSituation carte={carte} nom={commune.nom} depNom={commune.depNom} />}
 
@@ -601,7 +644,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     <Frise jalons={jalons} />
 
     {fiche?.maire && (
-      <p class="p-maire">
+      <p class="p-maire" id="elus">
         <span class="p-maire-fonction">Maire</span>
         <span class="p-maire-nom">{fiche.maire.prenom} {fiche.maire.nom}</span>
         {moisAnnee(fiche.maire.depuis) && (
@@ -766,16 +809,44 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     )}
 
     {lignes.length > 0 && (
-      <section>
+      <section id="competences">
         <h2 class="badge">Qui exerce quoi, ici</h2>
         <dl class="c-verdicts">
           {lignes.map((l) => (
-            <div>
+            <div id={`exerce-${l.noeud.id}`}>
               <dt><a href={`/n/${l.noeud.id}`}><Glose texte={l.noeud.court} /></a></dt>
               <dd>
                 <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
                 {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
                 {l.reserve && <span class="c-reserve">{l.reserve}</span>}
+                {l.noeud.id === 'dechets-menagers' && fiche && (() => {
+                  // BANATIC distingue la collecte (2080) et le traitement (2085),
+                  // souvent confiés à deux structures différentes (décision du
+                  // 17 décembre 2026). On nomme ce que le registre déclare, sans
+                  // trancher quand deux structures déclarent la même chose.
+                  const qui = (code: string) => fiche.structures.filter((s) => s.codes.includes(code)).map((s) => s.nom);
+                  const parts: [string, string[]][] = [['Collecte', qui('2080')], ['Traitement', qui('2085')]];
+                  if (parts.every(([, n]) => n.length === 0)) return null;
+                  return (
+                    <span class="c-incise c-dechets-parts">
+                      {parts.map(([quoi, noms], i) => (
+                        <>{i > 0 && ' · '}<strong>{quoi}</strong>{' : '}{noms.length > 0 ? <Glose texte={noms.join(', ')} /> : 'aucune structure déclarée au registre'}</>
+                      ))}{parts.some(([, n]) => n.length > 1) && <>. Plusieurs structures la déclarent au registre&nbsp;: une intercommunalité peut l’avoir transférée à un syndicat, sur tout ou partie de son territoire.</>}
+                    </span>
+                  );
+                })()}
+                {l.noeud.id === 'dechets-menagers' && (fiche?.fiscalite || teom) && (
+                  // Qui ramasse, et ce que ça coûte : la réponse était dans
+                  // deux onglets. Les chiffres sont ceux des blocs « Ce qui est
+                  // prélevé ici » et « Ce que perçoit l'intercommunalité »,
+                  // repris tels quels, avec le lien vers chacun.
+                  <span class="c-incise c-cout">
+                    {fiche?.fiscalite && (fiche.fiscalite.omTaux > 0 && fiche.fiscalite.omQui
+                      ? <>{`Financé par la taxe d’enlèvement des ordures ménagères : ${fiche.fiscalite.omTaux.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} % de la base de la taxe foncière, perçus par ${fiche.fiscalite.omQui}`}{teom && ` ; ${teom.structure} en a perçu ${Math.round(teom.valeur).toLocaleString('fr-FR')} € par habitant de son territoire en ${plus.anneesFlux[plus.anneesFlux.length - 1]}`}{' — '}<a href="#preleve">ce qui est prélevé ici</a>.</>
+                      : <>{'Pas de taxe d’enlèvement des ordures ménagères ici : le service est financé par une redevance ou par le budget général — '}<a href="#preleve">ce qui est prélevé ici</a>.</>)}
+                    {!fiche?.fiscalite && teom && <>{`Taxe d’enlèvement des ordures ménagères : ${teom.structure} en a perçu ${Math.round(teom.valeur).toLocaleString('fr-FR')} € par habitant de son territoire en ${plus.anneesFlux[plus.anneesFlux.length - 1]} — `}<a href="#intercommunalite">ce que perçoit l’intercommunalité</a>.</>}
+                  </span>
+                )}
                 {eau && eau.competence === l.noeud.id && (
                   // Le prix de l'eau n'a de sens qu'attaché au service qui la
                   // distribue : c'est le même mètre cube, mais ni le même

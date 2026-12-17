@@ -1,0 +1,65 @@
+# Les mots du visiteur, et ceux de l'administration — voir src/modele/synonymes.ts.
+#
+# L'accueil demande « Qui ramasse mes poubelles ? », et la page de la commune
+# dit « déchets ménagers » et « ordures » : chercher « poubelle » n'y trouvait
+# rien (audit d'utilisabilité du 17 décembre 2026). Chaque entrée dit, pour un
+# mot que le visiteur tape, les mots que les pages emploient. La recherche de
+# la page de commune et celle de la carte des institutions cherchent le mot
+# tapé et ses équivalents.
+#
+# Règles, contrôlées par `npm run valider` :
+# - clés et valeurs sans accents ni majuscules, comme la recherche les compare ;
+# - pas de valeur égale à sa clé, pas de valeur en double ;
+# - une valeur est un mot qu'on trouve vraiment dans les pages : un équivalent
+#   qui ne trouve rien n'aide personne ;
+# - le pluriel simple (« poubelles ») n'a pas besoin d'entrée.
+synonymes:
+  poubelle: [dechets, ordures, decheterie]
+  ordures: [dechets]
+  dechets: [ordures, decheterie]
+  dechetterie: [decheterie]
+  "eau du robinet": [eau potable]
+  egout: [assainissement]
+  egouts: [assainissement]
+  impot: [taxe, preleve]
+  impots: [taxe, preleve]
+  "impots locaux": [taxe fonciere, taxe d’habitation]
+  mairie: [maire, conseil municipal]
+  elu: [conseil, maire, adjoint]
+  elus: [conseil, maire, adjoint]
+  docteur: [medecin, generaliste]
+  generaliste: [medecin]
+  pharmacie: [sante]
+  creche: [petite enfance, tout-petits, jeune enfant]
+  nounou: [assistante maternelle, assistantes maternelles, petite enfance]
+  "carte scolaire": [ouverture et fermeture de classes, classes, classe]
+  classe: [carte scolaire]
+  bus: [transport, car]
+  car: [transport, bus]
+  train: [gare, sncf]
+  route: [voirie]
+  routes: [voirie]
+  trottoir: [voirie]
+  "permis de construire": [autorisation d’urbanisme, urbanisme, permis]
+  internet: [fibre, mobile, numerique]
+  wifi: [fibre, numerique]
+  telephone: [mobile, antennes]
+  gendarme: [gendarmerie, securite]
+  gendarmes: [gendarmerie, securite]
+  policier: [police, securite]
+  delinquance: [securite]
+  pompier: [secours, sdis]
+  pompiers: [secours, sdis]
+  inondation: [risque, crue]
+  budget: [comptes, depenses]
+  argent: [comptes, financeurs, dotations]
+  subvention: [subventions, aides]
+  travaux: [renovation, marches]
+  isolation: [renovation, rge]
+  loyer: [loyers]
+  vote: [election, scrutin, votes]
+  elections: [election, scrutin]
+  association: [associations]
+  entreprise: [entreprises]
+  emploi: [travail, france travail, chomage]
+  chomage: [france travail, demandeurs d’emploi]

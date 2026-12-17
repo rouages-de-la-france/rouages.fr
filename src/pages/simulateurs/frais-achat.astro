@@ -46,6 +46,7 @@ const recettes = { annee: dmto.annees[i], d: Object.fromEntries(Object.entries(d
 
       <form id="sf-form" class="jeu-carte sf-form" hidden>
         <p class="jeu-question" id="sf-titre"></p>
+        <p class="sr-exemple">Le prix de départ est un exemple&nbsp;: remplacez-le par celui du bien que vous visez.</p>
         <label class="sf-prix">Prix d’achat, hors frais <span><input type="number" name="prix" min="0" step="1000" inputmode="numeric" value="150000" /> €</span><small id="sf-median"></small></label>
         <div class="sf-cases">
           <label><input type="checkbox" name="primo" /> Premier achat de ma résidence principale (pas propriétaire de ma résidence principale depuis deux ans)</label>

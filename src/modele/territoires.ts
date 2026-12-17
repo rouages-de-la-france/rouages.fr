@@ -349,7 +349,9 @@ function empreinte(texte: string): string {
 export interface Fiche {
   commune: CommuneIndex;
   /** Les groupements dont la commune dépend, dans l'ordre du fichier. */
-  structures: (StructureExercante & { competences: string[] })[];
+  /** `codes` : les codes BANATIC bruts, pour distinguer ce qu'une compétence
+   * Rouages regroupe (la collecte, 2080, et le traitement, 2085, des déchets). */
+  structures: (StructureExercante & { competences: string[]; codes: string[] })[];
   /** Compétence de Rouages -> ce qu'on peut en dire ici. */
   verdicts: Map<string, Verdict>;
   reserve: (competence: string) => string | null;
@@ -568,6 +570,7 @@ export function verdictsCommune(
       nature,
       natureLibelle: m.natures[nature] ?? nature,
       competences: [...new Set(codes.flatMap((k) => m.codes[k] ?? []))].sort(),
+      codes,
     };
   });
 

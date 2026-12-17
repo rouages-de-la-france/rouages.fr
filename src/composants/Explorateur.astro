@@ -28,12 +28,13 @@ const parFiliere = (reseau.filieres ?? []).map((f) => {
   const processus = f.processus.map((id) => parId.get(id)).filter((n): n is NonNullable<typeof n> => !!n);
   return { ...f, noeuds: processus, sources: f.sources ?? [] };
 });
+const parNom = (a: { nom: string }, b: { nom: string }) => a.nom.localeCompare(b.nom, 'fr');
 const parEchelon = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => ({
   libelle: LIBELLE_ECHELON[c.echelon],
-  noeuds: reseau.noeuds
-    .filter((n) => n.type === 'acteur' && n.echelon === c.echelon)
-    .sort((a, b) => a.nom.localeCompare(b.nom, 'fr')),
+  noeuds: reseau.noeuds.filter((n) => n.type === 'acteur' && n.echelon === c.echelon).sort(parNom),
+  competences: reseau.noeuds.filter((n) => n.type === 'competence' && n.echelon === c.echelon).sort(parNom),
 }));
+import Synonymes from './Synonymes.astro';
 ---
 {/* Le réseau n'a pas de titre visible — l'en-tête et la légende en tiennent
     lieu —, mais un lecteur d'écran qui parcourt les titres doit en trouver
@@ -81,6 +82,10 @@ const parEchelon = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => ({
     ))}
   </fieldset>
 
+  {/* Au téléphone, la carte s'ouvre en liste par étage (décision du 17 décembre 2026) ;
+      ces deux boutons passent de l'une à l'autre (`client/carte-liste.ts`). */}
+  <button type="button" class="plat bascule-carte" id="vers-graphe" hidden>Voir le graphe</button>
+  <button type="button" class="plat bascule-carte" id="vers-liste" hidden>Voir en liste</button>
   <button type="button" class="plat" id="retour-carte" hidden>← Vue d’ensemble</button>
   <span class="zooms">
     <button type="button" class="plat rond" id="zoom-moins" aria-label="Dézoomer">−</button>
@@ -126,12 +131,14 @@ const parEchelon = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => ({
   <aside id="panneau" aria-live="polite"></aside>
 </div>
 
-<noscript>
+{/* La même matière en liste : sans JavaScript, et au téléphone, où le graphe
+    est trop petit pour être lu. */}
+<div class="carte-liste" id="carte-liste">
   <div class="page">
     <h2>{titre}, en liste</h2>
     <p class="resume">
-      Le réseau interactif demande JavaScript. Voici la même matière, en liste :
-      chaque acteur a sa page, avec ses relations et ses liens de référence.
+      Chaque acteur et chaque compétence a sa page, avec ses relations et ses
+      liens de référence.
     </p>
     {parFiliere.map((f) => (
       <section>
@@ -162,12 +169,24 @@ const parEchelon = reseau.filieres ? [] : reseau.carte.colonnes.map((c) => ({
             </li>
           ))}
         </ul>
+        {c.competences.length > 0 && (
+          <details class="carte-liste-competences">
+            <summary>{`Ses compétences (${c.competences.length})`}</summary>
+            <ul>
+              {c.competences.map((n) => (
+                <li><a href={`/n/${n.id}`}><Glose texte={n.nom} /></a></li>
+              ))}
+            </ul>
+          </details>
+        )}
       </section>
     ))}
   </div>
-</noscript>
+</div>
 
 <script is:inline type="application/json" id="donnees-reseau" set:html={JSON.stringify(reseau)} />
+<Synonymes />
 <script>
+  import '../client/carte-liste.ts';
   import '../client/explorateur.ts';
 </script>

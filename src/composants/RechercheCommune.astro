@@ -28,5 +28,5 @@
 </div>
 <script>
   import { brancherRechercheCommune } from '../client/entete.ts';
-  brancherRechercheCommune();
+  brancherRechercheCommune(document.querySelector('.bandeau .entete-commune') ?? document);
 </script>

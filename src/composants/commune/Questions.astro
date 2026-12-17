@@ -2,7 +2,9 @@
 /**
  * Entrer par une question plutôt que par l'inventaire des blocs : chacune
  * mène au bloc qui y répond, s'il existe pour cette commune — sinon elle
- * n'est pas posée. Le lien change d'onglet (`client/onglets-commune.ts`).
+ * n'est pas posée. Le lien change d'onglet et déplie le bloc
+ * (`client/onglets-commune.ts`) : arriver sur un bloc replié, c'était
+ * arriver à côté de la réponse (audit d'utilisabilité du 17 décembre 2026).
  */
 interface Props {
   /** Les identifiants des blocs présents sur la page. */
@@ -12,9 +14,9 @@ const { presents } = Astro.props;
 
 /** La question, puis les blocs qui y répondent, dans l'ordre de préférence. */
 const QUESTIONS: [string, string[]][] = [
-  ['Qui dirige la commune ?', ['conseil']],
+  ['Qui dirige la commune ?', ['elus', 'conseil']],
   ['Qu’a voté le conseil municipal ?', ['conseil-vote', 'deliberations']],
-  ['Qui s’occupe de l’eau, des routes, des déchets ?', ['qui-exerce']],
+  ['Qui s’occupe de l’eau, des routes, des déchets ?', ['competences', 'qui-exerce']],
   ['D’où vient l’argent de la commune ?', ['financeurs', 'comptes']],
   ['Où trouver un médecin ?', ['sante']],
   ['Quelle école pour les enfants ?', ['ecoles', 'petite-enfance']],

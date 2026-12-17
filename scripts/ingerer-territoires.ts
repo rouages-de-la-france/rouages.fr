@@ -778,6 +778,21 @@ async function principal() {
     if (echelons) dire(`${GRIS}${ecrireElusEchelons(SORTIE, echelons)} départements d’élus écrits.${RAZ}`);
   }
 
+  // Le canton de chaque commune (COG de l'INSEE), recoupé avec les cantons du
+  // répertoire des élus écrits juste au-dessus.
+  {
+    const { collecterCantons, ecrireCantons } = await import('./cantons-emettre.ts');
+    const cantons = await tenter('Cantons des communes (COG de l’INSEE)', () =>
+      collecterCantons(
+        async (url) => new Uint8Array(await (await obstine(url)).arrayBuffer()),
+        async (url) => (await obstine(url)).text(),
+        SORTIE,
+        (m) => dire(`${GRIS}${m}${RAZ}`),
+      ),
+    );
+    if (cantons) dire(`${GRIS}${ecrireCantons(SORTIE, cantons)} départements de cantons écrits.${RAZ}`);
+  }
+
   // La population dans le temps : le dénominateur de tous les autres chiffres
   // du site méritait sa propre histoire.
   // Qui écrit la règle de ce qui peut se construire : un document par commune,
@@ -975,6 +990,16 @@ async function principal() {
     grise('Indices de l’INSEE écrits.');
   }
 
+  // Les déflateurs de l'INSEE (IPC et prix du PIB), pour les euros constants de l'argent public.
+  const { collecterDeflateurs, ecrireDeflateurs } = await import('./deflateurs-emettre.ts');
+  const deflateurs = await tenter('Déflateurs de l’INSEE (IPC, prix du PIB)', () =>
+    collecterDeflateurs(async (url) => (await obstine(url)).text(), grise),
+  );
+  if (deflateurs) {
+    ecrireDeflateurs(SORTIE, deflateurs);
+    grise('Déflateurs de l’INSEE écrits.');
+  }
+
   // France Travail : l'agence de chaque commune, les offres et embauches de chaque intercommunalité
   // (francetravail.io, identifiants requis ; licence à éclaircir : écrites dans un fichier à part).
   const { collecterFranceTravail, departementsFrance, ecrireFranceTravail } = await import('./francetravail-emettre.ts');
@@ -1088,6 +1113,14 @@ async function principal() {
   const { collecterVotes, ecrireVotes } = await import('./votes-emettre.ts');
   const votes = await tenter('Élections nationales', () => collecterVotes(enCache('Résultats des élections nationales (240 Mo)'), CACHE, grise));
   if (votes) grise(`${ecrireVotes(SORTIE, votes)} départements de votes nationaux écrits.`);
+
+  // La circonscription de chaque commune, lue dans le même fichier que les votes des
+  // législatives et recoupée avec les députés du répertoire des élus.
+  const { collecterCirconscriptions, ecrireCirconscriptions } = await import('./circonscriptions-emettre.ts');
+  const circos = await tenter('Circonscriptions législatives', () =>
+    collecterCirconscriptions(enCache('Résultats des élections nationales (240 Mo)'), CACHE, SORTIE, grise),
+  );
+  if (circos) grise(`${ecrireCirconscriptions(SORTIE, circos)} départements de circonscriptions écrits.`);
 
   const { collecterArtificialisation, ecrireArtificialisation } = await import('./artificialisation-emettre.ts');
   const conso = await tenter('Consommation d’espaces', () =>

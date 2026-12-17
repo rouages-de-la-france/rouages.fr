@@ -14,6 +14,7 @@
  * Le rapport imprime ensuite l'empreinte et la date du tiers. Voir
  * `docs/2026-10-12-rapport-horodate.md` dans le dépôt de Rouages Pro.
  */
+import { compter } from './mesure.ts';
 
 /** Le service qui fait dater les empreintes. */
 const PRO = 'https://pro.rouages.fr';
@@ -118,6 +119,24 @@ export function brancherRapport(form: HTMLFormElement, resultats: HTMLElement, l
   etat.setAttribute('aria-live', 'polite');
   bloc.append(bouton, lien, dater, note, etat);
   resultats.after(bloc);
+
+  // Pas de rapport sans résultat : les boutons, dont le plus visible du premier
+  // écran, s'offraient avant toute saisie (audit d'utilisabilité du 17 décembre
+  // 2026). Et au téléphone, le résultat tombe deux écrans sous le formulaire :
+  // un lien y mène.
+  const versResultat = Object.assign(document.createElement('a'), { className: 'vers-resultat', textContent: 'Voir le résultat ↓' });
+  if (!resultats.id) resultats.id = `${form.id || 'calcul'}-resultat`;
+  versResultat.href = `#${resultats.id}`;
+  if (!form.contains(resultats)) form.after(versResultat);
+  const suivre = () => {
+    const pret = !resultats.hidden;
+    bloc.hidden = !pret;
+    versResultat.hidden = !pret;
+    // Le nom du simulateur vient de l'adresse de la page, pas de la saisie.
+    if (pret) compter(`resultat-${location.pathname.split('/').filter(Boolean).pop() ?? 'calcul'}`);
+  };
+  suivre();
+  new MutationObserver(suivre).observe(resultats, { attributes: true, attributeFilter: ['hidden'] });
 
   let fichier: Fichier | null = null;
   // Une saisie qui change n'est plus celle qui a été datée.

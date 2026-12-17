@@ -6,7 +6,7 @@
 import { aLieu } from '../modele/signalement.ts';
 import { DOSSIER_CHARGE, ECRETEMENT, FIN_HAUSSE, FORFAITS_NOTAIRES, FORMALITES_PAR_PIECE, fraisAchat, REMISE, SEUIL_COMMUNE, type Frais } from '../modele/bareme-achat.ts';
 import { brancherRapport, restaurerSaisie } from './rapport.ts';
-import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
+import { afficherLieu, brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 
 type CommuneJeu = [string, string, number, number, string[], string, (number | null)[]];
 type Communes = { i: [string, string, string, string][]; c: Record<string, CommuneJeu> };
@@ -203,6 +203,7 @@ export function brancherFrais(): void {
 
   const preparer = async (cle: string) => {
     lieu = await resoudre(cle, LIEUX).catch(() => null);
+    afficherLieu('sf-lieu', lieu);
     if (!lieu) return;
     retenirLieu(lieu.cle);
     dep = lieu.deps[0];

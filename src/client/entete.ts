@@ -6,14 +6,21 @@
  * Échap referme. Chaque proposition est un vrai lien : un clic du milieu ouvre
  * la commune dans un nouvel onglet, comme partout ailleurs.
  */
-import { chercher, type CommuneBreve } from './recherche-commune.ts';
+import { chargerIndex, chercher, indexCharge, type CommuneBreve } from './recherche-commune.ts';
 
-export function brancherRechercheCommune(): void {
-  const lien = document.querySelector<HTMLAnchorElement>('.entete-communes');
-  const zone = document.querySelector<HTMLElement>('.entete-recherche');
-  const champ = document.getElementById('entete-commune-champ') as HTMLInputElement | null;
-  const liste = document.getElementById('entete-commune-liste');
+/**
+ * Branche un champ de commune. Par défaut celui de l'en-tête ; une page peut en
+ * porter un autre (« Et chez vous ? » sur une fiche de compétence), qui mène
+ * à un endroit précis de la page de la commune : `ancre` est ajoutée à
+ * l'adresse (`#exerce-dechets-menagers`).
+ */
+export function brancherRechercheCommune(racine: ParentNode = document, prefixe = 'entete-commune', ancre = ''): void {
+  const lien = racine.querySelector<HTMLAnchorElement>('.entete-communes');
+  const zone = racine.querySelector<HTMLElement>('.entete-recherche');
+  const champ = racine.querySelector<HTMLInputElement>(`#${prefixe}-champ`);
+  const liste = racine.querySelector<HTMLElement>(`#${prefixe}-liste`);
   if (!lien || !zone || !champ || !liste) return;
+  const adresse = (c: CommuneBreve) => `/commune/${c.code}${ancre}`;
 
   lien.hidden = true;
   zone.hidden = false;
@@ -35,7 +42,7 @@ export function brancherRechercheCommune(): void {
     for (const [k, li] of [...liste.children].entries()) {
       li.setAttribute('aria-selected', String(k === i));
     }
-    if (i >= 0) champ.setAttribute('aria-activedescendant', `entete-commune-${i}`);
+    if (i >= 0) champ.setAttribute('aria-activedescendant', `${prefixe}-${i}`);
     else champ.removeAttribute('aria-activedescendant');
   };
 
@@ -45,11 +52,11 @@ export function brancherRechercheCommune(): void {
     active = -1;
     for (const [i, c] of communes.entries()) {
       const li = document.createElement('li');
-      li.id = `entete-commune-${i}`;
+      li.id = `${prefixe}-${i}`;
       li.setAttribute('role', 'option');
       li.setAttribute('aria-selected', 'false');
       const a = document.createElement('a');
-      a.href = `/commune/${c.code}`;
+      a.href = adresse(c);
       a.tabIndex = -1;
       const nom = document.createElement('span');
       nom.className = 'commune-nom';
@@ -69,6 +76,22 @@ export function brancherRechercheCommune(): void {
     champ.setAttribute('aria-expanded', String(communes.length > 0));
   };
 
+  // L'index des communes (1,5 Mo, 450 Ko compressés) se charge dès que le champ
+  // prend la main, pas à la première lettre ; tant qu'il n'est pas là, la liste
+  // le dit — sur un réseau lent, rien n'apparaissait pendant trois secondes
+  // (audit d'utilisabilité du 17 décembre 2026).
+  champ.addEventListener('focus', () => void chargerIndex().catch(() => null), { once: true });
+  const patienter = () => {
+    if (indexCharge()) return;
+    liste.textContent = '';
+    const li = document.createElement('li');
+    li.className = 'commune-attente';
+    li.setAttribute('role', 'option');
+    li.setAttribute('aria-disabled', 'true');
+    li.textContent = 'Chargement de la liste des communes…';
+    liste.append(li);
+  };
+
   champ.addEventListener('input', () => {
     const mien = ++enCours;
     const q = champ.value;
@@ -76,6 +99,7 @@ export function brancherRechercheCommune(): void {
       fermer();
       return;
     }
+    patienter();
     chercher(q)
       .then((communes) => {
         if (mien === enCours) afficher(communes);
@@ -99,7 +123,7 @@ export function brancherRechercheCommune(): void {
       const c = trouvees[active >= 0 ? active : 0];
       if (c) {
         e.preventDefault();
-        location.href = `/commune/${c.code}`;
+        location.href = adresse(c);
       }
     } else if (e.key === 'Escape') {
       fermer();

@@ -123,7 +123,7 @@ for (const l of lectures.sort((a, b) => a[0].localeCompare(b[0]))) {
 
     <h2 class="badge">{`Les jeux de données (${jeux.length})`}</h2>
     <div class="cpt-defile" tabindex="0" role="region" aria-label="Les jeux de données — le tableau défile sur les petits écrans">
-      <table class="cpt-tableau">
+      <table class="cpt-tableau src-tableau">
         <caption>Chaque jeu, ce qu’il alimente, sa licence, son état et sa dernière lecture</caption>
         <thead>
           <tr>
@@ -176,6 +176,13 @@ for (const l of lectures.sort((a, b) => a[0].localeCompare(b[0]))) {
 </Base>
 
 <style>
+  /* Un tableau de textes, pas de comptes : à gauche, et à la ligne. Avec le
+     style des comptes, le nom du jeu tenait dans 118 px et la licence, l'état
+     et la date sortaient du cadre à 1 280 px (audit du 17 décembre 2026). */
+  .src-tableau th, .src-tableau td { text-align: left; white-space: normal; vertical-align: top; padding: .35rem .8rem .35rem 0; }
+  .src-tableau th[scope='row'] { min-width: 12rem; }
+  .src-tableau tbody tr + tr > * { border-top: 1px solid var(--trait); }
+  .src-tableau td:last-child { white-space: nowrap; }
   /* Les adresses de fichiers sont longues et sans espace : elles passent à la ligne plutôt que d'élargir la page. */
   .src-fichiers li, .src-fichiers a { overflow-wrap: anywhere; word-break: break-word; }
 </style>

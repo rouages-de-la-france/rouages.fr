@@ -710,3 +710,42 @@ sigles:
     definition: "Organisation des règles du commerce entre États ; son accord sur les marchés publics fixe les seuils repris par les directives européennes."
     noeud: omc
     liens: [wp-omc]
+
+  # Les sigles des aides à l'habitat, des marchés et des déchets qu'emploient
+  # les pages de commune sans les expliquer (audit d'utilisabilité du
+  # 17 décembre 2026). Le développé seul : la fiche liée dit le reste.
+  - id: sigle-pib
+    sigle: PIB
+    developpe: "Produit intérieur brut"
+    definition: "La valeur de tout ce qui est produit en France en un an, mesurée par l'INSEE dans les comptes nationaux."
+  - id: sigle-opah
+    sigle: OPAH
+    developpe: "Opération programmée d'amélioration de l'habitat"
+    definition: "Un programme de quelques années, signé par une collectivité et l'Anah, qui majore les aides aux travaux sur un périmètre."
+  - id: sigle-pig
+    sigle: PIG
+    developpe: "Programme d'intérêt général"
+    definition: "Pour l'habitat : un programme d'aide aux travaux de l'Anah et d'une collectivité, sur tout un territoire plutôt qu'un quartier."
+  - id: sigle-plh
+    sigle: PLH
+    developpe: "Programme local de l'habitat"
+  - id: sigle-ort
+    sigle: ORT
+    developpe: "Opération de revitalisation de territoire"
+  - id: sigle-pvd
+    sigle: PVD
+    developpe: "Petites villes de demain"
+  - id: sigle-lovac
+    sigle: LOVAC
+    developpe: "Fichier des logements vacants"
+  - id: sigle-rge
+    sigle: RGE
+    developpe: "Reconnu garant de l'environnement"
+    definition: "La qualification qu'une entreprise doit avoir pour que ses travaux ouvrent droit à MaPrimeRénov'."
+  - id: sigle-cpv
+    sigle: CPV
+    developpe: "Vocabulaire commun pour les marchés publics"
+    definition: "La nomenclature européenne qui classe ce qu'un acheteur public commande."
+  - id: sigle-sictom
+    sigle: SICTOM
+    developpe: "Syndicat intercommunal de collecte et de traitement des ordures ménagères"

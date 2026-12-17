@@ -18,6 +18,9 @@
  * majuscules : les visiteurs connaissent rarement Ctrl+F, et Ctrl+F ne voit
  * pas ce qu'un onglet cache.
  */
+import { equivalents } from '../modele/synonymes.ts';
+import { compter } from './mesure.ts';
+
 const conteneur = document.querySelector<HTMLElement>('[data-onglets]');
 const carte = document.getElementById('familles-commune');
 if (conteneur && carte) {
@@ -26,6 +29,19 @@ if (conteneur && carte) {
   const liens = [...document.querySelectorAll<HTMLAnchorElement>('.c-sommaire a[data-famille]')];
   const sommaire = document.querySelector<HTMLElement>('.c-sommaire');
   const champ = conteneur.querySelector<HTMLInputElement>('.c-chercher-champ')!;
+  // Au téléphone, la ligne d'onglets défile : le fondu du bord droit s'efface
+  // quand il n'y a plus rien au-delà.
+  const barreOnglets = conteneur.querySelector<HTMLElement>('.c-onglets-barre');
+  if (barreOnglets) {
+    const bout = () => barreOnglets.classList.toggle('au-bout', barreOnglets.scrollLeft + barreOnglets.clientWidth >= barreOnglets.scrollWidth - 2);
+    barreOnglets.addEventListener('scroll', bout, { passive: true });
+    addEventListener('resize', bout);
+    requestAnimationFrame(bout);
+  }
+  // Une question « Vous cherchez… » suivie, sans dire laquelle.
+  document.querySelector('.c-questions')?.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('a')) compter('question-suivie');
+  });
   const resultats = conteneur.querySelector<HTMLElement>('.c-chercher-resultats')!;
   const nomDe = new Map(boutons.map((b) => [b.dataset.famille!, b.querySelector('.c-onglet-nom')?.textContent?.trim() ?? '']));
 
@@ -125,6 +141,18 @@ if (conteneur && carte) {
       const pli = pliDe.get(p);
       if (pli) deplier(pli, true);
     }
+    // Un lien vers le bloc entier (« Vous cherchez… », le sommaire, une
+    // adresse partagée) le montre entier : arriver sur un bloc replié, c'était
+    // laisser la réponse derrière « Tout le bloc ».
+    for (const pli of new Set(pliDe.values())) if (el.contains(pli.bouton)) deplier(pli, true);
+    // Une ligne visée (`#exerce-dechets-menagers`) se repère d'un coup d'œil.
+    const ligne: HTMLElement | null = el.tagName !== 'SECTION' && el.id ? el : null;
+    if (ligne) {
+      for (const v of document.querySelectorAll('.c-vise')) v.classList.remove('c-vise');
+      ligne.classList.add('c-vise');
+      centrer = true;
+    }
+    document.documentElement.style.setProperty('--hauteur-onglets', `${conteneur!.offsetHeight}px`);
     el.scrollIntoView({ block: centrer ? 'center' : 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
 
@@ -139,6 +167,10 @@ if (conteneur && carte) {
   }
 
   conteneur.hidden = false;
+  // La hauteur de la barre collée, pour que ce qu'un lien vise n'arrive pas dessous.
+  const mesurer = () => document.documentElement.style.setProperty('--hauteur-onglets', `${conteneur.offsetHeight}px`);
+  mesurer();
+  new ResizeObserver(mesurer).observe(conteneur);
   if (!depuisAdresse()) activer(boutons[0]?.dataset.famille ?? '');
 
   for (const b of boutons) {
@@ -201,12 +233,17 @@ if (conteneur && carte) {
   }
 
   function chercher(q: string) {
+    if (q.trim().length >= 2) compter('recherche-page');
     effacerMarques();
     resultats.textContent = '';
     for (const b of boutons) b.querySelector('[data-trouves]')!.textContent = '';
     const { plie: aiguille } = plier(q.trim());
     // Hors recherche, aucun nombre : il passait pour un compte d'informations.
     if (aiguille.length < 2) return;
+    // Le mot tapé, puis ceux que les pages emploient pour la même chose
+    // (« poubelle » → « déchets », « ordures ») : `contenu/synonymes.yaml`.
+    const autres = equivalents(q);
+    const aiguilles = [aiguille, ...autres];
     const trouves: { noeud: Text; debut: number; fin: number; famille: string }[] = [];
     const parFamille = new Map<string, number>();
     for (const { section, famille } of blocs) {
@@ -216,10 +253,16 @@ if (conteneur && carte) {
       });
       for (let n = marche.nextNode() as Text | null; n; n = marche.nextNode() as Text | null) {
         const { plie, origine } = plier(n.data);
-        for (let i = plie.indexOf(aiguille); i !== -1; i = plie.indexOf(aiguille, i + aiguille.length)) {
-          parFamille.set(famille, (parFamille.get(famille) ?? 0) + 1);
-          if (trouves.length < MAX) {
-            trouves.push({ noeud: n, debut: origine[i], fin: origine[i + aiguille.length - 1] + 1, famille });
+        // Une position n'est comptée qu'une fois, même si deux mots la trouvent.
+        const pris = new Set<number>();
+        for (const a of aiguilles) {
+          for (let i = plie.indexOf(a); i !== -1; i = plie.indexOf(a, i + a.length)) {
+            if (pris.has(i)) continue;
+            pris.add(i);
+            parFamille.set(famille, (parFamille.get(famille) ?? 0) + 1);
+            if (trouves.length < MAX) {
+              trouves.push({ noeud: n, debut: origine[i], fin: origine[i + a.length - 1] + 1, famille });
+            }
           }
         }
       }
@@ -237,7 +280,9 @@ if (conteneur && carte) {
     resume.textContent =
       total === 0
         ? 'Rien trouvé dans la page.'
-        : `${total} occurrence${total > 1 ? 's' : ''}` + (total > MAX ? `, les ${MAX} premières :` : ' :');
+        : `${total} occurrence${total > 1 ? 's' : ''}` +
+          (autres.length ? `, avec ${autres.map((a) => `« ${a} »`).join(', ')}` : '') +
+          (total > MAX ? `, les ${MAX} premières :` : ' :');
     resultats.append(resume);
     if (total === 0) return;
     const ul = document.createElement('ul');

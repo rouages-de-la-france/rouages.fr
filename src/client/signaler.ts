@@ -6,6 +6,7 @@
  * Deux raisons : un relevé recopié depuis l'URL vieillirait sans qu'on le
  * sache, et il serait falsifiable par quiconque fabrique un lien.
  */
+import { compter } from './mesure.ts';
 import {
   corpsSignalement,
   titreSignalement,
@@ -31,6 +32,10 @@ const dire = document.getElementById('dire') as HTMLTextAreaElement | null;
 const vers = document.getElementById('vers-issue') as HTMLAnchorElement | null;
 const copier = document.getElementById('copier');
 const copieFaite = document.getElementById('copie-faite');
+
+// Par où part le signalement, sans rien de ce qu'il dit.
+vers?.addEventListener('click', () => compter('signalement-issue'));
+document.getElementById('par-courriel')?.addEventListener('click', () => compter('signalement-courriel'));
 
 /** Le relevé courant, partagé avec les écouteurs posés plus bas. */
 let contexte: Contexte | null = null;
@@ -137,6 +142,22 @@ function afficher(ctx: Contexte) {
   releve.append(dl);
 
   vers.href = urlIssue(ctx, dire?.value ?? '');
+  majCourriel();
+}
+
+/**
+ * Le courriel prérempli, pour qui n'a pas de compte GitHub : sans lui, la page
+ * disait « par le moyen qui vous convient » sans donner d'adresse (audit
+ * d'utilisabilité du 17 décembre 2026). L'adresse est celle de l'éditeur,
+ * déjà publiée par les mentions.
+ */
+function majCourriel() {
+  const a = document.getElementById('par-courriel') as HTMLAnchorElement | null;
+  if (!a || !contexte) return;
+  const adresse = a.href.slice('mailto:'.length).split('?')[0];
+  const sujet = encodeURIComponent(titreSignalement(contexte));
+  const corps = encodeURIComponent(corpsSignalement(contexte, dire?.value ?? ''));
+  a.href = `mailto:${adresse}?subject=${sujet}&body=${corps}`;
 }
 
 /* Les écouteurs sont posés une fois pour toutes : `afficher` est rappelée
@@ -145,6 +166,7 @@ function afficher(ctx: Contexte) {
 
 dire?.addEventListener('input', () => {
   if (contexte && vers) vers.href = urlIssue(contexte, dire.value);
+  majCourriel();
 });
 
 copier?.addEventListener('click', async () => {
