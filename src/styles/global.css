@@ -900,6 +900,7 @@ details.p-marche-acheteur[open] > summary { margin-bottom: .45rem; }
 .p-delib-vote { font-size: .8rem; }
 .p-delib-source { font-size: .76rem; }
 .p-seances td.nombre { text-align: right; }
+.p-seance-delai { display: block; margin-top: .15rem; font-size: .78rem; color: var(--encre-douce); min-width: 12rem; }
 .p-delib-filtres { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .4rem 0 .8rem; font-size: .9rem; }
 .p-delib-filtres[hidden] { display: none; }
 .p-delib-filtres select { margin-left: .3rem; }

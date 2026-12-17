@@ -5,7 +5,7 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -156,6 +156,12 @@ const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/del
   { ...doc('proces-verbal', 'pv2', numeros(['46/2025', '47/2025'], 2)), seance: '2026-10-01' },
 ]);
 ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numéros : la liste reste sans date, donc écartée');
+
+// Le jour de dépôt que porte le nom du fichier, à Paris, et celui d'un dépôt antérieur gardé en second.
+ok(deposes('https://www.exemple.fr/userfile/fichier-telechargement/1790868290-Proces-verbal-CM-N-7-du-28.07.26.pdf').join() === '2026-10-01', 'le jour de mise en ligne se lit dans l’horodatage du nom');
+ok(deposes('https://www.exemple.fr/userfile/1712840240-1676446794-PV-CM-n9-DU-27.12.2022.pdf').join() === '2024-04-11,2023-02-15', 'un fichier redéposé garde le jour du dépôt antérieur');
+ok(deposes('https://www.exemple.fr/userfile/1767222000-x.pdf').join() === '2026-01-01', 'le jour est celui de Paris : 31 décembre 23 h en temps universel, 1er janvier à Paris');
+ok(deposes('https://www.exemple.fr/doc04365420220914162010.pdf').length === 0, 'un nom sans horodatage ne donne aucun jour');
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);

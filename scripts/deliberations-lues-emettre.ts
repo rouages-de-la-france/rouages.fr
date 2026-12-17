@@ -56,12 +56,20 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * chacune comme source. Si son site refuse les robots, elle est marquée bloquée
  * et sa page le dit.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[] }> = {
+/**
+ * `horodatage` : le nom de chaque fichier commence par l'instant de son dépôt sur le site, en secondes Unix.
+ * Ce n'est vrai que du logiciel de certains sites : à vérifier contre l'en-tête Last-Modified avant de l'activer.
+ */
+export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean }> = {
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
     pages: ['/liste-des-deliberations-de-la-commune', '/proces-verbaux-de-la-commune'],
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    // Vérifié le 17 décembre 2026 : l'horodatage du nom et le Last-Modified du serveur donnent le même jour pour
+    // les 63 documents. Un fichier redéposé garde l'horodatage du dépôt précédent en second
+    // (« 1712840240-1676446794-PV-… »), dont l'adresse ne répond plus.
+    horodatage: true,
   },
   // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
   // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
@@ -480,8 +488,11 @@ export interface DeliberationsCommune {
   sources: [string, string][];
   /** Pourquoi le site n'est pas lu, s'il ne l'est pas. */
   bloque: '' | 'robots' | 'robots-ia';
-  /** Les documents lus : adresse, nature (l liste, p procès-verbal) et date de la séance. */
-  docs: [string, string, string][];
+  /**
+   * Les documents lus : adresse, nature (l liste, p procès-verbal), date de la séance, et, quand le site les donne,
+   * le jour de la mise en ligne et celui d'un dépôt antérieur que le nom du fichier garde.
+   */
+  docs: [string, string, string, string?, string?][];
   d: LigneDelib[];
 }
 
@@ -537,6 +548,15 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  * résumé d'une délibération sous l'intitulé de la suivante. Un numéro que
  * l'intitulé contredit n'est pas repris.
  */
+/** Le jour, à Paris, d'un instant : AAAA-MM-JJ. */
+const jourParis = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' });
+/** Les jours de dépôt que porte le nom d'un fichier horodaté : le dernier, puis un dépôt antérieur s'il y en a un. */
+export function deposes(url: string): [string] | [string, string] | [] {
+  const jours = (/\/((?:\d{10}-)+)[^/]*$/.exec(url)?.[1] ?? '').split('-').filter(Boolean)
+    .map((t) => jourParis.format(new Date(Number(t) * 1000))).filter((j) => j >= '2010-01-01' && j <= new Date().toISOString().slice(0, 10));
+  return jours.length >= 2 ? [jours[0], jours[1]] : jours.length === 1 ? [jours[0]] : [];
+}
+
 export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
   const c = COMMUNES[fiche.code];
   const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
@@ -553,7 +573,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
-    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance]) - 1;
+    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
     const pv = doc.nature !== 'liste';
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
     const libres = lignes.filter((l) => l[0] === doc.seance);
