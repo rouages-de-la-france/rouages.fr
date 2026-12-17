@@ -803,7 +803,8 @@ débats, ni qui a voté quoi.
 
 **Le respect des sites.** Le fichier `robots.txt` de chaque site est lu et
 suivi ; un site qui refuse les robots, ou les robots d'intelligence
-artificielle, n'est pas lu. La page de la commune le dit alors, renvoie à la
+artificielle, n'est pas lu — sauf une cible déclarée, depuis la décision du
+17 décembre 2026 (section 13). La page de la commune le dit alors, renvoie à la
 page de ses délibérations, et invite la commune à nous écrire pour lever le
 blocage. Une seconde entre deux pages d'un même site.
 
@@ -985,9 +986,8 @@ contrôlés chaque année.
 robots les chemins `/api/` et `/explore/dataset/*/download`. Le fichier est
 pourtant la ressource principale que le producteur déclare sur data.gouv.fr
 pour qu'on le réutilise. La collecte ne parcourt aucune page : elle télécharge
-ce seul fichier, une fois par ingestion. Décision du mainteneur ; cela ne
-change pas la règle des délibérations, où un site qui refuse les robots n'est
-pas lu.
+ce seul fichier, une fois par ingestion. Décision du mainteneur ; la règle
+générale est depuis celle de la section 13 (17 décembre 2026).
 
 **Le retrait.** Par le SIREN, sous `entreprises` dans `retraits.yaml` :
 l'établissement est alors montré par son seul SIREN.
@@ -1511,3 +1511,70 @@ les fonctions qui sortent de la mesure d'audience (rejeu de session,
 identification des visiteurs). *Que ce montage entre dans l'exemption est
 une lecture des textes de la CNIL, à valider par un avocat.*
 
+
+## 13. Lire malgré un robots.txt (décision du 17 décembre 2026)
+
+**La règle d'avant.** Un site dont le `robots.txt` refusait les robots, ou
+nommément les robots d'intelligence artificielle, n'était pas lu (section 8,
+« Le respect des sites ») ; Alim'confiance faisait seule exception (ci-dessus).
+
+**La décision** (du mainteneur). Un document public, dont la réutilisation
+est légale, peut se lire malgré un refus du `robots.txt` — générique ou visant
+les robots d'IA — quand la cible est **déclarée** : les pages exactes, le
+motif, la date. Le refus ne se contourne jamais par la technique : pas de
+faux User-Agent, pas de navigateur automatisé, rien qui franchisse un captcha,
+un pare-feu applicatif, une limite de débit ou une authentification. Ce
+qu'une barrière technique protège, **un humain le récupère lui-même**, comme
+le ferait un chercheur, et le verse au dépôt avec son adresse d'origine ; la
+chaîne le traite ensuite comme le reste.
+
+**Le motif.**
+
+- Le `robots.txt` règle l'exploration automatique d'un site par les moteurs
+  et les collecteurs ; il ne règle pas l'accès d'un lecteur. Google lui-même
+  le distingue : ses robots d'exploration le suivent, ses lectures déclenchées
+  par un utilisateur, une requête à la fois, « generally ignore robots.txt
+  rules » (documentation des *user-triggered fetchers*, lue le 17 décembre
+  2026).
+- Les refus nommés des robots d'IA (GPTBot, ClaudeBot…) visent l'entraînement
+  des modèles sur le contenu d'un site. La lecture de Rouages n'entraîne
+  rien : un modèle lit un document à la place d'un humain, pour en tirer une
+  fiche sourcée qui renvoie au document. Que l'outil soit un modèle ne doit
+  pas réduire ce qu'un lecteur peut obtenir.
+- Les documents visés sont publics, souvent par obligation : la liste des
+  délibérations et le procès-verbal se mettent en ligne (CGCT, articles
+  L. 2121-25 et L. 2121-15), et les informations publiées par une
+  administration sont librement réutilisables (CRPA, article L. 321-1).
+
+**Les conditions.**
+
+1. **Une cible déclarée**, jamais un site entier : pour les délibérations,
+   le champ `malgreRobots` de `COMMUNES` (`scripts/deliberations-lues-emettre.ts`),
+   avec le motif et la date ; pour une autre collecte, l'équivalent dans son
+   script et une ligne ici.
+2. **Aucune page parcourue** au-delà des pages déclarées, une seconde au
+   moins entre deux requêtes, un document lu une fois.
+3. **La page le dit** : que le `robots.txt` refuse la lecture, que Rouages lit
+   malgré tout ces seuls documents, et que la commune peut demander l'arrêt.
+4. **Une demande de l'éditeur du site arrête la lecture** à l'ingestion
+   suivante : le champ est retiré, la décision notée.
+5. **Un document versé à la main** porte `verse: 'main'`, son adresse
+   d'origine et son empreinte ; le PDF déposé dans `a-lire/` est retiré du
+   dossier une fois lu.
+
+**Ce qui ne change pas.** Le site n'a pas d'opinion ; aucun nom de personne
+n'est gardé des délibérations ; un refus écrit de la commune, en clair, vaut
+plus qu'un `robots.txt`.
+
+**À valider par un avocat.**
+
+- Que passer outre un `robots.txt` pour lire un document public ne constitue
+  ni un accès ou un maintien frauduleux dans un système (code pénal,
+  article 323-1) — aucune barrière technique n'est franchie —, ni une faute
+  civile.
+- Qu'un refus nommé des robots d'IA ne soit pas, pour ces documents,
+  l'« opposition par procédés lisibles par machine » de l'exception de fouille
+  de textes et de données (CPI, article L. 122-5-3). La question suppose que
+  la délibération ou le procès-verbal soit une œuvre protégée, ce qui est
+  lui-même à établir ; et la réutilisation des informations publiques
+  (CRPA, L. 321-1 et L. 321-3) en est une base distincte.

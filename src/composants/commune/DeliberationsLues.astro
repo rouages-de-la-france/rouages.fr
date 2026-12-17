@@ -131,6 +131,7 @@ const apres = (de: string, a: string, quoi: string) => {
       {resumes && ' Les résumés sont automatiques : la délibération fait foi, et le lien y mène.'}
       Aucun nom de personne n’est repris, ni d’élu ni de particulier&nbsp;; une délibération qui porte sur le cas
       d’une personne est comptée sans intitulé.
+      {d.malgre && ` Le fichier robots.txt du site refuse la lecture automatique${d.malgre === 'robots-ia' ? ' aux outils d’intelligence artificielle' : ''}. Rouages lit malgré tout ces seuls documents, que la loi oblige la commune à publier en ligne, sans parcourir le reste du site ni franchir aucune barrière technique ; la commune peut nous demander d’arrêter.`}
     </p>
     {!apercu && d.seances.length > 0 && (
       <>
