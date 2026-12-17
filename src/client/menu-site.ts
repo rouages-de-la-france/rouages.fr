@@ -22,3 +22,6 @@ if (bouton && bandeau) {
     }
   });
 }
+
+// Un module, pas un script global : ses noms ne rencontrent pas ceux des autres scripts.
+export {};

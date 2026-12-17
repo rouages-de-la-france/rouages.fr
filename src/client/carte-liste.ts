@@ -35,3 +35,6 @@ if (versGraphe && versListe && document.getElementById('carte-liste')) {
   });
   addEventListener('hashchange', passerAuGraphe);
 }
+
+// Un module, pas un script global : ses noms ne rencontrent pas ceux des autres scripts.
+export {};
