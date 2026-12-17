@@ -44,21 +44,33 @@ const detail = (e: Sport['equipements'][number]) =>
         (libres ? `, dont ${entier(libres)} en accès libre` : '') +
         ` : ${familles.slice(0, 6).map((f) => `${minuscule(f.f)} (${f.n})`).join(', ')}${familles.length > 6 ? ', et d’autres' : ''}.`}
     </p>
-    <details class="p-service-groupe" open={installations.length <= 6}>
-      <summary class="p-service-famille">{`Les ${entier(installations.length)} installation${installations.length > 1 ? 's' : ''}`}</summary>
-      <ul class="c-structures">
-        {installations.slice(0, MONTREES).map((i) => (
-          <li>
-            <strong>{i.nom || 'Installation sans nom publié'}</strong>
-            {` — ${i.proprietaires.length ? `propriétaire : ${i.proprietaires.map(minuscule).join(', ')}` : 'propriétaire non renseigné'}${i.fauteuil ? ', accessible en fauteuil' : ''}`}
-            <ul class="c-sport-equipements">
-              {i.equipements.map((e) => <li>{detail(e)}</li>)}
-            </ul>
-          </li>
-        ))}
-      </ul>
-      {installations.length > MONTREES && <p class="c-station-detail">{`Et ${entier(installations.length - MONTREES)} autres installations, sur le site du recensement.`}</p>}
-    </details>
+    <div class="cpt-defile" tabindex="0" role="region" aria-label="Les installations sportives — le tableau défile sur les petits écrans">
+      <table class="v-tableau sp-tableau">
+        <caption>{`Les ${entier(installations.length)} installation${installations.length > 1 ? 's' : ''}${installations.length > MONTREES ? `, les ${MONTREES} premières` : ''}`}</caption>
+        <thead>
+          <tr><th scope="col">Installation</th><th scope="col">Propriétaire</th><th scope="col">Équipements</th></tr>
+        </thead>
+        <tbody>
+          {installations.slice(0, MONTREES).map((i) => (
+            <tr>
+              <th scope="row">
+                {i.nom || 'Installation sans nom publié'}
+                {i.fauteuil && <span class="v-nature">accessible en fauteuil</span>}
+              </th>
+              <td>{i.proprietaires.length ? i.proprietaires.map(minuscule).join(', ') : 'non renseigné'}</td>
+              <td>
+                {i.equipements.length === 1 ? detail(i.equipements[0]) : (
+                  <ul class="sp-equipements">
+                    {i.equipements.map((e) => <li>{detail(e)}</li>)}
+                  </ul>
+                )}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {installations.length > MONTREES && <p class="c-station-detail">{`Et ${entier(installations.length - MONTREES)} autres installations, sur le site du recensement.`}</p>}
   </>
 )}
 <p class="p-strate">

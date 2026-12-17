@@ -120,7 +120,7 @@ const enPartie = (s: SiteNonLu) => [...aides, ...horsPerimetre].some((a) => a.po
   </p>
 )}
 {fermees.length > 0 && (
-  <details class="al-fermees">
+  <details class="al-fermees" data-replie>
     <summary>{fermees.length === 1 ? 'Une aide fermée' : `${fermees.length} aides fermées`}</summary>
     <ul>
       {fermees.map((a) => (

@@ -32,31 +32,41 @@ const date = (d: string) => (d && d < '2090' ? new Date(`${d}T12:00:00Z`).toLoca
         (particuliers ? `, dont ${entier(particuliers)} qui travaille${particuliers > 1 ? 'nt' : ''} pour les particuliers` : '') +
         ` : ${domaines.slice(0, 5).map((d) => `${d.d.toLowerCase()} (${d.n})`).join(', ')}${domaines.length > 5 ? ', et d’autres travaux' : ''}.`}
     </p>
-    <details class="p-service-groupe" open={n <= 8}>
-      <summary class="p-service-famille">{`Les ${entier(n)} entreprise${n > 1 ? 's' : ''} RGE`}</summary>
-      <ul class="c-structures">
-        {r.entreprises.map((e) => (
-          <li>
-            <a href={`${FICHE}${e.siren}`}>{e.nom ?? `SIREN ${e.siren}`}</a>
-            {` — ${e.domaines.join(', ').toLowerCase()}${e.particuliers ? '' : ' (ne travaille pas pour les particuliers)'}`}
-            <ul class="c-sport-equipements">
-              {e.qualifications.map((q) => (
-                <li>
-                  {q.attestation ? <a href={q.attestation} target="_blank" rel="noopener">{q.nom}</a> : q.nom}
-                  {`${q.organisme ? `, ${q.organisme}` : ''}${date(q.fin) ? `, jusqu’en ${date(q.fin)}` : ''}`}
-                </li>
-              ))}
-            </ul>
-          </li>
-        ))}
-      </ul>
-      {seuls && (
-        <p class="c-station-detail">
-          Une entreprise montrée par son seul numéro SIREN est un entrepreneur individuel qui a demandé que son nom ne soit pas
-          diffusé, ou que le répertoire des entreprises ne permet pas de nommer.
-        </p>
-      )}
-    </details>
+    <div class="cpt-defile" tabindex="0" role="region" aria-label="Les entreprises RGE — le tableau défile sur les petits écrans">
+      <table class="v-tableau sp-tableau">
+        <caption>{`Les ${entier(n)} entreprise${n > 1 ? 's' : ''} RGE`}</caption>
+        <thead>
+          <tr><th scope="col">Entreprise</th><th scope="col">Travaux</th><th scope="col">Qualifications</th></tr>
+        </thead>
+        <tbody>
+          {r.entreprises.map((e) => (
+            <tr>
+              <th scope="row">
+                <a href={`${FICHE}${e.siren}`}>{e.nom ?? `SIREN ${e.siren}`}</a>
+                {!e.particuliers && <span class="v-nature">ne travaille pas pour les particuliers</span>}
+              </th>
+              <td>{e.domaines.join(', ')}</td>
+              <td>
+                <ul class="sp-equipements">
+                  {e.qualifications.map((q) => (
+                    <li>
+                      {q.attestation ? <a href={q.attestation} target="_blank" rel="noopener">{q.nom}</a> : q.nom}
+                      {`${q.organisme ? `, ${q.organisme}` : ''}${date(q.fin) ? `, jusqu’en ${date(q.fin)}` : ''}`}
+                    </li>
+                  ))}
+                </ul>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    {seuls && (
+      <p class="c-station-detail">
+        Une entreprise montrée par son seul numéro SIREN est un entrepreneur individuel qui a demandé que son nom ne soit pas
+        diffusé, ou que le répertoire des entreprises ne permet pas de nommer.
+      </p>
+    )}
   </>
 )}
 <p class="p-strate">
