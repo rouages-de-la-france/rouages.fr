@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-source-proces-verbaux
+  date: 2026-12-17
+  genre: correction
+  titre: Délibérations du conseil municipal, les deux sources citées
+  texte: >-
+    Sous les délibérations lues dans les documents de la commune, la source
+    cite maintenant les deux pages lues sur son site : les listes des
+    délibérations et les procès-verbaux. La plupart des résumés viennent des
+    procès-verbaux, qui n’étaient pas cités.
+  lien: /commune/03165/conseil
 - id: commune-canton
   date: 2026-12-17
   genre: donnees

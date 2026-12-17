@@ -275,7 +275,7 @@ const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
   familles: string[];
-  c: Record<string, { page: string; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
 };
 const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
@@ -1108,6 +1108,8 @@ export interface DeliberationLue {
 export interface DeliberationsLues {
   /** La page du site de la commune où elles se lisent. */
   page: string;
+  /** Les pages lues, chacune avec ce qu'elle publie (« les procès-verbaux ») : les sources citées. */
+  sources: { url: string; quoi: string }[];
   /** Pourquoi le site n'est pas lu : son robots.txt refuse les robots, ou ceux d'intelligence artificielle. */
   bloque: '' | 'robots' | 'robots-ia';
   liste: DeliberationLue[];
@@ -2057,6 +2059,7 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
   const RESULTATS = { u: 'unanimite', a: 'adoptee', r: 'rejetee', w: 'retiree' } as const;
   return {
     page: x.page,
+    sources: (x.sources ?? [[x.page, 'ses délibérations']]).map(([url, quoi]) => ({ url, quoi })),
     bloque: x.bloque,
     liste: x.d.map(([seance, numero, famille, objet, resume, resultat, voix, doc, page]) => ({
       seance, numero, famille: d.familles[famille] ?? '', objet, resume,

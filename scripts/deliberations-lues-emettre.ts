@@ -51,14 +51,17 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
 
 /**
  * Les communes lues : les pages où elles publient leurs listes de délibérations
- * et leurs procès-verbaux. Ajouter une commune, c'est ajouter ses pages ici ; si
- * son site refuse les robots, elle est marquée bloquée et sa page le dit.
+ * et leurs procès-verbaux. Ajouter une commune, c'est ajouter ses pages ici, avec
+ * ce que chacune publie (« les procès-verbaux ») : la page de la commune cite
+ * chacune comme source. Si son site refuse les robots, elle est marquée bloquée
+ * et sa page le dit.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[] }> = {
+export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[] }> = {
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
     pages: ['/liste-des-deliberations-de-la-commune', '/proces-verbaux-de-la-commune'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
   },
   // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
   // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
@@ -473,6 +476,8 @@ export type LigneDelib = [string, string, number, string, string, string, [numbe
 export interface DeliberationsCommune {
   /** La page de la commune où elles se lisent. */
   page: string;
+  /** Toutes les pages lues, chacune avec ce qu'elle publie : les sources à citer. */
+  sources: [string, string][];
   /** Pourquoi le site n'est pas lu, s'il ne l'est pas. */
   bloque: '' | 'robots' | 'robots-ia';
   /** Les documents lus : adresse et nature (l liste, p procès-verbal). */
@@ -489,7 +494,9 @@ const RESULTAT: Record<DelibLue['resultat'], string> = { unanimite: 'u', adoptee
  * s'accordent (ou si une seule les donne).
  */
 export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
-  const sortie: DeliberationsCommune = { page: fiche.page, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
+  const c = COMMUNES[fiche.code];
+  const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
+  const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
   const parCle = new Map<string, LigneDelib>();
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {

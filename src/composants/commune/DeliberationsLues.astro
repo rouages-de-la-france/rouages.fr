@@ -124,8 +124,9 @@ const resumes = d.liste.some((x) => x.resume);
 )}
 {!d.bloque && (
   <p class="p-source-territoire">
-    D’après les délibérations que la commune publie sur <a href={d.page} rel="noopener">son site</a>, lues par un modèle
-    de langue puis contrôlées ({d.maj}).
+    {'D’après ce que la commune publie sur son site — '}
+    {d.sources.map((s, i) => <>{i ? (i === d.sources.length - 1 ? ' et ' : ', ') : ''}<a href={s.url} rel="noopener">{s.quoi}</a></>)}
+    {` —, lu par un modèle de langue puis contrôlé (${d.maj}).`}
   </p>
 )}
 
