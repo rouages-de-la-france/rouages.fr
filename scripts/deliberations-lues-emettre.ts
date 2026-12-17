@@ -487,38 +487,111 @@ export interface DeliberationsCommune {
 
 const RESULTAT: Record<DelibLue['resultat'], string> = { unanimite: 'u', adoptee: 'a', rejetee: 'r', retiree: 'w', non_indique: '' };
 
+/** Les mots d'un intitulé, pliés, sans les petits mots ni le pluriel : pour reconnaître une même délibération. */
+const motsObjet = (t: string) => new Set(aplatir(chiffres(t)).split(/[^a-z0-9]+/).filter((m) => m.length > 2 || /\d/.test(m)).map((m) => (/\d/.test(m) ? m : m.replace(/s$/, ''))));
+/** La part des mots du plus court des deux intitulés qu'on retrouve dans l'autre (0 si l'un est vide). */
+export function ressemblance(a: string, b: string): number {
+  const [x, y] = [motsObjet(a), motsObjet(b)];
+  const [court, long] = x.size <= y.size ? [x, y] : [y, x];
+  if (!court.size) return 0;
+  // Deux intitulés qui portent des nombres différents (« décision modificative n° 2 » et « n° 3 ») ne se confondent pas.
+  const nombres = (m: Set<string>) => [...m].filter((w) => /\d/.test(w));
+  if (nombres(x).length && nombres(y).length && !nombres(x).some((n) => y.has(n))) return 0;
+  return [...court].filter((m) => long.has(m)).length / court.size;
+}
+
+/**
+ * L'écart entre les numéros d'un document et ceux déjà connus pour la séance,
+ * mesuré sur chaque intitulé presque identique (null quand il n'y en a pas) :
+ * une lecture peut décaler une partie des numéros seulement.
+ */
+export function ecartsDe(items: { numero: string; objet: string }[], connues: LigneDelib[]): (number | null)[] {
+  return items.map((x) => {
+    const n = /^(\d+)\/\d{4}$/.exec(x.numero.replace(/\s/g, ''));
+    if (!n || !x.objet) return null;
+    // L'intitulé le plus proche, s'il l'est nettement plus que le suivant : deux conventions jumelles ne mesurent rien.
+    const proches = connues.filter((l) => l[3]).map((l) => ({ l, r: ressemblance(x.objet, l[3]) })).sort((a, b) => b.r - a.r);
+    const l = proches[0] && proches[0].r >= 0.8 && (proches[1]?.r ?? 0) < proches[0].r ? proches[0].l : undefined;
+    const m = l && /^(\d+)\/\d{4}$/.exec(l[1].replace(/\s/g, ''));
+    return m ? Number(m[1]) - Number(n[1]) : null;
+  });
+}
+
+/** Le numéro d'un point sans intitulé est-il sûr ? Oui si les intitulés reconnus les plus proches, avant et après, ne sont pas décalés. */
+const numeroSur = (ecarts: (number | null)[], k: number) => {
+  const avant = ecarts.slice(0, k).reverse().find((e) => e !== null);
+  const apres = ecarts.slice(k + 1).find((e) => e !== null);
+  return (avant ?? 0) === 0 && (apres ?? 0) === 0;
+};
+
 /**
  * Les documents gardés, réunis par commune. Une délibération lue dans la liste
  * et dans le procès-verbal n'apparaît qu'une fois : l'intitulé de la liste, le
  * résumé du procès-verbal, et les voix seulement si les deux lectures
- * s'accordent (ou si une seule les donne).
+ * s'accordent (ou si une seule les donne). Le lien mène au procès-verbal, qui
+ * dit ce qui a été décidé ; la liste ne donne que les titres.
+ *
+ * Le rapprochement se fait par le numéro quand les intitulés s'accordent (ou
+ * que l'un manque), sinon par l'intitulé le plus proche : une lecture a déjà décalé tous les numéros d'un
+ * procès-verbal d'un cran (séance du 28 juillet 2026), ce qui mettait le
+ * résumé d'une délibération sous l'intitulé de la suivante. Un numéro que
+ * l'intitulé contredit n'est pas repris.
  */
 export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
   const c = COMMUNES[fiche.code];
   const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
   const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
-  const parCle = new Map<string, LigneDelib>();
+  const lignes: LigneDelib[] = [];
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
     const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p']) - 1;
-    for (const x of doc.deliberations) {
-      const cle = x.numero ? `${doc.seance}|${x.numero.replace(/\s/g, '')}` : `${doc.seance}|${i}|${x.page}|${x.objet}`;
-      const deja = parCle.get(cle);
+    const pv = doc.nature !== 'liste';
+    // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
+    const libres = lignes.filter((l) => l[0] === doc.seance);
+    const prendre = (l: LigneDelib) => libres.splice(libres.indexOf(l), 1);
+    // Les écarts de numéros de ce document, d'après les intitulés qui se reconnaissent sans doute possible.
+    const ecarts = ecartsDe(doc.deliberations, libres);
+    for (const [k, x] of doc.deliberations.entries()) {
+      const num = x.numero.replace(/\s/g, '');
+      const parNumero = num ? libres.find((l) => l[1].replace(/\s/g, '') === num) : undefined;
+      // 1. Même numéro, et des intitulés qui s'accordent ou dont l'un manque.
+      // 2. Sinon, l'intitulé le plus proche, s'il l'est assez : 0,6, ou 0,5 quand l'un des deux n'a pas de numéro.
+      // 3. Sinon, une délibération à part, sans le numéro qu'un autre intitulé porte.
+      // Un intitulé manque : le numéro seul ne vaut que là où la lecture n'est pas décalée.
+      const accord =
+        parNumero && (x.objet && parNumero[3] ? ressemblance(x.objet, parNumero[3]) >= 0.5 : numeroSur(ecarts, k)) ? parNumero : undefined;
+      const parObjet = x.objet
+        ? libres
+            .map((l) => ({ l, r: ressemblance(x.objet, l[3]) }))
+            .filter((o) => o.r >= (!num || !o.l[1] ? 0.5 : 0.6))
+            .sort((a, b) => b.r - a.r)[0]?.l
+        : undefined;
+      // Un même numéro aux intitulés qui s'accordent l'emporte ; puis l'intitulé ; le numéro seul en dernier.
+      const deja = accord && accord[3] && x.objet ? accord : parObjet ?? accord;
       if (!deja) {
-        parCle.set(cle, [doc.seance, x.numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page]);
+        // Un point sans intitulé ni résumé, dans une lecture décalée : sans doute une délibération déjà comptée.
+        if (!x.objet && !x.resume && !numeroSur(ecarts, k)) continue;
+        const numero = parNumero || !numeroSur(ecarts, k) ? '' : x.numero;
+        lignes.push([doc.seance, numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page]);
         continue;
       }
+      prendre(deja);
+      if (!deja[1] && x.numero && !lignes.some((l) => l !== deja && l[0] === doc.seance && l[1] === x.numero)) deja[1] = x.numero;
       if (!deja[3] && x.objet) deja[3] = x.objet;
       if (!deja[4] && x.resume) deja[4] = x.resume;
       if (deja[2] < 0) deja[2] = x.famille;
       if (!deja[5]) deja[5] = RESULTAT[x.resultat];
       if (x.voix && deja[6] === 0) deja[6] = x.voix;
       else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
+      if (pv) {
+        deja[7] = i;
+        deja[8] = x.page;
+      }
     }
   }
   // Dans une séance, par numéro ; une délibération dont le numéro n'a pas été retrouvé, à la fin.
-  sortie.d = [...parCle.values()].sort((a, b) => b[0].localeCompare(a[0]) || Number(!a[1]) - Number(!b[1]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
+  sortie.d = lignes.sort((a, b) => b[0].localeCompare(a[0]) || Number(!a[1]) - Number(!b[1]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
   return sortie;
 }
 

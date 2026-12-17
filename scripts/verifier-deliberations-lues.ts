@@ -5,7 +5,7 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -104,6 +104,40 @@ const r = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/delibe
 ]);
 ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' && r.d[0][4] === 'Le conseil attribue 1 500 €.', 'liste et procès-verbal réunis : l’intitulé de la liste, le résumé du procès-verbal');
 ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
+ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, qui dit ce qui a été décidé, pas à la liste des titres');
+
+// Un procès-verbal lu avec les numéros décalés d'un cran (séance du 28 juillet 2026) : l'intitulé décide.
+const decale = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  doc('liste', 'liste', [
+    { numero: '66/2026', objet: 'Demande de subvention au titre du pacte FST', famille: 6, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+    { numero: '67/2026', objet: 'Avis pour projet d’arrêté liste du patrimoine géologique de l’Allier', famille: 7, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+    { numero: '68/2026', objet: 'Projet bâtiments Saint Joseph.', famille: 7, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+  ]),
+  doc('proces-verbal', 'pv', [
+    { numero: '67/2026', objet: 'Projet bâtiments Saint Joseph', famille: 7, resume: 'Le conseil décide de lancer le projet de salle des fêtes.', resultat: 'unanimite', voix: null, page: 5 },
+    { numero: '66/2026', objet: 'Avis pour projet d’arrêté liste du patrimoine géologique de l’Allier', famille: 7, resume: 'Avis favorable.', resultat: 'unanimite', voix: null, page: 5 },
+  ]),
+]);
+const ligne = (n: string) => decale.d.find((x) => x[1] === n)!;
+ok(ressemblance('Décision modificative n° 2', 'Décision modificative N°3') < 0.5, 'deux décisions modificatives de numéros différents ne se confondent pas');
+const sansIntitule = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  doc('liste', 'liste', [
+    { numero: '20/2026', objet: 'Indemnités de fonction des élus', famille: 3, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+    { numero: '21/2026', objet: 'Désignation d’un délégué au CNAS', famille: 3, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+    { numero: '22/2026', objet: 'Commission d’appel d’offres', famille: 3, resume: '', resultat: 'unanimite', voix: null, page: 1 },
+  ]),
+  doc('proces-verbal', 'pv', [
+    { numero: '19/2026', objet: 'Indemnités de fonction des élus', famille: 3, resume: 'Indemnités fixées.', resultat: 'unanimite', voix: null, page: 2 },
+    { numero: '20/2026', objet: '', famille: 3, resume: 'Une déléguée est désignée.', resultat: 'unanimite', voix: null, page: 3 },
+    { numero: '21/2026', objet: 'Commission d’appel d’offres', famille: 3, resume: 'La commission est créée.', resultat: 'unanimite', voix: null, page: 3 },
+  ]),
+]);
+ok(
+  sansIntitule.d.find((x) => x[1] === '20/2026')![4] === 'Indemnités fixées.' && sansIntitule.d.some((x) => !x[1] && x[4] === 'Une déléguée est désignée.'),
+  'un point sans intitulé, dans une lecture décalée, n’est pas rattaché par son numéro',
+);
+ok(decale.d.length === 3, 'les décalages ne créent pas de doublons');
+ok(ligne('68/2026')[4].startsWith('Le conseil décide de lancer') && ligne('67/2026')[4] === 'Avis favorable.' && ligne('66/2026')[4] === '', 'chaque résumé reste sous son intitulé, malgré le numéro décalé');
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);
