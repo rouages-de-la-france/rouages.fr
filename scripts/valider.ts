@@ -15,6 +15,7 @@ import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
 import { aidesDeCommune, aidesLocales, controlerAidesLocales } from '../src/modele/aides-locales.ts';
 import { controlerNouveautes } from '../src/modele/nouveautes.ts';
+import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
 import { controlerDispositifs } from '../src/modele/dispositifs.ts';
 import { controlerJeuxClasse } from '../src/modele/jeux-classe.ts';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -408,6 +409,10 @@ if (existsSync(META)) {
 /* Les nouveautés du site (`contenu/nouveautes.yaml`) : un id stable et lisible,
  * une date passée, un lien vers une page du site, aucune personne nommée. */
 erreurs.push(...controlerNouveautes().erreurs);
+
+// Les synonymes de recherche (`contenu/synonymes.yaml`) : écrits comme la
+// recherche les compare, sans équivalent vide ni en double.
+erreurs.push(...controlerSynonymes());
 
 /* ------------------------------------------------------------------ *
  * Les aides locales à la rénovation (`contenu/aides-locales.yaml`) :

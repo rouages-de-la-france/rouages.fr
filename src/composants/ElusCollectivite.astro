@@ -44,7 +44,7 @@ const nbDecl = (l: EluEchelon[]) => l.filter((x) => x.declaration).length;
     </summary>
     <ul>
       {e.groupes.map((g) => (
-        <li>
+        <li id={e.assemblee.endsWith('départemental') ? `canton-${g.code}` : undefined}>
           <span class="p-declaration-rubrique">{titre(g)}</span>
           <ul>
             {g.elus.map((x) => (
@@ -61,7 +61,7 @@ const nbDecl = (l: EluEchelon[]) => l.filter((x) => x.declaration).length;
   </details>
 )}
 {e.deputes.length > 0 && (
-  <details class="p-adjoints p-declarations" open>
+  <details class="p-adjoints p-declarations" id="deputes" open>
     <summary>{`Ses ${e.deputes.length} député${e.deputes.length > 1 ? 's' : ''}`}</summary>
     <ul>
       {e.deputes.map((x) => (

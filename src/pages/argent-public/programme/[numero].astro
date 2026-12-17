@@ -14,6 +14,7 @@ import Base from '../../../layouts/Base.astro';
 import { budgetActions, budgetEtat, budgetProgrammes } from '../../../modele/budget-etat.ts';
 import { evolutionComptes, type Rupture, type Unite } from '../../../vues/evolution-comptes.ts';
 import { formaterDate } from '../../../modele/graphe.ts';
+import { anneeDeBase, deflateurs, enEurosConstants } from '../../../modele/deflateurs.ts';
 
 export function getStaticPaths() {
   const d = budgetActions();
@@ -66,11 +67,33 @@ const EN_MILLIONS: Unite = {
   suite: 'dépensés',
   legende: 'En millions d’euros, chaque année',
   lecture: (a, b) =>
-    `Le dépensé du programme, en crédits de paiement et en millions d’euros courants, de ${a} à ${b}. Un trou est une année sans source. Le survol d’une année donne son chiffre.`,
+    `Le dépensé du programme, en crédits de paiement et en millions d’euros, de ${a} à ${b} : en euros courants, tels que votés et payés, puis en euros constants, aux prix d’une même année. Un trou est une année sans source. Le survol d’une année donne son chiffre.`,
 };
+// Les euros constants (décision du 17 décembre 2026) : les mêmes dépenses aux prix
+// d'une même année, par les deux indices de l'INSEE — l'IPC, ce que paient les
+// ménages, et le prix du PIB, ce que coûte tout ce qui est produit. Aucun n'est
+// « le bon » : on montre les deux, chacun nommé.
+const courants = etendue.map((a) => (total[a] === undefined ? null : total[a] / 1e6));
+const defl = deflateurs();
+const baseIpc = defl ? anneeDeBase(defl.ipc, etendue) : null;
+const basePib = defl ? anneeDeBase(defl.pib, etendue) : null;
+// Une seule année de base pour les deux courbes, sinon elles ne se comparent pas.
+const base = baseIpc !== null && basePib !== null ? Math.min(baseIpc, basePib) : null;
+const constants = defl && base !== null
+  ? {
+      titre: `En euros constants de ${base}`,
+      series: [
+        { nom: 'Consommation', valeurs: enEurosConstants(courants, etendue, defl.ipc, base), classe: 'a' as const },
+        { nom: 'PIB', valeurs: enEurosConstants(courants, etendue, defl.pib, base), classe: 'b' as const },
+      ],
+    }
+  : null;
 const graphique = etendue.length >= 3
   ? evolutionComptes(
-      [{ titre: 'Dépensé par le programme', series: [{ nom: 'Dépensé', valeurs: etendue.map((a) => (total[a] === undefined ? null : total[a] / 1e6)), classe: 'a' }] }],
+      [
+        { titre: 'Dépensé par le programme, en euros courants', series: [{ nom: 'Dépensé', valeurs: courants, classe: 'a' }] },
+        ...(constants ? [constants] : []),
+      ],
       etendue,
       ruptures,
       `Le programme ${numero} dans la durée`,
@@ -110,6 +133,13 @@ for (const x of d.absentes.filter((x) => !anneesPlrg.includes(x.annee)).sort((u,
     </p>
 
     {graphique && <div class="pa-evolution"><Fragment set:html={graphique} /></div>}
+    {constants && defl && (
+      <p class="pa-deflateurs">
+        {`Les euros constants ramènent chaque année aux prix de ${base}. « Consommation » : par ${defl.ipc.nom} (série ${defl.ipc.idbank}), ce que paient les ménages. « PIB » : par ${defl.pib.nom} (série ${defl.pib.idbank}), le prix de tout ce qui est produit en France, dépense publique comprise. Les deux ne disent pas la même chose, et aucun ne dit si le service rendu a changé. `}
+        {etendue.some((a) => total[a] !== undefined && (defl.ipc.annees[a] === undefined || defl.pib.annees[a] === undefined)) && `Les années sans indice publié restent sans euros constants. `}
+        <a href="https://bdm.insee.fr/series/sdmx/dataflow">Banque de données macro-économiques de l’INSEE</a>
+      </p>
+    )}
 
     <h2 class="badge">Action par action</h2>
     <div class="cpt-defile" role="region" tabindex="0" aria-label={`Les actions du programme ${numero}, en tableau`}>

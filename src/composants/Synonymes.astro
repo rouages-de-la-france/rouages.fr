@@ -1,0 +1,9 @@
+---
+/**
+ * La table des synonymes de recherche, posée dans la page pour le script qui
+ * cherche (`modele/synonymes.ts`). Une donnée JSON, pas un script : la
+ * politique de sécurité n'exécute que les fichiers du site.
+ */
+import { synonymesDuSite } from '../modele/synonymes-du-site.ts';
+---
+<script is:inline type="application/json" id="synonymes" set:html={JSON.stringify(synonymesDuSite()).replace(/</g, '\\u003c')} />

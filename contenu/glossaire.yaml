@@ -714,6 +714,10 @@ sigles:
   # Les sigles des aides à l'habitat, des marchés et des déchets qu'emploient
   # les pages de commune sans les expliquer (audit d'utilisabilité du
   # 17 décembre 2026). Le développé seul : la fiche liée dit le reste.
+  - id: sigle-pib
+    sigle: PIB
+    developpe: "Produit intérieur brut"
+    definition: "La valeur de tout ce qui est produit en France en un an, mesurée par l'INSEE dans les comptes nationaux."
   - id: sigle-opah
     sigle: OPAH
     developpe: "Opération programmée d'amélioration de l'habitat"

@@ -14,6 +14,7 @@
  * Le rapport imprime ensuite l'empreinte et la date du tiers. Voir
  * `docs/2026-10-12-rapport-horodate.md` dans le dépôt de Rouages Pro.
  */
+import { compter } from './mesure.ts';
 
 /** Le service qui fait dater les empreintes. */
 const PRO = 'https://pro.rouages.fr';
@@ -131,6 +132,8 @@ export function brancherRapport(form: HTMLFormElement, resultats: HTMLElement, l
     const pret = !resultats.hidden;
     bloc.hidden = !pret;
     versResultat.hidden = !pret;
+    // Le nom du simulateur vient de l'adresse de la page, pas de la saisie.
+    if (pret) compter(`resultat-${location.pathname.split('/').filter(Boolean).pop() ?? 'calcul'}`);
   };
   suivre();
   new MutationObserver(suivre).observe(resultats, { attributes: true, attributeFilter: ['hidden'] });

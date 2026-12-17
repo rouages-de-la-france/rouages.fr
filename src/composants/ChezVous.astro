@@ -43,5 +43,15 @@ const prefixe = 'chez-vous';
   import { brancherRechercheCommune } from '../client/entete.ts';
   const zone = document.querySelector<HTMLElement>('.chez-vous');
   const ancre = JSON.parse(document.getElementById('chez-vous-ancre')?.textContent ?? '""') as string;
-  if (zone) brancherRechercheCommune(zone, 'chez-vous', ancre);
+  import { compter } from '../client/mesure.ts';
+  if (zone) {
+    brancherRechercheCommune(zone, 'chez-vous', ancre);
+    // Une commune choisie, sans dire laquelle.
+    zone.addEventListener('click', (e) => {
+      if ((e.target as Element).closest('.liste-communes a')) compter('chez-vous-commune');
+    });
+    zone.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && (e.target as Element).matches('#chez-vous-champ')) compter('chez-vous-commune');
+    });
+  }
 </script>

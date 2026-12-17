@@ -6,6 +6,7 @@
  * Deux raisons : un relevé recopié depuis l'URL vieillirait sans qu'on le
  * sache, et il serait falsifiable par quiconque fabrique un lien.
  */
+import { compter } from './mesure.ts';
 import {
   corpsSignalement,
   titreSignalement,
@@ -31,6 +32,10 @@ const dire = document.getElementById('dire') as HTMLTextAreaElement | null;
 const vers = document.getElementById('vers-issue') as HTMLAnchorElement | null;
 const copier = document.getElementById('copier');
 const copieFaite = document.getElementById('copie-faite');
+
+// Par où part le signalement, sans rien de ce qu'il dit.
+vers?.addEventListener('click', () => compter('signalement-issue'));
+document.getElementById('par-courriel')?.addEventListener('click', () => compter('signalement-courriel'));
 
 /** Le relevé courant, partagé avec les écouteurs posés plus bas. */
 let contexte: Contexte | null = null;

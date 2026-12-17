@@ -94,7 +94,11 @@ const datesDonnees = ingestion
         <a class="marque" href="/"><svg class="marque-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M13.01,3.97 L13.22,0.75 L18.78,0.75 L18.99,3.97 L22.40,5.38 L24.81,3.25 L28.75,7.19 L26.62,9.60 L28.03,13.01 L31.25,13.22 L31.25,18.78 L28.03,18.99 L26.62,22.40 L28.75,24.81 L24.81,28.75 L22.40,26.62 L18.99,28.03 L18.78,31.25 L13.22,31.25 L13.01,28.03 L9.60,26.62 L7.19,28.75 L3.25,24.81 L5.38,22.40 L3.97,18.99 L0.75,18.78 L0.75,13.22 L3.97,13.01 L5.38,9.60 L3.25,7.19 L7.19,3.25 L9.60,5.38Z M16,8.6 L24.2,15.6 L22.4,15.6 L22.4,23.2 L9.6,23.2 L9.6,15.6 L7.8,15.6Z"/><path d="M14.3,23.2 V19 H17.7 V23.2Z"/></svg>Rouages</a>
         <span class="baseline">qui fait quoi, et avec qui</span>
         <RechercheCommune />
-        <nav aria-label="Le site">
+        {/* Au téléphone, le menu se replie derrière ce bouton (décision du 17 décembre 2026) :
+            les six liens sur trois lignes repoussaient le contenu de 181 px. Sans script, le
+            bouton reste caché et le menu ouvert (`client/menu-site.ts`). */}
+        <button type="button" class="menu-site-bouton" aria-expanded="false" aria-controls="menu-site" hidden>Menu</button>
+        <nav aria-label="Le site" id="menu-site">
           <a href="/" aria-current={courant('accueil')}>Accueil</a>
           <a href="/fonctionnement" aria-current={courant('fonctionnement')}>Fonctionnement des institutions</a>
           <a href="/chez-moi" aria-current={courant('chez-moi')}>Données de chez moi</a>
@@ -144,6 +148,8 @@ const datesDonnees = ingestion
       import '../client/haut-de-page.ts';
       import '../client/sigles.ts';
       import '../client/menu-pro.ts';
+      import '../client/menu-site.ts';
+      import '../client/ouvrir-ancre.ts';
     </script>
 
     {!plein && (

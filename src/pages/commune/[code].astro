@@ -147,6 +147,9 @@ import ActesPrefecture from '../../composants/commune/ActesPrefecture.astro';
 import DeliberationsLues from '../../composants/commune/DeliberationsLues.astro';
 import LogementBref from '../../composants/commune/LogementBref.astro';
 import { complementsVie, ouverture, zfe } from '../../modele/fiche-vie.ts';
+import { parDepartement } from '../../modele/fiche-commune.ts';
+const circosDep = parDepartement<{ scrutin: string; c: Record<string, [string, 'ok' | 'absent' | 'sans'][]> }>('circonscriptions');
+const cantonsDep = parDepartement<{ c: Record<string, [string, string, string, 'ok' | 'nom' | 'absent' | 'sans', string?]> }>('cantons');
 
 export function getStaticPaths() {
   // `ROUAGES_DEPS` restreint la génération à quelques départements : engendrer
@@ -337,6 +340,15 @@ const faits = journalCommune(commune, PLAFOND_JOURNAL).length;
 
 const region = meta?.regions?.[commune.dep];
 const codeRegion = meta?.codesRegion?.[commune.dep];
+// Le canton (COG de l'INSEE), recoupé avec le répertoire des élus : `scripts/cantons-emettre.ts`.
+const canton = cantonsDep.get(commune.dep)?.c[commune.code] ?? null;
+// La circonscription (législatives 2024, recoupée avec le répertoire des élus) : `scripts/circonscriptions-emettre.ts`.
+const circos = circosDep.get(commune.dep)?.c[commune.code] ?? [];
+const nCirco = (code: string) => {
+  const n = Number(code.slice(-2));
+  return n === 1 ? '1re' : `${n}e`;
+};
+const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`;
 // « 1er adjoint au Maire » → « 1er adjoint » ; « Maire délégué » reste tel quel.
 /** « 13eme Vice-président du conseil communautaire » → « 13e vice-président du conseil communautaire ». */
 const siegeCc = (f: string) => {
@@ -535,6 +547,7 @@ const teom = plus.fluxPercus.find((f) => /ordures/i.test(f.nom)) ?? null;
 // 17 novembre 2026 (`scripts/financements-emettre.ts` du dépôt pro) : pas les
 // collectivités d'outre-mer hors départements (975, 977, 978, 98x).
 const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
+import Synonymes from '../../composants/Synonymes.astro';
 ---
 
 <Base
@@ -546,9 +559,30 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
   <div class="page page--etroite">
     {/* Un fil vers les échelons au-dessus, comme sur la page de l'intercommunalité. */}
     <p class="badge">
-      Commune · <a href={`/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`}>{commune.depNom}</a>
+      Commune · <a href={pageDep}>{commune.depNom}</a>
       {region && (codeRegion ? <>{' · '}<a href={`/region/${codeRegion}`}>{region}</a></> : ` · ${region}`)}
     </p>
+    {(canton || circos.length > 0) && (
+      <p class="c-canton">
+        {canton && (canton[2] !== 'C'
+          ? 'Pour l’INSEE, la commune s’étend sur plusieurs cantons : ses conseillers départementaux dépendent du quartier.'
+          : canton[3] === 'ok'
+            ? <>Canton de <a href={`${pageDep}#canton-${canton[0]}`}>{canton[1]}</a> — ses conseillers départementaux.</>
+            : canton[3] === 'nom'
+              ? <>{`Canton de ${canton[1]} selon l’INSEE, « ${canton[4]} » selon le répertoire national des élus : les deux sources ne l’écrivent pas de la même façon. `}<a href={`${pageDep}#canton-${canton[0]}`}>Ses conseillers départementaux</a>.</>
+              : canton[3] === 'absent'
+                ? `Canton de ${canton[1]} selon l’INSEE ; le répertoire national des élus ne lui connaît pas de conseiller départemental.`
+                : `Canton de ${canton[1]} selon l’INSEE.`)}
+        {circos.length > 0 && (
+          <>
+            {canton && ' '}
+            {circos.length === 1
+              ? <>{`${nCirco(circos[0][0])} circonscription législative`} — <a href={`${pageDep}#deputes`}>{'son député'}</a>{circos[0][1] === 'absent' ? ', que le répertoire national des élus ne connaît pas sous ce code' : ''}.</>
+              : <>{`Partagée entre ${circos.length} circonscriptions législatives (${circos.map(([c]) => nCirco(c)).join(', ')}) — `}<a href={`${pageDep}#deputes`}>leurs députés</a>.</>}
+          </>
+        )}
+      </p>
+    )}
     <h1>{commune.nom}</h1>
     <p class="resume">
       {commune.population.toLocaleString('fr-FR')} habitants · code postal {commune.cp} ·
@@ -592,6 +626,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
       </nav>
     )}
     <script is:inline type="application/json" id="familles-commune" set:html={JSON.stringify(Object.fromEntries(familleDe))} />
+    <Synonymes />
     <script>
       import '../../client/onglets-commune.ts';
     </script>
@@ -784,6 +819,22 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
                 <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
                 {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
                 {l.reserve && <span class="c-reserve">{l.reserve}</span>}
+                {l.noeud.id === 'dechets-menagers' && fiche && (() => {
+                  // BANATIC distingue la collecte (2080) et le traitement (2085),
+                  // souvent confiés à deux structures différentes (décision du
+                  // 17 décembre 2026). On nomme ce que le registre déclare, sans
+                  // trancher quand deux structures déclarent la même chose.
+                  const qui = (code: string) => fiche.structures.filter((s) => s.codes.includes(code)).map((s) => s.nom);
+                  const parts: [string, string[]][] = [['Collecte', qui('2080')], ['Traitement', qui('2085')]];
+                  if (parts.every(([, n]) => n.length === 0)) return null;
+                  return (
+                    <span class="c-incise c-dechets-parts">
+                      {parts.map(([quoi, noms], i) => (
+                        <>{i > 0 && ' · '}<strong>{quoi}</strong>{' : '}{noms.length > 0 ? <Glose texte={noms.join(', ')} /> : 'aucune structure déclarée au registre'}</>
+                      ))}{parts.some(([, n]) => n.length > 1) && <>. Plusieurs structures la déclarent au registre&nbsp;: une intercommunalité peut l’avoir transférée à un syndicat, sur tout ou partie de son territoire.</>}
+                    </span>
+                  );
+                })()}
                 {l.noeud.id === 'dechets-menagers' && (fiche?.fiscalite || teom) && (
                   // Qui ramasse, et ce que ça coûte : la réponse était dans
                   // deux onglets. Les chiffres sont ceux des blocs « Ce qui est

@@ -33,6 +33,7 @@ import { decalageTexte, formeNoeud, largeurPastille } from '../vues/formes.ts';
 import { construireGlossaire, expansions } from '../modele/glossaire.ts';
 import { urlSignaler } from '../modele/signalement.ts';
 import { equivalents, plierMot } from '../modele/synonymes.ts';
+import { compter } from './mesure.ts';
 import {
   chercher as chercherCommune,
   memorisee,
@@ -1300,10 +1301,11 @@ function demarrer(reseau: Reseau) {
 
   /* --- recherche : indispensable dès que la carte grossit ---------- */
   // Sans accents ni majuscules, sur le nom, l'identifiant (« carte-scolaire »)
-  // et le résumé, avec les mots que le visiteur emploie (`modele/synonymes.ts`) :
+  // et le résumé, avec les mots que le visiteur emploie (`contenu/synonymes.yaml`) :
   // « prefet » sans accent et « carte scolaire » ne trouvaient pas leur fiche
   // (audit d'utilisabilité du 17 décembre 2026). Le nom d'abord, le résumé ensuite.
   recherche?.addEventListener('input', () => {
+    if (recherche.value.trim().length >= 2) compter('carte-recherche');
     const q = plierMot(recherche.value);
     if (!resultats) return;
     vider(resultats);

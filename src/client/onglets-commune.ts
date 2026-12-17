@@ -19,6 +19,7 @@
  * pas ce qu'un onglet cache.
  */
 import { equivalents } from '../modele/synonymes.ts';
+import { compter } from './mesure.ts';
 
 const conteneur = document.querySelector<HTMLElement>('[data-onglets]');
 const carte = document.getElementById('familles-commune');
@@ -28,6 +29,19 @@ if (conteneur && carte) {
   const liens = [...document.querySelectorAll<HTMLAnchorElement>('.c-sommaire a[data-famille]')];
   const sommaire = document.querySelector<HTMLElement>('.c-sommaire');
   const champ = conteneur.querySelector<HTMLInputElement>('.c-chercher-champ')!;
+  // Au téléphone, la ligne d'onglets défile : le fondu du bord droit s'efface
+  // quand il n'y a plus rien au-delà.
+  const barreOnglets = conteneur.querySelector<HTMLElement>('.c-onglets-barre');
+  if (barreOnglets) {
+    const bout = () => barreOnglets.classList.toggle('au-bout', barreOnglets.scrollLeft + barreOnglets.clientWidth >= barreOnglets.scrollWidth - 2);
+    barreOnglets.addEventListener('scroll', bout, { passive: true });
+    addEventListener('resize', bout);
+    requestAnimationFrame(bout);
+  }
+  // Une question « Vous cherchez… » suivie, sans dire laquelle.
+  document.querySelector('.c-questions')?.addEventListener('click', (e) => {
+    if ((e.target as Element).closest('a')) compter('question-suivie');
+  });
   const resultats = conteneur.querySelector<HTMLElement>('.c-chercher-resultats')!;
   const nomDe = new Map(boutons.map((b) => [b.dataset.famille!, b.querySelector('.c-onglet-nom')?.textContent?.trim() ?? '']));
 
@@ -219,6 +233,7 @@ if (conteneur && carte) {
   }
 
   function chercher(q: string) {
+    if (q.trim().length >= 2) compter('recherche-page');
     effacerMarques();
     resultats.textContent = '';
     for (const b of boutons) b.querySelector('[data-trouves]')!.textContent = '';
@@ -226,7 +241,7 @@ if (conteneur && carte) {
     // Hors recherche, aucun nombre : il passait pour un compte d'informations.
     if (aiguille.length < 2) return;
     // Le mot tapé, puis ceux que les pages emploient pour la même chose
-    // (« poubelle » → « déchets », « ordures ») : `modele/synonymes.ts`.
+    // (« poubelle » → « déchets », « ordures ») : `contenu/synonymes.yaml`.
     const autres = equivalents(q);
     const aiguilles = [aiguille, ...autres];
     const trouves: { noeud: Text; debut: number; fin: number; famille: string }[] = [];

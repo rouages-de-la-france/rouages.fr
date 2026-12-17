@@ -15,6 +15,38 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: commune-canton
+  date: 2026-12-17
+  genre: donnees
+  titre: Le canton de chaque commune
+  texte: >-
+    La page de commune donne son canton, d’après le Code officiel géographique
+    de l’INSEE, avec un lien vers ses conseillers départementaux. Le canton est
+    recoupé avec le répertoire national des élus : quand les deux sources ne
+    l’écrivent pas de la même façon, la page le dit. Une commune qui s’étend
+    sur plusieurs cantons est signalée comme telle.
+  lien: /commune/03165
+- id: euros-constants
+  date: 2026-12-17
+  genre: page
+  titre: Les programmes de l’État en euros constants
+  texte: >-
+    La page de chaque programme de l’État montre, sous le dépensé en euros
+    courants, le même dépensé en euros constants, selon deux indices de
+    l’INSEE : les prix à la consommation, et le prix du produit intérieur
+    brut. La note dit ce que chacun mesure.
+  lien: /argent-public/programmes
+- id: telephone-liste-et-menu
+  date: 2026-12-17
+  genre: page
+  titre: "Au téléphone : la carte en liste, un en-tête plus court"
+  texte: >-
+    Sur un téléphone, la carte des institutions s’ouvre en liste par étage,
+    avec un bouton pour voir le graphe. Le menu du site se replie derrière un
+    bouton, et les onglets d’une page de commune tiennent sur une ligne qui
+    défile. La collecte et le traitement des déchets sont distingués, chacun
+    avec les structures que le registre déclare.
+  lien: /fonctionnement
 - id: chez-vous-et-recherche
   date: 2026-12-17
   genre: page
