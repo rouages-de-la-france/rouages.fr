@@ -95,9 +95,15 @@ const resumes = d.liste.some((x) => x.resume);
                 {fiches(`${x.objet} ${x.resume}`).map((f, j) => <>{j ? ' · ' : ''}<a href={`/n/${f.id}`}>{f.nom}</a></>)}
               </span>
             )}
-            <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">
-              {`${x.document === 'liste' ? 'Liste des délibérations' : 'Procès-verbal'}, page ${x.page}`}
-            </a>
+            {x.document === 'proces-verbal' ? (
+              <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Procès-verbal, page ${x.page}`}</a>
+            ) : (
+              <span class="p-delib-source">
+                {x.pv ? <a href={x.pv} rel="noopener">Procès-verbal de la séance</a> : 'Procès-verbal non publié sur le site de la commune'}
+                {' · '}
+                <a href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Liste des délibérations, page ${x.page}`}</a>
+              </span>
+            )}
           </span>
         </li>
       ))}
@@ -120,6 +126,31 @@ const resumes = d.liste.some((x) => x.resume);
       Aucun nom de personne n’est repris, ni d’élu ni de particulier&nbsp;; une délibération qui porte sur le cas
       d’une personne est comptée sans intitulé.
     </p>
+    {!apercu && d.seances.length > 0 && (
+      <>
+        <h2 id="seances">Les séances</h2>
+        <p class="mesure">
+          {`${pluriel(d.seances.length, 'séance')}, avec les documents intégraux que la commune publie : le procès-verbal, qui rend compte des débats et des votes, et la liste des délibérations.`}
+        </p>
+        <div class="cpt-defile" tabindex="0" role="region" aria-label="Les séances du conseil municipal">
+          <table class="v-tableau p-seances">
+            <thead>
+              <tr><th scope="col">Séance</th><th scope="col">Délibérations reprises</th><th scope="col">Procès-verbal</th><th scope="col">Liste des délibérations</th></tr>
+            </thead>
+            <tbody>
+              {d.seances.map((s) => (
+                <tr>
+                  <th scope="row">{jour(s.date)}</th>
+                  <td class="nombre">{s.n.toLocaleString('fr-FR')}</td>
+                  <td>{s.pv ? <a href={s.pv} rel="noopener" aria-label={`Procès-verbal du ${jour(s.date)}`}>Procès-verbal</a> : 'Non publié'}</td>
+                  <td>{s.liste ? <a href={s.liste} rel="noopener" aria-label={`Liste des délibérations du ${jour(s.date)}`}>Liste</a> : 'Non publiée'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
   </div>
 )}
 {!d.bloque && (

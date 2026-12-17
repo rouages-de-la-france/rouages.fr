@@ -480,8 +480,8 @@ export interface DeliberationsCommune {
   sources: [string, string][];
   /** Pourquoi le site n'est pas lu, s'il ne l'est pas. */
   bloque: '' | 'robots' | 'robots-ia';
-  /** Les documents lus : adresse et nature (l liste, p procès-verbal). */
-  docs: [string, string][];
+  /** Les documents lus : adresse, nature (l liste, p procès-verbal) et date de la séance. */
+  docs: [string, string, string][];
   d: LigneDelib[];
 }
 
@@ -542,10 +542,18 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
   const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
   const lignes: LigneDelib[] = [];
+  // Un document dont la date de séance n'a pas passé le contrôle reprend celle de l'autre document, d'autre nature,
+  // qui porte exactement les mêmes numéros — contrôlés, et uniques dans l'année —, s'il est le seul dans ce cas.
+  const numeros = (d: DocumentLu) => d.deliberations.map((x) => x.numero.replace(/\s/g, '')).filter(Boolean).sort().join(' ');
+  docs = docs.map((d) => {
+    if (d.seance || d.nature === 'autre' || d.deliberations.length < 2 || d.deliberations.some((x) => !x.numero.trim())) return d;
+    const memes = docs.filter((o) => o.seance && o.nature !== 'autre' && o.nature !== d.nature && numeros(o) === numeros(d));
+    return memes.length === 1 ? { ...d, seance: memes[0].seance } : d;
+  });
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
-    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p']) - 1;
+    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance]) - 1;
     const pv = doc.nature !== 'liste';
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
     const libres = lignes.filter((l) => l[0] === doc.seance);

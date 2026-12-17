@@ -15,6 +15,18 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-seances
+  date: 2026-12-17
+  genre: page
+  titre: Les séances du conseil municipal, avec leurs procès-verbaux
+  texte: >-
+    La page du conseil municipal du Mayet-de-Montagne liste ses 42 séances,
+    chacune avec le nombre de délibérations reprises et les liens vers le
+    procès-verbal intégral et la liste des délibérations que la commune
+    publie. Chaque délibération mène au procès-verbal de sa séance, à la
+    page quand elle y a été retrouvée ; quand la commune n’a pas publié de
+    procès-verbal, la ligne le dit.
+  lien: /commune/03165/conseil#seances
 - id: deliberations-source-proces-verbaux
   date: 2026-12-17
   genre: correction

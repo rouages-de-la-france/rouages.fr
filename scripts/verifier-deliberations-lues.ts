@@ -139,6 +139,24 @@ ok(
 ok(decale.d.length === 3, 'les décalages ne créent pas de doublons');
 ok(ligne('68/2026')[4].startsWith('Le conseil décide de lancer') && ligne('67/2026')[4] === 'Avis favorable.' && ligne('66/2026')[4] === '', 'chaque résumé reste sous son intitulé, malgré le numéro décalé');
 
+ok(r.docs.every((x) => x[2] === '2026-09-28'), 'chaque document porte la date de sa séance, pour la liste des séances');
+
+// Une liste dont la date n'a pas passé le contrôle (1er octobre 2025) reprend celle du procès-verbal aux mêmes numéros.
+const sansDate = (d: DocumentLu): DocumentLu => ({ ...d, seance: '' });
+const numeros = (n: string[], page: number) => n.map((numero) => ({ numero, objet: `Point ${numero}`, famille: 1, resume: '', resultat: 'unanimite' as const, voix: null, page }));
+const date = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  sansDate(doc('liste', 'liste', numeros(['46/2025', '47/2025'], 1))),
+  { ...doc('proces-verbal', 'pv', numeros(['46/2025', '47/2025'], 2)), seance: '2025-10-01' },
+  { ...doc('proces-verbal', 'pv2', numeros(['46/2025'], 2)), seance: '2025-11-01' },
+]);
+ok(date.docs.some((x) => x[1] === 'l' && x[2] === '2025-10-01'), 'une liste sans date reprend celle du seul procès-verbal aux mêmes numéros');
+const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  sansDate(doc('liste', 'liste', numeros(['46/2025', '47/2025'], 1))),
+  { ...doc('proces-verbal', 'pv', numeros(['46/2025', '47/2025'], 2)), seance: '2025-10-01' },
+  { ...doc('proces-verbal', 'pv2', numeros(['46/2025', '47/2025'], 2)), seance: '2026-10-01' },
+]);
+ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numéros : la liste reste sans date, donc écartée');
+
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);
   process.exit(1);
