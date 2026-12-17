@@ -1,10 +1,12 @@
 # La réingestion sur une machine à nous
 
-La réingestion complète tourne par défaut sur les machines de GitHub
-(workflow « Réingestion des territoires »). Elle peut aussi tourner sur un
-**runner auto-hébergé** : le même workflow, déclenché de la même façon, mais
-exécuté sur un serveur que Rouages loue ou possède. C'est l'option
-« auto-hebergee » au lancement.
+La réingestion complète (workflow « Réingestion des territoires ») tourne
+sur un **runner auto-hébergé** : une machine que Rouages loue ou possède,
+inscrite auprès de GitHub avec l'étiquette `rouages`. Elle a d'abord tourné
+par défaut sur les machines de GitHub ; depuis le 17 décembre 2026, elle ne
+tourne plus que sur le runner. Ces machines-là bornent un job à six heures,
+et les réingestions y prenaient de 4 h 15 à 6 h 15 : celle du 17 décembre a
+été coupée au temps maximum.
 
 ## Pourquoi
 
@@ -16,15 +18,17 @@ exécuté sur un serveur que Rouages loue ou possède. C'est l'option
   FINESS. Le runner garde ces fichiers d'une fois sur l'autre.
 - **Les ressources.** Mémoire et disque sont ceux du serveur, et le temps de
   calcul ne se décompte pas.
-- **La durée.** Un job sur les machines de GitHub est arrêté à six heures ; le
-  workflow s'arrête de lui-même à 350 minutes. Sur le runner, il a vingt-quatre
-  heures (réingestions du 14 novembre 2026, coupées toutes deux à la limite,
-  la seconde 76 secondes après avoir écrit ses fichiers).
+- **La durée.** Un job sur les machines de GitHub est arrêté à six heures ;
+  le workflow s'y arrêtait de lui-même à 350 minutes. Sur le runner, il a
+  vingt-quatre heures (réingestions du 14 novembre 2026, coupées toutes deux
+  à la limite, la seconde 76 secondes après avoir écrit ses fichiers ;
+  réingestion du 17 décembre 2026, coupée au temps maximum, après quoi les
+  machines de GitHub ont été retirées du workflow).
 
 Ce qu'on garde : le déclenchement depuis l'onglet Actions, le contrôle de la
 CI dans le même job, la PR ouverte avec les fichiers réécrits et la liste des
-collectes en échec. Les machines de GitHub restent le choix par défaut, et le
-secours quand le serveur est éteint.
+collectes en échec. Il n'y a plus de secours sur les machines de GitHub :
+quand le serveur est éteint, le job attend.
 
 Ce que le runner change, ou non, selon la source :
 
@@ -83,9 +87,8 @@ le dire. Les collectes qui téléchargent toujours (HATVP, répertoire des
    `sudo ./svc.sh install <utilisateur>` puis `sudo ./svc.sh start`.
 4. Vérifier que le secret `ROUAGES_RETRAITS_SECRET` est défini dans le dépôt
    (*Settings → Secrets and variables → Actions*) : le workflow le passe au
-   runner comme aux machines de GitHub.
-5. Lancer : onglet *Actions → Réingestion des territoires → Run workflow*,
-   machine « auto-hebergee ».
+   runner.
+5. Lancer : onglet *Actions → Réingestion des territoires → Run workflow*.
 
 ## Sur un PC, avec Docker
 
@@ -94,7 +97,7 @@ curl, unzip, `gh` pour ouvrir la PR, les bibliothèques du runner. Le même
 `compose.yaml` en tire trois services :
 
 - **`runner`**, le runner auto-hébergé, à l'écoute : le workflow
-  « Réingestion des territoires », machine « auto-hebergee », tourne chez
+  « Réingestion des territoires » tourne chez
   vous et ouvre sa PR comme d'habitude. C'est la voie à préférer. Le workflow
   « Lecture des recueils d'actes » a le même choix de machine : les sites de
   certaines préfectures refusent les machines de GitHub (Cantal, Haute-Loire,
@@ -164,9 +167,10 @@ Les deux premiers partagent le cache des gros fichiers (volume
    l'étiquette `rouages` ; `docker compose logs -f runner` le montre. Le
    jeton ne sert plus ensuite : l'inscription est gardée dans le volume
    `rouages-runner`, et le service repart avec Docker Desktop.
-4. Lancer : onglet *Actions → Réingestion des territoires*, machine
-   « auto-hebergee ». Si le PC est éteint, le job attend un runner — jusqu'à
-   vingt-quatre heures — ; on peut l'annuler et relancer sur « github ».
+4. Lancer : onglet *Actions → Réingestion des territoires*. Si le PC est
+   éteint, le job attend un runner — jusqu'à vingt-quatre heures — : il n'y a
+   plus de repli sur les machines de GitHub, il faut allumer le PC ou
+   annuler.
 
 À la main, sans GitHub : `docker compose run --rm ingestion` fait
 l'ingestion complète et le contrôle de la CI. Une collecte seule, par
@@ -220,8 +224,7 @@ Si l'essai passe, la voie est simple :
    avec `ROUAGES_CACHE_JOURS=6`, refaire les contrôles de la CI, pousser une
    branche et ouvrir la PR par l'API de GitHub, avec un jeton à portée
    limitée à ce dépôt (contenu et pull requests).
-4. Le workflow de GitHub reste le secours, et le contrôle de la CI s'exécute
-   toujours sur la PR.
+4. Le contrôle de la CI s'exécute toujours sur la PR.
 
 Ce qu'on y gagne : pas de serveur à louer, un hébergement français déjà
 payé, le cache gardé sur place. Ce qu'on y perd : la garantie de ressources
