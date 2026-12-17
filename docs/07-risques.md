@@ -1546,6 +1546,17 @@ chaîne le traite ensuite comme le reste.
   L. 2121-25 et L. 2121-15), et les informations publiées par une
   administration sont librement réutilisables (CRPA, article L. 321-1).
 
+**L'exception : les agents qui lisent pour une personne.** Un `robots.txt`
+qui refuse nommément Claude-User, ChatGPT-User, Perplexity-User — les
+assistants qui lisent une page à la demande d'un utilisateur — ou Rouages
+lui-même (`rouages.fr`) refuse exactement l'usage de Rouages, pas
+l'entraînement. Ce refus n'est **jamais levé** par une déclaration : la
+commune reste bloquée, sa page le dit, et la lecture le **signale** — un
+avertissement dans le journal du workflow et un encadré en tête de la PR qu'il
+ouvre, un avertissement à chaque émission. Un document qu'une personne a
+récupéré elle-même peut toujours être versé à la main (précision du
+mainteneur, 17 décembre 2026).
+
 **Les conditions.**
 
 1. **Une cible déclarée**, jamais un site entier : pour les délibérations,

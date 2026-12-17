@@ -51,7 +51,7 @@ const apres = (de: string, a: string, quoi: string) => {
 {d.bloque ? (
   <div class="p-delib-bloque">
     <p class="mesure">
-      {`Le site de la commune n’autorise pas la lecture automatique de ses pages${d.bloque === 'robots-ia' ? ' par les outils d’intelligence artificielle' : ''} : son fichier robots.txt la refuse, et Rouages le respecte. Ses délibérations ne sont donc pas reprises ici.`}
+      {`Le site de la commune n’autorise pas la lecture automatique de ses pages${d.bloque === 'robots-ia' ? ' par les outils d’intelligence artificielle' : d.bloque === 'robots-agent' ? ' par les assistants qui lisent pour le compte d’une personne' : ''} : son fichier robots.txt la refuse, et Rouages le respecte. Ses délibérations ne sont donc pas reprises ici.`}
     </p>
     <p>
       <a href={d.page} rel="noopener">Consulter les délibérations sur le site de la commune</a>.

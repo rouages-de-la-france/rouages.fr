@@ -206,7 +206,10 @@ Décision du 17 décembre 2026 (`docs/07-risques.md`, section 13) : un document
 public, dont la réutilisation est légale, peut se lire malgré un `robots.txt`
 qui refuse les robots — génériques ou d'intelligence artificielle — quand la
 cible est **déclarée** dans le script (pages exactes, motif, date) ; la page
-le dit, et une demande de l'éditeur du site l'arrête. **Une barrière
+le dit, et une demande de l'éditeur du site l'arrête. **Sauf un refus nommé
+des agents qui lisent pour une personne** (Claude-User, ChatGPT-User,
+Perplexity-User) **ou de Rouages** : il n'est jamais levé, et la lecture le
+signale (journal, encadré de la PR, émission). **Une barrière
 technique ne se franchit jamais par la machine** : pas de faux User-Agent, pas
 de navigateur automatisé, ni captcha, ni pare-feu, ni authentification
 contournés. Ce qu'elle protège, un humain le récupère lui-même et le verse au
