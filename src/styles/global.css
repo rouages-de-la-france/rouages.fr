@@ -221,7 +221,7 @@ h1, .titre-voix { font-family: var(--titre); font-weight: 640; letter-spacing: -
 /* Le sous-menu du fonctionnement : une ligne fine sous l'en-tête. Sa hauteur
    est fixe, parce que la carte occupe ce que l'en-tête laisse de l'écran. */
 .bandeau .sous-nav {
-  margin: 0; display: flex; gap: 1.1rem; align-items: center; height: 2.1rem; overflow-x: auto;
+  margin: 0; display: flex; flex-wrap: nowrap; gap: 1.1rem; align-items: center; height: 2.1rem; overflow-x: auto;
   padding: 0 1.1rem; border-top: 1px solid var(--trait); background: var(--fond-bande); font-size: .82rem;
   white-space: nowrap;
 }
@@ -234,24 +234,36 @@ h1, .titre-voix { font-family: var(--titre); font-weight: 640; letter-spacing: -
   background: var(--fond); color: var(--encre);
 }
 .entete-recherche input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-#entete-commune-liste {
+#entete-commune-liste, .liste-communes {
   position: absolute; z-index: 20; top: 2.2rem; left: 0; width: 23rem; max-width: calc(100vw - 2.2rem);
   margin: 0; padding: .25rem; list-style: none; background: var(--fond-carte);
   border: 1px solid var(--trait); border-radius: var(--rayon);
   box-shadow: 0 10px 30px rgb(0 0 0 / .14);
 }
-#entete-commune-liste:empty { display: none; }
-#entete-commune-liste a {
+#entete-commune-liste:empty, .liste-communes:empty { display: none; }
+.commune-attente { padding: .4rem .6rem; font-size: .85rem; color: var(--encre-douce); }
+#entete-commune-liste a, .liste-communes a {
   display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
   padding: .4rem .6rem; border-radius: calc(var(--rayon) - 2px); color: inherit; text-decoration: none;
 }
-#entete-commune-liste a:hover, #entete-commune-liste [aria-selected='true'] a { background: var(--fond-doux); }
+#entete-commune-liste a:hover, #entete-commune-liste [aria-selected='true'] a,
+.liste-communes a:hover, .liste-communes [aria-selected='true'] a { background: var(--fond-doux); }
 /* Sur un téléphone, le champ prend sa propre ligne, entière : un champ de
    quinze caractères où l'on tape un nom de commune ne sert à rien. */
 @media (max-width: 640px) {
   .entete-commune { order: 3; flex: 1 0 100%; }
   .entete-recherche input { width: 100%; }
 }
+
+/* « Et chez vous ? » sous le résumé d'une fiche de compétence : la réponse locale à un champ. */
+.chez-vous {
+  margin: 1.2rem 0 1.6rem; padding: .9rem 1rem; max-width: 40rem; font-size: 1rem;
+  background: var(--accent-doux); border-radius: var(--rayon);
+}
+.chez-vous-titre { margin: 0 0 .2rem; font-size: 1.05rem; }
+.chez-vous-texte, .chez-vous-exemple { margin: .2rem 0 .5rem; font-size: .9rem; color: var(--encre-douce); }
+.chez-vous .entete-recherche input { width: 100%; padding: .5rem .9rem; background: var(--fond-carte); }
+.chez-vous .liste-communes { top: auto; margin-top: .25rem; }
 
 .outils {
   display: flex; align-items: center; gap: .5rem 1.1rem; flex-wrap: wrap;
@@ -634,8 +646,12 @@ span.reglette i {
 .c-chercher-ou { font-size: .72rem; color: var(--encre-tres-douce); }
 .c-chercher-resultat mark { background: var(--alerte-doux); color: inherit; padding: 0 .1rem; border-radius: 2px; }
 ::highlight(rouages-recherche) { background-color: #ffd54a; color: #17171a; }
-/* Le bloc visé par un lien ne passe pas sous la barre collée en haut. */
+/* Le bloc visé par un lien ne passe pas sous la barre collée en haut. La
+   hauteur de la barre est mesurée par `client/onglets-commune.ts` : au
+   téléphone, ses trois lignes d'onglets et la recherche font 173 px, et un
+   écart fixe laissait le titre du bloc dessous (audit du 17 décembre 2026). */
 main section[id] { scroll-margin-top: 9rem; }
+main section[id], .c-verdicts > div[id], #elus { scroll-margin-top: calc(var(--hauteur-onglets, 9rem) + .8rem); }
 /* Sur un téléphone, les huit onglets sur deux lignes, sous leur nom court :
    aucun ne se cache hors de l'écran. */
 .c-onglet-court { display: none; }
@@ -649,7 +665,6 @@ main section[id] { scroll-margin-top: 9rem; }
 }
 @media (min-width: 700px) {
   .c-onglets-barre { flex-wrap: wrap; overflow-x: visible; }
-  main section[id] { scroll-margin-top: 10.5rem; }
 }
 
 /* --- les questions, en tête de « En bref » --- */
@@ -737,6 +752,10 @@ main section[id] { scroll-margin-top: 9rem; }
 .al-aide summary::after { content: 'Détails, guichet et sources'; font-size: .78rem; color: var(--accent); }
 .al-aide details[open] summary::after { content: 'Replier'; }
 .al-aide p { margin: .35rem 0 0; }
+.al-apercu { margin: .3rem 0 .4rem; padding-left: 1.1rem; font-size: .9rem; display: grid; gap: .2rem; }
+.al-apercu-porteur, .al-apercu-suite { color: var(--encre-douce); }
+.al-apercu-suite { list-style: none; margin-left: -1.1rem; font-size: .85rem; }
+.al-apercu-simulateur { margin: .3rem 0 .6rem; font-size: .9rem; }
 .al-tete { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .2rem .8rem; }
 .al-etat { font-size: .74rem; font-weight: 600; padding: 0 .45rem; border-radius: 1rem; border: 1px solid currentColor; white-space: nowrap; }
 .al-etat--ouverte { color: var(--accent); }
@@ -1269,6 +1288,10 @@ a.p-sommaire-lien { text-decoration: none; }
 .c-verdict--communale { color: var(--encre-douce); font-style: italic; }
 .c-incise { font-size: .78rem; color: var(--encre-tres-douce); font-style: italic; }
 .c-reserve { font-size: .8rem; color: var(--encre-douce); line-height: 1.45; }
+/* Le coût d'un service à côté de qui l'exerce : une phrase, pas une incise. */
+.c-cout { font-style: normal; color: var(--encre-douce); font-size: .82rem; line-height: 1.45; }
+/* La ligne ou le paragraphe où mène un lien de question : un fond, le temps de le repérer. */
+.c-vise { background: var(--accent-doux); box-shadow: 0 0 0 .4rem var(--accent-doux); border-radius: 2px; }
 @media (max-width: 560px) {
   .c-verdicts > div { grid-template-columns: 1fr; gap: .1rem; }
 }
@@ -1865,6 +1888,13 @@ a.p-sommaire-lien { text-decoration: none; }
  * ------------------------------------------------------------------ */
 .rapport-entete { display: none; }
 .rapport-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 0 0 1.6rem; max-width: var(--mesure); }
+.rapport-actions[hidden] { display: none; }
+/* Au téléphone, le résultat tombe sous un long formulaire : un lien y mène. */
+.vers-resultat { display: none; }
+@media (max-width: 640px) {
+  .vers-resultat:not([hidden]) { display: inline-block; margin: .2rem 0 1rem; font-weight: 600; }
+}
+.sr-exemple { margin: 0 0 .8rem; font-size: .85rem; color: var(--encre-douce); }
 .rapport-note { flex-basis: 100%; color: var(--encre-douce); font-size: .78rem; }
 .rapport-datation { flex-basis: 100%; margin: 0; padding: .5rem .7rem; font-size: .85rem; background: var(--fond-doux);
   border-left: 3px solid var(--accent); overflow-wrap: anywhere; }

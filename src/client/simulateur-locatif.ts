@@ -8,7 +8,7 @@ import { aLieu } from '../modele/signalement.ts';
 import { fraisAchat } from '../modele/bareme-achat.ts';
 import { finDeLocation } from '../modele/bareme-renovation.ts';
 import { brancherRapport, restaurerSaisie } from './rapport.ts';
-import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
+import { afficherLieu, brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 import { periodeVentes } from '../modele/periode-ventes.ts';
 
 type Loyer = [number, number, number, 0 | 1] | null;
@@ -143,6 +143,7 @@ export function brancherLocatif(): void {
 
   const preparer = async (cle: string) => {
     lieu = await resoudre(cle, LIEUX).catch(() => null);
+    afficherLieu('sl-lieu', lieu);
     if (!lieu) return;
     retenirLieu(lieu.cle);
     dep = lieu.deps[0];

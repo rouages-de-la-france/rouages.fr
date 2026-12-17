@@ -65,12 +65,22 @@ const fiches = reseau.noeuds.map((n) => {
       <a class="bouton" id="vers-issue" href={`${DEPOT}/issues/new`} rel="noopener" target="_blank">
         Ouvrir le signalement sur GitHub
       </a>
+      {courriel && <a class="plat" id="par-courriel" href={`mailto:${courriel}?subject=${encodeURIComponent('Signalement')}`}>L’envoyer par courriel</a>}
       <button type="button" class="plat" id="copier">Copier le signalement</button>
       <span class="v-nature" id="copie-faite" hidden>Copié.</span>
     </p>
     <p class="v-nature">
-      Sans compte GitHub&nbsp;: copiez le signalement et transmettez-le par le
-      moyen qui vous convient — il est complet, il se suffit à lui-même.
+      {courriel ? (
+        <>
+          Sans compte GitHub&nbsp;: «&nbsp;L’envoyer par courriel&nbsp;» ouvre votre messagerie avec le
+          signalement déjà écrit, adressé à <a href={`mailto:${courriel}`}>{courriel}</a>.
+        </>
+      ) : (
+        <>
+          Sans compte GitHub&nbsp;: copiez le signalement et transmettez-le par le
+          moyen qui vous convient — il est complet, il se suffit à lui-même.
+        </>
+      )}
     </p>
 
     <h2 class="badge" id="retrait">Ne plus être nommé</h2>

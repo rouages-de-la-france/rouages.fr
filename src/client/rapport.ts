@@ -119,6 +119,22 @@ export function brancherRapport(form: HTMLFormElement, resultats: HTMLElement, l
   bloc.append(bouton, lien, dater, note, etat);
   resultats.after(bloc);
 
+  // Pas de rapport sans résultat : les boutons, dont le plus visible du premier
+  // écran, s'offraient avant toute saisie (audit d'utilisabilité du 17 décembre
+  // 2026). Et au téléphone, le résultat tombe deux écrans sous le formulaire :
+  // un lien y mène.
+  const versResultat = Object.assign(document.createElement('a'), { className: 'vers-resultat', textContent: 'Voir le résultat ↓' });
+  if (!resultats.id) resultats.id = `${form.id || 'calcul'}-resultat`;
+  versResultat.href = `#${resultats.id}`;
+  if (!form.contains(resultats)) form.after(versResultat);
+  const suivre = () => {
+    const pret = !resultats.hidden;
+    bloc.hidden = !pret;
+    versResultat.hidden = !pret;
+  };
+  suivre();
+  new MutationObserver(suivre).observe(resultats, { attributes: true, attributeFilter: ['hidden'] });
+
   let fichier: Fichier | null = null;
   // Une saisie qui change n'est plus celle qui a été datée.
   form.addEventListener('input', () => {

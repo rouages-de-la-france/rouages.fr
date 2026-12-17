@@ -32,6 +32,7 @@ import {
 import { decalageTexte, formeNoeud, largeurPastille } from '../vues/formes.ts';
 import { construireGlossaire, expansions } from '../modele/glossaire.ts';
 import { urlSignaler } from '../modele/signalement.ts';
+import { equivalents, plierMot } from '../modele/synonymes.ts';
 import {
   chercher as chercherCommune,
   memorisee,
@@ -1298,13 +1299,31 @@ function demarrer(reseau: Reseau) {
   });
 
   /* --- recherche : indispensable dès que la carte grossit ---------- */
+  // Sans accents ni majuscules, sur le nom, l'identifiant (« carte-scolaire »)
+  // et le résumé, avec les mots que le visiteur emploie (`modele/synonymes.ts`) :
+  // « prefet » sans accent et « carte scolaire » ne trouvaient pas leur fiche
+  // (audit d'utilisabilité du 17 décembre 2026). Le nom d'abord, le résumé ensuite.
   recherche?.addEventListener('input', () => {
-    const q = recherche.value.trim().toLowerCase();
+    const q = plierMot(recherche.value);
     if (!resultats) return;
     vider(resultats);
     if (q.length < 2) return;
+    const mots = [q, ...equivalents(q)];
+    const rang = (n: Noeud): number => {
+      const nom = plierMot(n.nom);
+      const id = n.id.replace(/-/g, ' ');
+      const resume = plierMot(n.resume);
+      if (nom.includes(q) || id.includes(q)) return 0;
+      if (mots.some((m) => nom.includes(m) || id.includes(m))) return 1;
+      if (resume.includes(q)) return 2;
+      if (mots.some((m) => resume.includes(m))) return 3;
+      return -1;
+    };
     for (const n of reseau.noeuds
-      .filter((n) => n.nom.toLowerCase().includes(q) || n.resume.toLowerCase().includes(q))
+      .map((n) => ({ n, r: rang(n) }))
+      .filter((x) => x.r >= 0)
+      .sort((a, b) => a.r - b.r)
+      .map((x) => x.n)
       .slice(0, 8)) {
       const b = document.createElement('button');
       b.type = 'button';
@@ -1318,6 +1337,14 @@ function demarrer(reseau: Reseau) {
       li.append(b);
       resultats.append(li);
     }
+  });
+
+  recherche?.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    const premier = resultats?.querySelector<HTMLButtonElement>('button');
+    if (!premier) return;
+    e.preventDefault();
+    premier.click();
   });
 
   /* --- déplacement et zoom ----------------------------------------- */

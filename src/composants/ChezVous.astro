@@ -1,0 +1,47 @@
+---
+/**
+ * « Et chez vous ? » : passer d'une fiche nationale à la réponse locale.
+ *
+ * L'accueil demande « Qui ramasse mes poubelles ? » et mène à la fiche de la
+ * compétence, qui disait le cas général sans permettre de passer à sa commune
+ * (audit d'utilisabilité du 17 décembre 2026). Le champ mène à la ligne de
+ * cette compétence sur la page de la commune — `#exerce-<id>` —, que la page
+ * ouvre et déplie. Sans JavaScript, le lien vers les « Données de chez moi »
+ * reste.
+ */
+interface Props {
+  /** L'identifiant de la compétence, tel que la page de commune l'ancre. */
+  competence: string;
+  /** Le nom court, pour la phrase. */
+  nom: string;
+}
+const { competence, nom } = Astro.props;
+const prefixe = 'chez-vous';
+---
+<section class="chez-vous entete-commune" aria-labelledby="chez-vous-titre">
+  <h2 id="chez-vous-titre" class="chez-vous-titre">Et chez vous&nbsp;?</h2>
+  <p class="chez-vous-texte">Qui exerce «&nbsp;{nom}&nbsp;» dans votre commune, d’après les transferts déclarés&nbsp;:</p>
+  <a class="entete-communes" href="/chez-moi">Trouver ma commune</a>
+  <div class="entete-recherche" hidden>
+    <label class="visuellement-cache" for={`${prefixe}-champ`}>Votre commune, ou son code postal</label>
+    <input
+      id={`${prefixe}-champ`}
+      type="search"
+      placeholder="Votre commune, ou son code postal"
+      autocomplete="off"
+      role="combobox"
+      aria-autocomplete="list"
+      aria-expanded="false"
+      aria-controls={`${prefixe}-liste`}
+    />
+    <ul id={`${prefixe}-liste`} class="liste-communes" role="listbox" aria-label="Communes trouvées"></ul>
+  </div>
+  <p class="chez-vous-exemple">Par exemple&nbsp;: <a href={`/commune/03165#exerce-${competence}`}>au Mayet-de-Montagne</a>.</p>
+</section>
+<script is:inline type="application/json" id="chez-vous-ancre" set:html={JSON.stringify(`#exerce-${competence}`)} />
+<script>
+  import { brancherRechercheCommune } from '../client/entete.ts';
+  const zone = document.querySelector<HTMLElement>('.chez-vous');
+  const ancre = JSON.parse(document.getElementById('chez-vous-ancre')?.textContent ?? '""') as string;
+  if (zone) brancherRechercheCommune(zone, 'chez-vous', ancre);
+</script>

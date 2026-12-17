@@ -268,6 +268,19 @@ export function brancherChampLieu(id: string, o: OptionsLieu): void {
   document.addEventListener('click', (e) => {
     if (!champ.parentElement?.contains(e.target as Node)) fermer();
   });
+  // Le champ montre le lieu choisi (`afficherLieu`) : y revenir le sélectionne,
+  // et la frappe remplace le nom au lieu de s'y ajouter.
+  champ.addEventListener('focus', () => champ.select());
+}
+
+/**
+ * Écrit le lieu choisi dans son champ. Le champ se vidait au rechargement et
+ * réaffichait son exemple, « Le Mayet-de-Montagne », même quand le calcul
+ * portait sur une autre commune (audit d'utilisabilité du 17 décembre 2026).
+ */
+export function afficherLieu(id: string, lieu: Lieu | null): void {
+  const champ = document.getElementById(id) as HTMLInputElement | null;
+  if (champ && lieu && document.activeElement !== champ) champ.value = lieu.nom;
 }
 
 /**

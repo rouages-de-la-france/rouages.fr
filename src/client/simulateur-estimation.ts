@@ -5,7 +5,7 @@
  */
 import { aLieu } from '../modele/signalement.ts';
 import { brancherRapport, restaurerSaisie } from './rapport.ts';
-import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
+import { afficherLieu, brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 import { periodeVentes } from '../modele/periode-ventes.ts';
 
 /** Voir `Estimation` dans `scripts/estimation-emettre.ts`. */
@@ -236,6 +236,7 @@ export function brancherEstimation(): void {
 
   const preparer = async (cle: string) => {
     lieu = await resoudre(cle, LIEUX).catch(() => null);
+    afficherLieu('se-lieu', lieu);
     if (!lieu) return message('Cherchez la commune du bien par son nom ou son code postal.');
     retenirLieu(lieu.cle);
     try {

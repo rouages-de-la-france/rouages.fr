@@ -15,7 +15,7 @@ import {
   profilDe,
 } from '../modele/bareme-renovation.ts';
 import { brancherRapport, restaurerSaisie } from './rapport.ts';
-import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
+import { afficherLieu, brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 
 /** Voir `Estimation` dans `scripts/estimation-emettre.ts` : on n'en lit que l'habitable, le terrain et le mélange d'étiquettes. */
 type Estimation = [number | null, number | null, ...unknown[]];
@@ -246,6 +246,7 @@ export function brancherRenovation(): void {
 
   const preparer = async (cle: string) => {
     lieu = await resoudre(cle, LIEUX).catch(() => null);
+    afficherLieu('sr-lieu', lieu);
     if (!lieu) return message('Cherchez la commune du logement par son nom ou son code postal.');
     retenirLieu(lieu.cle);
     dep = lieu.deps[0];

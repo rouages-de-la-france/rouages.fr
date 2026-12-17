@@ -6,6 +6,7 @@ import { schemaVoisinage, voisinsDe } from '../../vues/voisinage.ts';
 import { FAMILLES, LIBELLE_LIEN, LIBELLE_TYPE_NOEUD } from '../../modele/relations.ts';
 import { construireGlossaire } from '../../modele/glossaire.ts';
 import Glose from '../../composants/Glose.astro';
+import ChezVous from '../../composants/ChezVous.astro';
 import { chronologie } from '../../vues/chronologie.ts';
 import { fenetresAction } from '../../vues/fenetres-action.ts';
 import { urlSignaler } from '../../modele/signalement.ts';
@@ -65,6 +66,8 @@ const theme = THEMES.find((t) => t.fiche === noeud.id);
       </p>
     )}
     <p class="badge">
+      {/* D'où vient la fiche : la carte des institutions, ouverte sur ce nœud. */}
+      <a href={`/fonctionnement#${noeud.id}`}>Fonctionnement</a>{' · '}
       {LIBELLE_TYPE_NOEUD[noeud.type]}
       {noeud.confiance !== 'etabli' && (
         <span class="badge--alerte">
@@ -76,6 +79,7 @@ const theme = THEMES.find((t) => t.fiche === noeud.id);
     </p>
     <h1><Glose texte={noeud.nom} /></h1>
     {noeud.resume && <p class="resume"><Glose texte={noeud.resume} /></p>}
+    {publie && noeud.banatic && noeud.banatic.length > 0 && <ChezVous competence={noeud.id} nom={noeud.court ?? noeud.nom} />}
 
     <h2 class="badge">Pour en savoir plus</h2>
     <div class="grille-liens">

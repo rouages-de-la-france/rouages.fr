@@ -15,6 +15,20 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: chez-vous-et-recherche
+  date: 2026-12-17
+  genre: page
+  titre: De la fiche nationale à votre commune, et une recherche plus tolérante
+  texte: >-
+    Les fiches de compétence proposent « Et chez vous ? » : on tape sa commune
+    et on arrive sur la ligne qui dit qui l’exerce. Sur la page de commune, la
+    ligne des déchets rappelle la taxe d’enlèvement des ordures ménagères, les
+    questions « Vous cherchez… » ouvrent le bloc visé, et la recherche dans la
+    page comprend « poubelle » ou « carte scolaire ». La recherche de la carte
+    des institutions ignore les accents et ouvre le premier résultat avec
+    Entrée. Un signalement peut partir par courriel, sans compte GitHub, et
+    les sigles des aides locales s’expliquent au survol.
+  lien: /n/dechets-menagers
 - id: fonctionnement-etages
   date: 2026-12-17
   genre: page

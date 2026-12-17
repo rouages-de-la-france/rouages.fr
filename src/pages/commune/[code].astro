@@ -336,6 +336,7 @@ const PLAFOND_JOURNAL = 40;
 const faits = journalCommune(commune, PLAFOND_JOURNAL).length;
 
 const region = meta?.regions?.[commune.dep];
+const codeRegion = meta?.codesRegion?.[commune.dep];
 // « 1er adjoint au Maire » → « 1er adjoint » ; « Maire délégué » reste tel quel.
 /** « 13eme Vice-président du conseil communautaire » → « 13e vice-président du conseil communautaire ». */
 const siegeCc = (f: string) => {
@@ -392,7 +393,8 @@ const sommaire: [string, string, unknown][] = [
   ['election', 'L’élection', plus.scrutin],
   ['conseil', 'Le conseil', fiche?.conseil && fiche.conseil.elus > 0],
   ['votes', 'Les votes nationaux', vie.votes],
-  ['qui-exerce', 'Qui exerce quoi', lignes.length > 0],
+  ['qui-exerce', 'Les structures', !!fiche && fiche.structures.length > 0],
+  ['competences', 'Qui exerce quoi', lignes.length > 0],
   ['financeurs', 'Qui la finance', plus.finances || vie.investissement || vie.europe],
   ['comptes', 'Ses comptes', plus.finances],
   ['dotations', 'Les dotations de l’État', vie.dotations],
@@ -486,7 +488,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   // un onglet lui aussi, ouvert d'abord : la barre arrive sous le nom de la
   // commune, sans qu'il faille descendre pour la trouver.
   { id: 'apercu', nom: 'En bref', blocs: ['apercu'] },
-  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'echelons', 'prefecture', 'deliberations', 'conseil-vote'] },
+  { id: 'decider', nom: 'Qui décide', blocs: ['election', 'conseil', 'votes', 'qui-exerce', 'competences', 'echelons', 'prefecture', 'deliberations', 'conseil-vote'] },
   {
     id: 'argent',
     nom: 'L’argent',
@@ -527,6 +529,8 @@ const COURT: Record<string, string> = {
 const familleDe = new Map(FAMILLES.flatMap((f) => f.blocs.map((b) => [b, f.id] as const)));
 const famillesPresentes = FAMILLES.map((f) => ({ ...f, n: entrees.filter(([id]) => familleDe.get(id) === f.id).length })).filter((f) => f.n > 0 || f.id === 'apercu');
 const eau = plus.eau && plus.eau.prix !== null ? plus.eau : null;
+// La taxe d'enlèvement des ordures ménagères par habitant, pour la ligne « Déchets ménagers ».
+const teom = plus.fluxPercus.find((f) => /ordures/i.test(f.nom)) ?? null;
 // Rouages Pro collecte les financements de tous les départements depuis le
 // 17 novembre 2026 (`scripts/financements-emettre.ts` du dépôt pro) : pas les
 // collectivités d'outre-mer hors départements (975, 977, 978, 98x).
@@ -540,7 +544,11 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
   section="chez-moi"
 >
   <div class="page page--etroite">
-    <p class="badge">Commune · {commune.depNom}{region ? ` · ${region}` : ''}</p>
+    {/* Un fil vers les échelons au-dessus, comme sur la page de l'intercommunalité. */}
+    <p class="badge">
+      Commune · <a href={`/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`}>{commune.depNom}</a>
+      {region && (codeRegion ? <>{' · '}<a href={`/region/${codeRegion}`}>{region}</a></> : ` · ${region}`)}
+    </p>
     <h1>{commune.nom}</h1>
     <p class="resume">
       {commune.population.toLocaleString('fr-FR')} habitants · code postal {commune.cp} ·
@@ -590,7 +598,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
 
     <section id="apercu">
       <h2 class="visuellement-cache">En bref</h2>
-    <Questions presents={new Set(entrees.map(([id]) => id))} />
+    <Questions presents={new Set([...entrees.map(([id]) => id), ...(fiche?.maire ? ['elus'] : [])])} />
 
     {carte && <CarteSituation carte={carte} nom={commune.nom} depNom={commune.depNom} />}
 
@@ -601,7 +609,7 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     <Frise jalons={jalons} />
 
     {fiche?.maire && (
-      <p class="p-maire">
+      <p class="p-maire" id="elus">
         <span class="p-maire-fonction">Maire</span>
         <span class="p-maire-nom">{fiche.maire.prenom} {fiche.maire.nom}</span>
         {moisAnnee(fiche.maire.depuis) && (
@@ -766,16 +774,28 @@ const financementsPro = (dep: string) => !/^(97[5789]|98)/.test(dep);
     )}
 
     {lignes.length > 0 && (
-      <section>
+      <section id="competences">
         <h2 class="badge">Qui exerce quoi, ici</h2>
         <dl class="c-verdicts">
           {lignes.map((l) => (
-            <div>
+            <div id={`exerce-${l.noeud.id}`}>
               <dt><a href={`/n/${l.noeud.id}`}><Glose texte={l.noeud.court} /></a></dt>
               <dd>
                 <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
                 {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
                 {l.reserve && <span class="c-reserve">{l.reserve}</span>}
+                {l.noeud.id === 'dechets-menagers' && (fiche?.fiscalite || teom) && (
+                  // Qui ramasse, et ce que ça coûte : la réponse était dans
+                  // deux onglets. Les chiffres sont ceux des blocs « Ce qui est
+                  // prélevé ici » et « Ce que perçoit l'intercommunalité »,
+                  // repris tels quels, avec le lien vers chacun.
+                  <span class="c-incise c-cout">
+                    {fiche?.fiscalite && (fiche.fiscalite.omTaux > 0 && fiche.fiscalite.omQui
+                      ? <>{`Financé par la taxe d’enlèvement des ordures ménagères : ${fiche.fiscalite.omTaux.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} % de la base de la taxe foncière, perçus par ${fiche.fiscalite.omQui}`}{teom && ` ; ${teom.structure} en a perçu ${Math.round(teom.valeur).toLocaleString('fr-FR')} € par habitant de son territoire en ${plus.anneesFlux[plus.anneesFlux.length - 1]}`}{' — '}<a href="#preleve">ce qui est prélevé ici</a>.</>
+                      : <>{'Pas de taxe d’enlèvement des ordures ménagères ici : le service est financé par une redevance ou par le budget général — '}<a href="#preleve">ce qui est prélevé ici</a>.</>)}
+                    {!fiche?.fiscalite && teom && <>{`Taxe d’enlèvement des ordures ménagères : ${teom.structure} en a perçu ${Math.round(teom.valeur).toLocaleString('fr-FR')} € par habitant de son territoire en ${plus.anneesFlux[plus.anneesFlux.length - 1]} — `}<a href="#intercommunalite">ce que perçoit l’intercommunalité</a>.</>}
+                  </span>
+                )}
                 {eau && eau.competence === l.noeud.id && (
                   // Le prix de l'eau n'a de sens qu'attaché au service qui la
                   // distribue : c'est le même mètre cube, mais ni le même
