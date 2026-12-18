@@ -126,7 +126,10 @@ avec Tesseract, installé dans le job, qui sert au contrôle et n'est jamais
 écrit. Le résultat va dans `donnees/deliberations/<commune>/`, sans aucun nom
 de personne. Un site dont le `robots.txt` refuse les robots, ou ceux
 d'intelligence artificielle, n'est pas lu : la page le dit et invite la
-commune à nous écrire. Ajouter une commune, c'est ajouter ses pages à
+commune à nous écrire — sauf si la commune est déclarée avec `malgreRobots`
+(le motif, la date), voir ci-dessous. Un PDF qu'un humain a récupéré lui-même
+se verse dans `donnees/deliberations/<commune>/a-lire/` avec un fichier
+`<nom>.pdf.url` qui donne son adresse d'origine. Ajouter une commune, c'est ajouter ses pages à
 `COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Tesseract s'installe
 ici par `apt-get install tesseract-ocr tesseract-ocr-fra`.
 
@@ -196,6 +199,21 @@ en tête seule. Le contrôle qui fait autorité est celui du lundi matin en
 intégration continue, qui tourne sur un réseau qui joint ces sources. Si on
 lance la veille ici pour voir, on **jette `veille/etat.json`** au lieu de le
 committer : sinon le dépôt garde des pannes qui n'ont pas eu lieu.
+
+## Le robots.txt et les barrières techniques
+
+Décision du 17 décembre 2026 (`docs/07-risques.md`, section 13) : un document
+public, dont la réutilisation est légale, peut se lire malgré un `robots.txt`
+qui refuse les robots — génériques ou d'intelligence artificielle — quand la
+cible est **déclarée** dans le script (pages exactes, motif, date) ; la page
+le dit, et une demande de l'éditeur du site l'arrête. **Sauf un refus nommé
+des agents qui lisent pour une personne** (Claude-User, ChatGPT-User,
+Perplexity-User) **ou de Rouages** : il n'est jamais levé, et la lecture le
+signale (journal, encadré de la PR, émission). **Une barrière
+technique ne se franchit jamais par la machine** : pas de faux User-Agent, pas
+de navigateur automatisé, ni captcha, ni pare-feu, ni authentification
+contournés. Ce qu'elle protège, un humain le récupère lui-même et le verse au
+dépôt avec son adresse d'origine.
 
 ## Deux règles qui ne se négocient pas
 

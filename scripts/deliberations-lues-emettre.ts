@@ -11,7 +11,12 @@
  * 1. **La lecture** (`--lire`, payante, workflow « Lecture des délibérations ») :
  *    le `robots.txt` du site est lu d'abord ; un site qui refuse les robots, ou
  *    les robots d'intelligence artificielle, n'est pas lu, et la commune est
- *    marquée bloquée. Sinon, chaque PDF nouveau de la page est lu deux fois,
+ *    marquée bloquée — sauf si sa déclaration porte `malgreRobots`, le motif de
+ *    la lecture des seules pages déclarées (décision du 17 décembre 2026,
+ *    `docs/07-risques.md`). Un PDF qu'un humain a récupéré lui-même (derrière un
+ *    captcha, par exemple) se verse dans `donnees/deliberations/<commune>/a-lire/`,
+ *    avec un fichier `<nom>.pdf.url` qui donne son adresse d'origine : il est lu
+ *    comme les autres, puis retiré du dossier. Chaque PDF nouveau est lu deux fois,
  *    indépendamment : par un modèle de langue (Claude, par l'API d'Anthropic),
  *    qui en tire les délibérations, et par Tesseract, une reconnaissance de
  *    caractères classique, qui sert au contrôle. Le résultat contrôlé est gardé
@@ -54,13 +59,15 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * et leurs procès-verbaux. Ajouter une commune, c'est ajouter ses pages ici, avec
  * ce que chacune publie (« les procès-verbaux ») : la page de la commune cite
  * chacune comme source. Si son site refuse les robots, elle est marquée bloquée
- * et sa page le dit.
+ * et sa page le dit, sauf `malgreRobots` : le motif pour lequel ces pages, et elles
+ * seules, se lisent malgré le refus — des documents que la loi oblige la commune à
+ * publier en ligne. La page le dit aussi. Une demande de la commune retire le champ.
  */
 /**
  * `horodatage` : le nom de chaque fichier commence par l'instant de son dépôt sur le site, en secondes Unix.
  * Ce n'est vrai que du logiciel de certains sites : à vérifier contre l'en-tête Last-Modified avant de l'activer.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean }> = {
+export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string }> = {
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
@@ -83,14 +90,29 @@ const PRIX: Record<string, [number, number]> = {
   'claude-haiku-5-5': [0.1, 0.5],
 };
 
-/** Les robots d'intelligence artificielle qu'un site peut refuser nommément. */
-const ROBOTS_IA = ['anthropic-ai', 'claudebot', 'claude-user', 'claude-searchbot', 'gptbot', 'ccbot', 'google-extended', 'chatgpt-user'];
+/** Les robots d'intelligence artificielle qu'un site peut refuser nommément : surtout l'entraînement des modèles. */
+const ROBOTS_IA = ['anthropic-ai', 'claudebot', 'claude-searchbot', 'gptbot', 'ccbot', 'google-extended'];
+/**
+ * Les agents qui lisent pour le compte d'une personne, et Rouages lui-même (`rouages.fr`, le User-Agent de
+ * `lireSite`). Un site qui les refuse refuse exactement l'usage de Rouages : `malgreRobots` ne lève pas ce refus
+ * (décision du 17 décembre 2026), et la lecture le signale.
+ */
+const AGENTS = ['claude-user', 'chatgpt-user', 'perplexity-user', 'rouages', 'rouages.fr'];
 
-export type Acces = 'ouvert' | 'robots' | 'robots-ia';
+export type Acces = 'ouvert' | 'robots' | 'robots-ia' | 'robots-agent';
+
+/** Ce que dit un refus, pour le journal et la page. */
+export const REFUS: Record<Exclude<Acces, 'ouvert'>, string> = {
+  robots: 'les robots',
+  'robots-ia': 'les robots d’intelligence artificielle',
+  'robots-agent': 'les assistants qui lisent pour le compte d’une personne (Claude-User, ChatGPT-User…) ou Rouages nommément',
+};
 
 /**
- * Ce que le `robots.txt` permet sur un chemin : refusé à tous (`robots`),
- * refusé aux robots d'intelligence artificielle (`robots-ia`), ou ouvert.
+ * Ce que le `robots.txt` permet sur un chemin : refusé nommément aux agents qui
+ * lisent pour une personne ou à Rouages (`robots-agent`, le plus fort, cherché
+ * d'abord), refusé à tous (`robots`), refusé aux robots d'intelligence
+ * artificielle (`robots-ia`), ou ouvert.
  * Lecture simple des groupes `User-agent` et `Disallow` ; `Allow` n'est pas
  * pesé, ce qui ne peut que faire renoncer à tort, jamais lire à tort.
  */
@@ -120,6 +142,7 @@ export function acces(robots: string, chemin: string): Acces {
   const motif = (r: string) =>
     new RegExp('^' + r.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$'));
   const refuse = (x: { refus: string[] }) => x.refus.some((r) => motif(r).test(chemin));
+  if (groupes.some((x) => x.agents.some((a) => AGENTS.includes(a)) && refuse(x))) return 'robots-agent';
   if (groupes.some((x) => x.agents.includes('*') && refuse(x))) return 'robots';
   if (groupes.some((x) => x.agents.some((a) => ROBOTS_IA.includes(a)) && refuse(x))) return 'robots-ia';
   return 'ouvert';
@@ -180,6 +203,8 @@ export interface DocumentLu {
   deliberations: DelibLue[];
   /** Ce que le contrôle a retiré, et pourquoi (sans nom). */
   ecartes: string[];
+  /** Un document qu'un humain a récupéré et versé au dépôt, au lieu de la lecture automatique de la page. */
+  verse?: 'main';
 }
 
 export interface CommuneLue {
@@ -187,6 +212,8 @@ export interface CommuneLue {
   site: string;
   page: string;
   acces: Acces;
+  /** Lue malgré le refus du robots.txt, par la déclaration `malgreRobots`. */
+  malgre?: boolean;
   verifie: string;
 }
 
@@ -373,11 +400,11 @@ function elusDe(code: string): string[] {
   return (d.c[code] ?? []).flatMap(([prenom, nom]) => [prenom, ...nom.split(/[\s-]+/)]);
 }
 
-export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void): Promise<DocumentLu> {
+export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array): Promise<DocumentLu> {
   const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
   const prix = PRIX[modele];
   if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
-  const octets = await lireSite(url);
+  const octets = verse ?? await lireSite(url);
   const pagesOcr = ocr(octets);
   const rep = await appelerApi((client) => client.messages.parse({
     model: modele,
@@ -414,6 +441,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
     pages: pagesOcr.length,
     deliberations,
     ecartes,
+    ...(verse ? { verse: 'main' as const } : {}),
   };
 }
 
@@ -430,13 +458,42 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     const dossier = join(DONNEES, code);
     mkdirSync(dossier, { recursive: true });
     const robots = await lireSite(new URL('/robots.txt', c.site).toString(), 2).then((o) => new TextDecoder().decode(o)).catch(() => '');
-    const pire = c.pages.map((p) => acces(robots, new URL(p, c.site).pathname)).find((a) => a !== 'ouvert') ?? 'ouvert';
-    const fiche: CommuneLue = { code, site: c.site, page: new URL(c.pages[0], c.site).toString(), acces: pire, verifie: new Date().toISOString().slice(0, 10) };
+    const relevés = c.pages.map((p) => acces(robots, new URL(p, c.site).pathname));
+    const pire = relevés.find((a) => a === 'robots-agent') ?? relevés.find((a) => a !== 'ouvert') ?? 'ouvert';
+    // Un refus des agents qui lisent pour une personne, ou de Rouages, n'est jamais levé : il se signale.
+    const malgre = pire !== 'ouvert' && pire !== 'robots-agent' && !!c.malgreRobots;
+    if (pire === 'robots-agent') {
+      dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Refus des assistants::' : '⚠ '}${code} : le robots.txt de ${c.site} refuse ${REFUS[pire]}. Pages non lues${c.malgreRobots ? ', malgré la déclaration malgreRobots, qui ne lève pas ce refus' : ''} ; un document récupéré par une personne peut être versé dans a-lire/.`);
+    }
+    const fiche: CommuneLue = { code, site: c.site, page: new URL(c.pages[0], c.site).toString(), acces: pire, ...(malgre ? { malgre } : {}), verifie: new Date().toISOString().slice(0, 10) };
     writeFileSync(join(dossier, 'commune.json'), JSON.stringify(fiche, null, 2) + '\n');
-    if (pire !== 'ouvert') {
-      dire(`${code} : le robots.txt du site refuse ${pire === 'robots' ? 'les robots' : 'les robots d’intelligence artificielle'}, pas de lecture.`);
+    const refus = pire === 'ouvert' ? '' : REFUS[pire];
+    // Les documents versés à la main d'abord : un humain les a récupérés, la page n'est pas lue pour eux.
+    const versement = join(dossier, 'a-lire');
+    for (const nom of existsSync(versement) ? readdirSync(versement).filter((f) => f.toLowerCase().endsWith('.pdf')) : []) {
+      if (depense >= plafond || lus >= limite) break;
+      const source = join(versement, `${nom}.url`);
+      const url = existsSync(source) ? readFileSync(source, 'utf8').trim() : '';
+      if (!/^https?:\/\//.test(url)) {
+        dire(`  ${nom} : versé sans son adresse d'origine (${nom}.url), non lu.`);
+        continue;
+      }
+      try {
+        const d = await lireDocument(url, code, modele, dire, new Uint8Array(readFileSync(join(versement, nom))));
+        writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
+        rmSync(join(versement, nom));
+        rmSync(source);
+        depense += d.cout;
+        lus++;
+      } catch (e) {
+        dire(`  ${nom} : échec — ${e instanceof Error ? e.message : String(e)}`);
+      }
+    }
+    if (pire !== 'ouvert' && !malgre) {
+      dire(`${code} : le robots.txt du site refuse ${refus}, pas de lecture des pages (voir \`malgreRobots\`).`);
       continue;
     }
+    if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
     const urls: string[] = [];
     for (const p of c.pages) {
       const html = new TextDecoder().decode(await lireSite(new URL(p, c.site).toString()));
@@ -487,7 +544,9 @@ export interface DeliberationsCommune {
   /** Toutes les pages lues, chacune avec ce qu'elle publie : les sources à citer. */
   sources: [string, string][];
   /** Pourquoi le site n'est pas lu, s'il ne l'est pas. */
-  bloque: '' | 'robots' | 'robots-ia';
+  bloque: '' | 'robots' | 'robots-ia' | 'robots-agent';
+  /** Le refus du robots.txt passé outre par la déclaration `malgreRobots`, que la page dit. */
+  malgre: '' | 'robots' | 'robots-ia';
   /**
    * Les documents lus : adresse, nature (l liste, p procès-verbal), date de la séance, et, quand le site les donne,
    * le jour de la mise en ligne et celui d'un dépôt antérieur que le nom du fichier garde.
@@ -560,7 +619,10 @@ export function deposes(url: string): [string] | [string, string] | [] {
 export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
   const c = COMMUNES[fiche.code];
   const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
-  const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: fiche.acces === 'ouvert' ? '' : fiche.acces, docs: [], d: [] };
+  const refus = fiche.acces === 'ouvert' ? '' : fiche.acces;
+  // `malgre` ne vaut jamais pour un refus des agents qui lisent pour une personne, même si un vieux commune.json le portait.
+  const leve = fiche.malgre && refus !== 'robots-agent';
+  const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: leve ? '' : refus, malgre: leve ? refus : '', docs: [], d: [] };
   const lignes: LigneDelib[] = [];
   // Un document dont la date de séance n'a pas passé le contrôle reprend celle de l'autre document, d'autre nature,
   // qui porte exactement les mêmes numéros — contrôlés, et uniques dans l'année —, s'il est le seul dans ce cas.
@@ -637,6 +699,7 @@ export function emettreDeliberationsLues(sortie: string, dire: (m: string) => vo
       .filter((x) => x.endsWith('.json') && x !== 'commune.json')
       .map((x) => JSON.parse(readFileSync(join(DONNEES, code, x), 'utf8')) as DocumentLu);
     const c = reunir(fiche, docs);
+    if (c.bloque === 'robots-agent') console.warn(`⚠ ${code} : le robots.txt refuse ${REFUS['robots-agent']} — délibérations non lues (relevé du ${fiche.verifie}).`);
     if (!c.d.length && !c.bloque) continue;
     communes.set(code, c);
     n += c.d.length;

@@ -275,7 +275,7 @@ const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
   familles: string[];
-  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia'; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia' | 'robots-agent'; malgre?: '' | 'robots' | 'robots-ia'; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
 };
 const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
@@ -1132,7 +1132,9 @@ export interface DeliberationsLues {
   /** Les pages lues, chacune avec ce qu'elle publie (« les procès-verbaux ») : les sources citées. */
   sources: { url: string; quoi: string }[];
   /** Pourquoi le site n'est pas lu : son robots.txt refuse les robots, ou ceux d'intelligence artificielle. */
-  bloque: '' | 'robots' | 'robots-ia';
+  bloque: '' | 'robots' | 'robots-ia' | 'robots-agent';
+  /** Le refus du robots.txt que Rouages a passé outre, pour ces seuls documents (décision du 17 décembre 2026). */
+  malgre: '' | 'robots' | 'robots-ia';
   liste: DeliberationLue[];
   /** Les séances, de la plus récente à la plus ancienne. */
   seances: SeanceConseil[];
@@ -2094,6 +2096,7 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
     page: x.page,
     sources: (x.sources ?? [[x.page, 'ses délibérations']]).map(([url, quoi]) => ({ url, quoi })),
     bloque: x.bloque,
+    malgre: x.malgre ?? '',
     liste: x.d.map(([seance, numero, famille, objet, resume, resultat, voix, doc, page]) => ({
       seance, numero, famille: d.familles[famille] ?? '', objet, resume,
       resultat: RESULTATS[resultat as keyof typeof RESULTATS] ?? '',

@@ -160,6 +160,14 @@ jobs:
             echo "Lecture des délibérations des communes, plafond ${{ inputs.plafond }} \$ ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
             echo
             echo "Chaque fichier de \`donnees/deliberations/<commune>/\` est un document lu une fois : les délibérations gardées, ce que le contrôle a retiré et pourquoi, le modèle et le coût. \`commune.json\` dit si le site se laisse lire. La page de commune les montre à l'ingestion suivante."
+            # Un site qui refuse nommément les assistants (Claude-User…) ou Rouages : jamais lu, toujours signalé en tête.
+            refus=$(grep -l '"robots-agent"' donnees/deliberations/*/commune.json 2>/dev/null | xargs -r -n1 dirname | xargs -r -n1 basename | paste -sd ' ' -)
+            if [ -n "$refus" ]; then
+              echo
+              echo "> [!WARNING]"
+              echo "> Le robots.txt refuse les assistants qui lisent pour une personne (Claude-User, ChatGPT-User…) ou Rouages nommément : **$refus**. Ces communes ne sont pas lues, même déclarées \`malgreRobots\`. Un document récupéré par une personne peut être versé dans \`a-lire/\`."
+              echo "::warning title=Refus des assistants::$refus" >&2
+            fi
             echo
             echo '```'
             sed 's/\x1b\[[0-9;]*m//g' lecture.log | tail -60

@@ -15,6 +15,19 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: robots-cible-declaree
+  date: 2026-12-17
+  genre: page
+  titre: Délibérations, lecture des documents désignés malgré un robots.txt
+  texte: >-
+    Un site de commune dont le fichier robots.txt refuse les robots n’était
+    pas lu. Désormais, des documents que la loi oblige la commune à publier
+    en ligne, désignés un à un, peuvent l’être malgré ce refus : la page de
+    la commune le dit, et la commune peut demander l’arrêt. Un refus qui
+    vise nommément les assistants lisant pour le compte d’une personne reste
+    respecté. Aucune barrière technique n’est franchie automatiquement. Les
+    mentions décrivent la règle.
+  lien: /mentions
 - id: deliberations-seances
   date: 2026-12-17
   genre: page

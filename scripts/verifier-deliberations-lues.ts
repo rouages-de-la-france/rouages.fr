@@ -163,6 +163,19 @@ ok(deposes('https://www.exemple.fr/userfile/1712840240-1676446794-PV-CM-n9-DU-27
 ok(deposes('https://www.exemple.fr/userfile/1767222000-x.pdf').join() === '2026-01-01', 'le jour est celui de Paris : 31 décembre 23 h en temps universel, 1er janvier à Paris');
 ok(deposes('https://www.exemple.fr/doc04365420220914162010.pdf').length === 0, 'un nom sans horodatage ne donne aucun jour');
 
+// Un site qui refuse les robots : bloqué, sauf la déclaration `malgreRobots` (décision du 17 décembre 2026), que la page dit.
+const commune = (acces: 'robots' | 'robots-ia', malgre?: boolean) =>
+  reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces, ...(malgre ? { malgre } : {}), verifie: '' }, [doc('liste', 'liste', numeros(['46/2025', '47/2025'], 1))]);
+ok(commune('robots').bloque === 'robots' && commune('robots').malgre === '', 'un refus du robots.txt sans déclaration bloque la commune');
+ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre === 'robots-ia' && commune('robots-ia', true).d.length === 2, 'une déclaration malgreRobots fait lire la commune, et le refus reste dit');
+
+// Un refus nommé des agents qui lisent pour une personne, ou de Rouages, ne se lève pas (décision du 17 décembre 2026).
+ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nDisallow: /', '/deliberations') === 'robots-agent', 'un refus de Claude-User passe avant le refus générique');
+ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent', 'un refus qui nomme Rouages est un refus des agents');
+ok(acces('User-agent: GPTBot\nDisallow: /', '/deliberations') === 'robots-ia', 'un refus des robots d’entraînement reste un refus des robots d’IA');
+const agent = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'robots-agent', malgre: true, verifie: '' }, [doc('liste', 'liste', numeros(['46/2025'], 1))]);
+ok(agent.bloque === 'robots-agent' && agent.malgre === '', 'malgreRobots ne lève pas un refus des agents, même inscrit dans commune.json');
+
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);
   process.exit(1);
