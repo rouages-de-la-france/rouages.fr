@@ -1,7 +1,10 @@
 {
- "debut": "2026-12-13T14:18:43.009Z",
- "fin": "2026-12-13T20:31:02.522Z",
+ "debut": "2026-12-18T09:02:22.772Z",
+ "fin": "2026-12-18T16:13:47.217Z",
  "echecs": [
-  "SIRENE : l’API de l’INSEE n’a pas répondu (lot 1) ; le statut de diffusion est celui de la copie mensuelle."
+  "Séries de population indisponibles : celles de l’ingestion précédente restent en place.",
+  "Circonscriptions : colonnes absentes (en-tête : code département | libellé département | code commune | libellé commune | inscrits | votants | % votants | abstentions).",
+  "Espaces naturels",
+  "Toilettes (OpenStreetMap) : aucun serveur Overpass n’a répondu (Unexpected token '<', \"<?xml vers\"... is not valid JSON)."
  ]
 }
