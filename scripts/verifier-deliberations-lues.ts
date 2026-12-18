@@ -5,7 +5,7 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -175,6 +175,13 @@ ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent'
 ok(acces('User-agent: GPTBot\nDisallow: /', '/deliberations') === 'robots-ia', 'un refus des robots d’entraînement reste un refus des robots d’IA');
 const agent = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'robots-agent', malgre: true, verifie: '' }, [doc('liste', 'liste', numeros(['46/2025'], 1))]);
 ok(agent.bloque === 'robots-agent' && agent.malgre === '', 'malgreRobots ne lève pas un refus des agents, même inscrit dans commune.json');
+
+// Le dossier des documents peut être refusé quand la page ne l'est pas : Joomla range ses PDF sous /images/.
+ok(acces('User-agent: *\nDisallow: /images/', '/index.php') === 'ouvert' && acces('User-agent: *\nDisallow: /images/', '/images/stories/documents/pv.pdf') === 'robots', 'un PDF sous un dossier refusé est refusé, même si sa page ne l’est pas');
+// Les filtres `garder` : listes et procès-verbaux lus, délibérations une à une, ordres du jour et recueils écartés.
+const garde = (code: string, nom: string) => COMMUNES[code].garder!.test(`/wp-content/uploads/2026/04/${nom}`);
+ok(['LISTE-DES-DELIBERATIONS-8.4.26.pdf', 'PV-du-27.04.26.pdf', 'Liste-deliberations-du-17-septembre-2026.pdf'].every((n) => garde('03264', n)) && !['20-26.pdf', 'DELIBERATIONS-60-A-70.pdf'].some((n) => garde('03264', n)), 'Saint-Yorre : listes et procès-verbaux, pas les délibérations une à une');
+ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pdf', 'PROCES-VERBAL-CM-26-mai-2020.pdf'].every((n) => garde('03023', n)) && !['2026-DECEMBRE-16-ODJ-du-CM.pdf', 'RECUEIL-DES-ACTES-ADMINISTRATIFS-DU-2eme-TRIMESTRE-2020.pdf'].some((n) => garde('03023', n)), 'Bellerive-sur-Allier : ni ordres du jour ni recueils d’actes');
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);
