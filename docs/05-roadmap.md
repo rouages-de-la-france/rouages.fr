@@ -2847,7 +2847,10 @@ pas encore qu'on a vérifié ses chiffres.
   nombre de fichiers par jeu. Il faut autoriser GitHub Actions à ouvrir des
   PR (Settings → Actions → General) ; sinon la branche est poussée et le
   journal donne le lien. Premier passage à faire : c'est aussi celui des dix
-  collectes de la PR #10 dans la chaîne entière.
+  collectes de la PR #10 dans la chaîne entière. Depuis le 17 décembre 2026,
+  il ne tourne plus que sur le runner auto-hébergé
+  (`docs/08-runner-auto-heberge.md`) : sur les machines de GitHub, il
+  dépassait les six heures permises.
 - **Déploiement par archives.** Retiré le 30 septembre : l'hébergeur refuse
   tout PHP aux machines de GitHub. Voir « Déployer par archives ».
 

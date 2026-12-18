@@ -2,17 +2,18 @@ name: Réingestion des territoires
 
 # `npm run territoires` réécrit `public/territoires/` depuis une trentaine de
 # sources. Il ne tournait que dans l'environnement de développement, dont le
-# tunnel coupe les gros téléchargements sans erreur : ici, sur le réseau de
-# GitHub, il joint les sources directement. Le résultat part dans une branche
-# et une pull request : on relit le diff avant qu'il n'arrive en ligne.
+# tunnel coupe les gros téléchargements sans erreur : ici, il joint les
+# sources directement. Le résultat part dans une branche et une pull request :
+# on relit le diff avant qu'il n'arrive en ligne.
 #
-# Déclenché à la main seulement. Compter une heure, téléchargements compris.
-#
-# Deux machines au choix, au lancement : celles de GitHub, par défaut, ou le
-# runner auto-hébergé de Rouages (étiquette `rouages`, voir
-# `docs/08-runner-auto-heberge.md`). Sur celui-ci, le cache des gros fichiers
-# est gardé d'une ingestion à l'autre, hors de l'espace de travail que le
-# checkout nettoie, et réutilisé tant qu'il a moins de six jours.
+# Déclenché à la main seulement. Il tourne sur le runner auto-hébergé de
+# Rouages seul (étiquette `rouages`, voir `docs/08-runner-auto-heberge.md`).
+# Les machines de GitHub ne suffisent plus : leurs réingestions prenaient de
+# 4 h 15 à 6 h 15 pour 5 h 50 permises, et celle du 17 décembre 2026 a été
+# coupée au temps maximum. Le cache des gros fichiers est gardé d'une
+# ingestion à l'autre, hors de l'espace de travail que le checkout nettoie, et
+# réutilisé tant qu'il a moins de six jours. Si le runner est éteint, le job
+# l'attend.
 #
 # Une PR ouverte avec le jeton du workflow ne déclenche pas les autres
 # workflows : le contrôle de `ci.yml` est donc refait ici, avant de pousser,
@@ -25,12 +26,6 @@ name: Réingestion des territoires
 
 on:
   workflow_dispatch:
-    inputs:
-      machine:
-        description: "Où ingérer"
-        type: choice
-        options: [github, auto-hebergee]
-        default: github
 
 permissions:
   contents: write
@@ -46,13 +41,14 @@ jobs:
   reingerer:
     # Le runner auto-hébergé ne sert qu'à ce déclenchement manuel, jamais à du
     # code venu d'une pull request : voir la documentation.
-    runs-on: ${{ inputs.machine == 'auto-hebergee' && fromJSON('["self-hosted", "rouages"]') || 'ubuntu-26.04' }}
+    runs-on: [self-hosted, rouages]
     # 2 h 38 d'ingestion le 16 octobre 2026 ; le 17, coupée à quatre heures, juste après les horaires de
     # transport (45 minutes à eux seuls) et avant la couverture mobile et les distances aux services. On
-    # monte au plus près des six heures que GitHub accorde à un job. Le 14 novembre 2026, la réingestion
-    # n° 11 a écrit ses 101 départements à 5 h 49 et a été coupée 76 secondes plus tard : sur le runner
-    # auto-hébergé, que GitHub ne borne pas à six heures, on lui laisse vingt-quatre heures.
-    timeout-minutes: ${{ inputs.machine == 'auto-hebergee' && 1440 || 350 }}
+    # était monté au plus près des six heures que GitHub accorde à un job. Le 14 novembre 2026, la réingestion
+    # n° 11 a écrit ses 101 départements à 5 h 49 et a été coupée 76 secondes plus tard ; le 17 décembre,
+    # une autre a été coupée au temps maximum. Le runner auto-hébergé, que GitHub ne borne pas à six heures,
+    # lui laisse vingt-quatre heures.
+    timeout-minutes: 1440
     env:
       ROUAGES_RETRAITS_SECRET: ${{ secrets.ROUAGES_RETRAITS_SECRET }}
       # Le compte de francetravail.io (gratuit) : sans lui, la collecte France Travail renonce.
@@ -69,15 +65,14 @@ jobs:
       - run: npm ci
 
       - name: Brancher le cache persistant
-        if: inputs.machine == 'auto-hebergee'
         run: |
           mkdir -p "$HOME/rouages-cache"
           rm -rf .cache
           ln -s "$HOME/rouages-cache" .cache
           du -sh "$HOME/rouages-cache" || true
 
-      # Les cartes de couverture de l'Arcep sont des archives 7z : présent sur les
-      # machines de GitHub et dans l'image Docker, installé sinon.
+      # Les cartes de couverture de l'Arcep sont des archives 7z : présent dans
+      # l'image Docker, installé sinon.
       - name: 7z, pour les cartes de couverture mobile
         run: command -v 7z || (sudo apt-get update -q && sudo apt-get install -y -q p7zip-full)
 
@@ -85,19 +80,14 @@ jobs:
         # Une collecte facultative qui échoue laisse ses fichiers d'avant en
         # place et le script continue ; seuls BANATIC et le découpage sont
         # fatals. On garde le journal pour dire dans la PR ce qui a échoué.
-        # 12 Go : les machines de GitHub en ont 16 pour un dépôt public. À 6 Go,
-        # l'ingestion du 9 octobre 2026 a manqué de mémoire au BODACC, après
-        # une heure vingt.
+        # 12 Go de tas pour Node : à 6 Go, l'ingestion du 9 octobre 2026 a
+        # manqué de mémoire au BODACC, après une heure vingt.
         env:
           NODE_OPTIONS: --max-old-space-size=12288
           ROUAGES_CACHE_JOURS: 6
         run: |
           set -o pipefail
-          if [ "${{ inputs.machine }}" = "auto-hebergee" ]; then
-            npm run territoires -- --cache 2>&1 | tee ingestion.log
-          else
-            npm run territoires 2>&1 | tee ingestion.log
-          fi
+          npm run territoires -- --cache 2>&1 | tee ingestion.log
 
       - name: Relever les collectes en échec
         if: always()
@@ -156,7 +146,7 @@ jobs:
           # Le corps de la PR : les collectes en échec, puis le nombre de
           # fichiers réécrits par jeu de données (`dep/XX-<jeu>.json`).
           {
-            echo "Réingestion complète lancée à la main, sur la machine « ${{ inputs.machine }} » ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
+            echo "Réingestion complète lancée à la main, sur le runner auto-hébergé ([journal]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID))."
             echo
             echo "Le contrôle de la CI (validation, recherche, journal, rattachement, lecteurs géographiques, particuliers, veille des aides, réseau, types, build de l'Allier, du Finistère, de la Meuse et de Paris) est passé dans le même job, et \`ci.yml\` est relancé sur la branche à l'ouverture de la PR."
             echo
