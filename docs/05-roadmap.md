@@ -4993,6 +4993,23 @@ Deux corrections de la veille, trouvées au contrôle :
 - un barème recopié depuis une image, dit « en image » dans le titre de sa
   source, n'est plus cherché dans le texte, comme un PDF scanné.
 
+**Relecture après la décision du 17 décembre 2026** (`docs/07-risques.md`,
+section 13). Le tableau dit « bloque les robots » pour Roannais
+Agglomération, Chalon-sur-Saône et Le Grand Chalon ; vérifié le
+18 décembre 2026, ce n'est pas un robots.txt. `aggloroanne.fr` et
+`legrandchalon.fr` répondent par une page « Anti-DDoS Flood Protection and
+Firewall » (HTTP 418), et `roannais-agglomeration.fr` comme
+`chalonsursaone.fr` renvoient sur la même page, robots.txt compris. C'est une
+barrière technique : la machine ne la franchit pas, et la décision de lire
+une cible déclarée malgré un robots.txt ne s'y applique pas. Reste la voie
+humaine : quelqu'un télécharge le règlement d'aides depuis son navigateur,
+le verse avec son adresse d'origine, et l'aide s'écrit depuis ce texte. La
+veille hebdomadaire signalera alors la source « injoignable » à chaque
+passage, sans alerte : c'est le prix de la barrière. Cartofriches, l'autre
+site mis de côté, refuse bien les robots (`User-agent: *`, `Disallow: /`),
+mais la collecte n'en a pas besoin : tout ce qu'elle reprend vient de l'API
+Données foncières du Cerema, l'hôte que la page de Cartofriches désigne.
+
 Les SIREN des départements et des régions correspondent à la liste de
 référence du dépôt ; ceux des intercommunalités sont contrôlés par la
 validation.
