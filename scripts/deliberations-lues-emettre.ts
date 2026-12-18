@@ -67,7 +67,12 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * `horodatage` : le nom de chaque fichier commence par l'instant de son dépôt sur le site, en secondes Unix.
  * Ce n'est vrai que du logiciel de certains sites : à vérifier contre l'en-tête Last-Modified avant de l'activer.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string }> = {
+/**
+ * `garder` : seuls les documents dont le chemin y répond sont lus, quand la page mêle aux listes et aux
+ * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
+ * lecture serait payée pour rien.
+ */
+export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string; garder?: RegExp }> = {
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
@@ -78,6 +83,80 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     // (« 1712840240-1676446794-PV-… »), dont l'adresse ne répond plus.
     horodatage: true,
   },
+  // Les communes voisines, relevées le 18 décembre 2026 : pages et robots.txt lus, documents comptés.
+  // Le Breuil : même logiciel que Le Mayet-de-Montagne. Listes de 2022 à 2026, procès-verbaux depuis 2017.
+  '03042': {
+    site: 'https://www.lebreuil03.fr',
+    pages: ['/deliberations-du-conseil-municipa', '/proces-verbaux'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    // Vérifié le 18 décembre 2026 : l'horodatage du nom et le Last-Modified donnent le même jour pour les 84
+    // documents déposés depuis 2021. Les 27 plus anciens portent tous un Last-Modified du 28 avril 2021, celui
+    // d'une migration du serveur : pour eux, c'est le nom qui garde la date du dépôt.
+    horodatage: true,
+  },
+  // Molles : comptes rendus et procès-verbaux depuis 2011. Les PDF sont rangés sous /images/, que le robots.txt
+  // d'origine de Joomla refuse à tous les robots, avec /cache/, /tmp/ et les dossiers du logiciel.
+  '03174': {
+    site: 'https://www.molles.fr',
+    pages: ['/index.php?option=com_content&view=article&id=85:compte-rendus-conseil-municipal&catid=57:le-conseil-municipal&Itemid=83'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    malgreRobots:
+      'Décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 18 décembre 2026 : les procès-verbaux que la commune doit publier sur son site (article L. 2121-15 du CGCT), désignés par la seule page des comptes rendus. Le refus est celui que Joomla écrit par défaut pour ses dossiers techniques, à tous les robots ; il ne nomme ni les assistants ni Rouages.',
+  },
+  // Ferrières-sur-Sichon, Saint-Clément, Abrest : sites IntraMuros, documents servis par files.appli-intramuros.com
+  // et cloudfront.net, sans robots.txt.
+  '03113': {
+    site: 'https://www.ferrieres-sur-sichon.fr',
+    pages: ['/page/les-reunions-du-conseil-7'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  '03224': {
+    site: 'https://www.saint-clement.fr',
+    pages: ['/page/comptes-rendus'],
+    quoi: ['les procès-verbaux'],
+  },
+  '03001': {
+    site: 'https://www.abrest.fr',
+    pages: ['/page/deliberations_4'],
+    quoi: ['les listes des délibérations'],
+  },
+  // La Chabanne : procès-verbaux de 2026, en texte.
+  '03050': {
+    site: 'https://www.lachabanne.fr',
+    pages: ['/conseil-et-proces-verbaux/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Mariol : comptes rendus, numérotés.
+  '03163': {
+    site: 'https://mariol.fr',
+    pages: ['/mairie/comptes-rendus'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Creuzier-le-Vieux : listes, comptes rendus et procès-verbaux depuis 2011. Le préfixe des noms est une date
+  // (AAAAMMJJ), pas un horodatage.
+  '03094': {
+    site: 'https://www.creuzier-le-vieux.com',
+    pages: ['/conseil/reunions-conseil-municipal/'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+  },
+  // Bellerive-sur-Allier : listes et procès-verbaux ; les ordres du jour de la même page ne sont pas lus.
+  '03023': {
+    site: 'https://www.ville-bellerive-sur-allier.fr',
+    pages: ['/je-vis/ma-ville/conseil-municipal/'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/[^/]*(liste|deliberation|pv|proces)[^/]*$/i,
+  },
+  // Saint-Yorre : listes et procès-verbaux ; les délibérations une à une (« 20-26.pdf »), deux cents fichiers, ne
+  // sont pas lues : l'émission ne reprend que listes et procès-verbaux.
+  '03264': {
+    site: 'https://www.ville-saint-yorre.fr',
+    pages: ['/la-mairie/la-municipalite/deliberations-du-conseil-municipal/'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/[^/]*(liste|pv|proces)[^/]*$/i,
+  },
+  // Pas encore : Cusset publie des procès-verbaux signés et scannés de 66 à 98 pages, à lire quand le coût des
+  // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare),
+  // Busset et Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas.
   // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
   // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
   // (« /publicite-des-actes ») sont des fichiers Google Drive qu'un script affiche :
@@ -457,8 +536,28 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     }
     const dossier = join(DONNEES, code);
     mkdirSync(dossier, { recursive: true });
-    const robots = await lireSite(new URL('/robots.txt', c.site).toString(), 2).then((o) => new TextDecoder().decode(o)).catch(() => '');
-    const relevés = c.pages.map((p) => acces(robots, new URL(p, c.site).pathname));
+    // Le robots.txt de chaque hôte, lu une fois : celui du site pour ses pages, et celui de l'hôte de chaque
+    // document, que la page désigne parfois ailleurs (IntraMuros les sert depuis files.appli-intramuros.com).
+    const robotsDe = new Map<string, Promise<string>>();
+    const accesDe = async (u: string) => {
+      const o = new URL(u).origin;
+      if (!robotsDe.has(o)) robotsDe.set(o, lireSite(`${o}/robots.txt`, 2).then((x) => new TextDecoder().decode(x)).catch(() => ''));
+      return acces(await robotsDe.get(o)!, new URL(u).pathname);
+    };
+    const pages = c.pages.map((p) => new URL(p, c.site).toString());
+    const relevés = await Promise.all(pages.map(accesDe));
+    const pagesPermises = relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent'));
+    const urls: string[] = [];
+    if (pagesPermises) {
+      for (const p of pages) {
+        const html = new TextDecoder().decode(await lireSite(p));
+        urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+        await new Promise((ok) => setTimeout(ok, 1000));
+      }
+    }
+    const documents = [...new Set(urls)];
+    // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
+    relevés.push(...(await Promise.all(documents.map(accesDe))));
     const pire = relevés.find((a) => a === 'robots-agent') ?? relevés.find((a) => a !== 'ouvert') ?? 'ouvert';
     // Un refus des agents qui lisent pour une personne, ou de Rouages, n'est jamais levé : il se signale.
     const malgre = pire !== 'ouvert' && pire !== 'robots-agent' && !!c.malgreRobots;
@@ -494,14 +593,8 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       continue;
     }
     if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
-    const urls: string[] = [];
-    for (const p of c.pages) {
-      const html = new TextDecoder().decode(await lireSite(new URL(p, c.site).toString()));
-      urls.push(...pdfsDe(html, c.site));
-      await new Promise((ok) => setTimeout(ok, 1000));
-    }
-    const nouveaux = [...new Set(urls)].filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
-    dire(`${code} : ${urls.length} documents, ${nouveaux.length} nouveaux.`);
+    const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
+    dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
       if (depense >= plafond || lus >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);

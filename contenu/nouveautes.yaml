@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: sigles-expliques-partout
+  date: 2026-12-18
+  genre: page
+  titre: Chaque sigle expliqué au moins une fois par page
+  texte: >-
+    Beaucoup de sigles passaient sans explication : sur la page d’une
+    commune, OPAH, CCAS ou CASIAS revenaient plusieurs fois sans qu’on sache
+    ce qu’ils voulaient dire. Désormais, la première fois qu’un sigle du
+    glossaire apparaît dans une page, son développé s’affiche au survol, au
+    toucher ou au clavier.
+  lien: /glossaire
 - id: robots-cible-declaree
   date: 2026-12-17
   genre: page
