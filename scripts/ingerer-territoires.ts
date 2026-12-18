@@ -1114,11 +1114,11 @@ async function principal() {
   const votes = await tenter('Élections nationales', () => collecterVotes(enCache('Résultats des élections nationales (240 Mo)'), CACHE, grise));
   if (votes) grise(`${ecrireVotes(SORTIE, votes)} départements de votes nationaux écrits.`);
 
-  // La circonscription de chaque commune, lue dans le même fichier que les votes des
-  // législatives et recoupée avec les députés du répertoire des élus.
+  // La circonscription de chaque commune : ses bureaux de vote rattachés par leurs candidats
+  // aux circonscriptions des législatives de 2024, recoupée avec les députés du répertoire des élus.
   const { collecterCirconscriptions, ecrireCirconscriptions } = await import('./circonscriptions-emettre.ts');
   const circos = await tenter('Circonscriptions législatives', () =>
-    collecterCirconscriptions(enCache('Résultats des élections nationales (240 Mo)'), CACHE, SORTIE, grise),
+    collecterCirconscriptions(enCache('Législatives 2024 par bureau de vote (38 Mo)'), CACHE, SORTIE, grise),
   );
   if (circos) grise(`${ecrireCirconscriptions(SORTIE, circos)} départements de circonscriptions écrits.`);
 

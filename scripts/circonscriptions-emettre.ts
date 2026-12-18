@@ -1,51 +1,72 @@
 /**
  * La circonscription législative de chaque commune, d'après les résultats
  * définitifs du premier tour des législatives de 2024 publiés par le
- * ministère de l'Intérieur, par commune — le fichier que lit déjà
- * `votes-emettre.ts` —, recoupée avec les députés du répertoire national des
- * élus (décision du 17 décembre 2026, audit d'utilisabilité, R11).
+ * ministère de l'Intérieur, recoupée avec les députés du répertoire national
+ * des élus (décision du 17 décembre 2026, audit d'utilisabilité, R11).
  *
- * Une commune partagée entre plusieurs circonscriptions a une ligne par
- * circonscription : on les garde toutes. Chaque code est cherché parmi les
- * circonscriptions du répertoire des élus (`dep/XX-elus-echelons.json`) ;
- * l'accord est noté comme pour les cantons (`cantons-emettre.ts`).
+ * Aucun fichier du ministère ne donne la circonscription d'une commune : le
+ * fichier par commune et celui par bureau de vote n'ont pas la colonne
+ * (réingestion du 18 décembre 2026). Mais chaque bureau de vote porte la
+ * liste de ses candidats, et le fichier par circonscription aussi : dans un
+ * département, deux circonscriptions n'ont jamais la même liste. Le bureau
+ * est donc rattaché à la circonscription dont il a les candidats — un
+ * rapprochement interne, aucun nom n'est écrit. La collecte le vérifie :
+ * **chaque bureau doit trouver sa circonscription, et les inscrits des bureaux
+ * rattachés doivent faire exactement ceux de la circonscription**, sinon elle
+ * renonce sans rien écrire. Le 18 décembre 2026 : 70 102 bureaux, 577
+ * circonscriptions, aucun écart.
  *
- * Le fichier n'a pas pu être relu depuis l'environnement de développement le
- * jour de l'écriture : la colonne se cherche donc par son nom, et la collecte
- * **renonce sans rien écrire** si elle ne la trouve pas, ou si plus d'un code
- * sur vingt manque au répertoire des élus — signe qu'on lit mal le code.
+ * Une commune partagée entre plusieurs circonscriptions (127 en 2024) les a
+ * toutes. Chaque code est cherché parmi les circonscriptions du répertoire des
+ * élus (`dep/XX-elus-echelons.json`) ; l'accord est noté comme pour les
+ * cantons (`cantons-emettre.ts`).
  *
  * Un fichier par département : `dep/XX-circonscriptions.json`. À lancer après
- * les élus des échelons et les votes. Lancé seul : `npx tsx scripts/circonscriptions-emettre.ts`.
+ * les élus des échelons. Lancé seul : `npx tsx scripts/circonscriptions-emettre.ts`.
  */
 import { createReadStream, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SCRUTINS } from './votes-emettre.ts';
 import { departementDe, lignesCsv, telechargerSiAbsent } from './par-departement.ts';
 import { indisponible } from './echecs.ts';
 
-const SCRUTIN = SCRUTINS.find((s) => s.id === 'legi2024-t1')!;
+const R =
+  'https://static.data.gouv.fr/resources/elections-legislatives-des-30-juin-et-7-juillet-2024-resultats-definitifs-du-1er-tour';
+const SCRUTIN = {
+  id: 'legi2024-t1',
+  nom: 'Législatives 2024, premier tour',
+  circonscriptions: `${R}/20240710-171413/resultats-definitifs-par-circonscriptions-legislatives.csv`,
+  bureaux: `${R}/20240710-171445/resultats-definitifs-par-bureau-de-vote.csv`,
+};
 
 export type Accord = 'ok' | 'absent' | 'sans';
 /** Par commune : [code de la circonscription (« 0301 »), accord][] */
 export type CirconscriptionsCommune = [string, Accord][];
 
-/** « 03 » et « 1 », ou « 0301 », ou « 03-01 » : toujours « 0301 ». */
-export function codeCirconscription(dep: string, brut: string): string | null {
-  const b = brut.trim().replace(/[\s-]/g, '');
-  const d = dep.trim().toUpperCase();
-  if (/^\d{1,2}$/.test(b) && /^(\d{2,3}|2[AB])$/.test(d)) return `${d}${b.padStart(2, '0')}`;
-  if (/^(\d{2,3}|2[AB])\d{2}$/.test(b)) return b;
+/** Le département du fichier, sur deux chiffres au moins : « 3 » → « 03 », « 971 » et « 2A » inchangés. */
+function departement(brut: string): string | null {
+  const d = brut.trim().toUpperCase();
+  if (/^\d{1,2}$/.test(d)) return d.padStart(2, '0');
+  if (/^(\d{3}|2[AB])$/.test(d)) return d;
   return null;
 }
 
-function codeCommune(dep: string, commune: string): string | null {
-  const c = commune.trim();
-  if (/^\d[\dAB]\d{3}$/.test(c)) return c;
-  if (/^\d{4}$/.test(c)) return `0${c}`;
-  if (/^\d{1,3}$/.test(c) && /^\d{2}$/.test(dep.trim())) return `${dep.trim()}${c.padStart(3, '0')}`;
-  return null;
+/** « 3 » et « 303 », « 971 » et « 97101 », « 2A » et « 2A01 » : toujours le département puis deux chiffres. */
+export function codeCirconscription(dep: string, brut: string): string | null {
+  const d = departement(dep);
+  const b = brut.trim().toUpperCase();
+  if (!d || !b.startsWith(dep.trim().toUpperCase())) return null;
+  const n = b.slice(dep.trim().length);
+  return /^\d{1,2}$/.test(n) ? `${d}${n.padStart(2, '0')}` : null;
+}
+
+/** « 3 » et « 3165 » → « 03165 » ; « 971 » et « 97101 », « 2A » et « 2A001 » inchangés. */
+export function codeCommune(dep: string, commune: string): string | null {
+  const d = departement(dep);
+  const c = commune.trim().toUpperCase();
+  if (!d) return null;
+  const v = /^\d{4}$/.test(c) ? `0${c}` : c;
+  return /^(\d{5}|2[AB]\d{3})$/.test(v) && v.startsWith(d) ? v : null;
 }
 
 function circonscriptionsDuRepertoire(sortie: string, dep: string): Set<string> | null {
@@ -55,27 +76,92 @@ function circonscriptionsDuRepertoire(sortie: string, dep: string): Set<string> 
   return new Set((d.dep ?? []).map((e) => e[0]).filter(Boolean));
 }
 
-export async function lireCirconscriptions(chemin: string): Promise<Map<string, Set<string>>> {
+async function* lignes(chemin: string): AsyncGenerator<{ v: string[]; col: (nom: string) => number }> {
   const decodeur = new TextDecoder('utf-8');
   async function* texte() {
     for await (const m of createReadStream(chemin) as unknown as AsyncIterable<Uint8Array>) yield decodeur.decode(m, { stream: true });
   }
-  const out = new Map<string, Set<string>>();
-  let col: { dep: number; commune: number; circo: number } | null = null;
+  let noms: string[] | null = null;
+  const col = (nom: string) => noms!.indexOf(nom);
   for await (const v of lignesCsv(texte(), ';')) {
-    if (!col) {
-      const noms = v.map((n) => n.trim().toLowerCase());
-      const k = (motif: RegExp) => noms.findIndex((n) => motif.test(n));
-      col = { dep: k(/^code (du )?d[ée]partement$/), commune: k(/^code (de la )?commune$/), circo: k(/^code (de la )?circonscription/) };
-      if (col.dep === -1 || col.commune === -1 || col.circo === -1) throw new Error(`colonnes absentes (en-tête : ${noms.slice(0, 8).join(' | ')})`);
+    if (!noms) {
+      noms = v.map((n) => n.trim().replace(/^\uFEFF/, ''));
       continue;
     }
-    const commune = codeCommune(v[col.dep] ?? '', v[col.commune] ?? '');
-    const circo = codeCirconscription(v[col.dep] ?? '', v[col.circo] ?? '');
-    if (!commune || !circo) continue;
-    if (!out.has(commune)) out.set(commune, new Set());
-    out.get(commune)!.add(circo);
+    yield { v, col };
   }
+}
+
+/** Les candidats d'une ligne, numéro de panneau, nom et prénom, triés : la signature de la circonscription. */
+function signature(v: string[], col: (nom: string) => number): string {
+  const c: string[] = [];
+  for (let i = 1; col(`Numéro de panneau ${i}`) !== -1; i++) {
+    const p = (v[col(`Numéro de panneau ${i}`)] ?? '').trim();
+    if (p) c.push([p, v[col(`Nom candidat ${i}`)], v[col(`Prénom candidat ${i}`)]].map((x) => (x ?? '').trim()).join('\u0001'));
+  }
+  return c.sort().join('\u0002');
+}
+
+const COLONNES = ['Code département', 'Inscrits', 'Numéro de panneau 1', 'Nom candidat 1', 'Prénom candidat 1'];
+
+function exiger(col: (nom: string) => number, noms: string[], fichier: string) {
+  const manque = noms.filter((n) => col(n) === -1);
+  if (manque.length) throw new Error(`colonnes absentes du fichier ${fichier} : ${manque.join(', ')}`);
+}
+
+/**
+ * La circonscription de chaque commune, par les candidats de ses bureaux de vote. Lève une erreur si un bureau
+ * n'est rattaché à aucune circonscription, si deux circonscriptions ont les mêmes candidats, ou si les inscrits
+ * ne tombent pas juste.
+ */
+export async function lireCirconscriptions(cheminCirconscriptions: string, cheminBureaux: string): Promise<Map<string, Set<string>>> {
+  const parSignature = new Map<string, string>();
+  const inscrits = new Map<string, number>();
+  let premiere = true;
+  for await (const { v, col } of lignes(cheminCirconscriptions)) {
+    if (premiere) exiger(col, [...COLONNES, 'Code circonscription législative'], 'par circonscription');
+    premiere = false;
+    // Le code tel que publié : les Français de l'étranger (ZZ) et Saint-Martin/Saint-Barthélemy (ZX)
+    // entrent dans le contrôle, même s'ils n'ont pas de commune au site.
+    const dep = v[col('Code département')] ?? '';
+    const circo = `${dep.trim()}\u0004${(v[col('Code circonscription législative')] ?? '').trim()}`;
+    const cle = `${dep.trim()}\u0003${signature(v, col)}`;
+    if (parSignature.has(cle)) throw new Error(`${circo.replace('\u0004', ' ')} et ${parSignature.get(cle)!.replace('\u0004', ' ')} ont les mêmes candidats`);
+    parSignature.set(cle, circo);
+    inscrits.set(circo, Number(v[col('Inscrits')]));
+  }
+  if (inscrits.size < 500) throw new Error(`${inscrits.size} circonscriptions seulement dans le fichier par circonscription`);
+
+  const out = new Map<string, Set<string>>();
+  const somme = new Map<string, number>();
+  let orphelins = 0;
+  premiere = true;
+  for await (const { v, col } of lignes(cheminBureaux)) {
+    if (premiere) exiger(col, [...COLONNES, 'Code commune'], 'par bureau de vote');
+    premiere = false;
+    const dep = v[col('Code département')] ?? '';
+    const circo = parSignature.get(`${dep.trim()}\u0003${signature(v, col)}`);
+    if (!circo) {
+      orphelins++;
+      continue;
+    }
+    somme.set(circo, (somme.get(circo) ?? 0) + Number(v[col('Inscrits')]));
+    const commune = codeCommune(dep, v[col('Code commune')] ?? '');
+    const [d, c] = circo.split('\u0004');
+    const code = codeCirconscription(d, c);
+    if (!commune || !code) continue;
+    if (!out.has(commune)) out.set(commune, new Set());
+    out.get(commune)!.add(code);
+  }
+  if (orphelins) throw new Error(`${orphelins} bureaux de vote sans circonscription aux mêmes candidats`);
+  const ecarts = [...inscrits].filter(([c, n]) => somme.get(c) !== n);
+  if (ecarts.length)
+    throw new Error(
+      `inscrits des bureaux différents de ceux de la circonscription pour ${ecarts.length} d'entre elles (${ecarts
+        .slice(0, 3)
+        .map(([c, n]) => `${c.replace('\u0004', ' ')} : ${somme.get(c) ?? 0} pour ${n}`)
+        .join(', ')})`,
+    );
   return out;
 }
 
@@ -85,11 +171,13 @@ export async function collecterCirconscriptions(
   sortie: string,
   dire: (m: string) => void,
 ): Promise<Map<string, CirconscriptionsCommune> | null> {
-  const vers = join(cache, `elections-${SCRUTIN.id}.csv`);
+  const versCirconscriptions = join(cache, `elections-${SCRUTIN.id}-circonscriptions.csv`);
+  const versBureaux = join(cache, `elections-${SCRUTIN.id}-bureaux.csv`);
   let brut: Map<string, Set<string>>;
   try {
-    await telecharger(SCRUTIN.url, vers);
-    brut = await lireCirconscriptions(vers);
+    await telecharger(SCRUTIN.circonscriptions, versCirconscriptions);
+    await telecharger(SCRUTIN.bureaux, versBureaux);
+    brut = await lireCirconscriptions(versCirconscriptions, versBureaux);
   } catch (e) {
     return indisponible(dire, `Circonscriptions : ${(e as Error).message}.`);
   }

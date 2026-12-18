@@ -15,6 +15,21 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: commune-circonscription
+  date: 2026-12-18
+  genre: donnees
+  titre: La circonscription législative de chaque commune
+  texte: >-
+    La page de commune donne sa circonscription législative, avec un lien
+    vers les députés du département. Le ministère de l’Intérieur ne publie pas
+    de table des communes par circonscription : chaque bureau de vote des
+    législatives de 2024 est rattaché à la circonscription dont il a les
+    candidats, et les inscrits de ses bureaux doivent tomber exactement sur
+    ceux de la circonscription. Une commune partagée entre plusieurs
+    circonscriptions les a toutes. La circonscription est recoupée avec le
+    répertoire national des élus : quand celui-ci ne lui connaît pas de
+    député, la page le dit.
+  lien: /commune/03165
 - id: sigles-expliques-partout
   date: 2026-12-18
   genre: page
@@ -93,6 +108,52 @@ nouveautes:
     sans liste à rouvrir à l’intérieur. Les équipements sportifs, les
     contrôles sanitaires et les entreprises RGE se lisent en tableaux. Le pied
     de page est rangé en colonnes.
+- id: commune-canton
+  date: 2026-12-17
+  genre: donnees
+  titre: Le canton de chaque commune
+  texte: >-
+    La page de commune donne son canton, d’après le Code officiel géographique
+    de l’INSEE, avec un lien vers ses conseillers départementaux. Le canton est
+    recoupé avec le répertoire national des élus : quand les deux sources ne
+    l’écrivent pas de la même façon, la page le dit. Une commune qui s’étend
+    sur plusieurs cantons est signalée comme telle.
+  lien: /commune/03165
+- id: euros-constants
+  date: 2026-12-17
+  genre: page
+  titre: Les programmes de l’État en euros constants
+  texte: >-
+    La page de chaque programme de l’État montre, sous le dépensé en euros
+    courants, le même dépensé en euros constants, selon deux indices de
+    l’INSEE : les prix à la consommation, et le prix du produit intérieur
+    brut. La note dit ce que chacun mesure.
+  lien: /argent-public/programmes
+- id: telephone-liste-et-menu
+  date: 2026-12-17
+  genre: page
+  titre: "Au téléphone : la carte en liste, un en-tête plus court"
+  texte: >-
+    Sur un téléphone, la carte des institutions s’ouvre en liste par étage,
+    avec un bouton pour voir le graphe. Le menu du site se replie derrière un
+    bouton, et les onglets d’une page de commune tiennent sur une ligne qui
+    défile. La collecte et le traitement des déchets sont distingués, chacun
+    avec les structures que le registre déclare.
+  lien: /fonctionnement
+- id: chez-vous-et-recherche
+  date: 2026-12-17
+  genre: page
+  titre: De la fiche nationale à votre commune, et une recherche plus tolérante
+  texte: >-
+    Les fiches de compétence proposent « Et chez vous ? » : on tape sa commune
+    et on arrive sur la ligne qui dit qui l’exerce. Sur la page de commune, la
+    ligne des déchets rappelle la taxe d’enlèvement des ordures ménagères, les
+    questions « Vous cherchez… » ouvrent le bloc visé, et la recherche dans la
+    page comprend « poubelle » ou « carte scolaire ». La recherche de la carte
+    des institutions ignore les accents et ouvre le premier résultat avec
+    Entrée. Un signalement peut partir par courriel, sans compte GitHub, et
+    les sigles des aides locales s’expliquent au survol.
+  lien: /n/dechets-menagers
 - id: aides-locales-rhone-isere-decembre
   date: 2026-12-14
   genre: donnees

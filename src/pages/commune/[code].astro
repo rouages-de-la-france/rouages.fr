@@ -344,6 +344,10 @@ const codeRegion = meta?.codesRegion?.[commune.dep];
 const canton = cantonsDep.get(commune.dep)?.c[commune.code] ?? null;
 // La circonscription (législatives 2024, recoupée avec le répertoire des élus) : `scripts/circonscriptions-emettre.ts`.
 const circos = circosDep.get(commune.dep)?.c[commune.code] ?? [];
+/** « de » devant le nom du canton, à part : « du » Mayet, « des » Riceys, « d’ »Aix-Villemaur-Pâlis, « de » Lapalisse. */
+const deCantonEnDeux = (nom: string): [string, string] =>
+  /^Le\s/.test(nom) ? ['du ', nom.slice(3)] : /^Les\s/.test(nom) ? ['des ', nom.slice(4)] : /^[AEIOUYÂÉÈÊÎÔŒ]/i.test(nom) ? ['d’', nom] : ['de ', nom];
+const deCanton = (nom: string) => deCantonEnDeux(nom).join('');
 const nCirco = (code: string) => {
   const n = Number(code.slice(-2));
   return n === 1 ? '1re' : `${n}e`;
@@ -567,18 +571,20 @@ import Synonymes from '../../composants/Synonymes.astro';
         {canton && (canton[2] !== 'C'
           ? 'Pour l’INSEE, la commune s’étend sur plusieurs cantons : ses conseillers départementaux dépendent du quartier.'
           : canton[3] === 'ok'
-            ? <>Canton de <a href={`${pageDep}#canton-${canton[0]}`}>{canton[1]}</a> — ses conseillers départementaux.</>
+            ? <>{`Canton ${deCantonEnDeux(canton[1])[0]}`}<a href={`${pageDep}#canton-${canton[0]}`}>{deCantonEnDeux(canton[1])[1]}</a> — ses conseillers départementaux.</>
             : canton[3] === 'nom'
-              ? <>{`Canton de ${canton[1]} selon l’INSEE, « ${canton[4]} » selon le répertoire national des élus : les deux sources ne l’écrivent pas de la même façon. `}<a href={`${pageDep}#canton-${canton[0]}`}>Ses conseillers départementaux</a>.</>
+              ? <>{`Canton ${deCanton(canton[1])} selon l’INSEE, « ${canton[4]} » selon le répertoire national des élus : les deux sources ne l’écrivent pas de la même façon. `}<a href={`${pageDep}#canton-${canton[0]}`}>Ses conseillers départementaux</a>.</>
               : canton[3] === 'absent'
-                ? `Canton de ${canton[1]} selon l’INSEE ; le répertoire national des élus ne lui connaît pas de conseiller départemental.`
-                : `Canton de ${canton[1]} selon l’INSEE.`)}
+                ? `Canton ${deCanton(canton[1])} selon l’INSEE ; le répertoire national des élus ne lui connaît pas de conseiller départemental.`
+                : `Canton ${deCanton(canton[1])} selon l’INSEE.`)}
         {circos.length > 0 && (
           <>
             {canton && ' '}
             {circos.length === 1
-              ? <>{`${nCirco(circos[0][0])} circonscription législative`} — <a href={`${pageDep}#deputes`}>{'son député'}</a>{circos[0][1] === 'absent' ? ', que le répertoire national des élus ne connaît pas sous ce code' : ''}.</>
-              : <>{`Partagée entre ${circos.length} circonscriptions législatives (${circos.map(([c]) => nCirco(c)).join(', ')}) — `}<a href={`${pageDep}#deputes`}>leurs députés</a>.</>}
+              ? circos[0][1] === 'absent'
+                ? <>{`${nCirco(circos[0][0])} circonscription législative ; le répertoire national des élus ne lui connaît pas de député aujourd’hui. `}<a href={`${pageDep}#deputes`}>Les députés du département</a>.</>
+                : <>{`${nCirco(circos[0][0])} circonscription législative`} — <a href={`${pageDep}#deputes`}>{'son député'}</a>.</>
+              : <>{`Partagée entre ${circos.length} circonscriptions législatives (${circos.map(([c]) => nCirco(c)).join(', ')}) — `}<a href={`${pageDep}#deputes`}>leurs députés</a>{circos.some(([, a]) => a === 'absent') ? `, sauf pour la ${circos.filter(([, a]) => a === 'absent').map(([c]) => nCirco(c)).join(' et la ')}, à qui le répertoire national des élus ne connaît pas de député aujourd’hui` : ''}.</>}
           </>
         )}
       </p>
