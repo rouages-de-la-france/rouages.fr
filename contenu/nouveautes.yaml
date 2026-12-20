@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: population-2025
+  date: 2026-12-20
+  genre: donnees
+  titre: La population de chaque commune jusqu’en 2025
+  texte: >-
+    La courbe des habitants de chaque commune, tirée des séries historiques
+    du recensement de l’INSEE, s’arrêtait en 2023. Elle va maintenant
+    jusqu’en 2025, dernière année que publie l’INSEE, et la comparaison avec
+    le maximum recensé depuis 1876 en tient compte.
+  lien: /commune/03165#habitants
 - id: commune-circonscription
   date: 2026-12-18
   genre: donnees

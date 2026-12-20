@@ -9,7 +9,7 @@
  * souvent une population qui s'en va.
  *
  * La source est le recensement lui-même : l'INSEE publie en un fichier les
- * populations communales de 1876 à 2023, ramenées à la géographie en vigueur —
+ * populations communales depuis 1876, ramenées à la géographie en vigueur —
  * ce qui règle d'avance le problème des fusions, puisque c'est l'INSEE qui
  * recompose les séries des communes nouvelles.
  *
@@ -18,7 +18,7 @@
  * doubles comptes de 1962 à 1999 (`PSDC`), municipale depuis 2006 (`PMUN`).
  * L'INSEE les publie comme une seule série historique, et c'est ainsi qu'on la
  * rend ; l'écart entre les deux dernières est de l'ordre du pour cent, celui
- * avec la première davantage. Comparer 1876 à 2023 reste une lecture de
+ * avec la première davantage. Comparer 1876 au dernier recensement reste une lecture de
  * tendance, pas une soustraction exacte.
  */
 import { spawn } from 'node:child_process';
@@ -27,11 +27,37 @@ import { join } from 'node:path';
 import { indisponible } from './echecs.ts';
 
 /**
- * Le fichier des séries historiques. Son adresse porte le millésime : la
- * veille surveille la page qui le publie, pas cette adresse-ci.
+ * La page qui publie le fichier des séries historiques. L'adresse du fichier
+ * porte le millésime (« 1876-2025 ») et l'ancienne disparaît quand un
+ * nouveau paraît : le 18 décembre 2026, `…1876-2023.xlsx` répondait 500 et la
+ * collecte a échoué. Elle se lit donc sur la page, chaque fois.
  */
-const FICHIER =
-  'https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2023.xlsx';
+const PAGE = 'https://www.insee.fr/fr/statistiques/3698339';
+/** Le dernier millésime connu, si la page ne répond pas. */
+const FICHIER_CONNU =
+  'https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2025.xlsx';
+
+/** L'adresse du fichier le plus récent que la page publie. */
+export function fichierDeLaPage(html: string): string | null {
+  const noms = [...html.matchAll(/fichier\/3698339\/(base-pop-historiques-1876-(\d{4})\.xlsx)/g)];
+  if (noms.length === 0) return null;
+  const [, nom] = noms.sort((a, b) => Number(b[2]) - Number(a[2]))[0];
+  return `https://www.insee.fr/fr/statistiques/fichier/3698339/${nom}`;
+}
+
+async function fichierActuel(dire: (m: string) => void): Promise<string> {
+  try {
+    const r = await fetch(PAGE, { signal: AbortSignal.timeout(60_000) });
+    if (r.ok) {
+      const f = fichierDeLaPage(await r.text());
+      if (f) return f;
+    }
+    dire(`Séries de population : la page de l'INSEE ne donne pas le fichier (${r.status}), on prend le dernier connu.`);
+  } catch (e) {
+    dire(`Séries de population : la page de l'INSEE ne répond pas (${(e as Error).message}), on prend le dernier connu.`);
+  }
+  return FICHIER_CONNU;
+}
 
 /**
  * Les années retenues pour la courbe.
@@ -42,7 +68,7 @@ const FICHIER =
  * le retournement éventuel — et le maximum, lui, est cherché sur la série
  * entière, jamais sur l'échantillon.
  */
-const ANNEES = [1876, 1901, 1921, 1936, 1954, 1968, 1975, 1982, 1990, 1999, 2010, 2015, 2020, 2023];
+const ANNEES = [1876, 1901, 1921, 1936, 1954, 1968, 1975, 1982, 1990, 1999, 2010, 2015, 2020, 2025];
 
 export interface PopulationCommune {
   /** Les valeurs aux années de `ANNEES`, dans le même ordre ; null si absente. */
@@ -74,9 +100,11 @@ export async function collecterPopulations(
   cache: string,
   dire: (m: string) => void,
 ): Promise<Populations | null> {
-  const fichier = join(cache, 'insee-populations.xlsx');
+  const url = await fichierActuel(dire);
+  // Le millésime dans le nom du cache : un fichier gardé d'un millésime ancien n'est jamais repris pour le nouveau.
+  const fichier = join(cache, `insee-populations-${/1876-(\d{4})/.exec(url)?.[1] ?? 'inconnu'}.xlsx`);
   try {
-    await telecharger(FICHIER, fichier);
+    await telecharger(url, fichier);
   } catch {
     return indisponible(dire, 'Séries de population indisponibles : celles de l’ingestion précédente restent en place.');
   }

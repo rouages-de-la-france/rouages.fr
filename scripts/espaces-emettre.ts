@@ -62,7 +62,14 @@ export const NATURES = [
 const DESSINEES = new Set([0, 1, 2, 3, 4, 5, 6, 7, 10, 11]);
 
 const COUCHES: { couche: string; nature: (p: Proprietes) => number }[] = [
-  { couche: 'patrinat_pn:parc_national', nature: (p) => (/c(œ|oe)ur/i.test(p.zone ?? '') ? 0 : 9) },
+  // Renommée `patrinat_pn2:pn` sur la Géoplateforme en décembre 2026 (l'ancienne répondait « Unknown namespace »,
+  // réingestion du 18) : plus de champ `zone`, le code de l'INPN dit la partie du parc — FR33 le cœur, FR34
+  // l'aire d'adhésion. Les réserves intégrales (FR35), situées dans les cœurs et absentes de l'ancienne couche,
+  // sont écartées (-1).
+  {
+    couche: 'patrinat_pn2:pn',
+    nature: (p) => (/^FR33/.test(p.id_mnhn ?? '') ? 0 : /^FR34/.test(p.id_mnhn ?? '') ? 9 : -1),
+  },
   { couche: 'patrinat_rnn:rnn', nature: () => 1 },
   { couche: 'patrinat_rnr:rnr', nature: () => 2 },
   { couche: 'patrinat_apb:apb', nature: () => 3 },
@@ -76,7 +83,7 @@ const COUCHES: { couche: string; nature: (p: Proprietes) => number }[] = [
   { couche: 'patrinat_bpm:Bien_patrimoine_mondial_UNESCO', nature: () => 12 },
 ];
 
-type Proprietes = { nom_site?: string; id_mnhn?: string; cd_sig?: string; zone?: string; area_sig?: number };
+type Proprietes = { nom_site?: string; id_mnhn?: string; cd_sig?: string; area_sig?: number };
 export type Entite = { properties: Proprietes; geometry: { type: string; coordinates: unknown } | null };
 /** Un anneau à plat : x0, y0, x1, y1… en dix-millièmes de degré. */
 export type Anneau = number[];
@@ -354,6 +361,7 @@ export async function collecterEspaces(sortie: string, cache: string, dire: (m: 
     for (const e of await couche(cache, nom, dire)) {
       const p = e.properties;
       const n = nature(p);
+      if (n < 0) continue;
       // Tolérance de 30 m pour compter ; le dessin est simplifié davantage plus bas.
       const anneaux = anneauxDe(e.geometry, 3);
       if (anneaux.length === 0) continue;
