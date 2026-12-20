@@ -113,7 +113,7 @@ export function brancherCourbe(): void {
       el('line', { x1: M.g, x2: L - M.d, y1: y(v), y2: y(v) }, g);
       el('text', { x: M.g - 6, y: y(v) + 4, 'text-anchor': 'end' }, g).textContent = nombre(v);
     }
-    for (const a of [1876, 1900, 1925, 1950, 1975, 2000, 2023].filter((a) => a >= f!.annees[0] && a <= f!.annees.at(-1)!)) {
+    for (const a of [1876, 1900, 1925, 1950, 1975, 2000, f!.annees.at(-1)!].filter((a) => a >= f!.annees[0] && a <= f!.annees.at(-1)!)) {
       el('text', { x: x(a), y: H - 10, 'text-anchor': 'middle' }, g).textContent = String(a);
     }
     // Les guerres, en bandes claires : elles expliquent souvent la pente.

@@ -126,7 +126,7 @@ const ENTREES: Entree[] = [
     motif: /recensements de l.INSEE, de 1876|séries historiques/i,
     liens: [
       { titre: 'Séries historiques de population (INSEE)', url: 'https://www.insee.fr/fr/statistiques/3698339' },
-      { titre: 'Le fichier', url: 'https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2023.xlsx' },
+      { titre: 'Le fichier', url: 'https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2025.xlsx' },
     ],
   },
   {

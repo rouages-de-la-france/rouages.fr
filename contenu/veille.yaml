@@ -307,12 +307,13 @@ surveillances:
   - id: insee-populations
     nom: "INSEE — séries historiques de population communale"
     alimente: "la population de chaque commune, recensement après recensement"
-    # L'adresse porte le millésime du fichier : « 1876-2023 ». Sa disparition
-    # est donc le signal qu'on cherche — un 404 veut dire qu'un millésime plus
-    # récent existe, et qu'il faut changer l'adresse dans le collecteur.
+    # L'adresse porte le millésime du fichier : « 1876-2025 ». Sa disparition
+    # dit qu'un millésime plus récent existe. Le collecteur lit l'adresse sur
+    # la page de l'INSEE depuis le 20 décembre 2026 ; il faut changer ici
+    # l'adresse surveillée, et le dernier millésime connu du collecteur.
     type: disponibilite
     licence: licence-ouverte-2.0
-    url: "https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2023.xlsx"
+    url: "https://www.insee.fr/fr/statistiques/fichier/3698339/base-pop-historiques-1876-2025.xlsx"
     lien: od-insee-populations
 
   - id: insee-naissances
