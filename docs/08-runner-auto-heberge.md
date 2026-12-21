@@ -147,6 +147,17 @@ Les deux premiers partagent le cache des gros fichiers (volume
   ```
 
   puis `wsl --shutdown` et relancer Docker Desktop.
+- **La veille.** Une réingestion dure six à sept heures : un PC qui se met
+  en veille ou en veille prolongée pendant le job coupe le runner de GitHub,
+  et le job échoue sur « The self-hosted runner lost communication with the
+  server » (réingestion du 18 décembre 2026, lancée le soir, coupée dans la
+  nuit). Sur secteur, désactiver la veille et la veille prolongée, depuis
+  *Paramètres → Système → Alimentation*, ou dans un terminal :
+  `powercfg /change standby-timeout-ac 0` et
+  `powercfg /change hibernate-timeout-ac 0`. Un job coupé ainsi n'a rien
+  poussé : il suffit de le relancer, et le cache gardé rend le second passage
+  plus court. Si le runner reste « Offline » dans *Settings → Actions →
+  Runners* après le réveil, `docker compose restart runner`.
 - **Le disque.** Les volumes vivent dans le disque virtuel de Docker
   Desktop : compter une soixantaine de gigaoctets pour le cache, le dépôt et
   ses modules.

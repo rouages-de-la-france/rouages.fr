@@ -491,8 +491,10 @@ export async function collecterActions(lireJson: LireJson, lireOctets: LireOctet
     sources[a.annee] = a.source;
     controles[a.annee] = { totalBG, ...(reference !== undefined ? { reference: Math.round(reference), ecart: Math.round(ecart! * 1e5) / 1e5 } : {}) };
     for (const l of a.lignes) {
-      const p = (programmes[l.programme] ??= { mission: '', libelles: {}, actions: {} });
+      const p = (programmes[l.programme] ??= { mission: '', missions: {}, libelles: {}, actions: {} });
       if (l.libelleProgramme) p.libelles[a.annee] = l.libelleProgramme;
+      // Et celle de chaque année : un programme change parfois de mission, et la série de la mission le dit.
+      if (l.mission) p.missions![a.annee] = l.mission;
       // La mission de l'année la plus récente qui la nomme.
       if (l.mission && (mission[l.programme]?.[0] ?? 0) <= a.annee) mission[l.programme] = [a.annee, l.mission];
       const act = (p.actions[l.action] ??= { libelles: {}, cp: {} });

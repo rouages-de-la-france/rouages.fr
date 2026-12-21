@@ -6,15 +6,16 @@
  */
 import Base from '../../layouts/Base.astro';
 import { budgetActions } from '../../modele/budget-etat.ts';
+import { SANS_MISSION, slugMission } from '../../modele/missions-duree.ts';
 
 const d = budgetActions();
 const dernier = (r: Record<number, string>) => r[Math.max(...Object.keys(r).map(Number))];
 const parMission = new Map<string, { numero: number; nom: string; de: number; a: number }[]>();
 for (const [n, p] of Object.entries(d?.programmes ?? {})) {
   const annees = Object.keys(p.libelles).map(Number);
-  const liste = parMission.get(p.mission || 'Programmes supprimés avant d’être rattachés') ?? [];
+  const liste = parMission.get(p.mission || SANS_MISSION) ?? [];
   liste.push({ numero: Number(n), nom: dernier(p.libelles), de: Math.min(...annees), a: Math.max(...annees) });
-  parMission.set(p.mission || 'Programmes supprimés avant d’être rattachés', liste);
+  parMission.set(p.mission || SANS_MISSION, liste);
 }
 const missions = [...parMission].sort((x, y) => x[0].localeCompare(y[0], 'fr'));
 ---
@@ -37,6 +38,7 @@ const missions = [...parMission].sort((x, y) => x[0].localeCompare(y[0], 'fr'));
         {missions.map(([m, liste]) => (
           <section>
             <h2 class="badge">{m}</h2>
+            {m !== SANS_MISSION && <p class="v-nature"><a href={`/argent-public/mission/${slugMission(m)}`}>La mission entière dans la durée, avec ses changements de périmètre</a></p>}
             <ul class="mesure">
               {liste.sort((x, y) => x.numero - y.numero).map((x) => (
                 <li>
