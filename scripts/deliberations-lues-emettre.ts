@@ -524,6 +524,9 @@ export async function lireDocument(url: string, code: string, modele: string, di
   };
 }
 
+/** Une erreur de `lireSite` qui dit l'absence du fichier (4xx), et non une panne. */
+export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ? e.message : String(e));
+
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
 export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>()): Promise<number> {
   let depense = 0;
@@ -538,26 +541,44 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     mkdirSync(dossier, { recursive: true });
     // Le robots.txt de chaque hôte, lu une fois : celui du site pour ses pages, et celui de l'hôte de chaque
     // document, que la page désigne parfois ailleurs (IntraMuros les sert depuis files.appli-intramuros.com).
+    // Un robots.txt absent (4xx) ne refuse rien ; injoignable (5xx, réseau), il ne dit pas s'il refuse
+    // (RFC 9309, 2.3.1) : la commune est alors reportée, plutôt que lue à tort ou dite bloquée à tort.
     const robotsDe = new Map<string, Promise<string>>();
     const accesDe = async (u: string) => {
       const o = new URL(u).origin;
-      if (!robotsDe.has(o)) robotsDe.set(o, lireSite(`${o}/robots.txt`, 2).then((x) => new TextDecoder().decode(x)).catch(() => ''));
+      if (!robotsDe.has(o))
+        robotsDe.set(o, lireSite(`${o}/robots.txt`, 2).then((x) => new TextDecoder().decode(x), (e) => {
+          if (robotsAbsent(e)) return '';
+          throw e;
+        }));
       return acces(await robotsDe.get(o)!, new URL(u).pathname);
     };
     const pages = c.pages.map((p) => new URL(p, c.site).toString());
-    const relevés = await Promise.all(pages.map(accesDe));
-    const pagesPermises = relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent'));
+    let injoignable = '';
+    const relevés = await Promise.all(pages.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), [] as Acces[]));
+    const pagesPermises = !injoignable && (relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent')));
     const urls: string[] = [];
     if (pagesPermises) {
       for (const p of pages) {
-        const html = new TextDecoder().decode(await lireSite(p));
-        urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+        try {
+          const html = new TextDecoder().decode(await lireSite(p));
+          urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+        } catch (e) {
+          injoignable = e instanceof Error ? e.message : String(e);
+          break;
+        }
         await new Promise((ok) => setTimeout(ok, 1000));
       }
     }
     const documents = [...new Set(urls)];
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
-    relevés.push(...(await Promise.all(documents.map(accesDe))));
+    if (!injoignable) relevés.push(...(await Promise.all(documents.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), []))));
+    // Un site en panne (503 à Molles, le 21 décembre 2026) ne fait pas tomber la lecture des autres communes :
+    // celle-ci est reportée à la lecture suivante, et sa fiche reste celle de la dernière lecture réussie.
+    if (injoignable) {
+      dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Site injoignable::' : '⚠ '}${code} : ${injoignable} — commune reportée à la prochaine lecture.`);
+      continue;
+    }
     const pire = relevés.find((a) => a === 'robots-agent') ?? relevés.find((a) => a !== 'ouvert') ?? 'ouvert';
     // Un refus des agents qui lisent pour une personne, ou de Rouages, n'est jamais levé : il se signale.
     const malgre = pire !== 'ouvert' && pire !== 'robots-agent' && !!c.malgreRobots;

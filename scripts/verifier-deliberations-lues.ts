@@ -5,7 +5,7 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { COMMUNES, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -182,6 +182,10 @@ ok(acces('User-agent: *\nDisallow: /images/', '/index.php') === 'ouvert' && acce
 const garde = (code: string, nom: string) => COMMUNES[code].garder!.test(`/wp-content/uploads/2026/04/${nom}`);
 ok(['LISTE-DES-DELIBERATIONS-8.4.26.pdf', 'PV-du-27.04.26.pdf', 'Liste-deliberations-du-17-septembre-2026.pdf'].every((n) => garde('03264', n)) && !['20-26.pdf', 'DELIBERATIONS-60-A-70.pdf'].some((n) => garde('03264', n)), 'Saint-Yorre : listes et procès-verbaux, pas les délibérations une à une');
 ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pdf', 'PROCES-VERBAL-CM-26-mai-2020.pdf'].every((n) => garde('03023', n)) && !['2026-DECEMBRE-16-ODJ-du-CM.pdf', 'RECUEIL-DES-ACTES-ADMINISTRATIFS-DU-2eme-TRIMESTRE-2020.pdf'].some((n) => garde('03023', n)), 'Bellerive-sur-Allier : ni ordres du jour ni recueils d’actes');
+
+// Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
+ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
+ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);

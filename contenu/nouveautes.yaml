@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-le-breuil
+  date: 2026-12-21
+  genre: donnees
+  titre: Les délibérations du Breuil, lues depuis 2017
+  texte: >-
+    Les listes de délibérations et les procès-verbaux que la commune du
+    Breuil, dans l’Allier, publie sur son site sont lus et rangés par
+    thème, comme ceux du Mayet-de-Montagne : 591 délibérations, de 2017 à
+    2026, chacune avec le lien vers son document.
+  lien: /commune/03042/conseil
 - id: population-2025
   date: 2026-12-20
   genre: donnees
