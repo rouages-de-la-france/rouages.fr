@@ -1,0 +1,62 @@
+{
+  "id": "1547482024-compte-rendu-de-la-reunion-du-14122018",
+  "url": "https://www.lebreuil03.fr/userfile/fichier-telechargement/1547482024-Compte-rendu-de-la-reunion-du-14122018.pdf",
+  "sha256": "9de29455cf60ba587446d9cdf5e94d348a3604e2e26b3351f8a5ba73a05f9fc7",
+  "nature": "proces-verbal",
+  "seance": "2018-12-14",
+  "lu": "2026-12-21",
+  "modele": "claude-sonnet-5-5",
+  "cout": 0.0393,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Proposition d'adhésion au CNAS (Comité National d'Action Sociale)",
+      "famille": 3,
+      "resume": "Le conseil approuve l'adhésion de la commune au CNAS pour l'année 2019, au coût de 207 € par agent et par an, avec un bilan prévu à la fin de l'année.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "Modification des statuts de la Communauté de Communes Pays de Lapalisse pour la réalisation du Plan Climat Energie Territorial",
+      "famille": 4,
+      "resume": "Le conseil approuve la modification des statuts de la Communauté de Communes Pays de Lapalisse lui ajoutant la compétence de planification énergétique territoriale, afin de confier l'élaboration du PCAET au SDE 03.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Construction du fournil de la boulangerie VIVAL – validation du plan de financement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "5",
+      "objet": "Projet d'installation d'une borne WIFI pour la salle polyvalente",
+      "famille": 7,
+      "resume": "Le projet d'installation d'une borne WIFI à la salle polyvalente, subventionné à 80 %, est reporté à la prochaine réunion du conseil.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "6",
+      "objet": "Validation de l'avenant n°18 au rapport final de la Commission Locale d'Evaluation des charges Transférées (CLET)",
+      "famille": 6,
+      "resume": "Le conseil valide l'avenant n°18 portant les charges transférées de 7 675 € à 11 892 €, soit une hausse de 4 217 €, l'attribution de compensation positive 2019 étant de 4 311 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "4 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "5 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}
