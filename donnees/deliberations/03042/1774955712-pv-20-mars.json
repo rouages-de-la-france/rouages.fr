@@ -1,0 +1,35 @@
+{
+  "id": "1774955712-pv-20-mars",
+  "url": "https://www.lebreuil03.fr/userfile/fichier-telechargement/1774955712-PV-20-mars.pdf",
+  "sha256": "296b0d7ecc0857aaca16392c95addcc5f548a3cffa82458f42b52e465d77c352",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-21",
+  "modele": "claude-sonnet-5-5",
+  "cout": 0.0166,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Election du Maire",
+      "famille": 4,
+      "resume": "Le conseil municipal élit le maire au premier tour de scrutin avec 14 voix sur 14 suffrages exprimés, la majorité absolue étant de 8.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : l'intitulé nomme quelqu'un, retiré",
+    "2 : le résumé nomme quelqu'un, retiré"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "1728307772-doc01727020241007153921",
+  "url": "https://www.lebreuil03.fr/userfile/fichier-telechargement/1728307772-doc01727020241007153921.pdf",
+  "sha256": "073943c002deb018888aa002e2c47f0627044f73b78a8994d29d651fa24cd7c5",
+  "nature": "liste",
+  "seance": "2024-09-06",
+  "lu": "2026-12-21",
+  "modele": "claude-sonnet-5-5",
+  "cout": 0.0097,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2024-043",
+      "objet": "Taxes foncières sur les propriétés bâties : exonération en faveur des hôtels pour les locaux affectés exclusivement à des activités d'hébergement, des locaux classés meublés de tourismes ou des chambres d'hôtes",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2024-044",
+      "objet": "Autorisation signature convention de servitudes avec ENEDIS",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2024-043 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "2024-044 : résultat « unanimite » absent de la lecture de Tesseract, retiré"
+  ]
+}

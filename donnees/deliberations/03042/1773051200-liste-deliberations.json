@@ -1,0 +1,25 @@
+{
+  "id": "1773051200-liste-deliberations",
+  "url": "https://www.lebreuil03.fr/userfile/fichier-telechargement/1773051200-Liste-deliberations.pdf",
+  "sha256": "6a39042569d9d94ca5aae105cbf067e9d77f5935f70af55099958b4e7cb78cce",
+  "nature": "liste",
+  "seance": "2026-03-05",
+  "lu": "2026-12-21",
+  "modele": "claude-sonnet-5-5",
+  "cout": 0.0084,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026-016",
+      "objet": "Chemins au Plan Départemental des Itinéraires de Promenade et de Randonnée (PDIPR)",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-016 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
