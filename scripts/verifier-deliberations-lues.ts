@@ -160,6 +160,19 @@ ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' 
 ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
 ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, qui dit ce qui a été décidé, pas à la liste des titres');
 
+// Des nominations, sans intitulé ni résumé dans aucune des deux lectures : comptées une fois.
+{
+  const vide = (numero: string, resultat: 'unanimite' | 'non_indique' = 'unanimite') => ({ numero, objet: '', famille: 4, resume: '', resultat, voix: null, page: 1 });
+  const titre = (numero: string, objet: string) => ({ ...vide(numero), objet });
+  const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  const x = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026'), vide('3/2026')]), doc('proces-verbal', 'pv', [titre('', 'Vote du budget'), vide(''), vide('')])]);
+  ok(x.d.length === 3 && x.d.every((l) => l[1]), 'des points sans intitulé, dans la liste et le procès-verbal, comptent une fois, avec leur numéro');
+  const y = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026')]), doc('proces-verbal', 'pv', [titre('', 'Achat d’un camion'), titre('', 'Réfection du toit')])]);
+  ok(y.d.length === 3 && y.d.filter((l) => l[3]).length === 3, 'le surplus ne se prend jamais sur une délibération qui a un intitulé');
+  const z = reunir(fiche, [doc('proces-verbal', 'a', [vide(''), vide('')]), doc('proces-verbal', 'b', [vide(''), vide('')])]);
+  ok(z.d.length === 4, 'deux procès-verbaux sans liste peuvent être deux parties d’une séance : rien n’est retiré');
+}
+
 // Deux délibérations publiées chacune dans son fichier, la seconde annulant la première : deux entrées.
 {
   const seule = (id: string, numero: string, objet: string) => doc('proces-verbal', id, [{ numero, objet, famille: 6, resume: '', resultat: 'unanimite', voix: null, page: 1 }]);

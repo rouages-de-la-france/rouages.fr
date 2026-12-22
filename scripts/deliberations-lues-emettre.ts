@@ -706,7 +706,7 @@ export function departager(urls: string[], dossier: string) {
 
 /** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry.
  * En séance, sans coût par page, la limite est plus haute : des villes publient leurs débats en plus de cent pages. */
-const PAGES_MAX = process.argv.includes('--session') ? 420 : 120;
+const PAGES_MAX = process.argv.includes('--session') ? 1200 : 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string, options: string[] = []) =>
@@ -1445,6 +1445,34 @@ export function deposes(url: string): [string] | [string, string] | [] {
   return jours.length >= 2 ? [jours[0], jours[1]] : jours.length === 1 ? [jours[0]] : [];
 }
 
+/**
+ * Les délibérations sans intitulé ni résumé comptées deux fois. Une nomination lue dans la liste et dans le procès-verbal
+ * n'a, des deux côtés, ni intitulé ni résumé : rien ne permet de rapprocher les deux lectures. Quand une séance a une
+ * liste et un procès-verbal, elle ne compte pas plus de délibérations que le plus fourni des deux : le surplus se prend
+ * sur ces points vides (de deux procès-verbaux, la liste dit déjà le total), d'abord ceux qui n'ont pas de numéro. Un extrait, qui ne porte qu'une délibération, est gardé.
+ */
+export function lignesEnTrop(docs: DocumentLu[], lignes: LigneDelib[], extraits: Set<LigneDelib>): Set<LigneDelib> {
+  const compte = new Map<string, { liste: number; pv: number; extraits: number }>();
+  for (const d of docs) {
+    if (d.nature === 'autre' || !d.seance) continue;
+    const c = compte.get(d.seance) ?? { liste: 0, pv: 0, extraits: 0 };
+    if (d.nature === 'liste') c.liste += d.deliberations.length;
+    else if (d.deliberations.length === 1) c.extraits += 1;
+    else c.pv = Math.max(c.pv, d.deliberations.length);
+    compte.set(d.seance, c);
+  }
+  const enTrop = new Set<LigneDelib>();
+  for (const [seance, c] of compte) {
+    if (!c.liste || !c.pv) continue;
+    const celles = lignes.filter((l) => l[0] === seance);
+    const surplus = celles.length - Math.max(c.liste, c.pv + c.extraits);
+    if (surplus <= 0) continue;
+    const vides = celles.filter((l) => !l[3] && !l[4] && !extraits.has(l)).sort((x, y) => Number(!!x[1]) - Number(!!y[1]) || Number(!!x[5]) - Number(!!y[5]));
+    for (const l of vides.slice(0, surplus)) enTrop.add(l);
+  }
+  return enTrop;
+}
+
 export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsCommune {
   const c = COMMUNES[fiche.code];
   const sources: [string, string][] = c ? c.pages.map((p, i) => [new URL(p, c.site).toString(), c.quoi[i] ?? 'ses délibérations']) : [[fiche.page, 'ses délibérations']];
@@ -1523,7 +1551,8 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     }
   }
   // Dans une séance, par numéro ; une délibération dont le numéro n'a pas été retrouvé, à la fin.
-  sortie.d = lignes.sort((a, b) => b[0].localeCompare(a[0]) || Number(!a[1]) - Number(!b[1]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
+  const enTrop = lignesEnTrop(ordre, lignes, extraits);
+  sortie.d = lignes.filter((l) => !enTrop.has(l)).sort((a, b) => b[0].localeCompare(a[0]) || Number(!a[1]) - Number(!b[1]) || a[1].localeCompare(b[1], 'fr', { numeric: true }));
   return sortie;
 }
 
