@@ -1316,7 +1316,11 @@
    "les listes des délibérations"
   ],
   "garder": "/(PV-|Liste-deliberations)[^/]*$",
-  "note": "La seconde page est paginée et son contenu glisse : elle ne sert que pour la séance du 17 décembre 2026, sans PV. Délibérations une par une écartées."
+  "note": "La seconde page est paginée et son contenu glisse : elle ne sert que pour la séance du 17 décembre 2026, sans PV. Délibérations une par une écartées.",
+  "sansLien": [
+   "PV-2026-06-29-signe",
+   "PV-2026-09-21-signe"
+  ]
  },
  "42149": {
   "site": "https://www.montrond-les-bains.fr/",
@@ -2631,7 +2635,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(ordre-du-jour))[^/]*$"
+  "garder": "/(?![^/]*(ordre-du-jour))[^/]*$",
+  "sansLien": [
+   "Compte-rendu-du-conseil-municipal-du-27-septembre-2018",
+   "Compte-rendu-du-conseil-municipal-du-28-juin-2018"
+  ]
  },
  "63019": {
   "site": "https://www.ville-aulnat.fr/",
@@ -2754,7 +2762,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/[^/]*(pv_?-?cm|proces_verbal|/cr_cm_|Tableaux-des-D)[^/]*$|/cr_cm_[^/]*$",
-  "note": "Compte rendu pour les trois séances sans procès-verbal, tableau des délibérations pour le 20 octobre 2022."
+  "note": "Compte rendu pour les trois séances sans procès-verbal, tableau des délibérations pour le 20 octobre 2022.",
+  "sansLien": [
+   "proces_verbal_cm_20_juillet_2021",
+   "pvcm_02-03-2021"
+  ]
  },
  "63072": {
   "site": "http://www.chabreloche.com/",
