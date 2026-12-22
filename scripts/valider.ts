@@ -14,6 +14,7 @@ import { construireReseau } from '../src/modele/reseau.ts';
 import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
 import { aidesDeCommune, aidesLocales, controlerAidesLocales } from '../src/modele/aides-locales.ts';
+import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
@@ -406,6 +407,12 @@ if (existsSync(META)) {
     }
   }
 }
+
+/* Les délibérations lues : un texte retiré par le contrôle ne revient pas en silence. */
+for (const commune of existsSync('donnees/deliberations') ? readdirSync('donnees/deliberations') : [])
+  for (const f of readdirSync(`donnees/deliberations/${commune}`).filter((x) => x.endsWith('.json') && x !== 'commune.json'))
+    for (const m of textesRevenus(JSON.parse(readFileSync(`donnees/deliberations/${commune}/${f}`, 'utf8'))))
+      erreurs.push(`délibérations, ${commune}/${f} : ${m}`);
 
 /* Les nouveautés du site (`contenu/nouveautes.yaml`) : un id stable et lisible,
  * une date passée, un lien vers une page du site, aucune personne nommée. */

@@ -76,7 +76,7 @@
       "numero": "6",
       "objet": "DETR : demande de subvention",
       "famille": 6,
-      "resume": "Le conseil sollicite la dotation d'équipement des territoires ruraux, à hauteur de 30 % du montant HT des travaux, pour l'aménagement de l'école maternelle (baies vitrées), investissement d'environ 96 230 € HT.",
+      "resume": "",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -93,6 +93,7 @@
   ],
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé"
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "6 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

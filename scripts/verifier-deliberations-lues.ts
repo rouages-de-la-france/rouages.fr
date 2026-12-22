@@ -5,6 +5,7 @@
  *
  * `npm run verifier-deliberations-lues`
  */
+import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -238,6 +239,13 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
     controler([lu({ objet: 'Subvention de voirie', resume: `Le conseil demande une subvention de voirie de ${montant} €.` })], [`Subvention de voirie : le conseil demande une subvention de ${page} €`], new Set()).deliberations[0].resume !== '';
   ok(resume('7 640,55', '7 640, 55') && resume('3 820,27', '3820.27'), 'un montant imprimé « 7 640, 55 » ou « 3820.27 » confirme le même montant');
   ok(!resume('13 530,54', '18 530.54') && !resume('7 640,55', '7 640, 58'), 'un montant dont un chiffre diffère fait retirer le résumé');
+}
+{
+  const x = { numero: '12', page: 3, objet: 'Budget', resume: '' };
+  const e = ['12 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré'];
+  ok(!textesRevenus({ deliberations: [x], ecartes: e }).length, 'un résumé retiré et vide passe la validation');
+  ok(textesRevenus({ deliberations: [{ ...x, resume: 'Le budget est de 12 €.' }], ecartes: e }).length === 1, 'un résumé retiré, mais présent, est refusé');
+  ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
 }
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
