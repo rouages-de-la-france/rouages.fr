@@ -1,0 +1,85 @@
+{
+  "id": "liste-des-deliberations",
+  "url": "http://www.mairie-palogneux.fr/app/download/10463501686/LISTE+DES+DELIBERATIONS.pdf",
+  "sha256": "e68c126d9ef770f8181eceffee994e53e34039ad3e4797078f5d2af0647b3091",
+  "nature": "liste",
+  "seance": "2026-07-09",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "DM 2 – Virement de Crédit au 6751",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "DM 3 - Cession poêle à granules",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_032_2026",
+      "objet": "Institution de la Taxe sur les locaux vacants",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Avenant Convention Groupement d'Achat d'Energie du SIEL",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Taxe aménagement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Abonnement Site Internet ILLIWAP",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "BF_006_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "BF_007_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "DE_033_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "DE_033_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DE_034_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "DE_035_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "DE_036_2026 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

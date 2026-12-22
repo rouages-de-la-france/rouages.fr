@@ -1,0 +1,35 @@
+{
+  "id": "imageprovider-aspx-2ee1e5a6",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=6241&fn=DELIBS%20REGLEMENTAIRES.pdf",
+  "sha256": "2d79998abc79b1397a5ca819073d010f234be93c77a34dca67d632559e623063",
+  "nature": "proces-verbal",
+  "seance": "2026-09-04",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2026.06.01",
+      "objet": "Caractère d’urgence de la convocation du Conseil municipal",
+      "famille": 4,
+      "resume": "Le conseil constate le caractère d'urgence de sa convocation, justifié par le délai d'instruction d'une déclaration d'intention d'aliéner.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026.06.02",
+      "objet": "",
+      "famille": 1,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2026.06.02 : porte sur une personne, compté sans objet ni résumé",
+    "2026.06.02 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "scan29092025135244",
+  "url": "https://louchy-montfand.fr/wp-content/uploads/2025/10/scan29092025135244.pdf",
+  "sha256": "99aef0d75a34617f22598864acf06fb85b48e7632ca69c664ed8fcabb0fb8859",
+  "nature": "proces-verbal",
+  "seance": "2025-09-16",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Délibération pour l’acquisition de la licence",
+      "famille": 2,
+      "resume": "Le conseil décide d’acquérir une licence pour un montant de 5000 €, les frais d’acte étant à la charge de la mairie.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Délibération pour la demande de subvention au FAFA",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Projection d’un film sur la ligne de démarcation",
+      "famille": 7,
+      "resume": "Le conseil décide de diffuser, pour la cérémonie du 8 mai, un film de 53 minutes sur la ligne de démarcation, pour un montant de 220 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

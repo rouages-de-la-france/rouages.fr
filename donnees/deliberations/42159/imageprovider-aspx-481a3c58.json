@@ -1,0 +1,53 @@
+{
+  "id": "imageprovider-aspx-481a3c58",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=2965&fn=compte%20rendu%20sommaire_50.pdf",
+  "sha256": "406e2346852feea54faf7a7cd5ef00aa34f07253fb9af012b42b80222282bb48",
+  "nature": "proces-verbal",
+  "seance": "2016-12-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Compétence touristique et office de tourisme communal",
+      "famille": 4,
+      "resume": "Le conseil décide de prendre la compétence touristique et de créer un office de tourisme communal.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Modifications budgétaires",
+      "famille": 6,
+      "resume": "Le conseil approuve les modifications budgétaires nécessaires pour annuler les pénalités de retard facturées à l'entreprise CORONA ETANCHEITÉ pour la construction de l'école publique.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Maîtrise d'œuvre concernant l'aménagement de la limite Est du stade Jean Riol",
+      "famille": 0,
+      "resume": "Le conseil retient la proposition de maîtrise d'œuvre de F2i pour l'aménagement de la limite Est du stade Jean Riol.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

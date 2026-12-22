@@ -1,0 +1,54 @@
+{
+  "id": "4-proces-verbal-cm-20-07-2026",
+  "url": "https://www.maizilly.fr/app/download/5820206322/4.+PROC%C3%88S-VERBAL+CM+20.07.2026.pdf",
+  "sha256": "bba2ab620d6cfb3bd878d6c09b4598af7c484fee85f6fcd42a0692d09c058327",
+  "nature": "proces-verbal",
+  "seance": "2026-07-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2026-028",
+      "objet": "Taxe Aménagement 2027, délibération rectificative de la délibération 2026-023 du 15 juin 2026",
+      "famille": 6,
+      "resume": "Le conseil valide la rectification : les abris de jardin n'ayant pas un usage d'habitation, soumis à déclaration préalable, sont totalement exonérés à compter du 1er janvier 2027.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2026-029",
+      "objet": "Facturation des travaux d'élagage en bordure de voirie communale",
+      "famille": 7,
+      "resume": "Le conseil décide de facturer aux propriétaires les dépenses de travaux d'élagage et les frais postaux des courriers recommandés, et autorise le maire à signer les devis de la société Destination Paysage.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Pavoisement du drapeau Européen sur la mairie",
+      "famille": 8,
+      "resume": "Le conseil décide de laisser le drapeau de l'Union Européenne sur la façade de la mairie et refuse la demande de retrait.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Courrier DDFIP, mail du 18/06",
+      "famille": 6,
+      "resume": "Le conseil décide de faire appel à des personnes compétentes pour un point explicatif sur la fiabilisation des évaluations du confort des locaux d'habitations.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2026-028 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2026-029 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

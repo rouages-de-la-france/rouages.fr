@@ -1511,7 +1511,7 @@
    "le procès-verbal du 2 décembre 2020",
    "le procès-verbal du 22 octobre 2020"
   ],
-  "garder": "/\\d+_\\d+_(pv-|proces-verbal|(?<=_(341|231)_)liste-des-deliberations)[^/]*$",
+  "garder": "/\\d+_\\d+_(pv-|proces-verbal|liste-de(s)?-deliberations)[^/]*$",
   "note": "liste des délibérations gardée pour les séances du 7 décembre 2023 et du 7 décembre 2026, sans procès-verbal ; le procès-verbal du 25 mars 2024 est sur la page « copie » ; pour 2020 à 2022, les pages de certaines séances manquent peut-être"
  },
  "42171": {

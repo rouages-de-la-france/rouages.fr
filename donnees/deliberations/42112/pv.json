@@ -1,0 +1,100 @@
+{
+  "id": "pv",
+  "url": "https://commune-de-jarnosse.fr/wp-content/uploads/pv.pdf",
+  "sha256": "7d2eb62e04e70303d0d4c8d53b0d49bfaca4cc1ebc4befba50af1ab3b89abc3c",
+  "nature": "proces-verbal",
+  "seance": "2022-11-15",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2022/34",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2022/35",
+      "objet": "Révision de 3 loyers",
+      "famille": 2,
+      "resume": "Le conseil décide de ne pas appliquer cette année la révision des loyers de 3 logements communaux suivant l'indice INSEE.",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2022/36",
+      "objet": "Bail du logement à l'étage de l'école",
+      "famille": 2,
+      "resume": "Le conseil décide de renouveler le bail à l'école sans appliquer la révision suivant l'indice INSEE de référence des loyers.",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2022/37",
+      "objet": "Révision des tarifs de location des salles",
+      "famille": 6,
+      "resume": "Le conseil fixe à partir du 01/01/2023 les tarifs de la salle des associations (65 € ou 45 € selon la saison) et de la salle des Tilleuls (55 € ou 35 €), gratuites pour les associations.",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2022/38",
+      "objet": "Révision des tarifs de location des salles - Salle Saint Pierre",
+      "famille": 6,
+      "resume": "Le conseil fixe la location de la salle Saint Pierre à 212 € pour les habitants et 323 € pour les personnes extérieures, gaz et électricité en sus.",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2022/39",
+      "objet": "Absorption de Cité Nouvelle par Alliade Habitat",
+      "famille": 2,
+      "resume": "Le conseil décide de facturer à Alliade Habitat le gaz payé par la mairie pour les logements situés au-dessus de la mairie, au vu du relevé des compteurs.",
+      "resultat": "non_indique",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2022/34 : porte sur une personne, compté sans objet ni résumé",
+    "2022/34 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2022/35 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2022/36 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2022/37 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2022/38 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2022/39 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

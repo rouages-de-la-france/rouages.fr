@@ -1,0 +1,34 @@
+{
+  "id": "imageprovider-aspx-c54df82a",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=6275&fn=PV%20DU%204%20septembre%202026.pdf",
+  "sha256": "ddba023a8417e8a4abcab341847e25b7710eab3d49fff5f4c2bdcacf0b5ef9fe",
+  "nature": "proces-verbal",
+  "seance": "2026-09-04",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Caractère d’urgence de la convocation du conseil municipal",
+      "famille": 4,
+      "resume": "Le conseil valide le caractère d'urgence de la réunion, en raison du délai pour répondre à une déclaration d'intention d'aliéner.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Délégation du droit de préemption urbain à l’EPORA",
+      "famille": 1,
+      "resume": "L'assemblée accepte la délégation à EPORA du droit de préemption urbain, pour un bien cadastré AB 193.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

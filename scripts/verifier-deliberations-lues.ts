@@ -35,7 +35,7 @@ ABSTENTION :0
 DELIBERATION n° 80/2026 Fond de soutien aux communes sinistrées des incendies
 Le conseil attribue une aide de 1 500,00 € au fonds départemental.`,
 ];
-const lu = (x: Partial<z.infer<typeof Delib>>): z.infer<typeof Delib> => ({
+const lu = (x: Partial<z.infer<typeof Delib>> & { seance?: string }): z.infer<typeof Delib> & { seance?: string } => ({
   numero: '', objet: '', famille: 7, resume: '', resultat: 'non_indique', pour: null, contre: null, abstention: null, sur_une_personne: false, page: 1, ...x,
 });
 const noms = nomsDu(OCR[0], ['Paul', 'TARTEMPION']);
@@ -210,6 +210,14 @@ const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/del
   { ...doc('proces-verbal', 'pv2', numeros(['46/2025', '47/2025'], 2)), seance: '2026-10-01' },
 ]);
 ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numéros : la liste reste sans date, donc écartée');
+
+// Un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) : chaque délibération a la sienne.
+const annuel = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  sansDate(doc('proces-verbal', 'annee', [...numeros(['1/2024'], 1).map((x) => ({ ...x, seance: '2024-01-15' })), ...numeros(['2/2024'], 3).map((x) => ({ ...x, seance: '2024-03-20' })), ...numeros(['3/2024'], 4)])),
+]);
+ok(annuel.d.map((x) => `${x[0]} ${x[1]}`).join() === '2024-03-20 2/2024,2024-01-15 1/2024', 'un fichier annuel se range par séance ; une délibération sans date reste écartée');
+const dates = controler([lu({ numero: '', seance: '2024-01-15', page: 1 }), lu({ numero: '', seance: '2024-03-20', page: 1 })], ['Séance du 15 janvier 2024 : ', 'Séance du 20 mars 2024 : '], new Set());
+ok(dates.deliberations[0].seance === '2024-01-15' && !dates.deliberations[1].seance, 'la date d’une séance imprimée plus loin ne vaut pas pour une délibération qui la précède');
 
 // Le jour de dépôt que porte le nom du fichier, à Paris, et celui d'un dépôt antérieur gardé en second.
 ok(deposes('https://www.exemple.fr/userfile/fichier-telechargement/1790868290-Proces-verbal-CM-N-7-du-28.07.26.pdf').join() === '2026-10-01', 'le jour de mise en ligne se lit dans l’horodatage du nom');

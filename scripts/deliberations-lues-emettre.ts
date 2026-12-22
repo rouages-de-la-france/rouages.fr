@@ -547,6 +547,12 @@ export const Reponse = z.object({
   seance: z.string().describe('La date de la séance, AAAA-MM-JJ ; vide si absente.'),
   deliberations: z.array(Delib),
 });
+/**
+ * En séance, un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) se date
+ * délibération par délibération ; `seance` reste alors vide pour le document.
+ */
+const DelibDatee = Delib.extend({ seance: z.string().optional() });
+const ReponseSession = Reponse.extend({ deliberations: z.array(DelibDatee) });
 
 export const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
 
@@ -575,6 +581,7 @@ Format de \`<id>.reponse.json\` (JSON strict) :
   "seance": "AAAA-MM-JJ, vide si absente",
   "deliberations": [
     {
+      "seance": "AAAA-MM-JJ, seulement si le document réunit plusieurs séances (celle du document reste alors vide)",
       "numero": "tel qu'imprimé, vide s'il n'y en a pas",
       "objet": "intitulé tel qu'imprimé, sans nom de personne",
       "famille": 0 à 9 (0 si on ne sait pas),
@@ -598,6 +605,8 @@ export interface DelibLue {
   /** Pour, contre, abstentions, contrôlés sur la lecture de Tesseract ; nuls sinon. */
   voix: [number, number, number] | null;
   page: number;
+  /** La date de sa séance, quand le document en réunit plusieurs. */
+  seance?: string;
 }
 
 export interface DocumentLu {
@@ -811,7 +820,7 @@ const sansLieux = (t: string) =>
  * pour `scripts/verifier-deliberations-lues.ts`.
  */
 export function controler(
-  lues: z.infer<typeof Delib>[],
+  lues: z.infer<typeof DelibDatee>[],
   pagesOcr: string[],
   noms: Set<string>,
 ): { deliberations: DelibLue[]; ecartes: string[] } {
@@ -899,7 +908,10 @@ export function controler(
       ecartes.push(`${etiquette} : rien de vérifiable, écarté`);
       continue;
     }
-    deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page });
+    // La séance s'ouvre avant la délibération, ou sur sa page : une date imprimée plus loin ne la confirme pas.
+    const seance = d.seance ? seanceVerifiee(d.seance, pagesOcr.slice(0, d.page)) : '';
+    if (d.seance && !seance) ecartes.push(`${numero || `page ${d.page}`} : date de séance ${d.seance} absente de la lecture de Tesseract, retirée`);
+    deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page, ...(seance ? { seance } : {}) });
   }
   return { deliberations, ecartes };
 }
@@ -981,7 +993,7 @@ export interface Lecteur {
   /** La lecture de Tesseract déjà faite, pour ne pas la refaire. */
   ocr?: (code: string, url: string) => string[] | undefined;
   /** La réponse, ou `null` si elle n'est pas encore écrite (le document attend la session). */
-  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof Reponse>; cout: number; modele: string } | null>;
+  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof ReponseSession>; cout: number; modele: string } | null>;
 }
 
 export const SESSION = join(RACINE, '.cache', 'lecture-session');
@@ -998,7 +1010,7 @@ export const lecteurSession: Lecteur = {
   ocr: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
   lire: async ({ octets, url, code, pagesOcr }) => {
     const base = baseSession(code, url);
-    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
+    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: ReponseSession.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
     mkdirSync(join(SESSION, code), { recursive: true });
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
@@ -1322,6 +1334,11 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const leve = fiche.malgre && refus !== 'robots-agent';
   const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: leve ? '' : refus, malgre: leve ? refus : '', docs: [], d: [] };
   const lignes: LigneDelib[] = [];
+  // Un document qui réunit plusieurs séances se lit comme autant de documents, un par séance.
+  docs = docs.flatMap((d) => {
+    const dates = [...new Set(d.deliberations.map((x) => x.seance ?? d.seance))];
+    return dates.length > 1 || (dates[0] ?? d.seance) !== d.seance ? dates.map((s) => ({ ...d, seance: s, deliberations: d.deliberations.filter((x) => (x.seance ?? d.seance) === s) })) : [d];
+  });
   // Un document dont la date de séance n'a pas passé le contrôle reprend celle de l'autre document, d'autre nature,
   // qui porte exactement les mêmes numéros — contrôlés, et uniques dans l'année —, s'il est le seul dans ce cas.
   const numeros = (d: DocumentLu) => d.deliberations.map((x) => x.numero.replace(/\s/g, '')).filter(Boolean).sort().join(' ');

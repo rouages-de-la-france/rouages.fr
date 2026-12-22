@@ -1,0 +1,100 @@
+{
+  "id": "imageprovider-aspx-8665e516",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=4945&fn=LISTE%20DELIB%2027janvier2025.pdf",
+  "sha256": "2354c38152002007e88cfbfa557de43fce3bea82f5fa797fcd2817eb41fd3052",
+  "nature": "liste",
+  "seance": "2025-01-27",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2025.01.01",
+      "objet": "Création d'une micro-crèche : Avant Projet Définitif",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.02",
+      "objet": "Création d'une micro-crèche : Plan de Financement et demande de subvention",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Approbation du devis de désamiantage micro-crèche \"DI ENVIRONNEMENT\"",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.04",
+      "objet": "Budget Annexe \"Logements Passifs\" : Approbation factures d'une entreprise",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.05",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.06",
+      "objet": "Protection Sociale Complémentaire : Mandatement du CDG 42 pour conclure une convention de participation dans le domaine de la Santé.",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.07",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.08",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025.01.09",
+      "objet": "Tarifs camping municipal saison 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2025.01.03 : numéro absent de la lecture de Tesseract, retiré",
+    "2025.01.05 : porte sur une personne, compté sans objet ni résumé",
+    "2025.01.07 : porte sur une personne, compté sans objet ni résumé",
+    "2025.01.08 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

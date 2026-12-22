@@ -1,0 +1,34 @@
+{
+  "id": "cr-cm-200704",
+  "url": "https://ville-thiers.fr/wp-content/uploads/2021/09/CR-CM-200704.pdf",
+  "sha256": "ef7a567c4fb7dff40cce8522dc460b2ad57bce9800da1cac53be39641d4509b7",
+  "nature": "proces-verbal",
+  "seance": "2020-07-04",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "Fixation du nombre d'adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "Vote sur les délégations du maire",
+      "famille": 4,
+      "resume": "Le conseil délègue au maire, pour la durée de son mandat, 29 attributions, dont les marchés jusqu'à 214 000 € HT, les lignes de trésorerie jusqu'à 100 000 € et les demandes de subventions jusqu'à 500 000 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "5 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
