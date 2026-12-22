@@ -786,8 +786,10 @@ export function controler(
     const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
     return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
   };
+  // « 7 640, 55 € » : une espace après la virgule, avant deux décimales.
+  const texteNombres = `${texte} ${texte.replace(/(\d) ?([,.]) (?=\d{2}(?!\d))/g, '$1$2')}`;
   const nombresRetrouves = (t: string) =>
-    (chiffres(t).match(/\d+(?:[,.]\d+)?/g) ?? []).every((n) => texte.includes(n) || texte.includes(n.replace('.', ',')) || texte.includes(n.replace(',', '.')));
+    (chiffres(t).match(/\d+(?:[,.]\d+)?/g) ?? []).every((n) => texteNombres.includes(n) || texteNombres.includes(n.replace('.', ',')) || texteNombres.includes(n.replace(',', '.')));
 
   for (const d of lues) {
     const etiquette = d.numero || `page ${d.page}`;

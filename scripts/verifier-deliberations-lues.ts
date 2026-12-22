@@ -233,6 +233,12 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
     'une date de séance tout en lettres est gardée, sans confondre le 4 et le 24, ni 2020 et 2023',
   );
 }
+{
+  const resume = (montant: string, page: string) =>
+    controler([lu({ objet: 'Subvention de voirie', resume: `Le conseil demande une subvention de voirie de ${montant} €.` })], [`Subvention de voirie : le conseil demande une subvention de ${page} €`], new Set()).deliberations[0].resume !== '';
+  ok(resume('7 640,55', '7 640, 55') && resume('3 820,27', '3820.27'), 'un montant imprimé « 7 640, 55 » ou « 3820.27 » confirme le même montant');
+  ok(!resume('13 530,54', '18 530.54') && !resume('7 640,55', '7 640, 58'), 'un montant dont un chiffre diffère fait retirer le résumé');
+}
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
   controler(

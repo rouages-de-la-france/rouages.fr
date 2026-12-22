@@ -1,0 +1,44 @@
+{
+  "id": "crcm-du-13-septembre",
+  "url": "https://files.appli-intramuros.com/website/uploads/1433/2024/crcm_du_13_septembre.pdf",
+  "sha256": "0e7c9df3815f8ef1bd1240cc6a083ba9a106892789f158fe7f28c12c57b95c88",
+  "nature": "proces-verbal",
+  "seance": "2024-09-13",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "DELIBERATION PORTANT SUR LA CONVENTION DE PARTICIPATION ANNUELLE POUR LA SCOLARISATION DES ELEVES DE LAVOINE ET DE LA GUILLERMIE A L’ECOLE DES TROIS CHATEAUX",
+      "famille": 7,
+      "resume": "Le conseil adopte, pour une durée de 5 ans, la convention de participation annuelle de 200 € par enfant pour la scolarisation des élèves de Lavoine et de La Guillermie à l’école des Trois Châteaux.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "DELIBERATION CONCERNANT L’EVOLUTION DU PERIMETRE DE CENTRALITE QUI VA ENGLOBER L’EGLISE",
+      "famille": 7,
+      "resume": "Le conseil approuve l’évolution du périmètre de centralité, qui englobera l’église.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "4 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
