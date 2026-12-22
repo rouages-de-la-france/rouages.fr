@@ -391,6 +391,8 @@
   "garder": "/(?!D.{1,2}lib.{1,2}rations?-(du-)?CM-(?!12-12-2019))(?!D.{1,2}lib.{1,2}rations?-(Conseil|sign))(?!Dc3a9)(?!Dossier-complet)(?!20\\.301)(?!Budgets|Note)[^/]*$",
   "note": "Pas de procès-verbal : une « publication par extraits » et un recueil des délibérations complètes par séance. Les extraits sont gardés, plus courts ; les recueils complets seulement pour les séances sans extraits (avant 2022 surtout), et peuvent être longs.",
   "sansLien": [
+   "Dossier-CM1-24-jan-2019",
+   "Délibérations-CM-12-12-2019",
    "15-decembre"
   ]
  },
@@ -1317,6 +1319,7 @@
   "garder": "/((?:DE-)?(?:DCM_)?(?!20240206)\\d+[_-][^/]*PA(?![^/]*(recap|projetPV))[^/]*_(PV|Proces[_-]Verbal)[^/]*|CM20231205_PV_adopte-publie|2023-13-PA-CM-05[^/]*|Proces-Verbal-(adopte|CM|VD)[^/]*|CM-31\\.01\\.23_proces[^/]*|CM-28-03-2023-Liste[^/]*|DCM_20240402_01PA-PV_CM20240206)\\.pdf$|/2026/12/liste_deliberations[^/]*$",
   "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)",
   "sansLien": [
+   "DCM_20250527_01PA_CM_20250408_proces_verbal_adopte",
    "DCM_20240917_01PA_CM20240528_PV_adopte",
    "2023-348PA_CM20230926_PV_adopte",
    "DCM_20250408_01PA_CM_20250129_PV_adopte_signe",
@@ -1455,6 +1458,8 @@
   "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
   "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste.",
   "sansLien": [
+   "Proces_verbal_du_Conseil_Municipal_du_8_juin_2020",
+   "Proces_verbal_du_Conseil_Municipal_du_17_novembre_2020",
    "Proces_verbal_du_Conseil_Municipal_du_1er_octobre_2020",
    "Compte_rendu_de_la_reunion_du_Conseil_municipal_du_25_mai_2020",
    "Proces_verbal_du_Conseil_Municipal_du_27_Janvier_2022",
@@ -2165,6 +2170,9 @@
   "garder": "/(?!CM031126_PV_Seance_220926\\.pdf)[^/]*(PV_?seance|CM300925_PV|pv270622|proces-verbal-27052020|CM09062023_proces|CM031126_Liste)[^/]*$",
   "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra",
   "sansLien": [
+   "CM010725_PV_seance_150425_c",
+   "CM300925_PV_010725_c-1",
+   "CM230626_PV_Seance_280426-1",
    "CM120923_PV_seance_260623",
    "CM220124_PV_seance_041223",
    "CM130524_PV_seance_180324",
