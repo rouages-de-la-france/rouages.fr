@@ -674,7 +674,7 @@ const PAGES_MAX = 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string, options: string[] = []) =>
-  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode, ...options], {
+  execFileSync('tesseract', [image, '-', '-l', 'fra', '--dpi', '300', '--psm', mode, ...options], {
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'ignore'],
     maxBuffer: 1 << 26,
@@ -729,9 +729,10 @@ export function ocr(octets: Uint8Array): string[] {
       NUMERIQUES.add(numerique);
       return numerique;
     }
-    execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+    // En PGM, non en PNG : les mêmes pixels, sans la compression, qui prenait l'essentiel du temps de rendu.
+    execFileSync('pdftoppm', ['-r', '300', '-gray', join(dossier, 'd.pdf'), join(dossier, 'p')]);
     return readdirSync(dossier)
-      .filter((f) => f.endsWith('.png'))
+      .filter((f) => f.endsWith('.pgm'))
       .sort()
       .map((f) => {
         const page = tesseract(join(dossier, f), '4');

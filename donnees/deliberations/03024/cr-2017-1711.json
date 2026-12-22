@@ -1,0 +1,44 @@
+{
+  "id": "cr-2017-1711",
+  "url": "https://www.bert03.fr/wp-content/uploads/2024/05/CR-2017-1711.pdf",
+  "sha256": "fc4545e45535b4e3fd3605549a2e9f7136650ab8e58514f2386a73af2439063f",
+  "nature": "proces-verbal",
+  "seance": "2017-11-17",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "ADHESION DE LA COMMUNAUTE DE COMMUNES PAYS DE LAPALISSE AU SYNDICAT MIXTE DE LA METROPOLE CLERMONT VICHY AUVERGNE",
+      "famille": 4,
+      "resume": "Le conseil donne son accord à l'adhésion de la Communauté de communes Pays de Lapalisse au Syndicat Mixte de la Métropole Clermont Vichy Auvergne.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "DEMANDE DE DEPLACEMENT D’UN CONTAINER D’ORDURES MENAGERES",
+      "famille": 7,
+      "resume": "Le conseil répond défavorablement à la demande de déplacement d’un container à ordures ménagères.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
