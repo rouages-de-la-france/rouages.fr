@@ -1,0 +1,55 @@
+{
+  "id": "pv-signe-cm-22-03-26",
+  "url": "https://files.appli-intramuros.com/website/uploads/2928/2026/pv_signe_cm_22_03_26.pdf",
+  "sha256": "01f13f9e1401a3bffd67b9567355a0bbd924627a9aa528290fca48574a401ff1",
+  "nature": "proces-verbal",
+  "seance": "2026-03-22",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "25/2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "26/2026",
+      "objet": "Création de postes d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à quatre le nombre d'adjoints au maire, comme précédemment.",
+      "resultat": "non_indique",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "27/2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": [
+        14,
+        0,
+        1
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "25/2026 : porte sur une personne, compté sans objet ni résumé",
+    "25/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "26/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "27/2026 : porte sur une personne, compté sans objet ni résumé",
+    "27/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
