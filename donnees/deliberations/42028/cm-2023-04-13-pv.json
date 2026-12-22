@@ -1,0 +1,34 @@
+{
+  "id": "cm-2023-04-13-pv",
+  "url": "https://www.burdignes.com/wp-content/uploads/2024/01/CM-2023-04-13-PV.pdf",
+  "sha256": "d7fac1a05ea9e6ad86133aefcf1982177476d9ca59eff1b9c153851e8f8fd180",
+  "nature": "proces-verbal",
+  "seance": "2023-04-13",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "D2023-04-17",
+      "objet": "Taxes Communales 2023",
+      "famille": 6,
+      "resume": "Le conseil vote le maintien des taux des taxes locales pour 2023.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D2023-04-18",
+      "objet": "Participation du GAEC de la Source à l'installation d'un poteau incendie route de Toissieu",
+      "famille": 7,
+      "resume": "Le conseil approuve l'installation d'un poteau incendie, prise en charge à 50% par la commune et 50% par le GAEC de la Source, soit 1 840 euros chacun.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "D2023-04-18 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

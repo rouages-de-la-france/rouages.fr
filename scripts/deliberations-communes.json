@@ -1544,7 +1544,10 @@
   "quoi": [
    "les délibérations"
   ],
-  "note": "Noms illisibles (empreintes) : 92 fichiers, peut-être des délibérations une par une ; à sonder avant de tout lire."
+  "note": "Noms illisibles (empreintes) : 92 fichiers, peut-être des délibérations une par une ; à sonder avant de tout lire.",
+  "sansLien": [
+   "6e3ec8_70c7bb7a319a4bfe915abfd66074df32"
+  ]
  },
  "42131": {
   "site": "https://www.maizilly.fr/",
@@ -2260,6 +2263,7 @@
   "garder": "/(PV|CR|CM|Conseil-municipal-proces|liste-deliberations-20-11-2026)[^/]*$",
   "note": "séances depuis 2006 ; la liste du 20 novembre 2026 est gardée faute de procès-verbal",
   "sansLien": [
+   "CM18-12-09",
    "CM30-06-2017",
    "CR-11-02-2022",
    "PV-10-04-2026"
@@ -2421,7 +2425,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!PV_2025_10_21\\.pdf)[^/]*$",
-  "note": "de 2014 à 2019, un seul fichier réunit les séances de chaque année : documents longs. Les délibérations une par une (page des actes) sont écartées"
+  "note": "de 2014 à 2019, un seul fichier réunit les séances de chaque année : documents longs. Les délibérations une par une (page des actes) sont écartées",
+  "sansLien": [
+   "2021-06-01"
+  ]
  },
  "42247": {
   "site": "https://www.stjustenbas.com/",
@@ -4222,6 +4229,11 @@
   "garder": "/(?!\\d+-Liste-dcm-(?!du-11-12-2026))[^/]*$",
   "note": "Liste gardée pour la seule séance du 11 décembre 2026, sans procès-verbal.",
   "sansLien": [
+   "1690442865-crcm_du_17-07-2020",
+   "1690442804-crcm_du_12-06-2020",
+   "1693820492-pvcm_du_05-08-2022",
+   "1690442552-crcm_du_24-06-2022",
+   "1693820542-pvcm_du_28-10-2022",
    "1731746770-PV-11-10-2024",
    "1690442846-crcm_du_16-10-2020",
    "1700554364-PV-08-09-2023",

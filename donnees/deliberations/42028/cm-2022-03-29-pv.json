@@ -1,0 +1,61 @@
+{
+  "id": "cm-2022-03-29-pv",
+  "url": "https://www.burdignes.com/wp-content/uploads/2024/01/CM-2022-03-29-PV.pdf",
+  "sha256": "a64251dec8c78d5b5413836948763e68f091b2ccaa460685b11b609580d650df",
+  "nature": "proces-verbal",
+  "seance": "2023-03-29",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "D2023-01-12",
+      "objet": "Taxes Communales",
+      "famille": 6,
+      "resume": "Il est décidé de ne pas mettre cette délibération au vote, une information complémentaire devant être demandée à la trésorerie.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D2023-01-13",
+      "objet": "Budget primitif de la commune",
+      "famille": 6,
+      "resume": "Le conseil approuve le budget primitif 2023 de la commune, équilibré à 435 573.32€ en fonctionnement et 423 678.21€ en investissement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D2023-01-14",
+      "objet": "Budget primitif budget annexe eau et assainissement",
+      "famille": 6,
+      "resume": "Le conseil approuve le budget primitif 2023 de l'eau et de l'assainissement, équilibré à 95 930€ en exploitation et 265 697.90€ en investissement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D2023-01-15",
+      "objet": "Budget primitif budget annexe lotissement mirosse",
+      "famille": 6,
+      "resume": "Le conseil approuve le budget primitif 2023 du lotissement, équilibré à 56 918.50€ en fonctionnement, avec 64 812.30€ de recettes d'investissement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D2023-01-16",
+      "objet": "Convention avec l'association « Tu joues ? »",
+      "famille": 7,
+      "resume": "Le conseil autorise le maire à signer une convention avec l'association « Tu joues ? » pour un service de ludothèque territoriale et à inscrire la participation au budget.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "D2023-01-12 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}
