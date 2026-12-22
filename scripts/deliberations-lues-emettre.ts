@@ -656,8 +656,8 @@ export function departager(urls: string[], dossier: string) {
 const PAGES_MAX = 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
-const tesseract = (image: string, mode: string) =>
-  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode], {
+const tesseract = (image: string, mode: string, options: string[] = []) =>
+  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode, ...options], {
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'ignore'],
     maxBuffer: 1 << 26,
@@ -694,6 +694,19 @@ export function ocr(octets: Uint8Array): string[] {
         const redressee = tesseract(join(dossier, f), '1');
         return petitsMots(redressee) > petitsMots(page) ? redressee : page;
       });
+  } finally {
+    rmSync(dossier, { recursive: true, force: true });
+  }
+}
+
+/** La première page relue avec un seuil calculé zone par zone : une date imprimée dans un cadre de couleur échappe
+ * au seuil unique de la page (Saint-Victor, 2026). Ne sert qu'à la date de séance. */
+export function entete(octets: Uint8Array): string {
+  const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
+  try {
+    writeFileSync(join(dossier, 'd.pdf'), octets);
+    execFileSync('pdftoppm', ['-r', '300', '-gray', '-l', '1', '-singlefile', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+    return tesseract(join(dossier, 'p.png'), '4', ['-c', 'thresholding_method=2']);
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }
@@ -967,7 +980,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   const { r, cout } = lu;
   modele = lu.modele;
   const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
-  const seance = seanceVerifiee(r.seance, pagesOcr);
+  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '');
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
   return {
