@@ -222,6 +222,10 @@ const commune = (acces: 'robots' | 'robots-ia', malgre?: boolean) =>
 ok(commune('robots').bloque === 'robots' && commune('robots').malgre === '', 'un refus du robots.txt sans déclaration bloque la commune');
 ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre === 'robots-ia' && commune('robots-ia', true).d.length === 2, 'une déclaration malgreRobots fait lire la commune, et le refus reste dit');
 
+{
+  const noms = nomsDu('Secrétaire de séance : Mme DUVERT Anne, Conseil départemental de l’Allier\nSubvention demandée au Département de l’Allier, avis de la Commission.', ['ALLIER-DUPRE']);
+  ok(noms.has('duvert') && !noms.has('allier'), 'un mot précédé d’un article dans le document n’est pas un nom : l’Allier');
+}
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
   controler(

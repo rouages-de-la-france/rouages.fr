@@ -743,6 +743,9 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
   }
   // Les mots de la langue courante qu'une ligne de présence porte aussi.
   for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
+  // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
+  const connus = new Set(elus.map(plier));
+  for (const m of texte.matchAll(/(?<!\p{L})(?:l['’]|(?:la|les|au|aux) )(\p{Lu}[\p{L}-]{2,})/gu)) if (m[1] && !connus.has(plier(m[1]))) noms.delete(plier(m[1]));
   return noms;
 }
 
