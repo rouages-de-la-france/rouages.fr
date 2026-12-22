@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-ce-qui-manque
+  date: 2026-12-22
+  genre: page
+  titre: La page du conseil municipal dit quand il manque des délibérations
+  texte: >-
+    Certains documents publiés par les communes ne peuvent pas être lus : lien
+    qui ne s’ouvre pas, fichier illisible, pages absentes, date de séance
+    incertaine. Quand Rouages le sait, la page de la commune le dit, avec la
+    raison et le nombre de documents. Une page sans ce message n’est pas pour
+    autant complète.
+  lien: /nouveautes
 - id: deliberations-comptees-une-fois
   date: 2026-12-22
   genre: correction

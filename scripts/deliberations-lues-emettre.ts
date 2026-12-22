@@ -644,7 +644,15 @@ export interface CommuneLue {
   /** Lue malgré le refus du robots.txt, par la déclaration `malgreRobots`. */
   malgre?: boolean;
   verifie: string;
+  /** Les documents que la page de la commune annonce et que la dernière lecture n'a pas pu ouvrir. */
+  manque?: Echecs;
 }
+
+/** Un lien qui ne mène plus à un fichier, un fichier abîmé, un recueil trop long pour être lu. */
+export interface Echecs { morts: number; illisibles: number; longs: number }
+/** Dans quelle catégorie range-t-on un échec ? Une panne de réseau ou de lecture n'est pas un document manquant. */
+export const categorieEchec = (msg: string): keyof Echecs | null =>
+  / : (?:403|404|410|500)$/.test(msg) ? 'morts' : /pages, au-delà de/.test(msg) ? 'longs' : /Command failed: pdf/.test(msg) ? 'illisibles' : null;
 
 /** Les liens vers des PDF d'une page HTML, en adresses absolues. */
 export function pdfsDe(html: string, base: string): string[] {
@@ -1319,6 +1327,10 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       nouveaux.sort((a, b) => rang(a) - rang(b));
     }
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
+    const manque: Echecs = { morts: 0, illisibles: 0, longs: 0 };
+    const noter = () => {
+      if (manque.morts + manque.illisibles + manque.longs) writeFileSync(join(dossier, 'commune.json'), JSON.stringify({ ...fiche, manque }, null, 2) + '\n');
+    };
     for (const url of nouveaux) {
       if (depense >= plafond || lus + attente >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
@@ -1341,6 +1353,9 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       } catch (e) {
         const msg = e instanceof Error ? e.message : String(e);
         dire(`  ${idDe(url)} : échec — ${msg}`);
+        const categorie = categorieEchec(msg);
+        if (categorie) manque[categorie]++;
+        noter();
         if (/\b(401|403)\b/.test(msg)) {
           process.exitCode = 1;
           return lus;
@@ -1375,7 +1390,12 @@ export interface DeliberationsCommune {
    */
   docs: [string, string, string, string?, string?][];
   d: LigneDelib[];
+  /** Ce qu'on sait qu'il manque : documents non ouverts, lus sans date de séance sûre, et remarques. Absent s'il ne manque rien. */
+  manque?: Echecs & { sansDate: number; notes: string[] };
 }
+
+/** Ce qui manque et que seule une lecture a relevé (pages absentes d'un scan) : une phrase par document. */
+const REMARQUES = JSON.parse(readFileSync(new URL('./deliberations-manques.json', import.meta.url), 'utf8')) as Record<string, string[]>;
 
 const RESULTAT: Record<DelibLue['resultat'], string> = { unanimite: 'u', adoptee: 'a', rejetee: 'r', retiree: 'w', non_indique: '' };
 
@@ -1496,6 +1516,10 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     const memes = docs.filter((o) => o.seance && o.nature !== 'autre' && o.nature !== d.nature && numeros(o) === numeros(d));
     return memes.length === 1 ? { ...d, seance: memes[0].seance } : d;
   });
+  const sansDate = new Set(docs.filter((d) => !d.seance && d.nature !== 'autre' && d.deliberations.length).map((d) => d.id)).size;
+  const notes = REMARQUES[fiche.code] ?? [];
+  const echecs = fiche.manque ?? { morts: 0, illisibles: 0, longs: 0 };
+  if (sansDate || notes.length || fiche.manque) sortie.manque = { ...echecs, sansDate, notes };
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;

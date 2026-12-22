@@ -3,5 +3,10 @@
   "site": "https://lechambon.fr/",
   "page": "https://lechambon.fr/actes-administratifs-et-deliberations/",
   "acces": "ouvert",
-  "verifie": "2026-12-22"
+  "verifie": "2026-12-22",
+  "manque": {
+    "morts": 2,
+    "illisibles": 0,
+    "longs": 0
+  }
 }

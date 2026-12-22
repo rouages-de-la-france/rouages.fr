@@ -275,7 +275,7 @@ const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
   familles: string[];
-  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia' | 'robots-agent'; malgre?: '' | 'robots' | 'robots-ia'; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia' | 'robots-agent'; malgre?: '' | 'robots' | 'robots-ia'; manque?: ManqueDeliberations; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
 };
 const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
@@ -1126,6 +1126,18 @@ export interface SeanceConseil {
   liste: DocumentSeance | null;
 }
 
+/** Ce qu'on sait qu'il manque aux délibérations lues d'une commune. */
+export interface ManqueDeliberations {
+  /** Documents que la page de la commune annonce : le lien ne mène plus à un fichier, le fichier est abîmé, ou trop long. */
+  morts: number;
+  illisibles: number;
+  longs: number;
+  /** Documents lus, dont la date de séance n'est pas sûre : leurs délibérations ne sont pas affichées. */
+  sansDate: number;
+  /** Une phrase par document incomplet, écrite à la relecture. */
+  notes: string[];
+}
+
 export interface DeliberationsLues {
   /** La page du site de la commune où elles se lisent. */
   page: string;
@@ -1138,6 +1150,8 @@ export interface DeliberationsLues {
   liste: DeliberationLue[];
   /** Les séances, de la plus récente à la plus ancienne. */
   seances: SeanceConseil[];
+  /** Null quand on ne sait pas qu'il manque quelque chose — ce qui ne prouve pas que tout y est. */
+  manque: ManqueDeliberations | null;
   maj: string;
 }
 
@@ -2106,6 +2120,7 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
       pv: docDe(seance, 'p'),
     })),
     seances: dates.map((date, i) => ({ date, suivante: i ? dates[i - 1] : '', n: x.d.filter((l) => l[0] === date).length, pv: documentDe(date, 'p'), liste: documentDe(date, 'l') })),
+    manque: x.manque ?? null,
     maj: d.maj,
   };
 }

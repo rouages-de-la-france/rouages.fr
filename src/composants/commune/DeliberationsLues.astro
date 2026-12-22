@@ -41,6 +41,17 @@ const familles = [...new Set(d.liste.map((x) => x.famille).filter(Boolean))].sor
 const annees = [...new Set(d.liste.map((x) => x.seance.slice(0, 4)))].sort().reverse();
 const seances = new Set(d.liste.map((x) => x.seance)).size;
 const resumes = d.liste.some((x) => x.resume);
+/** Ce qu'on sait qu'il manque, une phrase par raison. */
+const m = d.manque;
+const manque = m
+  ? [
+      m.morts && `${pluriel(m.morts, 'document')} : le lien donné sur le site de la commune ne s’ouvre pas`,
+      m.illisibles && `${pluriel(m.illisibles, 'document')} : le fichier ne peut pas être lu`,
+      m.longs && `${pluriel(m.longs, 'document')} : trop long pour être lu`,
+      m.sansDate && `${pluriel(m.sansDate, 'document')} : la date de la séance n’est pas sûre, ses délibérations ne sont pas affichées, ou pas toutes`,
+      ...m.notes,
+    ].filter((x): x is string => !!x)
+  : [];
 const horodates = d.seances.some((s) => s.pv?.enLigne || s.liste?.enLigne);
 /** « 66 jours après la séance », « le jour même de la séance », « 2 jours avant la séance suivante ». */
 const apres = (de: string, a: string, quoi: string) => {
@@ -67,6 +78,21 @@ const apres = (de: string, a: string, quoi: string) => {
     <p class="mesure">
       {`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}${apercu ? `. Les ${Math.min(apercu.n, d.liste.length)} plus récentes :` : ', de la plus récente à la plus ancienne.'}`}
     </p>
+    {manque.length > 0 && (apercu ? (
+      <p class="mesure">
+        {'Il en manque : tous les documents de la commune n’ont pas pu être lus. '}
+        <a href={`${apercu.page}#manque`}>Ce qui manque</a>.
+      </p>
+    ) : (
+      <div class="p-delib-manque" id="manque">
+        <p class="mesure"><strong>Il en manque.</strong> Tous les documents du conseil municipal n’ont pas pu être lus&nbsp;:</p>
+        <ul>{manque.map((x) => <li>{x}.</li>)}</ul>
+        <p class="mesure">
+          <a href={d.page} rel="noopener">Voir la page de la commune</a>. Vous avez l’un de ces documents&nbsp;?
+          {' '}<a href="/signaler">Écrivez-nous</a>.
+        </p>
+      </div>
+    ))}
     {!apercu && (<div class="p-delib-filtres" hidden data-filtres>
       <label>
         Famille d’actes
@@ -105,7 +131,7 @@ const apres = (de: string, a: string, quoi: string) => {
               <a class="p-delib-source" href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Procès-verbal, page ${x.page}`}</a>
             ) : (
               <span class="p-delib-source">
-                {x.pv ? <a href={x.pv} rel="noopener">Procès-verbal de la séance</a> : 'Procès-verbal non publié sur le site de la commune'}
+                {x.pv ? <a href={x.pv} rel="noopener">Procès-verbal de la séance</a> : manque.length ? 'Procès-verbal non trouvé' : 'Procès-verbal non publié sur le site de la commune'}
                 {' · '}
                 <a href={x.url ? `${x.url}#page=${x.page}` : d.page} rel="noopener">{`Liste des délibérations, page ${x.page}`}</a>
               </span>
@@ -171,7 +197,7 @@ const apres = (de: string, a: string, quoi: string) => {
                         )}
                         {s.pv.anterieur && <span class="p-seance-delai">{`Le nom du fichier garde aussi un dépôt antérieur, le ${jour(s.pv.anterieur)}.`}</span>}
                       </>
-                    ) : 'Non publié'}
+                    ) : manque.length ? 'Non trouvé' : 'Non publié'}
                   </td>
                   <td>
                     {s.liste ? (
@@ -180,7 +206,7 @@ const apres = (de: string, a: string, quoi: string) => {
                         {s.liste.enLigne && <span class="p-seance-delai">{`En ligne le ${jour(s.liste.enLigne)} : ${apres(s.date, s.liste.enLigne, 'la séance')}.`}</span>}
                         {s.liste.anterieur && <span class="p-seance-delai">{`Le nom du fichier garde aussi un dépôt antérieur, le ${jour(s.liste.anterieur)}.`}</span>}
                       </>
-                    ) : 'Non publiée'}
+                    ) : manque.length ? 'Non trouvée' : 'Non publiée'}
                   </td>
                 </tr>
               ))}

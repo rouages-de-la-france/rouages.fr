@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -171,6 +171,19 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
   ok(y.d.length === 3 && y.d.filter((l) => l[3]).length === 3, 'le surplus ne se prend jamais sur une délibération qui a un intitulé');
   const z = reunir(fiche, [doc('proces-verbal', 'a', [vide(''), vide('')]), doc('proces-verbal', 'b', [vide(''), vide('')])]);
   ok(z.d.length === 4, 'deux procès-verbaux sans liste peuvent être deux parties d’une séance : rien n’est retiré');
+}
+
+// Ce qu'on sait qu'il manque se dit ; quand on ne sait rien, rien n'est affirmé.
+{
+  const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  const un = [{ numero: '1/2026', objet: 'Vote du budget', famille: 6, resume: '', resultat: 'unanimite' as const, voix: null, page: 1 }];
+  ok(reunir(fiche, [doc('proces-verbal', 'pv', un)]).manque === undefined, 'rien de connu comme manquant : pas de message');
+  const x = reunir({ ...fiche, manque: { morts: 2, illisibles: 0, longs: 1 } }, [doc('proces-verbal', 'pv', un), { ...doc('proces-verbal', 'sans-date', un), seance: '' }]);
+  ok(x.manque?.morts === 2 && x.manque.longs === 1 && x.manque.sansDate === 1 && x.d.length === 1, 'liens morts, recueil trop long et document sans date de séance se comptent');
+  ok(
+    categorieEchec('https://www.exemple.fr/a.pdf : 404') === 'morts' && categorieEchec('1180 pages, au-delà de 420 : un recueil') === 'longs' && categorieEchec('fetch failed') === null,
+    'une panne de réseau n’est pas un document manquant',
+  );
 }
 
 // Deux délibérations publiées chacune dans son fichier, la seconde annulant la première : deux entrées.

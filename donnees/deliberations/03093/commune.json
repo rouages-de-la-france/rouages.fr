@@ -3,5 +3,10 @@
   "site": "https://www.commune-creuzier-le-neuf.fr",
   "page": "https://www.commune-creuzier-le-neuf.fr/index.php?idPage=telechargepdf.php",
   "acces": "ouvert",
-  "verifie": "2026-12-22"
+  "verifie": "2026-12-22",
+  "manque": {
+    "morts": 0,
+    "illisibles": 2,
+    "longs": 0
+  }
 }

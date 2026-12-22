@@ -3,5 +3,10 @@
   "site": "https://www.nervieux.fr/",
   "page": "https://www.nervieux.fr/conseil-municipal-nervieux/compte-rendu-reunions.html",
   "acces": "ouvert",
-  "verifie": "2026-12-22"
+  "verifie": "2026-12-22",
+  "manque": {
+    "morts": 21,
+    "illisibles": 0,
+    "longs": 0
+  }
 }
