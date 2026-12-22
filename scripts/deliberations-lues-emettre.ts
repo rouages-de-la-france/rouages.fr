@@ -72,7 +72,19 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string; garder?: RegExp }> = {
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string; garder?: RegExp }
+
+/**
+ * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
+ * mêmes champs, `garder` en texte (insensible à la casse), `note` pour ce qui reste de côté.
+ */
+const RELEVEES: Record<string, Declaration> = Object.fromEntries(
+  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder'> & { garder?: string; note?: string }>)
+    .map(([code, { garder, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}) }]),
+);
+
+export const COMMUNES: Record<string, Declaration> = {
+  ...RELEVEES,
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
@@ -676,13 +688,42 @@ export function lisible(page: string): boolean {
   return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
-/** La lecture de Tesseract, page par page, en mémoire seulement. */
+/**
+ * Le texte d'un PDF produit par un traitement de texte, page par page, ou `null` pour un scan. Ce texte est celui que
+ * la commune a publié : il contrôle mieux qu'une reconnaissance de caractères. Une page illisible (police sans
+ * correspondance), un texte trop court ou une image de la taille d'une page fait revenir tout le document à Tesseract :
+ * le texte caché d'un scan est lui-même une reconnaissance, dont on ne sait rien.
+ */
+function texteNumerique(pdf: string, pages: number): string[] | null {
+  const lire = (cmd: string, args: string[]) => execFileSync(cmd, args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
+  try {
+    const grande = lire('pdfimages', ['-list', pdf]).split('\n').slice(2).some((l) => {
+      const c = l.trim().split(/\s+/);
+      return Number(c[3]) > 800 && Number(c[4]) > 800;
+    });
+    if (grande) return null;
+    const textes = lire('pdftotext', ['-layout', pdf, '-']).split('\f').slice(0, pages);
+    return textes.length === pages && textes.join('').length > 600 * pages && textes.every(lisible) ? textes : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Les textes venus du document lui-même : en séance, ils se lisent à la place de l'image. */
+const NUMERIQUES = new WeakSet<string[]>();
+
+/** Le texte du document, page par page, en mémoire seulement : le sien s'il en a un, sinon la lecture de Tesseract. */
 export function ocr(octets: Uint8Array): string[] {
   const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
   try {
     writeFileSync(join(dossier, 'd.pdf'), octets);
     const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
     if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
+    const numerique = texteNumerique(join(dossier, 'd.pdf'), pages);
+    if (numerique) {
+      NUMERIQUES.add(numerique);
+      return numerique;
+    }
     execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
     return readdirSync(dossier)
       .filter((f) => f.endsWith('.png'))
@@ -956,7 +997,7 @@ export const lecteurSession: Lecteur = {
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
     writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
-    writeFileSync(`${base}.ocr.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
     return null;
   },
 };
@@ -964,7 +1005,7 @@ export const lecteurSession: Lecteur = {
 /** Retire les fichiers de séance d'un document lu et versé. */
 export function nettoyerSession(code: string, url: string) {
   const base = baseSession(code, url);
-  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.reponse.json']) rmSync(base + ext, { force: true });
+  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.texte.txt', '.reponse.json']) rmSync(base + ext, { force: true });
 }
 
 const lecteurApi = (modele: string): Lecteur => ({

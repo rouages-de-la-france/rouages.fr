@@ -132,7 +132,10 @@ commune à nous écrire — sauf si la commune est déclarée avec `malgreRobots
 (le motif, la date), voir ci-dessous. Un PDF qu'un humain a récupéré lui-même
 se verse dans `donnees/deliberations/<commune>/a-lire/` avec un fichier
 `<nom>.pdf.url` qui donne son adresse d'origine. Ajouter une commune, c'est ajouter ses pages à
-`COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Tesseract s'installe
+`COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Les communes trouvées par
+`scripts/deliberations-decouvrir.ts` se déclarent, après relecture, dans
+`scripts/deliberations-communes.json`. Un PDF qui contient son propre texte est
+contrôlé par ce texte plutôt que par Tesseract. Tesseract s'installe
 ici par `apt-get install tesseract-ocr tesseract-ocr-fra`.
 
 La lecture peut aussi se faire dans une session de Claude Code, sans l'API :
