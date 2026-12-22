@@ -73,6 +73,16 @@ ok(
   "une date de séance écrite « l'an deux mil vingt-six, le 09 décembre » est gardée",
 );
 ok(
+  seanceVerifiee('2016-12-01', ["L’an deux mille seize, le premier décembre à vingt heures"]) === '2016-12-01' &&
+    seanceVerifiee('2021-02-04', ["L’an deux mille vingt et un, le quatre février"]) === '2021-02-04' &&
+    seanceVerifiee('2016-02-11', ["L’an deux mille seize, le onze février"]) === '2016-02-11',
+  'un jour écrit en lettres après l’année en lettres est reconnu',
+);
+ok(
+  seanceVerifiee('2016-12-02', ["L’an deux mille seize, le premier décembre"]) === '',
+  'le jour en lettres doit être celui de la séance',
+);
+ok(
   seanceVerifiee('2025-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre"]) === '',
   "l'année en lettres doit être celle de la séance",
 );

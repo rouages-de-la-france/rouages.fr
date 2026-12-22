@@ -553,16 +553,22 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const j = String(Number(m[3]));
   const enLettres = new RegExp(`\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
   const enChiffres = new RegExp(`\\b0?${j}[./]${m[2]}[./](?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
-  // « L'an deux mil vingt-six, le mercredi 09 décembre » : l'année en lettres avant le jour.
+  // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
+  // en lettres avant le jour, écrit en chiffres ou en lettres.
   const an = anneeEnLettres(Number(m[1]));
+  const lettres = (s: string) => s.replace(/[ -]/g, '[ -]');
+  const jour = `(?:0?${j}(?:er)?|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
-    new RegExp(
-      `\\bdeux mil(?:le)?[ -]${an.replace(/[ -]/g, '[ -]')}\\b[^.]{0,60}?\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\b`,
-    ).test(texte);
+    new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
   // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
   const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
   return enLettres || enChiffres || anAvant || actes ? seance : '';
+}
+
+/** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */
+export function jourEnLettres(jour: number): string {
+  return jour === 1 ? 'premier' : anneeEnLettres(2000 + jour);
 }
 
 /** 2026 → « vingt-six », 2000 → « » (« deux mil » seul), au-delà de 2099 rien. */
