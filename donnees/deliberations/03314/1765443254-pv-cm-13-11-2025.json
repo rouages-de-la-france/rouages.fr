@@ -1,0 +1,40 @@
+{
+  "id": "1765443254-pv-cm-13-11-2025",
+  "url": "https://www.villebret.fr/userfile/fichier-telechargement/1765443254-PV-CM-13.11.2025.pdf",
+  "sha256": "498f34f6359ccc559cd8369c3913530fc6b67e0b4424bd5cd10ae0ccab372a96",
+  "nature": "proces-verbal",
+  "seance": "2025-11-13",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "2 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

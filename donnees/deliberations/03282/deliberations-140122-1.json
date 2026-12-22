@@ -1,0 +1,48 @@
+{
+  "id": "deliberations-140122-1",
+  "url": "https://www.theneuille.fr/wp-content/uploads/2023/04/Deliberations-140122-1.pdf",
+  "sha256": "c106f801e788cfcee4dc8f140b288a0deb05017aa5a45ef6c8c01cdcc69b293a",
+  "nature": "proces-verbal",
+  "seance": "2022-01-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2022/03",
+      "objet": "SAUVEGARDE DES DONNES INFORMATIQUES DE LA COMMUNE",
+      "famille": 6,
+      "resume": "Le conseil choisit le dispositif de sauvegarde de MOABEE, à 59 € HT/mois, et mandate le maire pour signer un contrat de location de la box de sauvegarde.",
+      "resultat": "adoptee",
+      "voix": [
+        10,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2022/02",
+      "objet": "DETERMINATION DES TAUX DE PROMOTION POUR LES AVANCEMENTS DE GRADE ET CREATION D’EMPLOI",
+      "famille": 3,
+      "resume": "Le conseil fixe à 100 % les taux de promotion pour deux avancements de grade, d'adjoint administratif principal et d'adjoint technique, sous réserve de l'avis favorable du Comité Technique.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2022/01",
+      "objet": "TARIFS DE LA SALLE POLYVALENTE",
+      "famille": 6,
+      "resume": "Le conseil met en place un « tarif hiver » du premier novembre au 31 mars, à compter du 1er février 2022, dont 180 € le week-end pour les habitants et 230 € hors commune, et accorde la gratuité aux associations.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2022/02 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2022/01 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

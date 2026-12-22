@@ -1,0 +1,67 @@
+{
+  "id": "pv-cm-30-07-2025",
+  "url": "https://www.landogne.fr/wp-content/uploads/2025/10/PV_CM_30.07.2025.pdf",
+  "sha256": "95470ccfa913faf66324cc6241a0e573b514a64b90f7827d2803cab664a6dd96",
+  "nature": "proces-verbal",
+  "seance": "2025-07-30",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Cimetière : tarifs concessions et cases colombarium",
+      "famille": 2,
+      "resume": "Le conseil crée des concessions de 30 ans renouvelables, supprime les concessions perpétuelles et fixe les tarifs, de 400.00 € la demi-concession à 1 000.00 € la case de colombarium.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Aménagement sécurité traverse du bourg au titre des amendes de Police",
+      "famille": 7,
+      "resume": "Des aménagements de sécurité sur la RD 206A et la VC 21, estimés à 11 860.00 € HT, sont présentés au titre de la répartition du produit des amendes de police.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "DEMANDE DE SOUTIEN",
+      "famille": 6,
+      "resume": "Un montant de 100 euros est proposé pour l'Association des Jeunes Agriculteurs, qui participe à la journée Terre en Fête.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "DEMANDE SALLE POUR COURS DE YOGA",
+      "famille": 2,
+      "resume": "La salle des associations est proposée à l'association « Yoga pour Tous » tous les lundis de 17h 30 à 20h, de septembre à juin hors vacances scolaires.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1255,7 +1255,16 @@
   ],
   "note": "le site numérote ses fichiers ; la page « Compte-rendus » du conseil municipal des enfants n'est pas lue",
   "fiches": "^/fr/rp/955359/",
-  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, sur un serveur dont le robots.txt refuse les téléchargements à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
+  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, sur un serveur dont le robots.txt refuse les téléchargements à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026.",
+  "sansLien": [
+   "1941596",
+   "2054991",
+   "1313573",
+   "1888468",
+   "1843876",
+   "1810197",
+   "2334110"
+  ]
  },
  "42103": {
   "site": "https://www.lagrandcroix.fr/",
@@ -2363,7 +2372,12 @@
    "les comptes rendus, les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?!0994212253_|1454715589_|8160826147_)\\d+_\\d+_(crcm|cr-cm|cm-(18-12-2019|23-03-2017)|conseil-municipal-du|compte-rendu|pv-cm|liste-(des-)?deliberations|deliberations-cm-(du-)?11|202409\\d|deliberations-(de-)?2022-12|202301001)[^/]*$",
-  "note": "délibérations une par une écartées, sauf pour quatre séances qui n'ont rien d'autre (décembre 2022, janvier et mai 2023, septembre 2024)"
+  "note": "délibérations une par une écartées, sauf pour quatre séances qui n'ont rien d'autre (décembre 2022, janvier et mai 2023, septembre 2024)",
+  "sansLien": [
+   "2330704969_1568_pv-cm-09062023",
+   "2462114302_514_crcm-17-11-2016",
+   "4021330267_1384_pv-cm-19-05-2022"
+  ]
  },
  "42259": {
   "site": "http://www.saintmartinlaplaine.fr/",
@@ -3471,6 +3485,7 @@
   "garder": "/((\\d+_)?PV|CR|CM_21|16_09|compte-rendu|Liste-des-deliberations-1\\.pdf|Delib06032026)[^/]*$",
   "note": "deux listes gardées : celle du 6 mars 2026 et la plus récente, sans procès-verbal",
   "sansLien": [
+   "PV-CM-du-10-juillet-2020",
    "PVCM160224",
    "PV_CM_30.07.2025",
    "PVCR29032023",
