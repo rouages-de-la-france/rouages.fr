@@ -706,7 +706,7 @@ export function departager(urls: string[], dossier: string) {
 
 /** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry.
  * En séance, sans coût par page, la limite est plus haute : des villes publient leurs débats en plus de cent pages. */
-const PAGES_MAX = process.argv.includes('--session') ? 420 : 120;
+const PAGES_MAX = process.argv.includes('--session') ? 1200 : 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string, options: string[] = []) =>
