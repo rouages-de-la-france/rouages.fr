@@ -1010,6 +1010,12 @@ export function seanceDuNom(seance: string, url: string): boolean {
   ).test(nom);
 }
 
+/** L'adresse d'un fichier qui nomme quelqu'un avec sa civilité (« installation-de-Mme-… », Royat, 2026). */
+export function adresseNominative(url: string): boolean {
+  const nom = plier(decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '')).replace(/[_%+]/g, ' ');
+  return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
+}
+
 /** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
 function nombreDit(n: number): string {
   const lettres = n === 0 ? 'zero|aucune?' : n === 1 ? 'une?' : n < 100 ? anneeEnLettres(2000 + n).replace(/[ -]/g, '[ -]') : '';
@@ -1209,6 +1215,10 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       if (!lies.has(cle) || dejaRangee(dossier, u)) lies.set(cle, u);
     }
     let documents = [...lies.values()];
+    // L'adresse d'un document est publiée avec lui : si elle nomme quelqu'un, le document reste de côté.
+    const nominatives = documents.filter(adresseNominative);
+    if (nominatives.length) dire(`${code} : ${nominatives.length} documents écartés, l'adresse de leur fichier nomme une personne.`);
+    documents = documents.filter((u) => !adresseNominative(u));
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
     // Un hôte de documents injoignable ne dit pas s'il refuse : ses documents attendent, ceux des autres hôtes se
     // lisent (Ferrières-sur-Sichon, le 22 décembre 2026 : trois liens vers un serveur disparu sur soixante).

@@ -1,0 +1,61 @@
+{
+  "id": "cm03avril2015",
+  "url": "https://mairiesaintgermainlamontagne.fr/images/sampledata/documents/CM03avril2015.pdf",
+  "sha256": "6c1566c79d3a6e4af5dbb80026db7904c6b08a043c6a1534942421291d52373e",
+  "nature": "proces-verbal",
+  "seance": "2015-04-03",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Comptes de gestion 2014",
+      "famille": 6,
+      "resume": "Le conseil approuve les comptes de gestion 2014, tenus par le Receveur Municipal.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Affectations de résultats",
+      "famille": 6,
+      "resume": "Le conseil approuve les affectations de résultats.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Budgets primitifs 2015",
+      "famille": 6,
+      "resume": "Le conseil fixe les budgets 2015 : pour la commune, 247 448,45 € en fonctionnement et 389 660,60 € en investissement ; pour l’eau, 49 824,31 € et 300 544,63 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Approbation du RPQS 2014",
+      "famille": 7,
+      "resume": "Le conseil approuve le Rapport sur le Prix et la Qualité du Service d’eau potable 2014.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Subvention aux associations",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

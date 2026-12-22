@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -227,6 +227,13 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
+// Une adresse qui nomme quelqu'un n'est pas publiée ; « C.M. du » n'est pas une civilité.
+ok(
+  ['installation-de-Mme-Une-Telle.pdf', 'convention-avec-M.-Untel.pdf'].every((n) => adresseNominative(`https://www.exemple.fr/${n}`)) &&
+    ['C.R._du_C.M._DU_23_MARS_2016.pdf', 'Compte-rendu-C-M-8-juin.pdf', 'delegations-a-Monsieur-le-Maire.pdf', 'D.M_2_BUDGET.pdf', 'PV-CM-4-mai.pdf'].every((n) => !adresseNominative(`https://www.exemple.fr/${n}`)),
+  "une adresse de fichier qui nomme quelqu'un est reconnue",
+);
 
 // Le décompte s'imprime dans les deux sens, en chiffres ou en lettres, mais ne se mélange pas.
 {

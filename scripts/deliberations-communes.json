@@ -45,7 +45,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
-  ]
+  ],
+  "garder": "/(?!CR-2017-0302)[^/]*$",
+  "note": "un compte rendu de 2017 écarté : il nomme des particuliers à propos d'une dette de loyer"
  },
  "03034": {
   "site": "https://www.bouce03.fr/",
@@ -159,7 +161,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
-  ]
+  ],
+  "garder": "/(?!1766503466-)[^/]*$",
+  "note": "un compte rendu de 2025 écarté : il nomme les bénéficiaires d'une aide sociale"
  },
  "03100": {
   "site": "https://www.diou03.fr/",
@@ -3383,8 +3387,8 @@
    "les délibérations de 2025",
    "les délibérations de 2024"
   ],
-  "garder": "/(p[vc]-|proc[^/]*verbal|D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
-  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés"
+  "garder": "/(p[vc]-|proc[^/]*verbal|(?!D2025-12[123]-|D2026-(097|099|101)-)D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
+  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés, comme les délibérations D2025-121 à 123, D2026-097, D2026-099 et D2026-101, dont l'adresse du fichier nomme une personne"
  },
  "63309": {
   "site": "https://www.saillant63.fr/",
