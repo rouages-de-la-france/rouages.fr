@@ -248,6 +248,13 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
   ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
 }
 ok(seanceVerifiee('2026-05-20', ["L'an deux-mille-vingt-six, le mercredi 20 mai à 18h30"]) === '2026-05-20', "l'année en lettres avec des traits d'union (Ambierle)");
+{
+  const thiers = 'User-agent: *\nDisallow: /wp-content/\nAllow: /wp-content/uploads/\n';
+  ok(acces(thiers, '/wp-content/uploads/2021/pv.pdf') === 'ouvert', 'un « Allow » plus précis rouvre un sous-dossier (Thiers)');
+  ok(acces(thiers, '/wp-content/themes/x.pdf') === 'robots', 'le reste du dossier refusé le reste');
+  ok(acces('User-agent: *\nAllow: /\nDisallow: /pv\n', '/pv/2026.pdf') === 'robots', "un « Allow: / » général n'ouvre pas ce qu'une règle plus précise refuse");
+  ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nAllow: /\n', '/pv') === 'robots-agent', "l'autorisation générale ne lève pas un refus de Claude-User");
+}
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
   controler(

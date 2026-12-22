@@ -4,11 +4,11 @@
  *
  * Le site est celui que donne l'annuaire de l'administration (`XX-mairies.json`). Le `robots.txt` est lu d'abord :
  * une page qu'il refuse n'est pas ouverte, et la commune est seulement signalée. Depuis l'accueil, les liens dont le
- * texte ou l'adresse parle du conseil sont suivis, sur le même hôte, quinze pages au plus, trois secondes entre deux
+ * texte ou l'adresse parle du conseil sont suivis, sur le même hôte, quinze pages au plus sauf `--pages`, trois secondes entre deux
  * requêtes. Rien n'est téléchargé d'autre que ces pages. Le résultat est une proposition à relire, jamais déclarée
  * d'elle-même.
  *
- * `tsx scripts/deliberations-decouvrir.ts --dep 42 --sortie /tmp/42.jsonl [--paralleles 20] [--communes 42001,42002]`
+ * `tsx scripts/deliberations-decouvrir.ts --dep 42 --sortie /tmp/42.jsonl [--paralleles 20] [--communes 42001,42002] [--pages 15]`
  */
 import { appendFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -18,7 +18,7 @@ import { lireSite, plier } from './raa-emettre.ts';
 
 const RACINE = join(fileURLToPath(new URL('.', import.meta.url)), '..');
 const arg = (n: string, d = '') => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : d; };
-const PAGES_MAX = 15;
+const PAGES_MAX = Number(arg('pages', '15'));
 /** Ce qu'un lien doit dire pour être suivi, du plus sûr au moins sûr. */
 const FORT = /deliberation|proces.?verba|comptes?.?rendu|\bpv\b|\bcrcm\b|seances?.du.conseil|reunions?.du.conseil|conseils?.municipa/;
 const FAIBLE = /vie.municipale|municipalite|\bmairie\b|la.commune|publications|bulletins?.officiel|affichage|actes|documents|telechargement/;
@@ -53,7 +53,7 @@ export async function decouvrir(code: string, nom: string, site: string): Promis
       const u = new URL(url);
       const a = await permis(u);
       if (a !== 'ouvert') {
-        if (t.acces === 'ouvert') t.acces = a;
+        if (fond === 0) t.acces = a;
         if (a === 'robots-agent') { t.acces = a; break; }
         continue;
       }

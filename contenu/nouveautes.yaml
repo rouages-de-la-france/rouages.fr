@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-loire-puy-de-dome
+  date: 2026-12-22
+  genre: donnees
+  titre: Les délibérations de communes de la Loire et du Puy-de-Dôme
+  texte: >-
+    Rouages lit désormais les délibérations que des communes de la Loire et du
+    Puy-de-Dôme publient en PDF, comme il le faisait dans l’Allier. Les
+    premières sont Ambierle, Changy, Saint-Alban-les-Eaux et Ris. D’autres suivent
+    ces jours-ci, en partant des communes les plus proches de la Montagne
+    bourbonnaise.
+  lien: /commune/42003
 - id: deliberations-chiffres-non-confirmes
   date: 2026-12-22
   genre: correction

@@ -494,8 +494,9 @@ export const REFUS: Record<Exclude<Acces, 'ouvert'>, string> = {
  * pesé, ce qui ne peut que faire renoncer à tort, jamais lire à tort.
  */
 export function acces(robots: string, chemin: string): Acces {
-  const groupes: { agents: string[]; refus: string[] }[] = [];
-  let g: { agents: string[]; refus: string[] } | null = null;
+  type Regles = { agents: string[]; refus: string[]; permis: string[] };
+  const groupes: Regles[] = [];
+  let g: Regles | null = null;
   let dansAgents = false;
   for (const brute of robots.split(/\r?\n/)) {
     const l = brute.replace(/#.*/, '').trim();
@@ -505,7 +506,7 @@ export function acces(robots: string, chemin: string): Acces {
     const val = m[2].trim();
     if (cle === 'user-agent') {
       if (!g || !dansAgents) {
-        g = { agents: [], refus: [] };
+        g = { agents: [], refus: [], permis: [] };
         groupes.push(g);
       }
       g.agents.push(val.toLowerCase());
@@ -513,12 +514,16 @@ export function acces(robots: string, chemin: string): Acces {
     } else {
       dansAgents = false;
       if (g && cle === 'disallow' && val) g.refus.push(val);
+      if (g && cle === 'allow' && val) g.permis.push(val);
     }
   }
   // Un motif de robots.txt : un préfixe, où « * » vaut n'importe quelle suite et « $ » la fin du chemin.
   const motif = (r: string) =>
     new RegExp('^' + r.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$'));
-  const refuse = (x: { refus: string[] }) => x.refus.some((r) => motif(r).test(chemin));
+  // La règle la plus longue l'emporte, et « Allow » à égalité (RFC 9309, 2.2.2) : Thiers refuse /wp-content/ mais
+  // permet /wp-content/uploads/, où sont ses procès-verbaux.
+  const plusLongue = (regles: string[]) => Math.max(-1, ...regles.filter((r) => motif(r).test(chemin)).map((r) => r.length));
+  const refuse = (x: Regles) => plusLongue(x.refus) > plusLongue(x.permis);
   if (groupes.some((x) => x.agents.some((a) => AGENTS.includes(a)) && refuse(x))) return 'robots-agent';
   if (groupes.some((x) => x.agents.includes('*') && refuse(x))) return 'robots';
   if (groupes.some((x) => x.agents.some((a) => ROBOTS_IA.includes(a)) && refuse(x))) return 'robots-ia';
