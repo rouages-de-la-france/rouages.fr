@@ -94,7 +94,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!AnnDelib)[^/]*$"
+  "garder": "/(?!AnnDelib)[^/]*$",
+  "sansLien": [
+   "CRConseil 10-07-20",
+   "CRConseil 24-04-14",
+   "CRConseil 13-03-14"
+  ]
  },
  "03054": {
   "site": "https://www.communedechapeau.fr/",
@@ -889,7 +894,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/[^/]*(pv|delib-\\d|liste-delib)[^/]*$",
-  "note": "cinq numérisations sans titre écartées (nature inconnue)"
+  "note": "cinq numérisations sans titre écartées (nature inconnue)",
+  "sansLien": [
+   "26-05-19-PV"
+  ]
  },
  "42011": {
   "site": "http://www.balbigny.fr/",
@@ -1014,7 +1022,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms opaques"
+  "note": "noms opaques",
+  "sansLien": [
+   "9kfgdnrwzpdce1y"
+  ]
  },
  "42044": {
   "site": "https://lechambon.fr/",
@@ -1237,12 +1248,14 @@
  "42096": {
   "site": "https://www.fontanes-42.fr/fr/",
   "pages": [
-   "https://www.fontanes-42.fr/fr/rb/1146914/compte-rendus-3"
+   "https://www.fontanes-42.fr/fr/rp/955359/proces-verbaux-et-comptes-rendus-1"
   ],
   "quoi": [
-   "les comptes rendus du conseil"
+   "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers aléatoires : tout est gardé, la page ne porte que des comptes rendus"
+  "note": "le site numérote ses fichiers ; la page « Compte-rendus » du conseil municipal des enfants n'est pas lue",
+  "fiches": "^/fr/rp/955359/",
+  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, sur un serveur dont le robots.txt refuse les téléchargements à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
  },
  "42103": {
   "site": "https://www.lagrandcroix.fr/",
@@ -1378,6 +1391,20 @@
   ],
   "note": "Aucune page de 2020 dans le lot.",
   "sansLien": [
+   "CR+du+28-06-2019",
+   "CR+du+30.11.18",
+   "CR+du+2.11.18",
+   "CR+CM+21+dec18",
+   "CRCM+25.1.19",
+   "CR+CM+5+avril+19",
+   "CR+CM+31+mai+2019",
+   "_CR+CM+26.11.21",
+   "CR+CM+1.3.19",
+   "CM+du+26-04-2019",
+   "PV+CM+26.06.26",
+   "_CR+CM+26.03.21",
+   "_CR+CM+26.02.21",
+   "PV+CM+29.07.2022-3",
    "PV+CM+DU+25.04.24-2",
    "PV+CM+du+28.03.24-3",
    "PV+CM+du+27.09.24",
@@ -2054,6 +2081,9 @@
   ],
   "garder": "/(?![^/]*(ordre-jour|liste-conseils|date-des))[^/]*$",
   "sansLien": [
+   "4-CR-du-CM-12.07.2017-7",
+   "4-PV-du-CM-du-23-01-3",
+   "4-CR-CM-15.11.2017-3",
    "PV-du-04.04.2024-3",
    "PV-CM-DU-27.06.2024-3",
    "PV-CM-du-26.06.2025-3",
@@ -2096,7 +2126,10 @@
    "les comptes rendus et les listes des délibérations de 2026"
   ],
   "garder": "/(?!22-06-09-Extrait)(?!21-01-)([^/]*(compte-rendu-CM|CR-CM|CR-conseil)|(26-03-12|26\\.12\\.16|26-11-12|26-09-10)-liste|(?<!2021/01/)([\\d-]*)extrait-des-d.lib)[^/]*$",
-  "note": "Comptes rendus depuis juin 2022 ; avant, extraits des délibérations (juillet 2020 à mai 2022) ; la liste seule pour quatre séances de 2026 sans compte rendu. Un scan sans nom de février 2022 est écarté."
+  "note": "Comptes rendus depuis juin 2022 ; avant, extraits des délibérations (juillet 2020 à mai 2022) ; la liste seule pour quatre séances de 2026 sans compte rendu. Un scan sans nom de février 2022 est écarté.",
+  "sansLien": [
+   "CR-CM-04.06.2026"
+  ]
  },
  "42223": {
   "site": "https://www.villesgl.fr/",
@@ -2731,7 +2764,12 @@
    "les listes des délibérations"
   ],
   "garder": "/(?!.*approbation)(\\d+-(pv-cm|cm-pv|cr-mun)-|\\d+-cm-?20\\d+-pv|(17(4[7-9]|[5-9]\\d)\\d+|1742372201|1697875417|1701678851)-cm-?20.*liste)[^/]*$",
-  "note": "les 46 « Scan_… » de la page des comptes rendus, de décembre 2025 à décembre 2026, ont un contenu inconnu (peut-être des arrêtés, publiés au même endroit) : écartés ; listes gardées pour les séances sans procès-verbal ; dates des noms tantôt AAAAMMJJ, tantôt AAAAJJMM"
+  "note": "les 46 « Scan_… » de la page des comptes rendus, de décembre 2025 à décembre 2026, ont un contenu inconnu (peut-être des arrêtés, publiés au même endroit) : écartés ; listes gardées pour les séances sans procès-verbal ; dates des noms tantôt AAAAMMJJ, tantôt AAAAJJMM",
+  "sansLien": [
+   "1738136059-cm-pv-20240912",
+   "1710426393-cm-pv-20241202",
+   "1663080111-cm-pv-20220801"
+  ]
  },
  "42322": {
   "site": "https://www.la-valla-en-gier.fr/",
@@ -2755,6 +2793,7 @@
   "garder": "/(?!(?!Liste des d.*15 d.{1,2}cembre 2026)(liste|\\d{8}_liste|CM\\d+_liste|delib)|BP-50|RAPPORT|Convocation|PROCES VERBAL DU DEBAT|CR 26\\.03\\.19|[^/]*(_1\\.pdf|MLM_2|signé_5|février +2025_2|23062025 SIGN.{1,2}_2))[^/]*$",
   "note": "listes écartées, sauf celle du 15 décembre 2026, sans procès-verbal",
   "sansLien": [
+   "20240227_PV_CMsigne",
    "Procès-verbal du conseil municipal du 02 juin 2026"
   ]
  },
@@ -2929,6 +2968,7 @@
   ],
   "garder": "/(?![^/]*(ordre-du-jour))[^/]*$",
   "sansLien": [
+   "Compte-rendu-du-conseil-municipal-du-24-Octobre-2013",
    "Compte-rendu-du-conseil-municipal-du-13-Fevrier-2014",
    "DEL94122017",
    "Compte-rendu-du-Conseil-Municipal-du-14-février-2019",
@@ -3139,7 +3179,32 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(CR_|PROCES-VERBAL|PV-|\\d-(PV-)?REUNION)[^/]*$"
+  "garder": "/(CR_|PROCES-VERBAL|PV-|\\d-(PV-)?REUNION)[^/]*$",
+  "sansLien": [
+   "CR_Reunion_03-08-2017",
+   "CR_Reunion_22-06-2017",
+   "CR_Reunion_12-04-2017",
+   "CR_Reunion_20-10-2017",
+   "CR_Reunion_10-12-2019",
+   "CR_Reunion_05-11-2019",
+   "CR_Reunion_30-01-2018",
+   "CR_Reunion_27-06-2019",
+   "CR_Reunion_28-01-2019",
+   "CR_Reunion_26-09-2017",
+   "CR_Reunion_31-03-2016",
+   "CR_Reunion_28-07-2016",
+   "CR_Réunion_17-03-2015",
+   "CR_Réunion_29-01-2015",
+   "CR_Réunion_06-11-2014",
+   "CR_Réunion_17-09-2014",
+   "CR_Réunion_16-06-2014",
+   "CR_Réunion_15-04-2014",
+   "CR_Réunion_26-11-2015",
+   "CR_Reunion_11-03-2019",
+   "CR_Reunion_11-03-2021",
+   "CR_Reunion_02-11-2020",
+   "CR_Reunion_01-08-2019"
+  ]
  },
  "63098": {
   "site": "https://www.chastreix.fr/",
@@ -3364,6 +3429,8 @@
   ],
   "note": "Un procès-verbal de la délégation spéciale (27 mars 2026) est gardé ; un fichier est daté de 2028 par erreur (juin 2026).",
   "sansLien": [
+   "pv-reunion-cm-du-24-07-2026-1",
+   "pv-reunion-cm-du-31-10-2025",
    "pv-cm-du-24-02-23",
    "pv-cm-du-23-01-2026",
    "pv-cm-du-12-09-2025",
@@ -3402,7 +3469,18 @@
    "les listes des délibérations"
   ],
   "garder": "/((\\d+_)?PV|CR|CM_21|16_09|compte-rendu|Liste-des-deliberations-1\\.pdf|Delib06032026)[^/]*$",
-  "note": "deux listes gardées : celle du 6 mars 2026 et la plus récente, sans procès-verbal"
+  "note": "deux listes gardées : celle du 6 mars 2026 et la plus récente, sans procès-verbal",
+  "sansLien": [
+   "PVCM160224",
+   "PV_CM_30.07.2025",
+   "PVCR29032023",
+   "PV09.06.2023",
+   "PV_CM_04.04.2025",
+   "CR24.05.2024",
+   "PVCM15032024",
+   "CR01092023",
+   "PV-CM-du-6-octobre-2026-vise"
+  ]
  },
  "63190": {
   "site": "http://www.mairie-larodde.fr/",
@@ -4126,6 +4204,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1731938852-seance-du-24-octobre-2024",
+   "1713865342-seance-du-01-mars"
   ]
  },
  "63413": {

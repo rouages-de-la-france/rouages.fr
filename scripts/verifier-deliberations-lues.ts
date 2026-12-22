@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -239,6 +239,11 @@ ok(
   ['installation-de-Mme-Une-Telle.pdf', 'convention-avec-M.-Untel.pdf', 'acquisition-parcelle-consorts-untel.pdf'].every((n) => adresseNominative(`https://www.exemple.fr/${n}`)) &&
     ['C.R._du_C.M._DU_23_MARS_2016.pdf', 'Compte-rendu-C-M-8-juin.pdf', 'delegations-a-Monsieur-le-Maire.pdf', 'D.M_2_BUDGET.pdf', 'PV-CM-4-mai.pdf'].every((n) => !adresseNominative(`https://www.exemple.fr/${n}`)),
   "une adresse de fichier qui nomme quelqu'un est reconnue",
+);
+ok(
+  JSON.stringify(fichesDe('<a href="/fr/rp/1/2/seance"></a><a href="/fr/rb/3/autre"></a><a href="https://ailleurs.fr/fr/rp/1/4/x"></a>', 'https://www.exemple.fr/fr/rp/1/liste', /^\/fr\/rp\/1\//)) === '["https://www.exemple.fr/fr/rp/1/2/seance"]' &&
+    pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/215" class="x" data-type="PDF">', 'https://www.exemple.fr').length === 1,
+  "les fiches d'une liste se suivent sur le même hôte, et leurs pièces jointes se trouvent",
 );
 
 // Le décompte s'imprime dans les deux sens, en chiffres ou en lettres, mais ne se mélange pas.

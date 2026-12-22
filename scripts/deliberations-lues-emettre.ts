@@ -70,20 +70,22 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
 /**
  * `sansLien` : débuts de noms de fichiers lus et affichés, mais dont la source affichée est la page de la
  * commune, sans lien direct vers le PDF.
+ * `fiches` : les pages liées dont le chemin y répond sont lues aussi (une fiche par séance, ou les pages suivantes
+ * d'une liste) ; elles ne sont pas citées comme sources, et chacune passe par le robots.txt.
  * `garder` : seuls les documents dont le chemin y répond sont lus, quand la page mêle aux listes et aux
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
 // `enHttps` : la page donne des liens en http que le site redirige vers une adresse fausse ; ils se lisent et se publient en https.
-interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp; sansLien?: string[] }
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp; fiches?: RegExp; sansLien?: string[] }
 
 /**
  * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
- * mêmes champs, `garder` en texte (insensible à la casse), `note` pour ce qui reste de côté.
+ * mêmes champs, `garder` et `fiches` en texte (insensibles à la casse), `note` pour ce qui reste de côté.
  */
 const RELEVEES: Record<string, Declaration> = Object.fromEntries(
-  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder'> & { garder?: string; note?: string }>)
-    .map(([code, { garder, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}) }]),
+  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder' | 'fiches'> & { garder?: string; fiches?: string; note?: string }>)
+    .map(([code, { garder, fiches, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}), ...(fiches ? { fiches: new RegExp(fiches, 'i') } : {}) }]),
 );
 
 export const COMMUNES: Record<string, Declaration> = {
@@ -653,7 +655,23 @@ export function pdfsDe(html: string, base: string): string[] {
       /* adresse illisible */
     }
   }
+  // Les sites de Neopse servent leurs pièces jointes sans « .pdf » dans l'adresse, et donnent leur type à côté.
+  for (const m of html.matchAll(/<a\s[^>]*href="(https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*data-type="PDF"/gi)) vus.add(m[1]);
   return [...vus];
+}
+
+/** Les fiches liées depuis une page : mêmes hôte et motif, sans ancre. */
+export function fichesDe(html: string, page: string, motif: RegExp): string[] {
+  const vues = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+)(?:#[^"']*)?["']/gi)) {
+    try {
+      const u = new URL(m[1].replace(/&amp;/g, '&'), page);
+      if (u.origin === new URL(page).origin && motif.test(u.pathname)) vues.add(u.toString());
+    } catch {
+      /* adresse illisible */
+    }
+  }
+  return [...vues];
 }
 
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
@@ -1203,9 +1221,18 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     const pagesPermises = !injoignable && (relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent')));
     const urls: string[] = [];
     if (pagesPermises) {
-      for (const p of pages) {
+      const aLire = [...pages];
+      for (let i = 0; i < aLire.length && i < 300; i++) {
+        const p = aLire[i];
         try {
+          // Une fiche que le robots.txt refuse n'est pas ouverte, sauf refus levé pour la commune (jamais un refus nommé).
+          const a: Acces = i < pages.length ? 'ouvert' : await accesDe(p);
+          if (a !== 'ouvert' && (!c.malgreRobots || a === 'robots-agent')) {
+            (relevés as Acces[]).push(a);
+            continue;
+          }
           const html = new TextDecoder().decode(await lireSite(p));
+          if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
           urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
