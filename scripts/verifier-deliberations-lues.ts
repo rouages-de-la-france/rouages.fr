@@ -247,6 +247,7 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
   ok(textesRevenus({ deliberations: [{ ...x, resume: 'Le budget est de 12 €.' }], ecartes: e }).length === 1, 'un résumé retiré, mais présent, est refusé');
   ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
 }
+ok(seanceVerifiee('2026-05-20', ["L'an deux-mille-vingt-six, le mercredi 20 mai à 18h30"]) === '2026-05-20', "l'année en lettres avec des traits d'union (Ambierle)");
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
   controler(

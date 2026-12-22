@@ -918,13 +918,13 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
-    new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
   // « Séance du vingt quatre novembre deux mil vingt trois » : tout en lettres. « Quatre » n'y est pas le jour, ni
   // « vingt » l'année.
   const toutLettres =
     an !== '' &&
     new RegExp(
-      `(?<!\\bvingt[ -]|\\bdix[ -]|\\bet )\\b${lettres(jourEnLettres(Number(m[3])))}[ -]${MOIS[Number(m[2]) - 1]} deux mil(?:le)?[ -]${lettres(an)}\\b(?![ -](?:et un|un|deux|trois|quatre|cinq|six|sept|huit|neuf)\\b)`,
+      `(?<!\\bvingt[ -]|\\bdix[ -]|\\bet )\\b${lettres(jourEnLettres(Number(m[3])))}[ -]${MOIS[Number(m[2]) - 1]} deux[ -]mil(?:le)?[ -]${lettres(an)}\\b(?![ -](?:et un|un|deux|trois|quatre|cinq|six|sept|huit|neuf)\\b)`,
     ).test(texte);
   // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
   const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
@@ -1065,6 +1065,12 @@ export async function lireDocument(url: string, code: string, modele: string, di
 /** Une erreur de `lireSite` qui dit l'absence du fichier (4xx), et non une panne. */
 export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ? e.message : String(e));
 
+/** Ce document est-il déjà rangé à cette adresse exacte ? */
+function dejaRangee(dossier: string, url: string): boolean {
+  const f = join(dossier, `${idDe(url)}.json`);
+  return existsSync(f) && (JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url === url;
+}
+
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
 export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>(), lecteur?: Lecteur): Promise<number> {
   let depense = 0;
@@ -1110,7 +1116,13 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         await new Promise((ok) => setTimeout(ok, 1000));
       }
     }
-    let documents = [...new Set(urls)];
+    // Le même fichier lié avec et sans « www. », en http et en https (Ambierle, 2026) : une seule fois, à l'adresse déjà lue.
+    const lies = new Map<string, string>();
+    for (const u of urls) {
+      const cle = u.replace(/^https?:\/\/(www\.)?/, '');
+      if (!lies.has(cle) || dejaRangee(dossier, u)) lies.set(cle, u);
+    }
+    let documents = [...lies.values()];
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
     // Un hôte de documents injoignable ne dit pas s'il refuse : ses documents attendent, ceux des autres hôtes se
     // lisent (Ferrières-sur-Sichon, le 22 décembre 2026 : trois liens vers un serveur disparu sur soixante).
