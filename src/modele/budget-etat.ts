@@ -231,7 +231,10 @@ export interface ActionCredits {
   cp: Record<number, number>;
 }
 export interface ProgrammeActions {
+  /** La mission de l'année la plus récente qui la nomme. */
   mission: string;
+  /** La mission, année par année, telle que la loi de règlement de l'année la nomme. */
+  missions?: Record<number, string>;
   libelles: Record<number, string>;
   actions: Record<string, ActionCredits>;
 }

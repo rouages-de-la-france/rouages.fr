@@ -29,6 +29,9 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+      # `npm run valider` compare les nouveautés à celles de `main` : une PR n'en récupère pas la branche.
+      - name: Récupérer main pour comparer les nouveautés
+        run: git fetch --no-tags --depth=1 origin main:refs/remotes/origin/main || true
       - name: Structure, références et règles éditoriales
         run: npm run valider
       - name: Scripts du conteneur d'ingestion (syntaxe bash)

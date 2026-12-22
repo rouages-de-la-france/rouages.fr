@@ -15,6 +15,7 @@ import { budgetActions, budgetEtat, budgetProgrammes } from '../../../modele/bud
 import { evolutionComptes, type Rupture, type Unite } from '../../../vues/evolution-comptes.ts';
 import { formaterDate } from '../../../modele/graphe.ts';
 import { anneeDeBase, deflateurs, enEurosConstants } from '../../../modele/deflateurs.ts';
+import { slugMission } from '../../../modele/missions-duree.ts';
 
 export function getStaticPaths() {
   const d = budgetActions();
@@ -126,7 +127,7 @@ for (const x of d.absentes.filter((x) => !anneesPlrg.includes(x.annee)).sort((u,
   section="argent-public"
 >
   <div class="page page--argent">
-    <p class="v-nature"><a href="/argent-public/programmes">Les programmes de l’État dans la durée</a>{` · mission ${p.mission}`}</p>
+    <p class="v-nature"><a href="/argent-public/programmes">Les programmes de l’État dans la durée</a>{p.mission && <>{' · mission '}<a href={`/argent-public/mission/${slugMission(p.mission)}`}>{p.mission}</a></>}</p>
     <h1>{`Programme ${numero} — ${nom}`}</h1>
     <p class="resume">
       {`Ce que l’État a dépensé pour ce programme, en crédits de paiement, ${anneesPlrg.length ? `action par action de ${anneesActions[0]} à ${anneesActions.at(-1)}, et pour le programme entier en ${anneesPlrg.join(', ')}` : `action par action de ${anneesActions[0]} à ${anneesActions.at(-1)}`}. Ce sont les comptes de l’année, tels que la loi de règlement les arrête : pas retraités, donc pas toujours comparables d’une année à l’autre quand le programme a changé de contenu.`}
