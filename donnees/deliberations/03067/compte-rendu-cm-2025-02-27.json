@@ -59,7 +59,7 @@
       "objet": "RPI Saint-Léon/Sorbier/Liernolles et Montcombroux",
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à l’intégration de la commune au RPI, pour laisser aux parents le choix de l’école.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -68,13 +68,10 @@
       "objet": "Droit à la formation des élus (DIF ELUS)",
       "famille": 4,
       "resume": "Les élus refusent de donner suite à la proposition de formations en webinaires de la société IFTES.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

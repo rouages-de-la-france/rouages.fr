@@ -41,7 +41,7 @@
       "objet": "Portail de la salle des fêtes.",
       "famille": 0,
       "resume": "Le conseil n'approuve pas le modèle de portail présenté, d'un montant de 6 974 € TTC, et décide de demander des devis à d'autres entreprises.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -59,15 +59,13 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

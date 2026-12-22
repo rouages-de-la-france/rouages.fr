@@ -144,7 +144,7 @@
       "objet": "Demande de subvention",
       "famille": 6,
       "resume": "Le conseil décide de ne pas donner suite à la demande de subvention pour la course cycliste « La ronde du bassin de Gannat ».",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6,
       "seance": "2019-02-12"
@@ -364,7 +364,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 12,
       "seance": "2019-06-28"
@@ -592,10 +592,8 @@
   ],
   "ecartes": [
     "2019-6 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 11 : porte sur une personne, compté sans objet ni résumé",
     "page 12 : porte sur une personne, compté sans objet ni résumé",
-    "page 12 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 16 : porte sur une personne, compté sans objet ni résumé",
     "page 20 : porte sur une personne, compté sans objet ni résumé",
     "page 20 : décompte des voix absent de la lecture de Tesseract, retiré"

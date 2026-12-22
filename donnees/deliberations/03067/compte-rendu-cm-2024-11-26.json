@@ -59,7 +59,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -84,7 +84,6 @@
   ],
   "ecartes": [
     "DCM20241126_23 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

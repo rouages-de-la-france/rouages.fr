@@ -23,7 +23,7 @@
       "objet": "Convention de participation aux charges de fonctionnement des écoles de Marcigny",
       "famille": 7,
       "resume": "Le conseil refuse de signer la convention proposée par la commune de Marcigny et demande des explications concernant les écoles privées.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -59,16 +59,14 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     }
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : l'intitulé nomme quelqu'un, retiré",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

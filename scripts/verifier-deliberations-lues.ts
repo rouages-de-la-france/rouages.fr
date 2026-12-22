@@ -211,6 +211,13 @@ const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/del
 ]);
 ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numéros : la liste reste sans date, donc écartée');
 
+// Un résultat se dit avec d'autres mots que « adopté » et « rejeté » ; un décompte confirmé le dit aussi.
+const resultatDe = (x: Partial<z.infer<typeof Delib>>, page: string) => controler([lu({ numero: '', resume: '', pour: null, contre: null, abstention: null, ...x })], [page], new Set()).deliberations[0].resultat;
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité du loyer.') === 'rejetee', 'un refus se confirme par « refuse »');
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
+ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
+ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
 // Un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) : chaque délibération a la sienne.
 const annuel = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
   sansDate(doc('proces-verbal', 'annee', [...numeros(['1/2024'], 1).map((x) => ({ ...x, seance: '2024-01-15' })), ...numeros(['2/2024'], 3).map((x) => ({ ...x, seance: '2024-03-20' })), ...numeros(['3/2024'], 4)])),

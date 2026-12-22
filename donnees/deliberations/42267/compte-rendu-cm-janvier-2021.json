@@ -68,7 +68,7 @@
       "objet": "Ouverture par anticipation d’un crédit budgétaire pour la section d’investissement 2021-Achat purificateurs d’air",
       "famille": 6,
       "resume": "Le conseil, à la majorité, refuse d’engager la dépense d’acquisition de purificateurs d’air.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -86,7 +86,7 @@
       "objet": "Choix énergie verte groupement achat électricité et gaz",
       "famille": 0,
       "resume": "Le conseil refuse, à la majorité, d’intégrer une part d’énergie verte dans les futurs marchés d’achat groupés d’électricité et de gaz coordonnés par le SIEL TE Loire pour la période du 1er/07/2021 au 31/12/2024.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -138,8 +138,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

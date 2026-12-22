@@ -14,7 +14,7 @@
       "objet": "Choix de l’architecte pour l’agrandissement de l’accueil de loisirs",
       "famille": 0,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "retiree",
       "voix": null,
       "page": 1
     },
@@ -23,7 +23,7 @@
       "objet": "Modification du tableau des effectifs",
       "famille": 3,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "retiree",
       "voix": null,
       "page": 1
     },
@@ -32,7 +32,7 @@
       "objet": "Création d’un poste d’adjoint technique contractuel",
       "famille": 3,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "retiree",
       "voix": null,
       "page": 1
     },
@@ -155,9 +155,6 @@
     }
   ],
   "ecartes": [
-    "16.03.2023/001 : résultat « retiree » absent de la lecture de Tesseract, retiré",
-    "16.03.2023/002 : résultat « retiree » absent de la lecture de Tesseract, retiré",
-    "16.03.2023/003 : résultat « retiree » absent de la lecture de Tesseract, retiré",
     "16.03.2023/010 : numéro absent de la lecture de Tesseract, retiré",
     "16.03.2023/012 : numéro absent de la lecture de Tesseract, retiré",
     "16.03.2023/012 : intitulé introuvable dans la lecture de Tesseract, retiré",

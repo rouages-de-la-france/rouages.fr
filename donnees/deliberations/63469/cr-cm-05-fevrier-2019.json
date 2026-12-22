@@ -77,7 +77,7 @@
       "objet": "SIEG",
       "famille": 7,
       "resume": "Le conseil refuse le transfert au SIEG de la compétence du déploiement des bornes de recharge de véhicules électriques.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     }
@@ -85,7 +85,6 @@
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

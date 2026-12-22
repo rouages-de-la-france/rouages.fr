@@ -68,7 +68,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -84,7 +84,6 @@
   ],
   "ecartes": [
     "6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "8 : porte sur une personne, compté sans objet ni résumé",
-    "8 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "8 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -104,7 +104,7 @@
       "objet": "Créance irrécouvrable",
       "famille": 6,
       "resume": "Le conseil n’accepte pas d’admettre en non valeur la créance irrécouvrable présentée.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -156,7 +156,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

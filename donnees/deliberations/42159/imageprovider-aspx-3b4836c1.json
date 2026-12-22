@@ -104,7 +104,7 @@
       "objet": "Proposition d’acquérir des parcelles situées au lieudit « La Berthe »",
       "famille": 2,
       "resume": "Le conseil décide de ne pas donner suite à la proposition d’acquérir des parcelles situées au lieudit « La Berthe ».",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -155,7 +155,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé"

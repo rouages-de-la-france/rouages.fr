@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -23,7 +23,7 @@
       "objet": "Détermination du nombre d'adjoints",
       "famille": 4,
       "resume": "Le conseil fixe à quatre le nombre d'adjoints au maire.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         15,
         0,
@@ -45,7 +45,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 4
     },
@@ -70,13 +70,10 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé",
     "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"

@@ -32,7 +32,7 @@
       "objet": "Demandes de subvention : Jeunesse en Plein Air",
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention de Jeunesse en Plein Air.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -41,7 +41,7 @@
       "objet": "Demandes de subvention : Association des donneurs de sang de St-Symphorien-de-Lay",
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention de l'association des donneurs de sang de St-Symphorien-de-Lay.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -50,7 +50,7 @@
       "objet": "Demandes de subvention : Lire et faire lire",
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention de l'association Lire et faire lire.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -110,9 +110,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

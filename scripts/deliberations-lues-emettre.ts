@@ -892,15 +892,18 @@ export function controler(
       if (ok) voix = [d.pour, d.contre, d.abstention];
       else ecartes.push(`${etiquette} : décompte des voix absent de la lecture de Tesseract, retiré`);
     }
+    // Les mots par lesquels un conseil dit ce résultat : un refus s'écrit plus souvent « refuse » ou « avis défavorable » que « rejeté ».
     const temoins: Record<DelibLue['resultat'], RegExp> = {
-      unanimite: /unanimit/,
-      adoptee: /adopt|approuv/,
-      rejetee: /rejet/,
-      retiree: /retir|retrait/,
+      unanimite: /unanim/,
+      adoptee: /adopt|approuv|accept|valid|autoris|majorit|\bdecid|accord|(?<!de)favorable/,
+      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b/,
+      retiree: /retir|retrait|report|ajourn|differe|\bsurs/,
       non_indique: /./,
     };
     let resultat = d.resultat;
-    if (!temoins[resultat].test(texte)) {
+    // Un décompte confirmé dit le résultat à lui seul.
+    const parVoix = voix && ((resultat === 'adoptee' && voix[0] > voix[1]) || (resultat === 'rejetee' && voix[0] < voix[1]));
+    if (!parVoix && !temoins[resultat].test(texte)) {
       ecartes.push(`${etiquette} : résultat « ${resultat} » absent de la lecture de Tesseract, retiré`);
       resultat = 'non_indique';
     }

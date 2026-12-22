@@ -41,7 +41,7 @@
       "objet": "PLUi AVIS DES CONSEILS MUNICIPAUX SUR LE PROJET ARRÊTÉ.",
       "famille": 1,
       "resume": "Le conseil émet un avis défavorable sur le projet arrêté de PLUi.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -74,7 +74,6 @@
     }
   ],
   "ecartes": [
-    "1 : l'intitulé nomme quelqu'un, retiré",
-    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "1 : l'intitulé nomme quelqu'un, retiré"
   ]
 }

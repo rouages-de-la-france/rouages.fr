@@ -50,7 +50,7 @@
       "objet": "Subvention de la Région pour les arceaux de vélos",
       "famille": 6,
       "resume": "Le conseil refuse de monter un dossier de demande de subvention à la Région pour l'achat d'arceaux de vélos et des équipements annexes.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 8
     },
@@ -83,7 +83,6 @@
     }
   ],
   "ecartes": [
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

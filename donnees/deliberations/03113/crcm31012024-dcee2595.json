@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -23,14 +23,12 @@
       "objet": "LIGNE DE TRESORERIE CREDIT AGRICOLE",
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du Crédit Agricole une ligne de trésorerie de 75 000 € pour 12 mois, avec 150 € de frais de dossier.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -68,7 +68,7 @@
       "objet": "Subvention pour l’Ukraine",
       "famille": 6,
       "resume": "Le conseil refuse une aide financière de la commune pour les réfugiés ukrainiens, sollicitée par Roannais Agglomération.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -91,7 +91,5 @@
       "page": 7
     }
   ],
-  "ecartes": [
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

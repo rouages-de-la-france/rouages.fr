@@ -104,7 +104,7 @@
       "objet": "Demande de parrainage au Téléthon de Montagny",
       "famille": 7,
       "resume": "Le conseil ne donne pas suite à la demande de parrainage au Téléthon de Montagny.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 10
     },
@@ -122,7 +122,6 @@
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 5 : porte sur une personne, compté sans objet ni résumé",
     "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : porte sur une personne, compté sans objet ni résumé",
-    "page 10 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 7 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

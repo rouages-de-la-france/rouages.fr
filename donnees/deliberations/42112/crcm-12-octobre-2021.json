@@ -41,7 +41,7 @@
       "objet": "Modification simplifiée du PLU",
       "famille": 1,
       "resume": "Le conseil estime que la commune ne peut pas investir dans une modification simplifiée du PLU pour repérer les bâtiments pouvant changer de destination, d'un coût estimé entre 2 500 et 3 000 € HT.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -50,14 +50,12 @@
       "objet": "Panneau Pocket",
       "famille": 4,
       "resume": "Le conseil décide de ne pas opter pour l'application Panneau Pocket, redondante avec le site internet de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

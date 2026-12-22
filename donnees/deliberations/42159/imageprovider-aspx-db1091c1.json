@@ -23,7 +23,7 @@
       "objet": "travaux d'aménagement des abords et voiries de la nouvelle école",
       "famille": 0,
       "resume": "Le conseil décide de reconsidérer le projet d'aménagement des abords et voiries de la nouvelle école et de ne pas autoriser le maire à signer le marché.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -104,7 +104,7 @@
       "objet": "dissolution du Syndicat Intercommunal de Gestion des Stations Réemettrices de Télévision de Noirétable et St Just en Chevalet",
       "famille": 4,
       "resume": "Le conseil décide de ne pas accepter la dissolution du Syndicat Intercommunal de Gestion des Stations Réemettrices de Télévision, prévue dans le Schéma départemental de coopération intercommunale.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -173,9 +173,7 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

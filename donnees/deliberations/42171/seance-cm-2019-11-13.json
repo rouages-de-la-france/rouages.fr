@@ -41,7 +41,7 @@
       "objet": "Barrage de Villerest",
       "famille": 6,
       "resume": "Le conseil refuse une prochaine augmentation de la contribution au Syndicat du Barrage de Villerest, passée de 15% à 18%, et privilégie une diminution des charges de fonctionnement.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -56,7 +56,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

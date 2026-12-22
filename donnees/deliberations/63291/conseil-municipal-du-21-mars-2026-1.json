@@ -14,7 +14,7 @@
       "objet": "FIXATION DU NOMBRE D’ADJOINTS",
       "famille": 4,
       "resume": "Le conseil fixe à 5 le nombre d'adjoints au maire.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     },
@@ -23,13 +23,10 @@
       "objet": "INDEMNITES DU MAIRE ET DES ADJOINTS",
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l'indice brut 1027, à 55 % pour le maire, 20 % pour chacun des adjoints et 5,7 % pour les conseillers municipaux avec délégation.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 4
     }
   ],
-  "ecartes": [
-    "26/028 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "26/030 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

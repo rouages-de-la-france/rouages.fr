@@ -50,7 +50,7 @@
       "objet": "Demande de subvention de l’Association Sportive de Boyer Nandax Vougy",
       "famille": 6,
       "resume": "Le conseil refuse la subvention demandée par l’Association Sportive de Boyer Nandax Vougy pour l’organisation d’un tournoi les 24 et 25 août 2019.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -82,7 +82,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

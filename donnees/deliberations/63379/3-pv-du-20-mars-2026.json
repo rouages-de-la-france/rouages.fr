@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -23,7 +23,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -32,7 +32,7 @@
       "objet": "Vote de l'assemblée pour déterminer le nombre d'adjoints",
       "famille": 4,
       "resume": "Le conseil fixe à 3 le nombre d'adjoints.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -50,19 +50,15 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     }
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "10/2026 : porte sur une personne, compté sans objet ni résumé",
-    "10/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "11/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "12/2026 : porte sur une personne, compté sans objet ni résumé",
-    "13/2026 : porte sur une personne, compté sans objet ni résumé",
-    "13/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "13/2026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

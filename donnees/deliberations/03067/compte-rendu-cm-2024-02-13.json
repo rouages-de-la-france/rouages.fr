@@ -95,7 +95,7 @@
       "objet": "Demande subvention exceptionnelle Refuge du Charolais",
       "famille": 6,
       "resume": "Le conseil donne un avis défavorable à l’aide financière de 500 € sollicitée par le Syndicat Intercommunal du Charolais (Refuge-Fourrière).",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -111,7 +111,6 @@
   ],
   "ecartes": [
     "DCM20240213_04 : porte sur une personne, compté sans objet ni résumé",
-    "DCM20240213_06 : le résumé nomme quelqu'un, retiré",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "DCM20240213_06 : le résumé nomme quelqu'un, retiré"
   ]
 }

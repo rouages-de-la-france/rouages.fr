@@ -113,7 +113,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 11
     },
@@ -122,7 +122,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 12
     }
@@ -130,8 +130,6 @@
   "ecartes": [
     "51/2023 : porte sur une personne, compté sans objet ni résumé",
     "61/2023 : porte sur une personne, compté sans objet ni résumé",
-    "61/2023 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 12 : porte sur une personne, compté sans objet ni résumé",
-    "page 12 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 12 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

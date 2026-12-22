@@ -41,7 +41,7 @@
       "objet": "Choix de la version pour le passage en éclairage LED du bourg",
       "famille": 7,
       "resume": "Le conseil choisit l'option de LED qui permet une atténuation de l'éclairage et non une extinction totale.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -50,15 +50,13 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
     "9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "10 : porte sur une personne, compté sans objet ni résumé",
-    "10 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

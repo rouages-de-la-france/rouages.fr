@@ -59,7 +59,7 @@
       "objet": "TRANSFERT DU MULTI ACCUEIL A ROANNAIS AGGLOMÉRATION – AVIS DU CONSEIL MUNICIPAL",
       "famille": 7,
       "resume": "Le conseil décide de ne pas transférer dans l'immédiat le multi accueil « Le Jardin aux Câlins » à Roannais Agglomération.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -68,7 +68,7 @@
       "objet": "TRANSFERT DU RELAIS ASSISTANTES MATERNELLES DE L’OUEST ROANNAIS à ROANNAIS AGGLOMÉRATION AVIS DU CONSEIL MUNICIPAL",
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au transfert du Relais Assistantes Maternelles de l'Ouest Roannais à Roannais Agglomération au 1er janvier 2014.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     },
@@ -100,8 +100,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

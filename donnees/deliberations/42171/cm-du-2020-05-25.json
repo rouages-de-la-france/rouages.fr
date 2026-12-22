@@ -14,7 +14,7 @@
       "objet": "Détermination du nombre d'adjoints",
       "famille": 4,
       "resume": "Le conseil fixe le nombre d'adjoints à 2.",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
@@ -23,7 +23,7 @@
       "objet": "Délégations de fonctions au Maire",
       "famille": 4,
       "resume": "Le conseil délègue au maire plusieurs compétences pour le mandat, dont la réalisation des emprunts dans la limite de 300 000 € annuels, les lignes de trésorerie jusqu'à 300 000 € par année civile, les contrats d'assurance, les actions en justice et l'embauche du personnel non-titulaire.",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
@@ -110,8 +110,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",

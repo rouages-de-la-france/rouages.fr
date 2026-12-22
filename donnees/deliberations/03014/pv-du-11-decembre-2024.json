@@ -32,7 +32,7 @@
       "objet": "Etude agrivoltaïque sur la commune d'Avrilly",
       "famille": 7,
       "resume": "Le conseil n'est pas favorable à la démarche agrivoltaïque et refuse que le bureau d'étude SOLATERRA contacte les exploitants ou les propriétaires de terrains agricoles de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -106,7 +106,6 @@
   ],
   "ecartes": [
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]

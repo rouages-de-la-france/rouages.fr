@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         10,
         0,
@@ -40,7 +40,7 @@
       "objet": "COMPETENCE URBANISME",
       "famille": 1,
       "resume": "Le conseil s’oppose au transfert de la compétence planification à la Communauté de communes Thiers Dore et Montagne.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         10,
         0,
@@ -53,7 +53,7 @@
       "objet": "DROIT DE PREFERENCE PARCELLE AD38",
       "famille": 2,
       "resume": "Le conseil autorise le maire à acquérir la parcelle AD38 pour un montant de 2 000€ et à acquitter les frais de cette acquisition pour 330€.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         10,
         0,
@@ -63,9 +63,6 @@
     }
   ],
   "ecartes": [
-    "01 : porte sur une personne, compté sans objet ni résumé",
-    "01 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "03 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "04 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "01 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

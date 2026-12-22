@@ -32,7 +32,7 @@
       "objet": "Révision tarif assainissement",
       "famille": 6,
       "resume": "Le conseil refuse de revoir les tarifs d'assainissement et les maintient à 1.33 € HT pour la redevance et 40.90 € HT pour le forfait raccordement.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -66,7 +66,6 @@
   ],
   "ecartes": [
     "D50.2024 : porte sur une personne, compté sans objet ni résumé",
-    "D512024 : porte sur une personne, compté sans objet ni résumé",
-    "D522024 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "D512024 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

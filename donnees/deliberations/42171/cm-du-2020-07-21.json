@@ -41,7 +41,7 @@
       "objet": "Centrale d'enrobage de bitume à chaud. Installation temporaire",
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable à l'installation provisoire d'une centrale d'enrobage à chaud sur le site d'une carrière de St Marcel de Félines.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -75,7 +75,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : l'intitulé nomme quelqu'un, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]

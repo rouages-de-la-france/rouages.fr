@@ -14,7 +14,7 @@
       "objet": "Détermination du nombre d’adjoints",
       "famille": 4,
       "resume": "Le conseil crée 3 postes d'adjoints au maire.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         15,
         0,
@@ -23,7 +23,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

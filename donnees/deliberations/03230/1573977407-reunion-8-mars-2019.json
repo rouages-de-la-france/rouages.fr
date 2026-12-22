@@ -95,7 +95,7 @@
       "objet": "Motion Association des Maires Ruraux sur le réchauffement climatique",
       "famille": 8,
       "resume": "Le conseil ne valide pas la motion de l'Association des Maires Ruraux sur le réchauffement climatique.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -104,13 +104,10 @@
       "objet": "Association les papillons blancs : subvention",
       "famille": 6,
       "resume": "Le conseil refuse une subvention à l'association les papillons blancs.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -14,7 +14,7 @@
       "objet": "Délibération pour ordre de service",
       "famille": 0,
       "resume": "Le conseil approuve la mise en route de la tranche 3 des travaux de l'église.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -122,19 +122,17 @@
       "objet": "Implantation du city stade",
       "famille": 7,
       "resume": "Le conseil choisit d'implanter le city stade à la cure.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 4
     }
   ],
   "ecartes": [
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

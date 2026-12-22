@@ -14,7 +14,7 @@
       "objet": "INTERVENTION MEMBRES COLLECTIF « TARIFICATION EQUITABLE DES ORDURES MENAGERES",
       "famille": 7,
       "resume": "Après vote, la majorité n’ayant pas été obtenue, le sujet de la tarification des ordures ménagères ne sera pas représenté devant le conseil communautaire comme le souhaitait le collectif.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -68,7 +68,7 @@
       "objet": "PROPOSITION MUTUELLE COMMUNALE",
       "famille": 7,
       "resume": "La majorité des conseillers ne souhaite pas donner suite à la convention de partenariat avec l’association MUTCOM pour une mutuelle communale.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     },
@@ -128,8 +128,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "5 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

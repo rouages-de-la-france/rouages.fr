@@ -122,7 +122,7 @@
       "objet": "acheter un lamier",
       "famille": 6,
       "resume": "Le conseil décide de ne pas acheter un lamier.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -202,7 +202,6 @@
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -23,7 +23,7 @@
       "objet": "Parcelles A744-A745",
       "famille": 2,
       "resume": "Le conseil ne souhaite pas acquérir les parcelles A744 et A745, adjacentes à des parcelles de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -50,7 +50,7 @@
       "objet": "Call me CC",
       "famille": 8,
       "resume": "Le conseil ne donnera pas suite au devis Call me CC.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -64,8 +64,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

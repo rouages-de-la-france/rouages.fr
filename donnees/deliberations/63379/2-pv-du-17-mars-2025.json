@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -68,17 +68,15 @@
       "objet": "Approbation du CFU 2024 et affectation des résultats",
       "famille": 6,
       "resume": "Le conseil approuve le CFU 2024, avec un déficit de 49063,52 € en investissement et un excédent de 59 471,82 € en fonctionnement, ainsi que l’affectation du résultat.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     }
   ],
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

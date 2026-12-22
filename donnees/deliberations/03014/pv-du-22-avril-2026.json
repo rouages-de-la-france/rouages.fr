@@ -50,7 +50,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -77,7 +77,7 @@
       "objet": "Proposition déchets verts",
       "famille": 7,
       "resume": "Le conseil refuse de créer un ramassage des déchets verts à domicile.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     }
@@ -85,9 +85,7 @@
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

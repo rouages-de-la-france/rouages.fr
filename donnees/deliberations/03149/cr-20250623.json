@@ -32,7 +32,7 @@
       "objet": "Devis pour le bornage de plusieurs parcelles",
       "famille": 2,
       "resume": "Le conseil décide de ne pas prendre en charge le bornage des parcelles ZA 72, ZA 349, ZA 74 et ZA 75, d’un montant de 1200 € TTC ; le dossier est laissé en attente.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -41,7 +41,7 @@
       "objet": "Devis pour la rue de Damignon",
       "famille": 7,
       "resume": "Le devis de 1806.24 € HT pour la reprise du busage rue de Damignon n’est pas accepté ; le fossé va être curé par la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -58,8 +58,6 @@
   "ecartes": [
     "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

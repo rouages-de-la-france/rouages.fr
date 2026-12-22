@@ -41,7 +41,7 @@
       "objet": "Logement communal situé au 1er étage de l'ancienne mairie",
       "famille": 2,
       "resume": "Le conseil fixe à 390 € par mois le nouveau loyer de l'appartement communal situé au 1er étage de l'ancienne mairie.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     },
@@ -55,7 +55,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

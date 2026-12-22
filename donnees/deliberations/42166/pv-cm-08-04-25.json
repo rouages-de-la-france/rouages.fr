@@ -27,7 +27,7 @@
       "objet": "DEMANDES DE SUBVENTION",
       "famille": 6,
       "resume": "Le conseil refuse d'attribuer une subvention aux 4 demandes reçues d’établissements scolaires et d’associations.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         10,
         0,
@@ -126,7 +126,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "2025-008 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2025-009 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2025-010 : décompte des voix absent de la lecture de Tesseract, retiré",

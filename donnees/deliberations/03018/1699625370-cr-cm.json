@@ -59,7 +59,7 @@
       "objet": "AVIS SUR LA VENTE D'UN PAVILLON LOCATIF PAR EVOLEA",
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à la vente par Evoléa du pavillon locatif social vacant situé au 16 allée des Tilleuls.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -101,7 +101,6 @@
     }
   ],
   "ecartes": [
-    "5 : porte sur une personne, compté sans objet ni résumé",
-    "6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

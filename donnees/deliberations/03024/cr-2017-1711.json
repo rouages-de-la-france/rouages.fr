@@ -32,13 +32,12 @@
       "objet": "DEMANDE DE DEPLACEMENT D’UN CONTAINER D’ORDURES MENAGERES",
       "famille": 7,
       "resume": "Le conseil répond défavorablement à la demande de déplacement d’un container à ordures ménagères.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     }
   ],
   "ecartes": [
-    "2 : porte sur une personne, compté sans objet ni résumé",
-    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

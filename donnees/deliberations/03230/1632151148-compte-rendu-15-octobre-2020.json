@@ -77,7 +77,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -151,7 +151,6 @@
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",
-    "5 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "6 : l'intitulé nomme quelqu'un, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]

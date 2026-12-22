@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -23,7 +23,7 @@
       "objet": "Détermination du nombre d’adjoints au maire",
       "famille": 4,
       "resume": "Le conseil fixe à cinq le nombre des adjoints au maire.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 5
     },
@@ -32,7 +32,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 4
     },
@@ -41,19 +41,15 @@
       "objet": "Délégations consenties par le conseil municipal au Maire",
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, quatorze attributions, dont les marchés dont les crédits sont inscrits au budget et les lignes de trésorerie jusqu'à 500 000 €.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 6
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "2020-023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-023 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2020-024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-024 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "2020-024 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

@@ -95,7 +95,7 @@
       "objet": "Aide aux victimes de St Barthélémy et St Martin",
       "famille": 6,
       "resume": "Le conseil refuse de verser une subvention aux communes de St Barthélémy et St Martin.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 9
     }
@@ -103,7 +103,6 @@
   "ecartes": [
     "page 5 : porte sur une personne, compté sans objet ni résumé",
     "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : porte sur une personne, compté sans objet ni résumé",
-    "page 9 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 8 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

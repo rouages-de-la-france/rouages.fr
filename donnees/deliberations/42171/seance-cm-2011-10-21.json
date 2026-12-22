@@ -23,7 +23,7 @@
       "objet": "SIEL",
       "famille": 4,
       "resume": "Le conseil décide de ne pas donner suite pour l’instant à la proposition du SIEL sur la compétence Etude Prospective et Aménagement du Territoire dans le domaine des réseaux secs.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -55,7 +55,5 @@
       "page": 1
     }
   ],
-  "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

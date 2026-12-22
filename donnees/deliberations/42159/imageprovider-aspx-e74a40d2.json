@@ -212,7 +212,7 @@
       "objet": "« Doit-on siéger à Loire Forez Agglomération ? »",
       "famille": 4,
       "resume": "Le conseil maintient, à bulletins secrets, sa position de ne pas siéger à Loire Forez Agglomération.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -239,7 +239,7 @@
       "objet": "Demande de subvention d'une société de chasse privée « L'Echo du Haut-Forez »",
       "famille": 6,
       "resume": "Le conseil refuse d'allouer une subvention à une société de chasse privée, « L'Echo du Haut-Forez ».",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -258,8 +258,6 @@
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

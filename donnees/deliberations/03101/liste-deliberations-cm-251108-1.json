@@ -23,7 +23,7 @@
       "objet": "Autorisation anticipée d'investissement exercice 2026",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -68,7 +68,7 @@
       "objet": "Avis sur l'ouverture des magasins les dimanches de l'année 2026",
       "famille": 5,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -77,7 +77,7 @@
       "objet": "Avis sur l'ouverture les dimanches de décembre 2025 pour une entreprise",
       "famille": 5,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -113,7 +113,7 @@
       "objet": "Aliénation parcelle ZV n° 923 (partie) avenue de Bressolles : construction de cabinets médicaux",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -149,7 +149,7 @@
       "objet": "Emplois saisonniers durant l'année 2026",
       "famille": 3,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -164,14 +164,9 @@
     }
   ],
   "ecartes": [
-    "11 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "16 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "16 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "17 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "17 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "20 : porte sur une personne, compté sans objet ni résumé",
-    "21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "21 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "25 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "21 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

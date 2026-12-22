@@ -131,7 +131,7 @@
       "objet": "Divagation des animaux",
       "famille": 5,
       "resume": "Le conseil décide de ne pas donner suite à la proposition d'un cabinet vétérinaire de garder les animaux en divagation.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 12
     },
@@ -175,7 +175,6 @@
   "ecartes": [
     "38 : porte sur une personne, compté sans objet ni résumé",
     "39 : porte sur une personne, compté sans objet ni résumé",
-    "43 : porte sur une personne, compté sans objet ni résumé",
-    "page 12 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "43 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

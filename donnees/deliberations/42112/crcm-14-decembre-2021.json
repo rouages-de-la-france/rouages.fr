@@ -59,7 +59,7 @@
       "objet": "Capteurs de CO2 en milieu scolaire",
       "famille": 7,
       "resume": "Le conseil décide de ne pas acquérir de capteur de CO2 pour l'école.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -74,7 +74,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

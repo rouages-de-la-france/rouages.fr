@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -58,7 +58,6 @@
   "ecartes": [
     "DE_2025_041 : porte sur une personne, compté sans objet ni résumé",
     "DE_2025_041 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_041 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "DE_2025_042 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2025_043 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2025_044 : décompte des voix absent de la lecture de Tesseract, retiré"

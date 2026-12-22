@@ -79,7 +79,7 @@
       "objet": "Demande d’allégement de la charge locative de L’Etal Saint-Haonnois",
       "famille": 2,
       "resume": "Le conseil décide, à bulletins secrets, de ne pas octroyer de remise de loyers à L'Etal Saint-Haonnois.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -88,14 +88,12 @@
       "objet": "Demande de subvention des pompiers de Renaison pour l’édification d’une stèle",
       "famille": 6,
       "resume": "Le conseil ne donne pas de suite favorable à la demande de subvention des pompiers de Renaison pour l'édification d'une stèle.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     }
   ],
   "ecartes": [
-    "4 : l'intitulé nomme quelqu'un, retiré",
-    "7 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "7 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "4 : l'intitulé nomme quelqu'un, retiré"
   ]
 }

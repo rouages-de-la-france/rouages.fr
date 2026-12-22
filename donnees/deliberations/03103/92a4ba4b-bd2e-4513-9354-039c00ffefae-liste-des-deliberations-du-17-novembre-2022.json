@@ -203,7 +203,7 @@
       "objet": "Vente de bois",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "retiree",
       "voix": null,
       "page": 3
     },
@@ -266,7 +266,6 @@
     "2022.11.17/010 : porte sur une personne, compté sans objet ni résumé",
     "2022.11.17/011 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022.11.17/012 : porte sur une personne, compté sans objet ni résumé",
-    "2022.11.17/021 : résultat « retiree » absent de la lecture de Tesseract, retiré",
     "2022.11.17/025 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022.11.17/025 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]

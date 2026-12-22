@@ -113,7 +113,7 @@
       "objet": "Suggestion de bail à réhabilitation pour la cure",
       "famille": 2,
       "resume": "Les élus écartent la solution d'un bail à réhabilitation de la cure pour en faire des logements sociaux.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 8
     },
@@ -128,7 +128,6 @@
     }
   ],
   "ecartes": [
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

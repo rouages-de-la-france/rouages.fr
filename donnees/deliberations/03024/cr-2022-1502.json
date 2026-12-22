@@ -59,7 +59,7 @@
       "objet": "Présentation de la demande reçue pour l’achat par la commune d’une parcelle de terrain",
       "famille": 2,
       "resume": "Le conseil refuse l’acquisition de la parcelle cadastrée B 356, de 380 m².",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -101,7 +101,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

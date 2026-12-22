@@ -32,7 +32,7 @@
       "objet": "Délibération pour bénéficier des avantages liés à la zone F.R.R.",
       "famille": 6,
       "resume": "Le conseil refuse d'exonérer les nouvelles entreprises de la taxe foncière sur propriété bâtie.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -55,7 +55,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -50,7 +50,7 @@
       "objet": "DEMANDE DE DON",
       "famille": 6,
       "resume": "Le conseil refuse le soutien financier demandé par les sapeurs-pompiers de Montaigut-en-Combrailles pour leur manifestation en faveur d'Octobre Rose.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     },
@@ -75,7 +75,6 @@
   ],
   "ecartes": [
     "page 3 : l'intitulé nomme quelqu'un, retiré",
-    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

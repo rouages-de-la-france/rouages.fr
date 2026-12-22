@@ -32,7 +32,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -41,14 +41,12 @@
       "objet": "Photos aériennes",
       "famille": 8,
       "resume": "Le conseil refuse la proposition de commander des photos aériennes pour le site de Pradines, dont le coût serait de 540 €.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 7
     }
   ],
   "ecartes": [
-    "page 6 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 7 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -50,7 +50,7 @@
       "objet": "Fonds de Solidarité Logement (FSL)",
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à la participation financière volontaire au Fonds de Solidarité Logement, à hauteur de 1€ par habitant, sollicitée par le Conseil Départemental de l’Allier.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -59,14 +59,12 @@
       "objet": "Évènement festif et gratuit",
       "famille": 7,
       "resume": "Les élus refusent pour cette année la proposition d’une société d’organiser une animation itinérante dans la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     }
   ],
   "ecartes": [
-    "DCM20240918_19 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "DCM20240918_19 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

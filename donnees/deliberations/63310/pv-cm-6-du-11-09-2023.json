@@ -27,7 +27,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         6,
         0,
@@ -40,7 +40,7 @@
       "objet": "ÉTAT D’ASSIETTE 2024 - ONF",
       "famille": 2,
       "resume": "Le conseil accepte le programme de coupes 2024 proposé par l'ONF pour les forêts de La Dardie et de Frissonnet.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         6,
         0,
@@ -59,8 +59,6 @@
     }
   ],
   "ecartes": [
-    "02 : porte sur une personne, compté sans objet ni résumé",
-    "02 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "03 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "02 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

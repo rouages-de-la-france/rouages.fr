@@ -32,7 +32,7 @@
       "objet": "Validation du devis pour l'achat d'une saleuse",
       "famille": 0,
       "resume": "Le conseil valide l'achat d'une saleuse à la société Crozet, pour un montant de 9782 € HT ; un conseiller s'abstient.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -48,7 +48,6 @@
   ],
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "6 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "7 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

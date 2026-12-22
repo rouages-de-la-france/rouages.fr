@@ -32,14 +32,13 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

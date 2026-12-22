@@ -14,7 +14,7 @@
       "objet": "Avis sur l'ouverture des magasins les dimanches pur l'année 2025",
       "famille": 5,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -23,7 +23,7 @@
       "objet": "Avis ouverture les dimanches du mois de décembre pour une entreprise",
       "famille": 5,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -48,9 +48,7 @@
   ],
   "ecartes": [
     "9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "10 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "date de séance 2024-10-12 absente de la lecture de Tesseract, retirée"
   ]
 }

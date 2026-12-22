@@ -32,7 +32,7 @@
       "objet": "Demandes de rendez-vous",
       "famille": 7,
       "resume": "Les élus donnent un avis défavorable aux demandes de rendez-vous de deux sociétés sur l’agrivoltaïsme et le développement d’énergies renouvelables.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -41,7 +41,7 @@
       "objet": "Conseil Départemental de l’Allier : démarche d’accompagnement allocataire du RSA",
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à la proposition du Conseil Départemental de l’Allier d’accueillir des bénéficiaires du RSA au sein de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -59,14 +59,10 @@
       "objet": "AMFR03",
       "famille": 4,
       "resume": "Le conseil refuse d’adhérer à l’AMFR03.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

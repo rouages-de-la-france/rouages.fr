@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -59,7 +59,7 @@
       "objet": "PROJET ALIMENTAIRE TERRITORIAL",
       "famille": 6,
       "resume": "Le conseil décide de prolonger l'expérimentation du projet alimentaire territorial, dont la convention annuelle est à renouveler au 1er janvier 2027.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 5
     },
@@ -83,8 +83,6 @@
     }
   ],
   "ecartes": [
-    "001/02.09.2026 : porte sur une personne, compté sans objet ni résumé",
-    "001/02.09.2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "006/02.09.2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "001/02.09.2026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

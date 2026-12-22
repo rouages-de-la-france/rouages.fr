@@ -14,7 +14,7 @@
       "objet": "Climatisation à la bibliothèque",
       "famille": 7,
       "resume": "Le conseil décide de ne pas donner suite au projet de climatisation à la bibliothèque, vu le temps d'utilisation faible du local.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -173,7 +173,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "77/2021 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

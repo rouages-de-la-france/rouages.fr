@@ -23,7 +23,7 @@
       "objet": "VOTE des TAUX d’IMPOSITION pour 2009",
       "famille": 6,
       "resume": "Le conseil maintient les taux d'imposition : 7.17 % pour la taxe d'habitation, 15.22 % pour le foncier bâti et 44.40 % pour le foncier non bâti.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -32,7 +32,7 @@
       "objet": "SUBVENTIONS 2009 (article 6574 – crédits prévus 5 500 €)",
       "famille": 6,
       "resume": "Le conseil fixe les subventions attribuées pour 2009, dont 2 690.00 € au CCAS de Pouilly, 707.00 € au Sou des écoles et 550.00 € au Comité de Jumelage.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -41,7 +41,7 @@
       "objet": "ADMISSION EN NON VALEUR",
       "famille": 6,
       "resume": "Le conseil admet en non-valeur la somme de 32.24 € due au titre de droits de place de l'année 2005.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -50,7 +50,7 @@
       "objet": "URBANISME – DÉCLARATIONS DE CLÔTURE",
       "famille": 1,
       "resume": "Le conseil décide de soumettre l'édification des clôtures à déclaration préalable.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -68,7 +68,7 @@
       "objet": "SINISTRE LAMPADAIRE PLACE DE L’ÉGLISE – REMBOURSEMENT PAR ASSURANCE",
       "famille": 6,
       "resume": "Le conseil accepte l'indemnisation de 7 542.70 € proposée par GROUPAMA pour un poteau d'éclairage public endommagé par un véhicule place de l'Eglise.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
@@ -77,17 +77,10 @@
       "objet": "ROND POINT DE LA BUCHE – CONVENTION POUR LE RÉSEAU D’ÉCLAIRAGE PUBLIC",
       "famille": 7,
       "resume": "Le conseil autorise la convention avec le Département de la Loire et le S.I.E.L. pour l'éclairage public du carrefour entre la RD 9 et la RD 18, dont les travaux sont estimés à 50 548 € H.T.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

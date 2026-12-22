@@ -50,7 +50,7 @@
       "objet": "CCAS – BUDGET ANNEXE",
       "famille": 4,
       "resume": "Le conseil refuse, par un avis défavorable, la dissolution du centre communal d'action sociale.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -95,7 +95,7 @@
       "objet": "INTERNET – POINTS WIFI",
       "famille": 7,
       "resume": "Le conseil refuse de donner suite à la mise à disposition d'un accès gratuit à Internet en Wifi à proximité de la mairie.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -110,8 +110,6 @@
     }
   ],
   "ecartes": [
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "9 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -23,14 +23,12 @@
       "objet": "Facturation eau/assainissement 2020-2021",
       "famille": 6,
       "resume": "Le conseil vote pour faire un avoir sur l'abonnement de l'assainissement sur la prochaine facture des habitants du Bouchet.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
-    "II : porte sur une personne, compté sans objet ni résumé",
-    "II : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "IV : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "II : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -23,7 +23,7 @@
       "objet": "CHARTE ZERO PESTICIDE",
       "famille": 7,
       "resume": "Le conseil ne met pas en place pour le moment la charte zéro pesticide.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -64,7 +64,5 @@
       "page": 1
     }
   ],
-  "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

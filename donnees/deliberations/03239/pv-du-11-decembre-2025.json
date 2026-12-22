@@ -77,7 +77,7 @@
       "objet": "2 demandes de subventions",
       "famille": 6,
       "resume": "Le conseil refuse les demandes de subventions de la MFR de Saligny-sur-Roudon et du CFA du Roannais à Mably.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -91,7 +91,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

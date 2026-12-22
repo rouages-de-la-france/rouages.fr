@@ -92,7 +92,7 @@
       "objet": "Demande de pose de panneaux publicitaires temporaires par une entreprise",
       "famille": 5,
       "resume": "Le conseil refuse la demande de pose de panneaux publicitaires temporaires d'une entreprise, étant donné que les entreprises locales paient une taxe sur la publicité.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 7
     }
@@ -100,7 +100,6 @@
   "ecartes": [
     "2026-039 : porte sur une personne, compté sans objet ni résumé",
     "2026-040 : porte sur une personne, compté sans objet ni résumé",
-    "2026-041 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "2026-041 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

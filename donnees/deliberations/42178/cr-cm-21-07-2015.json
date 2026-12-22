@@ -14,7 +14,7 @@
       "objet": "Compte-rendu de la réunion du 17 Juillet 2015 sur le projet de commune nouvelle « REGNY- PRADINES- ST VICTOR ».",
       "famille": 4,
       "resume": "Le conseil est opposé au projet de commune nouvelle « Pradines – Régny- St Victor-sur-Rhins ».",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -32,7 +32,7 @@
       "objet": "Délibération « Extension de la compétence » Enfance, jeunesse, emploi » pour la COPLER.",
       "famille": 4,
       "resume": "Le conseil n'adopte pas l'extension des compétences communautaires « Politique enfance, jeunesse et emploi ».",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -41,7 +41,7 @@
       "objet": "Délibération pour convention de mutualisation pour groupement d'achat de photocopieur.",
       "famille": 0,
       "resume": "Le conseil refuse d'adhérer au groupement de commande de photocopieurs avec la COPLER.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -65,9 +65,6 @@
     }
   ],
   "ecartes": [
-    "2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "3 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

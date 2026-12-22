@@ -86,7 +86,7 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 8
     },
@@ -95,14 +95,12 @@
       "objet": "Exonération de la taxe foncière pendant les 2 premières années",
       "famille": 6,
       "resume": "Le conseil émet un avis défavorable sur la réduction de l'exonération de la taxe foncière pour les propriétaires de maisons individuelles.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 8
     }
   ],
   "ecartes": [
-    "page 8 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 8 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

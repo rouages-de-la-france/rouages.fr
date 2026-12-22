@@ -32,7 +32,7 @@
       "objet": "Délibération relative aux délégations consenties au Maire par le Conseil Municipal.",
       "famille": 4,
       "resume": "Le conseil confie au maire des délégations pour la durée du mandat, dont les marchés d'un montant inférieur à 10 000 € et la vente de biens mobiliers jusqu'à 3 000 €.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 3
     },
@@ -41,7 +41,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 4
     },
@@ -50,7 +50,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 5
     },
@@ -59,7 +59,7 @@
       "objet": "",
       "famille": 4,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 6
     },
@@ -84,13 +84,9 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

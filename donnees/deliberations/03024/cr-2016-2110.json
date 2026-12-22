@@ -95,7 +95,7 @@
       "objet": "Questions diverses : refus pour la gratuité du repas de Noël des enfants",
       "famille": 6,
       "resume": "La gratuité du repas de Noël des enfants est refusée.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     }
@@ -104,7 +104,6 @@
     "4 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
-    "7 : l'intitulé nomme quelqu'un, retiré",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "7 : l'intitulé nomme quelqu'un, retiré"
   ]
 }

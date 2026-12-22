@@ -23,7 +23,7 @@
       "objet": "Tarification sociale de la cantine",
       "famille": 7,
       "resume": "Le conseil décide de ne pas rentrer dans le dispositif de tarification sociale de la cantine et de répondre au cas par cas aux difficultés des familles.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -65,7 +65,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -50,7 +50,7 @@
       "objet": "Règlement Général sur la Protection des Données (RGPD)",
       "famille": 4,
       "resume": "Le conseil refuse de recourir au service de protection des données proposé par l'Agence technique départementale de l'Allier, dont la contribution est de 350 €.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -155,7 +155,6 @@
     }
   ],
   "ecartes": [
-    "6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "17 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

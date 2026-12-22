@@ -68,7 +68,7 @@
       "objet": "Avis sur le projet du PADD du PLUI ( PADD Projet d'Aménagement de développement Durable)",
       "famille": 1,
       "resume": "Le conseil émet un avis défavorable sur le projet de PADD du PLUI, qu'il juge trop centralisé sur deux communes.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -82,7 +82,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

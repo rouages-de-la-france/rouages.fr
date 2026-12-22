@@ -95,14 +95,13 @@
       "objet": "Permis d'Aménager 00002",
       "famille": 1,
       "resume": "Le conseil ne souhaite pas prendre en charge les frais pour emmener l'électricité sur la parcelle du permis d'aménager.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -131,7 +131,7 @@
       "objet": "Gratuité de la salle d’animation rurale",
       "famille": 2,
       "resume": "Le conseil rejette la demande du Sou des écoles, qui sollicitait la gratuité de la salle d’animation rurale pour ses manifestations.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         3,
         9,
@@ -140,7 +140,5 @@
       "page": 15
     }
   ],
-  "ecartes": [
-    "page 15 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

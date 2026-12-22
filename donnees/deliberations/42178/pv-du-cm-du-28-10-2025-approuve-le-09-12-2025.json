@@ -50,7 +50,7 @@
       "objet": "Aménagement de la bibliothèque.",
       "famille": 0,
       "resume": "Le conseil refuse le lancement de l'étude d'un architecte pour la bibliothèque, proposée pour 2 772 € TTC.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 9
     },
@@ -65,7 +65,6 @@
     }
   ],
   "ecartes": [
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 9 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

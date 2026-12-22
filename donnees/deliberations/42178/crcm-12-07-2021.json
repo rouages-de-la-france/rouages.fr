@@ -50,7 +50,7 @@
       "objet": "Maison des Assistantes Maternelles : proposition d'études énergétiques du S.I.E.L.",
       "famille": 7,
       "resume": "Le conseil refuse l'assistance du SIEL pour des études énergétiques relatives à l'isolation de la future Maison des Assistantes Maternelles.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -73,7 +73,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

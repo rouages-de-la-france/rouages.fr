@@ -40,7 +40,7 @@
       "objet": "Conseil Départemental de la loire : fonds de solidarité logement",
       "famille": 6,
       "resume": "Le conseil n’est pas favorable à une participation de 0.22 € par habitant au fonds de solidarité logement, faute d’éléments sur l’utilisation de ce fonds.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         0,
         11,
@@ -85,7 +85,6 @@
     }
   ],
   "ecartes": [
-    "5 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

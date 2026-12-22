@@ -59,7 +59,7 @@
       "objet": "Délibération pour Comité d'Entraide du Roannais",
       "famille": 6,
       "resume": "Le CCAS refuse de verser une participation de 20 € au Comité d'Entraide du Roannais.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -110,7 +110,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

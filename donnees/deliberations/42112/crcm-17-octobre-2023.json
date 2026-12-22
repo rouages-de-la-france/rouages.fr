@@ -118,12 +118,10 @@
       "objet": "Proposition de rachat de la bétonnière thermique",
       "famille": 2,
       "resume": "La proposition de rachat de la bétonnière thermique à 300 € est refusée.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 7,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -47,7 +47,6 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

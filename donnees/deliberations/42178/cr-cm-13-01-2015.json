@@ -50,7 +50,7 @@
       "objet": "Demandes de subvention : Club handisport forézien",
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention du club handisport forézien.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -59,7 +59,7 @@
       "objet": "Demandes de subvention : Syndicats divers",
       "famille": 6,
       "resume": "Le conseil refuse la subvention demandée aux communes de l'arrondissement de Roanne en faveur de syndicats divers.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -102,8 +102,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

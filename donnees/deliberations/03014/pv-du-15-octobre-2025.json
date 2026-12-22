@@ -23,7 +23,7 @@
       "objet": "Intercommunalité - rapport de la CLECT du 23 septembre 2025 - Rétrocession partielle de la compétence facultative \"Développement de l'offre d'hébergements touristiques\" aux communes de Diou, Beaulon, Dompierre-sur-Besbre, Pierrefitte-sur-Loire et Avrilly au 1er août 2025",
       "famille": 6,
       "resume": "Le conseil refuse d'approuver le rapport établi par la CLECT.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -86,7 +86,7 @@
       "objet": "Participation aux frais d’ATSEM de l’école de Neuilly-en-Donjon",
       "famille": 7,
       "resume": "Le conseil refuse de payer la facture de participation calculée sur 3 élèves et demande à la commune de Neuilly-en-Donjon d'établir une nouvelle convention.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -95,15 +95,12 @@
       "objet": "ALCOM E",
       "famille": 7,
       "resume": "Le conseil refuse de conclure un contrat avec l'éco-organisme chargé de la réduction des mégots dans l'espace public.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -23,7 +23,7 @@
       "objet": "Modification de compétence « Aménagement touristique et gestion du plan d’eau de Le Donjon » des statuts de la Communauté des communes Le Donjon Val Libre",
       "famille": 4,
       "resume": "Le conseil refuse la modification des statuts de la Communauté de Communes Le Donjon Val Libre relative à l'aménagement touristique et à la gestion du plan d'eau du Donjon.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -41,7 +41,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -101,9 +101,7 @@
     }
   ],
   "ecartes": [
-    "2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "9 : porte sur une personne, compté sans objet ni résumé"

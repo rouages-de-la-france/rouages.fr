@@ -59,7 +59,7 @@
       "objet": "Fonds de concours SIEL : Diagnostic et restauration des ancrage des luminaires en façade",
       "famille": 7,
       "resume": "Le conseil n'approuve pas la participation prévisionnelle de la commune, de 1540 €, aux travaux de diagnostic et restauration des ancrages des luminaires en façade réalisés sous la maitrise d'ouvrage du SIEL.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -68,15 +68,13 @@
       "objet": "Proposition du SIEL pour l'installation d'une borne électrique",
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable à la proposition du SIEL d'installer une borne électrique, en raison du reste à charge annuel.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

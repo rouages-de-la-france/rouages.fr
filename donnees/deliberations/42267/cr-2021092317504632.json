@@ -32,7 +32,7 @@
       "objet": "Demande de subvention PEP42",
       "famille": 6,
       "resume": "Le conseil décide de ne pas octroyer de subvention à l’association PEP42.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -82,7 +82,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

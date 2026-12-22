@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -66,7 +66,6 @@
   ],
   "ecartes": [
     "001/27.07.2024 : porte sur une personne, compté sans objet ni résumé",
-    "001/27.07.2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "001/27.07.2024 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "001/27.07.2024 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

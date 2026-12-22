@@ -14,7 +14,7 @@
       "objet": "",
       "famille": 1,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -23,7 +23,7 @@
       "objet": "Emprunt",
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du CRCA un emprunt de 70 000 € pour l’achat d’une maison et un emprunt de 250 000 € pour la réhabilitation de la Salle d’Animation, au taux fixe de 4.07 % sur 20 ans.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": null,
       "page": 1
     },
@@ -66,8 +66,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

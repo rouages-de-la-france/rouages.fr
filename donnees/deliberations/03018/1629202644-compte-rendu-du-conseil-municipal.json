@@ -23,7 +23,7 @@
       "objet": "AVIS SUR LA VENTE D’UN LOGEMENT SOCIAL AU LOTISSEMENT",
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à la vente par Evoléa d'un pavillon locatif social vacant, qui risque de réduire de manière excessive le parc de logements sociaux de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -127,7 +127,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "2-28/01/2021 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }
