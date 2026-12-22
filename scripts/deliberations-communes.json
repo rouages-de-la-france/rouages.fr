@@ -114,6 +114,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1641912325-23-novembre-2021",
+   "1627388629-CM-du-25-juin-2021"
   ]
  },
  "03067": {
@@ -153,6 +157,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "20221020pv-cm_22afe1010ff1bdef12194fd8259c2a4f"
   ]
  },
  "03099": {
@@ -339,6 +346,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Compte-rendu-conseil-municipal-7-avril-2017"
   ]
  },
  "03201": {
@@ -378,7 +388,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms opaques, sur la page « Le conseil municipal » : la nature des documents est supposée"
+  "note": "noms opaques, sur la page « Le conseil municipal » : la nature des documents est supposée",
+  "sansLien": [
+   "normal_6af0d0088be28",
+   "normal_68678fca98048",
+   "normal_6aa65ee15cb8a"
+  ]
  },
  "03220": {
   "site": "https://www.saintbonnetderochefort.fr/",
@@ -608,7 +623,10 @@
    "les comptes rendus du conseil"
   ],
   "enHttps": true,
-  "note": "la page donne des liens en http ; le site les redirige en https sans « wp-content/uploads », d'où une erreur 404"
+  "note": "la page donne des liens en http ; le site les redirige en https sans « wp-content/uploads », d'où une erreur 404",
+  "sansLien": [
+   "CR-10.9.2026"
+  ]
  },
  "03288": {
   "site": "https://treignat-allier.weebly.com/",
@@ -716,6 +734,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1698141217-CM-5-JUIN",
+   "1731918769-Cm-du-27-septembre",
+   "1760348438-CM-du-29-septembre"
   ]
  },
  "03309": {
@@ -790,7 +813,10 @@
    "les procès-verbaux et comptes rendus du conseil",
    "la liste des délibérations de décembre 2026"
   ],
-  "garder": "/(?!99_|DM\\d+[_-]20|convention|DM_EAU|subventions|cm du 03 mars 2015)[^/]*$"
+  "garder": "/(?!99_|DM\\d+[_-]20|convention|DM_EAU|subventions|cm du 03 mars 2015)[^/]*$",
+  "sansLien": [
+   "cpte-rendu-07-07-2008"
+  ]
  },
  "42015": {
   "site": "http://www.belmontdelaloire.fr/",
@@ -915,7 +941,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(changy-info|trombinoscope|flash-info))[^/]*$"
+  "garder": "/(?![^/]*(changy-info|trombinoscope|flash-info))[^/]*$",
+  "sansLien": [
+   "6-octobre-2025site"
+  ]
  },
  "42054": {
   "site": "https://www.chatelneuf.fr/",
@@ -1130,7 +1159,10 @@
   "quoi": [
    "les comptes rendus, procès-verbaux et listes des délibérations"
   ],
-  "note": "beaucoup de fichiers sans date dans le nom (PV-1, CR-3, liste-délib-2…) : rien n’est écarté, la lecture dira quelles listes doublent un procès-verbal ; rien après avril 2024"
+  "note": "beaucoup de fichiers sans date dans le nom (PV-1, CR-3, liste-délib-2…) : rien n’est écarté, la lecture dira quelles listes doublent un procès-verbal ; rien après avril 2024",
+  "sansLien": [
+   "CR-12.02.2016-pour-affichage"
+  ]
  },
  "42112": {
   "site": "https://www.commune-de-jarnosse.fr/",
@@ -1140,7 +1172,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "la page des délibérations une par une est écartée"
+  "note": "la page des délibérations une par une est écartée",
+  "sansLien": [
+   "crcm_15_decembre_2020"
+  ]
  },
  "42118": {
   "site": "https://villagedelay.fr/fr/",
@@ -1150,7 +1185,10 @@
   "quoi": [
    "les documents du conseil municipal"
   ],
-  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes"
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes",
+  "sansLien": [
+   "5dd2646c3063da0f531d390dce71c99183cf501a"
+  ]
  },
  "42119": {
   "site": "https://www.leigneux.fr/",
@@ -1161,7 +1199,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/[^/]*crcm[^/]*$",
-  "note": "les comptes rendus sont sur la page d'accueil"
+  "note": "les comptes rendus sont sur la page d'accueil",
+  "sansLien": [
+   "20260327-crcm"
+  ]
  },
  "42120": {
   "site": "http://lentigny.fr/",
@@ -1191,7 +1232,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers opaques"
+  "note": "noms de fichiers opaques",
+  "sansLien": [
+   "7384f033e0796896da56dd5bfaf337ad27f57494"
+  ]
  },
  "42123": {
   "site": "https://www.ville-lorette.fr/",
@@ -1237,7 +1281,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?![^/]*(menu-))[^/]*$",
-  "note": "Années fautives dans plusieurs noms (« 2027 » pour 2026, « 2026 » pour 2025) : la date est à prendre dans le document. Page des listes écartée, les PV couvrent les mêmes séances."
+  "note": "Années fautives dans plusieurs noms (« 2027 » pour 2026, « 2026 » pour 2025) : la date est à prendre dans le document. Page des listes écartée, les PV couvrent les mêmes séances.",
+  "sansLien": [
+   "crdu-25-fevrier-2021"
+  ]
  },
  "42129": {
   "site": "https://www.maclas.fr/",
@@ -1354,7 +1401,13 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(feuillet|d.{1,2}lib.{1,2}rations_du|2024\\.pv_conseil|CR_du_CM_du_18_novembre_2011|2014_CR_DU_29_01_2015))[^/]*$",
-  "note": "Remonte à 2004."
+  "note": "Remonte à 2004.",
+  "sansLien": [
+   "CR_du_18_novembre_2011",
+   "cr.conseil_municipal25.02.2010",
+   "CR_du_20.01.2012",
+   "CR_du_14_octobre_2011"
+  ]
  },
  "42156": {
   "site": "https://www.neulise.fr/",
@@ -1374,7 +1427,11 @@
   "quoi": [
    "les procès-verbaux, les comptes rendus et les listes des délibérations"
   ],
-  "note": "toutes les adresses ont le même chemin (/imageProvider.aspx, le nom est dans le paramètre fn) : « garder » ne peut pas y écarter la quarantaine de recueils « délibs réglementaires »"
+  "note": "toutes les adresses ont le même chemin (/imageProvider.aspx, le nom est dans le paramètre fn) : « garder » ne peut pas y écarter la quarantaine de recueils « délibs réglementaires »",
+  "sansLien": [
+   "imageProvider.aspx?resource=1965&",
+   "imageProvider.aspx?resource=2662&"
+  ]
  },
  "42161": {
   "site": "https://www.notre-dame-de-boisset.fr/",
@@ -1384,7 +1441,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(bulletin|breves|convoc))[^/]*$"
+  "garder": "/(?![^/]*(bulletin|breves|convoc))[^/]*$",
+  "sansLien": [
+   "PV-02-04-2026"
+  ]
  },
  "42162": {
   "site": "http://www.mairieouches.fr/",
@@ -1438,7 +1498,11 @@
    "les procès-verbaux de 2017"
   ],
   "garder": "/(PV|Proces-verbal|Liste|COMPTE-RENDU|99_DE-PV|deliberations\\.pdf)[^/]*$",
-  "note": "Délibérations une par une écartées, dont quatre fichiers groupés d'avril-mai 2022 (Delib-04-2022…, Delib-05-2022…) : aucun PV daté de ces deux mois. Rien pour 2018 et 2021. Le 7 novembre 2023 a deux PV."
+  "note": "Délibérations une par une écartées, dont quatre fichiers groupés d'avril-mai 2022 (Delib-04-2022…, Delib-05-2022…) : aucun PV daté de ces deux mois. Rien pour 2018 et 2021. Le 7 novembre 2023 a deux PV.",
+  "sansLien": [
+   "PV-CM-11.03.2019-1",
+   "PV-31-012023"
+  ]
  },
  "42166": {
   "site": "http://www.parigny.fr/",
@@ -1548,7 +1612,11 @@
    "les comptes rendus de mai à novembre 2020",
    "les comptes rendus de 2013"
   ],
-  "note": "La page générale réunit 2016, 2017 et de 2019 à 2026 ; rien pour 2018"
+  "note": "La page générale réunit 2016, 2017 et de 2019 à 2026 ; rien pour 2018",
+  "sansLien": [
+   "conseil municipal du 30 septembre 2014",
+   "SEANCE_CM_2015-_12-_16"
+  ]
  },
  "42174": {
   "site": "https://commune-poncins.fr/",
@@ -1618,6 +1686,7 @@
   ],
   "garder": "/\\d+-(cm|pv)[^/]*$",
   "sansLien": [
+   "758-cm_2021_12_14",
    "225-cm_2012_09_14"
   ]
  },
@@ -1651,6 +1720,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "cr-conseil-municipal-2023-02-06",
    "pv-conseil-municipal-2025-03-03",
    "PV-CM-DU-27-04-2026"
   ]
@@ -1921,7 +1991,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(bulletin|franceservices))[^/]*$"
+  "garder": "/(?![^/]*(bulletin|franceservices))[^/]*$",
+  "sansLien": [
+   "CM23janvier2015"
+  ]
  },
  "42230": {
   "site": "http://www.st-germain-laval.fr/",
@@ -2004,7 +2077,15 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(convoc|feuillet|registre|dlibrations_du|08-cons-mun-28-juil-2011|(20260831|20260706|20260527)_liste))[^/]*$",
-  "note": "deux séances de 2026 (5 octobre, 7 décembre) n'ont que leur liste ; feuillets de clôture et registres écartés"
+  "note": "deux séances de 2026 (5 octobre, 7 décembre) n'ont que leur liste ; feuillets de clôture et registres écartés",
+  "sansLien": [
+   "06_cons_mun_20_septembre_2013",
+   "Compte_Rendu_Conseil_Municipal_10-01-2015",
+   "12-cons-mun-21-dec-2011",
+   "Compte_Rendu_Conseil_Municipal_13-02-2015",
+   "09_cons_mun_29_10_2012",
+   "cons_mun_2019_05_29"
+  ]
  },
  "42245": {
   "site": "http://vetre-sur-anzon.fr/",
@@ -2528,7 +2609,13 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!PV-CM-23-09-26)(PV-|\\d+-(CR|Conseil)-|CR-|Liste-(021226|121224|de-la-seance-du-14-septembre-2023))[^/]*$",
-  "note": "listes gardées pour les seules séances sans procès-verbal"
+  "note": "listes gardées pour les seules séances sans procès-verbal",
+  "sansLien": [
+   "6-CR-du-CM-du-10.12.2020",
+   "PV-CM-26-09-2024",
+   "PV-CM-du-23-09-26",
+   "PV-DU-CONSEIL-MUNICIPAL-DU-24-11-2022"
+  ]
  },
  "42331": {
   "site": "https://www.villemontais.fr/",
@@ -2596,7 +2683,12 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(synth[^/]*BP|CR_CM_20210702))(?=[^/]*(10-12-2026|30-11-2026|05-11-2026|01-12-2021)|(?![^/]*affichage))[^/]*$",
-  "note": "le compte rendu affiché n’est gardé que pour les séances sans procès-verbal"
+  "note": "le compte rendu affiché n’est gardé que pour les séances sans procès-verbal",
+  "sansLien": [
+   "CM-08-09-2023-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-08-03-2024-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-17-05-2024-PROCES-VERBAL-DE-LA-SEANCE"
+  ]
  },
  "63004": {
   "site": "https://www.ancizes-comps.eu/",
@@ -2637,6 +2729,8 @@
   ],
   "garder": "/(?![^/]*(ordre-du-jour))[^/]*$",
   "sansLien": [
+   "DEL94122017",
+   "Compte-rendu-du-Conseil-Municipal-du-14-février-2019",
    "Compte-rendu-du-conseil-municipal-du-27-septembre-2018",
    "Compte-rendu-du-conseil-municipal-du-28-juin-2018"
   ]
@@ -2683,7 +2777,10 @@
    "les comptes rendus de 2010"
   ],
   "garder": "/(?![^/]*(attestation|avis|liste-d.+30-08-2023|2023-06-09-liste))[^/]*$",
-  "note": "Une quinzaine de scans de 2023 sans nom parlant (doc0…) sont gardés : certains peuvent être des listes ou des convocations. Les comptes rendus du comité syndical sont écartés."
+  "note": "Une quinzaine de scans de 2023 sans nom parlant (doc0…) sont gardés : certains peuvent être des listes ou des convocations. Les comptes rendus du comité syndical sont écartés.",
+  "sansLien": [
+   "2015-09-14-compte-rendu-cm"
+  ]
  },
  "63026": {
   "site": "https://www.aydat.fr/",
@@ -2764,6 +2861,7 @@
   "garder": "/[^/]*(pv_?-?cm|proces_verbal|/cr_cm_|Tableaux-des-D)[^/]*$|/cr_cm_[^/]*$",
   "note": "Compte rendu pour les trois séances sans procès-verbal, tableau des délibérations pour le 20 octobre 2022.",
   "sansLien": [
+   "pvcm08-12-20",
    "proces_verbal_cm_20_juillet_2021",
    "pvcm_02-03-2021"
   ]
@@ -2935,6 +3033,14 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1653847918-COMPTE-RENDU-Fevrier-2022",
+   "1698241340-COMPTE-RENDU-SEPTEMBRE-2023",
+   "1761115583-COMPTE-RENDU-MAI-2025",
+   "1747298043-1747291469-COMPTE-RENDU-JANVIER-2025",
+   "1727683978-COMPTE-RENDU-AOUT-2024",
+   "1653847745-COMPTE-RENDU-Decembre--2021"
   ]
  },
  "63124": {
@@ -3131,7 +3237,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!CR CM 7\\.04\\.22)[^/]*$"
+  "garder": "/(?!CR CM 7\\.04\\.22)[^/]*$",
+  "sansLien": [
+   "cm210820",
+   "cm041220"
+  ]
  },
  "63204": {
   "site": "http://www.malintrat.fr/",
@@ -3231,7 +3341,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/CR-[^/]*$"
+  "garder": "/CR-[^/]*$",
+  "sansLien": [
+   "CR-6-08.09.22",
+   "CR-6-28.09.23-1",
+   "CR-3-15.05.25"
+  ]
  },
  "63244": {
   "site": "https://mairiechambaronsurmorge.fr/",
@@ -3292,6 +3407,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1694010433-"
   ]
  },
  "63272": {
@@ -3343,6 +3461,7 @@
   ],
   "garder": "/(?![^/]*(subventions-2022|reglement-interieur))[^/]*$",
   "sansLien": [
+   "CR-02072020",
    "2024_05_23",
    "2023-12_14-PV"
   ]
@@ -3402,7 +3521,15 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!0[1-5]-LISTE)(?!06-LISTES_DELIBERATIONS)(?!LISTE)[^/]*(?<!SEPT-22-PJ\\.pdf)$",
-  "note": "Liste gardée pour la seule séance du 10 décembre 2026, sans procès-verbal ; les procès-verbaux nommés « 24_29_2026 » et « 05_12_2025 » semblent être ceux du 24 septembre 2026 et du 11 décembre 2025."
+  "note": "Liste gardée pour la seule séance du 10 décembre 2026, sans procès-verbal ; les procès-verbaux nommés « 24_29_2026 » et « 05_12_2025 » semblent être ceux du 24 septembre 2026 et du 11 décembre 2025.",
+  "sansLien": [
+   "CR_CM_2008-07-_0",
+   "CR_CM_2008-05-_0",
+   "CR_CM_2009-10-_7",
+   "CR_CM_2009-09-_2",
+   "CR_CM_2009-07-_1",
+   "CR_CM_2011-05-_0"
+  ]
  },
  "63308": {
   "site": "https://www.royat.fr/",
@@ -3418,8 +3545,8 @@
    "les délibérations de 2025",
    "les délibérations de 2024"
   ],
-  "garder": "/(p[vc]-|proc[^/]*verbal|(?!D2025-(053|07[3-9]|080|095|12[123])-|D2026-(097|099|101)-)D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
-  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés, comme les délibérations D2025-053, 073 à 080, 095 et 121 à 123, D2026-097, 099 et 101, dont l'adresse du fichier nomme une personne"
+  "garder": "/(p[vc]-|proc[^/]*verbal|(?!D2025-(002|014|015|053|07[3-9]|080|095|12[123])-|D2026-(097|099|101)-)D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
+  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés, comme les délibérations D2025-002, 014, 015, 053, 073 à 080, 095 et 121 à 123, D2026-097, 099 et 101, dont l'adresse du fichier nomme une personne"
  },
  "63309": {
   "site": "https://www.saillant63.fr/",
@@ -3471,6 +3598,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1592495158-Conseil-municipal-du-jeudi-27-juin-2019"
   ]
  },
  "63323": {
@@ -3667,6 +3797,9 @@
   ],
   "quoi": [
    "les comptes rendus et les listes des délibérations"
+  ],
+  "sansLien": [
+   "1633686681-SEANCE-DU-28-MAI-2021"
   ]
  },
  "63395": {
@@ -3687,7 +3820,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(^BM_|BM_|comite))[^/]*$",
-  "note": "la page s'appelle « commissions » et beaucoup de fichiers ne portent que le mois : pris pour les comptes rendus du conseil, à confirmer à la lecture"
+  "note": "la page s'appelle « commissions » et beaucoup de fichiers ne portent que le mois : pris pour les comptes rendus du conseil, à confirmer à la lecture",
+  "sansLien": [
+   "Juillet-2024"
+  ]
  },
  "63397": {
   "site": "https://www.saint-sauves-auvergne.fr/",
@@ -3727,7 +3863,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "_files/(1030|1024|1029|995|982|920)/|/(?!AVIS|TABLEAU|LISTE|D.?.?LIB|merged|_Untitled|d9bc)[^/]*$",
-  "note": "les tableaux de délibérations ne sont gardés que pour les séances sans procès-verbal repérable ; un fichier sans titre de décembre 2026 est sans doute le procès-verbal du 27 octobre ; deux fichiers portent la date du 28 janvier 2025"
+  "note": "les tableaux de délibérations ne sont gardés que pour les séances sans procès-verbal repérable ; un fichier sans titre de décembre 2026 est sans doute le procès-verbal du 27 octobre ; deux fichiers portent la date du 28 janvier 2025",
+  "sansLien": [
+   "Conseil_municipal_du_20_décembre_2022",
+   "PROCES_VERBAL_DU_29-08-2024"
+  ]
  },
  "63414": {
   "site": "https://www.sauviat.fr/",
@@ -3746,7 +3886,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(liste-d|pv-|cr-|cm-)[^/]*$"
+  "garder": "/(liste-d|pv-|cr-|cm-)[^/]*$",
+  "sansLien": [
+   "PV-CM-05-02-26"
+  ]
  },
  "63425": {
   "site": "https://www.tallende.fr/",

@@ -174,6 +174,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03306': {
     site: 'http://www.levernet.fr',
     pages: ['/index.php/levernet/page/comptes-rendus-du-conseil-municipal'],
+    sansLien: ['levernet_656063bf59f36'],
     quoi: ['les comptes rendus du conseil'],
   },
   // Magnet : comptes rendus depuis 2020. Les copies « SLOW » doublent un document, le règlement n'en est pas un.
@@ -377,6 +378,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03186': {
     site: 'https://www.montmarault.fr',
     pages: ['/comptes-rendus-du-conseil-mairie-montmarault-allier'],
+    sansLien: ['1695364612-'],
     quoi: ['les procès-verbaux', 'les listes des délibérations'],
     garder: /\/(?!\d+-(CR-|Compte-rendu|doc008917|doc005610))[^/]*$/i,
   },
@@ -437,6 +439,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03197': {
     site: 'https://neuillylereal.wordpress.com',
     pages: ['/2021/07/01/conseils-municipaux/'],
+    sansLien: ['cr-cm-du-11-04-24', 'cr-cm-du-18-10-23', 'cr-cm-du-13-02-24'],
     quoi: ['les comptes rendus du conseil'],
   },
   // Pas encore : Tronget répond 403 dès le robots.txt. Désertines ne répond pas d'ici. Néris-les-Bains lie presque
@@ -1399,8 +1402,9 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  */
 /** Un document affiché sans lien direct vers son PDF (`sansLien`). */
 export function sansLienDirect(url: string, debuts: string[] = []): boolean {
-  const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').toLowerCase();
-  return debuts.some((e) => nom.startsWith(e.toLowerCase()));
+  // Avec les paramètres : sur certains sites, seul un numéro distingue les fichiers (`imageProvider.aspx?resource=…`).
+  const fin = decodeURIComponent(url.slice(url.lastIndexOf('/', url.includes('?') ? url.indexOf('?') : undefined) + 1)).toLowerCase();
+  return debuts.some((e) => fin.startsWith(e.toLowerCase()));
 }
 
 /** Le jour, à Paris, d'un instant : AAAA-MM-JJ. */

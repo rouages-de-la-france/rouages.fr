@@ -1,0 +1,58 @@
+{
+  "id": "cra-du-cm-du-26-09-2024-1",
+  "url": "https://ville-aubiere.fr/wp-content/uploads/CRA-du-CM-du-26-09-2024-1.pdf",
+  "sha256": "bff8263e861f0e7627b58484b80b4c911efa790cf824f327d6973f0fb08bd981",
+  "nature": "proces-verbal",
+  "seance": "2024-09-26",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "DEL72092024",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL73092024",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL74092024",
+      "objet": "Régime indemnitaire – Diminution de l'enveloppe des indemnités de fonction des élus de la commune",
+      "famille": 4,
+      "resume": "Le conseil diminue l'enveloppe des indemnités de fonction des élus.",
+      "resultat": "adoptee",
+      "voix": [
+        19,
+        9,
+        4
+      ],
+      "page": 2
+    },
+    {
+      "numero": "DEL75092024",
+      "objet": "Avis sur le projet PLU de La Métropole arrêté en Conseil Métropolitain du 28 juin 2024",
+      "famille": 1,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "DEL72092024 : porte sur une personne, compté sans objet ni résumé",
+    "DEL73092024 : porte sur une personne, compté sans objet ni résumé",
+    "DEL75092024 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
