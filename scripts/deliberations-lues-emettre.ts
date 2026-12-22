@@ -1019,7 +1019,7 @@ export function seanceDuNom(seance: string, url: string): boolean {
 /** L'adresse d'un fichier qui nomme quelqu'un avec sa civilité (« installation-de-Mme-… », Royat, 2026). */
 export function adresseNominative(url: string): boolean {
   const nom = plier(decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '')).replace(/[_%+]/g, ' ');
-  return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
+  return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:consorts|epoux|indivision)[^a-z0-9]+(?!le |la |les |l |de |du |des |et )[a-z]{3,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
 }
 
 /** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */

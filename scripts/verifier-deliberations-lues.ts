@@ -236,7 +236,7 @@ ok(
 
 // Une adresse qui nomme quelqu'un n'est pas publiée ; « C.M. du » n'est pas une civilité.
 ok(
-  ['installation-de-Mme-Une-Telle.pdf', 'convention-avec-M.-Untel.pdf'].every((n) => adresseNominative(`https://www.exemple.fr/${n}`)) &&
+  ['installation-de-Mme-Une-Telle.pdf', 'convention-avec-M.-Untel.pdf', 'acquisition-parcelle-consorts-untel.pdf'].every((n) => adresseNominative(`https://www.exemple.fr/${n}`)) &&
     ['C.R._du_C.M._DU_23_MARS_2016.pdf', 'Compte-rendu-C-M-8-juin.pdf', 'delegations-a-Monsieur-le-Maire.pdf', 'D.M_2_BUDGET.pdf', 'PV-CM-4-mai.pdf'].every((n) => !adresseNominative(`https://www.exemple.fr/${n}`)),
   "une adresse de fichier qui nomme quelqu'un est reconnue",
 );

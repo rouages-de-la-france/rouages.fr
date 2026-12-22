@@ -1,0 +1,53 @@
+{
+  "id": "pv-cm-du-24-05-24",
+  "url": "https://www.luriecq.fr/app/download/14789782227/PV+CM+DU+24.05.24.pdf",
+  "sha256": "19ed1174af9ad2a53432c64f7be8a14d3ddfe3e2dbb27789fa86a242181f1cb4",
+  "nature": "proces-verbal",
+  "seance": "2024-05-24",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Approvisionnement de la cantine",
+      "famille": 0,
+      "resume": "Le conseil ne donne pas suite à la proposition d'approvisionnement du groupe CALITEO.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Achat du fonds de commerce de Comptoir de Campagne",
+      "famille": 2,
+      "resume": "Le conseil autorise le maire à acheter le fonds de commerce, à hauteur de 15 000 € maximum, si aucun acheteur ne se présente à la vente aux enchères.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 1,
+      "resume": "La commune ne préempte pas sur une vente.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 3 : intitulé introuvable dans la lecture de Tesseract, retiré"
+  ]
+}
