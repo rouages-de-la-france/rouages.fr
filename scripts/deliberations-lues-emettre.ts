@@ -152,6 +152,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03094': {
     site: 'https://www.creuzier-le-vieux.com',
     pages: ['/conseil/reunions-conseil-municipal/'],
+    sansLien: ['Compte-rendu-du-12-avril-2017', 'Compte-rendu-23-mai-2022', 'Compte-rendu-du-10-juillet-2020'],
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
   },
   // Bellerive-sur-Allier : listes et procès-verbaux ; les ordres du jour de la même page ne sont pas lus.
@@ -378,7 +379,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03186': {
     site: 'https://www.montmarault.fr',
     pages: ['/comptes-rendus-du-conseil-mairie-montmarault-allier'],
-    sansLien: ['1695364612-'],
+    sansLien: ['1695364612-', '1632466299-'],
     quoi: ['les procès-verbaux', 'les listes des délibérations'],
     garder: /\/(?!\d+-(CR-|Compte-rendu|doc008917|doc005610))[^/]*$/i,
   },

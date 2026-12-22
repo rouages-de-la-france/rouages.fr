@@ -105,7 +105,17 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "Trois fichiers portent « 06 2024 » : doublons possibles."
+  "note": "Trois fichiers portent « 06 2024 » : doublons possibles.",
+  "sansLien": [
+   "1690384102-Compte-rendu-du-21-novembre-2022",
+   "1690384891-Compte-rendu-CM-2023-01",
+   "1694619721-Compte-rendu-CM-2023-05",
+   "1690385563-compte-rendu-hors-deliberations-du-11-04-2023",
+   "1727274910-Compte-rendu-CM-27-mai-2024",
+   "1737126158-Compte-rendu-CM-08-2024",
+   "1771424407-Compte-rendu-du-CM7-du-22102025",
+   "1796282227-Compte-rendu-CM-9Rectifie"
+  ]
  },
  "03062": {
   "site": "https://www.charroux03.fr/",
@@ -127,6 +137,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Compte-Rendu-CM-2026-06-05",
+   "Compte-Rendu-CM-2026-03-20"
   ]
  },
  "03071": {
@@ -297,7 +311,10 @@
    "les procès-verbaux"
   ],
   "garder": "/[^/]*(-pv-|proces-verbal|doc05137)[^/]*$",
-  "note": "listes écartées : chacune a son procès-verbal"
+  "note": "listes écartées : chacune a son procès-verbal",
+  "sansLien": [
+   "1782200892-Proces-verbal-du-Conseil-Municipal"
+  ]
  },
  "03180": {
   "site": "https://montbeugny.fr/",
@@ -452,7 +469,22 @@
    "les procès-verbaux de 2025",
    "les procès-verbaux de 2017"
   ],
-  "note": "rien pour 2023, 2024 et 2026 ; quatre fichiers numérisés sans titre en 2025 sont gardés"
+  "note": "rien pour 2023, 2024 et 2026 ; quatre fichiers numérisés sans titre en 2025 sont gardés",
+  "sansLien": [
+   "CM-pv-20171017",
+   "CM-pv-20180612",
+   "CM-pv-20191022",
+   "CM-pv-20140603",
+   "CM-pv-20210323",
+   "CM-pv-20210203",
+   "CM-pv-20190205",
+   "CM-pv-20151109",
+   "CM-pv-20161103",
+   "CM-pv-20201201",
+   "CM-pv-20200310",
+   "CM-pv-20200210",
+   "CM-pv-20161206"
+  ]
  },
  "03230": {
   "site": "https://www.saint-etienne-de-vicq.fr/",
@@ -498,6 +530,33 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "pv_14.06.19",
+   "pv_16.06.172",
+   "pv_10.03.17",
+   "pv_13.09.19",
+   "pv_2020_06_12",
+   "pv_2025_06_13",
+   "pv_2020_12_17",
+   "pv_2024_10_14",
+   "pv_2025_04_11",
+   "pv_2023_02_10___sign",
+   "pv_2021_12_17",
+   "pv_2026_04_24",
+   "pv_2020_09_14",
+   "pv2021_06_25",
+   "pv_2023_08_10",
+   "pv_2023_04_07_sign",
+   "pv_2022_02_11",
+   "pv_2026_06_05",
+   "pv_2023_01_19",
+   "pv_2022_12_09__2_",
+   "pv_2026_07_24",
+   "pv_2022_06_20",
+   "pv_2024_06_14",
+   "pv_2023_12_01",
+   "pv_2026_04_10"
   ]
  },
  "03239": {
@@ -528,7 +587,11 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*ccbb)[^/]*$"
+  "garder": "/(?![^/]*ccbb)[^/]*$",
+  "sansLien": [
+   "pv15042025s-1",
+   "pv27052025s"
+  ]
  },
  "03259": {
   "site": "http://www.saintsauvier.fr/",
@@ -656,7 +719,12 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?![^/]*(ODJ))[^/]*$"
+  "garder": "/(?![^/]*(ODJ))[^/]*$",
+  "sansLien": [
+   "1656594573-PV-conseil-municipal-du-16-05-2022",
+   "1626425529-PV-du-conseil-du-12-avril-2021",
+   "1626264336-PV-du-conseil-du-29-mars-2021"
+  ]
  },
  "03291": {
   "site": "https://www.trezelles03.fr/",
@@ -826,7 +894,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?![^/]*(convoc))[^/]*$"
+  "garder": "/(?![^/]*(convoc))[^/]*$",
+  "sansLien": [
+   "1778498964-Proces-verbal-du-conseil-municipal-du-03-04-2026"
+  ]
  },
  "42022": {
   "site": "https://www.mairie-bonson.fr/",
@@ -1013,7 +1084,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "Noms illisibles (empreintes). Page du conseil municipal junior écartée."
+  "note": "Noms illisibles (empreintes). Page du conseil municipal junior écartée.",
+  "sansLien": [
+   "f2176875605739974ed83d4b30601aec2eed2dee",
+   "316df024571d7123d47bf3a41d39ff89a59eaa6a",
+   "93c097d4bc2e584f5c350c66dac45ae8841bfd67",
+   "f8c801310a7a3118fe1b2d1ff5a09242efba5bee"
+  ]
  },
  "42081": {
   "site": "http://www.cuzieu.fr/",
@@ -1023,7 +1100,10 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "note": "La page des délibérations (444 fichiers, une par une) est écartée : elle fait double emploi."
+  "note": "La page des délibérations (444 fichiers, une par une) est écartée : elle fait double emploi.",
+  "sansLien": [
+   "202011093"
+  ]
  },
  "42083": {
   "site": "http://www.dargoire.fr/",
@@ -1063,7 +1143,10 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "note": "Un scan sans titre (Scan_20260401) est gardé : rangé avec les procès-verbaux de 2025. Des dates de 2025 sont écrites année-jour-mois."
+  "note": "Un scan sans titre (Scan_20260401) est gardé : rangé avec les procès-verbaux de 2025. Des dates de 2025 sont écrites année-jour-mois.",
+  "sansLien": [
+   "C.R_du_C.M._DU_21_JUILLET_2020"
+  ]
  },
  "42093": {
   "site": "https://www.farnay.fr/",
@@ -1429,6 +1512,8 @@
   ],
   "note": "toutes les adresses ont le même chemin (/imageProvider.aspx, le nom est dans le paramètre fn) : « garder » ne peut pas y écarter la quarantaine de recueils « délibs réglementaires »",
   "sansLien": [
+   "imageProvider.aspx?resource=3304&",
+   "imageProvider.aspx?resource=3464&",
    "imageProvider.aspx?resource=1965&",
    "imageProvider.aspx?resource=2662&"
   ]
@@ -1462,7 +1547,10 @@
    "les procès-verbaux de 2023",
    "les procès-verbaux de 2022"
   ],
-  "note": "Liste gardée pour la séance du 10 novembre 2026, sans procès-verbal."
+  "note": "Liste gardée pour la séance du 10 novembre 2026, sans procès-verbal.",
+  "sansLien": [
+   "pv-du-9-06-2023"
+  ]
  },
  "42164": {
   "site": "http://www.mairie-palogneux.fr/",
@@ -1838,7 +1926,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "Noms illisibles."
+  "note": "Noms illisibles.",
+  "sansLien": [
+   "ae6o8ry3uq246",
+   "8ll78qem0x5q1pb",
+   "u03mg6kduzt60n6",
+   "kyvb4sncg1lkvle"
+  ]
  },
  "42205": {
   "site": "https://www.saint-bonnet-le-courreau.fr/",
@@ -1922,7 +2016,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(PV\\+CM|REGISTRE[^/]*2026\\+12\\+03)[^/]*$",
-  "note": "la séance du 3 décembre 2026 n'a que son registre"
+  "note": "la séance du 3 décembre 2026 n'a que son registre",
+  "sansLien": [
+   "PV+CM+2026+05+28"
+  ]
  },
  "42222": {
   "site": "https://www.saint-galmier.fr/",
@@ -2100,6 +2197,9 @@
    "les procès-verbaux de 2023",
    "les procès-verbaux de 2025",
    "les procès-verbaux de 2024"
+  ],
+  "sansLien": [
+   "PV-2026_05_21"
   ]
  },
  "42246": {
@@ -2192,7 +2292,10 @@
    "les registres des délibérations"
   ],
   "garder": "/(?![^/]*(convoc|bulletin))(?!2026(1126|0925|0723))[^/]*$",
-  "note": "les scans des 23 juillet, 25 septembre et 26 novembre 2026 sont écartés : leur place et leur date en font des convocations probables"
+  "note": "les scans des 23 juillet, 25 septembre et 26 novembre 2026 sont écartés : leur place et leur date en font des convocations probables",
+  "sansLien": [
+   "reg-delib--03-10-24"
+  ]
  },
  "42264": {
   "site": "https://saintmedardenforez-42330.fr/",
@@ -2215,7 +2318,10 @@
    "les procès-verbaux récents",
    "les procès-verbaux et les comptes rendus archivés"
   ],
-  "garder": "/(?![^/]*(ccas|liste(?!-des-deliberations-du-8-decembre-2026)|CM-juillet-2022))[^/]*$"
+  "garder": "/(?![^/]*(ccas|liste(?!-des-deliberations-du-8-decembre-2026)|CM-juillet-2022))[^/]*$",
+  "sansLien": [
+   "Pv-11-10-2022"
+  ]
  },
  "42270": {
   "site": "http://www.ville-stpaulencornillon.fr/",
@@ -2650,7 +2756,10 @@
    "les comptes rendus et procès-verbaux du conseil"
   ],
   "garder": "/(?!CR-02-03-2020-\\.pdf)(PV-|CR|SEANCE-DU|Liste-des-deliberations-du-26-novembre-2026|Liste-DCM-26-03-2026|delib-3-juin)[^/]*$",
-  "note": "le compte rendu du 3 juin 2024 est peut-être « CR-2024-05-06-1 » ; la liste de cette séance est gardée"
+  "note": "le compte rendu du 3 juin 2024 est peut-être « CR-2024-05-06-1 » ; la liste de cette séance est gardée",
+  "sansLien": [
+   "CR-01-07-19-"
+  ]
  },
  "42339": {
   "site": "http://www.chausseterre.fr/",
@@ -2685,6 +2794,11 @@
   "garder": "/(?![^/]*(synth[^/]*BP|CR_CM_20210702))(?=[^/]*(10-12-2026|30-11-2026|05-11-2026|01-12-2021)|(?![^/]*affichage))[^/]*$",
   "note": "le compte rendu affiché n’est gardé que pour les séances sans procès-verbal",
   "sansLien": [
+   "CM-08-11-2021-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-11-03-2022-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-01-04-2022-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-17-12-2021-PROCES-VERBAL-DE-LA-SEANCE",
+   "CM-26-08-2022-PROCES-VERBAL-DE-LA-SEANCE",
    "CM-08-09-2023-PROCES-VERBAL-DE-LA-SEANCE",
    "CM-08-03-2024-PROCES-VERBAL-DE-LA-SEANCE",
    "CM-17-05-2024-PROCES-VERBAL-DE-LA-SEANCE"
@@ -2698,7 +2812,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "Remonte à 2009. Une douzaine de scans nommés par un horodatage (2018 à 2020) gardés sans certitude, certains peut-être en double d'un compte rendu daté."
+  "note": "Remonte à 2009. Une douzaine de scans nommés par un horodatage (2018 à 2020) gardés sans certitude, certains peut-être en double d'un compte rendu daté.",
+  "sansLien": [
+   "CR CM 31-01-2023",
+   "CR DU CM 28.01.2025",
+   "CR du 28 avril 2026"
+  ]
  },
  "63009": {
   "site": "http://www.ardes.fr/",
@@ -2779,6 +2898,7 @@
   "garder": "/(?![^/]*(attestation|avis|liste-d.+30-08-2023|2023-06-09-liste))[^/]*$",
   "note": "Une quinzaine de scans de 2023 sans nom parlant (doc0…) sont gardés : certains peuvent être des listes ou des convocations. Les comptes rendus du comité syndical sont écartés.",
   "sansLien": [
+   "Compte-rendu-séance-17-juin",
    "2015-09-14-compte-rendu-cm"
   ]
  },
@@ -2789,6 +2909,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "CR-Conseil-municipal-du-20-decembre-2023"
   ]
  },
  "63035": {
@@ -2897,7 +3020,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!CONVOCATION)[^/]*$",
-  "note": "Les fichiers de 2025 et 2026 sans « PV » dans le nom pourraient être des convocations."
+  "note": "Les fichiers de 2025 et 2026 sans « PV » dans le nom pourraient être des convocations.",
+  "sansLien": [
+   "PV-DU-21-SEPTEMBRE"
+  ]
  },
  "63089": {
   "site": "https://mairiechappes63.com/",
@@ -3239,6 +3365,7 @@
   ],
   "garder": "/(?!CR CM 7\\.04\\.22)[^/]*$",
   "sansLien": [
+   "cm250520",
    "cm210820",
    "cm041220"
   ]
@@ -3300,6 +3427,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1669644003-07-20202-cpte_rendu_cm_06_07_2020"
   ]
  },
  "63227": {
@@ -3320,7 +3450,14 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/COMPTE-RENDU-CM[^/]*$"
+  "garder": "/COMPTE-RENDU-CM[^/]*$",
+  "sansLien": [
+   "COMPTE-RENDU-CM-53-du-26-02-2025",
+   "COMPTE-RENDU-CM-17-du-30-08-2021",
+   "COMPTE-RENDU-CM-4-du-20-07-2020",
+   "COMPTE-RENDU-CM-38-du-06-09-2023.doc",
+   "COMPTE-RENDU-CM-02-du-26-03-2026"
+  ]
  },
  "63235": {
   "site": "https://www.montcel.fr/",
@@ -3461,6 +3598,8 @@
   ],
   "garder": "/(?![^/]*(subventions-2022|reglement-interieur))[^/]*$",
   "sansLien": [
+   "Conseil-Municipal-du-28-avril-2026",
+   "CR-24062020",
    "CR-02072020",
    "2024_05_23",
    "2023-12_14-PV"
@@ -3557,7 +3696,11 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/\\d+-(_?liste|pv|DOC(?!040825-04082025152)\\d|\\d{14})[^/]*$",
-  "note": "des numérisations sans titre (DOC…) tiennent lieu de liste ou de procès-verbal d'après leur place sur la page"
+  "note": "des numérisations sans titre (DOC…) tiennent lieu de liste ou de procès-verbal d'après leur place sur la page",
+  "sansLien": [
+   "1785769126-DOC030826-03082026165754",
+   "1778506392-DOC110526-11052026153114"
+  ]
  },
  "63310": {
   "site": "https://www.sainteagathe.fr/",
@@ -3579,6 +3722,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "20210623-CR-CM-St-Amant"
   ]
  },
  "63317": {
@@ -3653,7 +3799,11 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/PV-[^/]*$"
+  "garder": "/PV-[^/]*$",
+  "sansLien": [
+   "PV-seance-27-avril-2026",
+   "PV-seance-12-juin-2026"
+  ]
  },
  "63344": {
   "site": "https://www.saint-gal-sur-sioule.fr/",
@@ -3685,7 +3835,14 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(bilanDeMandat|lettreInfo|ARRETE))[^/]*$",
-  "note": "« cme du 27 janvier 2022 » : conseil municipal sans doute, conseil d'enfants possible. Un scan de février 2025 sans titre."
+  "note": "« cme du 27 janvier 2022 » : conseil municipal sans doute, conseil d'enfants possible. Un scan de février 2025 sans titre.",
+  "sansLien": [
+   "1650369357-compte_rendu_du_conseil_du_20_octobre_2020",
+   "1650369568-compte_rendu_au_public_du_cm_du_22_fevrier_2022",
+   "1693379602-PV-SENATORIALES",
+   "1650369469-version_definitive_-_compte_rendu_au_public_du_cm_du_22_juin_2021",
+   "1650369431-cr300321"
+  ]
  },
  "63355": {
   "site": "https://www.saint-gervais-sous-meymont.fr/",
@@ -3779,7 +3936,10 @@
    "les procès-verbaux et les relevés de décisions"
   ],
   "garder": "/(?![^/]*(ordre-du-jour|8a575c5493|980411fe04|ff09900453|89a0002546|01526f62a1|16e0336136|4fb23e65a5))[^/]*$",
-  "note": "fichiers sans nom : ceux qui ouvrent chaque séance, à la place de l'ordre du jour, sont écartés ; les autres sont gardés"
+  "note": "fichiers sans nom : ceux qui ouvrent chaque séance, à la place de l'ordre du jour, sont écartés ; les autres sont gardés",
+  "sansLien": [
+   "PV-du-1er-juillet-2024"
+  ]
  },
  "63384": {
   "site": "https://www.saint-pierre-la-bourlhonne.fr/",
@@ -3822,6 +3982,13 @@
   "garder": "/(?![^/]*(^BM_|BM_|comite))[^/]*$",
   "note": "la page s'appelle « commissions » et beaucoup de fichiers ne portent que le mois : pris pour les comptes rendus du conseil, à confirmer à la lecture",
   "sansLien": [
+   "Decembre-2024",
+   "Decembre-2023",
+   "Février-2022",
+   "Janvier-2021",
+   "Novembre-2022",
+   "Décembre-2020",
+   "Juin-2021",
    "Juillet-2024"
   ]
  },
@@ -3939,7 +4106,12 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/(?!1729355080)[^/]*$"
+  "garder": "/(?!1729355080)[^/]*$",
+  "sansLien": [
+   "1784379028-PV-30-AVRIL",
+   "1793553584-PV-du-15-07-26-OK",
+   "1626723909-SEANCE-du-13-SEPTEMBRE-2019"
+  ]
  },
  "63430": {
   "site": "https://ville-thiers.fr/",
@@ -4039,6 +4211,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Conseil-Municipal-2026-N°4",
+   "Conseil-Municipal-Usson-17-05-2020",
+   "Conseil-Municipal-Usson-27-02-2023"
   ]
  },
  "63450": {

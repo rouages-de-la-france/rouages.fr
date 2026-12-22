@@ -1,0 +1,38 @@
+{
+  "id": "conseil-2025-07",
+  "url": "https://www.olloix.fr/wp-content/uploads/2025/09/Conseil-2025.07.pdf",
+  "sha256": "7bd699fea1a582e470bbe2a50f065854dd683659cb484d7316bec8ee25cf3474",
+  "nature": "proces-verbal",
+  "seance": "2025-07-11",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Information et délibération portant sur le choix du Bureau d'Etudes suite aux analyses de l'ADIT et de SATEA concernant le réseau d'assainissement de la commune",
+      "famille": 0,
+      "resume": "Le conseil choisit le cabinet SECAE pour l’étude du réseau d'assainissement, pour un coût de 25.000 €.",
+      "resultat": "adoptee",
+      "voix": [
+        10,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Renouvellement de l'adhésion à la mission \"Assistance retraites\" 2026/2028 du CDG63",
+      "famille": 3,
+      "resume": "Le contrat d’assistance retraites avec le Centre de Gestion ne sera pas renouvelé pour 2026/2028, aucun agent ne partant en retraite sur la période.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

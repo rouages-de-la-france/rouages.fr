@@ -1,0 +1,66 @@
+{
+  "id": "pv06-07-2026",
+  "url": "http://www.saintamanttallende.fr/wp-content/uploads/2026/08/PV06.07.2026.pdf",
+  "sha256": "c3a70c020f0ad5bd5bd192c6ce2ca261ac503e4a6651be6993e74901ba15b29b",
+  "nature": "proces-verbal",
+  "seance": "2026-07-06",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 10,
+  "deliberations": [
+    {
+      "numero": "2026-33",
+      "objet": "Décision modificative n° 1",
+      "famille": 6,
+      "resume": "Le conseil transfère 53 000 € de crédits d'emprunts entre deux chapitres du budget 2026 afin de corriger une erreur matérielle.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2026-34",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2026-35",
+      "objet": "Service municipal accueil et restauration : création de postes",
+      "famille": 3,
+      "resume": "Le conseil crée des emplois non permanents d'adjoint d'animation et d'adjoint technique pour accroissement temporaire d'activité, afin de renforcer l'équipe du service.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2026-36",
+      "objet": "Service municipal accueil et restauration : tarifs de la garderie",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        16,
+        2,
+        1
+      ],
+      "page": 5
+    },
+    {
+      "numero": "2026-37",
+      "objet": "Renouvellement de la convention pour le repas à 1 €",
+      "famille": 7,
+      "resume": "Le conseil autorise la signature de la convention avec le ministère du Travail, de la Santé et des Solidarités pour poursuivre le dispositif du repas à 1 euro jusqu'au 31 décembre 2027.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "2026-34 : porte sur une personne, compté sans objet ni résumé",
+    "2026-36 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}
