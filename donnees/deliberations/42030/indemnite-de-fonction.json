@@ -1,0 +1,30 @@
+{
+  "id": "indemnite-de-fonction",
+  "url": "http://www.bussy-albieux.fr/IMG/pdf/indemnite_de_fonction.pdf",
+  "sha256": "67a6213720788da202b58d2949facacaee601d418e17fcf978fcd965053f7047",
+  "nature": "proces-verbal",
+  "seance": "2026-04-09",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-04-03 : numéro absent de la lecture de Tesseract, retiré",
+    "2026-04-03 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

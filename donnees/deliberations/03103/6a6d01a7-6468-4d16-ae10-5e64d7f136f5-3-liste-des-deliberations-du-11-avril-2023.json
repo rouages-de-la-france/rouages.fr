@@ -1,0 +1,106 @@
+{
+  "id": "6a6d01a7-6468-4d16-ae10-5e64d7f136f5-3-liste-des-deliberations-du-11-avril-2023",
+  "url": "https://www.mairie-le-donjon.fr/userfile/telechargement-avance/6A6D01A7-6468-4D16-AE10-5E64D7F136F5-3-Liste%20des%20d%C3%A9lib%C3%A9rations%20du%2011%20avril%202023.pdf",
+  "sha256": "c276c8fbde507b9416889fbb0c0f0a1d76d3db3428cd389493aa7b816aa5affa",
+  "nature": "liste",
+  "seance": "2023-04-11",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "11.04.2023/001",
+      "objet": "Vote du budget primitif 2023 – Commune",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/002",
+      "objet": "Vote du budget assainissement 2023",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/003",
+      "objet": "Dépenses imprévues en M 57",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/004",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/005",
+      "objet": "Vote des taux d’imposition pour l’année 2023",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        3,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/006 - A",
+      "objet": "Attribution de subventions pour l’année 2023 - Ecoles",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11.04.2023/006 - B",
+      "objet": "Attribution de subventions pour l’année 2023 – Associations communales",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        2
+      ],
+      "page": 2
+    },
+    {
+      "numero": "11.04.2023/006 - C",
+      "objet": "Attribution de subventions pour l’année 2023 Associations non communales",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "11.04.2023/007",
+      "objet": "Recrutement d’un médecin",
+      "famille": 8,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "11.04.2023/004 : porte sur une personne, compté sans objet ni résumé",
+    "11.04.2023/007 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

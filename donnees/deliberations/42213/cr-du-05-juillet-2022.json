@@ -1,0 +1,34 @@
+{
+  "id": "cr-du-05-juillet-2022",
+  "url": "http://www.saint-cyr-de-valorges.fr/images/CR_du_05_Juillet_2022.pdf",
+  "sha256": "f4fa780f1d464ebd3932e63bc5bb8f3eb255cfa987fef3a50e82a70a83543844",
+  "nature": "proces-verbal",
+  "seance": "2022-07-05",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Nouveaux tarifs encarts publicitaires bulletin municipal 2022",
+      "famille": 6,
+      "resume": "Le conseil fixe les tarifs des encarts publicitaires du bulletin municipal 2022, de 40 euros le quart de page à 150 euros la dernière page.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "DM pour dépassement budget fonctionnement au compte 60611",
+      "famille": 6,
+      "resume": "Le conseil n'adopte pas la décision modificative liée à une facture d'eau de 1000 euros après une fuite à la chaufferie.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

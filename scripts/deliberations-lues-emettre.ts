@@ -72,7 +72,20 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
-export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string; garder?: RegExp }> = {
+// `enHttps` : la page donne des liens en http que le site redirige vers une adresse fausse ; ils se lisent et se publient en https.
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp }
+
+/**
+ * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
+ * mêmes champs, `garder` en texte (insensible à la casse), `note` pour ce qui reste de côté.
+ */
+const RELEVEES: Record<string, Declaration> = Object.fromEntries(
+  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder'> & { garder?: string; note?: string }>)
+    .map(([code, { garder, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}) }]),
+);
+
+export const COMMUNES: Record<string, Declaration> = {
+  ...RELEVEES,
   // Le Mayet-de-Montagne : listes de 2022 à 2026 et procès-verbaux, scannés.
   '03165': {
     site: 'https://www.le-mayet-de-montagne.fr',
@@ -478,12 +491,13 @@ export const REFUS: Record<Exclude<Acces, 'ouvert'>, string> = {
  * lisent pour une personne ou à Rouages (`robots-agent`, le plus fort, cherché
  * d'abord), refusé à tous (`robots`), refusé aux robots d'intelligence
  * artificielle (`robots-ia`), ou ouvert.
- * Lecture simple des groupes `User-agent` et `Disallow` ; `Allow` n'est pas
- * pesé, ce qui ne peut que faire renoncer à tort, jamais lire à tort.
+ * Lecture simple des groupes `User-agent`, `Disallow` et `Allow` : la règle la
+ * plus longue l'emporte.
  */
 export function acces(robots: string, chemin: string): Acces {
-  const groupes: { agents: string[]; refus: string[] }[] = [];
-  let g: { agents: string[]; refus: string[] } | null = null;
+  type Regles = { agents: string[]; refus: string[]; permis: string[] };
+  const groupes: Regles[] = [];
+  let g: Regles | null = null;
   let dansAgents = false;
   for (const brute of robots.split(/\r?\n/)) {
     const l = brute.replace(/#.*/, '').trim();
@@ -493,7 +507,7 @@ export function acces(robots: string, chemin: string): Acces {
     const val = m[2].trim();
     if (cle === 'user-agent') {
       if (!g || !dansAgents) {
-        g = { agents: [], refus: [] };
+        g = { agents: [], refus: [], permis: [] };
         groupes.push(g);
       }
       g.agents.push(val.toLowerCase());
@@ -501,12 +515,16 @@ export function acces(robots: string, chemin: string): Acces {
     } else {
       dansAgents = false;
       if (g && cle === 'disallow' && val) g.refus.push(val);
+      if (g && cle === 'allow' && val) g.permis.push(val);
     }
   }
   // Un motif de robots.txt : un préfixe, où « * » vaut n'importe quelle suite et « $ » la fin du chemin.
   const motif = (r: string) =>
     new RegExp('^' + r.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$'));
-  const refuse = (x: { refus: string[] }) => x.refus.some((r) => motif(r).test(chemin));
+  // La règle la plus longue l'emporte, et « Allow » à égalité (RFC 9309, 2.2.2) : Thiers refuse /wp-content/ mais
+  // permet /wp-content/uploads/, où sont ses procès-verbaux.
+  const plusLongue = (regles: string[]) => Math.max(-1, ...regles.filter((r) => motif(r).test(chemin)).map((r) => r.length));
+  const refuse = (x: Regles) => plusLongue(x.refus) > plusLongue(x.permis);
   if (groupes.some((x) => x.agents.some((a) => AGENTS.includes(a)) && refuse(x))) return 'robots-agent';
   if (groupes.some((x) => x.agents.includes('*') && refuse(x))) return 'robots';
   if (groupes.some((x) => x.agents.some((a) => ROBOTS_IA.includes(a)) && refuse(x))) return 'robots-ia';
@@ -530,6 +548,12 @@ export const Reponse = z.object({
   seance: z.string().describe('La date de la séance, AAAA-MM-JJ ; vide si absente.'),
   deliberations: z.array(Delib),
 });
+/**
+ * En séance, un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) se date
+ * délibération par délibération ; `seance` reste alors vide pour le document.
+ */
+const DelibDatee = Delib.extend({ seance: z.string().optional() });
+const ReponseSession = Reponse.extend({ deliberations: z.array(DelibDatee) });
 
 export const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
 
@@ -558,6 +582,7 @@ Format de \`<id>.reponse.json\` (JSON strict) :
   "seance": "AAAA-MM-JJ, vide si absente",
   "deliberations": [
     {
+      "seance": "AAAA-MM-JJ, seulement si le document réunit plusieurs séances (celle du document reste alors vide)",
       "numero": "tel qu'imprimé, vide s'il n'y en a pas",
       "objet": "intitulé tel qu'imprimé, sans nom de personne",
       "famille": 0 à 9 (0 si on ne sait pas),
@@ -581,6 +606,8 @@ export interface DelibLue {
   /** Pour, contre, abstentions, contrôlés sur la lecture de Tesseract ; nuls sinon. */
   voix: [number, number, number] | null;
   page: number;
+  /** La date de sa séance, quand le document en réunit plusieurs. */
+  seance?: string;
 }
 
 export interface DocumentLu {
@@ -657,7 +684,7 @@ const PAGES_MAX = 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string, options: string[] = []) =>
-  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode, ...options], {
+  execFileSync('tesseract', [image, '-', '-l', 'fra', '--dpi', '300', '--psm', mode, ...options], {
     encoding: 'utf8',
     stdio: ['ignore', 'pipe', 'ignore'],
     maxBuffer: 1 << 26,
@@ -676,16 +703,46 @@ export function lisible(page: string): boolean {
   return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
-/** La lecture de Tesseract, page par page, en mémoire seulement. */
+/**
+ * Le texte d'un PDF produit par un traitement de texte, page par page, ou `null` pour un scan. Ce texte est celui que
+ * la commune a publié : il contrôle mieux qu'une reconnaissance de caractères. Une page illisible (police sans
+ * correspondance), un texte trop court ou une image de la taille d'une page fait revenir tout le document à Tesseract :
+ * le texte caché d'un scan est lui-même une reconnaissance, dont on ne sait rien.
+ */
+function texteNumerique(pdf: string, pages: number): string[] | null {
+  const lire = (cmd: string, args: string[]) => execFileSync(cmd, args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
+  try {
+    const grande = lire('pdfimages', ['-list', pdf]).split('\n').slice(2).some((l) => {
+      const c = l.trim().split(/\s+/);
+      return Number(c[3]) > 800 && Number(c[4]) > 800;
+    });
+    if (grande) return null;
+    const textes = lire('pdftotext', ['-layout', pdf, '-']).split('\f').slice(0, pages);
+    return textes.length === pages && textes.join('').length > 600 * pages && textes.every(lisible) ? textes : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Les textes venus du document lui-même : en séance, ils se lisent à la place de l'image. */
+const NUMERIQUES = new WeakSet<string[]>();
+
+/** Le texte du document, page par page, en mémoire seulement : le sien s'il en a un, sinon la lecture de Tesseract. */
 export function ocr(octets: Uint8Array): string[] {
   const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
   try {
     writeFileSync(join(dossier, 'd.pdf'), octets);
     const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
     if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
-    execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+    const numerique = texteNumerique(join(dossier, 'd.pdf'), pages);
+    if (numerique) {
+      NUMERIQUES.add(numerique);
+      return numerique;
+    }
+    // En PGM, non en PNG : les mêmes pixels, sans la compression, qui prenait l'essentiel du temps de rendu.
+    execFileSync('pdftoppm', ['-r', '300', '-gray', join(dossier, 'd.pdf'), join(dossier, 'p')]);
     return readdirSync(dossier)
-      .filter((f) => f.endsWith('.png'))
+      .filter((f) => f.endsWith('.pgm'))
       .sort()
       .map((f) => {
         const page = tesseract(join(dossier, f), '4');
@@ -732,22 +789,46 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
   }
   // Une ligne de présence, et celles qui la suivent jusqu'à la ligne vide.
   let presence = false;
+  // Ce que ne porte qu'une ligne de pouvoir ou de secrétariat : moins sûr qu'une civilité ou une liste de présents.
+  const faibles = new Set<string>();
+  // « Prime de pouvoir d'achat », « donne pouvoir au maire », « poste de secrétaire de mairie » ne nomment personne.
+  const matiere = /pouvoirs?\s+(?:d.\s?achat|de police|(?:sp[ée]ciaux\s+)?(?:au|du|à|a)\s+(?:m\.?\s|monsieur\s|madame\s)?(?:le\s+|la\s+)?maire)|(?:donne|donnent|donner|d[ée]l[ée]gations?\s+de)\s+(?:tous?\s+)?pouvoirs?|secr[ée]taires?\s+(?:g[ée]n[ée]rale?s?\s+)?(?:de|des)\s+mairies?/i;
   for (const l of texte.split('\n')) {
     // La liste des présents court sur plusieurs lignes ; elle s'arrête à la ligne vide ou à la rubrique suivante.
     if (!l.trim() || /d[ée]lib[ée]ration|lesquels|vote|ordre du jour/i.test(l)) presence = false;
-    const seule = /secr[ée]taire|pouvoir|procuration/i.test(l);
+    const seule = /secr[ée]taire|pouvoir|procuration/i.test(l) && !(matiere.test(l) && !/\b(?:M\.|Mme|Mlle|MM\.|Monsieur|Madame)\s+(?!le\b|la\b|l['’])[A-ZÀ-Ý]/.test(l));
     if (/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = true;
     if (!presence && !seule) continue;
     if (seule && !/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = false;
-    for (const n of l.match(mot) ?? []) for (const x of plier(n).split(' ')) noms.add(x);
+    for (const n of l.match(mot) ?? [])
+      for (const x of plier(n).split(' ')) {
+        if (presence) faibles.delete(x);
+        else if (!noms.has(x)) faibles.add(x);
+        noms.add(x);
+      }
   }
+  // Un mot que le document écrit aussi en minuscules est un mot de la langue, si seule une ligne de pouvoir le porte.
+  const minuscules = new Set((texte.match(/(?<!\p{L})\p{Ll}[\p{L}-]{2,}/gu) ?? []).map(plier));
+  for (const x of faibles) if (minuscules.has(x)) noms.delete(x);
   // Les mots de la langue courante qu'une ligne de présence porte aussi.
   for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
   // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
   const connus = new Set(elus.map(plier));
+  // Le vocabulaire des intitulés, qu'une colonne voisine de la liste des présents y fait entrer.
+  for (const x of VOCABULAIRE) if (!connus.has(x)) noms.delete(x);
   for (const m of texte.matchAll(/(?<!\p{L})(?:l['’]|(?:la|les|au|aux) )(\p{Lu}[\p{L}-]{2,})/gu)) if (m[1] && !connus.has(plier(m[1]))) noms.delete(plier(m[1]));
   return noms;
 }
+
+/** Les mots des intitulés de délibération et les territoires de la région : jamais, ici, le nom de quelqu'un. */
+const VOCABULAIRE = (
+  'accord achat adhesion adjoints administratif administration affectation affaires agence agents agglomeration amenagement annexe annule annulation approbation arrete assainissement associations attribution autorisation autorisent avenant avis ' +
+  'batiment batiments budget budgets cantine ccas cdg centre cession changement choix classement comite commission commissions communal communale communaute commune communes compte comptes confondues conseillere contrat convention conventions creation credits ' +
+  'decision delegation delegations deliberation deliberations demande demandes departement departemental depenses designation detr devis directeur division eau eclairage ecole ecoles effectifs elagage election emploi emplois energies entretien epci exceptionnelle exercice ' +
+  'finances fixation fonds fonctionnement france general generale gestion groupement indemnites informations instauration investissement location mairie maintenance marche mise modification nomination ordre parcelle participation personnel plan pmr police poste pour prefet prefecture prime prise programme projet public ' +
+  'questions rapport recettes recrutement redacteur regime reglement regional remplacement renouvellement restes resultat resultats revision rifseep rpqs sdis secretariat service services siel signature sivom social sps statuts subvention subventions syndicat tableau tarif tarifs taux taxe taxes terrain toutes transfert travaux ttc une urbanisme vente versement vidange virement voirie vote votes ' +
+  'allier auvergne bourbonnais forez loire montagne puy-de-dome rhone roannais'
+).split(' ');
 
 /**
  * Un lieu public garde le nom qu'on lui a donné en hommage : « avenue Jean Jaurès » ne nomme pas l'élu qui s'appelle
@@ -755,16 +836,19 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
  */
 const sansLieux = (t: string) =>
   t.replace(
-    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[Éé]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
+    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[ÉéE]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
     '$1',
-  );
+  )
+    // Une commune : « Saint Martin de Boisy », « la commune de Commentry », « communauté de communes du Pays d'Urfé ».
+    .replace(/(?<!\p{L})(?:S(?:ain)?te?|SAINTE?|STE?)\.?[ -]\p{Lu}[\p{L}'’-]*(?: (?:de|des|du|d['’]) ?(?:la |l['’])?\p{Lu}[\p{L}'’-]*)?/gu, ' ')
+    .replace(/(?<!\p{L})([Cc]ommunes?|[Cc]ommunauté de communes)(?: déléguée)?(?: du [Pp]ays)? (?:de |d['’]|du |des )(?:la |le |les |l['’])?\p{Lu}[\p{L}'’-]*(?: \p{Lu}[\p{L}'’-]*)?/gu, '$1');
 
 /**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
  * pour `scripts/verifier-deliberations-lues.ts`.
  */
 export function controler(
-  lues: z.infer<typeof Delib>[],
+  lues: z.infer<typeof DelibDatee>[],
   pagesOcr: string[],
   noms: Set<string>,
 ): { deliberations: DelibLue[]; ecartes: string[] } {
@@ -786,14 +870,15 @@ export function controler(
     const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
     return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
   };
+  // « 7 640, 55 € » : une espace après la virgule, avant deux décimales.
+  const texteNombres = `${texte} ${texte.replace(/(\d) ?([,.]) (?=\d{2}(?!\d))/g, '$1$2')}`;
   const nombresRetrouves = (t: string) =>
-    (chiffres(t).match(/\d+(?:[,.]\d+)?/g) ?? []).every((n) => texte.includes(n) || texte.includes(n.replace('.', ',')) || texte.includes(n.replace(',', '.')));
+    (chiffres(t).match(/\d+(?:[,.]\d+)?/g) ?? []).every((n) => texteNombres.includes(n) || texteNombres.includes(n.replace('.', ',')) || texteNombres.includes(n.replace(',', '.')));
 
   for (const d of lues) {
     const etiquette = d.numero || `page ${d.page}`;
     let numero = d.numero.trim();
-    const m = /(\d{1,4})\s*[/-]\s*(\d{2,4})/.exec(numero);
-    if (numero && !(m ? new RegExp(`\\b${m[1]}\\s*[/-]\\s*${m[2]}\\b`).test(texte) : texte.includes(aplatir(numero)))) {
+    if (numero && !numeroRetrouve(numero, texte)) {
       ecartes.push(`${etiquette} : numéro absent de la lecture de Tesseract, retiré`);
       numero = '';
     }
@@ -827,22 +912,30 @@ export function controler(
     }
     let voix: DelibLue['voix'] = null;
     if (d.pour !== null && d.contre !== null && d.abstention !== null) {
-      const ok =
-        prendre(`p${d.pour}`, new RegExp(`pour[^a-z0-9]{0,5}${d.pour}\\b`, 'g')) &&
-        prendre(`c${d.contre}`, new RegExp(`contre[^a-z0-9]{0,5}${d.contre}\\b`, 'g')) &&
-        prendre(`a${d.abstention}`, new RegExp(`abstentions?[^a-z0-9]{0,5}${d.abstention}\\b`, 'g'));
+      // « Pour : 17, contre : 2, abstention : 0 », ou « 17 voix pour, 2 voix contre et 0 abstention » : les trois nombres
+      // dans la même forme, sinon le « 17 pour, 2 contre » de l'une confirmerait un « pour 2 » de l'autre.
+      const apres = (mot: string, n: number) => new RegExp(`${mot}[^a-z0-9]{0,5}${n === 0 ? '[0o]{1,3}' : `0?${n}`}\\b`, 'g');
+      const avant = (mot: string, n: number) => new RegExp(`(?<!\\d)(?<!\\d[,.])(?:${nombreDit(n)})\\)?\\s*(?:voix|votes?|suffrages?|bulletins?)?\\s*[«»"(]?\\s*${mot}\\b`, 'g');
+      const forme = (nom: string, motif: typeof apres) => {
+        const cles: [string, RegExp][] = [[`${nom}p${d.pour}`, motif('pour', d.pour!)], [`${nom}c${d.contre}`, motif('contre', d.contre!)], [`${nom}a${d.abstention}`, motif('(?:abstentions?|abst|absentions?)', d.abstention!)]];
+        return cles.every(([cle, m]) => (restants.get(cle) ?? compter(m)) > 0) && cles.every(([cle, m]) => prendre(cle, m));
+      };
+      const ok = forme('apres', apres) || forme('avant', avant);
       if (ok) voix = [d.pour, d.contre, d.abstention];
       else ecartes.push(`${etiquette} : décompte des voix absent de la lecture de Tesseract, retiré`);
     }
+    // Les mots par lesquels un conseil dit ce résultat : un refus s'écrit plus souvent « refuse » ou « avis défavorable » que « rejeté ».
     const temoins: Record<DelibLue['resultat'], RegExp> = {
-      unanimite: /unanimit/,
-      adoptee: /adopt|approuv/,
-      rejetee: /rejet/,
-      retiree: /retir|retrait/,
+      unanimite: /unanim/,
+      adoptee: /adopt|approuv|accept|valid|autoris|majorit|\bdecid|accord|(?<!de)favorable/,
+      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b/,
+      retiree: /retir|retrait|report|ajourn|differe|\bsurs/,
       non_indique: /./,
     };
     let resultat = d.resultat;
-    if (!temoins[resultat].test(texte)) {
+    // Un décompte confirmé dit le résultat à lui seul.
+    const parVoix = voix && ((resultat === 'adoptee' && voix[0] > voix[1]) || (resultat === 'rejetee' && voix[0] < voix[1]));
+    if (!parVoix && !temoins[resultat].test(texte)) {
       ecartes.push(`${etiquette} : résultat « ${resultat} » absent de la lecture de Tesseract, retiré`);
       resultat = 'non_indique';
     }
@@ -850,9 +943,22 @@ export function controler(
       ecartes.push(`${etiquette} : rien de vérifiable, écarté`);
       continue;
     }
-    deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page });
+    // La séance s'ouvre avant la délibération, ou sur sa page : une date imprimée plus loin ne la confirme pas.
+    const seance = d.seance ? seanceVerifiee(d.seance, pagesOcr.slice(0, d.page)) : '';
+    if (d.seance && !seance) ecartes.push(`${numero || `page ${d.page}`} : date de séance ${d.seance} absente de la lecture de Tesseract, retirée`);
+    deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page, ...(seance ? { seance } : {}) });
   }
   return { deliberations, ecartes };
+}
+
+/** Un numéro d'acte se retrouve dans le texte par ses lettres et ses chiffres, dans l'ordre : « DE_2025_38 » se lit
+ * souvent « DE 2025 38 ». Un numéro plus long n'en confirme pas un plus court. */
+export function numeroRetrouve(numero: string, texte: string): boolean {
+  const morceaux = aplatir(numero).match(/[a-z]+|\d+/g);
+  if (!morceaux) return false;
+  const debut = /\d/.test(morceaux[0]) ? '(?<!\\d)' : '(?<![a-z])';
+  const fin = /\d/.test(morceaux.at(-1)!) ? '(?!\\d)' : '(?![a-z])';
+  return new RegExp(debut + morceaux.join('[^a-z0-9]{0,3}') + fin).test(aplatir(texte));
 }
 
 /** La date de séance n'est gardée que si Tesseract la lit aussi, en lettres ou en chiffres. */
@@ -875,10 +981,40 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
-    new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+  // « Séance du vingt quatre novembre deux mil vingt trois » : tout en lettres. « Quatre » n'y est pas le jour, ni
+  // « vingt » l'année.
+  const toutLettres =
+    an !== '' &&
+    new RegExp(
+      `(?<!\\bvingt[ -]|\\bdix[ -]|\\bet )\\b${lettres(jourEnLettres(Number(m[3])))}[ -]${MOIS[Number(m[2]) - 1]} deux[ -]mil(?:le)?[ -]${lettres(an)}\\b(?![ -](?:et un|un|deux|trois|quatre|cinq|six|sept|huit|neuf)\\b)`,
+    ).test(texte);
   // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
   const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
-  return enLettres || enChiffres || anAvant || actes ? seance : '';
+  return enLettres || enChiffres || anAvant || toutLettres || actes ? seance : '';
+}
+
+/** La date lue sur l'image est aussi celle que la commune a mise dans le nom de son fichier : « PV-23-01-2023.pdf »,
+ * « Liste-deliberation_CM241012.pdf ». Le nom confirme une date lue, il n'en donne jamais une : il arrive qu'il se trompe. */
+export function seanceDuNom(seance: string, url: string): boolean {
+  const m = /^(\d{2})(\d{2})-(\d{2})-(\d{2})$/.exec(seance);
+  if (!m) return false;
+  let nom = url.split('/').pop() ?? '';
+  try { nom = decodeURIComponent(decodeURIComponent(nom)); } catch { /* un « % » isolé : le nom tel quel */ }
+  nom = aplatir(nom).replace(/[_+.\s-]+/g, ' ');
+  const [, siecle, an, mois, jour] = m;
+  const j = Number(jour);
+  const enLettres = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'][Number(mois) - 1];
+  return new RegExp(
+    `(?<!\\d)(?:0?${j}(?:er)? ?${enLettres} ?(?:${siecle})?${an}|${jour} ?${mois} ?(?:${siecle})?${an}|(?:${siecle})?${an} ?${mois} ?${jour})(?!\\d)`,
+  ).test(nom);
+}
+
+/** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
+function nombreDit(n: number): string {
+  const lettres = n === 0 ? 'zero|aucune?' : n === 1 ? 'une?' : n < 100 ? anneeEnLettres(2000 + n).replace(/[ -]/g, '[ -]') : '';
+  // Tesseract lit souvent le zéro comme la lettre O : « O abstention », « 0O ».
+  return [n === 0 ? '(?<![a-z])[0o]{1,3}' : `0?${n}`, lettres].filter(Boolean).join('|');
 }
 
 /** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */
@@ -925,7 +1061,7 @@ export interface Lecteur {
   /** La lecture de Tesseract déjà faite, pour ne pas la refaire. */
   ocr?: (code: string, url: string) => string[] | undefined;
   /** La réponse, ou `null` si elle n'est pas encore écrite (le document attend la session). */
-  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof Reponse>; cout: number; modele: string } | null>;
+  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof ReponseSession>; cout: number; modele: string } | null>;
 }
 
 export const SESSION = join(RACINE, '.cache', 'lecture-session');
@@ -942,12 +1078,12 @@ export const lecteurSession: Lecteur = {
   ocr: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
   lire: async ({ octets, url, code, pagesOcr }) => {
     const base = baseSession(code, url);
-    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
+    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: ReponseSession.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
     mkdirSync(join(SESSION, code), { recursive: true });
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
     writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
-    writeFileSync(`${base}.ocr.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
     return null;
   },
 };
@@ -955,7 +1091,7 @@ export const lecteurSession: Lecteur = {
 /** Retire les fichiers de séance d'un document lu et versé. */
 export function nettoyerSession(code: string, url: string) {
   const base = baseSession(code, url);
-  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.reponse.json']) rmSync(base + ext, { force: true });
+  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.texte.txt', '.reponse.json']) rmSync(base + ext, { force: true });
 }
 
 const lecteurApi = (modele: string): Lecteur => ({
@@ -993,7 +1129,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   const { r, cout } = lu;
   modele = lu.modele;
   const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
-  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '');
+  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '') || (seanceDuNom(r.seance, url) ? r.seance : '');
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
   return {
@@ -1014,6 +1150,12 @@ export async function lireDocument(url: string, code: string, modele: string, di
 
 /** Une erreur de `lireSite` qui dit l'absence du fichier (4xx), et non une panne. */
 export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ? e.message : String(e));
+
+/** Ce document est-il déjà rangé à cette adresse exacte ? */
+function dejaRangee(dossier: string, url: string): boolean {
+  const f = join(dossier, `${idDe(url)}.json`);
+  return existsSync(f) && (JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url === url;
+}
 
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
 export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>(), lecteur?: Lecteur): Promise<number> {
@@ -1052,7 +1194,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       for (const p of pages) {
         try {
           const html = new TextDecoder().decode(await lireSite(p));
-          urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;
@@ -1060,9 +1202,25 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         await new Promise((ok) => setTimeout(ok, 1000));
       }
     }
-    const documents = [...new Set(urls)];
+    // Le même fichier lié avec et sans « www. », en http et en https (Ambierle, 2026) : une seule fois, à l'adresse déjà lue.
+    const lies = new Map<string, string>();
+    for (const u of urls) {
+      const cle = u.replace(/^https?:\/\/(www\.)?/, '');
+      if (!lies.has(cle) || dejaRangee(dossier, u)) lies.set(cle, u);
+    }
+    let documents = [...lies.values()];
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
-    if (!injoignable) relevés.push(...(await Promise.all(documents.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), []))));
+    // Un hôte de documents injoignable ne dit pas s'il refuse : ses documents attendent, ceux des autres hôtes se
+    // lisent (Ferrières-sur-Sichon, le 22 décembre 2026 : trois liens vers un serveur disparu sur soixante).
+    if (!injoignable && documents.length) {
+      const lus = await Promise.all(documents.map((u) => accesDe(u).catch((e) => (e instanceof Error ? e : new Error(String(e))))));
+      const pannes = documents.filter((_, i) => lus[i] instanceof Error);
+      if (pannes.length === documents.length) injoignable = `${(lus[0] as Error).message} (robots.txt)`;
+      else if (pannes.length)
+        dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Hôte injoignable::' : '⚠ '}${code} : ${pannes.length} documents non lus, leur hôte ne répond pas (${[...new Set(pannes.map((u) => new URL(u).host))].join(', ')}).`);
+      documents = documents.filter((_, i) => !(lus[i] instanceof Error));
+      relevés.push(...lus.filter((a): a is Acces => !(a instanceof Error)));
+    }
     // Un site en panne (503 à Molles, le 21 décembre 2026) ne fait pas tomber la lecture des autres communes :
     // celle-ci est reportée à la lecture suivante, et sa fiche reste celle de la dernière lecture réussie.
     if (injoignable) {
@@ -1111,6 +1269,11 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
     departager(documents, dossier);
     const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
+    // En session, les documents déjà lus se rangent d'abord : un téléchargement en panne ne les retient pas.
+    if (lecteur === lecteurSession) {
+      const rang = (u: string) => (deposeDe(code, u) && existsSync(`${baseSession(code, u)}.reponse.json`) ? 0 : 1);
+      nouveaux.sort((a, b) => rang(a) - rang(b));
+    }
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
       if (depense >= plafond || lus + attente >= limite) {
@@ -1239,6 +1402,13 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const leve = fiche.malgre && refus !== 'robots-agent';
   const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: leve ? '' : refus, malgre: leve ? refus : '', docs: [], d: [] };
   const lignes: LigneDelib[] = [];
+  // Les délibérations publiées seules dans leur document.
+  const extraits = new Set<LigneDelib>();
+  // Un document qui réunit plusieurs séances se lit comme autant de documents, un par séance.
+  docs = docs.flatMap((d) => {
+    const dates = [...new Set(d.deliberations.map((x) => x.seance ?? d.seance))];
+    return dates.length > 1 || (dates[0] ?? d.seance) !== d.seance ? dates.map((s) => ({ ...d, seance: s, deliberations: d.deliberations.filter((x) => (x.seance ?? d.seance) === s) })) : [d];
+  });
   // Un document dont la date de séance n'a pas passé le contrôle reprend celle de l'autre document, d'autre nature,
   // qui porte exactement les mêmes numéros — contrôlés, et uniques dans l'année —, s'il est le seul dans ce cas.
   const numeros = (d: DocumentLu) => d.deliberations.map((x) => x.numero.replace(/\s/g, '')).filter(Boolean).sort().join(' ');
@@ -1252,6 +1422,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     if (doc.nature === 'autre' || !doc.seance) continue;
     const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
     const pv = doc.nature !== 'liste';
+    const extrait = pv && doc.deliberations.length === 1;
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
     const libres = lignes.filter((l) => l[0] === doc.seance);
     const prendre = (l: LigneDelib) => libres.splice(libres.indexOf(l), 1);
@@ -1270,6 +1441,9 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
         ? libres
             .map((l) => ({ l, r: ressemblance(x.objet, l[3]) }))
             .filter((o) => o.r >= (!num || !o.l[1] ? 0.5 : 0.6))
+            // Deux extraits d'une seule délibération, aux numéros différents, en font deux, si proches que soient leurs
+            // intitulés : l'une annule et remplace l'autre (Sainte-Agathe-en-Donzy, 2023), ou vise un autre budget.
+            .filter((o) => !num || !o.l[1] || o.l[1].replace(/\s/g, '') === num || !extrait || !extraits.has(o.l))
             .sort((a, b) => b.r - a.r)[0]?.l
         : undefined;
       // Un même numéro aux intitulés qui s'accordent l'emporte ; puis l'intitulé ; le numéro seul en dernier.
@@ -1278,7 +1452,9 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
         // Un point sans intitulé ni résumé, dans une lecture décalée : sans doute une délibération déjà comptée.
         if (!x.objet && !x.resume && !numeroSur(ecarts, k)) continue;
         const numero = parNumero || !numeroSur(ecarts, k) ? '' : x.numero;
-        lignes.push([doc.seance, numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page]);
+        const ligne: LigneDelib = [doc.seance, numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page];
+        lignes.push(ligne);
+        if (extrait) extraits.add(ligne);
         continue;
       }
       prendre(deja);

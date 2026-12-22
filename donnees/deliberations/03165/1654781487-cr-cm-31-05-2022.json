@@ -41,7 +41,7 @@
       "objet": "Suppression Concession funéraire perpétuelle",
       "famille": 7,
       "resume": "Le conseil se prononce contre la suppression des concessions funéraires perpétuelles et leur remplacement par des concessions de durée limitée et renouvelables.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         3,
         9,
@@ -123,7 +123,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

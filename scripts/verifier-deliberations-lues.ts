@@ -5,10 +5,11 @@
  *
  * `npm run verifier-deliberations-lues`
  */
+import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -34,7 +35,7 @@ ABSTENTION :0
 DELIBERATION n° 80/2026 Fond de soutien aux communes sinistrées des incendies
 Le conseil attribue une aide de 1 500,00 € au fonds départemental.`,
 ];
-const lu = (x: Partial<z.infer<typeof Delib>>): z.infer<typeof Delib> => ({
+const lu = (x: Partial<z.infer<typeof Delib>> & { seance?: string }): z.infer<typeof Delib> & { seance?: string } => ({
   numero: '', objet: '', famille: 7, resume: '', resultat: 'non_indique', pour: null, contre: null, abstention: null, sur_une_personne: false, page: 1, ...x,
 });
 const noms = nomsDu(OCR[0], ['Paul', 'TARTEMPION']);
@@ -159,6 +160,16 @@ ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' 
 ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
 ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, qui dit ce qui a été décidé, pas à la liste des titres');
 
+// Deux délibérations publiées chacune dans son fichier, la seconde annulant la première : deux entrées.
+{
+  const seule = (id: string, numero: string, objet: string) => doc('proces-verbal', id, [{ numero, objet, famille: 6, resume: '', resultat: 'unanimite', voix: null, page: 1 }]);
+  const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+    seule('a', '2023.06.05', "Acquisition d'un abri de stockage - Demande de subvention au Département"),
+    seule('b', '2023.06.005', "Installation d'un abri de stockage - Demande de subvention au Département"),
+  ]);
+  ok(deux.d.length === 2, 'deux extraits aux numéros différents restent deux délibérations');
+}
+
 // Un procès-verbal lu avec les numéros décalés d'un cran (séance du 28 juillet 2026) : l'intitulé décide.
 const decale = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
   doc('liste', 'liste', [
@@ -210,6 +221,59 @@ const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/del
 ]);
 ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numéros : la liste reste sans date, donc écartée');
 
+// Un résultat se dit avec d'autres mots que « adopté » et « rejeté » ; un décompte confirmé le dit aussi.
+const resultatDe = (x: Partial<z.infer<typeof Delib>>, page: string) => controler([lu({ numero: '', resume: '', pour: null, contre: null, abstention: null, ...x })], [page], new Set()).deliberations[0].resultat;
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité du loyer.') === 'rejetee', 'un refus se confirme par « refuse »');
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
+ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
+ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
+// Le décompte s'imprime dans les deux sens, en chiffres ou en lettres, mais ne se mélange pas.
+{
+  const voixDe = (pour: number, contre: number, abstention: number, page: string) => controler([lu({ numero: '', resume: '', pour, contre, abstention })], [page], new Set()).deliberations[0].voix?.join() ?? '';
+  ok(voixDe(17, 2, 0, 'à la majorité (17 voix pour, 2 voix contre et 0 abstention)') === '17,2,0' && voixDe(12, 1, 1, 'douze voix pour, une voix contre et 1 abstention') === '12,1,1', 'un décompte « 17 voix pour » se confirme');
+  ok(voixDe(18, 0, 0, 'Vote : Pour18 / ContreO / Abstention 0O') === '18,0,0' && voixDe(27, 0, 0, '27 voix pour,0 voix contre et O abstention') === '27,0,0' && voixDe(8, 0, 0, 'Pour : 08 Contre : 00 Abstentions : 00') === '8,0,0', 'un zéro lu comme la lettre O reste un zéro');
+  ok(voixDe(2, 0, 0, '17 voix pour, 2 voix contre, 0 abstention') === '' && voixDe(7, 2, 0, '17 voix pour, 2 voix contre, 0 abstention') === '', 'un autre décompte est retiré, même proche');
+}
+
+// Une prime de « pouvoir d'achat » n'est pas une procuration, et un intitulé voisin des présents n'est pas un nom.
+{
+  const texte = "Présents : M. DURAND Paul, Mme BUDGET Anne\nPIERREFEU Luc\n\nPrime de Pouvoir d'Achat Exceptionnelle\nCREATION D'UN POSTE DE SECRETAIRE DE MAIRIE\nM. Lenoir donne pouvoir à M. Vasseur\nPouvoir : ROUSSILLON à DURAND";
+  const noms = nomsDu(texte, []);
+  ok(['durand', 'pierrefeu', 'lenoir', 'vasseur', 'roussillon'].every((n) => noms.has(n)), 'les présents et les pouvoirs restent des noms à retirer');
+  ok(!noms.has('exceptionnelle') && !noms.has('poste') && !noms.has('creation') && !noms.has('achat'), 'les mots d’un intitulé ne sont pas des noms');
+  const garde = (objet: string) => controler([lu({ numero: '', objet, resume: '', pour: null, contre: null, abstention: null, resultat: 'non_indique' })], [`${texte}\n${objet}`], nomsDu(texte, ['Martin'])).deliberations[0].objet;
+  ok(garde('Bâtiment de Saint Martin de Boisy') !== '' && garde('Terrain vendu à Martin') === '', 'une commune dont le nom est aussi celui d’un élu ne le nomme pas');
+}
+
+// Les numéros d'acte, sous toutes leurs formes.
+ok(
+  numeroRetrouve('20251905-02', '20251905-02 réhabilitation de la salle') && numeroRetrouve('DEL2026-063', 'Délibération DEL2026-063') && numeroRetrouve('DE_2025_38', 'objet : DE 2025 38 vote') && numeroRetrouve('12/2024', 'n° 12 / 2024'),
+  'un numéro imprimé se retrouve, collé à une date, à des lettres ou à des soulignés',
+);
+ok(!numeroRetrouve('2023-4', 'délibération 2023-47') && !numeroRetrouve('2/2024', 'n° 12/2024') && !numeroRetrouve('DE_2025_38', 'DE_2025_39'), 'un autre numéro ne le confirme pas');
+
+// Le nom du fichier confirme une date lue sur l'image, et elle seule.
+ok(
+  seanceDuNom('2023-01-23', 'https://a.fr/PROCES-VERBAL-du-23-janvier-2023.pdf') &&
+    seanceDuNom('2024-10-12', 'https://a.fr/Liste-deliberation_CM241012.pdf') &&
+    seanceDuNom('2017-11-24', 'https://a.fr/1513869667-20171124-Reunion.pdf') &&
+    seanceDuNom('2025-09-16', 'https://a.fr/PV_16-09-25_sign%C3%A9_compressed.pdf'),
+  'une date lue que répète le nom du fichier est gardée',
+);
+ok(
+  !seanceDuNom('2022-06-28', 'https://a.fr/2022-06-22-releve-deliberations.pdf') && !seanceDuNom('', 'https://a.fr/PV-23-01-2023.pdf') && !seanceDuNom('2023-01-02', 'https://a.fr/PV-23-01-2023.pdf'),
+  'un nom de fichier qui dit une autre date ne confirme rien',
+);
+
+// Un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) : chaque délibération a la sienne.
+const annuel = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+  sansDate(doc('proces-verbal', 'annee', [...numeros(['1/2024'], 1).map((x) => ({ ...x, seance: '2024-01-15' })), ...numeros(['2/2024'], 3).map((x) => ({ ...x, seance: '2024-03-20' })), ...numeros(['3/2024'], 4)])),
+]);
+ok(annuel.d.map((x) => `${x[0]} ${x[1]}`).join() === '2024-03-20 2/2024,2024-01-15 1/2024', 'un fichier annuel se range par séance ; une délibération sans date reste écartée');
+const dates = controler([lu({ numero: '', seance: '2024-01-15', page: 1 }), lu({ numero: '', seance: '2024-03-20', page: 1 })], ['Séance du 15 janvier 2024 : ', 'Séance du 20 mars 2024 : '], new Set());
+ok(dates.deliberations[0].seance === '2024-01-15' && !dates.deliberations[1].seance, 'la date d’une séance imprimée plus loin ne vaut pas pour une délibération qui la précède');
+
 // Le jour de dépôt que porte le nom du fichier, à Paris, et celui d'un dépôt antérieur gardé en second.
 ok(deposes('https://www.exemple.fr/userfile/fichier-telechargement/1790868290-Proces-verbal-CM-N-7-du-28.07.26.pdf').join() === '2026-10-01', 'le jour de mise en ligne se lit dans l’horodatage du nom');
 ok(deposes('https://www.exemple.fr/userfile/1712840240-1676446794-PV-CM-n9-DU-27.12.2022.pdf').join() === '2024-04-11,2023-02-15', 'un fichier redéposé garde le jour du dépôt antérieur');
@@ -225,6 +289,34 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
 {
   const noms = nomsDu('Secrétaire de séance : Mme DUVERT Anne, Conseil départemental de l’Allier\nSubvention demandée au Département de l’Allier, avis de la Commission.', ['ALLIER-DUPRE']);
   ok(noms.has('duvert') && !noms.has('allier'), 'un mot précédé d’un article dans le document n’est pas un nom : l’Allier');
+}
+{
+  const titre = ['SEANCE DU VINGT QUATRE NOVEMBRE DEUX MIL VINGT TROIS'];
+  ok(
+    seanceVerifiee('2023-11-24', titre) === '2023-11-24' && seanceVerifiee('2023-11-04', titre) === '' && seanceVerifiee('2020-11-24', titre) === '',
+    'une date de séance tout en lettres est gardée, sans confondre le 4 et le 24, ni 2020 et 2023',
+  );
+}
+{
+  const resume = (montant: string, page: string) =>
+    controler([lu({ objet: 'Subvention de voirie', resume: `Le conseil demande une subvention de voirie de ${montant} €.` })], [`Subvention de voirie : le conseil demande une subvention de ${page} €`], new Set()).deliberations[0].resume !== '';
+  ok(resume('7 640,55', '7 640, 55') && resume('3 820,27', '3820.27'), 'un montant imprimé « 7 640, 55 » ou « 3820.27 » confirme le même montant');
+  ok(!resume('13 530,54', '18 530.54') && !resume('7 640,55', '7 640, 58'), 'un montant dont un chiffre diffère fait retirer le résumé');
+}
+{
+  const x = { numero: '12', page: 3, objet: 'Budget', resume: '' };
+  const e = ['12 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré'];
+  ok(!textesRevenus({ deliberations: [x], ecartes: e }).length, 'un résumé retiré et vide passe la validation');
+  ok(textesRevenus({ deliberations: [{ ...x, resume: 'Le budget est de 12 €.' }], ecartes: e }).length === 1, 'un résumé retiré, mais présent, est refusé');
+  ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
+}
+ok(seanceVerifiee('2026-05-20', ["L'an deux-mille-vingt-six, le mercredi 20 mai à 18h30"]) === '2026-05-20', "l'année en lettres avec des traits d'union (Ambierle)");
+{
+  const thiers = 'User-agent: *\nDisallow: /wp-content/\nAllow: /wp-content/uploads/\n';
+  ok(acces(thiers, '/wp-content/uploads/2021/pv.pdf') === 'ouvert', 'un « Allow » plus précis rouvre un sous-dossier (Thiers)');
+  ok(acces(thiers, '/wp-content/themes/x.pdf') === 'robots', 'le reste du dossier refusé le reste');
+  ok(acces('User-agent: *\nAllow: /\nDisallow: /pv\n', '/pv/2026.pdf') === 'robots', "un « Allow: / » général n'ouvre pas ce qu'une règle plus précise refuse");
+  ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nAllow: /\n', '/pv') === 'robots-agent', "l'autorisation générale ne lève pas un refus de Claude-User");
 }
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>

@@ -1,0 +1,3936 @@
+{
+ "03003": {
+  "site": "https://www.ainay-le-chateau.fr/",
+  "pages": [
+   "https://www.ainay-le-chateau.fr/page/compterendu"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/cr_[^/]*$"
+ },
+ "03011": {
+  "site": "https://www.aurouer.fr/",
+  "pages": [
+   "https://www.aurouer.fr/comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03014": {
+  "site": "https://www.avrilly03.fr/",
+  "pages": [
+   "https://www.avrilly03.fr/ma-mairie/pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03018": {
+  "site": "https://www.bayet.fr/",
+  "pages": [
+   "https://www.bayet.fr/compte-rendu-de-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(note))[^/]*$",
+  "note": "les délibérations publiées une par une sont écartées"
+ },
+ "03024": {
+  "site": "https://bert03.fr/",
+  "pages": [
+   "https://www.bert03.fr/mairiedemarches/comptes-rendu-de-reunion-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03034": {
+  "site": "https://www.bouce03.fr/",
+  "pages": [
+   "https://www.bouce03.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(Menu-))[^/]*$"
+ },
+ "03035": {
+  "site": "https://www.lebouchaud.fr/",
+  "pages": [
+   "https://www.lebouchaud.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03039": {
+  "site": "https://www.bresnay.fr/",
+  "pages": [
+   "https://www.bresnay.fr/reunion-conseil-bresnay-03-allier"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03052": {
+  "site": "https://www.chamblet.fr/",
+  "pages": [
+   "https://www.chamblet.fr/Page_interne/Mairie_CRCM.htm"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!AnnDelib)[^/]*$"
+ },
+ "03054": {
+  "site": "https://www.communedechapeau.fr/",
+  "pages": [
+   "https://www.communedechapeau.fr/Comptes-Rendus-de-seances.i.htm"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03058": {
+  "site": "https://www.chappes03.fr/",
+  "pages": [
+   "https://www.chappes03.fr/comptes-rendus-mairie-chappes-03"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Trois fichiers portent « 06 2024 » : doublons possibles."
+ },
+ "03062": {
+  "site": "https://www.charroux03.fr/",
+  "pages": [
+   "/deliberations-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03067": {
+  "site": "https://www.chatelperron03.fr/",
+  "pages": [
+   "https://www.chatelperron03.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03071": {
+  "site": "https://www.chavroches.fr/",
+  "pages": [
+   "https://www.chavroches.fr/ma-mairie/conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/PV[^/]*$"
+ },
+ "03072": {
+  "site": "https://www.chazemais.fr/",
+  "pages": [
+   "https://www.chazemais.fr/comptes-rendus-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(compte-rendu-CM-(28-05-2024|9-04-2024|2-2024|du-6-02-2024)))[^/]*$",
+  "note": "quatre séances de 2024 ont un compte rendu et un procès-verbal : le procès-verbal seul est gardé"
+ },
+ "03073": {
+  "site": "https://www.chemilly.fr/",
+  "pages": [
+   "https://www.chemilly.fr/page/pv_conseil_municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03099": {
+  "site": "https://www.deux-chaises.fr/",
+  "pages": [
+   "https://www.deux-chaises.fr/conseil-municipal-03-allier-deux-chaises"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03100": {
+  "site": "https://www.diou03.fr/",
+  "pages": [
+   "https://www.diou03.fr/comptes-rendus-des-conseils"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "trois fichiers portent le nom « 22-octobre-c_ » : peut-être le même document, ou des liens mal posés"
+ },
+ "03102": {
+  "site": "https://www.dompierre-sur-besbre.fr/",
+  "pages": [
+   "https://www.dompierre-sur-besbre.fr/"
+  ],
+  "quoi": [
+   "le dernier compte rendu et la dernière liste des délibérations"
+  ],
+  "garder": "/[^/]*conseil-municipal[^/]*$",
+  "note": "Page d'accueil : seuls les derniers documents y figurent."
+ },
+ "03111": {
+  "site": "https://www.estivareilles03.fr/site/",
+  "pages": [
+   "https://www.estivareilles03.fr/compte-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(2026_0\\d\\d\\.|Deliberation_))[^/]*$",
+  "note": "Trois délibérations isolées de 2026 (067 à 069) écartées ; leur séance n'a peut-être pas encore de PV."
+ },
+ "03112": {
+  "site": "https://www.etroussat.fr/",
+  "pages": [
+   "https://www.etroussat.fr/comptes-rendus-de-conseil-mairie-etroussat-03-allier"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03127": {
+  "site": "https://www.mairie-herisson.fr/",
+  "pages": [
+   "https://www.mairie-herisson.fr/comptes-rendus-des-conseils-herisson-03"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus"
+  ],
+  "garder": "/(?![^/]*PV-ELECTION)[^/]*$",
+  "note": "des procès-verbaux sont joints à la délibération qui les approuve"
+ },
+ "03137": {
+  "site": "https://www.langy.label-destination.com/",
+  "pages": [
+   "https://www.langy.label-destination.com/la-mairie/la-vie-municipale/seance-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms sans année, et peut-être deux versions (provisoire, définitif) d'une même séance ; l'adresse d'un des fichiers est mal formée"
+ },
+ "03140": {
+  "site": "https://www.lavault-ste-anne.fr/",
+  "pages": [
+   "https://www.lavault-ste-anne.fr/cr-du-conseil-mairie-lavaultsaintanne-03"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(BUREAU))[^/]*$"
+ },
+ "03148": {
+  "site": "https://www.loriges.com/",
+  "pages": [
+   "https://www.loriges.com/liste-des-deliberations-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les délibérations, un document par séance"
+  ],
+  "garder": "/(?!\\d+-tableau)[^/]*$",
+  "note": "Le tableau du conseil municipal du 21 mars 2026 est écarté."
+ },
+ "03149": {
+  "site": "https://louchy-montfand.fr/",
+  "pages": [
+   "https://louchy-montfand.fr/comptes-rendus-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03158": {
+  "site": "http://www.haut-bocage.fr/",
+  "pages": [
+   "https://www.haut-bocage.fr/compte-rendus/",
+   "https://www.haut-bocage.fr/compte-rendus/3/",
+   "https://www.haut-bocage.fr/compte-rendus/7/",
+   "https://www.haut-bocage.fr/compte-rendus/4/",
+   "https://www.haut-bocage.fr/compte-rendus/6/",
+   "https://www.haut-bocage.fr/compte-rendus/5/",
+   "https://www.haut-bocage.fr/compte-rendus/2/"
+  ],
+  "quoi": [
+   "les comptes rendus depuis 2022",
+   "les comptes rendus de 2020",
+   "les comptes rendus de 2016",
+   "les comptes rendus de 2019",
+   "les comptes rendus de 2017",
+   "les comptes rendus de 2018",
+   "les comptes rendus de 2021"
+  ],
+  "garder": "/(?![^/]*(CCAS|arrete|charte))[^/]*$"
+ },
+ "03173": {
+  "site": "https://www.mairie-molinet.fr/",
+  "pages": [
+   "https://www.mairie-molinet.fr/les-seances-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/[^/]*(-pv-|proces-verbal|doc05137)[^/]*$",
+  "note": "listes écartées : chacune a son procès-verbal"
+ },
+ "03180": {
+  "site": "https://montbeugny.fr/",
+  "pages": [
+   "https://montbeugny.fr/seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03181": {
+  "site": "https://www.montcombrouxlesmines.fr/",
+  "pages": [
+   "https://www.montcombrouxlesmines.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?!liste)[^/]*$",
+  "note": "Le procès-verbal du 2 février 2024 y figure en deux fichiers."
+ },
+ "03185": {
+  "site": "https://www.montlucon.com/",
+  "pages": [
+   "https://www.montlucon.com/connaitre-ma-mairie/le-conseil-municipal/les-comptes-rendus/"
+  ],
+  "quoi": [
+   "les publications par extraits et délibérations du conseil"
+  ],
+  "garder": "/(?!D.{1,2}lib.{1,2}rations?-(du-)?CM-(?!12-12-2019))(?!D.{1,2}lib.{1,2}rations?-(Conseil|sign))(?!Dc3a9)(?!Dossier-complet)(?!20\\.301)(?!Budgets|Note)[^/]*$",
+  "note": "Pas de procès-verbal : une « publication par extraits » et un recueil des délibérations complètes par séance. Les extraits sont gardés, plus courts ; les recueils complets seulement pour les séances sans extraits (avant 2022 surtout), et peuvent être longs."
+ },
+ "03193": {
+  "site": "http://www.nassigny.fr/mairie/",
+  "pages": [
+   "http://www.nassigny.fr/compte-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ]
+ },
+ "03196": {
+  "site": "https://www.neuillyendonjon03.fr/",
+  "pages": [
+   "https://www.neuillyendonjon03.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03201": {
+  "site": "https://www.nizerolles.com/",
+  "pages": [
+   "https://www.nizerolles.com/comptes-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03207": {
+  "site": "https://www.pierrefitte03.fr/",
+  "pages": [
+   "https://www.pierrefitte03.fr/ma-mairie/pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03210": {
+  "site": "https://www.mairie-pouzy-mesangy.com/",
+  "pages": [
+   "https://www.mairie-pouzy-mesangy.com/actualit%C3%A9s/comptes-rendus-de-s%C3%A9ance/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!1401DELIB)[^/]*$",
+  "note": "noms de scanner : contenu non vérifiable ; 2009, 2010 et 2011 sont des recueils annuels"
+ },
+ "03214": {
+  "site": "https://www.rocles.net/",
+  "pages": [
+   "https://www.rocles.net/services-infos/le-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms opaques, sur la page « Le conseil municipal » : la nature des documents est supposée"
+ },
+ "03220": {
+  "site": "https://www.saintbonnetderochefort.fr/",
+  "pages": [
+   "https://www.saintbonnetderochefort.fr/le-bulletin-municipal-saintbonnetderochefort"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil, réunis par année"
+  ],
+  "garder": "/[^/]*(PV-CM|CRCM)[^/]*$",
+  "note": "un fichier par année, sans doute long"
+ },
+ "03221": {
+  "site": "https://saintbonnettroncais.fr/",
+  "pages": [
+   "https://saintbonnettroncais.fr/compte-rendu-de-reunion"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Le fichier « 19 décembre 2026 » est sans doute celui de décembre 2025 : se fier au document."
+ },
+ "03226": {
+  "site": "https://www.saintdidierendonjon.fr/",
+  "pages": [
+   "https://www.saintdidierendonjon.fr/ma-mairie/les-comptes-rendus-du-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "cinq comptes rendus de 2014 seulement"
+ },
+ "03229": {
+  "site": "http://www.saint-ennemond.fr/",
+  "pages": [
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2020/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2016/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2014/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2022/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2021/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2019/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2018/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2014-2/",
+   "http://www.saint-ennemond.fr/nouv/pv-conseil-2025/",
+   "http://www.saint-ennemond.fr/nouv/conseil-municipal-pv-2017/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2020",
+   "les procès-verbaux de 2016",
+   "les procès-verbaux de 2015",
+   "les procès-verbaux de 2022",
+   "les procès-verbaux de 2021",
+   "les procès-verbaux de 2019",
+   "les procès-verbaux de 2018",
+   "les procès-verbaux de 2014",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2017"
+  ],
+  "note": "rien pour 2023, 2024 et 2026 ; quatre fichiers numérisés sans titre en 2025 sont gardés"
+ },
+ "03230": {
+  "site": "https://www.saint-etienne-de-vicq.fr/",
+  "pages": [
+   "https://www.saint-etienne-de-vicq.fr/comptes-rendus-conseils-saint-etienne-vicq-"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03234": {
+  "site": "https://www.saintgeranddevaux.fr/",
+  "pages": [
+   "https://www.saintgeranddevaux.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03235": {
+  "site": "https://www.saint-gerand-le-puy.fr/",
+  "pages": [
+   "https://www.saint-gerand-le-puy.fr/ma-mairie/seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03236": {
+  "site": "https://www.ville-saint-germain.com/",
+  "pages": [
+   "https://www.ville-saint-germain.com/ma-ville/le-conseil-municipal/les-comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/[^/]*PV-conseil[^/]*$"
+ },
+ "03238": {
+  "site": "http://www.saint-hilaire03.weebly.com/",
+  "pages": [
+   "http://www.saint-hilaire03.weebly.com/conseil-municipal.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03239": {
+  "site": "https://www.saintleger03.fr/",
+  "pages": [
+   "https://www.saintleger03.fr/ma-mairie/les-pv-du-conseil-municipal/",
+   "https://www.saintleger03.fr/ma-mairie/les-pv-du-conseil-municipal/?jsf=jet-engine:listing-arretes&"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2025 et 2026",
+   "les procès-verbaux, suite de la liste"
+  ]
+ },
+ "03240": {
+  "site": "https://www.mairiesaintleon.fr/",
+  "pages": [
+   "https://www.mairiesaintleon.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ]
+ },
+ "03247": {
+  "site": "http://www.saint-menoux.net/",
+  "pages": [
+   "http://www.saint-menoux.net/vie-municipale-1/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*ccbb)[^/]*$"
+ },
+ "03259": {
+  "site": "http://www.saintsauvier.fr/",
+  "pages": [
+   "http://www.saintsauvier.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers aléatoires : tout est gardé"
+ },
+ "03261": {
+  "site": "https://www.sainte-therence.fr/",
+  "pages": [
+   "https://www.sainte-therence.fr/compte-rendu-conseil-ste-therence"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03265": {
+  "site": "https://www.saligny-sur-roudon.fr/",
+  "pages": [
+   "https://www.saligny-sur-roudon.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*(PV-DU|PROCES-VERBAL)[^/]*$"
+ },
+ "03267": {
+  "site": "https://www.saulcet.fr/",
+  "pages": [
+   "https://www.saulcet.fr/comptes-rendus-conseil-mairie-03-allier"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/\\d+-[^/]*$",
+  "note": "le fichier sans numéro redonne la séance du 20 avril 2026"
+ },
+ "03274": {
+  "site": "https://www.mairie-sorbier.fr/",
+  "pages": [
+   "https://www.mairie-sorbier.fr/la-mairie/la-vie-municipale/s%C3%A9ances-du-conseil-municipal-archives/",
+   "https://www.mairie-sorbier.fr/la-mairie/la-vie-municipale/s%C3%A9ances-du-conseil-municipal/",
+   "https://www.mairie-sorbier.fr/la-mairie/la-vie-municipale/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus de 2014 à 2025",
+   "les procès-verbaux et listes des délibérations de 2026",
+   "le compte rendu du 19 juillet 2021"
+  ],
+  "garder": "/(?!155027(2[3-7]\\d{3}|28023)/)(?!1[23]\\d{9}/)[^/]*/(?!Liste.*(05\\.06|28\\.04|20\\.03|12\\.03|05\\.03)\\.26)[^/]*$",
+  "note": "Listes gardées pour les séances du 10 septembre et du 15 décembre 2026, sans procès-verbal. Le fichier de liste du 11 décembre 2025, nommé « PV », est écarté."
+ },
+ "03278": {
+  "site": "https://www.taxat-senat.fr/",
+  "pages": [
+   "https://www.taxat-senat.fr/page/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03281": {
+  "site": "https://www.le-theil.fr/",
+  "pages": [
+   "https://www.le-theil.fr/deliberations-rendus-conseil-allier"
+  ],
+  "quoi": [
+   "les résumés des séances du conseil"
+  ],
+  "note": "La commune affiche des résumés (« Résumé », « Affichage »), pas de procès-verbal complet."
+ },
+ "03282": {
+  "site": "https://www.theneuille.fr/",
+  "pages": [
+   "https://www.theneuille.fr/comptes-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus et les délibérations du conseil"
+  ],
+  "note": "Six fichiers « journal » de 2023 et 2024 sont sans doute la version abrégée du compte rendu, seule trace de ces séances."
+ },
+ "03286": {
+  "site": "https://www.toulon-sur-allier.fr/",
+  "pages": [
+   "https://www.toulon-sur-allier.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "enHttps": true,
+  "note": "la page donne des liens en http ; le site les redirige en https sans « wp-content/uploads », d'où une erreur 404"
+ },
+ "03288": {
+  "site": "https://treignat-allier.weebly.com/",
+  "pages": [
+   "https://treignat-allier.weebly.com/les-reacuteunions-du-conseil-municipal.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "Adresses avec des entités HTML non décodées (« &eacute; ») : à décoder avant de télécharger."
+ },
+ "03289": {
+  "site": "https://www.treteau03.fr/",
+  "pages": [
+   "https://www.treteau03.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/\\d-Proces-Verbal[^/]*$"
+ },
+ "03290": {
+  "site": "https://www.trevol.fr/",
+  "pages": [
+   "https://www.trevol.fr/comptes-rendus-conseil-trevol-allier"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(ODJ))[^/]*$"
+ },
+ "03291": {
+  "site": "https://www.trezelles03.fr/",
+  "pages": [
+   "https://www.trezelles03.fr/ma-mairie/publications/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03292": {
+  "site": "https://www.tronget.fr/",
+  "pages": [
+   "https://www.tronget.fr/la-mairie/conseil-municipal/decisions-du-conseil-municipal/decisions-du-conseil-municipal-2023/",
+   "https://www.tronget.fr/la-mairie/conseil-municipal/decisions-du-conseil-municipal/",
+   "https://www.tronget.fr/la-mairie/conseil-municipal/decisions-du-conseil-municipal/decisions-du-conseil-municipal-2024/",
+   "https://www.tronget.fr/la-mairie/conseil-municipal/decisions-du-conseil-municipal/decisions-du-conseil-municipal-2022/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2025 et les délibérations de 2026",
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2022"
+  ],
+  "garder": "/((cr|pv)-|deliberation-n.{1,2}\\d+-2026)[^/]*$",
+  "note": "la séance du 20 mars 2026 n'a que ses délibérations, gardées"
+ },
+ "03296": {
+  "site": "https://www.valigny.fr/",
+  "pages": [
+   "https://www.valigny.fr/conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/((\\d_)?(\\d-)?PV|compte-rendu|liste-des-deliberations-Novembre-2026|liste-deliberation-Commune-27-02-26)[^/]*$",
+  "note": "deux listes gardées, pour les séances sans procès-verbal"
+ },
+ "03297": {
+  "site": "http://www.vallonensully.net/",
+  "pages": [
+   "http://www.vallonensully.net/pages/mairie/pvreunionsconseilmunicipal.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?!pv-elections|feuille|[^/]*liste)[^/]*$"
+ },
+ "03300": {
+  "site": "https://www.vaumas03.fr/",
+  "pages": [
+   "https://www.vaumas03.fr/ma-mairie/les-pv-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03303": {
+  "site": "https://www.venas.fr/",
+  "pages": [
+   "https://www.venas.fr/cr-conseil/",
+   "https://www.venas.fr/le-conseil/liste-de-deliberations-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/pv-|(27-10-2026|09-03-2026)[^/]*$",
+  "note": "les listes ne sont gardées que pour les deux séances de 2026 sans procès-verbal"
+ },
+ "03307": {
+  "site": "https://www.verneuil-en-bourbonnais.fr/",
+  "pages": [
+   "https://www.verneuil-en-bourbonnais.fr/proces-verbaux-des-conseils-maire-03-allier"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "03309": {
+  "site": "https://www.leveurdre.fr/",
+  "pages": [
+   "https://www.leveurdre.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03313": {
+  "site": "https://www.le-vilhain.fr/",
+  "pages": [
+   "https://www.le-vilhain.fr/la-mairie/publications/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "03314": {
+  "site": "https://www.villebret.fr/",
+  "pages": [
+   "https://www.villebret.fr/compte-rendu-conseils-municipaux-mairie-03-allier"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "deux fichiers datés du 11 avril 2024, dont l'un est peut-être une autre séance"
+ },
+ "03316": {
+  "site": "https://www.villeneuvesurallier.fr/",
+  "pages": [
+   "https://www.villeneuvesurallier.fr/proces-verbaux-des-reunions-de-conseil",
+   "https://www.villeneuvesurallier.fr/listes-des-deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/[^/]*(PV|CM-du-3-sept)[^/]*$|/(1795710235|1702893514|1690621749|1680946974|1675947856|1670582467|1782747789|17827534\\d\\d|17827535\\d\\d|17827537\\d\\d)-|/(d6e3c9aadc06|1793981537|1789401376|1773138635)-",
+  "note": "les listes ne sont gardées que pour les quatre séances de 2026 sans procès-verbal repérable ; plusieurs fichiers sont des numérisations sans titre"
+ },
+ "42003": {
+  "site": "https://www.ambierle.fr/",
+  "pages": [
+   "https://www.ambierle.fr/proces-verbaux-du-conseil-municipal.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "Le procès-verbal du 26 octobre figure deux fois, avec et sans « www » : même document."
+ },
+ "42010": {
+  "site": "https://www.aveizieux.fr/",
+  "pages": [
+   "https://www.aveizieux.fr/ma-mairie/publications/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/[^/]*(pv|delib-\\d|liste-delib)[^/]*$",
+  "note": "cinq numérisations sans titre écartées (nature inconnue)"
+ },
+ "42011": {
+  "site": "http://www.balbigny.fr/",
+  "pages": [
+   "http://www.balbigny.fr/la-mairie/les-comptes-rendus",
+   "http://www.balbigny.fr/la-mairie/les-deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "la liste des délibérations de décembre 2026"
+  ],
+  "garder": "/(?!99_|DM\\d+[_-]20|convention|DM_EAU|subventions|cm du 03 mars 2015)[^/]*$"
+ },
+ "42015": {
+  "site": "http://www.belmontdelaloire.fr/",
+  "pages": [
+   "http://www.belmontdelaloire.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(convoc))[^/]*$"
+ },
+ "42022": {
+  "site": "https://www.mairie-bonson.fr/",
+  "pages": [
+   "https://www.mairie-bonson.fr/vie-municipale/les-comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(ODJ|20\\d\\d-\\d{3}-))[^/]*$"
+ },
+ "42028": {
+  "site": "http://www.burdignes.com/",
+  "pages": [
+   "https://www.burdignes.com/document-categorie/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/CM-(\\d{4}-\\d\\d-\\d\\dl?-(PV|CR)|(2026-12-07|2025-12-17|2025-01-22|2023-10-18|2022-11-09)-deliberations)[^/]*$",
+  "note": "Listes gardées pour les seules séances sans procès-verbal. Quelques dates de noms de fichier sont fausses ou inversées (2015-10-22 pour 2025, 2024-06-11 pour le 6 novembre, 2022-03-29 sans doute pour 2023) : se fier au document."
+ },
+ "42030": {
+  "site": "http://www.bussy-albieux.fr/",
+  "pages": [
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2018",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2017",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2022",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2021",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2024",
+   "http://www.bussy-albieux.fr/6-Compte-rendu-conseil-2020",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2019",
+   "http://www.bussy-albieux.fr/Compte-rendu-de-conseils-257",
+   "http://www.bussy-albieux.fr/Comptes-rendus-des-conseils-2023",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2015",
+   "http://www.bussy-albieux.fr/Deliberations-403",
+   "http://www.bussy-albieux.fr/Compte-rendu-conseil-2016"
+  ],
+  "quoi": [
+   "les comptes rendus de 2018",
+   "les comptes rendus de 2017",
+   "les comptes rendus de 2022",
+   "les comptes rendus de 2021",
+   "les comptes rendus de 2024",
+   "les comptes rendus de 2020",
+   "les comptes rendus de 2019",
+   "les procès-verbaux de 2025",
+   "les comptes rendus de 2023",
+   "les comptes rendus de 2015",
+   "les délibérations de 2026",
+   "les comptes rendus de 2016"
+  ],
+  "note": "pour 2026, la commune ne publie que des délibérations une par une, gardées ; la page « Délibérations LFA » (deux délibérations isolées) est écartée"
+ },
+ "42033": {
+  "site": "http://www.lecergne.fr/",
+  "pages": [
+   "http://www.lecergne.fr/pages/comptes-rendus.php"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ]
+ },
+ "42037": {
+  "site": "https://chalainduzore.wordpress.com/",
+  "pages": [
+   "https://chalainduzore.wordpress.com/comptes-rendus-du-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "42041": {
+  "site": "https://www.chambeon.fr/",
+  "pages": [
+   "https://www.chambeon.fr/vie-municipale/conseil-municipal/d%C3%A9lib%C3%A9ration-proc%C3%A9s-verbaux/",
+   "https://www.chambeon.fr/d%C3%A9marches-administratives/publications/"
+  ],
+  "quoi": [
+   "les comptes rendus et les délibérations",
+   "les comptes rendus de 2020 à 2022"
+  ],
+  "garder": "/(?![^/]*(bulletin|petit.journal|\\(1\\)))(?!2023[^/]*delib)(?!2024 (janv|mars) delib)[^/]*$",
+  "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; deux scans de 2026 sans titre"
+ },
+ "42043": {
+  "site": "http://www.chamboeuf.fr/",
+  "pages": [
+   "http://www.chamboeuf.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms opaques"
+ },
+ "42044": {
+  "site": "https://lechambon.fr/",
+  "pages": [
+   "https://lechambon.fr/actes-administratifs-et-deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux, les comptes rendus et quelques listes des délibérations"
+  ],
+  "garder": "/(PV-|CR-|\\d{1,2}-[a-z]+-20\\d\\d\\.|Seance-(?![^/]*liste)|D.lib.ration-du-09062023|Liste-des-d.+lib.+rations-du-05072023|Liste_deliberations_CM_20220706)[^/]*$",
+  "note": "Listes gardées pour les seules séances sans procès-verbal (6 juillet 2022, 9 juin et 5 juillet 2023). Le fichier decisions_cm.pdf, sans date, est écarté."
+ },
+ "42049": {
+  "site": "http://www.changy.fr/",
+  "pages": [
+   "http://www.changy.fr/pages/votre-mairie/mairie/infos-municipales.html"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(changy-info|trombinoscope|flash-info))[^/]*$"
+ },
+ "42054": {
+  "site": "https://www.chatelneuf.fr/",
+  "pages": [
+   "https://www.chatelneuf.fr/la-mairie/bulletins-comptes-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*bulletin)[^/]*$"
+ },
+ "42056": {
+  "site": "http://www.ville-de-chavanay.com/",
+  "pages": [
+   "https://www.ville-de-chavanay.com/copie-de-compte-rendus-conseils-mun"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms illisibles (empreintes)."
+ },
+ "42059": {
+  "site": "https://www.chazelles-sur-lyon.fr/",
+  "pages": [
+   "https://www.chazelles-sur-lyon.fr/vie-municipale/affichage-legal-numerique/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/[^/]*PV_CM|/(?!20261020|20260922|20260721)\\d+_Feuillet_liste",
+  "note": "affichage limité aux derniers mois ; délibérations une par une écartées"
+ },
+ "42069": {
+  "site": "https://www.mairie-commelle-vernay.fr/",
+  "pages": [
+   "https://www.mairie-commelle-vernay.fr/pages/conseil-municipal-2.html"
+  ],
+  "quoi": [
+   "les documents du conseil municipal"
+  ],
+  "note": "Noms illisibles (empreintes) : peut mêler PV, listes et délibérations ; à trier à la lecture."
+ },
+ "42071": {
+  "site": "https://www.lecoteau.fr/",
+  "pages": [
+   "https://www.lecoteau.fr/annee_cm/conseils-municipaux-2023/",
+   "https://www.lecoteau.fr/annee_cm/conseils-municipaux-2021/",
+   "https://www.lecoteau.fr/annee_cm/conseils-municipaux-2020/",
+   "https://www.lecoteau.fr/annee_cm/conseils-municipaux-2022/",
+   "https://www.lecoteau.fr/annee_cm/conseils-municipaux-2024/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2023",
+   "les comptes rendus de 2021",
+   "les comptes rendus de 2020",
+   "les procès-verbaux de 2022",
+   "les procès-verbaux de 2024"
+  ],
+  "garder": "/(?![^/]*(ordre-du-jour|ODJ|d.lib))(?!13-decembre-2022|CM-20-septembre-2022|3-fevrier-2022)[^/]*$"
+ },
+ "42075": {
+  "site": "https://www.craintilleux.fr/fr/",
+  "pages": [
+   "https://www.craintilleux.fr/fr/rb/2078572/comptes-rendus-18"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms illisibles (empreintes). Page du conseil municipal junior écartée."
+ },
+ "42081": {
+  "site": "http://www.cuzieu.fr/",
+  "pages": [
+   "https://www.cuzieu.fr/comptes-rendus-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "note": "La page des délibérations (444 fichiers, une par une) est écartée : elle fait double emploi."
+ },
+ "42083": {
+  "site": "http://www.dargoire.fr/",
+  "pages": [
+   "http://www.dargoire.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Fichiers aux noms illisibles, gardés sur la foi du titre de la page."
+ },
+ "42084": {
+  "site": "https://solore-en-forez.fr/",
+  "pages": [
+   "https://solore-en-forez.fr/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(pv|conseil-municipal)[^/]*$"
+ },
+ "42085": {
+  "site": "https://www.doizieux.fr/",
+  "pages": [
+   "https://www.doizieux.fr/informations-municipales/compte-rendus-des-reunions-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(Liste-Delib))[^/]*$"
+ },
+ "42088": {
+  "site": "https://www.epercieux-saint-paul.fr/",
+  "pages": [
+   "https://www.epercieux-saint-paul.fr/La-Mairie/les-comptes-rendus.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "note": "Un scan sans titre (Scan_20260401) est gardé : rangé avec les procès-verbaux de 2025. Des dates de 2025 sont écrites année-jour-mois."
+ },
+ "42093": {
+  "site": "https://www.farnay.fr/",
+  "pages": [
+   "https://www.farnay.fr/"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "note": "six délibérations de juillet 2025 seulement, sur la page d'accueil"
+ },
+ "42095": {
+  "site": "https://www.ville-firminy.fr/",
+  "pages": [
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-3-decembre-2024/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-6-fevrier-2024/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-1er-decembre-2026/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-22-septembre-2026/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-2-decembre-2025/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-30-mai-2023/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-5-decembre-2022/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-20-septembre-2022/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-27-mars-2026/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-8-avril-2025/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-2-avril-2024/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-26-septembre-2023/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-10-avril-2026/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-23-septembre-2025/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-29-janvier-2025/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-17-septembre-2024/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-3-fevrier-2026/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-27-mai-2025/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-28-mai-2024/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipale-du-28-mars-2023/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-31-janvier-2023/",
+   "https://www.ville-firminy.fr/deliberation/conseil-municipal-du-9-juin-2023/"
+  ],
+  "quoi": [
+   "les documents de la séance du 3 décembre 2024",
+   "les documents de la séance du 6 février 2024",
+   "les documents de la séance du 1er décembre 2026",
+   "les documents de la séance du 22 septembre 2026",
+   "les documents de la séance du 2 décembre 2025",
+   "les documents de la séance du 30 mai 2023",
+   "les documents de la séance du 5 décembre 2022",
+   "les documents de la séance du 20 septembre 2022",
+   "les documents de la séance du 27 mars 2026",
+   "les documents de la séance du 8 avril 2025",
+   "les documents de la séance du 2 avril 2024",
+   "les documents de la séance du 26 septembre 2023",
+   "les documents de la séance du 10 avril 2026",
+   "les documents de la séance du 23 septembre 2025",
+   "les documents de la séance du 29 janvier 2025",
+   "les documents de la séance du 17 septembre 2024",
+   "les documents de la séance du 3 février 2026",
+   "les documents de la séance du 27 mai 2025",
+   "les documents de la séance du 28 mai 2024",
+   "les documents de la séance du 28 mars 2023",
+   "les documents de la séance du 31 janvier 2023",
+   "les documents de la séance du 9 juin 2023"
+  ],
+  "garder": "/((?:DE-)?(?:DCM_)?(?!20240206)\\d+[_-][^/]*PA(?![^/]*(recap|projetPV))[^/]*_(PV|Proces[_-]Verbal)[^/]*|CM20231205_PV_adopte-publie|2023-13-PA-CM-05[^/]*|Proces-Verbal-(adopte|CM|VD)[^/]*|CM-31\\.01\\.23_proces[^/]*|CM-28-03-2023-Liste[^/]*|DCM_20240402_01PA-PV_CM20240206)\\.pdf$|/2026/12/liste_deliberations[^/]*$",
+  "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)"
+ },
+ "42096": {
+  "site": "https://www.fontanes-42.fr/fr/",
+  "pages": [
+   "https://www.fontanes-42.fr/fr/rb/1146914/compte-rendus-3"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers aléatoires : tout est gardé, la page ne porte que des comptes rendus"
+ },
+ "42103": {
+  "site": "https://www.lagrandcroix.fr/",
+  "pages": [
+   "https://www.lagrandcroix.fr/conseils-municipaux-annee-2021/",
+   "https://www.lagrandcroix.fr/liste-deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "la liste des délibérations la plus récente"
+  ],
+  "garder": "/(?![^/]*(election|liste-des-d))[^/]*$|/2026/10/3-Liste",
+  "note": "les fichiers aux noms numériques (2018 à 2021) sont gardés comme comptes rendus d’après leur place dans la page"
+ },
+ "42104": {
+  "site": "https://mairielagresle.fr/",
+  "pages": [
+   "https://www.mairielagresle.fr/mairie/comptes-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus, procès-verbaux et listes des délibérations"
+  ],
+  "note": "beaucoup de fichiers sans date dans le nom (PV-1, CR-3, liste-délib-2…) : rien n’est écarté, la lecture dira quelles listes doublent un procès-verbal ; rien après avril 2024"
+ },
+ "42112": {
+  "site": "https://www.commune-de-jarnosse.fr/",
+  "pages": [
+   "https://commune-de-jarnosse.fr/comptes-rendus-de-reunion/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "la page des délibérations une par une est écartée"
+ },
+ "42118": {
+  "site": "https://villagedelay.fr/fr/",
+  "pages": [
+   "https://villagedelay.fr/fr/rb/1221027/conseil-municipal-182"
+  ],
+  "quoi": [
+   "les documents du conseil municipal"
+  ],
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes"
+ },
+ "42119": {
+  "site": "https://www.leigneux.fr/",
+  "pages": [
+   "https://www.leigneux.fr/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*crcm[^/]*$",
+  "note": "les comptes rendus sont sur la page d'accueil"
+ },
+ "42120": {
+  "site": "http://lentigny.fr/",
+  "pages": [
+   "https://www.lentigny.fr/comptes-rendus-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*avis-cm)[^/]*$"
+ },
+ "42121": {
+  "site": "https://commune-lerigneux.fr/",
+  "pages": [
+   "https://commune-lerigneux.fr/votre-municipalite/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(NoteDe))[^/]*$"
+ },
+ "42122": {
+  "site": "http://www.lezigneux.fr/",
+  "pages": [
+   "http://www.lezigneux.fr/fr/rb/2227747/comptes-rendus-65"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers opaques"
+ },
+ "42123": {
+  "site": "https://www.ville-lorette.fr/",
+  "pages": [
+   "https://www.ville-lorette.fr/Les-comptes-rendus-du-conseil.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
+  "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste."
+ },
+ "42126": {
+  "site": "https://www.luriecq.fr/",
+  "pages": [
+   "https://www.luriecq.fr/conseils-municipaux/proc%C3%A8s-verbaux/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2025/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2024/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2023/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2022/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2021/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2019/",
+   "https://www.luriecq.fr/conseils-municipaux/archives-proc%C3%A8s-verbaux/2018/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux et les comptes rendus du conseil de 2022",
+   "les comptes rendus de 2021",
+   "les comptes rendus de 2019",
+   "les comptes rendus de 2018"
+  ],
+  "note": "Aucune page de 2020 dans le lot."
+ },
+ "42128": {
+  "site": "http://www.machezal.fr/",
+  "pages": [
+   "https://www.machezal.fr/pages/mon-village/proces-verbal.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(menu-))[^/]*$",
+  "note": "Années fautives dans plusieurs noms (« 2027 » pour 2026, « 2026 » pour 2025) : la date est à prendre dans le document. Page des listes écartée, les PV couvrent les mêmes séances."
+ },
+ "42129": {
+  "site": "https://www.maclas.fr/",
+  "pages": [
+   "https://www.maclas.fr/copie-de-deliberations-1"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "note": "Noms illisibles (empreintes) : 92 fichiers, peut-être des délibérations une par une ; à sonder avant de tout lire."
+ },
+ "42131": {
+  "site": "https://www.maizilly.fr/",
+  "pages": [
+   "https://www.maizilly.fr/ma-commune/pv-et-d%C3%A9lib%C3%A9rations-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(PV\\+Conseil|[^/]*PROC[^/]*VERBAL|[^/]*liste[^/]*21\\.09\\.2026)[^/]*$",
+  "note": "le procès-verbal du 21 septembre 2026 est nommé « vierge » : la liste de cette séance est gardée aussi"
+ },
+ "42134": {
+  "site": "http://www.marcillylechatel.eu/",
+  "pages": [
+   "https://www.marcillylechatel.eu/au-grenier/comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "les séances vont de 2006 à 2026"
+ },
+ "42142": {
+  "site": "https://www.merle-leignec.fr/",
+  "pages": [
+   "https://www.merle-leignec.fr/vie-municipale/comptes-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(PV[-_]|compte-rendu|conseil-m|\\d\\d-?[a-z]+-?20\\d\\d\\.pdf|LISTE-DES-DELIBERATIONS?-(20-05-2026|03-03-2026|24-10-2025|23-07-2025|23-02-2024))[^/]*$",
+  "note": "Liste des délibérations gardée pour les cinq séances sans procès-verbal."
+ },
+ "42145": {
+  "site": "http://www.montagny.fr/",
+  "pages": [
+   "http://www.montagny.fr/fr/comptes-rendus",
+   "http://www.montagny.fr/fr/compte-rendu/90480/reunion-9-mars-2026",
+   "http://www.montagny.fr/fr/compte-rendu/90468/reunion-9-decembre-2025",
+   "http://www.montagny.fr/fr/compte-rendu/90129/reunion-29-septembre-2025",
+   "http://www.montagny.fr/fr/compte-rendu/89714/reunion-12-juin-2025",
+   "http://www.montagny.fr/fr/compte-rendu/89447/reunion-10-avril-2025",
+   "http://www.montagny.fr/fr/compte-rendu/89224/reunion-10-mars-2025",
+   "http://www.montagny.fr/fr/compte-rendu/88887/reunion-19-decembre-2024"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les délibérations de la séance du 9 mars 2026",
+   "les délibérations de la séance du 9 décembre 2025",
+   "les délibérations de la séance du 29 septembre 2025",
+   "les délibérations de la séance du 12 juin 2025",
+   "les délibérations de la séance du 10 avril 2025",
+   "les délibérations de la séance du 10 mars 2025",
+   "les délibérations de la séance du 19 décembre 2024"
+  ],
+  "note": "noms de fichiers opaques : les pages de séance donnent une dizaine de fichiers chacune, sans doute une délibération par fichier"
+ },
+ "42147": {
+  "site": "https://ville-montbrison.fr/",
+  "pages": [
+   "https://ville-montbrison.fr/votre-mairie/municipalite/comptes-rendus-conseil-municipal/",
+   "https://ville-montbrison.fr/votre-mairie/municipalite/deliberations-decisions/page/2/"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/(PV-|Liste-deliberations)[^/]*$",
+  "note": "La seconde page est paginée et son contenu glisse : elle ne sert que pour la séance du 17 décembre 2026, sans PV. Délibérations une par une écartées."
+ },
+ "42149": {
+  "site": "https://www.montrond-les-bains.fr/",
+  "pages": [
+   "https://www.montrond-les-bains.fr/events/compte-rendu-du-conseil-municipal-du-8-12/"
+  ],
+  "quoi": [
+   "le procès-verbal du 8 décembre 2026"
+  ],
+  "garder": "/(?![^/]*(liste))[^/]*$",
+  "note": "une seule séance, sur une page d'agenda : chercher la page des procès-verbaux"
+ },
+ "42154": {
+  "site": "http://www.neronde.fr/",
+  "pages": [
+   "http://www.neronde.fr/la-mairie/proc%C3%A8s-verbaux-conseils-municipaux/2026/",
+   "http://www.neronde.fr/la-mairie/proc%C3%A8s-verbaux-conseils-municipaux/2025/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations de 2026",
+   "les comptes rendus de 2025"
+  ],
+  "note": "trois fichiers de 2026 sans date de séance (deux scans et un registre), gardés"
+ },
+ "42155": {
+  "site": "https://www.nervieux.fr/",
+  "pages": [
+   "https://www.nervieux.fr/conseil-municipal-nervieux/compte-rendu-reunions.html"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(feuillet|d.{1,2}lib.{1,2}rations_du|2024\\.pv_conseil|CR_du_CM_du_18_novembre_2011|2014_CR_DU_29_01_2015))[^/]*$",
+  "note": "Remonte à 2004."
+ },
+ "42156": {
+  "site": "https://www.neulise.fr/",
+  "pages": [
+   "https://neulise.fr/pages/deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(PV|proces|neulise-pv|ListeDeliberations02dec2026)[^/]*$"
+ },
+ "42159": {
+  "site": "http://www.noiretable.fr/",
+  "pages": [
+   "http://www.noiretable.fr/comptes_rendus_conseil.aspx"
+  ],
+  "quoi": [
+   "les procès-verbaux, les comptes rendus et les listes des délibérations"
+  ],
+  "note": "toutes les adresses ont le même chemin (/imageProvider.aspx, le nom est dans le paramètre fn) : « garder » ne peut pas y écarter la quarantaine de recueils « délibs réglementaires »"
+ },
+ "42161": {
+  "site": "https://www.notre-dame-de-boisset.fr/",
+  "pages": [
+   "https://www.notre-dame-de-boisset.fr/vie-municipale/les-cr-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(bulletin|breves|convoc))[^/]*$"
+ },
+ "42162": {
+  "site": "http://www.mairieouches.fr/",
+  "pages": [
+   "http://www.mairieouches.fr/comptes-rendus-annee-2026-p399121.html",
+   "http://www.mairieouches.fr/comptes-rendus-annee-2025-p387814.html",
+   "http://www.mairieouches.fr/comptes-rendus-annee-2024-p381470.html",
+   "http://www.mairieouches.fr/comptes-rendus-annee-2023-p381471.html",
+   "http://www.mairieouches.fr/comptes-rendus-annee-2022-p381472.html"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2022"
+  ],
+  "note": "Liste gardée pour la séance du 10 novembre 2026, sans procès-verbal."
+ },
+ "42164": {
+  "site": "http://www.mairie-palogneux.fr/",
+  "pages": [
+   "http://www.mairie-palogneux.fr/vie-municipale/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?!lettre)[^/]*$",
+  "note": "Quatre listes sans date dans leur nom sont gardées avec les trois procès-verbaux : une séance n'a que sa liste, sans qu'on sache laquelle."
+ },
+ "42165": {
+  "site": "https://panissieres.fr/",
+  "pages": [
+   "https://panissieres.fr/proces-verbaux-2024/",
+   "https://www.panissieres.fr/proces-verbaux-2023/",
+   "https://panissieres.fr/deliberations-et-proces-verbaux-2025/",
+   "https://panissieres.fr/deliberations-et-proces-verbaux-2026/",
+   "https://www.panissieres.fr/proces-verbaux-2022/",
+   "https://www.panissieres.fr/proces-verbaux-2019/",
+   "https://www.panissieres.fr/proces-verbaux-2020/",
+   "https://www.panissieres.fr/proces-verbaux-2017/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations de 2024",
+   "les procès-verbaux et les listes des délibérations de 2023",
+   "les procès-verbaux et les listes des délibérations de 2025",
+   "les procès-verbaux et les listes des délibérations de 2026",
+   "les procès-verbaux et les listes des délibérations de 2022",
+   "les procès-verbaux de 2019",
+   "les procès-verbaux de 2020",
+   "les procès-verbaux de 2017"
+  ],
+  "garder": "/(PV|Proces-verbal|Liste|COMPTE-RENDU|99_DE-PV|deliberations\\.pdf)[^/]*$",
+  "note": "Délibérations une par une écartées, dont quatre fichiers groupés d'avril-mai 2022 (Delib-04-2022…, Delib-05-2022…) : aucun PV daté de ces deux mois. Rien pour 2018 et 2021. Le 7 novembre 2023 a deux PV."
+ },
+ "42166": {
+  "site": "http://www.parigny.fr/",
+  "pages": [
+   "http://www.parigny.fr/vie-municipale/conseils-municipaux/proces-verbaux.html"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ]
+ },
+ "42170": {
+  "site": "https://www.perreux.fr/",
+  "pages": [
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2026/",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2025/",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-9-decembre-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-4-novembre-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-22-janvier-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-30-septembre-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-4-juillet-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-29-avril-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-25-mars-2024-copie.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2024/conseil-municipal-du-19-fevrier-2024.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-extraordinaire-du-18-decembre-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-19-octobre-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-21-septembre-2023-223.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-6-juillet.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-9-juin-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-26-mai-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-30-mars.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-2-mars-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-18-janvier-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2022/conseil-municipal-du-1er-decembre-2022.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2022/conseil-muncipal-du-20-octobre-2022.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2022/conseil-municipal-du-21-septembre-2022.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-29-avril-2021.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2020/conseil-municipal-du-31-juillet-2020.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2020/conseil-municipal-du-18-juin-2020.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2023/conseil-municipal-du-7-decembre-2023.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2022/conseil-municipal-du-24-mars-2022.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-2-decembre-2021.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-21-octobre-2021.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-7-juillet.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-24-mars-2021.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2021/conseil-municipal-du-14-janvier-2021.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2020/conseil-municipal-du-2-decembre.html",
+   "https://www.perreux.fr/mairie/le-conseil-municipal/annee-2020/conseil-municipal-du-22-octobre-2020.html"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "le procès-verbal du 9 décembre 2024",
+   "le procès-verbal du 4 novembre 2024",
+   "le procès-verbal du 22 janvier 2024",
+   "le procès-verbal du 30 septembre 2024",
+   "le procès-verbal du 4 juillet 2024",
+   "le procès-verbal du 29 avril 2024",
+   "le procès-verbal du 25 mars 2024",
+   "le procès-verbal du 19 février 2024",
+   "le procès-verbal du 18 décembre 2023",
+   "le procès-verbal du 19 octobre 2023",
+   "le procès-verbal du 21 septembre 2023",
+   "le procès-verbal du 6 juillet 2023",
+   "le procès-verbal du 9 juin 2023",
+   "le procès-verbal du 26 mai 2023",
+   "le procès-verbal du 30 mars 2023",
+   "le procès-verbal du 2 mars 2023",
+   "le procès-verbal du 18 janvier 2023",
+   "le procès-verbal du 1er décembre 2022",
+   "le procès-verbal du 20 octobre 2022",
+   "le procès-verbal du 21 septembre 2022",
+   "le procès-verbal du 29 avril 2021",
+   "le procès-verbal du 31 juillet 2020",
+   "le procès-verbal du 18 juin 2020",
+   "la liste des délibérations du 7 décembre 2023",
+   "le procès-verbal du 24 mars 2022",
+   "le procès-verbal du 2 décembre 2021",
+   "le procès-verbal du 21 octobre 2021",
+   "le procès-verbal du 7 juillet 2021",
+   "le procès-verbal du 24 mars 2021",
+   "le procès-verbal du 14 janvier 2021",
+   "le procès-verbal du 2 décembre 2020",
+   "le procès-verbal du 22 octobre 2020"
+  ],
+  "garder": "/\\d+_\\d+_(pv-|proces-verbal|liste-de(s)?-deliberations)[^/]*$",
+  "note": "liste des délibérations gardée pour les séances du 7 décembre 2023 et du 7 décembre 2026, sans procès-verbal ; le procès-verbal du 25 mars 2024 est sur la page « copie » ; pour 2020 à 2022, les pages de certaines séances manquent peut-être"
+ },
+ "42171": {
+  "site": "https://www.pinay.fr/",
+  "pages": [
+   "https://www.pinay.fr/Table/Article-Menu/La-Mairie/",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-2014.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-2010.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-archives-3.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-2011.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-2012.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-20.html",
+   "https://www.pinay.fr/La-Mairie/comptes-rendus-2013.html"
+  ],
+  "quoi": [
+   "les comptes rendus de 2016, de 2017 et depuis 2019",
+   "les comptes rendus de 2014",
+   "les comptes rendus de 2010",
+   "les comptes rendus de 2015",
+   "les comptes rendus de 2011",
+   "les comptes rendus de 2012",
+   "les comptes rendus de mai à novembre 2020",
+   "les comptes rendus de 2013"
+  ],
+  "note": "La page générale réunit 2016, 2017 et de 2019 à 2026 ; rien pour 2018"
+ },
+ "42174": {
+  "site": "https://commune-poncins.fr/",
+  "pages": [
+   "https://commune-poncins.fr/archives-des-comptes-rendus/",
+   "https://commune-poncins.fr/plu-2/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les listes des délibérations"
+  ],
+  "garder": "/(?!SEANCE-DU-(06-DECEMBRE|18-OCTOBRE|15-SEPTEMBRE)-2022)[^/]*$",
+  "note": "plus de compte rendu après 2022 : seules les listes des délibérations ; certaines sont des numérisations sans titre"
+ },
+ "42175": {
+  "site": "https://www.pouillylesfeurs.fr/",
+  "pages": [
+   "https://www.pouillylesfeurs.fr/comptes-rendus-et-decrets/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ]
+ },
+ "42176": {
+  "site": "https://www.pouilly-les-nonains.fr/",
+  "pages": [
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2014.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendu-2009.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2018.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2015.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2010.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendu-annee-2024.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2017.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2013.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2010-27.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendus-annee-2025.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendu-2023.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2022.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2021.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2019.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2016.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendus-2026.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2020.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/comptes-rendus-annee-2011.html",
+   "https://www.pouilly-les-nonains.fr/mairie/cr-conseil-municipal/compte-rendu-annee-2008.html"
+  ],
+  "quoi": [
+   "les comptes rendus de 2014",
+   "les comptes rendus de 2009",
+   "les comptes rendus de 2018",
+   "les comptes rendus de 2015",
+   "les comptes rendus de 2010",
+   "les comptes rendus de 2024",
+   "les comptes rendus de 2017",
+   "les comptes rendus de 2013",
+   "les comptes rendus de 2012",
+   "les comptes rendus de 2025",
+   "les comptes rendus de 2023",
+   "les comptes rendus de 2022",
+   "les comptes rendus de 2021",
+   "les comptes rendus de 2019",
+   "les comptes rendus de 2016",
+   "les comptes rendus de 2026",
+   "les comptes rendus de 2020",
+   "les comptes rendus de 2011",
+   "les comptes rendus de 2008"
+  ],
+  "garder": "/\\d+-(cm|pv)[^/]*$"
+ },
+ "42178": {
+  "site": "https://pradines-loire.fr/",
+  "pages": [
+   "https://pradines-loire.fr/commune-de-pradines/le-conseil-municipal/comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!annexe|budget)(CR-?CM|CR-Conseil|PV-)[^/]*$",
+  "note": "les délibérations publiées une par une sont écartées ; la séance du 24 novembre 2026 et les suivantes attendent leur procès-verbal"
+ },
+ "42179": {
+  "site": "https://mairiepralong.eu/",
+  "pages": [
+   "https://mairiepralong.eu/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "deux fichiers datés du 9 avril 2026, peut-être deux séances"
+ },
+ "42181": {
+  "site": "https://regny.fr/",
+  "pages": [
+   "https://www.regny.fr/mairie/comptes-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "42183": {
+  "site": "https://www.ville-laricamarie.fr/",
+  "pages": [
+   "https://www.ville-laricamarie.fr/infos-et-actus/le-kiosque/conseils-municipaux/",
+   "https://www.ville-laricamarie.fr/infos-et-actus/le-kiosque/conseils-municipaux/page/2/",
+   "https://www.ville-laricamarie.fr/infos-et-actus/le-kiosque/conseils-municipaux/page/3/",
+   "https://www.ville-laricamarie.fr/infos-et-actus/le-kiosque/conseils-municipaux/page/4/"
+  ],
+  "quoi": [
+   "les procès-verbaux les plus récents",
+   "les procès-verbaux de 2024 et 2025",
+   "les procès-verbaux de 2023 et 2024",
+   "les procès-verbaux et comptes rendus de 2021 à 2023"
+  ],
+  "garder": "/(PV|PROCES|CR-|Compte)[^/]*$"
+ },
+ "42185": {
+  "site": "http://www.rivas.fr/",
+  "pages": [
+   "http://www.rivas.fr/fr/rb/1172277/conseil-municipal-231"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers opaques : contenu à vérifier à la lecture"
+ },
+ "42187": {
+  "site": "https://www.aggloroanne.fr/",
+  "pages": [
+   "https://www.aggloroanne.fr/ma-collectivite/ville-et-agglo/ville-de-roanne/conseil-municipal/ordres-du-jour-proces-verbaux-listes-des-deliberations-videos-148.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?!oj)(?![^/]*18_janvier_2024\\.pdf)[^/]*(pv_?cm|liste[^/]*202[4-9])[^/]*$",
+  "note": "la page s'arrête à mai 2024 (ordres du jour seuls après février) : chercher où sont les séances suivantes"
+ },
+ "42189": {
+  "site": "https://www.roche-la-moliere.fr/",
+  "pages": [
+   "https://www.roche-la-moliere.fr/compte-rendu-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus et les délibérations du conseil"
+  ],
+  "note": "de 2023 à 2026, des fichiers nommés « Classeur » sans date, sans doute les délibérations d'une séance réunies"
+ },
+ "42192": {
+  "site": "https://roziercotesdaurec.fr/",
+  "pages": [
+   "https://roziercotesdaurec.fr/pv-du-conseil-municipal-2024/",
+   "https://roziercotesdaurec.fr/pv-du-conseil-municipal-2026/",
+   "https://roziercotesdaurec.fr/pv-du-conseil-municipal-2025/",
+   "https://roziercotesdaurec.fr/pv-du-conseil-municipal-2023/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2023"
+  ]
+ },
+ "42193": {
+  "site": "https://www.mairie-rozier-en-donzy.fr/",
+  "pages": [
+   "https://www.mairie-rozier-en-donzy.fr/cr/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!20\\d\\dd\\d)(?!table-des)[^/]*$"
+ },
+ "42196": {
+  "site": "http://www.sainte-agathe-en-donzy.fr/",
+  "pages": [
+   "http://www.sainte-agathe-en-donzy.fr/La-Mairie/les-comptes-rendus.html"
+  ],
+  "quoi": [
+   "les comptes rendus et les délibérations du conseil"
+  ],
+  "garder": "/(cpte_rendu|compte-?_?rendu|r[^/_]{1,2}union_|liste_des_d|(?!2023\\.02\\.06)202[345]\\.)[^/]*$",
+  "note": "comptes rendus et listes pour 2020-2022 ; ensuite un seul compte rendu (septembre 2023), donc les délibérations une par une de 2023 à 2025 sont gardées, sauf la 2023.02.06, dont le nom de fichier cite un particulier"
+ },
+ "42197": {
+  "site": "http://www.sainteagathelabouteresse.com/",
+  "pages": [
+   "http://www.sainteagathelabouteresse.com/Proces-verbaux-et-liste-des-deliberations-examinees-par-le-conseil"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(pv_|liste_des_deliberations_du_27_octobre|skm_c300i(25030709460|26121811500))[^/]*$",
+  "note": "deux scans gardés, supposés être le procès-verbal du 27 novembre 2024 et le document de décembre 2026"
+ },
+ "42198": {
+  "site": "https://www.saintalbanleseaux.fr/",
+  "pages": [
+   "https://saintalbanleseaux.fr/nous-connaitre/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(bulletin|28-AVRIL-2023|31-MARS-2023|20-JANVIER-2023))[^/]*$",
+  "note": "les fichiers ne portent pas toujours l’année ; trois séances de 2023 y étaient en double"
+ },
+ "42202": {
+  "site": "http://www.saintbarthelemylestra.fr/",
+  "pages": [
+   "http://www.saintbarthelemylestra.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms illisibles."
+ },
+ "42205": {
+  "site": "https://www.saint-bonnet-le-courreau.fr/",
+  "pages": [
+   "https://www.saint-bonnet-le-courreau.fr/votre-mairie/cr-conseils-municipaux.html"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(plan-hd))[^/]*$"
+ },
+ "42206": {
+  "site": "http://www.saint-bonnet-les-oules.fr/",
+  "pages": [
+   "https://saint-bonnet-les-oules.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/\\d{6}(\\d\\d)?\\.pdf$",
+  "note": "Noms réduits à la date : nature des documents supposée."
+ },
+ "42207": {
+  "site": "https://saint-chamond.fr/",
+  "pages": [
+   "https://saint-chamond.fr/vie-municipale/conseils-municipaux-deliberations/",
+   "https://saint-chamond.fr/?page_id=128490&preview=true",
+   "https://saint-chamond.fr/?page_id=148425&preview=true"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "le procès-verbal du 27 janvier 2026",
+   "la liste des délibérations du 3 novembre 2026"
+  ],
+  "garder": "/(?!CM031126_PV_Seance_220926\\.pdf)[^/]*(PV_?seance|CM300925_PV|pv270622|proces-verbal-27052020|CM09062023_proces|CM031126_Liste)[^/]*$",
+  "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra"
+ },
+ "42209": {
+  "site": "http://www.saintecolombesurgand.fr/",
+  "pages": [
+   "https://www.saintecolombesurgand.fr/proces-verbaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ]
+ },
+ "42210": {
+  "site": "https://saintecroixenjarez.fr/",
+  "pages": [
+   "https://saintecroixenjarez.fr/compte-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "42211": {
+  "site": "https://www.saintcyprien.fr/",
+  "pages": [
+   "https://www.saintcyprien.fr/ordres-du-jour-et-comptes-rendus-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(ordre-jour|liste-conseils|date-des))[^/]*$"
+ },
+ "42213": {
+  "site": "http://www.saint-cyr-de-valorges.fr/",
+  "pages": [
+   "http://www.saint-cyr-de-valorges.fr/La-Mairie/compte-rendu-conseil-municipal.html"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "42214": {
+  "site": "http://www.saintcyrlesvignes.com/",
+  "pages": [
+   "http://www.saintcyrlesvignes.com/la-mairie/seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(PV\\+CM|REGISTRE[^/]*2026\\+12\\+03)[^/]*$",
+  "note": "la séance du 3 décembre 2026 n'a que son registre"
+ },
+ "42222": {
+  "site": "https://www.saint-galmier.fr/",
+  "pages": [
+   "https://www.saint-galmier.fr/ma-commune/vie-municipale/archives-conseils-municipaux/",
+   "https://www.saint-galmier.fr/ma-commune/vie-municipale/seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus et les extraits des délibérations des séances passées",
+   "les comptes rendus et les listes des délibérations de 2026"
+  ],
+  "garder": "/(?!22-06-09-Extrait)(?!21-01-)([^/]*(compte-rendu-CM|CR-CM|CR-conseil)|(26-03-12|26\\.12\\.16|26-11-12|26-09-10)-liste|(?<!2021/01/)([\\d-]*)extrait-des-d.lib)[^/]*$",
+  "note": "Comptes rendus depuis juin 2022 ; avant, extraits des délibérations (juillet 2020 à mai 2022) ; la liste seule pour quatre séances de 2026 sans compte rendu. Un scan sans nom de février 2022 est écarté."
+ },
+ "42223": {
+  "site": "https://www.villesgl.fr/",
+  "pages": [
+   "https://villesgl.fr/municipalite/les-comptes-rendus-des-seances/"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "garder": "/D\\d[^/]*$",
+  "note": "un fichier par séance, seule forme publiée ; ordres du jour écartés"
+ },
+ "42224": {
+  "site": "http://www.st-genest-malifaux.fr/",
+  "pages": [
+   "https://www.st-genest-malifaux.fr/conseil-municipal/comptes-rendus-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(PV|CR|CM|Conseil-municipal-proces|liste-deliberations-20-11-2026)[^/]*$",
+  "note": "séances depuis 2006 ; la liste du 20 novembre 2026 est gardée faute de procès-verbal"
+ },
+ "42225": {
+  "site": "http://www.genilac.fr/",
+  "pages": [
+   "https://www.genilac.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus et les listes annuelles des délibérations"
+  ],
+  "garder": "/(?![^/]*(bulletin|piece-jointe))[^/]*$",
+  "note": "les fichiers « PIECE-JOINTE » datés d'une séance sont écartés : plusieurs ont été mis en ligne avant la séance, ce sont sans doute des convocations"
+ },
+ "42227": {
+  "site": "https://www.saintgeorgesencouzan.fr/",
+  "pages": [
+   "https://www.saintgeorgesencouzan.fr/mairie/conseil-municipal/compte-rendus/",
+   "https://www.saintgeorgesencouzan.fr/mairie/conseil-municipal/tableau-des-d%C3%A9lib%C3%A9rations/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les délibérations de chaque séance depuis 2022"
+  ],
+  "garder": "^(?!.*10465078486/)(?!.*/d[^/]{1,2}lib[^/]*(?<!03\\.12)\\.2026\\.pdf$).*$",
+  "note": "les délibérations de 2026 sont écartées, sauf celles du 3 décembre, qui n'ont pas de procès-verbal"
+ },
+ "42229": {
+  "site": "https://mairiesaintgermainlamontagne.fr/",
+  "pages": [
+   "https://mairiesaintgermainlamontagne.fr/index.php/mairie/conseil-municipal-saint-germain-la-montagne/rapport-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(bulletin|franceservices))[^/]*$"
+ },
+ "42230": {
+  "site": "http://www.st-germain-laval.fr/",
+  "pages": [
+   "http://www.st-germain-laval.fr/mairie/seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les documents des séances du conseil"
+  ],
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes"
+ },
+ "42233": {
+  "site": "http://www.st-haon-le-vieux.fr/",
+  "pages": [
+   "http://st-haon-le-vieux.fr/comptes-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(CCAS))[^/]*$"
+ },
+ "42234": {
+  "site": "https://www.saint-heand.fr/",
+  "pages": [
+   "https://www.saint-heand.fr/systeme/documentheque/?documents_category=16"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "42235": {
+  "site": "https://saint-hilaire-cusson-la-valmitte.jimdofree.com/",
+  "pages": [
+   "https://saint-hilaire-cusson-la-valmitte.jimdofree.com/infos-mairie/rapports-conseils-municipaux/",
+   "https://saint-hilaire-cusson-la-valmitte.jimdofree.com/infos-mairie/rapports-conseils-municipaux/archives-rapports/"
+  ],
+  "quoi": [
+   "les comptes rendus depuis 2019",
+   "les comptes rendus de 2014 à 2018"
+  ]
+ },
+ "42237": {
+  "site": "https://www.ville-st-jean-bonnefonds.fr/",
+  "pages": [
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-9-septembre-2026",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-11-juin-2026",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-29-avril-2026",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-30-mars-2026",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-20-mars",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-5-mars-2026",
+   "https://www.ville-st-jean-bonnefonds.fr/conseil-municipal-du-14-janvier-2026"
+  ],
+  "quoi": [
+   "le procès-verbal du 9 septembre 2026",
+   "le procès-verbal du 11 juin 2026",
+   "le procès-verbal du 29 avril 2026",
+   "le procès-verbal du 30 mars 2026",
+   "le procès-verbal du 20 mars 2026",
+   "le procès-verbal du 5 mars 2026",
+   "le procès-verbal du 14 janvier 2026"
+  ],
+  "garder": "/[^/]*pv_[^/]*$"
+ },
+ "42239": {
+  "site": "https://www.saintjeansaintmaurice.fr/",
+  "pages": [
+   "https://www.saintjeansaintmaurice.fr/vie-municipale/comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les listes des délibérations"
+  ],
+  "note": "deux fichiers portent la date du 2 octobre 2025"
+ },
+ "42241": {
+  "site": "https://www.saint-jodard.fr/",
+  "pages": [
+   "https://www.saint-jodard.fr/La-Mairie/les-comptes-rendus.html"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(convoc|feuillet|registre|dlibrations_du|08-cons-mun-28-juil-2011|(20260831|20260706|20260527)_liste))[^/]*$",
+  "note": "deux séances de 2026 (5 octobre, 7 décembre) n'ont que leur liste ; feuillets de clôture et registres écartés"
+ },
+ "42245": {
+  "site": "http://vetre-sur-anzon.fr/",
+  "pages": [
+   "https://vetre-sur-anzon.fr/vie-municipale/conseils/pv-2026/",
+   "https://vetre-sur-anzon.fr/vie-municipale/conseils/pv-2023/",
+   "https://vetre-sur-anzon.fr/vie-municipale/conseils/pv-2025/",
+   "https://vetre-sur-anzon.fr/vie-municipale/conseils/pv-2024/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2024"
+  ]
+ },
+ "42246": {
+  "site": "https://www.saint-julien-molin-molette.fr/",
+  "pages": [
+   "https://www.saint-julien-molin-molette.fr/document-categorie/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!PV_2025_10_21\\.pdf)[^/]*$",
+  "note": "de 2014 à 2019, un seul fichier réunit les séances de chaque année : documents longs. Les délibérations une par une (page des actes) sont écartées"
+ },
+ "42247": {
+  "site": "https://www.stjustenbas.com/",
+  "pages": [
+   "https://www.stjustenbas.com/commune/d%C3%A9lib%C3%A9rations-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "42248": {
+  "site": "http://www.st-just-en-chevalet.com/",
+  "pages": [
+   "http://www.st-just-en-chevalet.com/communications"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(voeux|\\d-com-|communication|1663225907))[^/]*$"
+ },
+ "42249": {
+  "site": "http://www.saint-just-la-pendue.fr/",
+  "pages": [
+   "http://www.saint-just-la-pendue.fr/mairie/compte-rendu-de-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Beaucoup de fichiers sans date dans le nom ; comptes rendus abrégés, destinés à la presse et au site."
+ },
+ "42253": {
+  "site": "https://www.saintlegersurroanne.fr/",
+  "pages": [
+   "https://www.saintlegersurroanne.fr/mairie-vie-municipale/deliberations-et-proces-verbaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(Liste-DCM-18\\.05|_65[267]_))[^/]*$",
+  "note": "Un scan sans titre d'avril 2024 est gardé. La liste du 29 juin 2026 est gardée, faute de procès-verbal."
+ },
+ "42256": {
+  "site": "http://www.saintmarcellinenforez.fr/",
+  "pages": [
+   "http://www.saintmarcellinenforez.fr/vie-municipale/les-comptes-rendus-des-cm/"
+  ],
+  "quoi": [
+   "les comptes rendus, les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?!0994212253_|1454715589_)\\d+_\\d+_(crcm|cr-cm|cm-(18-12-2019|23-03-2017)|conseil-municipal-du|compte-rendu|pv-cm|liste-(des-)?deliberations|deliberations-cm-(du-)?11|202409\\d|deliberations-(de-)?2022-12|202301001)[^/]*$",
+  "note": "délibérations une par une écartées, sauf pour quatre séances qui n'ont rien d'autre (décembre 2022, janvier et mai 2023, septembre 2024)"
+ },
+ "42259": {
+  "site": "http://www.saintmartinlaplaine.fr/",
+  "pages": [
+   "https://saintmartinlaplaine.fr/compte-rendu-du-conseil/",
+   "https://saintmartinlaplaine.fr/compte-rendu-du-conseil/compte-rendu-du-conseil-2023/",
+   "https://saintmartinlaplaine.fr/compte-rendu-du-conseil/compte-rendu-du-conseil-2022/",
+   "https://saintmartinlaplaine.fr/compte-rendu-du-conseil/compte-rendu-du-conseil-2021/"
+  ],
+  "quoi": [
+   "les procès-verbaux depuis 2024",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux et comptes rendus de 2022",
+   "les comptes rendus de 2021"
+  ],
+  "garder": "/[^/]*(PV|Proces-Verbal|Compte-rendu)[^/]*$"
+ },
+ "42261": {
+  "site": "http://www.saintmartinlestra.fr/",
+  "pages": [
+   "https://saintmartinlestra.fr/cr-conseil-municipal-29-mai-2020"
+  ],
+  "quoi": [
+   "les registres des délibérations"
+  ],
+  "garder": "/(?![^/]*(convoc|bulletin))(?!2026(1126|0925|0723))[^/]*$",
+  "note": "les scans des 23 juillet, 25 septembre et 26 novembre 2026 sont écartés : leur place et leur date en font des convocations probables"
+ },
+ "42264": {
+  "site": "https://saintmedardenforez-42330.fr/",
+  "pages": [
+   "https://saintmedardenforez-42330.fr/mairie-compte-rendu-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(Fiche-Renseign|FlashInfos|Deliberation))[^/]*$",
+  "note": "depuis juillet 2024, la page des comptes rendus ne donne plus que « Le San Mya Infos », qui semble avoir pris la place du compte rendu : à vérifier à la première lecture"
+ },
+ "42267": {
+  "site": "http://www.st-nizier-sous-charlieu.fr/",
+  "pages": [
+   "https://www.st-nizier-sous-charlieu.fr/compte-rendus/",
+   "https://www.st-nizier-sous-charlieu.fr/archives-compte-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux récents",
+   "les procès-verbaux et les comptes rendus archivés"
+  ],
+  "garder": "/(?![^/]*(ccas|liste(?!-des-deliberations-du-8-decembre-2026)|CM-juillet-2022))[^/]*$"
+ },
+ "42270": {
+  "site": "http://www.ville-stpaulencornillon.fr/",
+  "pages": [
+   "http://www.ville-stpaulencornillon.fr/fr/comptes-rendus",
+   "http://www.ville-stpaulencornillon.fr/fr/information/98034/deliberations-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les délibérations"
+  ],
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes ; les deux pages peuvent se recouper"
+ },
+ "42271": {
+  "site": "https://saint-paul-en-jarez.fr/",
+  "pages": [
+   "https://saint-paul-en-jarez.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*compte-rendu[^/]*$"
+ },
+ "42272": {
+  "site": "http://www.saintpierredeboeuf.com/",
+  "pages": [
+   "https://www.saintpierredeboeuf.com/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms de fichiers illisibles (hébergement Wix) : rien n'a pu être trié, la page peut contenir autre chose que des comptes rendus."
+ },
+ "42275": {
+  "site": "http://www.saint-priest-en-jarez.fr/",
+  "pages": [
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-3-juin-20026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-6-mai-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-01-04-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-16-decembre-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-4-novembre-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-23-septembre-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-1er-juillet-2026/",
+   "https://saint-priest-en-jarez.fr/votre-mairie/vie-democratique/comptes-rendus-des-conseils/conseils-municipaux-2026/conseil-municipal-du-02-mars-2026/"
+  ],
+  "quoi": [
+   "la liste des délibérations du 3 juin 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 6 mai 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 1er avril 2026",
+   "la liste des délibérations du 16 décembre 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 4 novembre 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 23 septembre 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 1er juillet 2026 et le procès-verbal de la séance précédente",
+   "la liste des délibérations du 2 mars 2026 et le procès-verbal de la séance précédente"
+  ],
+  "garder": "/(Proces-verbal-Conseil|Liste-des-deliberations)[^/]*$",
+  "note": "seule l'année 2026 est dans le lot"
+ },
+ "42279": {
+  "site": "https://www.stjust-strambert.fr/",
+  "pages": [
+   "https://www.stjust-strambert.fr/ma-ville/la-mairie/conseil-municipal/proces-verbal-des-conseils-municipaux/",
+   "https://www.stjust-strambert.fr/ma-ville/la-mairie/conseil-municipal/liste-des-deliberations-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/(PV-|liste-des-d)[^/]*$"
+ },
+ "42280": {
+  "site": "https://www.saintregisducoin.fr/",
+  "pages": [
+   "https://www.saintregisducoin.fr/publications/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "_PV[^/]*$",
+  "note": "Les procès-verbaux couvrent 2023 au début de 2025. Deux listes annuelles, qui réunissent plusieurs séances, sont écartées : les séances de 2025 après la deuxième n'y figurent que là."
+ },
+ "42283": {
+  "site": "http://www.saint-romain-en-jarez.fr/",
+  "pages": [
+   "http://www.saint-romain-en-jarez.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers opaques, gardés d’après le titre de la page"
+ },
+ "42284": {
+  "site": "http://www.st-romain-la-motte.fr/",
+  "pages": [
+   "http://www.st-romain-la-motte.fr/fr/rb/2148863/reunions-du-conseil-calendrier-ordre-du-jour-et-proces-verbaux"
+  ],
+  "quoi": [
+   "les ordres du jour et les procès-verbaux"
+  ],
+  "note": "noms opaques : la page mêle ordres du jour et procès-verbaux ; la page des délibérations (219 PDF opaques) est laissée de côté"
+ },
+ "42285": {
+  "site": "https://www.saintromainlepuy.fr/",
+  "pages": [
+   "https://www.saintromainlepuy.fr/ma-mairie/les-seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus de 2020"
+  ],
+  "note": "rien après 2020 dans le lot, alors que la page est celle des séances du conseil"
+ },
+ "42286": {
+  "site": "http://www.saint-romain-les-atheux.fr/",
+  "pages": [
+   "https://saint-romain-les-atheux.fr/vie-municipale/conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "42289": {
+  "site": "https://www.stsymphoriendelay.fr/",
+  "pages": [
+   "https://www.stsymphoriendelay.fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "42294": {
+  "site": "https://stvincentdeboisset.fr/",
+  "pages": [
+   "https://stvincentdeboisset.fr/vie-municipale/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/[^/]*(PV-CM|proces-verbal)[^/]*$"
+ },
+ "42295": {
+  "site": "http://www.lessalles42.fr/",
+  "pages": [
+   "http://www.lessalles42.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(Eglise|^20160122-Conseil municipal|20160122-Conseil municipal))[^/]*$"
+ },
+ "42296": {
+  "site": "http://www.salt-en-donzy.fr/",
+  "pages": [
+   "http://www.salt-en-donzy.fr/deliberations"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "note": "Fichiers aux noms illisibles : contenu à vérifier au premier document lu (séances entières ou délibérations une par une).",
+  "malgreRobots": "Des délibérations du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
+ },
+ "42300": {
+  "site": "https://mairiesevelinges.fr/",
+  "pages": [
+   "https://mairiesevelinges.fr/category/compte-rendu/",
+   "https://mairiesevelinges.fr/category/compte-rendu/page/2/"
+  ],
+  "quoi": [
+   "les comptes rendus et les listes des délibérations",
+   "les comptes rendus et les listes des délibérations de 2024 et 2025"
+  ],
+  "garder": "/(compte-rendu|cmpte-rendu|PV-|liste[^/]*(3-d.{1,2}cembre-2026|21-mars-2026|20252711)|d.{1,2}lib.{1,2}rations-CM-10-avril)[^/]*$",
+  "note": "listes gardées pour les seules séances sans compte rendu"
+ },
+ "42302": {
+  "site": "https://www.mairie-sorbiers.fr/",
+  "pages": [
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-18-juin-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-1er-avril-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-17-novembre-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-30-septembre-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-20-juin-2023/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-9-novembre-2022/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-16-decembre-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-4-novembre-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-24-juin-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-13-mai-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/installation-du-conseil-municipal-du-20-mars-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-4-fevrier-2026/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-11-novembre-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-15-mai-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/12957/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-27-septembre-2023/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-12-novembre-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-24-septembre-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-14-mai-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-2-avril-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-5-fevrier-2025/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-18-decembre-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-25-septembre-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-19-juin-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-27-mars-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-7-fevrier-2024/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-13-decembre-2023/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-22-mai-2023/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-29-mars-2023/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-14-decembre-2022/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-21-septembre-2022-deliberations-et-proces-verbal/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-29-juin-2022-liste-des-deliberations-et-proces-verbal/",
+   "https://www.mairie-sorbiers.fr/deliberation/conseil-municipal-du-22-fevrier-2023-2/"
+  ],
+  "quoi": [
+   "le procès-verbal du 18 juin 2025",
+   "le procès-verbal du 1er avril 2026",
+   "le procès-verbal du 17 décembre 2025",
+   "le procès-verbal du 30 septembre 2026",
+   "le procès-verbal du 20 juin 2023",
+   "le procès-verbal du 9 novembre 2022",
+   "la liste des délibérations du 16 décembre 2026",
+   "le procès-verbal du 4 novembre 2026",
+   "le procès-verbal du 24 juin 2026",
+   "le procès-verbal du 13 mai 2026",
+   "le procès-verbal du 20 mars 2026",
+   "le procès-verbal du 4 février 2026",
+   "le procès-verbal du 13 novembre 2024",
+   "le procès-verbal du 15 mai 2024",
+   "le procès-verbal du 8 novembre 2023",
+   "le procès-verbal du 27 septembre 2023",
+   "le procès-verbal du 12 novembre 2025",
+   "le procès-verbal du 24 septembre 2025",
+   "le procès-verbal du 14 mai 2025",
+   "le procès-verbal du 2 avril 2025",
+   "le procès-verbal du 5 février 2025",
+   "le procès-verbal du 18 décembre 2024",
+   "le procès-verbal du 25 septembre 2024",
+   "le procès-verbal du 19 juin 2024",
+   "le procès-verbal du 27 mars 2024",
+   "le procès-verbal du 7 février 2024",
+   "le procès-verbal du 13 décembre 2023",
+   "le procès-verbal du 10 mai 2023",
+   "le procès-verbal du 29 mars 2023",
+   "le procès-verbal du 14 décembre 2022",
+   "le procès-verbal du 21 septembre 2022",
+   "le procès-verbal du 29 juin 2022",
+   "la liste des délibérations du 22 février 2023"
+  ],
+  "garder": "/(PV[-_](?!SIVU|SER|approuve)|2\\d{3}-Proces-verbal|Proces-verbal-(du-CM|CM-du-(20-03|5-fevrier))|Liste-des-deliberations-examinees-en-conseil-municipal-du-(22-fevrier-2023|16-decembre-2026))[^/]*$",
+  "note": "une page par séance ; liste des délibérations gardée pour les séances du 22 février 2023 et du 16 décembre 2026, sans procès-verbal ; la page « 17 novembre 2025 » porte la séance du 17 décembre 2025, « 11 novembre 2024 » celle du 13, « 22 mai 2023 » celle du 10"
+ },
+ "42305": {
+  "site": "https://www.mairie-la-talaudiere.fr/",
+  "pages": [
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-03-avril-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-09-nov-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-6-juillet-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-15-decembre-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-15-septembre-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-19-mai-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-17-mars-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-23-septembre-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-29-sept-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-1er-juin-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-27-avril-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-22-mars-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-02-mars-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-02-fevrier-2026/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-03-novembre-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-30-juin-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-07-avril-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-03-fevrier-2025/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-16-decembre-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-04-novembre-2024-2/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/proces-verbal-conseil-municipal-01-juillet-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/proces-verbal-conseil-municipal-27-mai-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/proces-verbal-conseil-municipal-avril-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/proces-verbal-conseil-municipal-mars-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/proces-verbal-conseil-municipal-fevrier-2024/",
+   "https://www.mairie-la-talaudiere.fr/deliberation/conseil-municipal-du-09-nov-2026-2/"
+  ],
+  "quoi": [
+   "la liste des délibérations et le procès-verbal du 3 avril 2026",
+   "le procès-verbal du 9 novembre 2026",
+   "le procès-verbal du 6 juillet 2026",
+   "le procès-verbal du 15 décembre 2025",
+   "le procès-verbal du 15 septembre 2025",
+   "le procès-verbal du 19 mai 2025",
+   "le procès-verbal du 17 mars 2025",
+   "le procès-verbal du 23 septembre 2024",
+   "le procès-verbal du 29 septembre 2026",
+   "le procès-verbal du 1er juin 2026",
+   "le procès-verbal du 27 avril 2026",
+   "le procès-verbal du 22 mars 2026",
+   "le procès-verbal du 2 mars 2026",
+   "le procès-verbal du 2 février 2026",
+   "le procès-verbal du 3 novembre 2025",
+   "le procès-verbal du 30 juin 2025",
+   "le procès-verbal du 7 avril 2025",
+   "le procès-verbal du 3 février 2025",
+   "le procès-verbal du 16 décembre 2024",
+   "le procès-verbal du 4 novembre 2024",
+   "le procès-verbal du 1er juillet 2024",
+   "le compte rendu du 27 mai 2024",
+   "le procès-verbal du 8 avril 2024",
+   "le procès-verbal du 18 mars 2024",
+   "le procès-verbal du 5 février 2024",
+   "la liste des délibérations du 14 décembre 2026"
+  ],
+  "garder": "/(PV-|proces-verbal|3a6acfdf|CR-succinct|Liste-des-deliberations-examinees-le-(3-avril|14-decembre)-2026)[^/]*$",
+  "note": "une page par séance ; le procès-verbal du 3 avril 2026 est sans doute le fichier au nom chiffré, la liste est gardée avec lui ; 27 mai 2024 : compte rendu succinct, faute de procès-verbal ; 14 décembre 2026 : liste des délibérations seule"
+ },
+ "42311": {
+  "site": "https://www.la-tour-en-jarez.fr/",
+  "pages": [
+   "https://www.la-tour-en-jarez.fr/la-mairie/conseil-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "« CR-05-07-2025 » se lit cinquième séance, juillet 2025, et non une date : prendre la date dans le document"
+ },
+ "42316": {
+  "site": "https://www.ville-unieux.fr/",
+  "pages": [
+   "https://www.ville-unieux.fr/votre-ville/vie-municipale/conseil-municipal/conseils-municipaux.html?view=conseils"
+  ],
+  "quoi": [
+   "le procès-verbal de la séance du 30 avril 2026"
+  ],
+  "garder": "/conseils_pv/",
+  "note": "le site ne montre qu’une séance dans la page lue ; les autres sont peut-être derrière un formulaire"
+ },
+ "42318": {
+  "site": "http://www.usson-en-forez.fr/",
+  "pages": [
+   "http://www.usson-en-forez.fr/comptes-rendus-conseil-usson-42",
+   "http://www.usson-en-forez.fr/deliberations---decisions-du-maire"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "les listes des délibérations"
+  ],
+  "garder": "/(?!.*approbation)(\\d+-(pv-cm|cm-pv|cr-mun)-|\\d+-cm-?20\\d+-pv|(17(4[7-9]|[5-9]\\d)\\d+|1742372201|1697875417|1701678851)-cm-?20.*liste)[^/]*$",
+  "note": "les 46 « Scan_… » de la page des comptes rendus, de décembre 2025 à décembre 2026, ont un contenu inconnu (peut-être des arrêtés, publiés au même endroit) : écartés ; listes gardées pour les séances sans procès-verbal ; dates des noms tantôt AAAAMMJJ, tantôt AAAAJJMM"
+ },
+ "42322": {
+  "site": "https://www.la-valla-en-gier.fr/",
+  "pages": [
+   "https://www.la-valla-en-gier.fr/compte-rendu-cm/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "/(\\d+-PV|PV-|SKM_|20261207-Liste)[^/]*$",
+  "note": "le fichier « SKM_… » est sans doute le procès-verbal du 21 octobre 2024 ; deux fichiers au nom chiffré, sans doute des listes de 2022, sont écartés"
+ },
+ "42323": {
+  "site": "https://www.veauche.fr/",
+  "pages": [
+   "https://www.veauche.fr/seances--du-conseil-pv-veauche-art-44.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!(?!Liste des d.*15 d.{1,2}cembre 2026)(liste|\\d{8}_liste|CM\\d+_liste|delib)|BP-50|RAPPORT|Convocation|PROCES VERBAL DU DEBAT|CR 26\\.03\\.19|[^/]*(_1\\.pdf|MLM_2|signé_5|février +2025_2|23062025 SIGN.{1,2}_2))[^/]*$",
+  "note": "listes écartées, sauf celle du 15 décembre 2026, sans procès-verbal"
+ },
+ "42324": {
+  "site": "https://www.veauchette.fr/",
+  "pages": [
+   "https://www.veauchette.fr/Conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "42327": {
+  "site": "https://mairiedeverin.wixsite.com/commune-de-verin",
+  "pages": [
+   "https://mairiedeverin.wixsite.com/commune-de-verin/archives-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "page d’archives, noms de fichiers chiffrés : tri impossible, tout est gardé"
+ },
+ "42328": {
+  "site": "https://www.verrieresenforez.fr/",
+  "pages": [
+   "https://www.verrieresenforez.fr/compte-rendu-de-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!PV-CM-23-09-26)(PV-|\\d+-(CR|Conseil)-|CR-|Liste-(021226|121224|de-la-seance-du-14-septembre-2023))[^/]*$",
+  "note": "listes gardées pour les seules séances sans procès-verbal"
+ },
+ "42331": {
+  "site": "https://www.villemontais.fr/",
+  "pages": [
+   "https://www.villemontais.fr/conseils-municipaux-villemontais"
+  ],
+  "quoi": [
+   "les comptes rendus et les listes des délibérations"
+  ],
+  "garder": "/(\\d+-(Proces|Compte)|1772615989|1772616088|1772616145)[^/]*$",
+  "note": "la séance de mars 2026 (élection du maire) n’a que des délibérations une par une, écartées"
+ },
+ "42334": {
+  "site": "https://violay.fr/",
+  "pages": [
+   "https://violay.fr/compte-rendus-des-conseils-municipaux/",
+   "https://violay.fr/deliberations-2023/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2023",
+   "les listes des délibérations"
+  ],
+  "garder": "/(PV_d[ue](?!signation)[^/]*|Seance-du-[^/]*|Listes?[-_]des[-_]deliberations?(?![^/]*(2023\\.pdf))[^/]*|Liste[^/]*26_septembre_2023\\.pdf)$",
+  "note": "les délibérations publiées une par une sont écartées"
+ },
+ "42338": {
+  "site": "https://vougy42.fr/",
+  "pages": [
+   "https://vougy42.fr/categorie/comptes-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/(?!CR-02-03-2020-\\.pdf)(PV-|CR|SEANCE-DU|Liste-des-deliberations-du-26-novembre-2026|Liste-DCM-26-03-2026|delib-3-juin)[^/]*$",
+  "note": "le compte rendu du 3 juin 2024 est peut-être « CR-2024-05-06-1 » ; la liste de cette séance est gardée"
+ },
+ "42339": {
+  "site": "http://www.chausseterre.fr/",
+  "pages": [
+   "http://chausseterre.fr/proces-verbaux/",
+   "https://chausseterre.fr/cr-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux depuis septembre 2025",
+   "les procès-verbaux de 2023 et du début de 2024"
+  ],
+  "garder": "/(?!listeacte-(?!13-novembre-2026))[^/]*$",
+  "note": "rien entre mars 2024 et août 2025"
+ },
+ "63001": {
+  "site": "https://www.aigueperse.fr/",
+  "pages": [
+   "https://www.aigueperse.fr/compte-rendus-mairie-aigueperse"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63003": {
+  "site": "https://www.ville-ambert.fr/",
+  "pages": [
+   "https://www.ville-ambert.fr/la-mairie/presentation/les-seances-du-conseil/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(synth[^/]*BP|CR_CM_20210702))(?=[^/]*(10-12-2026|30-11-2026|05-11-2026|01-12-2021)|(?![^/]*affichage))[^/]*$",
+  "note": "le compte rendu affiché n’est gardé que pour les séances sans procès-verbal"
+ },
+ "63004": {
+  "site": "https://www.ancizes-comps.eu/",
+  "pages": [
+   "https://www.ancizes-comps.eu/compte-rendu-de-conseil.php"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Remonte à 2009. Une douzaine de scans nommés par un horodatage (2018 à 2020) gardés sans certitude, certains peut-être en double d'un compte rendu daté."
+ },
+ "63009": {
+  "site": "http://www.ardes.fr/",
+  "pages": [
+   "http://www.ardes.fr/vie-municipale/comptes-rendus-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ]
+ },
+ "63012": {
+  "site": "https://www.artonne.fr/",
+  "pages": [
+   "https://www.artonne.fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*bulletin)[^/]*$"
+ },
+ "63014": {
+  "site": "https://ville-aubiere.fr/",
+  "pages": [
+   "https://ville-aubiere.fr/votre-municipalite/les-seances-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(ordre-du-jour))[^/]*$"
+ },
+ "63019": {
+  "site": "https://www.ville-aulnat.fr/",
+  "pages": [
+   "https://www.ville-aulnat.fr/conseils-municipaux/?annee=archives",
+   "https://www.ville-aulnat.fr/conseils-municipaux/",
+   "https://www.ville-aulnat.fr/conseils-municipaux/?annee=2023",
+   "https://www.ville-aulnat.fr/conseils-municipaux/?annee=2025",
+   "https://www.ville-aulnat.fr/conseils-municipaux/?annee=2024",
+   "https://www.ville-aulnat.fr/conseils-municipaux/?annee=2022"
+  ],
+  "quoi": [
+   "les comptes rendus d'avant juillet 2022",
+   "les procès-verbaux et les listes des délibérations de l'année en cours",
+   "les procès-verbaux et les listes des délibérations de 2023",
+   "les procès-verbaux et les listes des délibérations de 2025",
+   "les procès-verbaux et les listes des délibérations de 2024",
+   "les procès-verbaux et les listes des délibérations de 2022"
+  ],
+  "garder": "/(?![^/]*(-accessible|daffichage|13122022_0|2015_0\\.pdf|cr_affichage_cm_(8_mars_2017|31_janvier_2017|22_decembre_2016|10_fevrier_2016)))(?!(1|2|3|4|5|7|9|10|11|12|13)_compte-rendu_d[eu])(\\d+(bis)?_|2026-03-20_|projet_)?(pv|proc|cr|compte-rendu|registre|liste|affichage)[^/]*$",
+  "note": "comptes rendus intégraux préférés aux affichages pour 2015-2017 ; versions « accessible » et délibérations une par une écartées"
+ },
+ "63021": {
+  "site": "https://www.authezat.fr/",
+  "pages": [
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2016/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2015/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2014/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2012/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2011/",
+   "https://www.authezat.fr/la-mairie/le-conseil-municipal/comptes-rendus-conseil-municipal-anterieurs-a-2013/annee-2010/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil",
+   "les comptes rendus de 2016",
+   "les comptes rendus de 2015",
+   "les comptes rendus de 2014",
+   "les comptes rendus de 2012",
+   "les comptes rendus de 2011",
+   "les comptes rendus de 2010"
+  ],
+  "garder": "/(?![^/]*(attestation|avis|liste-d.+30-08-2023|2023-06-09-liste))[^/]*$",
+  "note": "Une quinzaine de scans de 2023 sans nom parlant (doc0…) sont gardés : certains peuvent être des listes ou des convocations. Les comptes rendus du comité syndical sont écartés."
+ },
+ "63026": {
+  "site": "https://www.aydat.fr/",
+  "pages": [
+   "https://www.aydat.fr/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63035": {
+  "site": "https://www.ville-beauregard-vendon.com/",
+  "pages": [
+   "https://www.ville-beauregard-vendon.com/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux et les délibérations par séance"
+  ],
+  "garder": "/(?![^/]*(ccas|BP-2024))[^/]*$"
+ },
+ "63038": {
+  "site": "https://mairiedebesse.fr/",
+  "pages": [
+   "https://mairiedebesse.fr/ma-commune/conseil-municipal/proces-verbaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63042": {
+  "site": "https://www.ville-blanzat.fr/",
+  "pages": [
+   "https://www.ville-blanzat.fr/index.php/seance-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/conseil-[^/]*$|/17-mars[^/]*$"
+ },
+ "63045": {
+  "site": "https://www.bortletang.fr/",
+  "pages": [
+   "https://www.bortletang.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63048": {
+  "site": "https://www.bourg-lastic.fr/",
+  "pages": [
+   "https://www.bourg-lastic.fr/les-comptes-rendus-bourg-lastic-puy-de-dome-auvergne"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(liste|1627977374))[^/]*$",
+  "note": "Listes écartées : autant de comptes rendus que de listes, année par année."
+ },
+ "63067": {
+  "site": "http://www.la-cellette63.fr/",
+  "pages": [
+   "http://www.la-cellette63.fr/comptes-rendus-mairie-auvergne-combrailles-63"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus"
+  ],
+  "note": "la page des sections de commune est écartée"
+ },
+ "63070": {
+  "site": "https://www.ceyrat.fr/",
+  "pages": [
+   "https://www.ceyrat.fr/votre-commune/conseil-municipal/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*(pv_?-?cm|proces_verbal|/cr_cm_|Tableaux-des-D)[^/]*$|/cr_cm_[^/]*$",
+  "note": "Compte rendu pour les trois séances sans procès-verbal, tableau des délibérations pour le 20 octobre 2022."
+ },
+ "63072": {
+  "site": "http://www.chabreloche.com/",
+  "pages": [
+   "https://www.chabreloche.com/vie-municipale/comptes-rendus-municipaux/"
+  ],
+  "quoi": [
+   "les listes des délibérations"
+  ],
+  "note": "2024 seulement",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
+ },
+ "63081": {
+  "site": "http://www.champetieres.fr/",
+  "pages": [
+   "http://www.champetieres.fr/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/PV-[^/]*$",
+  "note": "page d’accueil : seuls les derniers procès-verbaux y restent"
+ },
+ "63085": {
+  "site": "http://www.chapdes-beaufort.fr/",
+  "pages": [
+   "http://chapdes-beaufort.fr/compte-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!CONVOCATION)[^/]*$",
+  "note": "Les fichiers de 2025 et 2026 sans « PV » dans le nom pourraient être des convocations."
+ },
+ "63089": {
+  "site": "https://mairiechappes63.com/",
+  "pages": [
+   "https://mairiechappes63.com/vie-municipale/telechargments/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/pv[^/]*$"
+ },
+ "63093": {
+  "site": "http://www.charbonnieres-les-vieilles.fr/",
+  "pages": [
+   "http://www.charbonnieres-les-vieilles.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(budget))[^/]*$",
+  "note": "un seul fichier par an de 2014 à 2022, et pour 2025"
+ },
+ "63094": {
+  "site": "https://www.charensat.fr/",
+  "pages": [
+   "https://www.charensat.fr/compte-rendu/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(CR_|PROCES-VERBAL|PV-|\\d-(PV-)?REUNION)[^/]*$"
+ },
+ "63098": {
+  "site": "https://www.chastreix.fr/",
+  "pages": [
+   "https://www.chastreix.fr/comptes-rendus-2/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63099": {
+  "site": "https://www.chateaugay.fr/",
+  "pages": [
+   "https://www.chateaugay.fr/conseils-municipaux-3/",
+   "https://www.chateaugay.fr/conseils-municipaux-2025/",
+   "https://www.chateaugay.fr/telecharger-les-conseils-municipaux/",
+   "https://www.chateaugay.fr/conseils-municipaux-2023/",
+   "https://www.chateaugay.fr/conseils-municipaux-2022/",
+   "https://www.chateaugay.fr/conseils-municipaux/",
+   "https://www.chateaugay.fr/telecharger-les-conseils-municipaux/archive-2016/",
+   "https://www.chateaugay.fr/conseils-municipaux-2021/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations de 2026",
+   "les procès-verbaux et les listes des délibérations de 2025",
+   "les procès-verbaux de 2018",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2022",
+   "les procès-verbaux de 2019",
+   "les procès-verbaux de 2016",
+   "les procès-verbaux de 2021"
+  ],
+  "garder": "/(?!09-pv-seance-cm-20-04-2026)[^/]*(PV|Liste|SEANCE|Compte-rendu)[^/]*$"
+ },
+ "63102": {
+  "site": "https://www.chateldon.com/",
+  "pages": [
+   "https://www.chateldon.com/comptes-rendus-des-conseils-municipaux-et-elements-de-budgets/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(note-de-pr|presentation|rapport|liste))[^/]*$"
+ },
+ "63103": {
+  "site": "https://www.chatel-guyon.fr/",
+  "pages": [
+   "https://www.chatel-guyon.fr/votre-mairie/vie-institutionnelle/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les registres des délibérations"
+  ],
+  "garder": "/(?!REGISTRE|LISTE|ORDRE|02\\.-ORDRE)[^/]*$|/REGISTRE-DES-DELIBERATIONS-CM-(16_11_2026|15_06_2026|20_03_2026|26_06_2023|12_06_2023)\\.pdf$",
+  "note": "le registre des délibérations n'est gardé que pour les cinq séances sans procès-verbal"
+ },
+ "63113": {
+  "site": "https://clermont-ferrand.fr/",
+  "pages": [
+   "https://clermont-ferrand.fr/conseil-municipal-du-5-fevrier-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-27-mars-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-23-avril-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-19-juin-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-18-septembre-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-2-octobre-2026",
+   "https://clermont-ferrand.fr/conseil-municipal-du-5-novembre-2026"
+  ],
+  "quoi": [
+   "la liste des délibérations du 5 février 2026",
+   "la liste des délibérations du 27 mars 2026",
+   "la liste des délibérations du 23 avril 2026",
+   "la liste des délibérations du 19 juin 2026",
+   "la liste des délibérations du 18 septembre 2026",
+   "la liste des délibérations du 2 octobre 2026",
+   "la liste des délibérations du 5 novembre 2026"
+  ],
+  "garder": "/(?![^/]*(ODJ))[^/]*$"
+ },
+ "63114": {
+  "site": "https://collanges.fr/",
+  "pages": [
+   "https://collanges.fr/listes-des-deliberations-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(suppression))[^/]*$"
+ },
+ "63120": {
+  "site": "http://www.corent.fr/",
+  "pages": [
+   "http://www.corent.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms de fichiers illisibles : rien n'a pu être trié."
+ },
+ "63121": {
+  "site": "https://www.coudes.fr/",
+  "pages": [
+   "https://www.coudes.fr/comptes-rendus-conseils-coudes-63"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63124": {
+  "site": "https://www.cournon-auvergne.fr/",
+  "pages": [
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-27-03-2026/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-01-07-2025-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-01-04-2025/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-01-10-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-02-07-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-28-05-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-26-03-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-23-05-2023-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-28-03-2023/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-21-02-2023/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-06-12-2022-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-27-09-2022-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-05-07-2022/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-30-09-2025/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-09-12-2025-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-11-02-2025/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-10-12-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-13-02-2024/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-05-12-2023-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-26-09-2023-2/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-07-2023/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-29-09-2026/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-30-06-2026/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-09-02-2026/",
+   "https://www.cournon-auvergne.fr/comptes-rendus/conseil-municipal-27-03-2026-2/"
+  ],
+  "quoi": [
+   "le procès-verbal du 27 mars 2026",
+   "le procès-verbal du 1er juillet 2025",
+   "le procès-verbal du 1er avril 2025",
+   "le procès-verbal du 1er octobre 2024",
+   "le procès-verbal du 2 juillet 2024",
+   "le procès-verbal du 28 mai 2024",
+   "le procès-verbal du 26 mars 2024",
+   "le procès-verbal du 23 mai 2023",
+   "le procès-verbal du 28 mars 2023",
+   "le procès-verbal du 21 février 2023",
+   "le procès-verbal du 6 décembre 2022",
+   "le procès-verbal du 27 septembre 2022",
+   "le procès-verbal du 5 juillet 2022",
+   "le procès-verbal du 30 septembre 2025",
+   "le procès-verbal du 9 décembre 2025",
+   "le procès-verbal du 11 février 2025",
+   "le procès-verbal du 10 décembre 2024",
+   "le procès-verbal du 13 février 2024",
+   "le procès-verbal du 5 décembre 2023",
+   "le procès-verbal du 26 septembre 2023",
+   "le procès-verbal du 4 juillet 2023",
+   "le procès-verbal du 29 septembre 2026",
+   "le procès-verbal du 30 juin 2026",
+   "le procès-verbal du 9 février 2026",
+   "le procès-verbal du 21 avril 2026"
+  ],
+  "garder": "/CM-[\\d-]+-(Proces-verbal(-1)?|PV)\\.pdf$",
+  "note": "une page par séance, de juillet 2022 à septembre 2026"
+ },
+ "63126": {
+  "site": "https://www.lecrest.fr/",
+  "pages": [
+   "https://www.lecrest.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63135": {
+  "site": "https://www.davayat.fr/",
+  "pages": [
+   "https://www.davayat.fr/mairie/documents/comptes-rendus/",
+   "https://www.davayat.fr/mairie/documents/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "les listes des délibérations récentes"
+  ],
+  "garder": "/(?![^/]*2023-01-17-releve)[^/]*(PV|proces|crc?m|cr-delib|releve|20240?\\.0)[^/]*$|/liste-delib(02-06|-oct)"
+ },
+ "63138": {
+  "site": "http://www.dorat63.fr/",
+  "pages": [
+   "http://www.dorat63.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "Noms illisibles."
+ },
+ "63148": {
+  "site": "https://www.ennezat.fr/",
+  "pages": [
+   "https://www.ennezat.fr/comptes-rendus-conseils-ennezat"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(SIARDM|1774620592-))[^/]*$"
+ },
+ "63152": {
+  "site": "https://www.espinasse63.com/",
+  "pages": [
+   "https://www.espinasse63.com/pages/vie-communale/documents/comptes-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "Un procès-verbal de la délégation spéciale (27 mars 2026) est gardé ; un fichier est daté de 2028 par erreur (juin 2026)."
+ },
+ "63167": {
+  "site": "https://www.ville-gimeaux.com/",
+  "pages": [
+   "https://www.ville-gimeaux.com/compte-rendu-mairie-gimeaux-63-puydedome"
+  ],
+  "quoi": [
+   "les listes des délibérations et les comptes rendus"
+  ],
+  "garder": "/(?![^/]*(reglement))[^/]*$"
+ },
+ "63169": {
+  "site": "http://www.lagodivelle.fr/",
+  "pages": [
+   "http://www.lagodivelle.fr/compte-rendu-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63186": {
+  "site": "https://www.landogne.fr/",
+  "pages": [
+   "https://www.landogne.fr/comptes-rendus-des-seances-du-conseil/",
+   "https://www.landogne.fr/liste-des-deliberations-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/((\\d+_)?PV|CR|CM_21|16_09|compte-rendu|Liste-des-deliberations-1\\.pdf|Delib06032026)[^/]*$",
+  "note": "deux listes gardées : celle du 6 mars 2026 et la plus récente, sans procès-verbal"
+ },
+ "63190": {
+  "site": "http://www.mairie-larodde.fr/",
+  "pages": [
+   "http://mairie-larodde.fr/comptes-rendus-de-reunion/",
+   "http://mairie-larodde.fr/documents/page/3/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les comptes rendus du printemps 2021"
+  ],
+  "garder": "/(?![^/]*(bulletin|BM-|d.{1,2}lib))[^/]*$"
+ },
+ "63192": {
+  "site": "https://www.latourdauvergne.fr/",
+  "pages": [
+   "https://www.latourdauvergne.fr/comptes-rendus-conseils-municipaux-auvergne-puy-dome"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ]
+ },
+ "63193": {
+  "site": "https://ville-lempdes.fr/",
+  "pages": [
+   "https://ville-lempdes.fr/deliberations-et-decisions-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(P\\.?V|LISTE|PROCES|COMPTE-RENDU)[^/]*$",
+  "note": "Recueils de délibérations fusionnées écartés : les PV et les listes couvrent les mêmes séances."
+ },
+ "63195": {
+  "site": "https://www.lezoux.fr/",
+  "pages": [
+   "https://www.lezoux.fr/seancesduconseilmunicipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(\\d+-)?PV-[^/]*$",
+  "note": "les séances de juin et juillet 2026 n'ont encore que des délibérations une par une, écartées en attendant leur procès-verbal",
+  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
+ },
+ "63201": {
+  "site": "https://luzillat.net/",
+  "pages": [
+   "https://luzillat.net/compte-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!CR CM 7\\.04\\.22)[^/]*$"
+ },
+ "63204": {
+  "site": "http://www.malintrat.fr/",
+  "pages": [
+   "http://www.malintrat.fr/les-comptes-rendus-de-conseil-et-arretes-mairie-malintrat-63"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*-(CR|PV|COMPTE-RENDU)[^/]*$"
+ },
+ "63206": {
+  "site": "https://www.manzat.fr/",
+  "pages": [
+   "https://www.manzat.fr/pp-conseils-municipaux.html"
+  ],
+  "quoi": [
+   "les documents du conseil municipal"
+  ],
+  "note": "Fichiers numérotés : nature inconnue avant lecture."
+ },
+ "63212": {
+  "site": "https://marsat.fr/",
+  "pages": [
+   "https://marsat.fr/ma-commune/conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(boissons|reglement|presentation))[^/]*$"
+ },
+ "63214": {
+  "site": "https://www.mairie-lesmartresdeveyre.fr/",
+  "pages": [
+   "https://www.mairie-lesmartresdeveyre.fr/publications.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!DB )[^/]*(PV|Proc[^/]*verbal|CR CM)[^/]*$"
+ },
+ "63223": {
+  "site": "http://www.menat.fr/",
+  "pages": [
+   "https://menat.fr/publications/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "trois séances, année absente des noms"
+ },
+ "63224": {
+  "site": "https://www.menetrol.fr/",
+  "pages": [
+   "https://www.menetrol.fr/comptes-rendus-conseils-63"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63227": {
+  "site": "http://www.mirefleurs.fr/",
+  "pages": [
+   "http://www.mirefleurs.fr/fr/rb/409099/comptes-rendus-29"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes"
+ },
+ "63233": {
+  "site": "https://montaigutencombraille.fr/",
+  "pages": [
+   "https://montaigutencombraille.fr/publications-municipales/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/COMPTE-RENDU-CM[^/]*$"
+ },
+ "63235": {
+  "site": "https://www.montcel.fr/",
+  "pages": [
+   "https://www.montcel.fr/deliberations-et-proces-verbaux"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(2024_\\d))[^/]*$",
+  "note": "trois versions du 20 décembre 2024 : une seule gardée"
+ },
+ "63241": {
+  "site": "https://www.montpeyroux63.com/",
+  "pages": [
+   "https://www.montpeyroux63.com/demarches-courantes/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/CR-[^/]*$"
+ },
+ "63244": {
+  "site": "https://mairiechambaronsurmorge.fr/",
+  "pages": [
+   "https://mairiechambaronsurmorge.fr/compte-rendu-de-conseil-2026/",
+   "https://mairiechambaronsurmorge.fr/compte-rendu-2025/",
+   "https://mairiechambaronsurmorge.fr/compte-rendu-2024/",
+   "https://mairiechambaronsurmorge.fr/compte-rendu-2023/",
+   "https://mairiechambaronsurmorge.fr/compte-rendu-2022/",
+   "https://mairiechambaronsurmorge.fr/compte-rendu-2021/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2022",
+   "les procès-verbaux de 2021"
+  ],
+  "garder": "/(?![^/]*(avis-|CR-CM-270223))[^/]*$"
+ },
+ "63245": {
+  "site": "https://www.ville-mozac.com/",
+  "pages": [
+   "https://www.ville-mozac.com/municipalite/les-seances-du-conseil-2/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*(_CONSE|_-CONSEIL_|CR-CM|pv_elections_du_maire)[^/]*$",
+  "note": "La séance d'installation du 28 mai 2020 n'est connue que par le procès-verbal d'élection du maire."
+ },
+ "63259": {
+  "site": "https://www.olloix.fr/",
+  "pages": [
+   "https://www.olloix.fr/vie-municipale/conseil_municipal/bulletins/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "La page s'appelle « bulletins » mais ne publie que les séances du conseil ; la page des délibérations, une par une, couvre les mêmes années et n'est pas retenue."
+ },
+ "63265": {
+  "site": "https://www.orleat.com/",
+  "pages": [
+   "https://www.orleat.com/votre-mairie/publications/comptes-rendus-des-seances/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus"
+  ],
+  "garder": "/(pv|proc[^/]*verbal|01-compte-rendu)[^/]*$",
+  "note": "les délibérations une par une sont écartées ; plusieurs procès-verbaux portent une année fautive dans leur nom (2053, 2054)"
+ },
+ "63269": {
+  "site": "https://www.parent63.fr/",
+  "pages": [
+   "https://www.parent63.fr/comptes-rendus-des-conseils-63-parents-puydedome"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ]
+ },
+ "63272": {
+  "site": "https://www.perignat-les-sarlieve.fr/",
+  "pages": [
+   "https://www.perignat-les-sarlieve.fr/comptes-rendus-de-conseils"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "(-PV-[^/]*|CR-10-12-2026\\.pdf|compte-rendu-CM-27-mars-2025\\.pdf)$",
+  "note": "les comptes rendus ne sont gardés que pour les deux séances sans procès-verbal"
+ },
+ "63279": {
+  "site": "https://www.picherande.fr/",
+  "pages": [
+   "https://www.picherande.fr/comptes-rendus-conseil-municipal-puy-de-dome-auvergne"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(liste-des?-deliberations-du-(20-05|23-04)-2026))[^/]*$"
+ },
+ "63284": {
+  "site": "https://www.pontduchateau.fr/",
+  "pages": [
+   "https://www.pontduchateau.fr/ma-mairie/le-conseil-munipal/les-reunions-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63288": {
+  "site": "https://www.prompsat.fr/",
+  "pages": [
+   "/comptes-rendus-reunions-conseil-municipal-auvergne"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63291": {
+  "site": "http://www.puy-guillaume.fr/",
+  "pages": [
+   "https://www.puy-guillaume.fr/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(subventions-2022|reglement-interieur))[^/]*$"
+ },
+ "63301": {
+  "site": "https://www.communederis.fr/",
+  "pages": [
+   "https://www.communederis.fr/mairie/les-bulletins-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "note": "Publiés sur la page des bulletins municipaux."
+ },
+ "63302": {
+  "site": "https://www.mairie-larocheblanche.fr/",
+  "pages": [
+   "https://www.mairie-larocheblanche.fr/deliberations-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus et les délibérations par séance"
+  ],
+  "garder": "/(CR-|PV-|DOC130126|D2026-045|Deliberations-n°(69-a-77|61-a-68|32-a-45))[^/]*$",
+  "note": "Délibérations groupées par séance, gardées quand aucun compte rendu n'est reconnaissable. Le scan DOC130126 est sans doute le procès-verbal du 13 octobre 2025 ; les délibérations de cette séance sont gardées aussi."
+ },
+ "63306": {
+  "site": "https://larochenoire.fr/",
+  "pages": [
+   "https://larochenoire.fr/deliberations-2026/",
+   "https://larochenoire.fr/deliberations-2022/",
+   "https://larochenoire.fr/deliberations-2023/",
+   "https://larochenoire.fr/deliberations-2021/",
+   "https://larochenoire.fr/deliberations-2023-2/",
+   "https://larochenoire.fr/deliberations-2024/",
+   "https://larochenoire.fr/deliberations-2025/"
+  ],
+  "quoi": [
+   "les délibérations de 2026",
+   "les délibérations de 2022",
+   "les délibérations de 2020",
+   "les délibérations de 2021",
+   "les délibérations de 2023",
+   "les délibérations de 2024",
+   "les délibérations de 2025"
+  ],
+  "note": "La commune ne publie que ses délibérations, une par une, et ni procès-verbal ni liste. La page dont l'adresse porte 2023 sans suffixe publie celles de 2020."
+ },
+ "63307": {
+  "site": "https://www.ville-romagnat.fr/",
+  "pages": [
+   "https://www.ville-romagnat.fr/votre-ville/instances-municipales/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!0[1-5]-LISTE)(?!06-LISTES_DELIBERATIONS)(?!LISTE)[^/]*(?<!SEPT-22-PJ\\.pdf)$",
+  "note": "Liste gardée pour la seule séance du 10 décembre 2026, sans procès-verbal ; les procès-verbaux nommés « 24_29_2026 » et « 05_12_2025 » semblent être ceux du 24 septembre 2026 et du 11 décembre 2025."
+ },
+ "63308": {
+  "site": "https://www.royat.fr/",
+  "pages": [
+   "https://www.royat.fr/actes-administratifs/compte-rendus-des-conseils-municipaux/",
+   "https://www.royat.fr/actes-administratifs/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-2/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissancedeliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-annee-2026/",
+   "https://www.royat.fr/actes-administratifs/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-2/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-annee-2025/",
+   "https://www.royat.fr/actes-administratifs/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-2/deliberations-du-conseil-municipal-decisions-arretes-portes-a-connaissance-annee-2024/"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les délibérations de la fin 2026",
+   "les délibérations de 2025",
+   "les délibérations de 2024"
+  ],
+  "garder": "/(p[vc]-|proc[^/]*verbal|D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
+  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés"
+ },
+ "63309": {
+  "site": "https://www.saillant63.fr/",
+  "pages": [
+   "https://www.saillant63.fr/les-conseils-municipaux--mairie-saillant-63-loire-forez"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/\\d+-(_?liste|pv|DOC(?!040825-04082025152)\\d|\\d{14})[^/]*$",
+  "note": "des numérisations sans titre (DOC…) tiennent lieu de liste ou de procès-verbal d'après leur place sur la page"
+ },
+ "63310": {
+  "site": "https://www.sainteagathe.fr/",
+  "pages": [
+   "https://www.sainteagathe.fr/le-conseil-municipal-et-les-commissions/les-comptes-rendus-du-conseil-municipal/",
+   "https://www.sainteagathe.fr/la-mairie/la-liste-des-deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/(PV-CM|S.+ance-Conseil|LISTE-DCM-(6-du-25\\.09|7-du-16\\.11)\\.2026)[^/]*$",
+  "note": "Listes gardées pour les deux seules séances sans procès-verbal (25 septembre et 16 novembre 2026)."
+ },
+ "63315": {
+  "site": "http://www.saintamanttallende.fr/",
+  "pages": [
+   "https://saintamanttallende.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63317": {
+  "site": "https://saintandrelecoq.fr/",
+  "pages": [
+   "https://saintandrelecoq.fr/comptes-rendu-conseil/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "l'autre page est celle du conseil communautaire"
+ },
+ "63322": {
+  "site": "https://www.saint-beauzire.com/",
+  "pages": [
+   "https://www.saint-beauzire.com/comptes-rendus-des-conseils-saint-beauzire-limagne-63"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63323": {
+  "site": "https://www.saintbonnetlebourg.fr/",
+  "pages": [
+   "https://www.saintbonnetlebourg.fr/le-dernier-conseil-municipal"
+  ],
+  "quoi": [
+   "les documents du dernier conseil municipal"
+  ],
+  "note": "Noms illisibles (empreintes)."
+ },
+ "63325": {
+  "site": "https://www.saintbonnetlesallier.fr/",
+  "pages": [
+   "https://www.saintbonnetlesallier.fr/les-bulletins-municipaux-et-les-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus et les listes des délibérations"
+  ],
+  "garder": "/\\w+-(CR ?\\d|CR-\\d|PV|compte-rendu|liste-des|tableau-des)[^/]*$"
+ },
+ "63326": {
+  "site": "https://www.mairie-saintbonnetpresorcival.fr/",
+  "pages": [
+   "https://www.mairie-saintbonnetpresorcival.fr/conseil-municipal-mairie-saintbonnetpresorcival-63"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?!\\d+-(Ordre|seance|delib)|(1773338214|1751293977|1744102581|1744102619|1734625772|1732289343|1731663540|1722871553|1720766351|1719561789|1744383974)-)[^/]*$",
+  "note": "une vingtaine de fichiers sont des scans nommés par leur horodatage : ceux que leur place sur la page range parmi les procès-verbaux et les listes sont gardés, ceux du bloc des délibérations écartés"
+ },
+ "63336": {
+  "site": "https://www.saintdonat-auvergne.fr/",
+  "pages": [
+   "https://www.saintdonat-auvergne.fr/comptes-rendus-conseil-st-donat-63"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?!(1763458859|1756977408|1722590520|1714032481|1707224885|1696232792|1689937332|1680946005|1678201009|1676027881|1665832009)-)[^/]*$",
+  "note": "listes écartées quand la séance a son procès-verbal ; huit « SCAN-PES » de nature inconnue gardés"
+ },
+ "63338": {
+  "site": "https://www.sainteloylesmines.fr/",
+  "pages": [
+   "https://sainteloylesmines.fr/la-mairie/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/PV-[^/]*$"
+ },
+ "63344": {
+  "site": "https://www.saint-gal-sur-sioule.fr/",
+  "pages": [
+   "https://www.saint-gal-sur-sioule.fr/vie-municipale-et-transparence/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/compte-rendu-conseil[^/]*$"
+ },
+ "63346": {
+  "site": "https://www.saint-genes-champespe.fr/",
+  "pages": [
+   "https://www.saint-genes-champespe.fr/comptes-rendus-mairie-63-auvergne"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!\\d+-Liste-dcm-(?!du-11-12-2026))[^/]*$",
+  "note": "Liste gardée pour la seule séance du 11 décembre 2026, sans procès-verbal."
+ },
+ "63349": {
+  "site": "https://www.ville-st-georges-de-mons.fr/",
+  "pages": [
+   "https://www.ville-st-georges-de-mons.fr/comptes-rendus-conseil-saint-georges-de-mons-63-puy-de-dome"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(bilanDeMandat|lettreInfo|ARRETE))[^/]*$",
+  "note": "« cme du 27 janvier 2022 » : conseil municipal sans doute, conseil d'enfants possible. Un scan de février 2025 sans titre."
+ },
+ "63355": {
+  "site": "https://www.saint-gervais-sous-meymont.fr/",
+  "pages": [
+   "https://www.saint-gervais-sous-meymont.fr/comptes-rendus-des-conseils"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63358": {
+  "site": "https://www.sainthilairelacroix.fr/",
+  "pages": [
+   "https://www.sainthilairelacroix.fr/pr%C3%A9sentation/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*(ELECTION))[^/]*$"
+ },
+ "63365": {
+  "site": "http://www.saintjeandesollieres.fr/",
+  "pages": [
+   "http://www.saintjeandesollieres.fr/proces-verbaux-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*LISTE)[^/]*$|LISTE[^/]*(14-NOVEMBRE-2026|17-FEVRIER-2025|(octobre|SEPTEMBRE|JUILLET|JUIN|AVRIL|MARS|FEV)-2023|15-OCT-2022)\\.pdf$",
+  "note": "les listes ne sont gardées que pour les séances sans procès-verbal, surtout en 2023"
+ },
+ "63368": {
+  "site": "http://www.saintjuliendecoppel.fr/",
+  "pages": [
+   "https://www.saintjuliendecoppel.fr/conseil-municipal/",
+   "https://www.saintjuliendecoppel.fr/archive-proces-verbaux/",
+   "https://www.saintjuliendecoppel.fr/archives-des-comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux depuis 2024 et les comptes rendus de 2022",
+   "les procès-verbaux de 2022 et 2023",
+   "les comptes rendus de 2014 à 2021"
+  ],
+  "garder": "^(?!.*2024/01/Liste)(?!.*/Liste-des-deliberations-du-15-novembre-2023\\.pdf).*/(PV|Proc.{1,2}s-ver|compte-rendu|CR-|CM-|\\d{4}-\\d\\d-\\d\\d-compte|S.{1,2}ance|Conseil-municipal\\.|Liste-des-deliberations-du-(17-janvier-2024|15-mai-2024|15-novembre-2023))[^/]*$",
+  "note": "listes gardées pour les seules séances sans procès-verbal"
+ },
+ "63372": {
+  "site": "https://www.saint-laure.fr/",
+  "pages": [
+   "https://www.saint-laure.fr/les-derniers-comptes-rendus-municipaux",
+   "https://www.saint-laure.fr/les-comptes-rendus-des-conseil-muni"
+  ],
+  "quoi": [
+   "les derniers comptes rendus du conseil",
+   "les comptes rendus plus anciens du conseil"
+  ],
+  "note": "noms opaques"
+ },
+ "63378": {
+  "site": "http://www.saintmauriceesallier.fr/",
+  "pages": [
+   "http://www.saintmauriceesallier.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers opaques, gardés d’après le titre de la page"
+ },
+ "63379": {
+  "site": "https://www.saint-myon.com/",
+  "pages": [
+   "https://www.saint-myon.com/liste-des-deliberations/",
+   "https://www.saint-myon.com/comptes-rendus/"
+  ],
+  "quoi": [
+   "les listes des délibérations",
+   "les procès-verbaux"
+  ],
+  "garder": "/(\\d+-PV-|09-liste[^/]*novembre-2026)[^/]*$",
+  "note": "listes écartées, sauf celle du 30 novembre 2026, sans procès-verbal"
+ },
+ "63381": {
+  "site": "https://www.mairiesaintourslesroches.fr/",
+  "pages": [
+   "https://www.mairiesaintourslesroches.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les relevés de décisions"
+  ],
+  "garder": "/(?![^/]*(ordre-du-jour|8a575c5493|980411fe04|ff09900453|89a0002546|01526f62a1|16e0336136|4fb23e65a5))[^/]*$",
+  "note": "fichiers sans nom : ceux qui ouvrent chaque séance, à la place de l'ordre du jour, sont écartés ; les autres sont gardés"
+ },
+ "63384": {
+  "site": "https://www.saint-pierre-la-bourlhonne.fr/",
+  "pages": [
+   "https://www.saint-pierre-la-bourlhonne.fr/proces-verbaux-municipaux-saint-pierre-la-bourlhonne-63-auvergne-rhone-alpes"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63393": {
+  "site": "https://www.saintremysurdurolle.fr/",
+  "pages": [
+   "https://www.saintremysurdurolle.fr/comptes-rendus-de-conseils"
+  ],
+  "quoi": [
+   "les comptes rendus et les listes des délibérations"
+  ]
+ },
+ "63395": {
+  "site": "https://www.saint-sandoux.fr/",
+  "pages": [
+   "https://saint-sandoux.fr/la-commune-de-saint-sandoux/le-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ]
+ },
+ "63396": {
+  "site": "https://www.saint-saturnin63.fr/",
+  "pages": [
+   "https://www.saint-saturnin63.fr/la-mairie/les-commisions/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(^BM_|BM_|comite))[^/]*$",
+  "note": "la page s'appelle « commissions » et beaucoup de fichiers ne portent que le mois : pris pour les comptes rendus du conseil, à confirmer à la lecture"
+ },
+ "63397": {
+  "site": "https://www.saint-sauves-auvergne.fr/",
+  "pages": [
+   "https://www.saint-sauves-auvergne.fr/comptes-rendus-conseil--63--puy-de-dome"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "plusieurs scans sans date dans leur nom"
+ },
+ "63407": {
+  "site": "https://www.saulzet-le-froid.com/",
+  "pages": [
+   "https://www.saulzet-le-froid.com/documents/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*conseil.municipal[^/]*$"
+ },
+ "63412": {
+  "site": "https://www.sauvessanges.fr/",
+  "pages": [
+   "https://www.sauvessanges.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63413": {
+  "site": "https://la-sauvetat.fr/",
+  "pages": [
+   "https://la-sauvetat.fr/page-vie-municipale-les-proces-verbaux-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "_files/(1030|1024|1029|995|982|920)/|/(?!AVIS|TABLEAU|LISTE|D.?.?LIB|merged|_Untitled|d9bc)[^/]*$",
+  "note": "les tableaux de délibérations ne sont gardés que pour les séances sans procès-verbal repérable ; un fichier sans titre de décembre 2026 est sans doute le procès-verbal du 27 octobre ; deux fichiers portent la date du 28 janvier 2025"
+ },
+ "63414": {
+  "site": "https://www.sauviat.fr/",
+  "pages": [
+   "https://www.sauviat.fr/la-mairie-2/les-compte-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63417": {
+  "site": "https://www.sayat.fr/",
+  "pages": [
+   "https://www.sayat.fr/telechargements/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ],
+  "garder": "/(liste-d|pv-|cr-|cm-)[^/]*$"
+ },
+ "63425": {
+  "site": "https://www.tallende.fr/",
+  "pages": [
+   "https://www.tallende.fr/conseils-municipaux-2024",
+   "https://www.tallende.fr/copy-of-conseils-municipaux-2025",
+   "https://www.tallende.fr/reunions-du-conseil-municipal-2023",
+   "https://www.tallende.fr/conseils-municipaux-2022",
+   "https://www.tallende.fr/conseils-municipaux-2025"
+  ],
+  "quoi": [
+   "les documents des conseils de 2024",
+   "les documents des conseils de 2026",
+   "les documents des conseils de 2023",
+   "les documents des conseils de 2022",
+   "les documents des conseils de 2025"
+  ],
+  "note": "noms de fichiers opaques : tri impossible, il peut s'y trouver des convocations ou des listes ; l'année 2026 est déduite de l'adresse « copy-of-conseils-municipaux-2025 »"
+ },
+ "63426": {
+  "site": "https://www.tauves.fr/",
+  "pages": [
+   "https://www.tauves.fr/comptes-rendus-des-conseils-municipaux-mairie-tauves-63"
+  ],
+  "quoi": [
+   "les procès-verbaux et les listes des délibérations"
+  ]
+ },
+ "63427": {
+  "site": "https://www.ville-teilhede.com/",
+  "pages": [
+   "https://www.ville-teilhede.com/proces-verbal-compte-rendus",
+   "https://www.ville-teilhede.com/deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les listes des délibérations"
+  ],
+  "garder": "/(?![^/]*liste)[^/]*-PV-[^/]*$|CM(11|6)-Affichage-Liste[^/]*$",
+  "note": "Listes gardées pour les deux seules séances sans procès-verbal (la 6e et la 11e de 2026)."
+ },
+ "63428": {
+  "site": "https://www.teilhet.fr/",
+  "pages": [
+   "https://www.teilhet.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux"
+  ],
+  "garder": "/(?!1729355080)[^/]*$"
+ },
+ "63430": {
+  "site": "https://ville-thiers.fr/",
+  "pages": [
+   "https://ville-thiers.fr/les-conseils-municipaux-2021/",
+   "https://ville-thiers.fr/conseil-municipal-du-22-octobre/",
+   "https://ville-thiers.fr/conseil-municipal-du-25-juin/",
+   "https://ville-thiers.fr/les-conseils-municipaux-2020/",
+   "https://ville-thiers.fr/conseil-municipal-du-22-septembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-20-septembre-2023/",
+   "https://ville-thiers.fr/conseil-municipal-du-15-decembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-10-novembre",
+   "https://ville-thiers.fr/conseil-municipal-du-10-07-2026/",
+   "https://ville-thiers.fr/conseil-municipal-du-26-mai-2026/",
+   "https://ville-thiers.fr/conseil-municipal-du-14-avril-2026/",
+   "https://ville-thiers.fr/conseil-municipal-du-28-mars-2026/",
+   "https://ville-thiers.fr/conseil-municipal-du-20-janvier-2026/",
+   "https://ville-thiers.fr/conseil-municipal-du-16-decembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-4-novembre-2025/",
+   "https://ville-thiers.fr/conseil-municipal-du-7-octobre/",
+   "https://ville-thiers.fr/conseil-municipal-du-mercredi-9-juillet-2025/",
+   "https://ville-thiers.fr/conseil-municipal-du-17-juin-2025/",
+   "https://ville-thiers.fr/conseil-municipal-du-12-mai-2025/",
+   "https://ville-thiers.fr/conseil-muncipal-du-14-avril/",
+   "https://ville-thiers.fr/conseil-municipal-du-24-mars-2025/",
+   "https://ville-thiers.fr/conseil-municipal-du-25-fevrier-2025/",
+   "https://ville-thiers.fr/conseil-municipal-du-21-janvier/",
+   "https://ville-thiers.fr/conseil-municipal-du-17-decembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-5-novembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-17-septembre-2024/",
+   "https://ville-thiers.fr/conseil-municipal-du-14-mai/",
+   "https://ville-thiers.fr/conseil-municipal-du-15-avril/",
+   "https://ville-thiers.fr/conseil-municipal-du-9-avril-2024/",
+   "https://ville-thiers.fr/conseil-municipal-du-19-mars-2024/",
+   "https://ville-thiers.fr/conseil-municipal-du-27-fevrier/",
+   "https://ville-thiers.fr/conseil-municipal-du-23-janvier/",
+   "https://ville-thiers.fr/conseil-municipal-du-12-decembre/",
+   "https://ville-thiers.fr/conseil-municipal-du-24-fevrier/",
+   "https://ville-thiers.fr/conseil-municipal-du-2-fevrier/",
+   "https://ville-thiers.fr/conseil-municipal-du-9-septembre-2025/"
+  ],
+  "quoi": [
+   "les comptes rendus de 2021",
+   "le procès-verbal du 22 octobre 2026",
+   "le procès-verbal du 25 juin 2024",
+   "les comptes rendus de 2020",
+   "le procès-verbal du 22 septembre 2026",
+   "le procès-verbal du 20 septembre 2023",
+   "le compte rendu du 15 décembre 2026",
+   "le compte rendu du 10 novembre 2026",
+   "le procès-verbal du 10 juillet 2026",
+   "le procès-verbal du 26 mai 2026",
+   "le procès-verbal du 14 avril 2026",
+   "le procès-verbal du 28 mars 2026",
+   "le procès-verbal du 20 janvier 2026",
+   "le procès-verbal du 16 décembre 2025",
+   "le procès-verbal du 4 novembre 2025",
+   "le procès-verbal du 7 octobre 2025",
+   "le procès-verbal du 9 juillet 2025",
+   "le procès-verbal du 17 juin 2025",
+   "le procès-verbal du 12 mai 2025",
+   "le procès-verbal du 14 avril 2025",
+   "le procès-verbal du 24 mars 2025",
+   "le procès-verbal du 25 février 2025",
+   "le procès-verbal du 21 janvier 2025",
+   "le procès-verbal du 17 décembre 2024",
+   "le procès-verbal du 5 novembre 2024",
+   "le procès-verbal du 17 septembre 2024",
+   "le procès-verbal du 14 mai 2024",
+   "le procès-verbal du 15 avril 2024",
+   "le procès-verbal du 9 avril 2024",
+   "le procès-verbal du 19 mars 2024",
+   "le procès-verbal du 27 février 2024",
+   "le procès-verbal du 23 janvier 2024",
+   "le procès-verbal du 12 décembre 2023",
+   "la liste des délibérations du 24 février 2026",
+   "le procès-verbal du 2 février 2026",
+   "le procès-verbal du 9 septembre 2025"
+  ],
+  "garder": "/(PV-(du|CM|Conseil)|Pro[cv]es-verbal|CR-CM-(?!12\\.05\\.25)|Compte-rendu-(du|CM)|Compte-rendu-synthetique|Tableau-recap-des-deliberations-24\\.02\\.26)[^/]*$",
+  "note": "séances du 10 novembre et du 15 décembre 2026 : compte rendu synthétique, faute de procès-verbal ; 24 février 2026 : tableau des délibérations seul. Huit séances de 2023 (janvier à juin, octobre, novembre) n'ont que des délibérations une par une avec leurs annexes, écartées ; rien d'utilisable pour 2022"
+ },
+ "63431": {
+  "site": "https://mairiethiolieres.wordpress.com/",
+  "pages": [
+   "https://mairiethiolieres.wordpress.com/commune/conseil-municipal/deliberations-comptes-rendus-commissions/"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "garder": "/(?![^/]*(travaux|note-de|commission|deliberation-alf|analyses))[^/]*$"
+ },
+ "63439": {
+  "site": "https://www.usson.fr/",
+  "pages": [
+   "https://www.usson.fr/compte-rendu-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "63450": {
+  "site": "https://www.verneugheol63.com/",
+  "pages": [
+   "https://www.verneugheol63.com/pages/mairie/proces-verbaux-1/pv-2026.html",
+   "https://www.verneugheol63.com/pages/mairie/proces-verbaux-1/pv-2025.html",
+   "https://www.verneugheol63.com/pages/mairie/proces-verbaux-1/pv2024.html",
+   "https://www.verneugheol63.com/pages/mairie/proces-verbaux-1/pv2023.html",
+   "https://www.verneugheol63.com/pages/mairie/proces-verbaux-1/pv2022.html"
+  ],
+  "quoi": [
+   "les procès-verbaux de 2026",
+   "les procès-verbaux de 2025",
+   "les procès-verbaux de 2024",
+   "les procès-verbaux de 2023",
+   "les procès-verbaux de 2022"
+  ],
+  "garder": "/(?!liste-affouag|page-signature)[^/]*$"
+ },
+ "63455": {
+  "site": "http://www.mairie-veyremonton.fr/",
+  "pages": [
+   "http://www.mairie-veyremonton.fr/fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "note": "noms de fichiers aléatoires : tri impossible, tout est gardé"
+ },
+ "63457": {
+  "site": "https://www.vic-le-comte.fr/",
+  "pages": [
+   "https://www.vic-le-comte.fr/actes-conseil-municipal-vic-le-comte-63-puy-de-dome-auvergne-rhone-alpes"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!1700812219-|\\d+-(CR-|COMPTE-RENDU|publicite(?!-des-actes-version-VF)))[^/]*$",
+  "note": "dix-neuf fichiers aux noms aléatoires, versés en avril 2022 : gardés, sans doute les séances d’avant 2022 ; rien après l’automne 2024"
+ },
+ "63469": {
+  "site": "http://vollore-ville.fr/",
+  "pages": [
+   "http://vollore-ville.fr/comptes-rendus-des-conseils-municipaux-avant-15-mars-2026/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(ANNEXE|JEUNES))[^/]*$",
+  "note": "quatre fichiers numérisés le 21 août 2023, sans titre, sont gardés : sans doute les séances de fin 2022 ; la page s’arrête au 15 mars 2026, une autre doit exister pour la suite"
+ },
+ "63470": {
+  "site": "https://www.ville-volvic.fr/",
+  "pages": [
+   "https://www.ville-volvic.fr/le-conseil-municipal/proces-verbaux",
+   "https://www.ville-volvic.fr/le-conseil-municipal/listes-des-deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les listes des délibérations"
+  ],
+  "garder": "/(PV |Proc.{1,2}s verbaux|Liste.*(05\\.11|17\\.12)\\.2026)[^/]*$",
+  "note": "les procès-verbaux de 2020 à 2023 sont reliés par année, un seul fichier pour plusieurs séances ; listes gardées pour les seules séances sans procès-verbal"
+ },
+ "63473": {
+  "site": "https://www.yssac-la-tourette.fr/",
+  "pages": [
+   "https://www.yssac-la-tourette.fr/municipalit%C3%A9/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(?!Note synth|2026\\.10-02 LISTE)[^/]*$"
+ }
+}

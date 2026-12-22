@@ -37,6 +37,7 @@ npm run verifier-particuliers  les particuliers nommés dans l'objet d'une déli
 npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui est dans le fascicule
 npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, accès à l'API d'Anthropic)
 npm run verifier-deliberations-lues  la lecture des délibérations en PDF : contrôle par Tesseract, aucun nom
+npx tsx scripts/deliberations-decouvrir.ts --dep 42 --sortie /tmp/42.jsonl  les communes qui publient leurs délibérations en PDF, à déclarer après relecture
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr
@@ -131,7 +132,10 @@ commune à nous écrire — sauf si la commune est déclarée avec `malgreRobots
 (le motif, la date), voir ci-dessous. Un PDF qu'un humain a récupéré lui-même
 se verse dans `donnees/deliberations/<commune>/a-lire/` avec un fichier
 `<nom>.pdf.url` qui donne son adresse d'origine. Ajouter une commune, c'est ajouter ses pages à
-`COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Tesseract s'installe
+`COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Les communes trouvées par
+`scripts/deliberations-decouvrir.ts` se déclarent, après relecture, dans
+`scripts/deliberations-communes.json`. Un PDF qui contient son propre texte est
+contrôlé par ce texte plutôt que par Tesseract. Tesseract s'installe
 ici par `apt-get install tesseract-ocr tesseract-ocr-fra`.
 
 La lecture peut aussi se faire dans une session de Claude Code, sans l'API :

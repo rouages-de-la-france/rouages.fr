@@ -40,7 +40,7 @@
       "numero": "",
       "objet": "Demande de subvention au titre de la Dotation de Soutien à l'Investissement Local pour la halle au Parc des Expositions",
       "famille": 6,
-      "resume": "Le conseil approuve une demande de 136 779,33 € auprès de l'Etat, au titre de la Dotation de Soutien à l'Investissement Local, pour le désamiantage, le renforcement de la charpente et la réfection de la couverture de la halle au Parc des Expositions, d'un coût de 488 382,27 €.",
+      "resume": "",
       "resultat": "adoptee",
       "voix": null,
       "page": 2
@@ -73,5 +73,7 @@
       "page": 2
     }
   ],
-  "ecartes": []
+  "ecartes": [
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
 }

@@ -1,0 +1,52 @@
+{
+  "id": "liste-des-deliberations-approuvees-d4b123d0",
+  "url": "http://www.mairie-palogneux.fr/app/download/10482981686/LISTE+DES+DELIBERATIONS+APPROUVEES.pdf",
+  "sha256": "b234ba635b5922d49c54822c4f62edc5144bc4ea70a6b590befa2d7107e06381",
+  "nature": "liste",
+  "seance": "2026-10-22",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "DE_044BIS_2026",
+      "objet": "AVIS SUR LE PACTE DE GOUVERNANCE DE LOIRE FOREZ AGGLOMERATION",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_043BIS_2026",
+      "objet": "AVIS DES COMMUNES SUR LE PROJET DE MODIFICATION N°2 DU PLAN LOCAL D'URBANISME INTERCOMMUNAL (PLUI) A 45 COMMUNES DE LOIRE FOREZ AGGLOMERATION",
+      "famille": 1,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_044_2026",
+      "objet": "AVIS SUR LE PACTE DE GOUVERNANCE DE LOIRE FOREZ AGGLOMERATION",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "AVIS DES COMMUNEE SUR LE PROJET DE MODIFICATION N°2 DU PLAN LOCAL D'URBANISME INTERCOMMUNAL (PLUi) A 45 COMMUNES DE LOIRE FOREZ AGGLOMERATION",
+      "famille": 1,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "DE_043_2026 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

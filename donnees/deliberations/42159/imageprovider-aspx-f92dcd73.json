@@ -1,0 +1,63 @@
+{
+  "id": "imageprovider-aspx-f92dcd73",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=3424&fn=Compte%20rendu%20sommaire_81.pdf",
+  "sha256": "591c63b2a720e4672d6945a29fac906c52f4f65cd1245760f47002fc5572de3c",
+  "nature": "proces-verbal",
+  "seance": "2021-12-12",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "FIXATION du NOMBRE d'ADJOINTS AU MAIRE",
+      "famille": 4,
+      "resume": "Le conseil fixe à 5 le nombre d'adjoints.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "INDEMNITES de FONCTIONS des ÉLUS",
+      "famille": 4,
+      "resume": "Le conseil maintient les indemnités des élus au même tarif que précédemment, une diminution de 30 % ayant été proposée.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "INDEMNITES de FONCTIONS des ÉLUS",
+      "famille": 4,
+      "resume": "Le conseil fixe l'indemnité de base du maire à 51.6 % de l'indice brut terminal et celle des adjoints et conseillers délégués à 9.9 %, avec une majoration de 15 % pour le maire et les adjoints, soit 59.34 % pour le maire et 11.385 % pour les adjoints.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "6",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "4 : porte sur une personne, compté sans objet ni résumé",
+    "5 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "6 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

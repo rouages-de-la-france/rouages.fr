@@ -95,15 +95,17 @@
       "objet": "Participation au capital de la Société de Projet agrivoltaïque portée par VALECO",
       "famille": 6,
       "resume": "Le conseil décide de ne pas prendre part au capital de la future société de projet portée par VALECO pour le projet agrivoltaïque du lieu-dit Les Berthomiers.",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        1,
+        9,
+        3
+      ],
       "page": 5
     }
   ],
   "ecartes": [
     "VII : porte sur une personne, compté sans objet ni résumé",
-    "X : porte sur une personne, compté sans objet ni résumé",
-    "XI : décompte des voix absent de la lecture de Tesseract, retiré",
-    "XI : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "X : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "id": "20240725-pv-conseil-juillet",
+  "url": "https://www.saint-jodard.fr/images/20240725_PV_CONSEIL_JUILLET.pdf",
+  "sha256": "712cc6a44e309b9b581600a5620285bacab7c7ccef2e7481ab9b2b841d9683c5",
+  "nature": "proces-verbal",
+  "seance": "2024-07-25",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "2024-42",
+      "objet": "Décision modificative n°1 du Budget assainissement 2024",
+      "famille": 6,
+      "resume": "Le conseil approuve la décision modificative n°1 du budget assainissement, qui déplace 350,00 € de crédits pour prendre en compte des provisions pour créances douteuses.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2024-43",
+      "objet": "Approbation du RPQS assainissement collectif 2023",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2024-44",
+      "objet": "Approbation du rapport de la CLECT du 17/07/2024 relatif à la prise en charge des cotisations du SDIS et au PLUI (Plan Local d’Urbanisme Intercommunal)",
+      "famille": 4,
+      "resume": "Le conseil approuve le rapport de la CLECT du 17 juillet 2024 sur le coût des charges transférées à la communauté de communes Forez-Est pour les cotisations au SDIS et le Plan local d’urbanisme intercommunal.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2024-45",
+      "objet": "Création d’un appel d’offres sur la plate-forme AWS pour le marché de travaux de l’ECM",
+      "famille": 0,
+      "resume": "Le conseil autorise le maire à lancer tous les marchés entreprises nécessaires à la réalisation du projet de construction de l’ECM, composé de 16 lots.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "2024-43 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

@@ -2,12 +2,94 @@
   "id": "liste-deliberations-cm-16-06-2025",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2025/liste_deliberations_cm_16_06_2025.pdf",
   "sha256": "5ba74eeb8c234146fdfd9395087daa18e1da5a7448d24bb29efa3c2f0ed26ba6",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-06-16",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "58/2025",
+      "objet": "Décision Modificative du Budget Communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "59/2025",
+      "objet": "Demande de subvention au Conseil Départemental pour les travaux de voirie 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "60/2025",
+      "objet": "Subventions aux associations",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "61/2025",
+      "objet": "Modification de la délibération n°50/2025 portant sur le taux de la taxe d’aménagement au 1er janvier 2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "62/2025",
+      "objet": "Suppression d’un poste d’Adjoint Technique et Création d’un poste d’Adjoint Technique Principal de 2ème classe",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "63/2025",
+      "objet": "Choix de l’entreprise pour les travaux de la reprise de concessions de la phase 1",
+      "famille": 0,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "64/2025",
+      "objet": "Tarifs de revente de monuments funéraires",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "65/2025",
+      "objet": "Révision des tarifs de concession de l’ancien cimetière",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "66/2025",
+      "objet": "Règlement de « la Halle",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

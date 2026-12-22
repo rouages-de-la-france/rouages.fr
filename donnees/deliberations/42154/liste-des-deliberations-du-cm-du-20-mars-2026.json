@@ -1,0 +1,48 @@
+{
+  "id": "liste-des-deliberations-du-cm-du-20-mars-2026",
+  "url": "http://www.neronde.fr/app/download/10642657384/Liste+des+delib%C3%A9rations+du+CM+du+20+mars+2026.pdf",
+  "sha256": "cce1c03508907107eb59d3f2019689352357a685007189959538491977fb6586",
+  "nature": "liste",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "DEL_10_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL_11_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL_12_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "DEL_10_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DEL_10_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_11_2026 : l'intitulé nomme quelqu'un, retiré",
+    "DEL_11_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_12_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DEL_12_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

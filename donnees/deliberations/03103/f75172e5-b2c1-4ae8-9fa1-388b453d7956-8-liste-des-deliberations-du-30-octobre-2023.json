@@ -1,0 +1,34 @@
+{
+  "id": "f75172e5-b2c1-4ae8-9fa1-388b453d7956-8-liste-des-deliberations-du-30-octobre-2023",
+  "url": "https://www.mairie-le-donjon.fr/userfile/telechargement-avance/F75172E5-B2C1-4AE8-9FA1-388B453D7956-8-Liste%20des%20d%C3%A9lib%C3%A9rations%20du%2030%20octobre%202023.pdf",
+  "sha256": "98370045f1691da309ad3f4dfe2284d0f11481ba0c56e8acc0650cc47278bddd",
+  "nature": "liste",
+  "seance": "2023-10-30",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "30.10.2023/001",
+      "objet": "Avis sur le projet d’implantation d’un parc éolien sur la commune de LE BOUCHAUD",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "30.10.2023/002",
+      "objet": "Gestion du camping municipal à compter de 2024 – Logement de fonction »",
+      "famille": 8,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "30.10.2023/001 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

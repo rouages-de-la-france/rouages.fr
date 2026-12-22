@@ -1,0 +1,93 @@
+{
+  "id": "2020-11-mars-2020",
+  "url": "https://marsat.fr/wp-content/uploads/2020/11/2020_11_mars_2020.pdf",
+  "sha256": "9d1ae386b4c1a2b473d91f38d0fe4dc85faedfa35da3867b6320c632c16e98c6",
+  "nature": "proces-verbal",
+  "seance": "2020-03-11",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 7,
+  "deliberations": [
+    {
+      "numero": "2020-15",
+      "objet": "Vote du compte administratif – budget communal",
+      "famille": 6,
+      "resume": "Le conseil vote le compte administratif du budget communal, dont le résultat définitif d'ensemble est de 277 342.81 €.",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020-16",
+      "objet": "Vote du compte administratif – budget annexe eau et assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020-17",
+      "objet": "Approbation des comptes de gestion",
+      "famille": 6,
+      "resume": "Le conseil déclare que le compte de gestion dressé pour 2019 par le receveur n'appelle ni observation, ni réserve.",
+      "resultat": "unanimite",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020-18",
+      "objet": "Affectation des résultats agrégés – Budget commune et budget eau assainissement",
+      "famille": 6,
+      "resume": "Le conseil accepte l'affectation de 303 878.74 € en investissement, le report de 319 319.08 € en fonctionnement et le report du déficit d'investissement de 141 246.34 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2020-19",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2020-20",
+      "objet": "Etablissement Français du Sang (EFS) – Convention Collation",
+      "famille": 7,
+      "resume": "Le conseil valide la « convention contribution à la pause A+ » avec l'EFS, relative à la collation servie aux donneurs.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2020-21",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2020-16 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2020-19 : porte sur une personne, compté sans objet ni résumé",
+    "2020-21 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

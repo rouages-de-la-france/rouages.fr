@@ -2,12 +2,76 @@
   "id": "liste-deliberations-cm-03-06-2024",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2024/liste_deliberations_cm_03_06_2024.pdf",
   "sha256": "71af2aa9a9da61bf3a362b72934140a5b6d800e28e2f9a2d86f44b99d3639263",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-06-03",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "46/2024",
+      "objet": "Déclaration d’infructuosité du marché public pour les travaux de rénovation et d’extension de la garderie",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "47/2024",
+      "objet": "Demande de subvention au Conseil Départemental au titre du dispositif de soutien aux travaux de voirie",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "48/2024",
+      "objet": "Fixation du prix des lots 8 et 9 du Quartier des Deux Chênes",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "49/2024",
+      "objet": "Subventions aux associations",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "50/2024",
+      "objet": "Changement de l’horaire de l’accueil périscolaire",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "51/2024",
+      "objet": "Participation des communes extérieures aux frais de scolarité de enfants accueillis à l’école de Broût-Vernet",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "52/2024",
+      "objet": "Dénomination Rue des Deux Chênes",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

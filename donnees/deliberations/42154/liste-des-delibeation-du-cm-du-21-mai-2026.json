@@ -1,0 +1,58 @@
+{
+  "id": "liste-des-delibeation-du-cm-du-21-mai-2026",
+  "url": "http://www.neronde.fr/app/download/10648915884/liste+des+d%C3%A9lib%C3%A9ation+du+CM+du+21+mai+2026.pdf",
+  "sha256": "895eb2ffd556fe14319823d9ac6dc5349ea2e6c7dd50dd99981f2e0b020e83eb",
+  "nature": "liste",
+  "seance": "2026-05-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "DEL_28_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL_29_2026",
+      "objet": "Modification commission communale",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL_30_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Avis d'installation d'une station mobile sur l'aire de service de la Loire",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "DEL_28_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DEL_28_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_29_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_30_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DEL_30_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_31_2026 : numéro absent de la lecture de Tesseract, retiré",
+    "DEL_31_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

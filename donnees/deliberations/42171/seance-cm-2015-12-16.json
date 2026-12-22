@@ -1,0 +1,66 @@
+{
+  "id": "seance-cm-2015-12-16",
+  "url": "https://www.pinay.fr/images/pdf/2015/COMPTE_RENDU_CONSEIL/SEANCE_CM_2015-_12-_16.pdf",
+  "sha256": "9a0f2363f2cee5742f025b5fad1853c43864a9f16aed0acc30765906f1a35680",
+  "nature": "proces-verbal",
+  "seance": "2015-12-16",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "DCM Tarifs Municipaux",
+      "famille": 6,
+      "resume": "Le conseil maintient sans changement les tarifs de l’eau, de l’assainissement, du cimetière et de la CLS, instaure une caution de 500€ pour le matériel vidéo de la salle d’animation et fixe à 160€ le contrôle SPANC.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "DCM Candélabre RD 56",
+      "famille": 7,
+      "resume": "Le conseil donne son accord à la délibération proposée par le SIEL pour le remplacement et le déplacement d’un candélabre, la commune ayant à sa charge 281€.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "DCM Assainissement",
+      "famille": 6,
+      "resume": "Le conseil instaure une redevance minimale d’assainissement en fonction du nombre de personnes au foyer, soit 30 m3 par an pour 1 personne, 60m3 pour 2 personnes et 80m3 pour 3 personnes et plus.",
+      "resultat": "adoptee",
+      "voix": [
+        7,
+        1,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "DCM Position sur la territorialité",
+      "famille": 4,
+      "resume": "Le conseil demande au Préfet d’accepter le projet « Loire et Monts Communauté ».",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "DCM Position sur la territorialité",
+      "famille": 4,
+      "resume": "Le conseil demande au Préfet, si le projet « Loire et Monts Communauté » n’est pas accepté, le rattachement au projet de Forez Est plutôt qu’à Roanne.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

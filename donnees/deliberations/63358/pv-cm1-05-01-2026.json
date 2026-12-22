@@ -1,0 +1,42 @@
+{
+  "id": "pv-cm1-05-01-2026",
+  "url": "https://www.sainthilairelacroix.fr/app/download/9280434120/PV+CM1+05+01+2026.pdf",
+  "sha256": "220ebd2e1aaaad5bdda3906b85ab861d2bfc36e0f17c764669dc099f9e559b23",
+  "nature": "proces-verbal",
+  "seance": "2026-01-05",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "D20260105-01",
+      "objet": "DECISIONS MODIFICATIVES N° 6, n° 7 pour Budget 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "D20260105-02",
+      "objet": "DECISIONS MODIFICATIVES N° 8 pour Budget 2025",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à ouvrir les crédits de la décision modificative n°8 du budget 2025, pour 4543,20 € de personnel extérieur au service.",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "D20260105-01 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

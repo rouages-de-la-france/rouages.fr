@@ -76,7 +76,7 @@
       "numero": "8",
       "objet": "Subvention produits des amendes de police",
       "famille": 6,
-      "resume": "Le conseil sollicite une aide du Conseil général de l'Allier au titre des amendes de police pour la mise en sécurité de la voirie, pour un coût global de 87 122 € HT (carrefour des Thomassins et rue des Peupliers, rue des Dauriers, rues des Fleurs et de l'Enfer).",
+      "resume": "",
       "resultat": "adoptee",
       "voix": null,
       "page": 2
@@ -93,6 +93,7 @@
   ],
   "ecartes": [
     "5 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé"
+    "6 : porte sur une personne, compté sans objet ni résumé",
+    "8 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

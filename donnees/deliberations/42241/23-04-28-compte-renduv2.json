@@ -1,0 +1,61 @@
+{
+  "id": "23-04-28-compte-renduv2",
+  "url": "https://www.saint-jodard.fr/images/23_04_28_compte_renduV2.pdf",
+  "sha256": "60a2b9e21d60793891cc38060fd714e31e39720fe501ce719a20f8a591cec9d1",
+  "nature": "proces-verbal",
+  "seance": "2023-04-28",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "2023/19",
+      "objet": "Suppression de la régie d'avance de timbres",
+      "famille": 6,
+      "resume": "Le conseil supprime la régie d'avance des timbres et d'achats de petites fournitures à compter du 1er mai 2023.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/20",
+      "objet": "Motion de soutien au centre hospitalier de Feurs",
+      "famille": 8,
+      "resume": "Le conseil adopte une motion demandant le maintien des urgences, du SMUR et de l'UHCD de l'hôpital de Feurs.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/21",
+      "objet": "Retrait de la délibération N° 2023/13 concernant l'évolution des taux de la fiscalité directe communale 2023",
+      "famille": 6,
+      "resume": "Le conseil retire la délibération 2023/13, la sous-préfecture ayant signalé que les taux votés ne respectent pas les règles de liens entre eux.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2023/22",
+      "objet": "Vote taux de la fiscalité directe communale 2023",
+      "famille": 6,
+      "resume": "Le conseil fixe les taux de 2023 : taxe d'habitation 4.96 %, taxe sur le foncier bâti 30.02 % part départementale comprise, taxe sur le foncier non bâti 33.82 %.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Demande subvention Comité d'entraide du Roannais",
+      "famille": 6,
+      "resume": "Le conseil ne retient pas la demande de subvention du Comité d'entraide du Roannais, le dossier étant incomplet.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

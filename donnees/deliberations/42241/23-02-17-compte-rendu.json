@@ -1,0 +1,66 @@
+{
+  "id": "23-02-17-compte-rendu",
+  "url": "https://www.saint-jodard.fr/images/conseil_municiapl/2023/23_02_17_compte_rendu.pdf",
+  "sha256": "34b82f6fca17432edc4902f6854d688658082a0498d4d7834a1a83b54cbef8f8",
+  "nature": "proces-verbal",
+  "seance": "2023-02-17",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2023/04 et 05",
+      "objet": "Demande de subvention Fonds Vert",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à solliciter le Fonds Vert pour le projet de complexe multiservices, dont le montant prévisionnel s'élève à 1 290 000 € HT, au titre de la rénovation énergétique des bâtiments publics locaux et de la réhabilitation de friches.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/06",
+      "objet": "Demande de subvention",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à solliciter auprès de la CCFE un fonds de concours exceptionnel, dont le montant maximum s'élève à 15 800€ pour Saint-Jodard, pour le même projet de complexe multiservices.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2023/07",
+      "objet": "Autorisation pour la pose d'équipement ROC 42",
+      "famille": 2,
+      "resume": "Le conseil approuve l'implantation d'un ou plusieurs équipements techniques (antenne) sur la commune et autorise le maire à signer la convention avec le SIEL-TE-Loire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2023/08",
+      "objet": "Manifestations du 20 et 21 Mai",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        5,
+        0,
+        2
+      ],
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Demandes de subvention",
+      "famille": 6,
+      "resume": "Le conseil n'a pas retenu quatre demandes de subvention, car elles n'ont pas de caractère local ou leur dossier est incomplet.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2023/08 : le résumé nomme quelqu'un, retiré",
+    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

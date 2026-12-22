@@ -1,0 +1,67 @@
+{
+  "id": "e51f4595-182b-450d-a3e3-5cf15c66b3dd-1782809750-cm6-affichage-liste-des-deliberations",
+  "url": "https://www.ville-teilhede.com/userfile/telechargement-avance/E51F4595-182B-450D-A3E3-5CF15C66B3DD-1782809750-CM6-Affichage-Liste-des-deliberations.pdf",
+  "sha256": "7bfc830d32e09567761a2a9d6f861f367887174bfee0ecc81172d35aaf0b2ffc",
+  "nature": "liste",
+  "seance": "2026-06-29",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "20260629040",
+      "objet": "Taux et exonérations facultatives en matière de taxe d'aménagement communale (annule et remplace la délibération 20260420025 du 20/04/2026)",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "20260629041",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "20260629042",
+      "objet": "Décision modificative n° 01 – intégration des frais d'études",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "20260629043",
+      "objet": "Motion de soutien adressée au Premier ministre pour la loi intégrale visant à lutter contre les violences sexistes et sexuelles commises à l'encontre des femmes et des enfants",
+      "famille": 8,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "20260629040 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "20260629041 : porte sur une personne, compté sans objet ni résumé",
+    "20260629041 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "20260629042 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

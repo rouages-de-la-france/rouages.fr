@@ -2,12 +2,67 @@
   "id": "liste-delib-cm-21-07-25",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2025/liste_delib_cm_21_07_25.pdf",
   "sha256": "6919e63d5f05fd8d91754e564978750ae837ee28aea1f37d38764584621c8ed0",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-07-21",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "67/2025",
+      "objet": "Choix des entreprises pour le marché d'aménagement intérieur de la garderie et construction de la partie accueil",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "68/2025",
+      "objet": "Décision modificative n°1 du budget \"BOIS DE SARLIER\"",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "69/2025",
+      "objet": "Demande de Fonds de concours 2023 pour le mur de l'école",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "70/2025",
+      "objet": "Acceptation d'encaissement du chèque de la coopérative scolaire pour le projet de fresques murales à l'école.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "71/2025",
+      "objet": "Acceptation d'encaissement du chèque de l'Association AZI la GARANCE pour la restauration du mobilier de l'église.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "72/2025",
+      "objet": "Versement d’une subvention au comité des fêtes pour l’organisation du 14 Juillet 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

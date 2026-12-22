@@ -1,0 +1,34 @@
+{
+  "id": "2024-02-20-proces-verbal",
+  "url": "https://www.yssac-la-tourette.fr/app/download/9703038582/2024.02.20%20Proc%C3%A8s-verbal.pdf",
+  "sha256": "9d07594f606a49207498f81432619ff81bfb137aea47f60a1ab74943a0224593",
+  "nature": "proces-verbal",
+  "seance": "2024-02-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Demande subvention Département Aménagement du Cimetière - FIC 2024",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "Tarifications et plan des concessions funéraires du cimetière communal",
+      "famille": 2,
+      "resume": "Le conseil accepte la modification du plan du cimetière et fixe le prix des concessions à 100 €/m² pour trente ans et à 160 €/m² pour cinquante ans.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

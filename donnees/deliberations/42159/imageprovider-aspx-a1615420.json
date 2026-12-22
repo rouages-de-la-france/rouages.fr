@@ -1,0 +1,53 @@
+{
+  "id": "imageprovider-aspx-a1615420",
+  "url": "http://www.noiretable.fr/imageProvider.aspx?resource=3894&fn=PROCES%20VERBAL%20S%c3%a9ance%20du%2017%20octobre%202022.pdf",
+  "sha256": "1768c17e8f9d290d49e9cb3482db198d20b642380d99ce2d684e44d824acd0e3",
+  "nature": "proces-verbal",
+  "seance": "2022-10-17",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "I",
+      "objet": "Conventions ORT et PVD (Petite Ville de Demain)",
+      "famille": 7,
+      "resume": "Le conseil valide la convention cadre d'opération de revitalisation de territoire et la convention-cadre Petites villes de demain, et autorise le maire à les signer.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "II",
+      "objet": "Convention EPORA (Etablissement Public Foncier de l'Ouest Rhône-Alpes)",
+      "famille": 1,
+      "resume": "Le conseil valide la convention de veille et de stratégie foncière avec EPORA, d'une durée de 6 ans, et autorise le maire à la signer.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Programme de coupes de bois 2023",
+      "famille": 2,
+      "resume": "Le conseil valide les coupes de bois prévues par l'ONF en 2023 aux forêts de Seytive et du Poyol.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Emprunt 55 000 € auprès du Crédit Mutuel au taux de 1.55 %",
+      "famille": 6,
+      "resume": "Le conseil valide un emprunt de 55 000 € auprès du Crédit Mutuel, sur 10 ans au taux de 1.55 %, pour l'autofinancement de la Halle.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "III 1 : numéro absent de la lecture de Tesseract, retiré",
+    "III 4 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}
