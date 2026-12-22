@@ -41,7 +41,7 @@
       "objet": "Service d'Assistance à la Gestion Energétique (SAGE) proposé par le SIEL",
       "famille": 8,
       "resume": "Le conseil décide de ne pas adhérer au service d'assistance à la gestion énergétique du SIEL, dont la contribution annuelle est de 325 € pour une adhésion de 6 ans.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -55,7 +55,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

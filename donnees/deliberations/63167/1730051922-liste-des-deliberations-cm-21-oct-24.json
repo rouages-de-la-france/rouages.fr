@@ -2,7 +2,7 @@
   "id": "1730051922-liste-des-deliberations-cm-21-oct-24",
   "url": "https://www.ville-gimeaux.com/userfile/fichier-telechargement/1730051922-LISTE-DES-DELIBERATIONS-CM-21-OCT-24.pdf",
   "sha256": "a95abfec904a5d382fed8706aa6e22d3f2ee9612dd7efeb75ae3858f0dd87089",
-  "nature": "liste",
+  "nature": "proces-verbal",
   "seance": "2024-10-21",
   "lu": "2026-12-22",
   "modele": "session",
@@ -10,19 +10,19 @@
   "pages": 4,
   "deliberations": [
     {
-      "numero": "",
-      "objet": "Réhabilitation de la salle des fêtes et mise en accessibilité de la mairie : autorisation à signer les avenants",
+      "numero": "20242110-01",
+      "objet": "RÉHABILITATION DE LA SALLE DES FÊTES ET MISE EN ACCESSIBILITÉ DE LA MAIRIE : AUTORISATION À SIGNER LES AVENANTS",
       "famille": 0,
-      "resume": "",
+      "resume": "Le conseil autorise le maire à signer les avenants des lots n°3 (+2 205 € HT), n°4 (– 1008,72 € HT) et n°12 (+ 1 533 € HT).",
       "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
     {
-      "numero": "",
-      "objet": "Site Natura 2000 source du Ceix : déblaiement et arasement du bâtiment écroulé - parcelle ZE 98",
-      "famille": 0,
-      "resume": "",
+      "numero": "20242110-02",
+      "objet": "SITE NATURA 2000 SOURCE DU CEIX : DÉBLAIEMENT ET ARASEMENT DU BATIMENT ÉCROULÉ - PARCELLE ZE 98",
+      "famille": 7,
+      "resume": "Le conseil confie à une entreprise le déblaiement et l’arasement du bâtiment écroulé, pour un montant de 1 900 € HT, soit 2 280 € TTC.",
       "resultat": "unanimite",
       "voix": null,
       "page": 2
@@ -30,27 +30,33 @@
     {
       "numero": "",
       "objet": "",
-      "famille": 0,
-      "resume": "",
+      "famille": 7,
+      "resume": "Le conseil retient une entreprise pour l’achat d’arbres fruitiers et d’arbustes à 659,50 € HT et l’entreprise « LE CHAMP DES VOLCANS » pour la fourniture de miscanthus à 250 € HT.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "20242110-04",
+      "objet": "TRAVAUX DE SOBRIÉTÉ ÉNERGÉTIQUE SUR L’ÉCOLE : POSE D’UN PLAFOND ET CHANGEMENT DES LUMINAIRES",
+      "famille": 7,
+      "resume": "Le conseil sollicite du département du Puy-de-Dôme une aide de 2 400 € et retient des entreprises pour les luminaires (3 362,40 € HT) et la pose d’un plafond abaissé dans une classe (3 110,00 € HT), après l’obtention de l’aide.",
       "resultat": "unanimite",
       "voix": null,
       "page": 2
     },
     {
       "numero": "",
-      "objet": "Travaux de sobriété énergétique sur l'école : pose d'un plafond et changement des luminaires",
-      "famille": 0,
-      "resume": "",
-      "resultat": "unanimite",
+      "objet": "Syndicat du Bois de l’Aumône",
+      "famille": 7,
+      "resume": "La commune décide de donner suite à la proposition du syndicat, qui met du matériel à disposition des communes pour le tri de leurs déchets de cimetière.",
+      "resultat": "non_indique",
       "voix": null,
-      "page": 2
+      "page": 3
     }
   ],
   "ecartes": [
-    "20242110-01 : numéro absent de la lecture de Tesseract, retiré",
-    "20242110-02 : numéro absent de la lecture de Tesseract, retiré",
     "20242110-03 : numéro absent de la lecture de Tesseract, retiré",
-    "20242110-03 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "20242110-04 : numéro absent de la lecture de Tesseract, retiré"
+    "20242110-03 : intitulé introuvable dans la lecture de Tesseract, retiré"
   ]
 }

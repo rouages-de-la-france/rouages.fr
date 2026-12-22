@@ -850,8 +850,7 @@ export function controler(
   for (const d of lues) {
     const etiquette = d.numero || `page ${d.page}`;
     let numero = d.numero.trim();
-    const m = /(\d{1,4})\s*[/-]\s*(\d{2,4})/.exec(numero);
-    if (numero && !(m ? new RegExp(`\\b${m[1]}\\s*[/-]\\s*${m[2]}\\b`).test(texte) : texte.includes(aplatir(numero)))) {
+    if (numero && !numeroRetrouve(numero, texte)) {
       ecartes.push(`${etiquette} : numéro absent de la lecture de Tesseract, retiré`);
       numero = '';
     }
@@ -917,6 +916,16 @@ export function controler(
     deliberations.push({ numero, objet, famille: d.famille - 1, resume, resultat, voix, page: d.page, ...(seance ? { seance } : {}) });
   }
   return { deliberations, ecartes };
+}
+
+/** Un numéro d'acte se retrouve dans le texte par ses lettres et ses chiffres, dans l'ordre : « DE_2025_38 » se lit
+ * souvent « DE 2025 38 ». Un numéro plus long n'en confirme pas un plus court. */
+export function numeroRetrouve(numero: string, texte: string): boolean {
+  const morceaux = aplatir(numero).match(/[a-z]+|\d+/g);
+  if (!morceaux) return false;
+  const debut = /\d/.test(morceaux[0]) ? '(?<!\\d)' : '(?<![a-z])';
+  const fin = /\d/.test(morceaux.at(-1)!) ? '(?!\\d)' : '(?![a-z])';
+  return new RegExp(debut + morceaux.join('[^a-z0-9]{0,3}') + fin).test(aplatir(texte));
 }
 
 /** La date de séance n'est gardée que si Tesseract la lit aussi, en lettres ou en chiffres. */

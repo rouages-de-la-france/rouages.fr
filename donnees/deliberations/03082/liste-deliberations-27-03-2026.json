@@ -2,13 +2,22 @@
   "id": "liste-deliberations-27-03-2026",
   "url": "https://commentry.fr/wp-content/uploads/2026/04/Liste-deliberations-27-03-2026.pdf",
   "sha256": "90a06dcb6f2ae990d1e76d8ccb6ef5a841c2a2f7e05e6ad84a0c642b59f6a299",
-  "nature": "liste",
+  "nature": "proces-verbal",
   "seance": "2026-03-27",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 7,
   "deliberations": [
+    {
+      "numero": "1",
+      "objet": "INSTALLATION DU CONSEIL MUNICIPAL ELU LE 22 MARS 2026",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
     {
       "numero": "2",
       "objet": "",
@@ -20,9 +29,9 @@
     },
     {
       "numero": "3",
-      "objet": "Détermination du nombre d'adjoints",
+      "objet": "DETERMINATION DU NOMBRE D'ADJOINTS",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil fixe à 7 le nombre d’adjoints au maire.",
       "resultat": "adoptee",
       "voix": null,
       "page": 1
@@ -37,19 +46,28 @@
       "page": 2
     },
     {
-      "numero": "6",
-      "objet": "Détermination des commissions municipales",
+      "numero": "5",
+      "objet": "CHARTE DE L'ELU LOCAL",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil prend acte de la communication et de la lecture de la charte de l’élu local.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "6",
+      "objet": "DETERMINATION DES COMMISSIONS MUNICIPALES",
+      "famille": 4,
+      "resume": "Le conseil crée 3 commissions municipales, en fixe la composition et procède à l’élection de leurs membres.",
       "resultat": "adoptee",
       "voix": null,
       "page": 2
     },
     {
       "numero": "7",
-      "objet": "Délégations du conseil municipal au maire",
+      "objet": "DELEGATIONS DU CONSEIL MUNICIPAL AU MAIRE",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil attribue une délégation au maire, qui devra rendre compte des décisions prises, et l’autorise à la subdéléguer à la direction générale ou à des responsables des services.",
       "resultat": "adoptee",
       "voix": null,
       "page": 2
@@ -65,7 +83,7 @@
     },
     {
       "numero": "9",
-      "objet": "Détermination du nombre d'administrateurs et des conditions de dépôt des listes",
+      "objet": "DETERMINATION DU NOMBRE D'ADMINISTRATEURS ET DES CONDITIONS DE DEPOT DES LISTES",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -74,7 +92,7 @@
     },
     {
       "numero": "10",
-      "objet": "Indemnités de fonctions des élus",
+      "objet": "",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -83,26 +101,29 @@
     },
     {
       "numero": "11",
-      "objet": "Remboursement des frais des élus",
+      "objet": "REMBOURSEMENT DES FRAIS DES ELUS",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil donne son accord aux modalités de prise en charge des frais des élus.",
       "resultat": "adoptee",
       "voix": null,
       "page": 3
     },
     {
       "numero": "12",
-      "objet": "Formation des élus",
+      "objet": "FORMATION DES ELUS",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil fixe pour la formation des élus une enveloppe égale à 2% de l’enveloppe indemnitaire globale, soit 2 368,39 €.",
       "resultat": "adoptee",
       "voix": null,
       "page": 3
     }
   ],
   "ecartes": [
+    "1 : le résumé nomme quelqu'un, retiré",
     "2 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "8 : porte sur une personne, compté sans objet ni résumé"
+    "8 : porte sur une personne, compté sans objet ni résumé",
+    "9 : le résumé nomme quelqu'un, retiré",
+    "10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

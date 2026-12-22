@@ -77,7 +77,7 @@
       "objet": "Assainissement 4 ème tranche",
       "famille": 7,
       "resume": "Le conseil n'est pas favorable à un nouveau passage caméra sur 260 m proposé par le cabinet de maîtrise d'œuvre ; les tests aux colorants seront réalisés par les agents de la commune.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -100,7 +100,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

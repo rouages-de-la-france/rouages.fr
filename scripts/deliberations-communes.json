@@ -2833,7 +2833,7 @@
    "les procès-verbaux de 2016",
    "les procès-verbaux de 2021"
   ],
-  "garder": "/[^/]*(PV|Liste|SEANCE|Compte-rendu)[^/]*$"
+  "garder": "/(?!09-pv-seance-cm-20-04-2026)[^/]*(PV|Liste|SEANCE|Compte-rendu)[^/]*$"
  },
  "63102": {
   "site": "https://www.chateldon.com/",

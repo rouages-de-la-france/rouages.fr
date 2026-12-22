@@ -1,0 +1,46 @@
+{
+  "id": "1787143001-1774264072-pv-20-03-2026",
+  "url": "https://www.ville-teilhede.com/userfile/fichier-telechargement/1787143001-1774264072-PV-20-03-2026.pdf",
+  "sha256": "bf740dff1007f5e0b228089c2457e51125c35ce78e236989e0b844e9ae20efc2",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "20260320007",
+      "objet": "Installation du Conseil Municipal après élections du 15/03/2026 – Election du Maire – Fixation du nombre d'Adjoints",
+      "famille": 4,
+      "resume": "Après l'installation du conseil et l'élection du maire, le conseil décide la création de trois postes d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "20260320008",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "20260320009",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "20260320007 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "20260320008 : porte sur une personne, compté sans objet ni résumé",
+    "20260320009 : porte sur une personne, compté sans objet ni résumé",
+    "20260320009 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

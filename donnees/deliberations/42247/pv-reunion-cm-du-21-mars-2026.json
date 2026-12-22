@@ -10,7 +10,7 @@
   "pages": 6,
   "deliberations": [
     {
-      "numero": "",
+      "numero": "DE_008_2026",
       "objet": "Détermination du nombre d'adjoints",
       "famille": 4,
       "resume": "Le conseil décide la création de deux postes d'adjoints au maire.",
@@ -28,7 +28,7 @@
       "page": 2
     },
     {
-      "numero": "",
+      "numero": "DE_009_2026",
       "objet": "Fixation du montant des indemnités des élus",
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à compter du 21 mars 2026 à 23 % de l'indice brut terminal pour le maire, 8 % pour chacun des adjoints et 3 % pour un conseiller municipal délégué.",
@@ -38,8 +38,6 @@
     }
   ],
   "ecartes": [
-    "DE_008_2026 : numéro absent de la lecture de Tesseract, retiré",
-    "DE_007_2026 : porte sur une personne, compté sans objet ni résumé",
-    "DE_009_2026 : numéro absent de la lecture de Tesseract, retiré"
+    "DE_007_2026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -77,14 +77,13 @@
       "objet": "Inscription église",
       "famille": 8,
       "resume": "Le conseil n'approuve pas l'inscription du nom d'un prêtre dans l'église, le diocèse l'ayant refusée.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 5
     }
   ],
   "ecartes": [
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

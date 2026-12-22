@@ -14,7 +14,7 @@
       "objet": "Adhésion SAGE",
       "famille": 7,
       "resume": "Le conseil décide de ne pas adhérer au SAGE (Service d'Assistance à la Gestion Energétique), dont les prestations représenteraient un coût de 390 € annuellement.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -101,7 +101,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]

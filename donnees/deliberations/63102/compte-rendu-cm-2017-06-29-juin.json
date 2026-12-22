@@ -28,7 +28,7 @@
       "page": 1
     },
     {
-      "numero": "",
+      "numero": "4°",
       "objet": "Tarifs de la cantine scolaire et de la garderie péri-scolaire",
       "famille": 6,
       "resume": "Le conseil applique pour l’année scolaire 2017-2018 des tarifs de cantine et de garderie basés sur le quotient familial, de la gratuité à 8,10 € par repas et de la gratuité à 3,00 € par heure de garderie.",
@@ -46,7 +46,7 @@
       "page": 2
     },
     {
-      "numero": "",
+      "numero": "6°",
       "objet": "Modification des statuts du Syndicat Intercommunal d’Electricité et de Gaz du Puy-De-Dôme",
       "famille": 4,
       "resume": "Le conseil approuve les nouveaux statuts du SIEG du Puy-de-Dôme et la création de treize secteurs intercommunaux d’énergie.",
@@ -92,8 +92,6 @@
     }
   ],
   "ecartes": [
-    "1° : porte sur une personne, compté sans objet ni résumé",
-    "4° : numéro absent de la lecture de Tesseract, retiré",
-    "6° : numéro absent de la lecture de Tesseract, retiré"
+    "1° : porte sur une personne, compté sans objet ni résumé"
   ]
 }

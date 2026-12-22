@@ -59,7 +59,7 @@
       "objet": "Approbation du rapport de la CLECT",
       "famille": 6,
       "resume": "Le conseil refuse d'approuver le rapport de la CLECT, considérant le manque d'informations relatives aux transferts de charges.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -93,7 +93,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "liste-des-deliberations-1",
   "url": "https://commentry.fr/wp-content/uploads/2025/03/Liste-des-deliberations-1.pdf",
   "sha256": "d4b24bb62bc5fef313c3c227f56621f5255d3ca00caabbe83d9d74a9779d4b20",
-  "nature": "liste",
+  "nature": "proces-verbal",
   "seance": "2025-01-30",
   "lu": "2026-12-22",
   "modele": "session",
@@ -11,25 +11,24 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "Convention de mise à disposition du personnel de Cosne-d'Allier pour intervenir à la piscine de Commentry",
+      "objet": "CONVENTION DE MISE À DISPOSITION DU PERSONNEL DE COSNE D'ALLIER POUR INTERVENIR À LA PISCINE DE COMMENTRY",
       "famille": 3,
-      "resume": "",
+      "resume": "Le conseil autorise le maire à signer avec la commune de Cosne-d’Allier la convention de mise à disposition de personnel pour intervenir à la piscine de Commentry.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
     },
     {
-      "numero": "2",
-      "objet": "Convention tripartite relative à la capture, l'identification et la stérilisation des chats errants non identifiés sur le territoire de la commune de Commentry",
+      "numero": "",
+      "objet": "CONVENTION TRIPARTITE RELATIVE À LA CAPTURE, L'IDENTIFICATION ET LA STÉRILISATION DES CHATS ERRANTS NON IDENTIFIÉS SUR LE TERRITOIRE DE LA COMMUNE DE COMMENTRY",
       "famille": 5,
-      "resume": "",
+      "resume": "Le conseil autorise le maire à signer avec SOS Félins commentryens et la Clinique vétérinaire de Commentry une convention sur la capture, l’identification et la stérilisation des chats errants non identifiés.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
     }
   ],
   "ecartes": [
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+    "2 : numéro absent de la lecture de Tesseract, retiré"
   ]
 }

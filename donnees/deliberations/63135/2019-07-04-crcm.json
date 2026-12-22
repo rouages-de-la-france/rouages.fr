@@ -86,7 +86,7 @@
       "objet": "Demande d’adhésion à la SPA",
       "famille": 7,
       "resume": "Le conseil, considérant le montant de la cotisation annuelle de 986,68 € H.T., refuse d’adhérer à la SPA.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         3,
         7,
@@ -98,7 +98,6 @@
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

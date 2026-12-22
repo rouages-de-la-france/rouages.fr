@@ -23,7 +23,7 @@
       "objet": "Adhésion au Service d'assistance à la gestion énergétique du SAGE",
       "famille": 7,
       "resume": "Le conseil décide de ne pas renouveler l'adhésion au service d'assistance à la gestion énergétique du SIEL.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 1
     },
@@ -56,7 +56,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "2015/065 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

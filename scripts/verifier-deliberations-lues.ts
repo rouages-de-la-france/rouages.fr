@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -217,6 +217,13 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
+// Les numéros d'acte, sous toutes leurs formes.
+ok(
+  numeroRetrouve('20251905-02', '20251905-02 réhabilitation de la salle') && numeroRetrouve('DEL2026-063', 'Délibération DEL2026-063') && numeroRetrouve('DE_2025_38', 'objet : DE 2025 38 vote') && numeroRetrouve('12/2024', 'n° 12 / 2024'),
+  'un numéro imprimé se retrouve, collé à une date, à des lettres ou à des soulignés',
+);
+ok(!numeroRetrouve('2023-4', 'délibération 2023-47') && !numeroRetrouve('2/2024', 'n° 12/2024') && !numeroRetrouve('DE_2025_38', 'DE_2025_39'), 'un autre numéro ne le confirme pas');
 
 // Le nom du fichier confirme une date lue sur l'image, et elle seule.
 ok(

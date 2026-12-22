@@ -68,7 +68,7 @@
       "objet": "ECLAIRAGE EXTERIEUR EGLISE",
       "famille": 2,
       "resume": "Le conseil décide de ne pas retenir le devis du SIEL pour la rénovation du matériel d'éclairage extérieur de l'église, d'un montant de 6 996,48 €.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -77,7 +77,7 @@
       "objet": "ENFOUISSEMENT DES LIGNES",
       "famille": 7,
       "resume": "Le conseil n'approuve pas l'idée de prolonger l'enfouissement des lignes Route de la Conche, dont le coût s'élève à 17 755,00 €.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 3
     },
@@ -91,8 +91,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

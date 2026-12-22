@@ -131,7 +131,7 @@
       "objet": "Assurance Défibrillateur",
       "famille": 0,
       "resume": "Le conseil décide de ne pas donner suite à la proposition d'assurance du défibrillateur établie par MMA, dont la cotisation est de 85€.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 4
     },
@@ -155,7 +155,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

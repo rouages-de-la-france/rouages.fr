@@ -122,7 +122,7 @@
       "objet": "Centre médico-scolaire de Feurs",
       "famille": 7,
       "resume": "Le conseil ne souhaite pas signer la convention de participation aux frais de fonctionnement du centre médico-scolaire de Feurs à compter de l'année scolaire 2023-2024.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -131,7 +131,7 @@
       "objet": "Passerelle route du Bost",
       "famille": 2,
       "resume": "Le conseil décide de conserver la barrière actuelle et refuse le renouvellement des garde-corps route du Bost, d'un coût de 4 680,00 € TTC.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 6
     },
@@ -156,8 +156,6 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

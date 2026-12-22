@@ -23,7 +23,7 @@
       "objet": "PERMIS D’AMENAGER",
       "famille": 1,
       "resume": "Le conseil refuse de prendre en charge les frais d'extension du réseau électrique, de 63 636,00 €, demandés par la société AB INVESTISSEMENT pour un lotissement route du Bost.",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     },
@@ -32,14 +32,12 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": null,
       "page": 2
     }
   ],
   "ecartes": [
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }
