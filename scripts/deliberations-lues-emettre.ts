@@ -1118,6 +1118,11 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
     departager(documents, dossier);
     const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
+    // En session, les documents déjà lus se rangent d'abord : un téléchargement en panne ne les retient pas.
+    if (lecteur === lecteurSession) {
+      const rang = (u: string) => (deposeDe(code, u) && existsSync(`${baseSession(code, u)}.reponse.json`) ? 0 : 1);
+      nouveaux.sort((a, b) => rang(a) - rang(b));
+    }
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
       if (depense >= plafond || lus + attente >= limite) {
