@@ -1,0 +1,36 @@
+{
+  "id": "1360464",
+  "url": "https://api.neopse.com/rest/site/files/download/1360464",
+  "sha256": "4a41be85b0c1885358b6026bba8d3e2ee8f40a024fd65f9434fa34a4d25f629e",
+  "nature": "proces-verbal",
+  "seance": "2023-06-02",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2023-023",
+      "objet": "Création d’emploi saisonnier pour l’été 2023",
+      "famille": 3,
+      "resume": "Le conseil donne un avis favorable à la création de 2 emplois saisonniers de jeunes âgés de 16 à 17 ans, à mi-temps, sur deux périodes, du 3 au 13 juillet et du 17 au 28 juillet 2023.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2023-024",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2023-023 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "2023-024 : porte sur une personne, compté sans objet ni résumé",
+    "2023-024 : résultat « unanimite » absent de la lecture de Tesseract, retiré"
+  ]
+}

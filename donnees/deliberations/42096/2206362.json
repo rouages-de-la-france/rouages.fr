@@ -1,0 +1,54 @@
+{
+  "id": "2206362",
+  "url": "https://api.neopse.com/rest/site/files/download/2206362",
+  "sha256": "93b0e92dd310b402c7eb8e5123a7a3938d490538602601fcb5daede0e7b0e88d",
+  "nature": "proces-verbal",
+  "seance": "2026-05-06",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "2026-025",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2026-026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2026-027",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "2026-028",
+      "objet": "Motion de soutien à la FNCCR sur l’organisation des services publics de réseaux",
+      "famille": 8,
+      "resume": "Demande au Gouvernement de renoncer à faire du département le chef de file des réseaux de proximité et de maintenir ces compétences au bloc communal.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "2026-025 : porte sur une personne, compté sans objet ni résumé",
+    "2026-026 : porte sur une personne, compté sans objet ni résumé",
+    "2026-027 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

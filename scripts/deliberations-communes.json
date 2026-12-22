@@ -331,6 +331,11 @@
   ],
   "garder": "/(?![^/]*(CCAS|arrete|charte))[^/]*$",
   "sansLien": [
+   "COMPTE-RENDU-SEANCE-25-JANVIER-2019-",
+   "COMPTE-RENDU-SEANCE-03.08.2020",
+   "COMPTE-RENDU-SEANCE-CONSEIL-MUNICIPAL-DU-LUNDI-11-AVRIL-2022",
+   "compte-rendu-du-CM-26.01.2026",
+   "Compte-rendu-du-CM-du-04-09-2026-1",
    "Compte-rendu-du-CM-du-12.02.2024",
    "Compte-rendu-du-CM-du-10.03.2025TDL",
    "compte-rendu-conseil-municipal-du-12-septembre-2022",
@@ -433,6 +438,7 @@
   "garder": "/(?!1401DELIB)[^/]*$",
   "note": "noms de scanner : contenu non vérifiable ; 2009, 2010 et 2011 sont des recueils annuels",
   "sansLien": [
+   "CR-CM-2011",
    "SKMBT_C22015031611250",
    "doc01037020181029161902",
    "1312REGISTRE+CM",
@@ -874,6 +880,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1707302209-CONSEIL-MUNICIPAL-du-23-JANVIER-2024",
+   "1634810339-CR-09-02-2021"
   ]
  },
  "03313": {
@@ -1076,7 +1086,10 @@
    "les procès-verbaux, les comptes rendus et quelques listes des délibérations"
   ],
   "garder": "/(PV-|CR-|\\d{1,2}-[a-z]+-20\\d\\d\\.|Seance-(?![^/]*liste)|D.lib.ration-du-09062023|Liste-des-d.+lib.+rations-du-05072023|Liste_deliberations_CM_20220706)[^/]*$",
-  "note": "Listes gardées pour les seules séances sans procès-verbal (6 juillet 2022, 9 juin et 5 juillet 2023). Le fichier decisions_cm.pdf, sans date, est écarté."
+  "note": "Listes gardées pour les seules séances sans procès-verbal (6 juillet 2022, 9 juin et 5 juillet 2023). Le fichier decisions_cm.pdf, sans date, est écarté.",
+  "sansLien": [
+   "Seance-23-avril-2014"
+  ]
  },
  "42049": {
   "site": "http://www.changy.fr/",
@@ -1283,7 +1296,11 @@
    "les documents de la séance du 9 juin 2023"
   ],
   "garder": "/((?:DE-)?(?:DCM_)?(?!20240206)\\d+[_-][^/]*PA(?![^/]*(recap|projetPV))[^/]*_(PV|Proces[_-]Verbal)[^/]*|CM20231205_PV_adopte-publie|2023-13-PA-CM-05[^/]*|Proces-Verbal-(adopte|CM|VD)[^/]*|CM-31\\.01\\.23_proces[^/]*|CM-28-03-2023-Liste[^/]*|DCM_20240402_01PA-PV_CM20240206)\\.pdf$|/2026/12/liste_deliberations[^/]*$",
-  "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)"
+  "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)",
+  "sansLien": [
+   "2023-13-PA-CM-05.12.22-Proces-Verbal-adopte",
+   "DCM_20261201_01PA_Projet_PV_CM_20260526"
+  ]
  },
  "42096": {
   "site": "https://www.fontanes-42.fr/fr/",
@@ -1952,7 +1969,12 @@
    "les procès-verbaux de 2023 et 2024",
    "les procès-verbaux et comptes rendus de 2021 à 2023"
   ],
-  "garder": "/(PV|PROCES|CR-|Compte)[^/]*$"
+  "garder": "/(PV|PROCES|CR-|Compte)[^/]*$",
+  "sansLien": [
+   "CR-22-septembre-2026-V2",
+   "PV-DU-CONSEIL-MUNICIPAL-DU-25-MARS-2025",
+   "Proces-verbal-du-23-mai-2023"
+  ]
  },
  "42185": {
   "site": "http://www.rivas.fr/",
@@ -2100,7 +2122,11 @@
    "la liste des délibérations du 3 novembre 2026"
   ],
   "garder": "/(?!CM031126_PV_Seance_220926\\.pdf)[^/]*(PV_?seance|CM300925_PV|pv270622|proces-verbal-27052020|CM09062023_proces|CM031126_Liste)[^/]*$",
-  "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra"
+  "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra",
+  "sansLien": [
+   "CM031126_PV_Seance_220926-c",
+   "CM230626_PV_Seance_270326-1"
+  ]
  },
  "42209": {
   "site": "http://www.saintecolombesurgand.fr/",
@@ -2118,6 +2144,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-du-5-septembre-2023",
+   "PV-du-6-septembre-2022",
+   "PV-du-CM-du-29-11-2022"
   ]
  },
  "42211": {
@@ -2433,7 +2464,12 @@
    "les procès-verbaux et comptes rendus de 2022",
    "les comptes rendus de 2021"
   ],
-  "garder": "/[^/]*(PV|Proces-Verbal|Compte-rendu)[^/]*$"
+  "garder": "/[^/]*(PV|Proces-Verbal|Compte-rendu)[^/]*$",
+  "sansLien": [
+   "PV-02052024-signe",
+   "PV-15052025-APPROUVE",
+   "PV-20260121-VF"
+  ]
  },
  "42261": {
   "site": "http://www.saintmartinlestra.fr/",
@@ -2858,6 +2894,7 @@
   "garder": "/(?!(?!Liste des d.*15 d.{1,2}cembre 2026)(liste|\\d{8}_liste|CM\\d+_liste|delib)|BP-50|RAPPORT|Convocation|PROCES VERBAL DU DEBAT|CR 26\\.03\\.19|[^/]*(_1\\.pdf|MLM_2|signé_5|février +2025_2|23062025 SIGN.{1,2}_2))[^/]*$",
   "note": "listes écartées, sauf celle du 15 décembre 2026, sans procès-verbal",
   "sansLien": [
+   "Compte-rendu du conseil municipal 28.11.2017",
    "2020 07 28 compte-rendu",
    "20240227_PV_CMsigne",
    "Procès-verbal du conseil municipal du 02 juin 2026"
@@ -4256,7 +4293,18 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "plusieurs scans sans date dans leur nom"
+  "note": "plusieurs scans sans date dans leur nom",
+  "sansLien": [
+   "1782295954-doc00888620260624120946",
+   "1779524021-PV-CM-DU-01.04.2026",
+   "1664523148-PV-CM-11.06.2021",
+   "1664523072-PV-CM-27.08.2021",
+   "1664523041-PV-CM-10.11.2021",
+   "1664523339-PV-CM-12.06.2020",
+   "1664523391-PV-CM-22.02.2020",
+   "1674661681-Seance-du-13-octobre-2022",
+   "1712841842-PV-CM-DU-3.02.2024"
+  ]
  },
  "63407": {
   "site": "https://www.saulzet-le-froid.com/",
@@ -4498,7 +4546,10 @@
    "les procès-verbaux de 2023",
    "les procès-verbaux de 2022"
   ],
-  "garder": "/(?!liste-affouag|page-signature)[^/]*$"
+  "garder": "/(?!liste-affouag|page-signature)[^/]*$",
+  "sansLien": [
+   "pv-du-2-novembre"
+  ]
  },
  "63455": {
   "site": "http://www.mairie-veyremonton.fr/",
