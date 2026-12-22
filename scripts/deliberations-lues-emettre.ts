@@ -1067,9 +1067,19 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         await new Promise((ok) => setTimeout(ok, 1000));
       }
     }
-    const documents = [...new Set(urls)];
+    let documents = [...new Set(urls)];
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
-    if (!injoignable) relevés.push(...(await Promise.all(documents.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), []))));
+    // Un hôte de documents injoignable ne dit pas s'il refuse : ses documents attendent, ceux des autres hôtes se
+    // lisent (Ferrières-sur-Sichon, le 22 décembre 2026 : trois liens vers un serveur disparu sur soixante).
+    if (!injoignable && documents.length) {
+      const lus = await Promise.all(documents.map((u) => accesDe(u).catch((e) => (e instanceof Error ? e : new Error(String(e))))));
+      const pannes = documents.filter((_, i) => lus[i] instanceof Error);
+      if (pannes.length === documents.length) injoignable = `${(lus[0] as Error).message} (robots.txt)`;
+      else if (pannes.length)
+        dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Hôte injoignable::' : '⚠ '}${code} : ${pannes.length} documents non lus, leur hôte ne répond pas (${[...new Set(pannes.map((u) => new URL(u).host))].join(', ')}).`);
+      documents = documents.filter((_, i) => !(lus[i] instanceof Error));
+      relevés.push(...lus.filter((a): a is Acces => !(a instanceof Error)));
+    }
     // Un site en panne (503 à Molles, le 21 décembre 2026) ne fait pas tomber la lecture des autres communes :
     // celle-ci est reportée à la lecture suivante, et sa fiche reste celle de la dernière lecture réussie.
     if (injoignable) {
