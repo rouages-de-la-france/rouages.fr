@@ -1718,8 +1718,8 @@
   "quoi": [
    "les comptes rendus et les délibérations du conseil"
   ],
-  "garder": "/(cpte_rendu|compte-?_?rendu|r[^/_]{1,2}union_|liste_des_d|(?!2023\\.02\\.06)202[345]\\.)[^/]*$",
-  "note": "comptes rendus et listes pour 2020-2022 ; ensuite un seul compte rendu (septembre 2023), donc les délibérations une par une de 2023 à 2025 sont gardées, sauf la 2023.02.06, dont le nom de fichier cite un particulier"
+  "garder": "/(cpte_rendu|compte-?_?rendu|r[^/_]{1,2}union_|liste_des_d|(?!2023\\.02\\.06|2025\\.01\\.03)202[345]\\.)[^/]*$",
+  "note": "comptes rendus et listes pour 2020-2022 ; ensuite un seul compte rendu (septembre 2023), donc les délibérations une par une de 2023 à 2025 sont gardées, sauf la 2023.02.06 et la 2025.01.03, dont le nom de fichier cite un particulier"
  },
  "42197": {
   "site": "http://www.sainteagathelabouteresse.com/",

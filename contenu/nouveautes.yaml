@@ -15,6 +15,19 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-votes-chiffres
+  date: 2026-12-22
+  genre: correction
+  titre: Des votes chiffrés de délibérations retrouvés
+  texte: >-
+    Le contrôle de la lecture ne reconnaissait qu’une seule façon d’écrire un
+    vote (« Pour : 17 »). Il retirait à tort les autres, comme « 17 voix pour,
+    2 voix contre », et parfois le résultat avec. C’est corrigé : plus de six mille sept
+    cents délibérations affichent leur décompte des voix, contre huit cents
+    la veille, nouvelles communes comprises. Au Mayet-de-Montagne, le projet
+    de baignade surveillée de juin 2023 apparaît ainsi rejeté, par 14 voix
+    contre 1.
+  lien: /commune/03165/conseil
 - id: deliberations-loire-puy-de-dome
   date: 2026-12-22
   genre: donnees
