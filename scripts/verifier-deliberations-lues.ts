@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -227,6 +227,12 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
+// Un document montré sans lien direct est reconnu au début de son nom de fichier, et lui seul.
+ok(
+  sansLienDirect('https://www.exemple.fr/a/2024_05_23.pdf', ['2024_05_23']) && !sansLienDirect('https://www.exemple.fr/a/2024_05_24.pdf', ['2024_05_23']) && !sansLienDirect('https://www.exemple.fr/a/x.pdf'),
+  'un document déclaré sans lien direct est reconnu',
+);
 
 // Une adresse qui nomme quelqu'un n'est pas publiée ; « C.M. du » n'est pas une civilité.
 ok(

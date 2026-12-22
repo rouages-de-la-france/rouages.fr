@@ -46,8 +46,9 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!CR-2017-0302)[^/]*$",
-  "note": "un compte rendu écarté"
+  "sansLien": [
+   "CR-2017-0302"
+  ]
  },
  "03034": {
   "site": "https://www.bouce03.fr/",
@@ -162,8 +163,9 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!1766503466-)[^/]*$",
-  "note": "un compte rendu écarté"
+  "sansLien": [
+   "1766503466-"
+  ]
  },
  "03100": {
   "site": "https://www.diou03.fr/",
@@ -1610,7 +1612,10 @@
    "les comptes rendus de 2011",
    "les comptes rendus de 2008"
   ],
-  "garder": "/\\d+-(cm|pv)[^/]*$"
+  "garder": "/\\d+-(cm|pv)[^/]*$",
+  "sansLien": [
+   "225-cm_2012_09_14"
+  ]
  },
  "42178": {
   "site": "https://pradines-loire.fr/",
@@ -1640,6 +1645,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "pv-conseil-municipal-2025-03-03",
+   "PV-CM-DU-27-04-2026"
   ]
  },
  "42183": {
@@ -2036,7 +2045,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(voeux|\\d-com-|communication|1663225907))[^/]*$"
+  "garder": "/(?![^/]*(voeux|\\d-com-|communication|1663225907))[^/]*$",
+  "sansLien": [
+   "1633955689-"
+  ]
  },
  "42249": {
   "site": "http://www.saint-just-la-pendue.fr/",
@@ -3317,7 +3329,11 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(subventions-2022|reglement-interieur))[^/]*$"
+  "garder": "/(?![^/]*(subventions-2022|reglement-interieur))[^/]*$",
+  "sansLien": [
+   "2024_05_23",
+   "2023-12_14-PV"
+  ]
  },
  "63301": {
   "site": "https://www.communederis.fr/",
@@ -3338,6 +3354,9 @@
    "les comptes rendus et les délibérations par séance"
   ],
   "garder": "/(CR-|PV-|DOC130126|D2026-045|Deliberations-n°(69-a-77|61-a-68|32-a-45))[^/]*$",
+  "sansLien": [
+   "DOC130126-"
+  ],
   "note": "Délibérations groupées par séance, gardées quand aucun compte rendu n'est reconnaissable. Le scan DOC130126 est sans doute le procès-verbal du 13 octobre 2025 ; les délibérations de cette séance sont gardées aussi."
  },
  "63306": {
@@ -3387,8 +3406,8 @@
    "les délibérations de 2025",
    "les délibérations de 2024"
   ],
-  "garder": "/(p[vc]-|proc[^/]*verbal|(?!D2025-12[123]-|D2026-(097|099|101)-)D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
-  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés, comme les délibérations D2025-121 à 123, D2026-097, D2026-099 et D2026-101, dont l'adresse du fichier nomme une personne"
+  "garder": "/(p[vc]-|proc[^/]*verbal|(?!D2025-(053|07[3-9]|080|095|12[123])-|D2026-(097|099|101)-)D20\\d\\d-\\d+[A-Z]?[-.](?!annexe))[^/]*$",
+  "note": "2024 et 2025 ne sont publiés que délibération par délibération, comme les séances postérieures au 27 juillet 2026 ; arrêtés, décisions du maire et annexes écartés, comme les délibérations D2025-053, 073 à 080, 095 et 121 à 123, D2026-097, 099 et 101, dont l'adresse du fichier nomme une personne"
  },
  "63309": {
   "site": "https://www.saillant63.fr/",
@@ -3543,7 +3562,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?![^/]*(ELECTION))[^/]*$"
+  "garder": "/(?![^/]*(ELECTION))[^/]*$",
+  "sansLien": [
+   "PV_CM8_13_07_2026"
+  ]
  },
  "63365": {
   "site": "http://www.saintjeandesollieres.fr/",
@@ -3901,6 +3923,9 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!1700812219-|\\d+-(CR-|COMPTE-RENDU|publicite(?!-des-actes-version-VF)))[^/]*$",
+  "sansLien": [
+   "1713777516-"
+  ],
   "note": "dix-neuf fichiers aux noms aléatoires, versés en avril 2022 : gardés, sans doute les séances d’avant 2022 ; rien après l’automne 2024"
  },
  "63469": {
@@ -3912,7 +3937,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(ANNEXE|JEUNES))[^/]*$",
-  "note": "quatre fichiers numérisés le 21 août 2023, sans titre, sont gardés : sans doute les séances de fin 2022 ; la page s’arrête au 15 mars 2026, une autre doit exister pour la suite"
+  "note": "quatre fichiers numérisés le 21 août 2023, sans titre, sont gardés : sans doute les séances de fin 2022 ; la page s’arrête au 15 mars 2026, une autre doit exister pour la suite",
+  "sansLien": [
+   "CR-CM-1ER-OCT.-2019",
+   "CR-CM-14-mai-2019"
+  ]
  },
  "63470": {
   "site": "https://www.ville-volvic.fr/",

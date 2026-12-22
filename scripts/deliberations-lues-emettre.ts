@@ -68,12 +68,14 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * Ce n'est vrai que du logiciel de certains sites : à vérifier contre l'en-tête Last-Modified avant de l'activer.
  */
 /**
+ * `sansLien` : débuts de noms de fichiers lus et affichés, mais dont la source affichée est la page de la
+ * commune, sans lien direct vers le PDF.
  * `garder` : seuls les documents dont le chemin y répond sont lus, quand la page mêle aux listes et aux
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
 // `enHttps` : la page donne des liens en http que le site redirige vers une adresse fausse ; ils se lisent et se publient en https.
-interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp }
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp; sansLien?: string[] }
 
 /**
  * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
@@ -1395,6 +1397,12 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  * résumé d'une délibération sous l'intitulé de la suivante. Un numéro que
  * l'intitulé contredit n'est pas repris.
  */
+/** Un document affiché sans lien direct vers son PDF (`sansLien`). */
+export function sansLienDirect(url: string, debuts: string[] = []): boolean {
+  const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').toLowerCase();
+  return debuts.some((e) => nom.startsWith(e.toLowerCase()));
+}
+
 /** Le jour, à Paris, d'un instant : AAAA-MM-JJ. */
 const jourParis = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' });
 /** Les jours de dépôt que porte le nom d'un fichier horodaté : le dernier, puis un dépôt antérieur s'il y en a un. */
@@ -1430,7 +1438,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
-    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
+    const i = sortie.docs.push([sansLienDirect(doc.url, c?.sansLien) ? '' : doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
     const pv = doc.nature !== 'liste';
     const extrait = pv && doc.deliberations.length === 1;
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
