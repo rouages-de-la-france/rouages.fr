@@ -259,6 +259,38 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les procès-verbaux'],
     garder: /\/(?!oj_)[^/]*$/i,
   },
+  // Relevé du 22 décembre 2026, troisième série : robots.txt ouverts, PDF liés directement depuis la page.
+  // Creuzier-le-Neuf : comptes rendus depuis 2016, listes et résumés depuis 2022, sur la page des téléchargements,
+  // mêlés aux affiches, au bulletin et aux arrêtés, qui ne sont pas lus. La convocation non plus. Trois séances de
+  // 2022-2023 y renvoient au même fichier : une seule se lit.
+  '03093': {
+    site: 'https://www.commune-creuzier-le-neuf.fr',
+    pages: ['/index.php?idPage=telechargepdf.php'],
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations'],
+    garder: /\/(?![^/]*convoc)[^/]*(d[ée]lib|rendu|r[ée]sum[ée]|cm\s|conseil|DOC130924)[^/]*$|\/\d[^/]*\.pdf$/i,
+  },
+  // Commentry : listes des délibérations sur neuf pages, procès-verbaux depuis 2022 sur deux.
+  '03082': {
+    site: 'https://commentry.fr',
+    pages: [
+      ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(
+        (n) =>
+          `/ma-ville/vie-municipale/conseils-municipaux/listes-des-deliberations-du-conseil-municipal/?jsf=jet-engine:delib&pagenum=${n}`,
+      ),
+      ...[1, 2].map(
+        (n) => `/ma-ville/vie-municipale/conseils-municipaux/proces-verbaux-du-conseil-municipal/?jsf=jet-engine:listing-actes&pagenum=${n}`,
+      ),
+    ],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+  },
+  // Busset : listes et procès-verbaux de 2026, sur le site propre de la commune (busset03.fr) ; l'ordre du jour et
+  // les délibérations d'approbation des procès-verbaux (« document principal ») ne sont pas lus.
+  '03045': {
+    site: 'https://www.busset03.fr',
+    pages: ['/page/seance-du-09122025-proces-verbal'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(?![^/]*(ordre-du-jour|document.principal))[^/]*$/i,
+  },
   // Pas encore : Ébreuil publie par un partage Nextcloud dont le robots.txt refuse tout et dont les pages se
   // remplissent par script ; Billezois ne répond pas d'ici. Laprugne, Châtelus, Le Mayet-d'École, Saint-Prix,
   // Droiturier, Andelaroche, Servilly, Périgny et Bost n'ont pas de site qui publie ses délibérations ; Lavoine
@@ -269,8 +301,11 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
   // technique ; Hauterive et Saint-Pont ne répondent pas d'ici (constaté le 22 décembre 2026), Saint-Rémy-en-Rollat
   // affiche une erreur de base de données.
   // Pas encore : Cusset publie des procès-verbaux signés et scannés de 66 à 98 pages, à lire quand le coût des
-  // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare),
-  // Busset et Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas.
+  // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare) et
+  // Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas ; Busset aussi sur intramuros.org, mais
+  // son site propre est ouvert. Yzeure exige une vérification par JavaScript, une barrière technique. Moulins
+  // affiche ses actes par un script de publiact.fr, sans lien vers un PDF. Montluçon, et les archives de
+  // Dompierre-sur-Besbre (dematdoc.eu), ne répondent pas d'ici (22 décembre 2026).
   // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
   // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
   // (« /publicite-des-actes ») sont des fichiers Google Drive qu'un script affiche :
