@@ -29,7 +29,11 @@
   RewriteCond %1.html -f
   RewriteRule ^(.+)/$ /$1.html [L]
 
-  # /n/abf  ->  /n/abf.html, sans redirection visible.
+  # /n/abf  ->  /n/abf.html, sans redirection visible. Une adresse déjà en
+  # .html est laissée : pour `/commune/42123/x`, Apache s'arrête à
+  # `commune/42123`, trouve `42123.html`, et la règle ajoutait « .html » sans
+  # fin — une erreur 500 au lieu d'un 404.
+  RewriteCond %{REQUEST_URI} !\.html$
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html -f

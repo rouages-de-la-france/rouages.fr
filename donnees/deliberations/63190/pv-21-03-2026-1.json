@@ -1,0 +1,48 @@
+{
+  "id": "pv-21-03-2026-1",
+  "url": "http://mairie-larodde.fr/wp-content/uploads/2026/04/PV-21.03.2026-1.pdf",
+  "sha256": "5ac82cbd88d383aa702c1fbe3a83f33207abce6f436172ad79f05cf2272596b3",
+  "nature": "proces-verbal",
+  "seance": "2026-03-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "DE_018_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_019_2026",
+      "objet": "Détermination du nombre d'adjoints au maire",
+      "famille": 4,
+      "resume": "Fixe à 2 le nombre d'adjoints au maire.",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "DE_020_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "DE_018_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DE_020_2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
