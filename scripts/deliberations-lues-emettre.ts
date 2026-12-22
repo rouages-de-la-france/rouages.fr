@@ -225,12 +225,14 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les comptes rendus du conseil'],
     garder: /\/(?![^/]*senateur)[^/]*$/i,
   },
-  // Gannat : listes et procès-verbaux depuis 2024. Le « sens des votes » de chaque séance, vote par élu, n'est pas lu.
+  // Gannat : procès-verbaux depuis 2024. Les « listes des délibérations » sont des recueils de 25 à 227 pages qui
+  // reprennent chaque délibération en entier, ce que le procès-verbal de la séance dit déjà : seuls les
+  // procès-verbaux sont lus. Le « sens des votes » de chaque séance, vote par élu, ne l'est pas non plus.
   '03118': {
     site: 'https://ville-gannat.fr',
     pages: ['/ma-mairie/vie-municipale/les-seances-du-conseil-municipal/'],
-    quoi: ['les listes des délibérations', 'les procès-verbaux'],
-    garder: /\/(?![^/]*sens-des-votes)[^/]*$/i,
+    quoi: ['les procès-verbaux'],
+    garder: /\/pv-[^/]*$/i,
   },
   // Varennes-sur-Allier : listes, comptes rendus et procès-verbaux de 2026, sur deux pages.
   '03298': {
