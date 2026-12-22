@@ -226,6 +226,13 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
   const noms = nomsDu('Secrétaire de séance : Mme DUVERT Anne, Conseil départemental de l’Allier\nSubvention demandée au Département de l’Allier, avis de la Commission.', ['ALLIER-DUPRE']);
   ok(noms.has('duvert') && !noms.has('allier'), 'un mot précédé d’un article dans le document n’est pas un nom : l’Allier');
 }
+{
+  const titre = ['SEANCE DU VINGT QUATRE NOVEMBRE DEUX MIL VINGT TROIS'];
+  ok(
+    seanceVerifiee('2023-11-24', titre) === '2023-11-24' && seanceVerifiee('2023-11-04', titre) === '' && seanceVerifiee('2020-11-24', titre) === '',
+    'une date de séance tout en lettres est gardée, sans confondre le 4 et le 24, ni 2020 et 2023',
+  );
+}
 // Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
 const nomme = (objet: string) =>
   controler(

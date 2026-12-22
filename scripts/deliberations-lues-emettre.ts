@@ -876,9 +876,16 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const anAvant =
     an !== '' &&
     new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+  // « Séance du vingt quatre novembre deux mil vingt trois » : tout en lettres. « Quatre » n'y est pas le jour, ni
+  // « vingt » l'année.
+  const toutLettres =
+    an !== '' &&
+    new RegExp(
+      `(?<!\\bvingt[ -]|\\bdix[ -]|\\bet )\\b${lettres(jourEnLettres(Number(m[3])))}[ -]${MOIS[Number(m[2]) - 1]} deux mil(?:le)?[ -]${lettres(an)}\\b(?![ -](?:et un|un|deux|trois|quatre|cinq|six|sept|huit|neuf)\\b)`,
+    ).test(texte);
   // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
   const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
-  return enLettres || enChiffres || anAvant || actes ? seance : '';
+  return enLettres || enChiffres || anAvant || toutLettres || actes ? seance : '';
 }
 
 /** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */
