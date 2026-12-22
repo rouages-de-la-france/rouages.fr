@@ -755,7 +755,7 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
  */
 const sansLieux = (t: string) =>
   t.replace(
-    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[Éé]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
+    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[ÉéE]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
     '$1',
   );
 
