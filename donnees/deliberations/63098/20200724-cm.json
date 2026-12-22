@@ -1,0 +1,81 @@
+{
+  "id": "20200724-cm",
+  "url": "https://www.chastreix.fr/wp-content/uploads/2020/07/20200724_CM.pdf",
+  "sha256": "0dfe662b500f5b07fb99d092a146f226458417dac00a06f25f66d3f51073aa41",
+  "nature": "proces-verbal",
+  "seance": "2020-07-24",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "VOTE DES TAXES",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "VOTE DU BUDGET COMMUNE",
+      "famille": 6,
+      "resume": "Le conseil adopte le budget de la commune, équilibré à 407 863.18 euros en fonctionnement et à 1 345 994.76 euros en investissement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "VOTE DU BUDGET EAU ET ASSAINISEMENT",
+      "famille": 6,
+      "resume": "Le conseil adopte le budget eau et assainissement, équilibré à 113 497.85 euros en fonctionnement et à 300 368.83 euros en investissement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "6",
+      "objet": "LIGNE FERROVIAIRE CLERMONT FERRAND/LE MONT DORE",
+      "famille": 7,
+      "resume": "Le conseil souhaite le maintien des transports par rail pour les lignes de fret, face à l'hypothèse de fermeture de la ligne desservant La Bourboule et Le Mont Dore.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "7",
+      "objet": "LOCATION APPARTEMENT STATION",
+      "famille": 2,
+      "resume": "Le conseil fixe à 400 euros par semaine le tarif de location de l'appartement de la station du 1er mai au 30 octobre.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "4 : porte sur une personne, compté sans objet ni résumé",
+    "5 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

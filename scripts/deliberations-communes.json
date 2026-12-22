@@ -177,7 +177,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(compte-rendu-CM-(28-05-2024|9-04-2024|2-2024|du-6-02-2024)))[^/]*$",
-  "note": "quatre séances de 2024 ont un compte rendu et un procès-verbal : le procès-verbal seul est gardé"
+  "note": "quatre séances de 2024 ont un compte rendu et un procès-verbal : le procès-verbal seul est gardé",
+  "sansLien": [
+   "1780911059-PV-Slow2-du-5062026"
+  ]
  },
  "03073": {
   "site": "https://www.chemilly.fr/",
@@ -395,6 +398,9 @@
   ],
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Séance-du-24-mai-2019"
   ]
  },
  "03196": {
@@ -660,7 +666,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers aléatoires : tout est gardé"
+  "note": "noms de fichiers aléatoires : tout est gardé",
+  "sansLien": [
+   "619a4nny3t1d"
+  ]
  },
  "03261": {
   "site": "https://www.sainte-therence.fr/",
@@ -999,7 +1008,10 @@
    "les procès-verbaux et les comptes rendus du conseil"
   ],
   "garder": "/CM-(\\d{4}-\\d\\d-\\d\\dl?-(PV|CR)|(2026-12-07|2025-12-17|2025-01-22|2023-10-18|2022-11-09)-deliberations)[^/]*$",
-  "note": "Listes gardées pour les seules séances sans procès-verbal. Quelques dates de noms de fichier sont fausses ou inversées (2015-10-22 pour 2025, 2024-06-11 pour le 6 novembre, 2022-03-29 sans doute pour 2023) : se fier au document."
+  "note": "Listes gardées pour les seules séances sans procès-verbal. Quelques dates de noms de fichier sont fausses ou inversées (2015-10-22 pour 2025, 2024-06-11 pour le 6 novembre, 2022-03-29 sans doute pour 2023) : se fier au document.",
+  "sansLien": [
+   "CM-2026-04-20-PV"
+  ]
  },
  "42030": {
   "site": "http://www.bussy-albieux.fr/",
@@ -1220,7 +1232,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(Liste-Delib))[^/]*$"
+  "garder": "/(?![^/]*(Liste-Delib))[^/]*$",
+  "sansLien": [
+   "2021-06-30-cpte_rendu_CM",
+   "2026-05-27-Proces-Verbal-CM"
+  ]
  },
  "42088": {
   "site": "https://www.epercieux-saint-paul.fr/",
@@ -1298,6 +1314,8 @@
   "garder": "/((?:DE-)?(?:DCM_)?(?!20240206)\\d+[_-][^/]*PA(?![^/]*(recap|projetPV))[^/]*_(PV|Proces[_-]Verbal)[^/]*|CM20231205_PV_adopte-publie|2023-13-PA-CM-05[^/]*|Proces-Verbal-(adopte|CM|VD)[^/]*|CM-31\\.01\\.23_proces[^/]*|CM-28-03-2023-Liste[^/]*|DCM_20240402_01PA-PV_CM20240206)\\.pdf$|/2026/12/liste_deliberations[^/]*$",
   "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)",
   "sansLien": [
+   "2023-348PA_CM20230926_PV_adopte",
+   "DCM_20250408_01PA_CM_20250129_PV_adopte_signe",
    "2023-13-PA-CM-05.12.22-Proces-Verbal-adopte",
    "DCM_20261201_01PA_Projet_PV_CM_20260526"
   ]
@@ -1431,7 +1449,14 @@
    "les procès-verbaux et les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
-  "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste."
+  "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste.",
+  "sansLien": [
+   "Proces-Verbal_du_Conseil_Municipal_du_28_Mars_2026-2",
+   "Proces-Verbal_du_Conseil_Municipal_du_3_Fevrier_2026",
+   "Proces-Verbal_du_Conseil_Municipal_du_3_novembre_2026",
+   "Proces-Verbal_du_Conseil_Municipal_du_12_Mai_2026",
+   "Proces-Verbal_du_Conseil_Municipal_du_28_septembre_2026"
+  ]
  },
  "42126": {
   "site": "https://www.luriecq.fr/",
@@ -2124,6 +2149,7 @@
   "garder": "/(?!CM031126_PV_Seance_220926\\.pdf)[^/]*(PV_?seance|CM300925_PV|pv270622|proces-verbal-27052020|CM09062023_proces|CM031126_Liste)[^/]*$",
   "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra",
   "sansLien": [
+   "CM061124_PV_Seance_230924-1",
    "CM031126_PV_Seance_220926-c",
    "CM230626_PV_Seance_270326-1"
   ]
@@ -2146,6 +2172,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "CR-du-05-octobre-2021",
    "PV-du-5-septembre-2023",
    "PV-du-6-septembre-2022",
    "PV-du-CM-du-29-11-2022"
@@ -2231,7 +2258,12 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(PV|CR|CM|Conseil-municipal-proces|liste-deliberations-20-11-2026)[^/]*$",
-  "note": "séances depuis 2006 ; la liste du 20 novembre 2026 est gardée faute de procès-verbal"
+  "note": "séances depuis 2006 ; la liste du 20 novembre 2026 est gardée faute de procès-verbal",
+  "sansLien": [
+   "CM30-06-2017",
+   "CR-11-02-2022",
+   "PV-10-04-2026"
+  ]
  },
  "42225": {
   "site": "http://www.genilac.fr/",
@@ -2466,6 +2498,8 @@
   ],
   "garder": "/[^/]*(PV|Proces-Verbal|Compte-rendu)[^/]*$",
   "sansLien": [
+   "Compte-rendu-12-mai-2022",
+   "PV-CM-DU-110523-signe",
    "PV-02052024-signe",
    "PV-15052025-APPROUVE",
    "PV-20260121-VF"
@@ -2534,7 +2568,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/[^/]*compte-rendu[^/]*$"
+  "garder": "/[^/]*compte-rendu[^/]*$",
+  "sansLien": [
+   "2024-03-27-Compte-rendu",
+   "Compte-rendu-CM-19-02-2025-signe"
+  ]
  },
  "42272": {
   "site": "http://www.saintpierredeboeuf.com/",
@@ -2595,7 +2633,10 @@
    "les procès-verbaux"
   ],
   "garder": "_PV[^/]*$",
-  "note": "Les procès-verbaux couvrent 2023 au début de 2025. Deux listes annuelles, qui réunissent plusieurs séances, sont écartées : les séances de 2025 après la deuxième n'y figurent que là."
+  "note": "Les procès-verbaux couvrent 2023 au début de 2025. Deux listes annuelles, qui réunissent plusieurs séances, sont écartées : les séances de 2025 après la deuxième n'y figurent que là.",
+  "sansLien": [
+   "20230928_CM8_PV"
+  ]
  },
  "42283": {
   "site": "http://www.saint-romain-en-jarez.fr/",
@@ -2637,6 +2678,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-SEANCE-DU-19-FEVRIER-2026"
   ]
  },
  "42289": {
@@ -2765,7 +2809,10 @@
    "la liste des délibérations du 22 février 2023"
   ],
   "garder": "/(PV[-_](?!SIVU|SER|approuve)|2\\d{3}-Proces-verbal|Proces-verbal-(du-CM|CM-du-(20-03|5-fevrier))|Liste-des-deliberations-examinees-en-conseil-municipal-du-(22-fevrier-2023|16-decembre-2026))[^/]*$",
-  "note": "une page par séance ; liste des délibérations gardée pour les séances du 22 février 2023 et du 16 décembre 2026, sans procès-verbal ; la page « 17 novembre 2025 » porte la séance du 17 décembre 2025, « 11 novembre 2024 » celle du 13, « 22 mai 2023 » celle du 10"
+  "note": "une page par séance ; liste des délibérations gardée pour les séances du 22 février 2023 et du 16 décembre 2026, sans procès-verbal ; la page « 17 novembre 2025 » porte la séance du 17 décembre 2025, « 11 novembre 2024 » celle du 13, « 22 mai 2023 » celle du 10",
+  "sansLien": [
+   "PV_2022_09_21_CM-valide-signe"
+  ]
  },
  "42305": {
   "site": "https://www.mairie-la-talaudiere.fr/",
@@ -2826,7 +2873,15 @@
    "la liste des délibérations du 14 décembre 2026"
   ],
   "garder": "/(PV-|proces-verbal|3a6acfdf|CR-succinct|Liste-des-deliberations-examinees-le-(3-avril|14-decembre)-2026)[^/]*$",
-  "note": "une page par séance ; le procès-verbal du 3 avril 2026 est sans doute le fichier au nom chiffré, la liste est gardée avec lui ; 27 mai 2024 : compte rendu succinct, faute de procès-verbal ; 14 décembre 2026 : liste des délibérations seule"
+  "note": "une page par séance ; le procès-verbal du 3 avril 2026 est sans doute le fichier au nom chiffré, la liste est gardée avec lui ; 27 mai 2024 : compte rendu succinct, faute de procès-verbal ; 14 décembre 2026 : liste des délibérations seule",
+  "sansLien": [
+   "Proces-verbal-CM-05-fevrier-2024-signe",
+   "PV-CM-du-04-novembre-2024",
+   "Proces-Verbal-du-Conseil-Municipal-du-16-decembre-2024",
+   "Proces-verbal-CM-07-avril-2025",
+   "PV-CM-du-03.11.25-signe",
+   "PV-CM-du-19-mai-2025"
+  ]
  },
  "42311": {
   "site": "https://www.la-tour-en-jarez.fr/",
@@ -2894,6 +2949,8 @@
   "garder": "/(?!(?!Liste des d.*15 d.{1,2}cembre 2026)(liste|\\d{8}_liste|CM\\d+_liste|delib)|BP-50|RAPPORT|Convocation|PROCES VERBAL DU DEBAT|CR 26\\.03\\.19|[^/]*(_1\\.pdf|MLM_2|signé_5|février +2025_2|23062025 SIGN.{1,2}_2))[^/]*$",
   "note": "listes écartées, sauf celle du 15 décembre 2026, sans procès-verbal",
   "sansLien": [
+   "CR conseil municipal 30 juin 2014",
+   "Compte rendu CM 29.04.2014",
    "Compte-rendu du conseil municipal 28.11.2017",
    "2020 07 28 compte-rendu",
    "20240227_PV_CMsigne",
@@ -3194,7 +3251,13 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(liste|1627977374))[^/]*$",
-  "note": "Listes écartées : autant de comptes rendus que de listes, année par année."
+  "note": "Listes écartées : autant de comptes rendus que de listes, année par année.",
+  "sansLien": [
+   "1627480125-COMPTE-RENDU-CM-DU-10.04.2019",
+   "1627893114-CR_09092019",
+   "1627977088-CR_28_09_2020",
+   "1627893465-CR-11-03-2020"
+  ]
  },
  "63067": {
   "site": "http://www.la-cellette63.fr/",
@@ -3324,6 +3387,15 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "20230310_CM",
+   "20200724_CM",
+   "15-11-2024-CR-CM",
+   "20241016_CM",
+   "20210604_CM",
+   "20210409_CM",
+   "20210319_CM"
   ]
  },
  "63099": {
@@ -3567,6 +3639,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "conseil_municipal_22juin2022"
   ]
  },
  "63186": {
@@ -3604,7 +3679,16 @@
    "les comptes rendus du conseil",
    "les comptes rendus du printemps 2021"
   ],
-  "garder": "/(?![^/]*(bulletin|BM-|d.{1,2}lib))[^/]*$"
+  "garder": "/(?![^/]*(bulletin|BM-|d.{1,2}lib))[^/]*$",
+  "sansLien": [
+   "PV_du_23-05-20142202",
+   "PV_du_27_avril_20181653",
+   "PV_14_novembre_20154918",
+   "CR-du-28.08.2023",
+   "PV-du-29.04.2026",
+   "PV-du-26.09.2024",
+   "PV-du-19.09.2024"
+  ]
  },
  "63192": {
   "site": "https://www.latourdauvergne.fr/",
@@ -3613,6 +3697,16 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1756196028-PV-28.06.25",
+   "1722347227-PV-27.01.24",
+   "1722346886-PV-du-25.11.23",
+   "1699092774-PV-09.06.23",
+   "1699092691-PV-26.05.23",
+   "1675693834-PV-02.12.22",
+   "1628070979-cr-26.06",
+   "1628070950-cr-29.05"
   ]
  },
  "63193": {
@@ -3851,7 +3945,13 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(liste-des?-deliberations-du-(20-05|23-04)-2026))[^/]*$"
+  "garder": "/(?![^/]*(liste-des?-deliberations-du-(20-05|23-04)-2026))[^/]*$",
+  "sansLien": [
+   "1651753171-COMPTE-RENDU-15-04-2022",
+   "1647955840-COMPTE-RENDU-du-25-02-22",
+   "1633095925-COMPTE_RENDU_30_Juin-pdf",
+   "1744896363-CR-DU-11-avril-2025"
+  ]
  },
  "63284": {
   "site": "https://www.pontduchateau.fr/",
@@ -4082,7 +4182,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?!(1763458859|1756977408|1722590520|1714032481|1707224885|1696232792|1689937332|1680946005|1678201009|1676027881|1665832009)-)[^/]*$",
-  "note": "listes écartées quand la séance a son procès-verbal ; huit « SCAN-PES » de nature inconnue gardés"
+  "note": "listes écartées quand la séance a son procès-verbal ; huit « SCAN-PES » de nature inconnue gardés",
+  "sansLien": [
+   "1751275340-Liste-des-deliberations-Conseil-du-20-06-2025"
+  ]
  },
  "63338": {
   "site": "https://www.sainteloylesmines.fr/",
@@ -4117,7 +4220,17 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!\\d+-Liste-dcm-(?!du-11-12-2026))[^/]*$",
-  "note": "Liste gardée pour la seule séance du 11 décembre 2026, sans procès-verbal."
+  "note": "Liste gardée pour la seule séance du 11 décembre 2026, sans procès-verbal.",
+  "sansLien": [
+   "1731746770-PV-11-10-2024",
+   "1690442846-crcm_du_16-10-2020",
+   "1700554364-PV-08-09-2023",
+   "1696258472-PV-reunion-CM-du-28-07-2023",
+   "1716628596-PV-12-04-2024",
+   "1761670408-PV-19-09-2025",
+   "1793873264-PV-18-09-2026",
+   "1773760891-PV-30-01-2026"
+  ]
  },
  "63349": {
   "site": "https://www.ville-st-georges-de-mons.fr/",
