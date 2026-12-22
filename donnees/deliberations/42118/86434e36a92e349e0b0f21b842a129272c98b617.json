@@ -1,0 +1,45 @@
+{
+  "id": "86434e36a92e349e0b0f21b842a129272c98b617",
+  "url": "https://static.neopse.com/medias/p/2728/site/86/43/4e/86434e36a92e349e0b0f21b842a129272c98b617.pdf",
+  "sha256": "38661cfd438f1f25681ba3becad7da44431c444dba0460b924a5e216e6245e5d",
+  "nature": "proces-verbal",
+  "seance": "2025-09-18",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 7,
+      "resume": "Le conseil adopte le rapport sur le prix et la qualité du service public d’assainissement collectif et décide de le mettre en ligne.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Transfert de compétence du budget assainissement à la copler",
+      "famille": 4,
+      "resume": "Le conseil est contre le transfert de la compétence assainissement à la Copler.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 6,
+      "resume": "Le conseil décide, pour chaque association, d’un forfait avec une gratuité de prêt de 100 euros pour le matériel loué à la Copler.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : l'intitulé nomme quelqu'un, retiré",
+    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "page 3 : l'intitulé nomme quelqu'un, retiré"
+  ]
+}

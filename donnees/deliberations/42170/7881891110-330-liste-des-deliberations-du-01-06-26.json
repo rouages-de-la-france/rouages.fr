@@ -3,7 +3,7 @@
   "url": "https://www.perreux.fr/Data/downloads/Article/7881891110_330_liste-des-deliberations-du-01-06-26.pdf",
   "sha256": "0004564c9a6a7a5439721f6798e40803b91b36dc19ddd552fcdc3c99631e7bee",
   "nature": "liste",
-  "seance": "",
+  "seance": "2026-06-01",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
@@ -37,7 +37,5 @@
       "page": 1
     }
   ],
-  "ecartes": [
-    "date de séance 2026-06-01 absente de la lecture de Tesseract, retirée"
-  ]
+  "ecartes": []
 }

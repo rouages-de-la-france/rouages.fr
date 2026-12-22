@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -217,6 +217,19 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
+
+// Le nom du fichier confirme une date lue sur l'image, et elle seule.
+ok(
+  seanceDuNom('2023-01-23', 'https://a.fr/PROCES-VERBAL-du-23-janvier-2023.pdf') &&
+    seanceDuNom('2024-10-12', 'https://a.fr/Liste-deliberation_CM241012.pdf') &&
+    seanceDuNom('2017-11-24', 'https://a.fr/1513869667-20171124-Reunion.pdf') &&
+    seanceDuNom('2025-09-16', 'https://a.fr/PV_16-09-25_sign%C3%A9_compressed.pdf'),
+  'une date lue que répète le nom du fichier est gardée',
+);
+ok(
+  !seanceDuNom('2022-06-28', 'https://a.fr/2022-06-22-releve-deliberations.pdf') && !seanceDuNom('', 'https://a.fr/PV-23-01-2023.pdf') && !seanceDuNom('2023-01-02', 'https://a.fr/PV-23-01-2023.pdf'),
+  'un nom de fichier qui dit une autre date ne confirme rien',
+);
 
 // Un PDF qui réunit plusieurs séances (Saint-Bonnet-de-Rochefort, un fichier par année) : chaque délibération a la sienne.
 const annuel = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [

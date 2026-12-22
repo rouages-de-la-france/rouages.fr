@@ -952,6 +952,22 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   return enLettres || enChiffres || anAvant || toutLettres || actes ? seance : '';
 }
 
+/** La date lue sur l'image est aussi celle que la commune a mise dans le nom de son fichier : « PV-23-01-2023.pdf »,
+ * « Liste-deliberation_CM241012.pdf ». Le nom confirme une date lue, il n'en donne jamais une : il arrive qu'il se trompe. */
+export function seanceDuNom(seance: string, url: string): boolean {
+  const m = /^(\d{2})(\d{2})-(\d{2})-(\d{2})$/.exec(seance);
+  if (!m) return false;
+  let nom = url.split('/').pop() ?? '';
+  try { nom = decodeURIComponent(decodeURIComponent(nom)); } catch { /* un « % » isolé : le nom tel quel */ }
+  nom = aplatir(nom).replace(/[_+.\s-]+/g, ' ');
+  const [, siecle, an, mois, jour] = m;
+  const j = Number(jour);
+  const enLettres = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'][Number(mois) - 1];
+  return new RegExp(
+    `(?<!\\d)(?:0?${j}(?:er)? ?${enLettres} ?(?:${siecle})?${an}|${jour} ?${mois} ?(?:${siecle})?${an}|(?:${siecle})?${an} ?${mois} ?${jour})(?!\\d)`,
+  ).test(nom);
+}
+
 /** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */
 export function jourEnLettres(jour: number): string {
   return jour === 1 ? 'premier' : anneeEnLettres(2000 + jour);
@@ -1064,7 +1080,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   const { r, cout } = lu;
   modele = lu.modele;
   const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
-  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '');
+  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '') || (seanceDuNom(r.seance, url) ? r.seance : '');
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
   return {
