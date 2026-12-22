@@ -1,0 +1,36 @@
+{
+  "id": "c2916cf6-7dfe-487b-87be-b521b465a10d-8-proces-verbal-du-30-octobre-2023",
+  "url": "https://www.mairie-le-donjon.fr/userfile/telechargement-avance/C2916CF6-7DFE-487B-87BE-B521B465A10D-8-Proc%C3%A8s%20verbal%20du%2030%20octobre%202023.pdf",
+  "sha256": "9785a0e18d23006e11b9442a94544540f7ef68ae8a51663c6a00e5dbe53fa460",
+  "nature": "proces-verbal",
+  "seance": "2023-10-30",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Avis sur le projet d’implantation d’un parc éolien sur la commune de LE BOUCHAUD",
+      "famille": 7,
+      "resume": "Consulté par la préfecture, le conseil se prononce à bulletin secret contre l’implantation d’un parc éolien sur la commune de Le Bouchaud ; le vote compte aussi 2 bulletins blancs.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "page 3 : porte sur une personne, compté sans objet ni résumé",
+    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
