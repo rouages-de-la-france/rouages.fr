@@ -904,6 +904,8 @@ details.p-marche-acheteur[open] > summary { margin-bottom: .45rem; }
 .p-delib-filtres { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin: .4rem 0 .8rem; font-size: .9rem; }
 .p-delib-filtres[hidden] { display: none; }
 .p-delib-manque { border-left: 3px solid var(--trait-fort); padding: .1rem 0 .1rem 1rem; margin: 0 0 1.2rem; }
+.p-marches .p-delib-manque ul { list-style: disc; padding-left: 1.2rem; margin: .4rem 0; }
+.p-marches .p-delib-manque li { display: list-item; border: 0; padding: .1rem 0; }
 .p-delib-filtres select { margin-left: .3rem; }
 .p-delib-compte { color: var(--encre-douce); }
 .p-delib-date { font-size: .76rem; color: var(--encre-douce); font-variant-numeric: tabular-nums; }
