@@ -703,8 +703,9 @@ export function departager(urls: string[], dossier: string) {
   }
 }
 
-/** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry. */
-const PAGES_MAX = 120;
+/** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry.
+ * En séance, sans coût par page, la limite est plus haute : des villes publient leurs débats en plus de cent pages. */
+const PAGES_MAX = process.argv.includes('--session') ? 420 : 120;
 
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string, options: string[] = []) =>
@@ -764,17 +765,16 @@ export function ocr(octets: Uint8Array): string[] {
       return numerique;
     }
     // En PGM, non en PNG : les mêmes pixels, sans la compression, qui prenait l'essentiel du temps de rendu.
-    execFileSync('pdftoppm', ['-r', '300', '-gray', join(dossier, 'd.pdf'), join(dossier, 'p')]);
-    return readdirSync(dossier)
-      .filter((f) => f.endsWith('.pgm'))
-      .sort()
-      .map((f) => {
-        const page = tesseract(join(dossier, f), '4');
-        if (lisible(page)) return page;
-        // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
-        const redressee = tesseract(join(dossier, f), '1');
-        return petitsMots(redressee) > petitsMots(page) ? redressee : page;
-      });
+    // Une page à la fois : un procès-verbal de trois cents pages en image prendrait trois gigaoctets.
+    return Array.from({ length: pages }, (_, i) => {
+      const image = join(dossier, 'p.pgm');
+      execFileSync('pdftoppm', ['-r', '300', '-gray', '-f', String(i + 1), '-l', String(i + 1), '-singlefile', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+      const page = tesseract(image, '4');
+      if (lisible(page)) return page;
+      // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
+      const redressee = tesseract(image, '1');
+      return petitsMots(redressee) > petitsMots(page) ? redressee : page;
+    });
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }

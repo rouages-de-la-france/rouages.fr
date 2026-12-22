@@ -1451,6 +1451,9 @@
   "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
   "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste.",
   "sansLien": [
+   "Proces-Verbal_du_Conseil_Municipal_du_22_Mai_2023",
+   "Proces-Verbal_du_Conseil_Municipal_du_1er_fevrier_2024",
+   "Proces-Verbal_du_Conseil_Municipal_du_5_mars_2024",
    "Proces-Verbal_du_Conseil_Municipal_du_28_Mars_2026-2",
    "Proces-Verbal_du_Conseil_Municipal_du_3_Fevrier_2026",
    "Proces-Verbal_du_Conseil_Municipal_du_3_novembre_2026",
@@ -2152,6 +2155,10 @@
   "garder": "/(?!CM031126_PV_Seance_220926\\.pdf)[^/]*(PV_?seance|CM300925_PV|pv270622|proces-verbal-27052020|CM09062023_proces|CM031126_Liste)[^/]*$",
   "note": "les autres pages de séance redonnent les mêmes procès-verbaux ; le motif nomme la liste du 3 novembre 2026, à remplacer quand son procès-verbal paraîtra",
   "sansLien": [
+   "CM120923_PV_seance_260623",
+   "CM220124_PV_seance_041223",
+   "CM130524_PV_seance_180324",
+   "CM020724_PV_Seance_130524",
    "CM061124_PV_Seance_230924-1",
    "CM031126_PV_Seance_220926-c",
    "CM230626_PV_Seance_270326-1"
