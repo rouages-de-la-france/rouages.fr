@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -106,7 +110,6 @@
     "2026/Mars 04 : porte sur une personne, compté sans objet ni résumé",
     "2026/MARS 06 : numéro absent de la lecture de Tesseract, retiré",
     "2026/MARS 06 : porte sur une personne, compté sans objet ni résumé",
-    "2026/MARS 06 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026/MARS 07 : porte sur une personne, compté sans objet ni résumé",
     "2026/Mars 08 : porte sur une personne, compté sans objet ni résumé",
     "2026/Mars 10 : porte sur une personne, compté sans objet ni résumé"

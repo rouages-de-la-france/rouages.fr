@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de stopper le projet d’aménagement du terrain d’entraînement de football et le choix du cabinet à retenir pour l’étude.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        4
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 50 € à l’Association des Donneurs de Sang.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        6
+      ],
       "page": 6
     },
     {
@@ -75,8 +83,6 @@
   ],
   "ecartes": [
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

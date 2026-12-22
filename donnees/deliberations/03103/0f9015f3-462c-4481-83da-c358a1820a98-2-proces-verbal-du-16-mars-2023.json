@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2022 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        0
+      ],
       "page": 3
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2022 du budget principal, avec un déficit d’investissement de 197 842,58 € et un excédent de fonctionnement de 209 367,28 €, soit un résultat global de 11 524,70 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        0
+      ],
       "page": 4
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l’excédent de fonctionnement de 209 367,28 € pour 43 101,58 € en réserve et 166 265,70 € en report de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        0
+      ],
       "page": 5
     },
     {
@@ -94,7 +106,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -103,7 +119,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -112,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 8 € le m² le prix de vente de pavés autobloquants déposés lors de travaux, à prendre sur place.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -121,7 +145,11 @@
       "famille": 0,
       "resume": "Le conseil décide d’adhérer au groupement de commandes créé par la communauté de communes Entr’Allier Besbre et Loire et autorise la signature de la convention constitutive.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -130,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser 1 000 € à un fonds de solidarité dédié, en partenariat avec Cités Unies France.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -139,21 +171,16 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander au SDE 03 une subvention de 671,03 €, soit 20 % d’une dépense de 3 355,15 € HT, pour la chaudière de la gendarmerie.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
   "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 7 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 8 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

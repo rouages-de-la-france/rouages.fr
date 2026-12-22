@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une gratuité annuelle aux associations de Sevelinges, coût de l’énergie en sus, et fixe les tarifs de la salle ERA au 1er avril 2026 : 320 € le week-end pour les habitants, 400 € pour les non-résidents, 70 € pour les associations communales et 400 € pour les associations extérieures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        1
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "2026-03-02 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

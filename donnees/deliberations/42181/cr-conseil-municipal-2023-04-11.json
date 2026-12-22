@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023 du budget principal, de 1 571 107.71 euros en fonctionnement et 1 693 893.94 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 9
     },
     {
@@ -164,7 +168,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

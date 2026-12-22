@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la location de la salle du conseil municipal aux administrations à 40 € la demi-journée et 60 € la journée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 4
     },
     {
@@ -86,7 +90,6 @@
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé",
-    "9 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

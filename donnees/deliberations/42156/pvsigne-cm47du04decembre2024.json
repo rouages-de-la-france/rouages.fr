@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de fonctionnement de 680,00 € à la Chasse communale de Neulise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de fonctionnement de 455,00 € à la coopérative scolaire du Collège Michel de Montaigne de Balbigny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        1
+      ],
       "page": 11
     },
     {
@@ -155,8 +163,6 @@
     }
   ],
   "ecartes": [
-    "64/24 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "64/24 : décompte des voix absent de la lecture de Tesseract, retiré",
     "66/24 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

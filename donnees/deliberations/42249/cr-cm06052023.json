@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2023, avec une section de fonctionnement de 1 633 254,16 € et une section d’investissement de 1 377 499,88 €, en remplacement de la délibération du 30 mars 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        1
+      ],
       "page": 3
     },
     {
@@ -118,7 +122,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "2023-43 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

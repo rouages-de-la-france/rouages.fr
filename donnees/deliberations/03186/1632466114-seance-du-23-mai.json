@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à cinq le nombre des adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,14 +46,16 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, quatorze attributions, dont les marchés dont les crédits sont inscrits au budget et les lignes de trésorerie jusqu'à 500 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "2020-023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "2020-024 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

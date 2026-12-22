@@ -41,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil participe au financement du Fonds de Solidarité Logement du Département à hauteur de 1€ par habitant.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -65,8 +73,6 @@
   ],
   "ecartes": [
     "41/2025 : porte sur une personne, compté sans objet ni résumé",
-    "41/2025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "42/2025 : décompte des voix absent de la lecture de Tesseract, retiré",
     "43/2025 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

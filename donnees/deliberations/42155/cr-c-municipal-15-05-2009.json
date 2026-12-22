@@ -42,11 +42,13 @@
       "famille": 4,
       "resume": "Le conseil approuve l’adhésion de la Communauté de Communes de Balbigny au Syndicat Mixte des ZAIN A89 Loire Centre et les statuts correspondants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        1
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

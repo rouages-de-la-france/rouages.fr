@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le maire est autorisé à signer avec l'Agence France Locale un prêt de 300 000 € sur 15 ans au taux fixe de 3,60 %.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -60,12 +64,13 @@
       "famille": 7,
       "resume": "Dans le cadre de la consultation publique, le conseil rend un avis favorable au projet de 3 éoliennes porté par la société ECCO à Saint-Hilaire-la-Croix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        2
+      ],
       "page": 7
     }
   ],
-  "ecartes": [
-    "20250721030 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20250721034 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

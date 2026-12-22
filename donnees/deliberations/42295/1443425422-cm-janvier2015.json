@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil choisit de réhabiliter le transformateur situé en face de l’église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        1
+      ],
       "page": 1
     },
     {
@@ -37,7 +41,5 @@
       "page": 1
     }
   ],
-  "ecartes": [
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

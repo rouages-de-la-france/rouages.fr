@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une participation de 160 € au Groupement Départemental de lutte contre les rats musqués au titre de l'année 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -83,7 +87,6 @@
     }
   ],
   "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé"

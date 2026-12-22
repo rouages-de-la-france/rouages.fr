@@ -106,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur la somme de 9,20 € au budget principal, correspondant à un impayé de l'accueil de loisirs.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -128,7 +132,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la signature de l'estimatif du SDE 03 pour la pose de prises de courant sur différents sites, soit 6 350 € de travaux dont 4 391 € à la charge de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -137,7 +145,11 @@
       "famille": 7,
       "resume": "Le conseil fixe les conditions d'attribution de bons alimentaires, sous un plafond de ressources de 600 € par personne et par mois, et d'une aide de 20 € aux personnes sans domicile fixe.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -146,7 +158,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -155,7 +171,11 @@
       "famille": 6,
       "resume": "Le conseil annule sa délibération du 10 février 2022 et sollicite à nouveau le fonds de concours de la communauté de communes, globalisé sur trois ans, en y ajoutant la restructuration de la laverie de la cantine scolaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -164,7 +184,11 @@
       "famille": 8,
       "resume": "Le conseil autorise le maire à adresser aux candidats à l'élection présidentielle une lettre demandant des engagements sur la répartition des jeunes médecins dans les territoires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -178,12 +202,6 @@
     }
   ],
   "ecartes": [
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 14 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 15 : porte sur une personne, compté sans objet ni résumé",
-    "page 15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 16 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 15 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

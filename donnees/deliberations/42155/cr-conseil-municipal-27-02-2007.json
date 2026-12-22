@@ -69,11 +69,13 @@
       "famille": 2,
       "resume": "Le conseil décide d’acheter une parcelle de 2h pour disposer d’une réserve foncière en vue d’un futur lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        1
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

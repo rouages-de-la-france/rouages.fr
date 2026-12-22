@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un virement de crédits de 90 000 € au programme n° 607 « agrandissement de l'accueil de loisirs », pris sur l'article Bois et Forêts de la section de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un virement de crédits de 1 300 € au programme n° 621 « Refonte cloche église » pour le remplacement du moteur entraînant la cloche.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,13 +41,13 @@
       "famille": 8,
       "resume": "Par une motion, la commune demande aux partenaires concernés de garantir la pérennité de la liaison ferroviaire Moulins-Paray le Monial-Lyon, d'engager les investissements de modernisation nécessaires et de renforcer l'offre sur cet axe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

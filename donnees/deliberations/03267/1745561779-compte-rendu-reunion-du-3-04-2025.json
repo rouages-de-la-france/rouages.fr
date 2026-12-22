@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif annexe Assainissement, équilibré à 94 381.42 € en fonctionnement et à 47 698.54 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget annexe bar restaurant, équilibré à 27 559.97 € en fonctionnement et à 0 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -78,13 +86,13 @@
       "famille": 2,
       "resume": "Le conseil décide de vendre un tractopelle et son moteur pour un montant qui ne sera pas inférieur à 18 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        1
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "250403-014 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250403-015 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250403-021 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

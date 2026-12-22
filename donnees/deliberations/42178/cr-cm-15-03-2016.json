@@ -96,11 +96,13 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une participation de 60,40 € à la Ville du Coteau pour l'achat d'une mallette d'évaluation destinée à la psychologue scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        6
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

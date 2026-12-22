@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil municipal décide la création de 3 postes d'adjoints au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -51,7 +67,11 @@
       "famille": 4,
       "resume": "Le conseil municipal délègue au maire, pour la durée de son mandat, des attributions prévues à l'article L. 2122-22 du Code général des collectivités territoriales, dont les marchés d'un montant inférieur à 25 000 euros HT, à l'exception des emprunts, du droit de priorité, des demandes de subventions et des admissions en non-valeur.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -84,13 +104,8 @@
   ],
   "ecartes": [
     "2026-03-20 01 : porte sur une personne, compté sans objet ni résumé",
-    "2026-03-20 01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2026-03-20 02 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-03-20 03 : porte sur une personne, compté sans objet ni résumé",
-    "2026-03-20 03 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-03-20 04 : porte sur une personne, compté sans objet ni résumé",
-    "2026-03-20 04 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2026-03-20 05 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-03-20 06 : porte sur une personne, compté sans objet ni résumé",
     "2026-03-20 06 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-03-20 07 : porte sur une personne, compté sans objet ni résumé",

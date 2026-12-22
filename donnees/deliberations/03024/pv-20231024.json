@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à lancer la procédure d'appel d'offres pour la réhabilitation de l'ancienne école et cantine en salle des associations, pour un montant prévisionnel de travaux de 310 692 €, et à inscrire les crédits au budget 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        2
+      ],
       "page": 3
     },
     {
@@ -46,7 +50,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "45.2023 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

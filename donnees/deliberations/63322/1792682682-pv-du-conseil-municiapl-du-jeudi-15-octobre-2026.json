@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -127,7 +131,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -136,7 +144,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -145,7 +157,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la mise en place d’un conseil municipal des jeunes, instance municipale consultative.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -167,7 +183,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la souscription d’un prêt à hauteur de 46 661.75€ sur 5 ans pour financer une épareuse, un broyeur et du petit matériel pour le service technique.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -176,13 +196,16 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande d’une subvention de la FAFA de 3150€ pour changer les abris de touche du terrain de foot, sur la base d’un devis de 7 642.06€ TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 14
     }
   ],
   "ecartes": [
     "79 : porte sur une personne, compté sans objet ni résumé",
-    "79 : décompte des voix absent de la lecture de Tesseract, retiré",
     "81 : porte sur une personne, compté sans objet ni résumé",
     "82 : porte sur une personne, compté sans objet ni résumé",
     "83 : porte sur une personne, compté sans objet ni résumé",
@@ -193,11 +216,6 @@
     "88 : porte sur une personne, compté sans objet ni résumé",
     "89 : porte sur une personne, compté sans objet ni résumé",
     "91 : porte sur une personne, compté sans objet ni résumé",
-    "91 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "92 : porte sur une personne, compté sans objet ni résumé",
-    "92 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "93 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "95 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "96 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "92 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

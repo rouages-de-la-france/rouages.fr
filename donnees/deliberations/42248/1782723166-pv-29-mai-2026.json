@@ -159,7 +159,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable, sous réserve expresse du respect de ses recommandations, sur la demande d'autorisation environnementale d'ORANO MINING pour une couverture solide sur le stockage de l'ancien site minier des Bois Noirs Limouzat, à Saint-Priest-la-Prugne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
@@ -168,7 +172,6 @@
     "5 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé",
-    "12 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "9 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

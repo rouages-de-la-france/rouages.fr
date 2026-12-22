@@ -93,7 +93,11 @@
       "famille": 2,
       "resume": "Le conseil reconduit pour 2025 les tarifs de 2024 des concessions du cimetière et du columbarium, et crée un emplacement réservé à 6 cavurnes au tarif de 250 € pour 30 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -111,7 +115,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -120,7 +128,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la mise à disposition gratuite de locaux communaux à Roannais Agglomération et à l’association La Grange Aventure pour l’accueil collectif de mineurs, du 1er janvier 2025 au 31 décembre 2029.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -129,18 +141,18 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "2024/047 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/048 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 8 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

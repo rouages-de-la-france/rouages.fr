@@ -54,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil valide la liste des livres mis au pilon à la médiathèque pour l'année 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -63,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil demande le bénéfice de la prestation chômage du Centre de Gestion de la Fonction Publique Territoriale de la Loire à compter du 07/10/2024 et autorise le maire à conclure la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -72,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le versement d'une subvention de 136 € au CASA pour des sacs offerts lors des festivités du jumelage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -81,14 +93,13 @@
       "famille": 6,
       "resume": "Le conseil adopte les décisions modificatives 2, 3 et 4, dont un ajustement de 8 520,00 en fonctionnement vers les dépenses de personnel et 1 100,00 en investissement pour un reversement de taxe d'aménagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

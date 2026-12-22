@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil prend en compte la demande d'exercice du droit de préemption simple par la SAFER sur les biens acquis selon la procédure sans maître au lieudit « Bouffevent » et décide d'inscrire dans l'acte de vente que ces parcelles soient défrichées avant le 31 décembre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        4
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        4
+      ],
       "page": 1
     },
     {
@@ -59,8 +67,12 @@
       "objet": "",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        3,
+        13,
+        1
+      ],
       "page": 1
     },
     {
@@ -123,7 +135,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas acheter un lamier.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        7,
+        6
+      ],
       "page": 2
     },
     {
@@ -191,17 +207,13 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

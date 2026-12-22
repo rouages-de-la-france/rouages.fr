@@ -73,7 +73,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        2
+      ],
       "page": 2
     },
     {
@@ -97,7 +101,6 @@
   ],
   "ecartes": [
     "11.04.2023/004 : porte sur une personne, compté sans objet ni résumé",
-    "11.04.2023/006 - B : décompte des voix absent de la lecture de Tesseract, retiré",
     "11.04.2023/007 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

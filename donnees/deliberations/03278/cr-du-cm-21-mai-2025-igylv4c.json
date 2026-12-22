@@ -54,11 +54,13 @@
       "famille": 6,
       "resume": "Le conseil décide de verser à l'association sportive du collège de Bellenaves une subvention exceptionnelle de 250 euros pour un déplacement en championnat de France UNSS.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        1
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "24/21052025 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

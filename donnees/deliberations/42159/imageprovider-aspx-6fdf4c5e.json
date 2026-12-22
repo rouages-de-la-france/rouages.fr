@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil s'engage à inscrire au BP 2020 des honoraires de 78 750 € TTC, approuvés en séance du 12/06/2019, pour la construction de logements locatifs La Chana.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        3
+      ],
       "page": 1
     },
     {
@@ -200,7 +204,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]

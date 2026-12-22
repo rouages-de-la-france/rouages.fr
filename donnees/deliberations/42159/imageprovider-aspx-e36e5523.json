@@ -177,7 +177,11 @@
       "famille": 6,
       "resume": "Approuve le budget, arrêté à 1 442 952 € en fonctionnement et 4 100 048 € en investissement, avec une augmentation de 1 % des impôts locaux : taxe d'habitation 5.13 %, taxe foncière (bâti) 10.89 % et taxe foncière (non bâti) 52.41 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        1
+      ],
       "page": 4
     },
     {
@@ -220,7 +224,6 @@
   "ecartes": [
     "page 1 : l'intitulé nomme quelqu'un, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

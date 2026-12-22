@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil crée une régie de recettes pour les manifestations payantes organisées par la municipalité, avec une encaisse maximale de 2 000 €, dont 500 € en numéraire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil crée une régie de recettes pour le concert du 16 novembre 2024, au tarif de 28 € pour les adultes et gratuit pour les enfants de moins de 12 ans et les invités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -51,7 +59,11 @@
       "famille": 2,
       "resume": "Le conseil décide l'acquisition des parcelles AC 962, AC 993 et AC 994, au prix de 25 €/m², pour le projet de parc public paysager.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -60,7 +72,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à un groupement d'entreprises le marché de travaux du parc public paysager, pour 388 612,65 € HT, prestations de finalisation incluses.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -69,7 +85,11 @@
       "famille": 2,
       "resume": "Le conseil décide l'acquisition d'une maison et d'un terrain Rue de Courtais pour 34 000 €, frais d'agence de 2 000 € inclus, sous réserve de la vente à la commune de la parcelle AD 394, Rue des Aires Longues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -78,7 +98,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à un architecte du patrimoine, pour 38 835 € HT, le marché de maîtrise d'œuvre de la rénovation de la Maison des Trois Roys.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -87,17 +111,13 @@
       "famille": 0,
       "resume": "Le conseil attribue à un architecte du patrimoine, pour 19 890 € HT, le marché de maîtrise d'œuvre de la restauration de la grange, de la démolition de l'appentis et de l'aménagement des abords de la Maison des Trois Roys.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
-  "ecartes": [
-    "DEL2024-055 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-056 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-057 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-058 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-059 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-060 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-061 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

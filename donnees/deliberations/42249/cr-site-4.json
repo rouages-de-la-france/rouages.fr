@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2025, à 1 613 068,02 € en fonctionnement et 3 638 841,79 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        2
+      ],
       "page": 1
     },
     {
@@ -210,7 +214,6 @@
   ],
   "ecartes": [
     "2025-01 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "2025-11 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2025-19 : l'intitulé nomme quelqu'un, retiré",
     "2025-19 : le résumé nomme quelqu'un, retiré"
   ]

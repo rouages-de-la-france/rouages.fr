@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord à l'adhésion de Charlieu Belmont Communauté au Syndicat Mixte du Schéma de Cohérence Territoriale du Roannais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        4
+      ],
       "page": 4
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

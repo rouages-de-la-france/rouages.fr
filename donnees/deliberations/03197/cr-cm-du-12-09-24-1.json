@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil décide de ne pas accepter dans l'immédiat les offres d'acquisition de parcelles communales de la zone des Gambades, sur lesquelles sont implantées des antennes de téléphonie mobile, proposées par la société Cellnex Telecom SA.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        4,
+        10
+      ],
       "page": 2
     },
     {
@@ -101,7 +105,6 @@
     }
   ],
   "ecartes": [
-    "VI : porte sur une personne, compté sans objet ni résumé",
-    "VII : décompte des voix absent de la lecture de Tesseract, retiré"
+    "VI : porte sur une personne, compté sans objet ni résumé"
   ]
 }

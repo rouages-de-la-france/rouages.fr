@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour le lot plâtrerie, pour 8 834,63 € H.T., soit 9 718,10 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        3
+      ],
       "page": 6
     },
     {
@@ -119,7 +123,6 @@
     }
   ],
   "ecartes": [
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

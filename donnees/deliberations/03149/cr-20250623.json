@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès de la Caisse d’Epargne et de Prévoyance d’Auvergne et du Limousin un emprunt de 150 000,00 € au taux fixe de 3,65 % sur 15 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès de la Caisse d’Epargne une ligne de trésorerie interactive de 700 000 euros au maximum, pour 365 jours, au taux fixe de 2,49 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        1
+      ],
       "page": 2
     },
     {
@@ -56,8 +64,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

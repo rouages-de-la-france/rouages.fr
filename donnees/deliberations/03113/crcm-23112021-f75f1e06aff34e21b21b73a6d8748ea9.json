@@ -51,12 +51,15 @@
       "famille": 7,
       "resume": "Le conseil vote la poursuite du projet de panneaux photovoltaïques sur la toiture du préau de l’école, d’une surface de 170 m², la décision finale devant être prise au vu de données financières actualisées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "01 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "01 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'interrompre l'éclairage public la nuit de 23 h à 5 h dès l'installation des horloges astronomiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        1
+      ],
       "page": 4
     },
     {
@@ -64,7 +68,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "2018-11 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

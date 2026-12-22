@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil confie au maire, pour la durée du mandat, des délégations, dont les marchés inférieurs à 3000 €, les contrats d’assurance, les concessions dans le cimetière et les demandes de subventions dans la limite de 50 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        2
+      ],
       "page": 3
     },
     {
@@ -55,7 +63,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        2
+      ],
       "page": 8
     },
     {
@@ -64,7 +76,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -73,20 +89,19 @@
       "famille": 3,
       "resume": "Le conseil instaure, à partir du 13 avril 2026, une participation de 20 € mensuels par agent au risque « Santé » de la protection sociale complémentaire, pour les contrats labellisés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
   "ecartes": [
-    "D20260410_01 : décompte des voix absent de la lecture de Tesseract, retiré",
     "D20260410_02 : porte sur une personne, compté sans objet ni résumé",
-    "D20260410_02 : décompte des voix absent de la lecture de Tesseract, retiré",
     "D20260410_03 : porte sur une personne, compté sans objet ni résumé",
     "D20260410_04 : porte sur une personne, compté sans objet ni résumé",
     "D20260410_05 : porte sur une personne, compté sans objet ni résumé",
-    "D20260410_05 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260410_06 : le résumé nomme quelqu'un, retiré",
-    "D20260410_06 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260410_07 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260410_06 : le résumé nomme quelqu'un, retiré"
   ]
 }

@@ -86,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'installer des rideaux de scène au foyer rural et retient la société Luxatore pour 3 931 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        0
+      ],
       "page": 5
     },
     {
@@ -155,7 +159,6 @@
   "ecartes": [
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé",
     "page 8 : porte sur une personne, compté sans objet ni résumé",
     "page 10 : porte sur une personne, compté sans objet ni résumé"

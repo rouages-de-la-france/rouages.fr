@@ -114,7 +114,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le lot 19, plomberie sanitaire et CVC, à une entreprise de Saint-Etienne pour un montant de 580 000,00 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        6
+      ],
       "page": 13
     },
     {
@@ -183,7 +187,6 @@
   ],
   "ecartes": [
     "8 : porte sur une personne, compté sans objet ni résumé",
-    "12 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 16 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

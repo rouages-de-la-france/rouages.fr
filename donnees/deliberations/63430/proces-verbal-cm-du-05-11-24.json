@@ -222,7 +222,11 @@
       "famille": 6,
       "resume": "Le conseil modifie l'autorisation de programme des travaux de toiture des Forges Mondière, dont le coût passe de 1 019 263,16 euros TTC à 938 191,16 euros TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 28
     },
     {
@@ -231,7 +235,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°3 du budget principal, de 19 447,40 € en fonctionnement et 36 065,48 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 29
     },
     {
@@ -303,7 +311,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'attribution à deux entreprises des travaux des Forges Mondière : 575 038,97 euros HT pour la charpente et 126 355,00 euros HT pour la menuiserie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 35
     },
     {
@@ -356,9 +368,6 @@
     "4 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "6 : l'intitulé nomme quelqu'un, retiré",
     "13 : porte sur une personne, compté sans objet ni résumé",
-    "16 : porte sur une personne, compté sans objet ni résumé",
-    "23 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "24 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "32 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "16 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

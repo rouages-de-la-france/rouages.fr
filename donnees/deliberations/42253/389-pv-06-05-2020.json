@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        1
+      ],
       "page": 9
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil fixe, au 28 mai 2020, les indemnités de fonction à 51.6 % de l'indice brut terminal pour le maire et à 19.8 % pour chacun des deux adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        5
+      ],
       "page": 10
     },
     {
@@ -115,9 +123,7 @@
     "4 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -132,7 +132,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture le dimanche, en 2026, des commerces de détail non alimentaires pour huit dates et des commerces automobiles pour cinq dates.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -141,7 +145,11 @@
       "famille": 3,
       "resume": "Le conseil adopte la convention avec le SDIS sur la disponibilité d'un agent sapeur-pompier volontaire pendant son temps de travail, d'une durée d'un an renouvelable avec un maximum de 5 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -150,14 +158,15 @@
       "famille": 3,
       "resume": "Le conseil autorise le recrutement d'agents contractuels de remplacement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
-    "2025-035 : numéro absent de la lecture de Tesseract, retiré",
-    "2025-038 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2025-039 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2025-040 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2025-035 : numéro absent de la lecture de Tesseract, retiré"
   ]
 }

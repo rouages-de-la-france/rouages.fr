@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes financiers uniques 2024 et les affectations de résultat, dont 608 074,95 € d’excédent de fonctionnement reporté au budget principal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil accepte la clôture du budget annexe « lotissement la Maranche », après la vente du dernier terrain.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 des sections de commune, avec 59 000,00 € en fonctionnement et 47 000,00 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 principal, avec 1 149 885,54 € en fonctionnement et 745 223,63 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 du bâtiment Huguet, avec 20 000,00 € en fonctionnement et 396 348,84 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 du lotissement les Rapeaux, avec 334 440,23 € en fonctionnement et 530 810,46 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -78,7 +106,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -87,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à déplacer des crédits de chapitre à chapitre, hors personnel et concours aux associations, dans la limite de 7,5 % des dépenses.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -96,23 +132,17 @@
       "famille": 6,
       "resume": "Le conseil approuve la neutralisation budgétaire totale des amortissements sur le budget de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : l'intitulé nomme quelqu'un, retiré",
-    "page 4 : le résumé nomme quelqu'un, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : le résumé nomme quelqu'un, retiré"
   ]
 }

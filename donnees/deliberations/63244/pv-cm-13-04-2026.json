@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte financier unique 2025 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        0
+      ],
       "page": 7
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de 2025 : 74 000 € en investissement au 1068 et 20 003.61 € en fonctionnement au 002.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        0
+      ],
       "page": 9
     }
   ],
@@ -127,8 +135,6 @@
     "CM2026DL027 : porte sur une personne, compté sans objet ni résumé",
     "CM2026DL028 : porte sur une personne, compté sans objet ni résumé",
     "CM2026DL029 : porte sur une personne, compté sans objet ni résumé",
-    "CM2026DL031 : porte sur une personne, compté sans objet ni résumé",
-    "CM2026DL032 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "CM2026DL033 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "CM2026DL031 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

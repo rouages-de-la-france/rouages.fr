@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 2, qui inscrit 200 € de crédits pour l'amortissement de la subvention versée au Centre hospitalier de Montluçon-Néris-les-Bains pour le TEP-Scan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 19
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget Résidence Méraldi, qui ajoute 2 600 € pour les intérêts d'emprunt, équilibrés par une subvention communale du même montant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 20
     },
     {
@@ -55,13 +63,13 @@
       "famille": 2,
       "resume": "Le conseil confie à l'EPF Auvergne le portage foncier des parcelles ZB 57, 12 et 34, Boulevard Jean Moulin et Route de Sazeret, pour un projet de rond-point.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 22
     }
   ],
-  "ecartes": [
-    "DEL2026-099 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-100 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-101 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

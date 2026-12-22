@@ -15,11 +15,13 @@
       "famille": 4,
       "resume": "Approuve les modalités de la consultation des électeurs de la commune sur le projet éolien, qui pourront faire connaître leur opposition en signant un registre en mairie les 1er et 8 juin 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "D12052025-01 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

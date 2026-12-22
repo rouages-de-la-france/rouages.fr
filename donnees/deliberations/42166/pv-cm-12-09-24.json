@@ -54,11 +54,13 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe sur les cessions de terrains nus devenus constructibles, égale à 10 % du prix de cession diminué du prix d'acquisition actualisé et due par le cédant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "2024/037 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

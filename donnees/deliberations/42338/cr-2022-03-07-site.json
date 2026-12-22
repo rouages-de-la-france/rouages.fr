@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une aide financière de 500 € au Comité de la Fête pour l'organisation des fêtes de Pâques 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        2
+      ],
       "page": 8
     },
     {
@@ -137,7 +141,6 @@
     }
   ],
   "ecartes": [
-    "18/2022 : décompte des voix absent de la lecture de Tesseract, retiré",
     "24/2022 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

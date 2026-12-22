@@ -67,11 +67,13 @@
       "famille": 8,
       "resume": "Le conseil adopte un vœu de soutien aux propositions du réseau des Missions Locales sur le projet « France Travail ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
-  "ecartes": [
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

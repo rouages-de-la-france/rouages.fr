@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de partenariat avec le Centre Social de la Montagne Bourbonnaise pour le projet social 2024-2027, avec une participation de la commune de 840 € en 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -28,7 +32,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

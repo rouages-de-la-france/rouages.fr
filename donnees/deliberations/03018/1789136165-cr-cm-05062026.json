@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil demande une subvention de 9 018 € à la communauté de communes Saint-Pourçain-Sioule Limagne pour la réfection du toit de la mairie, dont les travaux s’élèvent à 112 134 € HT, et approuve le plan de financement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -43,7 +47,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

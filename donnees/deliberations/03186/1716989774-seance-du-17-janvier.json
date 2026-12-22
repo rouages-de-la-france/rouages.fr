@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le maire à signer la convention UDAAR 2024 pour les projections de cinéma, dont la communauté de communes prend en charge la cotisation (908 €) et la commune la logistique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer l'avenant n° 1 à la convention Petites Villes de Demain valant opération de revitalisation de territoire, qui actualise les estimations et les plannings et crée onze fiches actions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,14 +50,15 @@
       "famille": 7,
       "resume": "Le conseil missionne le SDE03 pour une étude d'opportunité sur une chaufferie bois alimentant l'Espace Claude Capdevielle, le Gymnase, le Groupe Scolaire, le Collège et le futur centre d'accueil de la petite enfance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "DEL2024-002 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2024-003 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-004 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-005 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2024-002 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

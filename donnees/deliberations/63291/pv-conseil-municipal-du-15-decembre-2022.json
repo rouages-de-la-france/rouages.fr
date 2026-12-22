@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de ne pas donner suite à la proposition de fermer l'accueil physique et téléphonique de la mairie de 12h00 à 12h30 chaque jour et maintient les horaires actuels.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        7,
+        8
+      ],
       "page": 4
     },
     {
@@ -154,7 +158,5 @@
       "page": 15
     }
   ],
-  "ecartes": [
-    "22/097 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

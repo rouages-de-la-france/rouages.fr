@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil confie à l'entreprise THERMISERVICES la fourniture et la pose d'une chaudière dans un logement de la gendarmerie pour 3 318,79 € HT, soit 3 982,55 € TTC, crée le programme n° 641 et autorise un virement de crédits de 4 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la décision modificative n° 005, qui vire 10 700 € au programme n° 621 « Refonte cloche église » pour rectifier une erreur d'imputation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un virement de crédits de 2 000 € au programme n° 628, l'évacuation des gravats n'ayant pas été comprise dans le devis initial de reprise de 43 concessions abandonnées.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer l'avenant proposé par la commune de Le Pin pour la fréquentation de son accueil de loisirs du 1er septembre au 31 décembre 2026, seulement en périodes extrascolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de l'accueil de loisirs à compter du 1er septembre 2026 selon le revenu net des familles : 4 € la séance ou de 7 € à 10 € la semaine les lundi, mardi, jeudi et vendredi, 0,50 € par goûter, et de 4 € à 16 € par jour le mercredi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        3
+      ],
       "page": 4
     },
     {
@@ -60,17 +80,15 @@
       "famille": 7,
       "resume": "Le conseil approuve le nouveau règlement de l'accueil de loisirs, à la suite des dernières modifications, notamment celles des tarifs.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 6 : intitulé introuvable dans la lecture de Tesseract, retiré"
   ]
 }

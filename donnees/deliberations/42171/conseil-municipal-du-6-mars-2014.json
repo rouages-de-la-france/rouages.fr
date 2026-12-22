@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil porte la taxe sur le foncier bâti à 7 % pour 2014 et maintient les autres taux : 12.30 % pour la taxe d'habitation, 31.82 % pour le foncier non bâti et 25.30 % pour la CFE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        0,
+        6
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget général 2014, équilibré à 259 456.25 € en fonctionnement et 551 571.86 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        2
+      ],
       "page": 2
     },
     {
@@ -73,8 +81,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

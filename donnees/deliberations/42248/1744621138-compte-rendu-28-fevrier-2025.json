@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention de 700 € à l’association Bien vivre en Pays d’Urfé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        4
+      ],
       "page": 4
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "9 : décompte des voix absent de la lecture de Tesseract, retiré",
     "10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

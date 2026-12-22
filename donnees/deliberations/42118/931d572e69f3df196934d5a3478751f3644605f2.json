@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la convention de mandat pour l'étude du transfert de l'assainissement, dont la CoPLER facturera 50% du reste aux 16 communes, et désigne deux élus pour en assurer le suivi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        2,
+        7
+      ],
       "page": 2
     },
     {
@@ -47,7 +51,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : l'intitulé nomme quelqu'un, retiré",
     "page 4 : le résumé nomme quelqu'un, retiré"
   ]

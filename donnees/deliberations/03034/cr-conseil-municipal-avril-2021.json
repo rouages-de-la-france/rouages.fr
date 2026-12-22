@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les conditions de transfert des zones d'activité à la Communauté de communes, à 0.90 € le mètre carré, dont un terrain de 115 435 m2 à Dompierre-sur-Besbre pour 104 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        1,
+        10
+      ],
       "page": 3
     },
     {
@@ -132,7 +136,11 @@
       "famille": 8,
       "resume": "Le conseil vote une motion demandant au conseil régional de soutenir financièrement l'investissement de STELLANTIS sur le site de Sept-Fons.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        3
+      ],
       "page": 5
     },
     {
@@ -146,10 +154,8 @@
     }
   ],
   "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

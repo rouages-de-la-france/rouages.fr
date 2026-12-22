@@ -15,11 +15,13 @@
       "famille": 4,
       "resume": "Le conseil fixe à six le nombre d'adjoints au maire de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        5
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "MA-DEL-2026-002 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

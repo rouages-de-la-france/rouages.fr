@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention annuelle maximale de 1 080 euros à l'association « Tennis Club de Régny » pour la saison 2024-2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 5
     },
     {
@@ -208,7 +212,6 @@
     "page 4 : l'intitulé nomme quelqu'un, retiré",
     "page 4 : l'intitulé nomme quelqu'un, retiré",
     "page 4 : le résumé nomme quelqu'un, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé",
     "page 8 : le résumé nomme quelqu'un, retiré"
   ]

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de prolonger de 12 mois l’emprunt de 200 000,00 €, au taux fixe de 3,60%, dans l’attente du versement de subventions.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’installation de toilettes sèches à Garnier, décide de se renseigner sur les subventions avant de valider un devis et autorise une convention de mise à disposition de terrain.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -42,15 +50,16 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil instaure à compter du 1er janvier 2024 le RIFSEEP, composé de l'IFSE, versée mensuellement, et du complément indemnitaire, versé annuellement, pour les agents titulaires et stagiaires des cadres d'emplois concernés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        1
+      ],
       "page": 3
     },
     {
@@ -91,7 +95,5 @@
       "page": 9
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

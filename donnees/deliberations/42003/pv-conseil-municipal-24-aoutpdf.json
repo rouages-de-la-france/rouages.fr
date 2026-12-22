@@ -123,7 +123,11 @@
       "famille": 5,
       "resume": "Le conseil refuse le renouvellement de la convention avec l'Arche de Noé pour la gestion des chats, d'une participation de 1 130.40 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        12,
+        2
+      ],
       "page": 5
     }
   ],
@@ -131,7 +135,6 @@
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve un amortissement d’un an sur l’ensemble des travaux de télégestion du chauffage.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Approuve l’adhésion à la convention de participation « Santé » conclue entre le CDG42 et la MNT et accorde aux agents adhérents une participation de 15,00 € brut mensuel à compter du 1er janvier 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -37,8 +45,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

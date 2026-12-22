@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        0
+      ],
       "page": 7
     },
     {
@@ -150,7 +154,11 @@
       "famille": 7,
       "resume": "Le conseil demande la réalisation d'une étude de besoins pour la création d'une microcrèche, en lien avec la PMI et la CAF, sans mettre en péril l'emploi des assistantes maternelles de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        1
+      ],
       "page": 8
     }
   ],
@@ -164,8 +172,6 @@
     "page 5 : porte sur une personne, compté sans objet ni résumé",
     "page 6 : porte sur une personne, compté sans objet ni résumé",
     "page 6 : l'intitulé nomme quelqu'un, retiré",
-    "page 7 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 7 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

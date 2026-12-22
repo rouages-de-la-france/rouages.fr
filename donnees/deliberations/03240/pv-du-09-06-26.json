@@ -41,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil met en place un service de goûter à la garderie périscolaire du soir, avec une participation de 0,40 € intégrée au coût de la garderie à compter de la rentrée scolaire 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,12 +54,13 @@
       "famille": 7,
       "resume": "Le conseil fixe le tarif du repas de la restauration scolaire à 1,50 €, au lieu de 2,45 €, à compter de la rentrée scolaire 2026-2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

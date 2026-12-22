@@ -50,7 +50,7 @@
       "objet": "Exonération avec possibilité d’option de la TVA sur la location à usage professionnel",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "rejetee",
       "voix": [
         0,
         8,
@@ -104,7 +104,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "57/2025 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

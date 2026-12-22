@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de quatre postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        1
+      ],
       "page": 1
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

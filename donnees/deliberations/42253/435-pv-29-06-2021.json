@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au transfert de la compétence P.L.U à la communauté d'agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 3
     },
     {
@@ -110,7 +114,6 @@
     }
   ],
   "ecartes": [
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

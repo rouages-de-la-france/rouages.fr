@@ -15,11 +15,13 @@
       "famille": 6,
       "resume": "Porte les taux d’imposition 2023 à 34.16% pour la taxe foncière sur les propriétés bâties, 79.78 % pour la taxe foncière sur les propriétés non bâties et 7.58% pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "D22052023-01 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

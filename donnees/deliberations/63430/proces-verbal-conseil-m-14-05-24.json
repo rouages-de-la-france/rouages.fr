@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le principe d'acquisition de quatre parcelles pour la future caserne de gendarmerie, par l'intermédiaire de l'EPF Auvergne, avec une convention de portage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 10
     },
     {
@@ -118,7 +122,5 @@
       "page": 15
     }
   ],
-  "ecartes": [
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

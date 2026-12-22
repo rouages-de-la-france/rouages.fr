@@ -28,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la convention de mise à disposition du service de remplacement des secrétaires de mairie de la CC Forez-Est, dont le coût prévu est de 28 €/h.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -41,7 +45,5 @@
       "page": 8
     }
   ],
-  "ecartes": [
-    "DE_2026_033 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

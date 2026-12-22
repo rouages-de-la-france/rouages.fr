@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d’une entreprise de Boucé, de 2 291 € HT, pour la maçonnerie de l’entrée du logement communal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -65,7 +69,6 @@
     }
   ],
   "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "5 : décompte des voix absent de la lecture de Tesseract, retiré",

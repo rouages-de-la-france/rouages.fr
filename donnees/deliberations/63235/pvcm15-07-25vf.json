@@ -105,13 +105,16 @@
       "famille": 7,
       "resume": "Le conseil refuse l'installation d'un miroir en face de l'impasse de la Pachat, demandée par des habitants.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        3,
+        9
+      ],
       "page": 7
     }
   ],
   "ecartes": [
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil adhère au service optionnel de protection des données à caractère personnel de l'ATDA et désigne l'Agence Technique Départementale de l'Allier comme déléguée à la protection des données à compter du 1er janvier 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce, à bulletin secret, sur l'implantation d'un parc éolien sur les communes de Bransat et Laféline, présentée par la société ABO WIND.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,14 +59,15 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur des créances du budget assainissement d'un montant total de 1 325.54 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "240711-035 : porte sur une personne, compté sans objet ni résumé",
-    "240711-037 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "240711-038 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "240711-039 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "240711-035 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

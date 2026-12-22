@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil augmente d'un point les taux communaux pour 2021 et vote 32.00 % pour la taxe foncière bâti, part départementale comprise, et 36.79 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021 de la commune, équilibré à 110 758.00 € en investissement et à 697 541.00 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 5
     },
     {
@@ -114,13 +122,13 @@
       "famille": 3,
       "resume": "Le conseil crée, par un vote à bulletin secret, un poste permanent d'attaché territorial à temps complet à compter du 12 avril 2021, en raison d'une promotion interne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        3
+      ],
       "page": 9
     }
   ],
-  "ecartes": [
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

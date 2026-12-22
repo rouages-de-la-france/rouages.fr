@@ -119,7 +119,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -128,7 +132,11 @@
       "famille": 3,
       "resume": "Le conseil décide d’offrir au personnel communal 3 cartes cadeaux multi-enseignes d’un montant de 100 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -137,7 +145,11 @@
       "famille": 3,
       "resume": "Le conseil décide d’adhérer aux missions du pôle santé au travail du Centre de gestion du Puy-de-Dôme à compter du 1er janvier 2027 pour 3 ans.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -146,7 +158,11 @@
       "famille": 3,
       "resume": "Le conseil décide de conventionner avec le Centre de Gestion du Puy de Dôme pour le dispositif de signalement des actes de violence, de discrimination, de harcèlement et d’agissements sexistes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -155,7 +171,11 @@
       "famille": 3,
       "resume": "Le conseil décide d’adhérer à la mission de médiation du Centre de Gestion du Puy-de-Dôme au titre de la médiation conventionnelle, au tarif de 100 euros par heure de médiation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -164,7 +184,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de la société Solutions Numériques AZERTY pour le renouvellement du copieur, avec le rachat de 2 trimestres, pour une durée de 63 mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 12
     }
   ],
@@ -172,12 +196,6 @@
     "20261109_058 : porte sur une personne, compté sans objet ni résumé",
     "20261109_060 : porte sur une personne, compté sans objet ni résumé",
     "20261109_061 : porte sur une personne, compté sans objet ni résumé",
-    "20261109_064 : porte sur une personne, compté sans objet ni résumé",
-    "20261109_064 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20261109_065 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20261109_066 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20261109_067 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20261109_068 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20261109_069 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "20261109_064 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

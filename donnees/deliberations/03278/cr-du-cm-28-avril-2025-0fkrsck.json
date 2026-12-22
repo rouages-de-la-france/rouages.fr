@@ -15,11 +15,13 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter l'attribution d'un barnum cédé gratuitement par la Région Auvergne Rhône-Alpes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "20/2025 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

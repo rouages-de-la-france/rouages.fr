@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil crée cinq postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,14 +46,16 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire quinze attributions pour la durée du mandat, dont la réalisation des emprunts prévus au budget, la passation des marchés dont les crédits sont inscrits, les actions en justice et les lignes de trésorerie jusqu'à 500 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2026-008 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2026-009 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -122,8 +122,12 @@
       "objet": "Convention à signer avec les sociétés Yello Padel et Ombrières d’Auvergne pour la construction d’un padel et l’installation d’ombrières sur le territoire communal",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        23,
+        2,
+        3
+      ],
       "page": 1
     },
     {
@@ -138,7 +142,6 @@
   ],
   "ecartes": [
     "7 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré",
     "13 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]
 }

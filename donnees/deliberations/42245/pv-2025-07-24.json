@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet d’arrêté préfectoral de protection de biotope, son périmètre de 6,4821ha et les mesures de protection envisagées.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -24,12 +28,13 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec le SDIS, conclue pour une durée de 5 ans, sur la mise à disposition de l’application REMOCRA, et désigne deux utilisateurs pour la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "DE_2025_031 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_032 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

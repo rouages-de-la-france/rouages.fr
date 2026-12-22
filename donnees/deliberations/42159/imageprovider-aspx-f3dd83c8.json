@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur les capacités financières de la Société Monts du Forez Energie pour le parc éolien des Montagnes du Haut-Forez, constitué de 5 éoliennes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        10
+      ],
       "page": 3
     },
     {
@@ -93,7 +97,6 @@
   ],
   "ecartes": [
     "2022.05.01 : porte sur une personne, compté sans objet ni résumé",
-    "2022.05.03 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022.05.05 : porte sur une personne, compté sans objet ni résumé",
     "2022.05.07 : porte sur une personne, compté sans objet ni résumé"
   ]

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100 € à l'association « Les Restaurants du cœur ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de participation aux frais de scolarité d'un enfant en classe ULIS, soit 974.27 € ttc pour l'année 2021-2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        0
+      ],
       "page": 5
     },
     {
@@ -87,7 +95,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -96,15 +108,15 @@
       "famille": 2,
       "resume": "Le conseil accepte le leg de la Chapelle Notre Dame sur l'Eau, cadastrée AH 143, par l'association des Amis du Vieux Verneuil pour l'euro symbolique et prend en charge les frais de notaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
-    "001/2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "006/2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "008/2024 : porte sur une personne, compté sans objet ni résumé",
-    "008/2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "009/2024 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "008/2024 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

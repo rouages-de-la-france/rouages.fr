@@ -41,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à signer la nouvelle convention d’adhésion au service de médecine préventive du Centre de gestion de l’Allier, du 1er janvier au 31 décembre 2023.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -50,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’adjoint technique contractuel de 5 heures par semaine du 28 juin au 1er septembre 2023, remplacé ensuite par un poste de 12 heures par semaine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -59,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste contractuel d’adjoint administratif principal de 2ème classe, à 35 heures par semaine, du 17 juin 2023 au 16 juin 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -68,7 +80,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à réduire de 5 438,24 € à 4 579,94 € la régularisation des charges 2022 d’une société civile professionnelle locataire de la maison de santé.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -77,7 +93,11 @@
       "famille": 2,
       "resume": "Le conseil décide de vendre l’ancien tracteur tondeuse à une entreprise de motoculture pour 1 561,78 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -86,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil verse à l’école primaire Marlène JOBERT une subvention de 720 €, soit 15 € pour chacun des 48 élèves, pour une sortie scolaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -95,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’offrir deux places de cinéma à chaque élève de CM2 de l’école Marlène JOBERT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -104,19 +132,15 @@
       "famille": 7,
       "resume": "Le conseil modifie le règlement de l’accueil de loisirs « Les P’tites Canailles », qui ouvrira à 7 h 15 et aux enfants de Bert et de Montcombroux-les-Mines.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 9
     }
   ],
   "ecartes": [
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

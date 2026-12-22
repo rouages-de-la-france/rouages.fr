@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2013 du budget principal, avec un résultat de 325 192.81 € en fonctionnement et de - 415 145.83 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        3
+      ],
       "page": 2
     },
     {
@@ -136,7 +140,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -59,8 +59,12 @@
       "objet": "Approbation du budget primitif 2025",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        23,
+        2,
+        3
+      ],
       "page": 1
     },
     {
@@ -101,7 +105,6 @@
     }
   ],
   "ecartes": [
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
     "8 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "9 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "12 : porte sur une personne, compté sans objet ni résumé"

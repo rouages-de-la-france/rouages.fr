@@ -54,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil crée au 12 avril 2022 un budget rattaché « Photovoltaïques » pour l'installation et l'exploitation de centrales photovoltaïques sur la toiture du garage communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -72,7 +76,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le principe d'une subvention exceptionnelle de 1500 € à la société de chasse pour des travaux de rénovation de la cabane de chasse, propriété communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -81,7 +89,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le principe d'une subvention exceptionnelle de 1 500,00 € T.T.C. pour les fournitures des travaux de rénovation de la cabane de chasse, sur un devis de 2 061,95 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -90,7 +102,11 @@
       "famille": 6,
       "resume": "Le conseil arrête les résultats du compte administratif de l'exercice 2021 du lotissement, déclare le compte de gestion sans observation ni réserve et affecte 112 051.35 au compte 002.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -99,7 +115,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 du lotissement, équilibré en recettes et en dépenses à 250 066.68 Euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -108,7 +128,11 @@
       "famille": 6,
       "resume": "Le conseil arrête les résultats du compte administratif de l'exercice 2021, déclare le compte de gestion sans observation ni réserve et affecte 22 814.28 au compte 002.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -117,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022, équilibré en recettes et en dépenses à 71 437.34 Euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -126,7 +154,11 @@
       "famille": 6,
       "resume": "Le conseil arrête les résultats du compte administratif de l'exercice 2021, déclare le compte de gestion sans observation ni réserve et affecte 69 646.19 au compte 1068 et 494 883.11 au compte 002.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -135,7 +167,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 de la commune, équilibré en recettes et en dépenses à 2 337 742.30 Euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -144,20 +180,13 @@
       "famille": 0,
       "resume": "Le conseil attribue les lots n°1, 2, 4, 6, 8, 9, 10 et 11 du marché de travaux d'aménagement d'un bâtiment en Tiers-Lieu, dont le gros oeuvre pour 140 846,43 € H.T. et la plomberie pour 117 597,00 € H.T., et déclare infructueux les lots n°3, 5 et 7.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 13
     }
   ],
-  "ecartes": [
-    "DE_2022_13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_16 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_17 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_18 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_19 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_20 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_22 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2022_23 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE2022_70 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

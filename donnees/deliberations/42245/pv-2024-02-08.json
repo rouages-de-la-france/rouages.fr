@@ -15,11 +15,13 @@
       "famille": 6,
       "resume": "Le conseil exonère à 100% de taxe foncière sur les propriétés bâties les logements neufs satisfaisant aux critères de performance énergétique et environnementale fixés par le code général des impôts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "DE_2024_005 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

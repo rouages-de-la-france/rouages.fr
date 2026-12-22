@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2011 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -141,7 +145,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à faire valoir son droit de préemption sur le bâtiment situé 12 rue de la République ; un bail précaire pourrait être conclu avec une particulière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        1
+      ],
       "page": 1
     },
     {
@@ -308,8 +316,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]

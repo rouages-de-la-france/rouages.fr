@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -47,7 +51,6 @@
     }
   ],
   "ecartes": [
-    "D20260220-01 : porte sur une personne, compté sans objet ni résumé",
-    "D20260220-01 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260220-01 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

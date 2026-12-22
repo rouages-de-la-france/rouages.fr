@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2026 à 31.21 % pour la taxe foncière sur les propriétés bâties, 54.65 % sur les propriétés non bâties et 6.25 % pour la taxe d’habitation sur les résidences secondaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2026, à 711 172.14 € en fonctionnement et 1 134 486,77 € en investissement, et autorise le maire à des virements de crédits de chapitre à chapitre dans la limite de 7.50 % des dépenses réelles de chaque section, hors dépenses de personnel.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -50,8 +58,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "20260420026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260420027 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

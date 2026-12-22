@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite auprès de la Communauté de Communes Entr'Allier Besbre et Loire des fonds de concours pour sept opérations, pour un montant total de 20 631,09 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil institue la taxe sur la vacance des locaux d'habitation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -59,7 +67,11 @@
       "famille": 2,
       "resume": "Le conseil approuve une nouvelle offre de rachat du mobilier de « La Musette » pour 5 500,00 € TTC et demande le règlement des loyers impayés de février à août 2026, pour 2 489,97 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -73,9 +85,6 @@
     }
   ],
   "ecartes": [
-    "41/26 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "42/26 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "44/26 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

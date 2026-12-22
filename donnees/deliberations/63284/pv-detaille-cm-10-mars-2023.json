@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil se prononce favorablement pour une 6ème dérogation au repos dominical, le 31 décembre 2023, en complément de celles arrêtées le 06 octobre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        4,
+        1
+      ],
       "page": 5
     },
     {
@@ -241,7 +245,6 @@
     "DL20230310-003 : porte sur une personne, compté sans objet ni résumé",
     "DL20230310-004 : numéro absent de la lecture de Tesseract, retiré",
     "DL20230310-004 : porte sur une personne, compté sans objet ni résumé",
-    "DL 20230310-005 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DL20230310-018 : numéro absent de la lecture de Tesseract, retiré",
     "DL20230310-018 : porte sur une personne, compté sans objet ni résumé",
     "DL20230310-019 : numéro absent de la lecture de Tesseract, retiré",

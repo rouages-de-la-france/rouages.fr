@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 1% les taxes directes locales pour 2025 : 34,15 % pour le foncier bâti, 35,90 % pour le non bâti et 10,06 % pour la taxe d'habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        1
+      ],
       "page": 2
     },
     {
@@ -64,7 +68,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

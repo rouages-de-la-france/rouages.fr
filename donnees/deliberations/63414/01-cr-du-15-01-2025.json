@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la proposition de verser une participation de 300 € au fonds de concours spécifique pour l’île de Mayotte.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        4,
+        3
+      ],
       "page": 13
     },
     {
@@ -82,7 +86,5 @@
       "page": 15
     }
   ],
-  "ecartes": [
-    "DE_2025_07 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

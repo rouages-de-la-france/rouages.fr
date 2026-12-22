@@ -93,7 +93,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les conditions du transfert des zones d'activité économique non aménagées à la communauté de communes Entr'Allier Besbre et Loire, qui acquiert les terrains des communes au tarif de 0,90 € le mètre carré.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -102,13 +106,15 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

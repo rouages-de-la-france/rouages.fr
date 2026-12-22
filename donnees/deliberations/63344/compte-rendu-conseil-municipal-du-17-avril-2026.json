@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil vote le déplacement de la borne de recharge électrique, dont le nouvel emplacement retenu est le parking du restaurant communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        3
+      ],
       "page": 6
     },
     {
@@ -113,7 +117,6 @@
     "2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "8 : intitulé introuvable dans la lecture de Tesseract, retiré",
     "12-2 : numéro absent de la lecture de Tesseract, retiré",
-    "12-2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "12-5 : numéro absent de la lecture de Tesseract, retiré"
   ]
 }

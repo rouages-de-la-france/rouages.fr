@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil accepte de mettre à niveau le tampon situé au carrefour de la RD45 et de la Route de la Voisinée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        4
+      ],
       "page": 5
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil choisit un chauffage électrique pour les appartements du Multiservices.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 5
     },
     {
@@ -146,8 +154,6 @@
     }
   ],
   "ecartes": [
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

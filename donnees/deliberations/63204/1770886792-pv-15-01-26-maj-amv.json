@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de déclaration de projet n°2 du PLUi, pour un stockage d'électricité par batteries à Malintrat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        1
+      ],
       "page": 7
     },
     {
@@ -100,7 +104,5 @@
       "page": 13
     }
   ],
-  "ecartes": [
-    "4_26 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

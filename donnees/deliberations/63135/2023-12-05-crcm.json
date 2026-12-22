@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil instaure la prime forfaitaire de pouvoir d'achat pour les agents publics de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        0
+      ],
       "page": 3
     },
     {
@@ -83,7 +87,6 @@
     }
   ],
   "ecartes": [
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

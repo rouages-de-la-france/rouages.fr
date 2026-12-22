@@ -41,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le règlement intérieur de l'accueil de loisirs périscolaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,7 +54,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la constitution d'une servitude de vue entre la parcelle communale AA 70 et la parcelle privée AA 68, pour quatre baies vitrées de la nouvelle crèche, et autorise le maire à signer l'acte.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -59,13 +67,13 @@
       "famille": 6,
       "resume": "Le conseil demande à la communauté de communes Saint-Pourçain-Sioule Limagne une subvention de 9 018 € (34,68 %) pour l'acquisition d'une tondeuse frontale à 26 000 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "3-05/05/82025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "4-05/05/2025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "5-05/05/2025 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

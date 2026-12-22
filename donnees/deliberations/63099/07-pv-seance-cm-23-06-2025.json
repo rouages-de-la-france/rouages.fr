@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accorde sa garantie à hauteur de 40 %, soit 346 887,60 € en principal, pour un prêt PLUS de 867 219 € souscrit par Auvergne Habitat auprès de la Caisse des dépôts et consignations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        3
+      ],
       "page": 5
     },
     {
@@ -164,7 +168,6 @@
     }
   ],
   "ecartes": [
-    "2025-017 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2025-022 : l'intitulé nomme quelqu'un, retiré",
     "2025-022 : le résumé nomme quelqu'un, retiré"
   ]

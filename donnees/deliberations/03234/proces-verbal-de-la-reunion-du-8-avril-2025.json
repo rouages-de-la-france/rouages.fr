@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil municipal vote le budget primitif 2025 du lotissement Les Châtaigniers : en investissement 19 226,63 € en dépenses et 35 100,00 € en recettes, en fonctionnement 52 536,34 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -78,15 +86,16 @@
       "famille": 6,
       "resume": "Le conseil municipal vote le budget primitif 2025 de la commune à 313 221,19 € en investissement et 528 746,01 € en fonctionnement, en dépenses et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
   "ecartes": [
     "DEL2025_20 : numéro absent de la lecture de Tesseract, retiré",
-    "DEL2025_22 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "DEL2025_22 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2025_24 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2025_27 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2025_22 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

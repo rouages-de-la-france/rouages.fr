@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide de retenir la candidature de la Poste, pour un montant de 780 € H.T., pour l'accompagnement sur la numérotation des rues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        1
+      ],
       "page": 3
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

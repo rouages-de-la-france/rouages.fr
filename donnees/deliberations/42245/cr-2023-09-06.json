@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil accorde aux familles domiciliées à Vêtre-sur-Anzon qui en font la demande une aide au financement de la cantine scolaire pour l’année scolaire 2022-2023, au titre des frais engagés supérieurs à 3.00€ par repas.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,13 +28,15 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "DE_2023_048 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_049 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2023_049 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2023_049 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

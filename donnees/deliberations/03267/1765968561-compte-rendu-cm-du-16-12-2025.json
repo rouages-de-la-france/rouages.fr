@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas modifier la redevance d’assainissement pour 2026 : 100 € HT de partie fixe et 0.95 € HT/m³ de partie variable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil autorise, à titre gratuit, le stationnement de la société « La Taverne » sur le domaine public pour la vente de pizzas, tous les jeudis de 16h30 à 22h00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,14 +59,15 @@
       "famille": 3,
       "resume": "Le conseil décide de souscrire au contrat collectif MNT prévoyance à compter du 1er janvier 2026 et de verser une participation mensuelle de 18.45€ brut, soit 15€ net, à tout agent qui y souscrit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "251216-035 : porte sur une personne, compté sans objet ni résumé",
-    "251216-036 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "251216-037 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "251216-038 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "251216-035 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

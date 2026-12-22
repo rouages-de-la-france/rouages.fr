@@ -50,8 +50,12 @@
       "objet": "Conseil Jeunes - Pumptrack",
       "famille": 6,
       "resume": "Le conseil rejette la proposition de mettre une subvention de 10 000 € sur l'achat d'un Pumptrack.",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        3,
+        7,
+        2
+      ],
       "page": 5
     },
     {
@@ -83,7 +87,6 @@
     }
   ],
   "ecartes": [
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré",
     "11 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "12 : porte sur une personne, compté sans objet ni résumé",
     "13 : porte sur une personne, compté sans objet ni résumé"

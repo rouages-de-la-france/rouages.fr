@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil décide de faire valoir son droit de préemption et d'acquérir les parcelles AB n° 189 et 190, Le Bourg Est, d'une superficie totale de 2a 53ca.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        4
+      ],
       "page": 1
     },
     {
@@ -101,7 +105,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",

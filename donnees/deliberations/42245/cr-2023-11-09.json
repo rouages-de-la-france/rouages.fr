@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil statue favorablement sur l’admission en non-valeur de créances pour un total de 119,30€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil fixe le repos compensateur des agents techniques appelés pour le déneigement hors temps de travail : ½ journée du lundi au vendredi, 1 jour les samedi, dimanche ou jour férié, 2 heures la nuit en semaine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le lot 7 « Plâtrerie - Peinture » de la terrasse du restaurant communal à une entreprise de Noirétable pour 2821.75€ HT, en remplacement de l’entreprise retenue auparavant.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 4,
       "resume": "Le conseil refuse d’adhérer à l’Association des Communes forestières de la Loire, dont la cotisation est de 257.25 euros.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        15,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,7 +67,11 @@
       "famille": 0,
       "resume": "Le conseil refuse l’achat d’un balai ramasseur pour les agents techniques, au prix TTC de 599,00 euros.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        7,
+        7
+      ],
       "page": 3
     },
     {
@@ -60,7 +80,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de l’entreprise Astrée sols pour la rénovation des sols du logement communal situé au 20 rue du Granit, pour 2701.54€ TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -74,12 +98,6 @@
     }
   ],
   "ecartes": [
-    "DE_2023_055 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_056 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_057 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_058 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_059 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_060 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

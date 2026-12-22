@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil reporte le résultat de 158 218.72 € en section de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        1
+      ],
       "page": 3
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "4 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

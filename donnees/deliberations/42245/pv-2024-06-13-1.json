@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte d'acquérir un nouveau véhicule utilitaire pour les services techniques municipaux et fixe la dépense à 9 500 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,13 +28,15 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        1
+      ],
       "page": 2
     }
   ],
   "ecartes": [
-    "DE_2024_025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_026 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2024_026 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2024_026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

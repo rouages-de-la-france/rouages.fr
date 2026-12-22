@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la demande de permis de construire pour la mise hors d'eau et hors d'air du bâtiment « Les Forges Mondière ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 7
     },
     {
@@ -254,7 +258,6 @@
     }
   ],
   "ecartes": [
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "10 : porte sur une personne, compté sans objet ni résumé",
     "25 : porte sur une personne, compté sans objet ni résumé",
     "27 : l'intitulé nomme quelqu'un, retiré"

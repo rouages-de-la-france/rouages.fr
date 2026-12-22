@@ -28,7 +28,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -37,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -46,7 +54,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -55,18 +67,18 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
   "ecartes": [
     "DE_2026_014 : le résumé nomme quelqu'un, retiré",
-    "DE_2026_014 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_015 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_015 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_016 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_016 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_017 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_017 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_017 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

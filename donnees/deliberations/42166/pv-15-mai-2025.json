@@ -63,11 +63,13 @@
       "famille": 7,
       "resume": "Le conseil renouvelle pour 6 ans, avec la nouvelle convention, l’adhésion au service d’assistance à la gestion énergétique du SIEL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "2025-016 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

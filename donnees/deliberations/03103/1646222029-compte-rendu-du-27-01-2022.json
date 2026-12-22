@@ -54,7 +54,11 @@
       "famille": 4,
       "resume": "Le conseil limite la délégation du maire en matière de marchés publics aux marchés de travaux, de fournitures et de services d'un montant inférieur à 30 000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        0
+      ],
       "page": 15
     },
     {
@@ -63,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 1 200 € à la coopérative scolaire de l'école Marlène JOBERT pour un séjour à Paris des élèves de CM1 et CM2, sous réserve de sa réalisation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -72,7 +80,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 17
     },
     {
@@ -94,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil crée le programme d'investissement n° 590 pour la chaudière de l'école primaire et ouvre 16 600 € de crédits avant le vote du budget 2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 19
     },
     {
@@ -103,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil ajoute 11 400 € de crédits au programme n° 588 « Dégâts des eaux au CSC » avant le vote du budget 2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 19
     },
     {
@@ -112,7 +132,11 @@
       "famille": 7,
       "resume": "Le conseil confie par convention au Syndicat de la Vallée de la Besbre l'entretien, la pose, la réparation et le remplacement des poteaux et bouches d'incendie, pour 37 € HT par an et par équipement en 2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 19
     },
     {
@@ -121,7 +145,11 @@
       "famille": 7,
       "resume": "Le conseil modifie le règlement de l'accueil de loisirs « Les P'tites Canailles » pour y admettre, après le soutien scolaire et pour 4 €, les enfants de Bert et de Montcombroux-les-Mines qui empruntent les transports scolaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 21
     },
     {
@@ -130,7 +158,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'acquérir auprès d'une entreprise la parcelle AL 583 pour 22 240 €, sous réserve qu'une société obtienne le permis de construire et réalise une résidence pour seniors dans un délai raisonnable.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 21
     },
     {
@@ -139,7 +171,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 21
     },
     {
@@ -148,7 +184,11 @@
       "famille": 2,
       "resume": "Le conseil décide de poursuivre la procédure d'intégration de deux chemins dans la voirie communale, à la suite d'une enquête auprès des propriétaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 22
     },
     {
@@ -157,7 +197,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'adjoint technique de 24 heures mensuelles à compter du 15 avril 2022 pour tenir le camping municipal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 23
     },
     {
@@ -166,24 +210,16 @@
       "famille": 2,
       "resume": "Le conseil met le logement du camping à la disposition de l'agent qui sera chargé de sa gestion, pour un loyer mensuel de 246 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 23
     }
   ],
   "ecartes": [
-    "page 15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 16 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 17 : porte sur une personne, compté sans objet ni résumé",
-    "page 17 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 19 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 19 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 19 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 21 : porte sur une personne, compté sans objet ni résumé",
-    "page 21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 22 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 23 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 23 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 21 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

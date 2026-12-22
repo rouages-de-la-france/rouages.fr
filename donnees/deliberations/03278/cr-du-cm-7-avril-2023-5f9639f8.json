@@ -67,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2022, avec un résultat de clôture de 65 624,79 € en investissement et de 37 361,96 € en fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -110,7 +114,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "14/2023 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

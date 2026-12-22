@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        1
+      ],
       "page": 4
     },
     {
@@ -42,13 +46,15 @@
       "famille": 7,
       "resume": "Le conseil décide de retenir un enrobé rouge pour le réaménagement devant la mairie, moyennant un surcoût de 4500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

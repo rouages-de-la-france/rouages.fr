@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à confirmer la sélection des entreprises et à signer les contrats des lots 3, 5 à 13 et 16 du marché de construction d’un Espace Communal Multiservices, dont 329 965.41 € H.T pour le lot 5.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil valide l’attribution, pour les fêtes de fin d’année, d’un bon d’achat ou d’un colis d’une valeur de 30 € aux habitants âgés de 70 ans et plus, soit 59 personnes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,13 +50,13 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention exceptionnelle de 100€ à l’association FA SI LA JOUER pour un élève et autorise le maire à signer une nouvelle convention avec l’association.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        6,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
-  "ecartes": [
-    "2024/52 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/53 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/54 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

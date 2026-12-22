@@ -150,7 +150,11 @@
       "famille": 1,
       "resume": "Le conseil désapprouve la modification n°1 du plan local d'urbanisme.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        8,
+        8
+      ],
       "page": 18
     },
     {
@@ -199,7 +203,5 @@
       "page": 24
     }
   ],
-  "ecartes": [
-    "24/074 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

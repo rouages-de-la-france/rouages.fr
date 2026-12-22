@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de la réhabilitation de l’ensemble immobilier « Défi mode », d’un coût de 6 576 425,83 € HT, et autorise le maire à solliciter de la Région une subvention de 400 000,00 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        6
+      ],
       "page": 17
     },
     {
@@ -172,7 +176,5 @@
       "page": 26
     }
   ],
-  "ecartes": [
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil adopte la participation de la commune aux travaux annexes à l'enfouissement des réseaux, tels que l'éclairage communal, pour un montant estimé de 8 800 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        1
+      ],
       "page": 2
     },
     {
@@ -92,7 +96,6 @@
     }
   ],
   "ecartes": [
-    "7 : décompte des voix absent de la lecture de Tesseract, retiré",
     "14 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

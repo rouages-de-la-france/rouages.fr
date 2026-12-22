@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement du programme 287 « Logements passifs la Chana » et autorise le maire à demander les subventions auprès de l’Etat (DSIL), de la Région et du Département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -164,7 +168,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",

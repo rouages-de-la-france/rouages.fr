@@ -395,7 +395,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        2
+      ],
       "page": 11,
       "seance": "2021-04-12"
     },
@@ -515,7 +519,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de SCoT de la Communauté de Communes Saint-Pourçain Sioule Limagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 17,
       "seance": "2021-09-10"
     },
@@ -605,10 +613,8 @@
     "2021-32 : numéro absent de la lecture de Tesseract, retiré",
     "2021-33 : numéro absent de la lecture de Tesseract, retiré",
     "page 11 : porte sur une personne, compté sans objet ni résumé",
-    "page 11 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 14 : porte sur une personne, compté sans objet ni résumé",
     "2021-36 : porte sur une personne, compté sans objet ni résumé",
-    "2021-40 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2021-41 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

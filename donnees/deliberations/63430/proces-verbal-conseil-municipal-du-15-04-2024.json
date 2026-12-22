@@ -258,7 +258,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'autorisation de programme et les crédits de paiement pour la requalification du groupe scolaire G. Sand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        2
+      ],
       "page": 23
     },
     {
@@ -312,7 +316,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'autorisation de programme et les crédits de paiement du budget annexe ANRU pour les aménagements d'ensemble.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        2,
+        6
+      ],
       "page": 25
     },
     {
@@ -330,7 +338,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2024 : 16.91% pour la taxe d'habitation sur les résidences secondaires et les locaux vacants, 51.54 % pour le foncier bâti et 108.89% pour le foncier non-bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        2,
+        6
+      ],
       "page": 26
     },
     {
@@ -488,9 +500,6 @@
     }
   ],
   "ecartes": [
-    "23.5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "24.1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "25 : décompte des voix absent de la lecture de Tesseract, retiré",
     "31 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "32 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "33 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"

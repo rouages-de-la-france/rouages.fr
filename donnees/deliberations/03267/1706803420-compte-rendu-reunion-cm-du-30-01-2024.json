@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la redevance d'assainissement, dès l'année 2024, à 100 € HT pour la partie fixe et 0.95 € HT/m³ pour la partie variable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -102,7 +106,6 @@
   ],
   "ecartes": [
     "240130-004 : porte sur une personne, compté sans objet ni résumé",
-    "240130-007 : porte sur une personne, compté sans objet ni résumé",
-    "240130-008 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "240130-007 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

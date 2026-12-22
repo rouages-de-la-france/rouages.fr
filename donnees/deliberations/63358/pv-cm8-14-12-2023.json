@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,13 +28,15 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de l'installation d'une centrale photovoltaïque de 9 kWc sur les garages municipaux, d'un total de 17 780 € HT, et charge le maire de demander une subvention au Département, prévue pour 5 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "D14122023-01 : porte sur une personne, compté sans objet ni résumé",
-    "D14122023-01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D14122023-02 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D14122023-01 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

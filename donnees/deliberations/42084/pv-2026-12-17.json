@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet de rénovation du bâtiment de la mairie annexe de L'Hôpital-sous-Rochefort, comprenant 3 logements communaux et les locaux de la mairie annexe, estimé à 59 334,35 € HT, sous réserve de l'obtention de la majorité des subventions sollicitées auprès de l'Etat, de la Région, du Département, du SIEL et de Loire Forez agglomération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -24,12 +28,13 @@
       "famille": 6,
       "resume": "Le conseil sollicite des subventions du Conseil Départemental de La Loire dans le cadre des enveloppes de solidarité 2027, pour des travaux de 18 898,00 € HT à Débats-Rivière-d'Orpra, 18 571,24 € HT à Saint-Laurent-Rochefort et 12 079,25 € HT à L'Hôpital-sous-Rochefort.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "DE_2026_086 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_087 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

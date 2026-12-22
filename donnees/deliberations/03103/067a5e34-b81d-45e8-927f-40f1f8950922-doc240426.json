@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        2
+      ],
       "page": 5
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer deux avenants au lot n° 07 du marché d’agrandissement de l’accueil de loisirs, l’un pour la pose de carrelage dans l’escalier et sur le palier, l’autre pour le changement de numéro de SIRET et d’adresse de l’entreprise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        2
+      ],
       "page": 6
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la communauté de communes EABL une convention d’occupation temporaire du domaine public pour un espace d’environ 50 m² dans le parc du Plessis, destiné à un jardin de lecture.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil adhère à la convention de participation « Prévoyance » du Centre de gestion de l’Allier avec Malakoff Humanis Prévoyance et Diot Siaci, et maintient la participation de la commune à 7 € brut par agent et par mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -51,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil adhère à la convention de participation « Santé » du Centre de gestion avec le Groupe VYV, MNT, MGEN, et institue une participation de 15 € brut par agent et par mois à compter du 1er mai 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -60,17 +80,15 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs à compter du 1er avril 2026 : à la suite d’avancements de grade, un poste administratif et quatre postes techniques à 35 heures sont remplacés par des postes du grade supérieur.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 12
     }
   ],
   "ecartes": [
-    "page 5 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 11 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 12 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -15,11 +15,13 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à recruter des agents contractuels, dans les conditions de l’article L.332-13 du Code général de la fonction publique, pour remplacer des agents momentanément indisponibles.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "2026-04-09 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

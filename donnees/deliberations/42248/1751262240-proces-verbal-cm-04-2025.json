@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la répartition des 27 sièges du conseil de la Communauté de Communes du Pays d’Urfé à compter du prochain renouvellement des conseils municipaux, dont 6 pour Saint Just en Chevalet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        2
+      ],
       "page": 3
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

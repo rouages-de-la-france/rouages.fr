@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte financier unique 2024 du service assainissement, avec un résultat global de 6 183.81.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 600.00 en réserve et reporte 6 183.81 en fonctionnement et un déficit d'investissement de 600.00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte financier unique 2024 du budget annexe bar-restaurant, avec un résultat global de 14 068.97.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil reporte en fonctionnement le résultat de 14 068.97 du budget annexe bar-restaurant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte financier unique 2024 du budget commune, avec un résultat global de - 8 634.50.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil reporte un déficit de fonctionnement de 1 345.80 et un déficit d'investissement de 7 288.70.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil contracte auprès du Crédit Agricole Centre France un emprunt de 200 000 Euros sur 15 ans au taux fixe de 3.66 % pour financer les travaux de voiries communales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -78,7 +106,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le transfert de l'organisation du Service Public de la Petite Enfance à la Communauté de communes et approuve la modification de ses statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -87,7 +119,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord pour que la Communauté de communes adhère au Pôle Métropolitain Clermont Vichy Auvergne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -109,15 +145,5 @@
       "page": 11
     }
   ],
-  "ecartes": [
-    "250311-004 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-005 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-006 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-007 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-008 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-009 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-010 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-011 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250311-012 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

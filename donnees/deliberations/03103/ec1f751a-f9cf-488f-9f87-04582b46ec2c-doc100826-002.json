@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 800 € au Comité des Fêtes, récemment créé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil annule et remplace sa délibération du 5 juin 2026 et fixe le tarif des repas servis à l'école primaire à 4,50 € l'unité à compter du 20 août 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,13 +41,13 @@
       "famille": 1,
       "resume": "Le conseil approuve le dépôt d'une observation au registre dématérialisé de l'enquête publique du PLUi de la Communauté de Communes Entr'Allier, Besbre et Loire, portant sur le zonage de plusieurs parcelles et secteurs, et demande qu'elle soit prise en compte avant la validation définitive du document.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le transfert anticipé de la compétence assainissement collectif à Charlieu Belmont Communauté au 1er janvier 2025 et s'engage à respecter le principe du transfert des résultats du budget annexe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil attribue des subventions, dont 1 120 € à Familles rurales de Jarnosse pour le transport scolaire de 28 élèves et 250 € au groupement départemental de lutte contre les rats musqués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la convention cadre du Centre de gestion de la Loire pour les services facultatifs de secrétaire de mairie itinérant, d'intérim et de portage salarial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -55,9 +67,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "2024/14 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/16 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

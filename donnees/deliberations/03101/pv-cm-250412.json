@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2025, dont la section d'investissement s'élève à 4 152 816,52 €, équilibrée avec un emprunt de 2 000 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        3
+      ],
       "page": 15
     },
     {
@@ -92,7 +96,6 @@
     }
   ],
   "ecartes": [
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
     "12 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'avenant n°3 à la convention d'adhésion au service hygiène et sécurité du Centre de Gestion de la Fonction Publique Territoriale de l'Allier, avec une cotisation additionnelle au taux de 0,18 % à compter du 1er janvier 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -42,12 +46,13 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de Cosoluce pour l'hébergement SaaS de la gamme COLORIA, incluant un abonnement annuel et une mise en service, pour un montant total de 1 383.04 € HT soit 1 659.65 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "260122-01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260122-04 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

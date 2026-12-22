@@ -186,7 +186,11 @@
       "famille": 6,
       "resume": "Le conseil porte l’autorisation de programme des travaux de la toiture des Forges Mondière de 933 911,49 euros à 935 131,17 euros TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        6
+      ],
       "page": 25
     },
     {
@@ -195,7 +199,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°5 du budget principal, pour 5 000,00 € en fonctionnement et 32 809,34 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        6
+      ],
       "page": 26
     },
     {
@@ -267,7 +275,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire, en attendant le vote du budget primitif 2026, à mandater les dépenses d’investissement du budget principal dans la limite du quart des crédits inscrits au budget 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        6
+      ],
       "page": 34
     },
     {
@@ -285,7 +297,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire, en attendant le vote du budget primitif 2026, à mandater les dépenses d’investissement du budget annexe ANRU dans la limite du quart des crédits inscrits au budget 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        6
+      ],
       "page": 37
     },
     {
@@ -353,10 +369,6 @@
     }
   ],
   "ecartes": [
-    "13 : porte sur une personne, compté sans objet ni résumé",
-    "20 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "29 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "31 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "13 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

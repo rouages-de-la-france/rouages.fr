@@ -15,11 +15,13 @@
       "famille": 4,
       "resume": "Le conseil décide de fixer à 5 le nombre d’adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "17/2026 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

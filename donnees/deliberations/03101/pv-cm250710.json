@@ -69,11 +69,13 @@
       "famille": 0,
       "resume": "Le conseil approuve l'adhésion à la centrale d'achat du syndicat Val d'Oise Numérique, avec une cotisation annuelle de 7 % des achats de l'année précédente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        2,
+        3
+      ],
       "page": 13
     }
   ],
-  "ecartes": [
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser 18 000,00 € à l’association de cantine scolaire et approuve le montant 2024 des charges du personnel, de 26 069,17 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2025 aux associations, dont 2 000,00 € au Sou des Ecoles et 800,00 € au Club sportif des hautes chaumes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le réaménagement de la place du plâtre, estimé à 190 302,00 € de travaux, et sollicite une subvention au titre de la DETR.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil mandate le CDG42 pour mener la mise en concurrence en vue d’une convention de participation sur le risque « santé ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +67,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le transfert à Loire Forez agglomération des biens nécessaires à l’eau potable, avec un résultat global de clôture de 190 720,61€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -60,7 +80,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la création de pistes forestières sur Chorsin, sollicite une aide de la Région et mandate le CNPF pour le dossier.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -69,7 +93,11 @@
       "famille": 7,
       "resume": "Le conseil s’engage à entretenir la piste forestière de Chorsin pendant une durée de 5 ans.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -78,18 +106,13 @@
       "famille": 2,
       "resume": "Le conseil approuve la constitution de servitudes pour les réseaux existants sur la parcelle B 1618, dont une partie est en cours d’acquisition par une entreprise.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

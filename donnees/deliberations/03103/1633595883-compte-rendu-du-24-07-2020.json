@@ -54,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la pose de prises de courant rue du 08 Mai et vers le centre socioculturel et en demande la réalisation au Syndicat Départemental d'Énergie de l'Allier, avec une participation communale de 1 106 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -76,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2020 de l'assainissement, équilibré à 226 295,33 € en investissement et à 107 221,15 € en fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -85,7 +93,11 @@
       "famille": 4,
       "resume": "À la demande de la sous-préfecture, le conseil redéfinit en 29 points les attributions qu'il délègue au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -94,7 +106,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -103,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 1 000 € TTC la taxe de raccordement au réseau d'assainissement collectif pour la rue Charnet.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -112,17 +132,15 @@
       "famille": 6,
       "resume": "Le conseil fixe à 600 € TTC la taxe de raccordement au réseau d'assainissement collectif pour la rue Georges Gallay.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 7 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

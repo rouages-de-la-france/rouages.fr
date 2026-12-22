@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -50,7 +54,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -59,7 +67,11 @@
       "famille": 8,
       "resume": "Le conseil institue une médaille de la Ville de Teilhède et en fixe le règlement d'attribution, avec 3 échelons pour l'ancienneté.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -68,7 +80,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -77,7 +93,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -112,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil décide de vendre au plus offrant, pour pièces, l'ancienne tondeuse autoportée de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -121,7 +145,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un avenant au contrat de balayage des rues avec la SEMERAP, qui porte le montant annuel hors taxes à 397,61 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -130,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le versement d'une subvention de 250€ au Département du Puy-de-Dôme au titre du Fonds Solidarité Logement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        0
+      ],
       "page": 14
     },
     {
@@ -154,17 +186,9 @@
   ],
   "ecartes": [
     "20260914-045 : porte sur une personne, compté sans objet ni résumé",
-    "20260914-045 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260914-046 : porte sur une personne, compté sans objet ni résumé",
     "20260914-047 : porte sur une personne, compté sans objet ni résumé",
-    "20260914-047 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260914-048 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260914-049 : porte sur une personne, compté sans objet ni résumé",
-    "20260914-049 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260914-050 : porte sur une personne, compté sans objet ni résumé",
-    "20260914-050 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260914-053 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260914-054 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260914-055 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "20260914-050 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

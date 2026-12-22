@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la convention par laquelle la société EE Agrisolaire 04 verse à la commune 11 000 € par an, dès le démarrage des travaux d'une centrale photovoltaïque, pour l'usage de chemins ruraux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "DEL2025_35 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

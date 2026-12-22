@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la cession au SIVOM de la Vallée de la Besbre, pour l’euro symbolique, de la parcelle AX 33 de 484 m², sur laquelle se trouve un réservoir d’eau potable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite, pour l’agrandissement de l’accueil de loisirs estimé à 261 321,75 € HT, une subvention de 130 661 € au titre de la DETR 2024 et une de 78 397 € auprès du Conseil départemental de l’Allier, et approuve le plan de financement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -33,13 +41,13 @@
       "famille": 6,
       "resume": "Le conseil décide de réaliser les travaux de voirie 2024 (place de la Guillotière et trottoirs de l’avenue Préveraud pour 27 113,75 € HT, voies communales des Padeliers et des Maréchaux pour 60 192 € HT) et sollicite des subventions auprès de la communauté de communes Entr’ Allier Besbre et Loire et du Conseil départemental de l’Allier.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

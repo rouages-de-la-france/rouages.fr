@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve la décision modificative numéro 1 du budget « lotissement les Rapeaux », de - 1 000,00 € en dépenses et en recettes d’investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Approuve l’octroi au comité des fêtes d’une subvention exceptionnelle de 1 500 € pour les 80 ans de l’association, en plus de la prise en charge du feu d’artifice.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +67,11 @@
       "famille": 7,
       "resume": "Approuve les nouveaux devis de réfection du chemin des Vernières et du chemin de l’Adret, d’un total de 6 132,50 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -60,7 +80,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        3
+      ],
       "page": 4
     },
     {
@@ -69,7 +93,11 @@
       "famille": 2,
       "resume": "Accepte le maintien d’un passage par la parcelle A 794 aux propriétaires ou exploitants, habitants ou non de la section, pour accéder aux parcelles voisines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        2
+      ],
       "page": 4
     },
     {
@@ -78,7 +106,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        11,
+        0
+      ],
       "page": 4
     },
     {
@@ -87,7 +119,11 @@
       "famille": 5,
       "resume": "Approuve la convention de fourrière animale avec le domaine du Bost.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -101,19 +137,10 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

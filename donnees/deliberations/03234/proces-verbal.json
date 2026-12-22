@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve, à partir du 1er août 2025, la rétrocession partielle de la compétence communautaire sur les hébergements touristiques, avec la cession de la maison du Canal à la commune d’Avrilly pour 100 000 € et du gîte d’étape et des 12 mobil-homes à la commune de Pierrefitte-sur-Loire pour 150 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -37,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil municipal accepte l’adhésion au Centre Social et un financement de 2,20 € par habitant au titre de l’année 2025, et autorise le maire à signer la convention 2024/2027 ; la somme de 1 004,13 € sera versée au Centre Social.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,8 +59,6 @@
     }
   ],
   "ecartes": [
-    "DEL2025_28 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2025_29 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2025_30 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2025_28 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

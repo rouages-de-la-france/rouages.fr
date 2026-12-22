@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au retour à la semaine de 4 jours pour les maternelles et au maintien des 4,5 jours pour les élémentaires à la rentrée 2018, et approuve les horaires des écoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        4
+      ],
       "page": 2
     },
     {
@@ -191,7 +195,6 @@
     }
   ],
   "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "18 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

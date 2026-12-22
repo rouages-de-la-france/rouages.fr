@@ -87,7 +87,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -96,7 +100,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -105,7 +113,11 @@
       "famille": 7,
       "resume": "Le conseil nomme « allée Jean Jaurès » la rue reliant la rue du Commerce à la rue Jean Jaurès.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -114,7 +126,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de gardiennage avec l'EPF-SMAF Auvergne, qui met gratuitement la parcelle AD91 à disposition de la commune pour des études et des travaux, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 16
     }
   ],
@@ -129,10 +145,6 @@
     "2020-055 : porte sur une personne, compté sans objet ni résumé",
     "2020-056 : porte sur une personne, compté sans objet ni résumé",
     "2020-057 : porte sur une personne, compté sans objet ni résumé",
-    "2020-057 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-058 : porte sur une personne, compté sans objet ni résumé",
-    "2020-058 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-059 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-060 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2020-058 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -50,11 +50,13 @@
       "famille": 3,
       "resume": "Le conseil supprime un emploi d'adjoint technique territorial de 22 heures hebdomadaires et en crée un de 26.01 heures, à compter du 1er août 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "DE_2026_024 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

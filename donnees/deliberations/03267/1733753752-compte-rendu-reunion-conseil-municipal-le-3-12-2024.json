@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,13 +37,15 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas modifier la redevance d'assainissement pour l'année 2025 : 100 € HT de part fixe et 0.95 € HT/m³ de part variable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
   "ecartes": [
-    "241203-048 : porte sur une personne, compté sans objet ni résumé",
-    "241203-048 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "241203-049 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "241203-048 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -68,7 +68,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de la société Studio ID Clic, de 2 130 € TTC, pour la conception du plan de la commune et quatre panneaux d'affichage.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -101,7 +105,6 @@
   ],
   "ecartes": [
     "20250526022 : porte sur une personne, compté sans objet ni résumé",
-    "20250526025 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20250526026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

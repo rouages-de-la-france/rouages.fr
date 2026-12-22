@@ -114,7 +114,11 @@
       "famille": 5,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        6
+      ],
       "page": 2
     },
     {
@@ -239,8 +243,12 @@
       "objet": "Projet d’un parc agrivoltaïque privé sur la commune de LE DONJON",
       "famille": 7,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        2,
+        10,
+        2
+      ],
       "page": 4
     },
     {
@@ -264,9 +272,7 @@
   ],
   "ecartes": [
     "2022.11.17/010 : porte sur une personne, compté sans objet ni résumé",
-    "2022.11.17/011 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022.11.17/012 : porte sur une personne, compté sans objet ni résumé",
-    "2022.11.17/025 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022.11.17/025 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

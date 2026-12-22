@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "Le conseil s’en remet au rapport et aux conclusions du commissaire enquêteur sur le projet de six éoliennes à Saint-Ennemond et demande la stricte application des textes de protection de l’environnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        5
+      ],
       "page": 7
     },
     {
@@ -184,7 +188,6 @@
   "ecartes": [
     "2 : porte sur une personne, compté sans objet ni résumé",
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "10 : porte sur une personne, compté sans objet ni résumé",
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

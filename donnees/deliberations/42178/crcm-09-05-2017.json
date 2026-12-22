@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de réaliser des travaux d'aménagement des locaux destinés au cabinet infirmier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        2
+      ],
       "page": 4
     },
     {
@@ -65,7 +69,6 @@
     }
   ],
   "ecartes": [
-    "7 : porte sur une personne, compté sans objet ni résumé",
-    "7 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "7 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

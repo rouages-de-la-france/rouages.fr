@@ -15,11 +15,13 @@
       "famille": 2,
       "resume": "Approuve l’acquisition du fonds de commerce et de l’ensemble du matériel de la SAS « Cœur du Forez » pour un montant de 59 000,00 €, les frais liés étant à la charge de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

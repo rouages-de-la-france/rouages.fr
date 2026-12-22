@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture des commerces six dimanches de 2023, du 26 novembre au 31 décembre, et demande l'avis conforme de Montluçon Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        10,
+        2
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture de deux salons de coiffure de la galerie commerciale Auchan les 4, 11 et 18 décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        10,
+        2
+      ],
       "page": 4
     },
     {
@@ -73,8 +81,5 @@
       "page": 9
     }
   ],
-  "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

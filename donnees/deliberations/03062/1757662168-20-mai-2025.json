@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide de confier à l'EPF Auvergne le portage foncier de la parcelle E n° 258, une maison de bourg occupée par une collection d'horloges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        1,
+        5
+      ],
       "page": 1
     },
     {
@@ -73,7 +77,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "2025 – 31 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

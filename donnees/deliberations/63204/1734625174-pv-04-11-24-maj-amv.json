@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil refuse une subvention à l'association « Les Bougnats au Maroc 4RL » pour sa participation au 4L Trophy.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        13,
+        1
+      ],
       "page": 20
     },
     {
@@ -159,14 +163,16 @@
       "famille": 6,
       "resume": "Le conseil refuse une subvention à l'association des Pompiers Humanitaires pour son intervention en Espagne après des inondations.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        10,
+        3
+      ],
       "page": 20
     }
   ],
   "ecartes": [
     "32-24 : porte sur une personne, compté sans objet ni résumé",
-    "38-24 : porte sur une personne, compté sans objet ni résumé",
-    "page 20 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 20 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "38-24 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

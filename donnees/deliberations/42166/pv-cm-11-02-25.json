@@ -41,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil vote le mandatement du centre de gestion de la Loire afin de conclure une convention de participation relative au risque « Santé », à compter du 1er janvier 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil vote le renouvellement de la convention avec l'Etablissement Français du Sang pour le versement de la contribution à la « Pause A+ », à compter du 1er janvier 2025 pour une année, reconductible tacitement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -63,8 +71,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "2025/003 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2025/004 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à compter du 1er juillet 2024 la prime fixe annuelle à 26,00 € HT et la consommation à 1,20 € HT par mètre cube d'eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        2
+      ],
       "page": 2
     },
     {
@@ -91,7 +95,5 @@
       "page": 7
     }
   ],
-  "ecartes": [
-    "22/24 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

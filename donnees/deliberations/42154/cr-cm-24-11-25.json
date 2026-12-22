@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil choisit de nommer l’étang de Néronde « Étang de la Grand'Eau ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        1
+      ],
       "page": 3
     },
     {
@@ -129,7 +133,6 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -67,12 +67,15 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion de soutien à la FNCCR pour maintenir l'organisation des services publics de réseaux à l'échelon territorial le plus pertinent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
   "ecartes": [
-    "2026-020 : porte sur une personne, compté sans objet ni résumé",
-    "2026-021 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2026-020 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

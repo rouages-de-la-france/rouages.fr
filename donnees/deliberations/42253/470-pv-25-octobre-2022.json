@@ -96,12 +96,15 @@
       "famille": 7,
       "resume": "Le conseil approuve l'extinction de l'éclairage public de 23H00 à 6H00 ; les travaux sont estimés à 3.054 €, dont 1.374 € à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        2
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "9 : porte sur une personne, compté sans objet ni résumé",
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "9 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

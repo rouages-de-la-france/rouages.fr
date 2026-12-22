@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        4
+      ],
       "page": 1
     },
     {
@@ -201,7 +205,6 @@
   ],
   "ecartes": [
     "2020_011 : porte sur une personne, compté sans objet ni résumé",
-    "2020_011 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2020_013 : porte sur une personne, compté sans objet ni résumé",
     "2020_014 : porte sur une personne, compté sans objet ni résumé",
     "2020_015 : porte sur une personne, compté sans objet ni résumé",

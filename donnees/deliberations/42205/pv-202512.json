@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable avec réserve au projet de classement des massifs forestiers à risque incendie sur le territoire communal, d’autres secteurs de la commune étant concernés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite une subvention du Département de la Loire au titre de la viabilité hivernale pour l’achat d’une saleuse, sur un devis de 9 275,00 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’acquisition de panneaux de signalisation lumineux et l’installation de barrières près de l’école, pour 27 266,70 € HT, et sollicite une subvention du Département de la Loire dans le cadre de l’enveloppe « Amende de police ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le dossier de subvention du comité des fêtes de Saint-Bonnet-le-Courreau dans le cadre du fond de soutien aux associations de Loire Forez agglomération et décide de le transmettre.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -56,10 +72,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "date de séance 2025-12-17 absente de la lecture de Tesseract, retirée"
   ]
 }

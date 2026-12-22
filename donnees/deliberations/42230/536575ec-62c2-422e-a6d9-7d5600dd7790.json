@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Attribue une subvention de 125 euros, versée en 2026, à l'association 3G Génération Gym Germanoise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        3
+      ],
       "page": 4
     },
     {
@@ -102,7 +106,6 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

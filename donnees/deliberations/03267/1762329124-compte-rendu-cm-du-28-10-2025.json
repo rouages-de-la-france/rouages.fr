@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil valide la nouvelle composition de l’assemblée de la Communauté de Communes Saint-Pourçain Sioule Limagne, à 86 membres, avec un représentant pour Saulcet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la signature de l’avenant n°1 à la convention d’assistance technique du conseil départemental, qui la prolonge jusqu’au 31 décembre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil valide le parcours VTT et Gravel de la Grande Traversée du Massif Central sur la commune et s’engage à entretenir et surveiller les chemins ruraux concernés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -56,9 +68,6 @@
     }
   ],
   "ecartes": [
-    "251028-029 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "251028-030 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "251028-031 : décompte des voix absent de la lecture de Tesseract, retiré",
     "251028-032 : décompte des voix absent de la lecture de Tesseract, retiré",
     "251028-033 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

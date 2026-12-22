@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le non renouvellement du bail TDF concernant l'antenne de Chirat et accepte la proposition de bail de TDF pour son implantation sur la parcelle ZN 44 « Le puy de Thé ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -73,7 +77,5 @@
       "page": 7
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil décide de commander une remorque auprès de AGRIDEP’SERVICE pour 1 600 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil fixe pour 2023 les mêmes taux que l’année précédente : 23.98 % pour la taxe foncière bâtie et 39.74 % pour la taxe foncière non bâtie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil attribue des subventions aux associations et autres personnes de droit privé pour un total de 11 070 €, provisionne 930 € pour des attributions ultérieures et inscrit 12 000€ à l’article 65748.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la neutralisation budgétaire de la dotation aux amortissements 2023 de l’attribution de compensation d’investissement 2022 sur le budget 2023.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -51,7 +67,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la dissolution du SIVU et autorise le maire à signer les documents relatifs à cette dissolution.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil approuve trois chèques de dons de 30 € chacun au profit de la commune, en remerciement du repas des aînés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’annulation de la délibération 2020-015 sur l’amortissement des biens de la commune, qui n’avait pas été mise en œuvre.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -78,7 +106,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la convention d’adhésion au service de médiation préalable obligatoire du Centre de Gestion de la Loire, dont le coût est de 400 € par recours au dispositif, avec 50 € par heure supplémentaire au-delà de 8 heures.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -91,14 +123,5 @@
       "page": 8
     }
   ],
-  "ecartes": [
-    "DE_2023_022 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_027 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_028 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_029 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

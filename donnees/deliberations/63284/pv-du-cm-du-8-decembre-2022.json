@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif du budget principal, équilibré à 9 775 372 € en fonctionnement et à 4 057 628 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        6
+      ],
       "page": 8
     },
     {
@@ -176,7 +180,6 @@
     "DL20221208-001 : numéro absent de la lecture de Tesseract, retiré",
     "DL20221208-008 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "DL20221208-009 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "DL20221208-011 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DL20221208-013 : numéro absent de la lecture de Tesseract, retiré",
     "DL20221208-015 : numéro absent de la lecture de Tesseract, retiré"
   ]

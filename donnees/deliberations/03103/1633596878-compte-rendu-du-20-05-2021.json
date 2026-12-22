@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -37,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil engage la procédure de déclaration d'utilité publique de l'aménagement de l'îlot Gacon/Poncet et la poursuite par expropriation des acquisitions qui n'ont pu aboutir à l'amiable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        0
+      ],
       "page": 2
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil crée le programme d'investissement n° 587 pour réparer les dégâts des eaux de la salle de musique et autorise un virement de crédits de 2 791 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -64,7 +76,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis d'une entreprise pour refaire la toiture du centre socioculturel, pour 75 607,16 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        1
+      ],
       "page": 5
     },
     {
@@ -172,7 +188,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 100 € à l'association Val Libre Culture et Patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        2
+      ],
       "page": 9
     },
     {
@@ -205,11 +225,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 9 : porte sur une personne, compté sans objet ni résumé",
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 9 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

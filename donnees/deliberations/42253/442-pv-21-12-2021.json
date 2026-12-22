@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil dissout le budget du lotissement communal au 31.12.2021 et transfère son déficit, de 42 582.31 €, au budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 1
     },
     {
@@ -42,12 +46,13 @@
       "famille": 4,
       "resume": "Le conseil autorise le versement d'une cotisation de 56.50 € à l'Association des Saint Léger de France et d'Ailleurs au titre de 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        1
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "5 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

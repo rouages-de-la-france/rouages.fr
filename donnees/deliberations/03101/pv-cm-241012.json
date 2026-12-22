@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture des commerces cinq dimanches en 2025 : le 30 novembre et les 7, 14, 21 et 28 décembre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        5
+      ],
       "page": 7
     },
     {
@@ -24,7 +28,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture de deux salons de coiffure les dimanches 1er, 8, 15, 22 et 29 décembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        5
+      ],
       "page": 8
     },
     {
@@ -46,8 +54,5 @@
       "page": 11
     }
   ],
-  "ecartes": [
-    "9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "10 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

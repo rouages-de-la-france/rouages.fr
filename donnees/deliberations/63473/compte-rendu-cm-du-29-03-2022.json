@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux des taxes foncières pour 2022, portés à 29,62 % pour le foncier bâti et 79,72 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        1
+      ],
       "page": 6
     },
     {
@@ -128,7 +132,6 @@
     }
   ],
   "ecartes": [
-    "2022/2903/09 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2022/2903/13 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

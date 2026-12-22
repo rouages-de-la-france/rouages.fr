@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve un complément d'éclairage de l'église par le SIEL, pour 4 732 € HT de travaux et une participation de la commune de 2 650 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        5
+      ],
       "page": 2
     },
     {
@@ -47,7 +51,6 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

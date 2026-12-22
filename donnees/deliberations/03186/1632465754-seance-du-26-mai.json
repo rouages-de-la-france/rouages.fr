@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l'offre de prêt du Crédit Agricole Mutuel de Centre France pour les travaux du 1er étage de l'ex-trésorerie, soit 44 000 € sur 96 mois au taux fixe de 0,19 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le rachat à l'EPF-Smaf des parcelles AD91 et AD92, acquises pour l'aménagement des abords du cimetière, au prix de 23 250,08 € TTC, payable par échéances jusqu'en 2028.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -69,7 +77,11 @@
       "famille": 7,
       "resume": "Le conseil valide la liste des nouvelles dénominations de rues annexée à la délibération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -78,7 +90,11 @@
       "famille": 3,
       "resume": "Le conseil étend aux agents titulaires à temps complet du cadre d'emploi des rédacteurs territoriaux la possibilité d'effectuer des heures supplémentaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -92,10 +108,6 @@
     }
   ],
   "ecartes": [
-    "2021-038 : porte sur une personne, compté sans objet ni résumé",
-    "2021-039 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2021-040 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2021-041 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2021-042 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2021-038 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

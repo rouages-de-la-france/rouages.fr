@@ -95,8 +95,12 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        1,
+        8,
+        5
+      ],
       "page": 7
     },
     {
@@ -111,7 +115,6 @@
   ],
   "ecartes": [
     "page 7 : porte sur une personne, compté sans objet ni résumé",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 7 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil municipal émet un avis favorable sur le dossier de permis de construire et l'étude d'impact d'une centrale photovoltaïque au sol déposés par la société URBA 386.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        13
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil municipal émet un avis favorable au projet de programme local de l'habitat 2023-2028 de la Métropole et à ses documents constitutifs, avec des précisions et ajustements attendus sur la fiche communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        1,
+        16
+      ],
       "page": 4
     },
     {
@@ -82,8 +90,5 @@
       "page": 8
     }
   ],
-  "ecartes": [
-    "2022-017 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2022-021 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

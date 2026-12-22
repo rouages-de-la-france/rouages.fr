@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil met en place le RIFSEEP, composé d’une indemnité mensuelle liée au poste et d’un complément annuel lié à la manière de servir, à compter du 1er août 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil met la salle à disposition de l’association tous les mardis après-midi de septembre 2025 à juillet 2026, avec des frais d’électricité de 0,30€/kWh.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil met la salle des fêtes à disposition de l’association tous les mardis et jeudis soir de septembre 2025 à juillet 2026, avec des frais d’électricité de 0,35€/kWh.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -42,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la tarification sociale de la cantine, de 1,00 € à 5,00 € le repas selon le quotient familial, et le règlement mis à jour pour la rentrée scolaire 2025-2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -51,7 +67,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’ajout du service de garderie le jeudi soir jusqu’à 18h30.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -60,7 +80,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la nécessité d’augmenter la tarification de la garderie par rapport à l’année scolaire précédente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        5
+      ],
       "page": 14
     },
     {
@@ -69,7 +93,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une augmentation de quinze centimes par créneau de garderie, excepté le créneau 16h30-17h00 des enfants de Débats-Rivière-d'Orpra, qui augmente de sept centimes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        8,
+        0
+      ],
       "page": 14
     },
     {
@@ -78,7 +106,11 @@
       "famille": 4,
       "resume": "Le conseil crée un conseil municipal des enfants composé de 6 enfants, du CE2 à la 6ème, élus pour deux ans, avec une enveloppe annuelle de 250 €, et approuve sa charte de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -96,7 +128,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’achat de matériel, dont un tracteur et une épareuse, pour 91 306,16€ HT et sollicite des subventions de Loire Forez agglomération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -105,7 +141,11 @@
       "famille": 4,
       "resume": "Le conseil rectifie le tableau du conseil municipal après une démission, ce qui porte à 24 le nombre de conseillers en exercice.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 17
     },
     {
@@ -114,21 +154,13 @@
       "famille": 6,
       "resume": "Le conseil approuve l’installation de deux réserves incendie, de 100m3 à Rochefort et de 60 m3 au Martel, pour 18 170€ HT, et sollicite des subventions de l’État au titre du fonds vert.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 18
     }
   ],
-  "ecartes": [
-    "DE_2025_83 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_84 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_85 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_86 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_87 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_87 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_87 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_88 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_90 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_91 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_92 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil décide d’adhérer au marché du gaz auprès du SIEL au 1er janvier 2024 pour les contrats communaux, et dès la fin des travaux pour une maison non rattachée aux contrats actuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 6
     },
     {
@@ -76,7 +80,6 @@
   "ecartes": [
     "page 3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "page 4 : l'intitulé nomme quelqu'un, retiré",
-    "page 5 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : intitulé introuvable dans la lecture de Tesseract, retiré"
   ]
 }

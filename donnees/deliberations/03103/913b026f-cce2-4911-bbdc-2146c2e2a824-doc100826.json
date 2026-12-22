@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de l'accueil de loisirs à compter du 1er septembre 2026 : 4 € pour un jour par semaine, 8 € la semaine à compter du deuxième jour et 0,50 € par goûter les lundi, mardi, jeudi et vendredi ; de 5 € à 20 € le mercredi selon le revenu fiscal de référence du foyer.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,12 +28,13 @@
       "famille": 7,
       "resume": "Le conseil adopte le nouveau règlement de l'accueil de loisirs « Les petites canailles », ouvert les mercredis scolaires à compter du 1er septembre 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

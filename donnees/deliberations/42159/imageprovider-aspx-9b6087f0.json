@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n° 1 au cahier des charges du Casino, qui modifie l'article 7.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'installer une terrasse en dur pour le restaurant La Grillotière, contre ce bâtiment, Place Anglerot.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        4
+      ],
       "page": 1
     },
     {
@@ -78,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le changement des candélabres Montée des Sorbiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        3
+      ],
       "page": 1
     },
     {
@@ -128,9 +140,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]

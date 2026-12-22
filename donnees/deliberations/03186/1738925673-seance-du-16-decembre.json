@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite du Conseil départemental de l'Allier la subvention RCVCB de 6 900 € pour la maîtrise d'œuvre et les diagnostics préalables à l'aménagement du boulevard Nord, et approuve le plan de financement définitif, d'un total de 22 950 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la dissimulation des réseaux électriques Rue Joliot Curie par le Syndicat Départemental d'Énergie de l'Allier, estimée à 87 920 €, avec une participation communale de 3 215 € lors des 10 prochaines cotisations annuelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les travaux d'éclairage public liés à la dissimulation des réseaux Rue Joliot Curie, estimés à 22 240 €, avec une participation communale de 1 762 € lors des 10 prochaines cotisations annuelles au Syndicat Départemental d'Énergie de l'Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -55,14 +67,13 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 3 807,50 € au Centre hospitalier de Montluçon-Néris-les-Bains pour contribuer au financement du TEP-Scan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        1
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "DEL2024-078 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-079 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-080 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2024-082 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

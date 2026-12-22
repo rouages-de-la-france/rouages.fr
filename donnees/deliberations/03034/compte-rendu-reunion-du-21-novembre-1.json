@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention de 50 € au Lycée Claude Mercier, au Mayet de Montagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        3
+      ],
       "page": 2
     },
     {
@@ -103,7 +107,6 @@
   "ecartes": [
     "page 1 : l'intitulé nomme quelqu'un, retiré",
     "page 1 : le résumé nomme quelqu'un, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]

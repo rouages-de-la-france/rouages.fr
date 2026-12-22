@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable à l'adhésion de la communauté de communes au SICTOM Sud Allier pour les ordures ménagères du secteur de Le Donjon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -119,7 +123,6 @@
     }
   ],
   "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

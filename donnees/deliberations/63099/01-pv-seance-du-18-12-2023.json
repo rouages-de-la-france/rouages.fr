@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil valide, à bulletin secret, le renouvellement pour une durée de 5 ans du contrat de fortage, sous condition suspensive, avec la société qui exploite une carrière de matériaux éruptifs à Châteaugay, et autorise le maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        4
+      ],
       "page": 8
     },
     {
@@ -119,7 +123,6 @@
     }
   ],
   "ecartes": [
-    "2023-040 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2023-043 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

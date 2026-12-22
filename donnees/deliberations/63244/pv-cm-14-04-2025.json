@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil porte le loyer des garages communaux de la rue de la Gare à Pontmort de 100 € à 150 € mensuel pour les nouveaux locataires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        0
+      ],
       "page": 1
     },
     {
@@ -119,7 +123,6 @@
     }
   ],
   "ecartes": [
-    "CM2025DL013 : décompte des voix absent de la lecture de Tesseract, retiré",
     "CM2025DL015 : porte sur une personne, compté sans objet ni résumé",
     "page 7 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]

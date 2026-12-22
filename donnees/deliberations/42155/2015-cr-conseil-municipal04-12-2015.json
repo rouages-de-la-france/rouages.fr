@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce pour le schéma départemental de coopération intercommunale proposé par le préfet, qui prévoit la fusion des communautés de communes de Feurs en Forez, des Collines du Matin et de Balbigny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        1
+      ],
       "page": 2
     },
     {
@@ -65,7 +69,6 @@
     }
   ],
   "ecartes": [
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

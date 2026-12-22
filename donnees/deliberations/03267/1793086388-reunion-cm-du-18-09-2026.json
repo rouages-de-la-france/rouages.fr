@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve des travaux divers et acquisitions de matériel d'un montant total de 19 803.10 € et sollicite un fonds de concours de 9 817,00 € auprès de la Communauté de Communes Saint-Pourçain Sioule Limagne au titre du programme 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la mission de médiation du CDG 03 et approuve la convention, avec une tarification horaire fixée à 60 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -49,8 +57,6 @@
   "ecartes": [
     "260918-33 : porte sur une personne, compté sans objet ni résumé",
     "260918-34 : numéro absent de la lecture de Tesseract, retiré",
-    "260918-34 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260918-35 : décompte des voix absent de la lecture de Tesseract, retiré",
     "260918-36 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

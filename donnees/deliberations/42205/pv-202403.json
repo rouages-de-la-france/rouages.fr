@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Confie la surveillance médicale préventive des agents au Pôle Santé au Travail du Centre de gestion de la Loire, pour trois années renouvelables, avec l’option 2 au taux additionnel de 0,10 %.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,14 +41,15 @@
       "famille": 2,
       "resume": "Constate le classement dans le domaine public routier communal de parcelles faisant partie de la voie communale n° VC 36 « Route de Grandris ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
   "ecartes": [
-    "2024_22 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024_23 : porte sur une personne, compté sans objet ni résumé",
-    "2024_23 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024_24 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2024_23 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

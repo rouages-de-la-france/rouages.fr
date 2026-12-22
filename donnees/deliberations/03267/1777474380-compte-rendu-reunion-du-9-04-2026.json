@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -60,8 +68,6 @@
     "260409-12 : porte sur une personne, compté sans objet ni résumé",
     "260409-13 : numéro absent de la lecture de Tesseract, retiré",
     "260409-13 : porte sur une personne, compté sans objet ni résumé",
-    "260409-13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260409-14 : porte sur une personne, compté sans objet ni résumé",
-    "260409-14 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "260409-14 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

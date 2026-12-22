@@ -42,12 +42,15 @@
       "famille": 7,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        11,
+        1
+      ],
       "page": 5
     }
   ],
   "ecartes": [
-    "14 : porte sur une personne, compté sans objet ni résumé",
-    "14 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "14 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

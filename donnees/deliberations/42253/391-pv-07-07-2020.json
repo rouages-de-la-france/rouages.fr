@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2020 de la commune, équilibré à 114 406.91 € en investissement et à 657 172.51 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 2
     },
     {
@@ -91,7 +95,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

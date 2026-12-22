@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d'imposition pour 2023 : foncier bâti 13.54 %, foncier non bâti 34.34 %, taxe d'habitation 10.54 %. Cinq voix se portent sur une hausse de 2 %, deux voix sur une hausse de 1.5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        1
+      ],
       "page": 3
     },
     {
@@ -137,7 +141,6 @@
     }
   ],
   "ecartes": [
-    "15 : décompte des voix absent de la lecture de Tesseract, retiré",
     "25 : porte sur une personne, compté sans objet ni résumé",
     "26 : porte sur une personne, compté sans objet ni résumé"
   ]

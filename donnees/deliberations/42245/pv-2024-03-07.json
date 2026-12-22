@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n°1 du contrat de maîtrise d'œuvre de la terrasse du restaurant communal de Saint-Thurin, soit + 850€ pour l'économiste et + 1 350€ pour la mission OPC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du Crédit Mutuel un emprunt de 41 000€ sur 10 ans au taux de 4,10% pour financer les travaux de la terrasse du restaurant communal de Saint-Thurin.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du Crédit Mutuel un emprunt de 170 000€ sur 15 ans au taux de 4,20% pour financer l'acquisition de l'ancienne Usine de Granit.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'installation de deux panneaux enfant au lieu-dit La Vialle pour un montant de 518,19€ TTC, commandés via Loire Forez agglomération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,15 +67,13 @@
       "famille": 8,
       "resume": "Le conseil approuve la mise en place du boitier Detoxio, mis à disposition à titre gratuit pendant 3 ans dans le cadre de l'action de cybersécurité du Département de la Loire, et autorise le maire à signer la convention.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "DE_2024_006 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_007 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_008 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_009 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_010 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

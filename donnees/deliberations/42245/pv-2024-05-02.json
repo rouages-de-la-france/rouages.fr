@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil modifie la délibération DE_2023_068 et accepte le projet de carte communale des zones d'accélération des énergies renouvelables photovoltaïques uniquement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'avenant n°4 à la convention d'adhésion au service commun de secrétariat de mairie, qui acte la suppression du poste de secrétariat de 6h hebdomadaires à compter du 1er juillet 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,14 +41,15 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "DE_2024_022 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_024 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2024_024 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2024_024 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

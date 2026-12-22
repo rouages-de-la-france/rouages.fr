@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        3
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative du budget principal, qui augmente de 6912.00 les dépenses et recettes d’investissement et de 3912.00 celles de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,14 +50,15 @@
       "famille": 3,
       "resume": "Le conseil décide d’offrir à chaque agent, à l’occasion des fêtes de fin d’année, une carte cadeau La Poste d’une valeur de 100 euros.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "DE_2025_045 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_045 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_046 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_048 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2025_045 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

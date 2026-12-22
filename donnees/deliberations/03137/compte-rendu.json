@@ -28,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil adopte les devis de l’entreprise ADN pour la voirie communale 2026, de 21 792,78 € HT, et sollicite des aides du Conseil Départemental de l’Allier et de la communauté de communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la vente du terrain communal ZD 56, d’une superficie de 1 320 m², au prix de 19 000 € TTC, avec obligation d’y construire une maison d’habitation dans les deux ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -46,13 +54,13 @@
       "famille": 2,
       "resume": "Le conseil confie à l’agence Immozap la commercialisation de deux terrains communaux pour une durée de 12 mois, contre des honoraires forfaitaires de 4 000 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

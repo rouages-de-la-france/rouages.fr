@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la facturation 100% à l'acte des dossiers d'urbanisme instruits par la COPLER et l'avenant n°1 à la convention de mutualisation, avec par exemple 180 euros pour un permis de construire et 126 euros pour une déclaration préalable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        5
+      ],
       "page": 2
     },
     {
@@ -110,7 +114,6 @@
     }
   ],
   "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "7 : l'intitulé nomme quelqu'un, retiré",
     "8 : porte sur une personne, compté sans objet ni résumé"
   ]

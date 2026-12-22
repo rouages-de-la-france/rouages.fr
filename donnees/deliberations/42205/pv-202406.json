@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil fixe le tarif de la garderie à 1,00 € par demi-heure à partir du 1er septembre 2024, l'ouvre à partir de 7h00 au lieu de 7h30 à la rentrée 2024 et engage la modification d'horaire du poste d'adjoint technique concerné.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -65,11 +77,8 @@
     }
   ],
   "ecartes": [
-    "2024_39 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2024_40 : porte sur une personne, compté sans objet ni résumé",
-    "2024_40 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2024_41 : porte sur une personne, compté sans objet ni résumé",
-    "2024_41 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

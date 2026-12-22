@@ -68,14 +68,17 @@
       "objet": "Adhésion à une centrale d’achats",
       "famille": 0,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        21,
+        2,
+        3
+      ],
       "page": 1
     }
   ],
   "ecartes": [
     "8 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré",
     "11 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]
 }

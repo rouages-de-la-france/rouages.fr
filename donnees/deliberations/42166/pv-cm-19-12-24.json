@@ -93,7 +93,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'avenant à la convention avec le CDG 42 pour l'établissement des dossiers CNRACL, qui modifie les services délégués sans changer les tarifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -102,7 +106,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le passage au logiciel WeMAGNUS de BERGER LEVRAULT à compter du 1er janvier 2025 pour une durée de 3 ans, pour 2 711,50 € HT la 1ère année et 3 190,00 € HT les années suivantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -111,7 +119,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -120,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le nouveau montant des attributions de compensation versées par Roannais Agglomération pour 2025 : 199 831 € en fonctionnement et 25 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -129,7 +145,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture le dimanche, en 2025, des commerces de détail non alimentaires pour huit dates et des commerces automobiles pour cinq dates spécifiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -138,18 +158,16 @@
       "famille": 4,
       "resume": "Le conseil approuve le renouvellement de la convention avec Roannais Agglomération pour le service de protection des données personnelles, dont le coût d'adhésion est de 1,804 €/habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
     "2024/053 : porte sur une personne, compté sans objet ni résumé",
-    "2024/055 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/056 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/057 : porte sur une personne, compté sans objet ni résumé",
-    "2024/057 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/058 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/059 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/060 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2024/057 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

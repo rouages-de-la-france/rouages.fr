@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n° DM 2023-01 du budget principal, qui augmente de 100 000,00 € les dépenses et les recettes d’investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’avenant n°3, qui répartit entre les adhérents le coût du poste de secrétaire de mairie volant à compter de son recrutement sur 2023.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,15 +54,15 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de partenariat et d’objectifs – Lecture publique (Réseau – Type 2) proposée par le département et autorise le maire à la signer.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "DE_2023_044 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_045 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2023_045 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_046 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_047 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2023_045 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

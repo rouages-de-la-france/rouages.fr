@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reporter à une prochaine séance l'examen de l'institution d'une taxe sur les logements vacants, afin de disposer de données actualisées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le remplacement du poêle à granulés du bar-restaurant communal et accepte le devis de la société Combrailles Chauffage pour un montant de 2 620,00 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas statuer à ce stade et de reporter à un prochain conseil l'extinction de l'éclairage public de 22h30 à 6h00.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        0,
+        0,
+        10
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la participation de la commune au Fonds de Solidarité pour le Logement au titre de l'année 2026 pour un montant de 250 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -69,7 +93,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création à compter du 1er janvier 2027 d'emplois non permanents d'adjoint technique et d'adjoint administratif pour accroissement temporaire ou saisonnier d'activité.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -78,7 +106,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'organisation du repas des anciens le dimanche 6 décembre 2026, gratuit à partir de 64 ans sous conditions, avec une enveloppe budgétaire de 3 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -87,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget prévisionnel de 970 € pour l'organisation de l'arbre de Noël 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -96,22 +132,16 @@
       "famille": 0,
       "resume": "Le conseil donne un avis favorable aux réparations du tracteur communal, avec un devis complémentaire de 3 951,24 € TTC portant le coût total à 9 451,24 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

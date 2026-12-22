@@ -132,7 +132,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable sur les mesures relatives aux émissions de polluants des systèmes de chauffage au bois.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        7,
+        10
+      ],
       "page": 11
     },
     {
@@ -141,12 +145,13 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention de 1 400 € à l’association de foot de Châteaugay.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        2
+      ],
       "page": 12
     }
   ],
-  "ecartes": [
-    "2022-037 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2022-038 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

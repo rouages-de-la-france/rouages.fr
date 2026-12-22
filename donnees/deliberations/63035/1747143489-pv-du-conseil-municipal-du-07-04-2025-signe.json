@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil rapporte sa délibération du 07 février 2025 et attribue les subventions 2025 aux associations, dont 1 300 € à la coop scolaire et une subvention exceptionnelle de 500 € au Comité des Fêtes pour ses 60 ans.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -72,7 +76,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "D20250407-03 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

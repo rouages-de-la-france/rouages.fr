@@ -229,7 +229,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        4
+      ],
       "page": 11
     },
     {
@@ -238,7 +242,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        4
+      ],
       "page": 11
     },
     {
@@ -247,7 +255,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        4
+      ],
       "page": 11
     },
     {
@@ -256,7 +268,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        4
+      ],
       "page": 12
     },
     {
@@ -265,7 +281,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        4
+      ],
       "page": 12
     }
   ],
@@ -287,14 +307,9 @@
     "35 : porte sur une personne, compté sans objet ni résumé",
     "36 : porte sur une personne, compté sans objet ni résumé",
     "37 : porte sur une personne, compté sans objet ni résumé",
-    "37 : décompte des voix absent de la lecture de Tesseract, retiré",
     "38 : porte sur une personne, compté sans objet ni résumé",
-    "38 : décompte des voix absent de la lecture de Tesseract, retiré",
     "39 : porte sur une personne, compté sans objet ni résumé",
-    "39 : décompte des voix absent de la lecture de Tesseract, retiré",
     "40 : porte sur une personne, compté sans objet ni résumé",
-    "40 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "41 : porte sur une personne, compté sans objet ni résumé",
-    "41 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "41 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

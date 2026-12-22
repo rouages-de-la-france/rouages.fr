@@ -41,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil ajoute au règlement intérieur de la salle « Le Chardonneret » un article sur le service de sécurité incendie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le prix du repas des aînés du 30 novembre 2025 à 39 € pour l'accompagnant et à 19,50 € pour les membres du CAS et du conseil municipal, le repas étant gratuit pour les aînés de plus de 70 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -59,7 +67,11 @@
       "famille": 5,
       "resume": "Le conseil reconduit pour 2026 la convention signée en 2019 avec la SPA, au tarif de 0,43 € par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -68,15 +80,15 @@
       "famille": 6,
       "resume": "Le conseil émet un avis défavorable à l'accès de la commune au logiciel Atelier Fiscal proposé par Roannais Agglomération.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        8,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "2025-025 : numéro absent de la lecture de Tesseract, retiré",
-    "2025-026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2025-027 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2025-028 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2025-025 : numéro absent de la lecture de Tesseract, retiré"
   ]
 }

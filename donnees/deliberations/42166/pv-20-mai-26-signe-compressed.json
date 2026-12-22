@@ -93,12 +93,15 @@
       "famille": 7,
       "resume": "Le conseil limite le concours de fleurissement 2026 aux jardinières insolites, avec des bons d'achat en jardinerie de 40 €, 30 € et 20 € pour les trois premiers prix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
-    "2026-026 : porte sur une personne, compté sans objet ni résumé",
-    "2026-027 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2026-026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

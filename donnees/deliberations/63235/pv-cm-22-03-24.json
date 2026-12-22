@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil décide de reporter au prochain conseil le vote définitif sur les zones d'accélération des énergies renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        2
+      ],
       "page": 3
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

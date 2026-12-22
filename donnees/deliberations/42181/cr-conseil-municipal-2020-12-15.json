@@ -64,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'ajout de la voie « Impasse des Crayons », rue desservant la zone du Forestier, au plan d'adressage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -73,7 +77,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le remplacement de la voie « Impasse des Vergers » par « Chemin des Vergers ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        0
+      ],
       "page": 3
     },
     {
@@ -208,7 +216,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        1
+      ],
       "page": 9
     },
     {
@@ -279,9 +291,6 @@
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "22 : porte sur une personne, compté sans objet ni résumé",
-    "22 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "22 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

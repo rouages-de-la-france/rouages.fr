@@ -50,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux de 2025 : 13.86 % pour la taxe d'habitation, 40.08 % pour la taxe foncière sur les propriétés bâties et 61.80 % sur les propriétés non bâties.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -59,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2026, équilibré à 837 186,39 € en fonctionnement et à 339 148,12 € en investissement, et délègue au maire les mouvements de crédits entre chapitres, hors personnel, dans la limite de 7,5 % des dépenses réelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        3
+      ],
       "page": 5
     },
     {
@@ -68,13 +76,13 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi permanent à temps complet de rédacteur, catégorie B, effectif à la date où le Comité Social Territorial aura donné son accord.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
-  "ecartes": [
-    "260428-04 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260428-05 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260428-06 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

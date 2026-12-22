@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        11,
+        5
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        11,
+        5
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil adhère à la convention de participation prévoyance du CDG 42 avec effet au 1er mars 2026 et verse 7€ bruts par agent et par mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à enchérir pour la commune dans la limite de 20 000 € (hors frais) lors de la vente du 10 mars 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -69,7 +93,11 @@
       "famille": 3,
       "resume": "Le conseil retient la labellisation pour le risque santé et fixe la participation de la commune à 15 € brut mensuel par agent.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -78,22 +106,18 @@
       "famille": 8,
       "resume": "Le conseil soutient la motion de la FNCCR demandant le maintien de la compétence « distribution d’électricité et de gaz » au sein du bloc communal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 9
     }
   ],
   "ecartes": [
     "DE_2026_009 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_009 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_010 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_010 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_011 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_011 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_012 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_012 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_013 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_014 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_015 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_016 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_012 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

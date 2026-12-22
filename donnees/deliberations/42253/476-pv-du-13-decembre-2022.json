@@ -33,11 +33,13 @@
       "famille": 6,
       "resume": "Le conseil vire 4 600.00 € vers la rémunération de personnel extérieur et 2 223 € vers les frais d'étude de la modification du PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        2
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

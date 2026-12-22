@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,18 +63,18 @@
       "famille": 4,
       "resume": "Le conseil donne délégation à tous les adjoints au maire pour intenter au nom de la commune des actions en justice ou la défendre dans les actions intentées contre elle.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
     "MA-DEL-2025-018 : porte sur une personne, compté sans objet ni résumé",
     "MA-DEL-2025-019 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2025-019 : décompte des voix absent de la lecture de Tesseract, retiré",
     "MA-DEL-2025-020 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2025-020 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "MA-DEL-2025-021 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2025-021 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "MA-DEL-2025-022 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "MA-DEL-2025-021 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve un contrat annuel de prestations de conseil juridique avec le cabinet SELARL DMMJB AVOCATS, d'un coût de 1 600 € HT, du 1er janvier 2026 au 31 décembre 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer pour l'année 2026 une convention avec l'Association protectrice des Animaux du Puy-de-Dôme : la commune contribue à la stérilisation des chats libres, entre 10€ et 40€ par animal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -47,8 +55,6 @@
     }
   ],
   "ecartes": [
-    "20260126001 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260126002 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]

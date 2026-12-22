@@ -93,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'octroi par Roannais Agglomération d'un fonds de concours estimé à 6 482,31 € pour la rénovation du logement communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -110,7 +114,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "2024/033 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

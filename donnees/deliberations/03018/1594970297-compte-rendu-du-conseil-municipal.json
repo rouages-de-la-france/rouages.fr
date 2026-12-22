@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser 250 € au département pour le financement du FSL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        3
+      ],
       "page": 2
     },
     {
@@ -47,7 +51,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "1-10/07/2020 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

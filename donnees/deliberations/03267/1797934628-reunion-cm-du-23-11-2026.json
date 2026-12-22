@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil supprime, à compter du 1er août 2026, l’emploi d’adjoint administratif territorial à temps complet et fixe le tableau des effectifs à 6 agents, soit 4 agents titulaires et 2 agents contractuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d’un emploi d’adjoint administratif principal de 2e classe, à temps complet, à compter du 1er août 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’assujettir, à compter du 1er janvier 2027, la location des salles communales au régime de la franchise en base de TVA.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,14 +54,13 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la prolongation des dérogations pour la semaine scolaire des 4 jours, avec une durée hebdomadaire fixée à 24H à l’école élémentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "261123-41 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "261123-42 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "261123-43 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "261123-44 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

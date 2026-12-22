@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de la société ABICOM pour l'achat du vidéoprojecteur de la maison des associations, pour 2 065.00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        2,
+        3
+      ],
       "page": 2
     },
     {
@@ -28,7 +32,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "D14.2025 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

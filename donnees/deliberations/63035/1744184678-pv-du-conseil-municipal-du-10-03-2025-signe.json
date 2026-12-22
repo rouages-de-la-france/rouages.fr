@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil rapporte sa délibération du 14/01/2025 et approuve un fonds de concours de 26 000,00 euros à la communauté de communes Combrailles Sioule et Morge pour la voirie.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -59,7 +63,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "D20250310-03 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

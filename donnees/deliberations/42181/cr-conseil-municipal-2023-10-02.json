@@ -136,7 +136,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement intérieur de la salle des sports.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        0
+      ],
       "page": 16
     },
     {
@@ -151,7 +155,6 @@
   ],
   "ecartes": [
     "page 10 : porte sur une personne, compté sans objet ni résumé",
-    "page 14 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "page 16 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 14 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

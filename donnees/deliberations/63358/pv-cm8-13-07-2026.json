@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil abroge la délibération n°D20251128-08 du 28 novembre 2025, considérant que la modification du PLU pour le mettre en conformité avec la cartographie des zones d'accélération des énergies renouvelables ne répond pas aux orientations souhaitées pour la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,14 +41,15 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 450€ à l'association « le Foyer Rural du lac Roy » pour l'organisation d'un spectacle de feu lors de l'Estivale du 15 août 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
-    "D20260713_01 : porte sur une personne, compté sans objet ni résumé",
-    "D20260713_01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260713_02 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260713_03 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260713_01 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -67,7 +67,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avant-projet des travaux d’éclairage public, estimés à 65 000,00 euros H.T., et autorise le maire à signer la convention de financement avec le Territoire d’énergie du Puy-de-Dôme.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -82,7 +86,6 @@
   ],
   "ecartes": [
     "D20240607-02 : numéro absent de la lecture de Tesseract, retiré",
-    "D20240607-05 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

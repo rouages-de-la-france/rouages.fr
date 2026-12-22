@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 5% les tarifs de la restauration scolaire à compter du 1er septembre 2022, de 3,24 € à 4,76 € le repas selon le quotient familial pour les habitants de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        1
+      ],
       "page": 8
     },
     {
@@ -191,7 +195,6 @@
     }
   ],
   "ecartes": [
-    "DCM 04-07-2022/050 : porte sur une personne, compté sans objet ni résumé",
-    "DCM 04-07-2022/053 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DCM 04-07-2022/050 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

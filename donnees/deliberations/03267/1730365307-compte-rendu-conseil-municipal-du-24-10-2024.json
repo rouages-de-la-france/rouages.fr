@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n°1 du budget assainissement, qui transfère 1 325.54 € des réseaux vers les créances admises en non-valeur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la salle polyvalente, 200 € le week-end pour les habitants et 300 € pour les extérieurs, avec un chèque de caution de 1 000 € et la gratuité pour les associations de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les travaux du bar restaurant communal et de la salle polyvalente, 20 088.43 € HT, et leur plan de financement, avec 9 817.00 € de fonds de concours de la communauté de communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -75,11 +91,7 @@
   ],
   "ecartes": [
     "241024-040 : porte sur une personne, compté sans objet ni résumé",
-    "241024-040 : décompte des voix absent de la lecture de Tesseract, retiré",
     "241024-041 : porte sur une personne, compté sans objet ni résumé",
-    "241024-043 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "241024-044 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "241024-045 : décompte des voix absent de la lecture de Tesseract, retiré",
     "241024-046 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

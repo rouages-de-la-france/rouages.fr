@@ -96,7 +96,11 @@
       "famille": 4,
       "resume": "Le conseil n'adopte pas le projet de transfert au SIEG du Puy-de-Dôme de la compétence infrastructures de recharge pour véhicules électriques et d'installation d'une borne sur le territoire communal.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        13,
+        10
+      ],
       "page": 14
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        11
+      ],
       "page": 18
     },
     {
@@ -159,7 +167,11 @@
       "famille": 6,
       "resume": "Le conseil porte la redevance communale d'assainissement à 1,20 €/m³ à compter du 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        3
+      ],
       "page": 24
     },
     {
@@ -177,7 +189,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 3% les tarifs du restaurant scolaire, du service périscolaire, du centre aéré et de la Maison des Jeunes à compter du 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        2
+      ],
       "page": 26
     },
     {
@@ -186,7 +202,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs publics applicables au 1er janvier 2021 pour le cimetière, la location des salles et l'occupation du domaine public.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        2
+      ],
       "page": 30
     },
     {
@@ -246,13 +266,8 @@
   ],
   "ecartes": [
     "DCM 30-11-2020/084 : porte sur une personne, compté sans objet ni résumé",
-    "page 14 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DCM 30-11-2020/090 : porte sur une personne, compté sans objet ni résumé",
-    "DCM 30-11-2020/090 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DCM 30-11-2020/093 : porte sur une personne, compté sans objet ni résumé",
-    "DCM 30-11-2020/094 : porte sur une personne, compté sans objet ni résumé",
-    "DCM 30-11-2020/096 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DCM 30-11-2020/098 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DCM 30-11-2020/099 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DCM 30-11-2020/094 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

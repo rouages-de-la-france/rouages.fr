@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet d'unité de méthanisation de boues de la station d'épuration et de biodéchets à Roanne, dont le plan d'épandage concerne la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        4,
+        3
+      ],
       "page": 1
     },
     {
@@ -57,7 +61,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

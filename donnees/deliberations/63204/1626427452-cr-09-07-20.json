@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 350 € le tarif de la salle polyvalente le week-end pour les administrés de Malintrat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        1
+      ],
       "page": 3
     },
     {
@@ -110,7 +114,6 @@
     }
   ],
   "ecartes": [
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré",
     "14 : porte sur une personne, compté sans objet ni résumé",
     "15 : porte sur une personne, compté sans objet ni résumé",
     "16 : porte sur une personne, compté sans objet ni résumé"

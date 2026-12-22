@@ -54,7 +54,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -63,14 +67,16 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
   "ecartes": [
     "2024/21 : porte sur une personne, compté sans objet ni résumé",
-    "2024/21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/22 : porte sur une personne, compté sans objet ni résumé",
-    "2024/22 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2024/22 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de location des chalets de loisirs à compter du 1er mars 2026, dont 55 euros la nuitée pour le petit chalet et 75 euros pour le grand chalet, électricité incluse.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -29,7 +33,6 @@
     }
   ],
   "ecartes": [
-    "2026-02-24 01 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-02-24 02 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

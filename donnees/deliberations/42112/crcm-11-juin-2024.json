@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention de 500 € au Comité des fêtes pour la fête du 15 et 16 juin et l'achat de tables, de bancs et de vaisselle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "2024/17 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé"

@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de transport pour la fourrière animale avec le Domaine du Bost, conclue jusqu’au 31/10/2026 et reconductible au maximum 3 fois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,12 +28,13 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative du budget annexe, qui augmente de 533.82 les dépenses et les recettes de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "DE_2026_001 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_002 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

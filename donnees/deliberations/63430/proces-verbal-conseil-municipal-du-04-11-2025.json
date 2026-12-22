@@ -177,7 +177,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°2 au lot 1 Charpente / Couverture et l’avenant n°3 au lot 2 Menuiserie / Miroiterie du marché de sauvegarde des Forges Mondière, pour ajouter un indice d’actualisation de prix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 27
     },
     {
@@ -186,7 +190,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la constitution d’un groupement de commandes avec la Communauté de communes Thiers Dore et Montagne, qui en est le coordonnateur, pour l’installation et la maintenance du système de vidéo-protection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        2
+      ],
       "page": 28
     },
     {
@@ -230,8 +238,6 @@
     "2 : porte sur une personne, compté sans objet ni résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé",
-    "18 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "19 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "9 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

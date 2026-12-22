@@ -15,13 +15,16 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
   "ecartes": [
     "2026-04-03 : numéro absent de la lecture de Tesseract, retiré",
-    "2026-04-03 : porte sur une personne, compté sans objet ni résumé",
-    "2026-04-03 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2026-04-03 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

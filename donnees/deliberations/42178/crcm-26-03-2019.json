@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention de 165 € au Sou des Ecoles pour le cadeau de départ des 11 élèves de CM2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        3
+      ],
       "page": 6
     },
     {
@@ -110,7 +114,6 @@
     }
   ],
   "ecartes": [
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

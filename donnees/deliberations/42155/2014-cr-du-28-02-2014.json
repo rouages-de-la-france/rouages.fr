@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil refuse l'acquisition d'un skate park, dont l'équipement neuf était proposé pour un montant de 15 000 € H.T.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        7,
+        1
+      ],
       "page": 2
     },
     {
@@ -158,7 +162,6 @@
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 6 : porte sur une personne, compté sans objet ni résumé"
   ]

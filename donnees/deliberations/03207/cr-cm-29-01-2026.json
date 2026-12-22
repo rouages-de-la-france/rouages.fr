@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la convention de maîtrise d’ouvrage unique avec « Le Grand Charolais » pour réhabiliter le pont des Monins, avec un reste à charge de 18 951€, sous réserve d’un fond de concours de 50%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        4
+      ],
       "page": 1
     },
     {
@@ -83,7 +87,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

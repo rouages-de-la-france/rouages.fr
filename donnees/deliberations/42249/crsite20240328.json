@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2024, à 1 595 336,60 € en fonctionnement et 3 334 647,89 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        2
+      ],
       "page": 4
     },
     {
@@ -164,7 +168,6 @@
     }
   ],
   "ecartes": [
-    "2024-10 : porte sur une personne, compté sans objet ni résumé",
-    "2024-14 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2024-10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

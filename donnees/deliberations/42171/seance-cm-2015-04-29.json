@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas s’engager à demander une dérogation à la collecte hebdomadaire des ordures ménagères.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        6,
+        1
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

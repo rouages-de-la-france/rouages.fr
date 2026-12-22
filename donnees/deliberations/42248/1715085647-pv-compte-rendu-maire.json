@@ -96,12 +96,15 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 20 € par adolescent de la commune fréquentant le centre de loisirs pour participer au financement d’un voyage en Italie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        3
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "2 : porte sur une personne, compté sans objet ni résumé",
-    "12 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

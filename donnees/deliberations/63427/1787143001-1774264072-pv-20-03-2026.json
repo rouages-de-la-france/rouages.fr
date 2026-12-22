@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Après l'installation du conseil et l'élection du maire, le conseil décide la création de trois postes d'adjoints au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,14 +37,16 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "20260320007 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260320008 : porte sur une personne, compté sans objet ni résumé",
-    "20260320009 : porte sur une personne, compté sans objet ni résumé",
-    "20260320009 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "20260320009 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

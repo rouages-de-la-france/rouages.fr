@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil municipal décide que le prix du terrain au hameau des Châtaigniers sera remisé de 10% aux personnes de moins de 35 ans ; la délibération annule et remplace la DEL2025_08.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil municipal décide de porter la redevance assainissement pour l’année 2025 à 1 € H.T le m3, auquel s’ajoute une part fixe de 25 € HT par foyer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "Un repas sera servi aux personnes âgées de plus de 65 ans le samedi 22 mars 2025 et une boite de chocolats leur sera offerte en fin d’année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -64,9 +76,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "DEL2025_14 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2025_15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2025_16 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

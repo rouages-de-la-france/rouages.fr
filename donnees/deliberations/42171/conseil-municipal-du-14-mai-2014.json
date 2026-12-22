@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil décide de poursuivre les négociations, notamment avec les propriétaires du lotissement, pour permettre de changer l'entrée du dixième lot.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        1
+      ],
       "page": 2
     },
     {
@@ -75,7 +79,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -911,10 +911,15 @@ export function controler(
     }
     let voix: DelibLue['voix'] = null;
     if (d.pour !== null && d.contre !== null && d.abstention !== null) {
-      const ok =
-        prendre(`p${d.pour}`, new RegExp(`pour[^a-z0-9]{0,5}${d.pour}\\b`, 'g')) &&
-        prendre(`c${d.contre}`, new RegExp(`contre[^a-z0-9]{0,5}${d.contre}\\b`, 'g')) &&
-        prendre(`a${d.abstention}`, new RegExp(`abstentions?[^a-z0-9]{0,5}${d.abstention}\\b`, 'g'));
+      // « Pour : 17, contre : 2, abstention : 0 », ou « 17 voix pour, 2 voix contre et 0 abstention » : les trois nombres
+      // dans la même forme, sinon le « 17 pour, 2 contre » de l'une confirmerait un « pour 2 » de l'autre.
+      const apres = (mot: string, n: number) => new RegExp(`${mot}[^a-z0-9]{0,5}${n === 0 ? '[0o]{1,3}' : `0?${n}`}\\b`, 'g');
+      const avant = (mot: string, n: number) => new RegExp(`(?<!\\d)(?<!\\d[,.])(?:${nombreDit(n)})\\)?\\s*(?:voix|votes?|suffrages?|bulletins?)?\\s*[«»"(]?\\s*${mot}\\b`, 'g');
+      const forme = (nom: string, motif: typeof apres) => {
+        const cles: [string, RegExp][] = [[`${nom}p${d.pour}`, motif('pour', d.pour!)], [`${nom}c${d.contre}`, motif('contre', d.contre!)], [`${nom}a${d.abstention}`, motif('(?:abstentions?|abst|absentions?)', d.abstention!)]];
+        return cles.every(([cle, m]) => (restants.get(cle) ?? compter(m)) > 0) && cles.every(([cle, m]) => prendre(cle, m));
+      };
+      const ok = forme('apres', apres) || forme('avant', avant);
       if (ok) voix = [d.pour, d.contre, d.abstention];
       else ecartes.push(`${etiquette} : décompte des voix absent de la lecture de Tesseract, retiré`);
     }
@@ -1002,6 +1007,13 @@ export function seanceDuNom(seance: string, url: string): boolean {
   return new RegExp(
     `(?<!\\d)(?:0?${j}(?:er)? ?${enLettres} ?(?:${siecle})?${an}|${jour} ?${mois} ?(?:${siecle})?${an}|(?:${siecle})?${an} ?${mois} ?${jour})(?!\\d)`,
   ).test(nom);
+}
+
+/** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
+function nombreDit(n: number): string {
+  const lettres = n === 0 ? 'zero|aucune?' : n === 1 ? 'une?' : n < 100 ? anneeEnLettres(2000 + n).replace(/[ -]/g, '[ -]') : '';
+  // Tesseract lit souvent le zéro comme la lettre O : « O abstention », « 0O ».
+  return [n === 0 ? '(?<![a-z])[0o]{1,3}' : `0?${n}`, lettres].filter(Boolean).join('|');
 }
 
 /** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la réunion du 24 avril 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil maintient à six le nombre des adjoints au maire de Solore-en-Forez.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil décide d'élire un nouveau 1er adjoint et un nouveau 6ème adjoint, qui occuperont le même rang que les élus démissionnaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        0
+      ],
       "page": 8
     },
     {
@@ -60,7 +72,11 @@
       "famille": 4,
       "resume": "Le conseil maintient les indemnités votées le 07 janvier 2025 : 32% de l'indice brut terminal pour le maire, 22,30% pour deux maires délégués, 9% pour les adjoints et 3% pour les conseillers délégués.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -69,7 +85,11 @@
       "famille": 4,
       "resume": "Le conseil rectifie le tableau du conseil municipal à la suite de 5 démissions et de l'élection de nouveaux adjoints.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -78,7 +98,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le tableau de classement unique des voies communales, qui compte 41 755 mètres de chemins, 985 mètres de rues et 4 420 mètres carrés de places publiques.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -87,7 +111,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -96,7 +124,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        0,
+        2
+      ],
       "page": 14
     },
     {
@@ -105,7 +137,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'achat de matériel pour la cantine, pour 3 269,34€ HT, et sollicite le fonds de concours géré par Loire Forez agglomération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -114,7 +150,11 @@
       "famille": 0,
       "resume": "Le conseil confie la maintenance de l'ensemble des extincteurs communaux à l'entreprise Desautel et déclare caducs les contrats antérieurs des communes fondatrices.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -123,7 +163,11 @@
       "famille": 0,
       "resume": "Le conseil souscrit l'assurance du personnel communal auprès de Groupama - CIGAC et déclare caducs les contrats antérieurs des communes fondatrices.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 17
     },
     {
@@ -132,26 +176,18 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à acquérir un tracteur d'occasion et son matériel technique, dans la limite de 85 000€ TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        0,
+        0
+      ],
       "page": 17
     }
   ],
   "ecartes": [
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_73 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_73 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2025_74 : porte sur une personne, compté sans objet ni résumé",
     "DE_2025_74 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_74 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_75 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_76 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2025_77 : le résumé nomme quelqu'un, retiré",
-    "DE_2025_77 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_78 : le résumé nomme quelqu'un, retiré",
-    "DE_2025_78 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_79 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_80 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_81 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_82 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2025_78 : le résumé nomme quelqu'un, retiré"
   ]
 }

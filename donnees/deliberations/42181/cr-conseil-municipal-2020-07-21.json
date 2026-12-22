@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil accepte le partenariat entre la commune et le comité d'animation à partir de l'année 2020, approuve la convention proposée et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        3
+      ],
       "page": 8
     },
     {
@@ -123,7 +127,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'établir une convention de partenariat entre la commune et l'association Régnycez-vous à compter du 1er septembre 2020 et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        2
+      ],
       "page": 8
     },
     {
@@ -156,8 +164,6 @@
   ],
   "ecartes": [
     "5 : porte sur une personne, compté sans objet ni résumé",
-    "10 : l'intitulé nomme quelqu'un, retiré",
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "14 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "10 : l'intitulé nomme quelqu'un, retiré"
   ]
 }

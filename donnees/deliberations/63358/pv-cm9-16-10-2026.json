@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +63,11 @@
       "famille": 3,
       "resume": "Le conseil institue les indemnités horaires pour travaux supplémentaires en faveur des agents techniques, de l’agent d’entretien et de la secrétaire générale de mairie, avec un temps de récupération majoré la nuit, le dimanche ou un jour férié.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +76,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la démarche de demande de modification de la carte scolaire visant à rattacher les élèves du RPI Blot / Pouzol / Saint-Pardoux au collège de Manzat à compter de la rentrée 2027-2028.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        0,
+        5
+      ],
       "page": 6
     },
     {
@@ -69,7 +89,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion de soutien à la proposition de loi intégrale visant à lutter contre les violences sexistes et sexuelles et demande l’ouverture d’un débat parlementaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -78,7 +102,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 476 € à l’association « Le Foyer Rural du Lac Roy » pour l’organisation de son spectacle de Noël.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        1
+      ],
       "page": 8
     },
     {
@@ -87,21 +115,17 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis n° 260031 d’une entreprise pour des travaux d’électricité et de sécurité incendie, pour un montant de 3 503,24 € TTC, et autorise le versement d’un acompte de 30%.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
     "D20261016_01 : porte sur une personne, compté sans objet ni résumé",
-    "D20261016_01 : décompte des voix absent de la lecture de Tesseract, retiré",
     "D20261016_02 : porte sur une personne, compté sans objet ni résumé",
-    "D20261016_02 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_03 : porte sur une personne, compté sans objet ni résumé",
-    "D20261016_03 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_05 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_06 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_07 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_08 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20261016_09 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20261016_03 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

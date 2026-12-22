@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à quatre le nombre d’adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -42,14 +46,16 @@
       "famille": 4,
       "resume": "Le conseil délègue dix-neuf attributions au maire, dont les marchés dans la limite de 50 000 € HT, l’exercice du droit de préemption dans la limite de 150 000 € HT et les lignes de trésorerie jusqu’à 150 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'organisation de ses séances à distance par visioconférence, avec identification des participants par appel nominatif et vote au scrutin public.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil valide le nouveau règlement et les modalités de location de l'Espace Claude Capdevielle, applicables au 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas instaurer la taxe d'aménagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -42,14 +54,13 @@
       "famille": 4,
       "resume": "Le conseil approuve la nouvelle attribution de compensation de la commune pour 2021, soit 580 788 €, après le transfert du contingent SDIS à l'intercommunalité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
-  "ecartes": [
-    "2020-081 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-082 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-083 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2020-084 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

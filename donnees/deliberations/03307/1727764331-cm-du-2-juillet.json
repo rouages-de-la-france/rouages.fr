@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil, à bulletin secret, émet un avis défavorable sur la demande d'autorisation environnementale pour l'implantation d'un parc de 4 éoliennes sur la commune de Bransat.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        5,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec l'association « Le Verneuil » une convention de mise à disposition gratuite de la licence IV, pour 1 an à compter du 5 août 2024 avec tacite reconduction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 700 € à l'association « Le Verneuil ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -82,9 +94,5 @@
       "page": 7
     }
   ],
-  "ecartes": [
-    "025/2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "028/2024 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "029/2024 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

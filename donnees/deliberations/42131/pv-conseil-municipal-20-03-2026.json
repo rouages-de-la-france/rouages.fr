@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide d'opter pour 3 postes d'adjoints au maire pour le mandat 2026-2032.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,15 +41,16 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "2026-07 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-08 : porte sur une personne, compté sans objet ni résumé",
-    "2026-08 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2026-09 : porte sur une personne, compté sans objet ni résumé",
-    "2026-09 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2026-09 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

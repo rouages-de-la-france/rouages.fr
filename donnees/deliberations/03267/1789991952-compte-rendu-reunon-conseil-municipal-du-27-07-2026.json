@@ -15,7 +15,11 @@
       "famille": 8,
       "resume": "Le conseil approuve la convention d'assistance informatique et de support technique avec l'agence Allier Bourbonnais Territoires, conclue à titre gratuit pour la période 2026-2030 et renouvelable une fois tacitement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet de travaux à l'école, au cimetière et à la station d'épuration de Venteuil, d'un coût de 19 946.09 € HT, et sollicite un fonds de concours de 9 817,00 € auprès de la Communauté de Communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        0
+      ],
       "page": 2
     },
     {
@@ -65,8 +73,6 @@
     }
   ],
   "ecartes": [
-    "260727-30 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "260727-31 : décompte des voix absent de la lecture de Tesseract, retiré",
     "260727-32 : porte sur une personne, compté sans objet ni résumé",
     "260727-32 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",

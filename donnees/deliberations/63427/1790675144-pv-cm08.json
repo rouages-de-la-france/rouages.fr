@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget principal 2026, qui intègre des frais d’études pour 6 810,00 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -46,7 +54,11 @@
       "famille": 8,
       "resume": "Le conseil demande l’ouverture au plus vite d’un débat parlementaire sur la loi visant à lutter de manière intégrale contre les violences sexistes et sexuelles commises à l’encontre des femmes et des enfants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -60,9 +72,6 @@
     }
   ],
   "ecartes": [
-    "20260629041 : porte sur une personne, compté sans objet ni résumé",
-    "20260629041 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260629042 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20260629043 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "20260629041 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

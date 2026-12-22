@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec la commune de Les Salles pour la réfection de la piste forestière de la Caravoine, estimée à 9 800,00€ HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil accorde aux familles de la commune une aide à la cantine pour l’année scolaire 2025-2026, au titre des frais supérieurs à 3.00€ par repas.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite un fonds de concours auprès de Loire Forez agglomération pour la réhabilitation énergétique de quatre logements communaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil adhère au service d’assistance à la gestion énergétique du SIEL-TE Loire pour 6 ans minimum, avec une contribution annuelle de 586.56€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une participation au Fonds Solidarité Logement de 0,22 € par habitant, soit 124,08 € pour l’année 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        7
+      ],
       "page": 6
     },
     {
@@ -69,19 +93,16 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
-    "DE_2026_064 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_065 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_066 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_067 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_068 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_068 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_069 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_070 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_070 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_070 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

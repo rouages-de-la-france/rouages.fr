@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion 2022 dressé par le receveur n'appelle ni observation ni réserve de sa part.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement 2022 de 411 786,57 € à l'excédent reporté.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion 2022 du budget annexe « Restaurant communal », dressé par le receveur, n'appelle ni observation ni réserve de sa part.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement 2022 de 926,19 € à l'apurement du déficit.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil arrête et vote le budget primitif 2023 du budget général de la commune, avec une section d'investissement de 197 568,07.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -78,20 +106,16 @@
       "famille": 6,
       "resume": "Le conseil arrête et vote le budget primitif 2023 du budget annexe « Restaurant communal », à 3 900,00 en fonctionnement et 185 299,25 en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
     "DE_2023_030 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "DE_2023_030 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_031 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_032 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_033 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "DE_2023_033 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_034 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_035 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_036 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_037 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2023_033 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

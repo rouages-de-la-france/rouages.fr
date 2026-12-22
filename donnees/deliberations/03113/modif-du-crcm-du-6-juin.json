@@ -24,11 +24,13 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre de LTA (SAS Les Travaux de l’Allier) pour l’aménagement de la place de la poste, pour 205 767,50 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

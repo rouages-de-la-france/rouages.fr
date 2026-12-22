@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil retient les entreprises des huit lots de la rénovation énergétique de l'école, pour 144 690,96 € HT, et sollicite 55 381,18 € du Conseil Départemental ; un conseiller qui avait déposé une offre n'a pas pris part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

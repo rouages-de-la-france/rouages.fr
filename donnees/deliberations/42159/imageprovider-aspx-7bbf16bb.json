@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché conclu avec une entreprise pour les travaux de voirie de la rue de la Provende.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        3
+      ],
       "page": 1
     },
     {
@@ -182,7 +186,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé"

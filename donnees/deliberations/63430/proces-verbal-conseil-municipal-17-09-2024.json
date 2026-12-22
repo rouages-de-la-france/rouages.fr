@@ -177,7 +177,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 du budget principal, qui augmente la section de fonctionnement de 107 904,81 € et la section d'investissement de 225 289,23 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        6
+      ],
       "page": 31
     },
     {
@@ -321,7 +325,11 @@
       "famille": 6,
       "resume": "Le conseil porte le montant global de l'opération de la toiture des forges Mondière à 1 019 263,16 euros TTC et les crédits de paiement de 2025 à 803 439,84 euros TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        6
+      ],
       "page": 43
     },
     {
@@ -339,7 +347,11 @@
       "famille": 6,
       "resume": "Le conseil met à jour les demandes de subvention pour la toiture des forges Mondière, dont le coût est estimé à 849 385,97 euros HT : 184 722,29 euros à la DRAC, 60 000 euros à la région et 88 666,70 euros au département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        6
+      ],
       "page": 47
     },
     {
@@ -427,10 +439,7 @@
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
     "18 : porte sur une personne, compté sans objet ni résumé",
-    "19 : décompte des voix absent de la lecture de Tesseract, retiré",
     "27 : l'intitulé nomme quelqu'un, retiré",
-    "35 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "37 : décompte des voix absent de la lecture de Tesseract, retiré",
     "46 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

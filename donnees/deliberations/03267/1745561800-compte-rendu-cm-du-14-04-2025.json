@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil valide la modification des taux 2025 : 34.70 % pour la taxe foncière bâti, 31.50% pour le non bâti et 11.67% pour la taxe d’habitation sur résidence secondaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,12 +28,13 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025, équilibré à 496 161.83 € en fonctionnement et à 366 063.89 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "250414-022 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "250414-023 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2021 aux associations, dont 3 000 € à l’association Procédé Zèbre et 3 000 € à la coopérative scolaire de Ferrières ; trois présidents d’associations n’ont pas pris part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2020 de la commune, qui se clôt sur un déficit d’investissement de 11 512,02 € et un excédent de fonctionnement de 121 458,82 €, soit un résultat global de 109 946,80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2020 du lotissement, dont le résultat global est nul.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l’excédent de fonctionnement 2020 de la commune, 121 458,82 € : 40 526,02 € en réserve et 80 932,80 € reportés en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +76,11 @@
       "famille": 6,
       "resume": "Le conseil constate un résultat 2020 nul pour le lotissement et vote son affectation, sans montant à reporter.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 5
     },
     {
@@ -69,7 +89,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte de gestion 2020 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 5
     },
     {
@@ -100,12 +124,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

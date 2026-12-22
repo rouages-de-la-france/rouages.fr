@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil se prononce sur l'augmentation des taux d'imposition 2021 : 6 voix vont à une augmentation de 3 %, 4 voix à une augmentation de 5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        2
+      ],
       "page": 3
     },
     {
@@ -82,7 +86,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

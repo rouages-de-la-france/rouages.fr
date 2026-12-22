@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil institue des amendes administratives pour les dépôts sauvages de déchets, selon leur nature et leur volume, et une amende de 300 € pour le non entretien des arbres et des haies donnant sur la voie ou le domaine public.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        1
+      ],
       "page": 7
     },
     {
@@ -173,7 +177,6 @@
     }
   ],
   "ecartes": [
-    "26/101 : décompte des voix absent de la lecture de Tesseract, retiré",
     "26/109 : porte sur une personne, compté sans objet ni résumé",
     "26/110 : porte sur une personne, compté sans objet ni résumé",
     "26/111 : porte sur une personne, compté sans objet ni résumé",

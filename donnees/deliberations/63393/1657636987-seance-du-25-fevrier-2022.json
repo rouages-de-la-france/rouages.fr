@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget village de vacances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du village de vacances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -69,7 +85,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget lotissement sous les pins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -78,7 +98,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du lotissement sous les pins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -96,7 +120,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget Le Chanteclair.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -105,7 +133,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du budget Le Chanteclair.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -227,14 +259,6 @@
     }
   ],
   "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "8 : porte sur une personne, compté sans objet ni résumé",
     "9 : porte sur une personne, compté sans objet ni résumé"
   ]

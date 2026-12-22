@@ -67,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte administratif 2019 du budget annexe assainissement, avec un résultat de clôture de 3 844,15 € en fonctionnement et de 81 766,33 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -76,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil reporte en fonctionnement l'excédent 2019 de 3 844,15 € du budget annexe assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -85,13 +93,13 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avant-projet de dissimulation du réseau basse tension sur la RD 166 et rue Voltaire et en demande la réalisation au Syndicat Départemental d'Energie de l'Allier, avec une participation communale de 11 399 € par an pendant cinq ans, soit 56 995 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

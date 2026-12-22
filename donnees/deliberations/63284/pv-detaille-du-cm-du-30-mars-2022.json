@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        6
+      ],
       "page": 10
     },
     {
@@ -202,7 +206,6 @@
   "ecartes": [
     "3 : l'intitulé nomme quelqu'un, retiré",
     "10 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "10 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20 : porte sur une personne, compté sans objet ni résumé",
     "21 : l'intitulé nomme quelqu'un, retiré",
     "21 : le résumé nomme quelqu'un, retiré"

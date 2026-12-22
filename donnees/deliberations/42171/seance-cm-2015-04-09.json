@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget général 2015, équilibré à 247 574.79 € en fonctionnement et à 330 998.48 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        1
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil augmente la masse fiscale de 15 010 € et fixe les taux à 14,95 % pour la TH, 8,51 % pour la TFB, 38,67 % pour la TFNB et 26,50 % pour la CFE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        1
+      ],
       "page": 2
     },
     {
@@ -105,7 +113,11 @@
       "famille": 7,
       "resume": "Le conseil décide l’adhésion de la commune à la charte 0 pesticide.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        1
+      ],
       "page": 2
     },
     {
@@ -127,9 +139,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

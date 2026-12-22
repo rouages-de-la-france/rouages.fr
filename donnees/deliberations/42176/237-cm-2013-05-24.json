@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil décide de faire réaliser l'étude diagnostic de compatibilité des documents d'urbanisme avec le SCOT et d'en confier les démarches à Roannais Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        2
+      ],
       "page": 3
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -114,7 +114,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis défavorable au projet de parc photovoltaïque de GREENENERGY 3000 sur la parcelle ZX 26, aux Bouillots.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        6,
+        4
+      ],
       "page": 4
     },
     {
@@ -127,7 +131,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "12-17/06/2021 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

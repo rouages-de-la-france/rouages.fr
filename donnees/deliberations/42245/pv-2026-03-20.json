@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 3 le nombre d’adjoints au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 6
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        2
+      ],
       "page": 6
     },
     {
@@ -42,7 +54,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        3
+      ],
       "page": 7
     },
     {
@@ -51,7 +67,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -60,21 +80,19 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 9
     }
   ],
   "ecartes": [
-    "DE_2026_018 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_020 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_020 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_021 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_021 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_022 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_022 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_023 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_024 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_024 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_024 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

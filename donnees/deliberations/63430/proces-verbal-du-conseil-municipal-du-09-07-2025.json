@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 du budget principal, qui ajoute 6 666,67 euros de crédits pour amortir la subvention de l'Agence Nationale du Sport reçue pour le terrain de basket 3X3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        6
+      ],
       "page": 11
     },
     {
@@ -105,7 +109,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n°1 au lot 2 Menuiserie / Miroiterie, d'un montant de 21 165,00 euros HT, qui porte le montant du marché à 147 520,00 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        6
+      ],
       "page": 16
     },
     {
@@ -136,8 +144,5 @@
       "page": 17
     }
   ],
-  "ecartes": [
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

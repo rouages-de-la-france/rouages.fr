@@ -218,6 +218,14 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favor
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
 
+// Le décompte s'imprime dans les deux sens, en chiffres ou en lettres, mais ne se mélange pas.
+{
+  const voixDe = (pour: number, contre: number, abstention: number, page: string) => controler([lu({ numero: '', resume: '', pour, contre, abstention })], [page], new Set()).deliberations[0].voix?.join() ?? '';
+  ok(voixDe(17, 2, 0, 'à la majorité (17 voix pour, 2 voix contre et 0 abstention)') === '17,2,0' && voixDe(12, 1, 1, 'douze voix pour, une voix contre et 1 abstention') === '12,1,1', 'un décompte « 17 voix pour » se confirme');
+  ok(voixDe(18, 0, 0, 'Vote : Pour18 / ContreO / Abstention 0O') === '18,0,0' && voixDe(27, 0, 0, '27 voix pour,0 voix contre et O abstention') === '27,0,0' && voixDe(8, 0, 0, 'Pour : 08 Contre : 00 Abstentions : 00') === '8,0,0', 'un zéro lu comme la lettre O reste un zéro');
+  ok(voixDe(2, 0, 0, '17 voix pour, 2 voix contre, 0 abstention') === '' && voixDe(7, 2, 0, '17 voix pour, 2 voix contre, 0 abstention') === '', 'un autre décompte est retiré, même proche');
+}
+
 // Une prime de « pouvoir d'achat » n'est pas une procuration, et un intitulé voisin des présents n'est pas un nom.
 {
   const texte = "Présents : M. DURAND Paul, Mme BUDGET Anne\nPIERREFEU Luc\n\nPrime de Pouvoir d'Achat Exceptionnelle\nCREATION D'UN POSTE DE SECRETAIRE DE MAIRIE\nM. Lenoir donne pouvoir à M. Vasseur\nPouvoir : ROUSSILLON à DURAND";

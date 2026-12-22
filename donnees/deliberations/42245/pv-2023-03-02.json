@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement, pour l’année scolaire 2022-2023, d’une subvention de 100 € au sou des écoles de St Jean la Vêtre pour aider au financement de la classe découverte.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement, pour l’année scolaire 2022-2023, d’une subvention de 600 € au sou des écoles de Noirétable pour financer les sorties scolaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 50€ à l’Association Roannaise Pour l’Apprentissage pour un jeune apprenti issu de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,17 +67,16 @@
       "famille": 7,
       "resume": "Le conseil approuve l’installation d’horloges connectées dans les armoires d’éclairage public, sans investissement pour la commune, avec le SIEL-TE.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "DE_2023_017 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_018 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_019 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2023_020 : l'intitulé nomme quelqu'un, retiré",
-    "DE_2023_020 : le résumé nomme quelqu'un, retiré",
-    "DE_2023_020 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_021 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2023_020 : le résumé nomme quelqu'un, retiré"
   ]
 }

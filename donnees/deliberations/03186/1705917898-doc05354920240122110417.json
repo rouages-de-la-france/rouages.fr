@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 3, de 9 365 €, pour le prélèvement de l'État lié à la hausse de la taxe d'habitation entre 2017 et 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce pour l'acquisition des parcelles AI 2 et AI 96 par l'EPF-Smaf pour le compte de Commentry Montmarault Néris Communauté, pour la création de la zone d'activités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -42,7 +50,11 @@
       "famille": 2,
       "resume": "Le conseil sursoit à la cession de la parcelle AC 458 à Commentry Montmarault Néris Communauté et demande des précisions sur les conséquences d'une vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -60,15 +72,15 @@
       "famille": 0,
       "resume": "Le conseil accepte de renouveler pour 2024 le contrat de fourrière animale avec la SPA, renouvelable 2 fois, au tarif de 1,30 € par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 2
     }
   ],
   "ecartes": [
-    "DEL2023-042 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023-044 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023-045 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023-046 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2023-047 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2023-046 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

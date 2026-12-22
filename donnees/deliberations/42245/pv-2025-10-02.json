@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        13,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil instaure l’exonération de taxe foncière sur les propriétés bâties pour les immeubles situés en zone France ruralités revitalisation et rattachés à un établissement exonéré de cotisation foncière des entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        4
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d’une entreprise, d’un montant de 3730.00€ HT, pour l’installation d’un poêle à granulés dans le logement du 116 rue Antonia Pitaval.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,15 +63,15 @@
       "famille": 6,
       "resume": "Le conseil approuve la rénovation énergétique des logements communaux du 116 rue Antonia Pitaval et du 38 passage René Dony, et sollicite pour cela un fonds de concours de Loire Forez agglomération et une aide au titre du programme local de l'habitat 2020-2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "DE_2025_041 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_041 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_042 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_043 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_044 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2025_041 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

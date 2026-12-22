@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la participation de 940 € par enfant demandée pour le RPI de Saint Didier et autorise le maire à signer tout document qui s'y rattache.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,12 +28,13 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de l'entreprise Sagyl, de 2741.40€ HT soit 3289.68€ TTC, pour équiper la cuisine de la salle des fêtes de Saint-Julien-la-Vêtre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        0
+      ],
       "page": 2
     }
   ],
-  "ecartes": [
-    "DE_2023_038 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2023_039 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

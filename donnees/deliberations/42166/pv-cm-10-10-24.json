@@ -54,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil accepte de prolonger jusqu'au 30 juin 2025, dans les mêmes conditions, la convention signée avec Roannais Agglomération pour l'organisation de sessions de formation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -63,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le prix du repas des aînés du 24 novembre 2024 : gratuit pour les aînés de plus de 70 ans et le personnel communal, 40 € pour l'accompagnant et 20 € pour les membres de la commission sociale et du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -85,7 +93,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -94,17 +106,17 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de LIS pour le remplacement d'une batterie à la salle du Chardonneret, d'un montant de 103,85 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
   "ecartes": [
     "2024/039 : porte sur une personne, compté sans objet ni résumé",
-    "2024/041 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "2024/042 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : l'intitulé nomme quelqu'un, retiré",
-    "page 4 : le résumé nomme quelqu'un, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : le résumé nomme quelqu'un, retiré"
   ]
 }

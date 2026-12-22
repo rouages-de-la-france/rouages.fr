@@ -402,7 +402,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer l’avenant n° 3 au marché de maîtrise d’œuvre de l’immeuble « Défi-Mode », qui porte le forfait de rémunération à 532 467,06 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 46
     },
     {
@@ -430,7 +434,6 @@
     "6 : le résumé nomme quelqu'un, retiré",
     "16 : porte sur une personne, compté sans objet ni résumé",
     "18 : porte sur une personne, compté sans objet ni résumé",
-    "35 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "45 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "35 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil refuse l'enlèvement de l'abribus situé à Bozon, qui est maintenu.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        9,
+        1
+      ],
       "page": 6
     },
     {
@@ -136,7 +140,5 @@
       "page": 9
     }
   ],
-  "ecartes": [
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

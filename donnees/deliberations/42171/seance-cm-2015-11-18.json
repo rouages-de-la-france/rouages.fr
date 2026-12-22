@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce à bulletin secret sur la proposition du Préfet de nouvelle carte territoriale, qui regrouperait notamment les communautés de communes de Balbigny, de Feurs en Forez et des Collines du Matin.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        4,
+        4,
+        1
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

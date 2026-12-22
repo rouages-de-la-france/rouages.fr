@@ -186,7 +186,11 @@
       "famille": 7,
       "resume": "Le conseil rend un avis favorable, sous réserve de garanties supplémentaires, notamment sur le séparateur d'hydrocarbure, contre la pollution du cours d'eau la Rigollée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        4
+      ],
       "page": 8
     },
     {
@@ -219,7 +223,6 @@
   ],
   "ecartes": [
     "12 : porte sur une personne, compté sans objet ni résumé",
-    "20 : décompte des voix absent de la lecture de Tesseract, retiré",
     "21 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

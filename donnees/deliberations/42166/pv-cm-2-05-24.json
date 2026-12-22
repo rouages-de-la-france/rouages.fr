@@ -28,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil fixe le règlement du concours de fleurissement et ses prix en bons d’achat en jardinerie : 60 €, 40 € et 30 € pour les maisons et jardins fleuris, 30 €, 20 € et 15 € pour les jardinières et espaces insolites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,6 @@
     }
   ],
   "ecartes": [
-    "2024/023 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

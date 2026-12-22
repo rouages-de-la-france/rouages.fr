@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de souscrire une ligne de trésorerie de 70 000 € auprès du Crédit Agricole, pour une durée de 12 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à compter du 7 mai 2024 les tarifs de la salle polyvalente, dont 200 € le week-end pour les habitants de la commune et 300 € pour les extérieurs, et ceux de la salle de réunion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de porter à compter de septembre 2024 le repas de cantine de 2.45 à 3.00 € pour les enfants et de 4.00 à 6.00 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -74,9 +86,6 @@
     }
   ],
   "ecartes": [
-    "240507-028 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "240507-029 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "240507-030 : décompte des voix absent de la lecture de Tesseract, retiré",
     "240507-031 : décompte des voix absent de la lecture de Tesseract, retiré",
     "240507-034 : porte sur une personne, compté sans objet ni résumé"
   ]

@@ -67,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander au Conseil Départemental de l’Allier 2 772,35 € de subventions pour un radar pédagogique, des plaques de numérotation et des panneaux, sur un coût de 10 730,73 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -76,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à réclamer 862 € à une entreprise de maçonnerie pour la remise en état du réseau d’assainissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -85,13 +93,13 @@
       "famille": 8,
       "resume": "Le conseil soutient le manifeste proposé par la FNSEA en faveur d’un élevage de ruminants durable.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

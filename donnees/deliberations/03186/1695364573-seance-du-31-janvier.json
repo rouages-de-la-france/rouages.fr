@@ -145,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager, liquider et mandater les dépenses d'investissement avant le vote du budget 2023, dans la limite de 25 % des crédits ouverts en 2022, soit 181 750 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -154,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite le FEDER et les autres partenaires pour la construction d'un complexe sportif et culturel, estimée à 1 378 850 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -163,7 +171,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer la convention avec une architecte du patrimoine pour l'étude de faisabilité et le diagnostic de la restauration de la Maison des Trois Roys, pour 4 800 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -172,7 +184,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le maire à signer la convention UDAAR 2023 pour les projections de cinéma, dont la communauté de communes prend en charge la cotisation (908 €) et la commune la logistique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -181,7 +197,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à signer la convention d'adhésion au service « Intérim Public » du Centre de gestion de l'Allier pour la mise à disposition de personnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -190,16 +210,13 @@
       "famille": 2,
       "resume": "Le conseil autorise l'encaissement intégral des recettes des concessions du cimetière sur le budget principal de la commune, au lieu d'un partage avec le CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 17
     }
   ],
-  "ecartes": [
-    "DEL-2023-006 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL-2023-011 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL-2023-012 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL-2023-013 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL-2023-014 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL-2023-015 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

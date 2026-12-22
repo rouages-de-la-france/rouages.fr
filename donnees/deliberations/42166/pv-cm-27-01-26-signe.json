@@ -54,7 +54,11 @@
       "famille": 2,
       "resume": "Le conseil met la salle des fêtes le Chardonneret à disposition des candidats aux élections municipales de 2026, à titre gratuit, une fois du lundi au jeudi en soirée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -63,12 +67,13 @@
       "famille": 0,
       "resume": "Le conseil approuve la taille de 15 arbres chemin des Hauts d'Orinay, d'après le devis d'une entreprise de 1 400 € HT soit 1 680 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
-  "ecartes": [
-    "2026-004 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

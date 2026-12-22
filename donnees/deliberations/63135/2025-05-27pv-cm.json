@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 20 € le prix de la location de la salle des fêtes, pour couvrir une heure de ménage le lundi matin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        4
+      ],
       "page": 3
     },
     {
@@ -65,7 +69,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

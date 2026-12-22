@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 4
     },
     {
@@ -42,7 +54,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les devis de deux entreprises, de 23 062,60 € et 220,00 €, soit un total de 23 282,60 €, pour la remise en état du logement communal T5 après le dégât des eaux du 28 août 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas réaliser d'évaluation environnementale sur le dossier de modification du PLU.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -60,19 +80,17 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à candidater pour obtenir un barnum, cédé à titre gratuit par la Région, au profit des associations de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 9
     }
   ],
   "ecartes": [
     "D20260521_01 : porte sur une personne, compté sans objet ni résumé",
-    "D20260521_01 : décompte des voix absent de la lecture de Tesseract, retiré",
     "D20260521_02 : porte sur une personne, compté sans objet ni résumé",
-    "D20260521_02 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260521_03 : porte sur une personne, compté sans objet ni résumé",
-    "D20260521_03 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260521_04 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260521_05 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260521_06 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260521_03 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

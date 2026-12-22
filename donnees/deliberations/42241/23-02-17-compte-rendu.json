@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        0,
+        2
+      ],
       "page": 4
     },
     {
@@ -57,7 +61,6 @@
   ],
   "ecartes": [
     "2023/08 : le résumé nomme quelqu'un, retiré",
-    "2023/08 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

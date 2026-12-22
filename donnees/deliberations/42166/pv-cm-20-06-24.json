@@ -124,7 +124,11 @@
       "famille": 4,
       "resume": "Le conseil vote l'adhésion à la compétence optionnelle du SIEL-TE relative à la mutualisation de la gestion des données ROC42, à compter de l'exercice 2024, pour une période de 6 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
@@ -133,7 +137,6 @@
     "page 2 : le résumé nomme quelqu'un, retiré",
     "page 2 : l'intitulé nomme quelqu'un, retiré",
     "page 2 : le résumé nomme quelqu'un, retiré",
-    "2024/024 : porte sur une personne, compté sans objet ni résumé",
-    "2024/026 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2024/024 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

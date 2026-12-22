@@ -585,7 +585,11 @@
       "famille": 7,
       "resume": "Le conseil vote pour supprimer le repas végétarien servi une fois par semaine à la cantine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        2
+      ],
       "page": 20,
       "seance": "2019-11-29"
     }
@@ -595,7 +599,6 @@
     "page 11 : porte sur une personne, compté sans objet ni résumé",
     "page 12 : porte sur une personne, compté sans objet ni résumé",
     "page 16 : porte sur une personne, compté sans objet ni résumé",
-    "page 20 : porte sur une personne, compté sans objet ni résumé",
-    "page 20 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 20 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

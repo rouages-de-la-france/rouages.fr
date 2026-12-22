@@ -41,11 +41,13 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avant-projet des travaux d'éclairage public et fixe le fonds de concours de la commune à 750 euros, à verser au Territoire d'énergie du Puy-de-Dôme.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "D20240408-03 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

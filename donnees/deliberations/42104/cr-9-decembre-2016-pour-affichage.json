@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil valide le passage à une école unique publique à compter de la rentrée de septembre 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        1
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,5 @@
       "page": 3
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

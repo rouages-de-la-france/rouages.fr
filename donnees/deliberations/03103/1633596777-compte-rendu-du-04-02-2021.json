@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Pour restaurer les abat-sons et les marches de l'église, soit 10 304 € HT, le conseil sollicite 3 209,70 € au titre de la DETR 2021 et 3 091,20 € du Département.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'estimation du réaménagement des ateliers municipaux, 61 560 € HT, et sollicite 19 175,94 € au titre de la DETR 2021 et 18 468 € du Département.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil autorise des virements de crédits au budget communal, dont 6 340 € pour le matériel informatique de la mairie et 9 110 € pour le mur du jardin public.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil autorise des virements de crédits au budget annexe assainissement pour régulariser des anomalies comptables.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,15 +76,13 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à demander à l'inspection académique le renouvellement, pour 2021-2022, de la dérogation réduisant la pause méridienne de l'école.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

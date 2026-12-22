@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -39,7 +43,6 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "2020-061 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2020-062 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -50,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 22 € le prix du repas des accompagnants au repas des aînés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -59,14 +67,15 @@
       "famille": 6,
       "resume": "Le conseil offre un bon d’achat de 25 €, commandé auprès de l’ACAI, aux personnes de 80 ans et plus domiciliées dans la commune, inscrites sur les listes électorales et absentes du repas des aînés 2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

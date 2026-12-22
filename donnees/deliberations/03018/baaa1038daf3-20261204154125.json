@@ -80,7 +80,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -89,7 +93,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avant-projet de dissimulation des réseaux, estimé à 128 624 € H.T., et demande sa réalisation au Syndicat Départemental d’Énergie de l’Allier, avec une participation communale de 8366 € lors des 5 prochaines cotisations annuelles.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -98,7 +106,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avant-projet d’éclairage public, estimé à 35 120 euros H.T., et demande sa réalisation au Syndicat Départemental d’Énergie de l’Allier, avec une participation communale de 4 949 euros lors des 5 prochaines cotisations annuelles.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -107,7 +119,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la nouvelle convention d’assistance informatique et de support technique proposée par Allier Bourbonnais Territoires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -116,7 +132,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -125,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’instituer la taxe sur la vacance des locaux d’habitation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        3
+      ],
       "page": 9
     },
     {
@@ -143,19 +167,16 @@
       "famille": 6,
       "resume": "Le conseil décide d’assujettir la location des salles communales au régime de la franchise en base de TVA à compter du 1er janvier 2027.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
   "ecartes": [
     "6 : porte sur une personne, compté sans objet ni résumé",
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "10 : porte sur une personne, compté sans objet ni résumé",
-    "10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "11 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "10 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

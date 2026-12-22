@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la cantine 2017/2018 : 2.80 € pour les enfants domiciliés sur Noirétable, 3.10 € hors de Noirétable et 6.00 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        5
+      ],
       "page": 1
     },
     {
@@ -102,7 +106,6 @@
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

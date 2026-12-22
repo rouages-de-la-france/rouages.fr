@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les orientations de la formation des élus, obligatoire pour ceux ayant délégation, et inscrit 1500 € au budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -112,7 +116,6 @@
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

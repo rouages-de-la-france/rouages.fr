@@ -42,11 +42,13 @@
       "famille": 2,
       "resume": "Le conseil vend à la SAS Roannaise de Promotion la parcelle AP n°101 pour 500 €, la société s’engageant à rétrocéder à la commune la future voie du lotissement pour l’euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        3
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "7 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

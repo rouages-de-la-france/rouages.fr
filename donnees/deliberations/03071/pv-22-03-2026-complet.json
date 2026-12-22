@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 2 le nombre d’adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -92,7 +96,6 @@
     }
   ],
   "ecartes": [
-    "2_2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "5_2026 : porte sur une personne, compté sans objet ni résumé",
     "6_2026 : porte sur une personne, compté sans objet ni résumé"
   ]

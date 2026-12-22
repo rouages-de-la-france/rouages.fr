@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement intérieur de la salle polyvalente et fixe une caution de 300 euros au titre du nettoyage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 4
     },
     {
@@ -64,7 +68,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "18-24 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

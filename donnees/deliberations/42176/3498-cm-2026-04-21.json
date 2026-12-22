@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -144,7 +148,6 @@
     "2026-26 : porte sur une personne, compté sans objet ni résumé",
     "2026-27 : porte sur une personne, compté sans objet ni résumé",
     "2026-28 : porte sur une personne, compté sans objet ni résumé",
-    "2026-28 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026-29 : porte sur une personne, compté sans objet ni résumé",
     "2026-30 : porte sur une personne, compté sans objet ni résumé",
     "2026-32 : porte sur une personne, compté sans objet ni résumé"

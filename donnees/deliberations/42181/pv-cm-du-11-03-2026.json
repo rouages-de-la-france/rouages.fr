@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil reconduit pour 2026 les modalités de répartition des charges et de facturation de l'entretien des locaux, et fixe la provision des charges des prochains baux à 37.00 euros par m² par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -123,7 +127,6 @@
     }
   ],
   "ecartes": [
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 11 : porte sur une personne, compté sans objet ni résumé",
     "page 11 : porte sur une personne, compté sans objet ni résumé"
   ]

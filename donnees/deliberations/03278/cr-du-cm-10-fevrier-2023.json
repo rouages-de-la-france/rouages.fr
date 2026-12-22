@@ -80,7 +80,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour l'entretien des espaces verts communaux, pour 4 246 € HT de prestations de base, avec un contrat de 5 ans.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 3
     },
     {
@@ -133,7 +137,6 @@
     }
   ],
   "ecartes": [
-    "06/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
     "08/2023 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

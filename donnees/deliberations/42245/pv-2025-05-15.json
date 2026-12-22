@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de l’entreprise SMTP, d’un montant HT de 3 540.00 €, pour le remplacement du poteau incendie n°13 à la Valette Basse.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil demande la mise à disposition à titre gratuit d’un barnum de 3mx3m par la Région Auvergne Rhône Alpes et s’engage à le réserver aux associations communales.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil accepte le renouvellement de la convention de lecture publique entre le Département, Loire Forez agglomération et la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 2,
       "resume": "Le conseil accorde à ENEDIS trois servitudes sur des parcelles communales : à titre gratuit pour une ligne électrique aérienne et une ligne souterraine, contre une indemnité unique de 450 € pour un poste de transformation électrique.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -51,7 +67,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -60,7 +80,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil approuve trois chèques de don de 30 € chacun, remis à la commune en remerciement du repas des aînés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -78,20 +106,16 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis établi par AGEDI pour le renouvellement du logiciel de gestion des cimetières.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
-    "DE_2025_013 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_014 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_015 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_016 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2025_017 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_017 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_018 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_018 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_019 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_020 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2025_018 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

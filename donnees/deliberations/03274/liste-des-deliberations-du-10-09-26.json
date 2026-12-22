@@ -104,8 +104,12 @@
       "objet": "MODIFICATION DES TARIFS DE LA RESTAURATION SCOLAIRE A COMPTER DE LA RENTREE SCOLAIRE 2026-2027",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        3,
+        7,
+        1
+      ],
       "page": 1
     },
     {
@@ -150,7 +154,6 @@
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "47 / 2026 : numéro absent de la lecture de Tesseract, retiré",
     "49 / 2026 : numéro absent de la lecture de Tesseract, retiré",
-    "50 / 2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "50 / 2026 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

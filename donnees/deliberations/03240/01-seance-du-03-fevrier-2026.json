@@ -54,7 +54,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -63,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la convention de service de médecine préventive proposée par le Centre de Gestion de la Fonction Publique Territoriale de l'Allier (CDG 03).",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -88,8 +96,6 @@
   "ecartes": [
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

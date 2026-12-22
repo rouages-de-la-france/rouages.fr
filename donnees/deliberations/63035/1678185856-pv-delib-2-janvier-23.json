@@ -80,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement des travaux du groupe scolaire, 107 500,00 € HT, et sollicite une subvention au titre du FIC 2023, prévue à 10 750,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -136,7 +140,5 @@
       "page": 5
     }
   ],
-  "ecartes": [
-    "D20230120-06 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

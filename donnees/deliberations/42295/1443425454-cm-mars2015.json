@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde 5642euros à l’école Saint Charles, soit 434euros pour chacun des 13 enfants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        2
+      ],
       "page": 2
     },
     {
@@ -128,7 +132,6 @@
     }
   ],
   "ecartes": [
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "7 : porte sur une personne, compté sans objet ni résumé"
   ]

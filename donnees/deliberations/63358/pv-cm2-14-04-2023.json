@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget Principal et l’affectation des résultats pour l’année 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 2
     },
     {
@@ -89,7 +93,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de prêt de matériel de mesures de vent, du 05.01.2022 au 31.03.2024, dans le cadre du projet éolien entre les communes de Montcel et St-Hilaire-la-Croix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        0
+      ],
       "page": 4
     },
     {
@@ -119,8 +127,5 @@
       "page": 6
     }
   ],
-  "ecartes": [
-    "D14042023-02 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D14042023-07 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

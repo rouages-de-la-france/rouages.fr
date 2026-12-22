@@ -159,13 +159,16 @@
       "famille": 2,
       "resume": "Le conseil fixe à 60 000 € le montant de l'acquisition de l'immeuble situé 2 rue de la Gare, frais d'enregistrement à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        2
+      ],
       "page": 2
     }
   ],
   "ecartes": [
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

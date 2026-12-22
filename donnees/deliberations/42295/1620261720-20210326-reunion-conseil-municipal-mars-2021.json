@@ -14,7 +14,7 @@
       "objet": "Vote Budget 2021 - Budget GENERAL",
       "famille": 6,
       "resume": "Le conseil vote le budget général 2021.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         13,
         0,
@@ -27,7 +27,7 @@
       "objet": "Vote Budget 2021 - Budget EAU",
       "famille": 6,
       "resume": "Le conseil vote le budget eau 2021.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         13,
         0,
@@ -40,7 +40,7 @@
       "objet": "Vote Budget 2021 - Budget ASSAINISSEMENT",
       "famille": 6,
       "resume": "Le conseil vote le budget assainissement 2021.",
-      "resultat": "non_indique",
+      "resultat": "adoptee",
       "voix": [
         13,
         0,
@@ -85,9 +85,5 @@
       "page": 1
     }
   ],
-  "ecartes": [
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

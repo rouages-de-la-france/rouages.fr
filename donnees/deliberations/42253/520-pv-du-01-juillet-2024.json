@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le vote du conseil ne dégage pas de majorité pour émettre un avis sur le rapport de consommation des espaces naturels, agricoles et forestiers.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        2,
+        2,
+        9
+      ],
       "page": 4
     },
     {
@@ -121,7 +125,6 @@
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "6 : décompte des voix absent de la lecture de Tesseract, retiré",
     "12 : porte sur une personne, compté sans objet ni résumé",
     "13 : porte sur une personne, compté sans objet ni résumé"
   ]

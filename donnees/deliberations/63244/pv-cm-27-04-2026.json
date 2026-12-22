@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2026 à 38.89 % pour la taxe foncière bâtie, 89.20 % pour la taxe foncière non bâtie et 12.79 % pour la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        0
+      ],
       "page": 1
     },
     {
@@ -74,7 +78,6 @@
     }
   ],
   "ecartes": [
-    "CM2026DL034 : décompte des voix absent de la lecture de Tesseract, retiré",
     "CM2026DL036 : décompte des voix absent de la lecture de Tesseract, retiré",
     "CM2026DL036 : décompte des voix absent de la lecture de Tesseract, retiré",
     "CM2026DL039 : porte sur une personne, compté sans objet ni résumé"

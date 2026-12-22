@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil adopte le règlement de télétravail et instaure le télétravail au sein de la collectivité à compter du 1er juillet 2022, dans la limite d’un jour par semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        1
+      ],
       "page": 9
     },
     {
@@ -111,7 +115,6 @@
   ],
   "ecartes": [
     "22/059 : porte sur une personne, compté sans objet ni résumé",
-    "22/061 : décompte des voix absent de la lecture de Tesseract, retiré",
     "22/068 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

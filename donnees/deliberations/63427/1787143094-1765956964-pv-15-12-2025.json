@@ -55,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le contrat RGPD avec la société GAIA, d'une durée de 5 ans renouvelable tacitement et d'un montant annuel de 650 €, et la nomme délégué à la protection des données de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -77,7 +81,5 @@
       "page": 7
     }
   ],
-  "ecartes": [
-    "20251215049 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

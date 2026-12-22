@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la neutralisation budgétaire de la dotation aux amortissements 2025 de l’attribution de compensation d’investissement 2024 sur le budget 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,12 +28,13 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux de fiscalité 2025 : 5.53% pour la taxe d’habitation, 24.46% pour la taxe foncière bâtie et 40,54% pour la taxe foncière non bâtie.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
-  "ecartes": [
-    "DE_2025_006 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2025_007 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

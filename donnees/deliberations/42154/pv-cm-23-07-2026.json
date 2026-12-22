@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'annulation de la location des tables et des bancs, la mairie ne percevant plus de paiements en espèces ni par chèque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        2
+      ],
       "page": 2
     },
     {
@@ -114,7 +118,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        2
+      ],
       "page": 5
     },
     {
@@ -123,7 +131,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à prendre un arrêté portant règlement général du marché communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        1
+      ],
       "page": 5
     },
     {
@@ -132,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la demande de contribution du Département pour le Fonds de Solidarité Logement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        4,
+        3
+      ],
       "page": 6
     },
     {
@@ -191,12 +207,8 @@
     }
   ],
   "ecartes": [
-    "32/2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "34/2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "40/2026 : porte sur une personne, compté sans objet ni résumé",
-    "40/2026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "41/2026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "42/2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "46/2026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

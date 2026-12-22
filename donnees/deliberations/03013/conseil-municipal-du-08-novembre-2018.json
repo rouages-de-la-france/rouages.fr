@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la cession des actifs de Moulins Habitat à la société EVOLEA et, sous réserves, au maintien des garanties d’emprunt de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        3
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,5 @@
       "page": 8
     }
   ],
-  "ecartes": [
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

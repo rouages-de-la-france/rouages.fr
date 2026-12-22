@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la convention de participation pour le risque « Santé » conclue entre le CDG42 et la MNT, avec une participation financière de la commune de 30 € brut par agent et par mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -137,7 +141,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

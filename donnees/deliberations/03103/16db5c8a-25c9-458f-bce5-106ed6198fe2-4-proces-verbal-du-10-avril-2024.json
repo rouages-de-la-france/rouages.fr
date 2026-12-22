@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil porte de 120 € à 350 € les charges mensuelles de chauffage des logements communaux situés 2 et 4 Le Plessis, du 1er mai 2024 au 31 mars 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 de la commune, équilibré à 608 333 € en investissement et à 1 473 078 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 de l’assainissement collectif, équilibré à 289 124 € en investissement et à 182 362 € en fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à procéder à des virements de crédits de chapitre à chapitre, hors dépenses de personnel, dans la limite de 7,5 % des dépenses réelles de chaque section.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        2
+      ],
       "page": 4
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2024 les taux de 2023 : 45,64 % pour la taxe foncière sur le bâti, 39,70 % sur le non bâti et 20,02 % pour la taxe d’habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        3
+      ],
       "page": 5
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 100 € au lycée agricole Ressins et 50 € au CFA de Gueugnon, soit 50 € par élève scolarisé.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -78,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 150 € au CATM/AFN, 150 € à la FNATH, 150 € à l’Association Beauregard et 200 € à la Retraite sportive.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -87,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas attribuer de subvention à l’association « Val Libre Culture et Patrimoine » pour l’année 2024.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        11,
+        4
+      ],
       "page": 6
     },
     {
@@ -96,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 300 € aux Lieutenants de louveterie et 50 € aux DDEN Dompierre/Jaligny/Le Donjon.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -105,24 +145,17 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 50 € à l’association « Vouzance et Loire » pour l’année 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     }
   ],
   "ecartes": [
     "page 2 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

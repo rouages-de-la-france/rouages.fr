@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les termes de la convention avec La Poste pour la gestion de l'agence postale communale pour une durée de 9 ans et autorise le maire à la signer.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,14 +41,15 @@
       "famille": 4,
       "resume": "Le conseil décide d'adhérer au service commun de délégués à la protection des données porté par Loire Forez agglomération à compter du 1er janvier 2025 pour une durée indéterminée et approuve la convention.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 4
     }
   ],
   "ecartes": [
-    "DE_2024_027 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2024_027 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_028 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_029 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2024_027 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

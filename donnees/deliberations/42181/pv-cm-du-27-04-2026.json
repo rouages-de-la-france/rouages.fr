@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2026, de 1 623 435.91 euros en fonctionnement et 2 186 972.76 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        2
+      ],
       "page": 8
     },
     {
@@ -141,7 +145,6 @@
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la cession à la communauté de communes, à 2,50 € le m², d’environ 300 m² de la parcelle AN 450 et des 226 m² de la parcelle AN 52, pour l’espace de jeux extérieur de la future micro-crèche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        1
+      ],
       "page": 5
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil instaure une prime de pouvoir d’achat exceptionnelle pour les agents, de 300 € à 800 € selon la rémunération brute, versée en une fois avant le 30 juin 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil fixe les modalités du compte épargne temps des agents à compter du 1er janvier 2025, plafonné à 60 jours.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 8
     },
     {
@@ -51,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs à compter du 1er septembre 2024 : un poste d’adjoint technique principal à 35 heures est remplacé par un poste d’adjoint technique à 7 heures, et un poste d’adjoint technique passe de 33 à 35 heures.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -60,7 +80,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché de voirie 2024 à une entreprise de travaux publics, pour un montant total de 87 305,75 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le dépôt des demandes d’aide définitives auprès du Conseil départemental : 5 000 € pour la place de la Guillotière et les trottoirs de l’avenue Préveraud, et 18 057,60 € pour les voies communales des Padeliers et des Maréchaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 11
     },
     {
@@ -78,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil crée un programme d’investissement pour remplacer le chauffe-eau gaz du CSC, autorise les virements de crédits correspondants et confie les travaux à THERMI SERVICE pour 5 341,50 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -87,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil attribue la vente de foin 2024 du champ communal de 3,5 hectares situé rue de l’Epine au GAEC des Pinguelles, pour 280 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -96,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le dépôt d’une nouvelle demande de fonds de concours de 12 867 € auprès de la communauté de communes, pour la voirie 2024 et le remplacement du chauffe-eau gaz du CSC, soit 32 455,25 € HT de dépenses.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -105,7 +145,11 @@
       "famille": 8,
       "resume": "Le conseil approuve les modifications du règlement de l’accueil de loisirs « Les P’tites Canailles ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 15
     },
     {
@@ -114,23 +158,15 @@
       "famille": 8,
       "resume": "Le conseil approuve les modifications du règlement du restaurant scolaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 18
     }
   ],
   "ecartes": [
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 11 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 11 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 12 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 14 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 15 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 18 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

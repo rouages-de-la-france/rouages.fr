@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la reprise en régie municipale de la gestion du Relais de l'Amitié, qui fabrique les repas du service de portage, à compter du 1er octobre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        4
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil décide la vente à une entreprise d'un terrain communal de 683 m² (parcelle AI 108), Rue du Bourbonnais, zone Le Grand Champ, au prix de 4 € HT le m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 2,
       "resume": "Le conseil confie à l'EPF Smaf Auvergne le portage foncier des parcelles AC 130, AC 131, AC 132 et AC 141, pour la restructuration de l'habitat en centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil autorise la signature de la nouvelle convention d'adhésion au service de médecine préventive du Centre de Gestion de l'Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1, de 3 500 €, pour rembourser à SMACL assurances un trop-perçu d'indemnités journalières de 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -69,7 +93,11 @@
       "famille": 3,
       "resume": "Le conseil crée 5 emplois non permanents pour accroissement saisonnier d'activité et autorise le maire à recruter des agents contractuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -78,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite le produit des amendes de police et l'aide du Département à la voirie pour l'aménagement du carrefour du Champ de Foire, d'un coût de 42 800 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -87,20 +119,15 @@
       "famille": 6,
       "resume": "Le conseil sollicite le Conseil régional (7 817,55 €) et la Fédération Française de Football (5 000 €) pour la réfection de la pelouse du stade, d'un coût de 26 058,50 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "DEL2023_026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_028 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2023_028 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_031 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_030 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_025 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_027 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_022 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2023_024 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2023_028 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

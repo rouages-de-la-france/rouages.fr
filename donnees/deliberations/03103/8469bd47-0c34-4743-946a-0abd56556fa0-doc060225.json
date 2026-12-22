@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        2
+      ],
       "page": 5
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil réitère la garantie de la commune pour le prêt de l’EHPAD Les Cordeliers réaménagé par la Caisse des Dépôts et Consignations.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 7
     },
     {
@@ -33,14 +41,15 @@
       "famille": 6,
       "resume": "Le conseil précise les tarifs de la redevance assainissement au 1er janvier 2024 : 100 € HT de part fixe par branchement et 1,70 € HT par m³ d’eau consommé.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 8
     }
   ],
   "ecartes": [
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 8 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

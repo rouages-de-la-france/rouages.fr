@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil approuve une convention d'occupation de 30 ans au complexe sportif de la Vallée pour deux terrains de padel couverts de panneaux photovoltaïques, contre un loyer de 100 € HT par an et 0,5 % du chiffre d'affaires pour chaque société.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        3
+      ],
       "page": 18
     },
     {
@@ -127,7 +131,5 @@
       "page": 20
     }
   ],
-  "ecartes": [
-    "13 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

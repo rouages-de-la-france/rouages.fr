@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2026 les taux de 35,77 % pour la taxe foncière sur les propriétés bâties, 29,31 % pour les propriétés non bâties et 20,56 % pour la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 13
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil octroie pour 2026 un total de 16 000 € de subventions, dont 7 000 € à raison de 250 € par association montmaraultoise et 931 € à d'autres organismes, le reste étant prévu pour des subventions diverses ou exceptionnelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        0
+      ],
       "page": 14
     },
     {
@@ -114,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil valide pour 2026 les participations aux organismes, d'un total de 285 000 €, dont 161 807 € de participation annuelle au SRPIC et 76 002 € au SDE 03 pour l'éclairage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 16
     },
     {
@@ -123,7 +135,11 @@
       "famille": 6,
       "resume": "Le conseil octroie pour 2026 la garantie de la commune à certains créanciers de l'Agence France Locale, dans la limite des emprunts que la commune est autorisée à souscrire dans l'année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 17
     },
     {
@@ -132,7 +148,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le nouveau règlement d'aides à la rénovation des façades, étendu à toute la commune et aux hébergements touristiques, avec une aide de 10 % du montant HT des travaux plafonnée à 1 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 21
     },
     {
@@ -141,7 +161,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à reprendre au nom de la commune, pour de nouvelles inhumations, les concessions du cimetière constatées en état d'abandon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 37
     },
     {
@@ -168,18 +192,15 @@
       "famille": 6,
       "resume": "Le conseil sollicite du Conseil départemental de l'Allier la subvention de 178 700 € pour la tranche 1 des travaux de la Maison des Trois Roys et approuve le plan de financement définitif, d'un total de 482 719 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 44
     }
   ],
   "ecartes": [
-    "DEL2026-054 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-055 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-056 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-057 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-058 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-059 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DEL2026-060 : porte sur une personne, compté sans objet ni résumé",
-    "DEL2026-061 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DEL2026-060 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

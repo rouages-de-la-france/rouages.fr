@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        0,
+        1
+      ],
       "page": 1
     },
     {
@@ -156,7 +160,6 @@
   ],
   "ecartes": [
     "2 : porte sur une personne, compté sans objet ni résumé",
-    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",

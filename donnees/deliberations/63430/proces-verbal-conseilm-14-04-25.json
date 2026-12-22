@@ -222,7 +222,11 @@
       "famille": 6,
       "resume": "Approuve les autorisations de programme et crédits de paiement du budget principal pour l'opération des forges Mondière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 28
     },
     {
@@ -249,7 +253,11 @@
       "famille": 6,
       "resume": "Approuve les autorisations de programme et crédits de paiement du budget principal pour la requalification du groupe scolaire George Sand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 29
     },
     {
@@ -276,7 +284,11 @@
       "famille": 6,
       "resume": "Approuve les autorisations de programme et crédits de paiement du budget annexe ANRU pour les aménagements d'ensemble.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 30
     },
     {
@@ -285,7 +297,11 @@
       "famille": 6,
       "resume": "Approuve les autorisations de programme et crédits de paiement du budget annexe ANRU pour l'opération Défi-Mode.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 31
     },
     {
@@ -528,7 +544,11 @@
       "famille": 0,
       "resume": "Attribue les lots n°1 à 17 et le lot n°20 du marché de travaux de réhabilitation de l'immeuble dit « Défi-Mode ». Le lot 19 a été déclaré infructueux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        3,
+        6
+      ],
       "page": 50
     },
     {
@@ -537,7 +557,11 @@
       "famille": 0,
       "resume": "Attribue le lot n°18 (électricité, courants faibles, SSI) du marché de travaux de réhabilitation de l'immeuble dit « Défi-Mode ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        2,
+        6
+      ],
       "page": 51
     },
     {
@@ -579,14 +603,8 @@
   ],
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
-    "20.4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "20.7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "21.1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "30 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "31 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "46 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "46.1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "49 : le résumé nomme quelqu'un, retiré"
   ]
 }

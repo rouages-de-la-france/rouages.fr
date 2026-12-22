@@ -102,7 +102,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'étudier la possibilité de confier la gestion de l'aire de camping-cars à un prestataire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -111,7 +115,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la location de la salle Le Chardonneret en semaine, du mardi au jeudi, de 18 h à 00 h, avec une caution de 150 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -128,8 +136,6 @@
     "2026-011 : porte sur une personne, compté sans objet ni résumé",
     "2026-012 : porte sur une personne, compté sans objet ni résumé",
     "2026-013 : porte sur une personne, compté sans objet ni résumé",
-    "2026-014 : porte sur une personne, compté sans objet ni résumé",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "2026-014 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil porte de 110 € à 140 € les charges mensuelles de chauffage de deux logements communaux du 3 B impasse Pierre BEREGOVOY, du 1er avril 2024 au 31 mars 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi permanent d’adjoint administratif de 35 heures par semaine, pour la fonction de secrétaire de mairie, ouvert aux fonctionnaires et, à défaut, aux agents contractuels.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs à compter du 17 juin 2024 : un poste d’adjoint administratif à 35 heures remplace un poste d’adjoint administratif principal de 2ème classe.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à soumettre au comité technique le projet de compte épargne temps des agents, qui sera adopté lors d’une séance ultérieure une fois l’avis obtenu.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à soumettre au comité technique le projet de prime de pouvoir d’achat exceptionnelle des agents, qui sera adopté lors d’une séance ultérieure une fois l’avis obtenu.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -60,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil demande, au titre des amendes de police 2024, une subvention de 1 282,40 € pour la réfection des peintures horizontales et une de 522,90 € pour la signalisation d’une zone 30 sur la RD 994 en agglomération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 9
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter auprès de la CAF de l’Allier une subvention de 10 769,34 €, soit 80 % des équipements de l’accueil de loisirs prévus pour 13 461,68 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 10
     },
     {
@@ -78,18 +106,13 @@
       "famille": 6,
       "resume": "Le conseil valide la mise en place du compte financier unique pour le budget principal, au titre des comptes 2024 votés en 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 10
     }
   ],
-  "ecartes": [
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Compte Financier Unique 2025 de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil décide de fixer les taux de 2026 à 34.16 % pour la taxe foncière sur les propriétés bâties, 79.78 % pour les propriétés non bâties et 7.58 % pour la taxe d’habitation sur les résidences secondaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -46,13 +54,13 @@
       "famille": 6,
       "resume": "Le conseil approuve le Budget Primitif 2026 de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "D20260227-01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260227-03 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260227-04 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

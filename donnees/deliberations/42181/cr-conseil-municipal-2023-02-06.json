@@ -132,7 +132,11 @@
       "famille": 7,
       "resume": "Le conseil décide la gratuité de l’adhésion à la médiathèque à compter du 1er mars 2023 et maintient le tarif de 10 euros par famille pour les familles hors commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        0,
+        1
+      ],
       "page": 12
     },
     {
@@ -147,7 +151,6 @@
   ],
   "ecartes": [
     "page 10 : l'intitulé nomme quelqu'un, retiré",
-    "page 12 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 12 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

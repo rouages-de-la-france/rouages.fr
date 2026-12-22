@@ -41,8 +41,12 @@
       "objet": "",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "rejetee",
+      "voix": [
+        4,
+        9,
+        2
+      ],
       "page": 2
     },
     {
@@ -70,7 +74,6 @@
     "2026/57 : l'intitulé nomme quelqu'un, retiré",
     "2026/57 : le résumé nomme quelqu'un, retiré",
     "2026/58 : porte sur une personne, compté sans objet ni résumé",
-    "2026/58 : décompte des voix absent de la lecture de Tesseract, retiré",
     "2026/58 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "2026/58 : porte sur une personne, compté sans objet ni résumé"
   ]

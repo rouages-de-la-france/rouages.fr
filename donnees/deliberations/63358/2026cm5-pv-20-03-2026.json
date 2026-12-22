@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d’adjoints au maire à 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        2
+      ],
       "page": 5
     },
     {
@@ -57,9 +65,7 @@
   ],
   "ecartes": [
     "D20260320_01 : porte sur une personne, compté sans objet ni résumé",
-    "D20260320_02 : décompte des voix absent de la lecture de Tesseract, retiré",
     "D20260320_03 : porte sur une personne, compté sans objet ni résumé",
-    "D20260320_04 : porte sur une personne, compté sans objet ni résumé",
-    "D20260320_04 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260320_04 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -80,7 +80,11 @@
       "famille": 3,
       "resume": "Le conseil autorise l’indemnisation des congés annuels non pris lors de la cessation de la relation de travail en raison de la maladie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -95,7 +99,6 @@
   ],
   "ecartes": [
     "D20230403-03 : porte sur une personne, compté sans objet ni résumé",
-    "D20230403-04 : porte sur une personne, compté sans objet ni résumé",
-    "D20230403-06 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20230403-04 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

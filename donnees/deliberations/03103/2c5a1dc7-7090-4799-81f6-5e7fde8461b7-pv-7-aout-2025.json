@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le procès-verbal de la commission d’appel d’offres réunie pour retenir les entreprises de l’extension de l’accueil de loisirs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le déclassement définitif de 203 m² du domaine public au domaine privé, place Jean-Marie MERCIER.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil ramène à 5 124,03 € la subvention DETR 2025 sollicitée pour la cloche de l’église, le devis retenu étant de 14 640,58 € HT, et approuve le nouveau plan de financement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -60,7 +76,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite une subvention de 30 %, soit 10 752,92 €, au titre du Fonds vert et approuve le plan de financement de 35 843,09 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -69,17 +89,15 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d’un acompte de 30 % à la société chargée d’installer les panneaux photovoltaïques.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

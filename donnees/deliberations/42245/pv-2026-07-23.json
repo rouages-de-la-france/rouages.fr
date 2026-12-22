@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la participation au RPI St Didier-Vêtre-La Valla à 680,11€ par enfant.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,14 +41,15 @@
       "famille": 6,
       "resume": "Le conseil institue la taxe sur la vacance des locaux d’habitation et en fixe le taux à 25 %.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "DE_2026_061 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_062 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_062 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_063 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_062 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

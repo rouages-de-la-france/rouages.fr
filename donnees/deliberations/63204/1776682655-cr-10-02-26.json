@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la société TOTEM France un bail de 12 ans sur la parcelle ZK 86, pour des équipements de télécommunications, moyennant un loyer de 2 000 € nets par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        1
+      ],
       "page": 5
     },
     {
@@ -48,7 +52,6 @@
   ],
   "ecartes": [
     "12_26 : porte sur une personne, compté sans objet ni résumé",
-    "13_26 : décompte des voix absent de la lecture de Tesseract, retiré",
     "14_26 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

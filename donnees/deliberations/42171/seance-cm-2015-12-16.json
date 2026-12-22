@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil instaure une redevance minimale d’assainissement en fonction du nombre de personnes au foyer, soit 30 m3 par an pour 1 personne, 60m3 pour 2 personnes et 80m3 pour 3 personnes et plus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -56,7 +60,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]

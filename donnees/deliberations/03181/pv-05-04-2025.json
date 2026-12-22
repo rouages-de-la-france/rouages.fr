@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet agrivoltaïque présenté par la société TENERGIE.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        4,
+        1
+      ],
       "page": 4
     },
     {
@@ -101,7 +105,6 @@
     }
   ],
   "ecartes": [
-    "12-2025 : porte sur une personne, compté sans objet ni résumé",
-    "13-2025 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "12-2025 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

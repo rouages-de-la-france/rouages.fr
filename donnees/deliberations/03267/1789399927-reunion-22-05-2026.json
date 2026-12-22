@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil donne un avis favorable à la location du logement T1 du 1B rue Saint Julien à compter du 1er juin 2026, pour un loyer de 550 euros par mois et une caution de 550 euros, et donne pouvoir au maire pour choisir les locataires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        0
+      ],
       "page": 1
     },
     {
@@ -28,7 +32,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "260522-28 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

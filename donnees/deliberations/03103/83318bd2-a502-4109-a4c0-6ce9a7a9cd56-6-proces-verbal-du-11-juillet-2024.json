@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 1 300 € le prix de vente à la communauté de communes des parcelles AN 450 et AN 52, de 294 m² et 226 m².",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à reprendre au nom de la commune les concessions du cimetière constatées en état d’abandon et à les remettre en service pour de nouvelles inhumations.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,7 +54,11 @@
       "famille": 2,
       "resume": "Le conseil donne un avis favorable à la modification du plan départemental des itinéraires de promenade et de randonnée, demande la conservation, l’inscription ou le déclassement de chemins de la commune et s’engage à garder ouverts au public les chemins inscrits.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 19
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer la convention relative au versement d’un fonds de concours 2024-2026 par la communauté de communes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 21
     },
     {
@@ -60,7 +80,11 @@
       "famille": 7,
       "resume": "Le conseil définit comme zones d’accélération des énergies renouvelables, pour du solaire au sol, deux parcelles sises « l’Epine », de 32 000 m² (commune) et 9 933 m² (SIVOS de la Région du DONJON).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        1
+      ],
       "page": 21
     },
     {
@@ -69,18 +93,15 @@
       "famille": 8,
       "resume": "Le conseil autorise le maire à signer avec l’Agence Technique Départementale de l’Allier une nouvelle convention pour le service mutualisé de protection des données, renouvelable par tacite reconduction.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        0
+      ],
       "page": 27
     }
   ],
   "ecartes": [
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 19 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 21 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 27 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

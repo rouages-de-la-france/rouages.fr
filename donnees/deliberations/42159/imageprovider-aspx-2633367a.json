@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention de mise à disposition de la voirie et le transfert en pleine propriété des deux parcelles restant à la vente au lotissement artisanal de Montifaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        2
+      ],
       "page": 1
     },
     {
@@ -95,7 +99,6 @@
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

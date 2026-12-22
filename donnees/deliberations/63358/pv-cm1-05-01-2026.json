@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,13 +28,15 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à ouvrir les crédits de la décision modificative n°8 du budget 2025, pour 4543,20 € de personnel extérieur au service.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "D20260105-01 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "D20260105-01 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "D20260105-02 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "D20260105-01 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

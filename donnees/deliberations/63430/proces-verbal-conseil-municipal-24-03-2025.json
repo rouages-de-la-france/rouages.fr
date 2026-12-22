@@ -114,7 +114,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché de maîtrise d'œuvre au cabinet APM & Associés, mandataire, pour 1 198 060,08 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        3
+      ],
       "page": 17
     },
     {
@@ -147,7 +151,6 @@
   ],
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
-    "12 : décompte des voix absent de la lecture de Tesseract, retiré",
     "13 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

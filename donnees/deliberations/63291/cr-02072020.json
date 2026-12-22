@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil accepte le versement aux agents d'une prime exceptionnelle de 250,00 €, 500,00 € ou 1 000,00 € selon le nombre d'heures de travail effectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        10
+      ],
       "page": 8
     },
     {
@@ -111,7 +115,6 @@
   ],
   "ecartes": [
     "20/099 : porte sur une personne, compté sans objet ni résumé",
-    "20/100 : porte sur une personne, compté sans objet ni résumé",
-    "20/101 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "20/100 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

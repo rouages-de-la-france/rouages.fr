@@ -82,14 +82,17 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     }
   ],
   "ecartes": [
     "25/09/2020-06 : porte sur une personne, compté sans objet ni résumé",
     "25/09/2020-07 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "25/09/2020-08 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "25/09/2020-08 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "25/09/2020-08 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil fixe les tarifs de la salle des fêtes : 75 € la journée et 150 € le week-end pour les particuliers de la commune, 100 € et 200 € hors commune, gratuit pour les associations, et 0,21 € le KWh.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avenant proposé par la Communauté de communes Saint Pourçain Sioule Limagne à la convention du 16 décembre 2016 sur le transfert des parts communales de taxe foncière bâtie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas proposer sur la commune de zones d'accélération pour l'implantation d'installations terrestres de production d'énergies renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 1 300 € à l'association Foyer Rural.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -60,17 +80,15 @@
       "famille": 6,
       "resume": "Le conseil décide de verser à l'association Solexcités 49RR une subvention exceptionnelle de 200 euros pour compenser une perte financière.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        0,
+        0
+      ],
       "page": 3
     }
   ],
   "ecartes": [
-    "27/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "28/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "29/2023 : porte sur une personne, compté sans objet ni résumé",
-    "29/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "30/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "31/2023 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "32/2023 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "29/2023 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à cinq le nombre des adjoints au maire de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        19,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        1
+      ],
       "page": 10
     },
     {
@@ -78,20 +86,21 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        0
+      ],
       "page": 11
     }
   ],
   "ecartes": [
     "DE_2026_011 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_012 : décompte des voix absent de la lecture de Tesseract, retiré",
     "DE_2026_013 : porte sur une personne, compté sans objet ni résumé",
     "DE_2026_014 : porte sur une personne, compté sans objet ni résumé",
     "DE_2026_015 : porte sur une personne, compté sans objet ni résumé",
     "DE_2026_016 : porte sur une personne, compté sans objet ni résumé",
     "DE_2026_017 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_017 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2026_017 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_017 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "DE_2026_017 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

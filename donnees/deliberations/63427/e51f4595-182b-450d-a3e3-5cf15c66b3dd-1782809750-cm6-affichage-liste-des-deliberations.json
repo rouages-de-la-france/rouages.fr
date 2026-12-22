@@ -14,8 +14,12 @@
       "objet": "Taux et exonérations facultatives en matière de taxe d'aménagement communale (annule et remplace la délibération 20260420025 du 20/04/2026)",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -23,8 +27,12 @@
       "objet": "",
       "famille": 3,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -32,8 +40,12 @@
       "objet": "Décision modificative n° 01 – intégration des frais d'études",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
+      "resultat": "adoptee",
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -47,12 +59,9 @@
     }
   ],
   "ecartes": [
-    "20260629040 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260629040 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "20260629041 : porte sur une personne, compté sans objet ni résumé",
-    "20260629041 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260629041 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "20260629042 : décompte des voix absent de la lecture de Tesseract, retiré",
     "20260629042 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]
 }

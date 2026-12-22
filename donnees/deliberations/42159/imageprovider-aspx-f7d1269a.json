@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les inscriptions budgétaires, en section d’investissement, nécessaires à la remise en état de la chute d’eau de La Bitortie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        1
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la modification budgétaire, en section d’investissement, relative à l’opération 273 – travaux de voirie suite aux dégâts des eaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        4
+      ],
       "page": 1
     },
     {
@@ -132,7 +140,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant aux travaux de voiries forestières, opération 271, autorise le maire à le signer et approuve la modification budgétaire correspondante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        4
+      ],
       "page": 1
     },
     {
@@ -219,9 +231,6 @@
   ],
   "ecartes": [
     "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé"

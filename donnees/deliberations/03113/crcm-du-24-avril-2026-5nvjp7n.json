@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2026 de la commune, équilibré à 506 413,54 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2026 du lotissement, équilibré à 190 656,44 € en fonctionnement et à 189 602,46 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        1
+      ],
       "page": 4
     },
     {
@@ -128,8 +136,6 @@
     }
   ],
   "ecartes": [
-    "4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "9 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 4
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la désaffectation définitive de 203 m² de la place Jean-Marie MERCIER et confirme leur déclassement définitif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        0
+      ],
       "page": 5
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil confie au Centre de gestion de l’Allier, par convention, le dispositif de signalement des actes de violence, de discrimination, de harcèlement et d’agissements sexistes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 6
     },
     {
@@ -60,7 +76,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la nouvelle convention territoriale globale avec la communauté de communes EABL et la CAF de l’Allier pour la période 2026-2030.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -69,7 +89,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un virement de crédits de 3 000 € au programme 619 pour des travaux supplémentaires sur le mur d’enceinte de la gendarmerie.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 12
     },
     {
@@ -78,7 +102,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 0,14 € HT par m³, à compter du 1er janvier 2026, la contre-valeur de la redevance pour performance des systèmes d’assainissement collectif répercutée sur les usagers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        3
+      ],
       "page": 13
     },
     {
@@ -87,20 +115,16 @@
       "famille": 6,
       "resume": "Le conseil maintient la part fixe de la redevance assainissement à 100 € HT et fixe la part variable à 2 € HT par m³ d’eau consommé à compter du 1er janvier 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 15
     }
   ],
   "ecartes": [
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 12 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 12 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 13 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 15 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend en charge la totalité du repas de la réunion de service des secrétaires de mairie, pour un montant total TTC de 270,04€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite l'aide financière du Département de la Loire pour l'entretien et la restauration de voiries forestières de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'adhérer pour 6 ans minimum, à compter du 1er janvier 2025, à la compétence optionnelle « Eclairage Public » du SIEL-TE et choisit la maintenance simplifiée pour les installations des terrains de sports.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,14 +54,13 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n° DM 2024-01 du budget principal, qui augmente de 5 000,00 € les dépenses et les recettes d'investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
-  "ecartes": [
-    "DE_2024_030 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_031 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_032 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "DE_2024_033 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

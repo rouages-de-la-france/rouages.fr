@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil municipal décide que le prix du terrain au hameau des Châtaigniers sera remisé de 10% aux personnes de moins de 35 ans qui feront une proposition à compter de ce jour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        0
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,5 @@
       "page": 2
     }
   ],
-  "ecartes": [
-    "DEL2025_08 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

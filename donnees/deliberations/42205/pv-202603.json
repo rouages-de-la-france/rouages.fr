@@ -15,11 +15,13 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes financiers uniques 2025 de chaque budget, identiques aux résultats anticipés déjà votés, et affecte l’excédent de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        0
+      ],
       "page": 1
     }
   ],
-  "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à l'emploi de salariés volontaires les dimanches 10 et 31 mars, sous réserve d'une majoration de salaire, d'un repos compensateur et du respect de la durée hebdomadaire conventionnelle de travail.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        5,
+        6
+      ],
       "page": 1
     },
     {
@@ -253,7 +257,5 @@
       "page": 10
     }
   ],
-  "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

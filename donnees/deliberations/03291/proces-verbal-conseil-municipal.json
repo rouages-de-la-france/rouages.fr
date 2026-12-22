@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de PLUI arrêté par le conseil communautaire Entr’Allier Besbre et Loire le 29 septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -128,7 +132,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : décompte des voix absent de la lecture de Tesseract, retiré",
     "date de séance 2025-12-01 absente de la lecture de Tesseract, retirée"
   ]
 }

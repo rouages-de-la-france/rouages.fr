@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande d'enregistrement de la société Transalpes Composite, à Saint-Loup, pour 2 lignes de production supplémentaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        0
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "1 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

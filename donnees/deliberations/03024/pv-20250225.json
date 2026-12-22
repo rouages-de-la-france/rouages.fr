@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition d'un tracteur d'occasion pour 49 800.00 € HT, avec reprise de l'ancien pour 13 000 €, et accepte une autorisation de programme de 46 760.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        2
+      ],
       "page": 2
     },
     {
@@ -64,7 +68,5 @@
       "page": 4
     }
   ],
-  "ecartes": [
-    "D07.2025 : décompte des voix absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }

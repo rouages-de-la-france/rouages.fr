@@ -46,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        0
+      ],
       "page": 4
     },
     {
@@ -55,7 +59,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     },
     {
@@ -64,7 +72,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire une série d'attributions, dont les emprunts et marchés prévus au budget et les lignes de trésorerie dans la limite de 200 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        0
+      ],
       "page": 5
     }
   ],
@@ -73,9 +85,6 @@
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "page 5 : décompte des voix absent de la lecture de Tesseract, retiré"
+    "page 5 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les prix du repas à compter du 1er novembre 2025 : 4.00 € pour les élèves domiciliés à Neulise, 7.00 € pour ceux de l'extérieur et 5.00 € pour le personnel municipal et enseignant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        1
+      ],
       "page": 4
     },
     {
@@ -137,7 +141,6 @@
     }
   ],
   "ecartes": [
-    "33/25 : décompte des voix absent de la lecture de Tesseract, retiré",
     "33/25 : décompte des voix absent de la lecture de Tesseract, retiré",
     "35/25 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
