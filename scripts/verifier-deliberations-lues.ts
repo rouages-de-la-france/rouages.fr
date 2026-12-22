@@ -68,6 +68,18 @@ ok(!ecartes.some((e) => /machinchose|trucmuche/i.test(e)), 'les motifs de retrai
 
 ok(seanceVerifiee('2026-09-28', OCR) === '2026-09-28', 'une date de séance lue en lettres est gardée');
 ok(seanceVerifiee('2026-09-29', OCR) === '', 'une date de séance absente de Tesseract est retirée');
+ok(
+  seanceVerifiee('2026-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre à 20 heures 00"]) === '2026-12-09',
+  "une date de séance écrite « l'an deux mil vingt-six, le 09 décembre » est gardée",
+);
+ok(
+  seanceVerifiee('2025-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre"]) === '',
+  "l'année en lettres doit être celle de la séance",
+);
+ok(
+  seanceVerifiee('2026-12-09', ['ID : 003-210300018-20261209-2026DEL632026-DE']) === '2026-12-09',
+  "la date de l'identifiant de l'acte transmis en préfecture vaut lecture de la séance",
+);
 ok(seanceVerifiee('2026-07-28', ['Liste délibération CM 7 du 28.07.26']) === '2026-07-28', 'une date en chiffres (28.07.26) est retrouvée');
 
 // Le robots.txt : refus général, refus des robots d'intelligence artificielle, ouvert.

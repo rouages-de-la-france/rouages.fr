@@ -520,7 +520,34 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const j = String(Number(m[3]));
   const enLettres = new RegExp(`\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
   const enChiffres = new RegExp(`\\b0?${j}[./]${m[2]}[./](?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
-  return enLettres || enChiffres ? seance : '';
+  // « L'an deux mil vingt-six, le mercredi 09 décembre » : l'année en lettres avant le jour.
+  const an = anneeEnLettres(Number(m[1]));
+  const anAvant =
+    an !== '' &&
+    new RegExp(
+      `\\bdeux mil(?:le)?[ -]${an.replace(/[ -]/g, '[ -]')}\\b[^.]{0,60}?\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\b`,
+    ).test(texte);
+  // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
+  const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
+  return enLettres || enChiffres || anAvant || actes ? seance : '';
+}
+
+/** 2026 → « vingt-six », 2000 → « » (« deux mil » seul), au-delà de 2099 rien. */
+export function anneeEnLettres(annee: number): string {
+  const n = annee - 2000;
+  if (n < 1 || n > 99) return '';
+  const U = ['', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze',
+    'treize', 'quatorze', 'quinze', 'seize'];
+  const D = ['', 'dix', 'vingt', 'trente', 'quarante', 'cinquante', 'soixante', 'soixante', 'quatre-vingt', 'quatre-vingt'];
+  if (n <= 16) return U[n];
+  if (n < 20) return `dix-${U[n - 10]}`;
+  const d = Math.floor(n / 10);
+  let u = n % 10;
+  if (d === 7 || d === 9) u += 10;
+  if (u === 0) return d === 8 ? 'quatre-vingts' : D[d];
+  if (u === 1 && d !== 8 && d !== 9) return `${D[d]} et ${u === 1 ? 'un' : U[u]}`;
+  if (u === 11 && d === 7) return 'soixante et onze';
+  return `${D[d]}-${u < 17 ? U[u] : `dix-${U[u - 10]}`}`;
 }
 
 function elusDe(code: string): string[] {
