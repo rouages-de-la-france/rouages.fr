@@ -600,7 +600,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
-  ]
+  ],
+  "enHttps": true,
+  "note": "la page donne des liens en http ; le site les redirige en https sans « wp-content/uploads », d'où une erreur 404"
  },
  "03288": {
   "site": "https://treignat-allier.weebly.com/",

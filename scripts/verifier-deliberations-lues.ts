@@ -160,6 +160,16 @@ ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' 
 ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
 ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, qui dit ce qui a été décidé, pas à la liste des titres');
 
+// Deux délibérations publiées chacune dans son fichier, la seconde annulant la première : deux entrées.
+{
+  const seule = (id: string, numero: string, objet: string) => doc('proces-verbal', id, [{ numero, objet, famille: 6, resume: '', resultat: 'unanimite', voix: null, page: 1 }]);
+  const deux = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+    seule('a', '2023.06.05', "Acquisition d'un abri de stockage - Demande de subvention au Département"),
+    seule('b', '2023.06.005', "Installation d'un abri de stockage - Demande de subvention au Département"),
+  ]);
+  ok(deux.d.length === 2, 'deux extraits aux numéros différents restent deux délibérations');
+}
+
 // Un procès-verbal lu avec les numéros décalés d'un cran (séance du 28 juillet 2026) : l'intitulé décide.
 const decale = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
   doc('liste', 'liste', [

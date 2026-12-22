@@ -1,0 +1,43 @@
+{
+  "id": "compte-rendu-du-10-novembre-2016",
+  "url": "http://www.machezal.fr/medias/files/compte-rendu-du-10-novembre-2016.pdf",
+  "sha256": "b4a8c5fc94b3577b6f8a037373a73d499046700455539bdfd571a0d35047241a",
+  "nature": "proces-verbal",
+  "seance": "2016-11-10",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Rapport CLECT (Commission Locale d’Evaluation des Charges Transférées)",
+      "famille": 6,
+      "resume": "Le conseil approuve le rapport de la commission sur les charges liées au transfert à la Copler des compétences enfance jeunesse et urbanisme.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Modification des statuts de la Copler",
+      "famille": 4,
+      "resume": "Le conseil se prononce sur la modification des statuts de la Copler, qui intègre des compétences obligatoires au 1er janvier 2017.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Demande du sou des écoles",
+      "famille": 2,
+      "resume": "Le conseil maintient la gratuité de la salle des fêtes pour la seule fête de Noël, l’association pouvant louer la salle 2 fois pour un montant de 195 € comme les autres associations.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

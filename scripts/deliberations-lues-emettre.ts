@@ -72,7 +72,8 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
-interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; malgreRobots?: string; garder?: RegExp }
+// `enHttps` : la page donne des liens en http que le site redirige vers une adresse fausse ; ils se lisent et se publient en https.
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp }
 
 /**
  * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
@@ -1193,7 +1194,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       for (const p of pages) {
         try {
           const html = new TextDecoder().decode(await lireSite(p));
-          urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;
@@ -1401,6 +1402,8 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const leve = fiche.malgre && refus !== 'robots-agent';
   const sortie: DeliberationsCommune = { page: fiche.page, sources, bloque: leve ? '' : refus, malgre: leve ? refus : '', docs: [], d: [] };
   const lignes: LigneDelib[] = [];
+  // Les délibérations publiées seules dans leur document.
+  const extraits = new Set<LigneDelib>();
   // Un document qui réunit plusieurs séances se lit comme autant de documents, un par séance.
   docs = docs.flatMap((d) => {
     const dates = [...new Set(d.deliberations.map((x) => x.seance ?? d.seance))];
@@ -1419,6 +1422,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     if (doc.nature === 'autre' || !doc.seance) continue;
     const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
     const pv = doc.nature !== 'liste';
+    const extrait = pv && doc.deliberations.length === 1;
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.
     const libres = lignes.filter((l) => l[0] === doc.seance);
     const prendre = (l: LigneDelib) => libres.splice(libres.indexOf(l), 1);
@@ -1437,6 +1441,9 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
         ? libres
             .map((l) => ({ l, r: ressemblance(x.objet, l[3]) }))
             .filter((o) => o.r >= (!num || !o.l[1] ? 0.5 : 0.6))
+            // Deux extraits d'une seule délibération, aux numéros différents, en font deux, si proches que soient leurs
+            // intitulés : l'une annule et remplace l'autre (Sainte-Agathe-en-Donzy, 2023), ou vise un autre budget.
+            .filter((o) => !num || !o.l[1] || o.l[1].replace(/\s/g, '') === num || !extrait || !extraits.has(o.l))
             .sort((a, b) => b.r - a.r)[0]?.l
         : undefined;
       // Un même numéro aux intitulés qui s'accordent l'emporte ; puis l'intitulé ; le numéro seul en dernier.
@@ -1445,7 +1452,9 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
         // Un point sans intitulé ni résumé, dans une lecture décalée : sans doute une délibération déjà comptée.
         if (!x.objet && !x.resume && !numeroSur(ecarts, k)) continue;
         const numero = parNumero || !numeroSur(ecarts, k) ? '' : x.numero;
-        lignes.push([doc.seance, numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page]);
+        const ligne: LigneDelib = [doc.seance, numero, x.famille, x.objet, x.resume, RESULTAT[x.resultat], x.voix ?? 0, i, x.page];
+        lignes.push(ligne);
+        if (extrait) extraits.add(ligne);
         continue;
       }
       prendre(deja);
