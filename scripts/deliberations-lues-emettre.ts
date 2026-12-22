@@ -632,13 +632,16 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const texte = aplatir(pagesOcr.join('\n'));
   const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   const j = String(Number(m[3]));
-  const enLettres = new RegExp(`\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
-  const enChiffres = new RegExp(`\\b0?${j}[./]${m[2]}[./](?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
+  // « 1er » que Tesseract lit « 1° » : le petit « er » en exposant devient un degré.
+  const er = j === '1' ? '(?:er|°["”]?)?' : '(?:er)?';
+  const enLettres = new RegExp(`\\b0?${j}${er}\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
+  // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
+  const enChiffres = new RegExp(`\\b0?${j}\\s?[./]\\s?0?${Number(m[2])}\\s?[./]\\s?(?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
   // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
   // en lettres avant le jour, écrit en chiffres ou en lettres.
   const an = anneeEnLettres(Number(m[1]));
   const lettres = (s: string) => s.replace(/[ -]/g, '[ -]');
-  const jour = `(?:0?${j}(?:er)?|${lettres(jourEnLettres(Number(m[3])))})`;
+  const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
     new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);

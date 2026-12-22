@@ -87,6 +87,19 @@ ok(
   "l'année en lettres doit être celle de la séance",
 );
 ok(
+  seanceVerifiee('2020-07-28', ['Conseil municipal du 28/7/2020 — Compte rendu']) === '2020-07-28' &&
+    seanceVerifiee('2020-10-14', ['Compte rendu du conseil municipal du 14 / 10 /2020']) === '2020-10-14' &&
+    seanceVerifiee('2020-07-28', ['Conseil municipal du 28/7/2021']) === '' &&
+    seanceVerifiee('2020-01-28', ['Conseil municipal du 28/10/2020']) === '',
+  'une date en chiffres se lit sans le zéro du mois et avec des espaces autour des barres',
+);
+ok(
+  seanceVerifiee('2024-02-01', ['JEUDI 1°’ FEVRIER 2024']) === '2024-02-01' &&
+    seanceVerifiee('2024-03-01', ['du vendredi 1°" mars 2024']) === '2024-03-01' &&
+    seanceVerifiee('2024-02-11', ['JEUDI 1°’ FEVRIER 2024']) === '',
+  "« 1er » lu « 1° » par Tesseract vaut le premier du mois, et lui seul",
+);
+ok(
   seanceVerifiee('2026-12-09', ['ID : 003-210300018-20261209-2026DEL632026-DE']) === '2026-12-09',
   "la date de l'identifiant de l'acte transmis en préfecture vaut lecture de la séance",
 );

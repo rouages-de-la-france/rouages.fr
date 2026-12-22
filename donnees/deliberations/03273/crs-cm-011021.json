@@ -3,7 +3,7 @@
   "url": "https://seuillet.fr/wp-content/uploads/2021/10/CRS-CM-011021.pdf",
   "sha256": "92fbf60534a1f8c01231faa878fbece7ddb9795a4e080f7e82750f66d2236cdd",
   "nature": "proces-verbal",
-  "seance": "",
+  "seance": "2021-10-01",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
@@ -56,7 +56,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "date de séance 2021-10-01 absente de la lecture de Tesseract, retirée"
+    "page 1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }
