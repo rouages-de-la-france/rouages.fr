@@ -1,0 +1,151 @@
+---
+/**
+ * Une mission du budget de l'État dans la durée : la somme de ses programmes,
+ * année par année, en euros courants et en euros constants, avec chaque
+ * changement de périmètre tracé et dit (`src/modele/missions-duree.ts`).
+ */
+import Base from '../../../layouts/Base.astro';
+import { budgetActions, budgetEtat } from '../../../modele/budget-etat.ts';
+import { SANS_MISSION, missionsDansLaDuree, plages, plier } from '../../../modele/missions-duree.ts';
+import { evolutionComptes, type Unite } from '../../../vues/evolution-comptes.ts';
+import { formaterDate } from '../../../modele/graphe.ts';
+import { anneeDeBase, deflateurs, enEurosConstants } from '../../../modele/deflateurs.ts';
+
+export function getStaticPaths() {
+  const d = budgetActions();
+  // Les programmes sans mission ne forment pas une mission : leur somme ne serait le total de rien.
+  return d ? missionsDansLaDuree(d).filter((m) => m.nom !== SANS_MISSION).map((m) => ({ params: { slug: m.slug } })) : [];
+}
+
+const d = budgetActions()!;
+const toutes = missionsDansLaDuree(d);
+const m = toutes.find((x) => x.slug === Astro.params.slug)!;
+// Une mission renommée continue sous son nouveau nom : ses programmes y sont comptés, et pas « partis ».
+const devenue = toutes.filter((x) => x !== m && x.nom !== SANS_MISSION && x.noms.includes(plier(m.nom)));
+const partis = m.partis.filter((x) => !devenue.some((y) => y.nom === x.aujourdhui));
+const annees = m.annees;
+const dernier = (r: Record<number, string>) => r[Math.max(...Object.keys(r).map(Number))];
+
+const EN_MILLIONS: Unite = {
+  valeur: (v) => `${v.toLocaleString('fr-FR', { maximumFractionDigits: Math.abs(v) < 10 ? 1 : 0 })} M€`,
+  suite: 'dépensés',
+  legende: 'En millions d’euros, chaque année',
+  lecture: (a, b) =>
+    `La somme des programmes de la mission, en crédits de paiement et en millions d’euros, de ${a} à ${b} : en euros courants, puis en euros constants. Chaque trait est un changement de périmètre : de part et d’autre, les deux chiffres ne portent pas sur la même chose. Le survol d’une année donne son chiffre.`,
+};
+const courants = m.total.map((v) => (v === null ? null : v / 1e6));
+const defl = deflateurs();
+const baseIpc = defl ? anneeDeBase(defl.ipc, annees) : null;
+const basePib = defl ? anneeDeBase(defl.pib, annees) : null;
+const base = baseIpc !== null && basePib !== null ? Math.min(baseIpc, basePib) : null;
+const constants = defl && base !== null
+  ? {
+      titre: `En euros constants de ${base}`,
+      series: [
+        { nom: 'Consommation', valeurs: enEurosConstants(courants, annees, defl.ipc, base), classe: 'a' as const },
+        { nom: 'PIB', valeurs: enEurosConstants(courants, annees, defl.pib, base), classe: 'b' as const },
+      ],
+    }
+  : null;
+const graphique = evolutionComptes(
+  [{ titre: 'Dépensé par la mission, en euros courants', series: [{ nom: 'Dépensé', valeurs: courants, classe: 'a' }] }, ...(constants ? [constants] : [])],
+  annees,
+  m.ruptures,
+  `La mission ${m.nom} dans la durée`,
+  EN_MILLIONS,
+);
+
+const mEur = (v: number) => `${(v / 1e6).toLocaleString('fr-FR', { maximumFractionDigits: Math.abs(v) < 1e7 ? 1 : 0 })} M€`;
+const programmes = m.programmes.map((n) => {
+  const p = d.programmes[n];
+  const cp = annees.map((a) => (Object.values(p.actions).some((x) => x.cp[a] !== undefined) ? Object.values(p.actions).reduce((s, x) => s + (x.cp[a] ?? 0), 0) : null));
+  return { n, nom: dernier(p.libelles), cp };
+});
+// Le même nom dans l'explorateur du budget, pour les années récentes.
+const dansExplorateur = (budgetEtat()?.credits ?? []).find((c) => plier(c.nom) === plier(m.nom));
+const absentes = d.absentes.filter((x) => x.annee > annees[0]);
+---
+
+<Base
+  titre={`Mission ${m.nom} — dans la durée`}
+  description={`Ce que l'État a dépensé pour la mission « ${m.nom} », programme par programme, de ${annees[0]} à ${annees.at(-1)}, avec chaque changement de périmètre.`}
+  section="argent-public"
+>
+  <div class="page page--argent">
+    <p class="v-nature"><a href="/argent-public/programmes">Les programmes de l’État dans la durée</a></p>
+    <h1>{`Mission ${m.nom}`}</h1>
+    <p class="resume">
+      {`La somme de ses programmes, en crédits de paiement, de ${annees[0]} à ${annees.at(-1)}, d’après les lois de règlement. Le périmètre est celui d’aujourd’hui : chaque programme est compté sous sa dernière mission, toutes les années. Ce périmètre a bougé ${m.ruptures.length === 0 ? 'à aucun moment de la période' : m.ruptures.length === 1 ? 'une année' : `en ${m.ruptures.length} années`} : chaque changement est un trait sur le graphique et une ligne ci-dessous. D’un côté à l’autre d’un trait, les deux chiffres ne portent pas sur les mêmes programmes ou pas sur le même contenu, et leur écart ne dit pas ce qui a été dépensé en plus ou en moins.`}
+    </p>
+
+    {graphique && <div class="pa-evolution"><Fragment set:html={graphique} /></div>}
+    {constants && defl && (
+      <p class="pa-deflateurs">
+        {`Les euros constants ramènent chaque année aux prix de ${base}. « Consommation » : par ${defl.ipc.nom} (série ${defl.ipc.idbank}), ce que paient les ménages. « PIB » : par ${defl.pib.nom} (série ${defl.pib.idbank}), le prix de tout ce qui est produit en France. Aucun ne dit si le service rendu a changé. `}
+        <a href="https://bdm.insee.fr/series/sdmx/dataflow">Banque de données macro-économiques de l’INSEE</a>
+      </p>
+    )}
+
+    <h2 class="badge">Les changements de périmètre</h2>
+    {m.ruptures.length === 0 ? (
+      <p class="mesure">{`Aucun de ${annees[0]} à ${annees.at(-1)} : mêmes programmes, mêmes noms, même mission.`}</p>
+    ) : (
+      <ul class="mesure">
+        {m.ruptures.map((r) => <li><strong>{r.annee}</strong>{` : ${r.texte}`}</li>)}
+      </ul>
+    )}
+    {devenue.map((y) => (
+      <p class="mesure">
+        {`Cette mission a continué sous le nom « ${y.nom} » : les programmes qu’elle avait encore à ce moment-là sont comptés sur `}
+        <a href={`/argent-public/mission/${y.slug}`}>sa page</a>
+        {', toutes les années. Ici ne restent que ceux qui ont disparu avant.'}
+      </p>
+    ))}
+    {partis.length > 0 && (
+      <p class="mesure">
+        {'Ont relevé de cette mission, et n’y sont pas comptés parce qu’ils l’ont quittée : '}
+        {partis.map((x, i) => (
+          <>{i > 0 && ' ; '}<a href={`/argent-public/programme/${x.numero}`}>{`le programme ${x.numero}`}</a>{` (${plages(x.annees)}), aujourd’hui sous « ${x.aujourdhui} »`}</>
+        ))}
+        {'.'}
+      </p>
+    )}
+
+    <h2 class="badge">Programme par programme</h2>
+    <div class="cpt-defile" role="region" tabindex="0" aria-label={`Les programmes de la mission ${m.nom}, en tableau`}>
+      <table class="rq-table">
+        <caption>Dépensé, en millions d’euros, d’après les lois de règlement</caption>
+        <thead>
+          <tr>
+            <th scope="col">Programme</th>
+            {annees.map((a) => <th scope="col" class="rq-nombre">{a}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {programmes.map((x) => (
+            <tr>
+              <th scope="row"><a href={`/argent-public/programme/${x.n}`}>{`${x.n} — ${x.nom}`}</a></th>
+              {x.cp.map((v) => <td class="rq-nombre">{v === null ? '—' : mEur(v)}</td>)}
+            </tr>
+          ))}
+          <tr>
+            <th scope="row">Total de la mission</th>
+            {m.total.map((v) => <td class="rq-nombre"><strong>{v === null ? '—' : mEur(v)}</strong></td>)}
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <ul class="mesure">
+      {absentes.length > 0 && <li>{`Après ${annees.at(-1)}, pas de chiffres par action qui retrouvent les comptes de l’année : la série s’arrête là. Chaque page de programme dit pourquoi, année par année.`}</li>}
+      {dansExplorateur && <li>
+        {'Pour les années récentes, voir '}
+        <a href="/argent-public">l’explorateur du budget</a>
+        {' : ses chiffres sont ceux du budget vert, retraités au format du dernier projet de loi de finances. Ils ne se mettent pas bout à bout avec ceux-ci.'}
+      </li>}
+    </ul>
+
+    <h2 class="badge">Sources</h2>
+    <p class="mesure">{`Les lois de règlement de ${annees[0]} à ${annees.at(-1)}, budget général, contrôlées année par année contre leur référence ; le détail est sur la page de chaque programme. Lu le ${formaterDate(new Date(d.maj))}.`}</p>
+  </div>
+</Base>

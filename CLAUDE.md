@@ -147,7 +147,9 @@ Un changement que le lecteur voit — une donnée qui arrive, une page qui
 change, une erreur corrigée — s'annonce dans `contenu/nouveautes.yaml`, dans
 la PR qui le fait : la page `/nouveautes` et son flux Atom `/nouveautes.xml`
 en sont tirés. Pas l'outillage. L'`id` d'une entrée ne change plus une fois
-publiée : c'est lui qui dit à un lecteur de flux ce qu'il a déjà vu. La date
+publiée : c'est lui qui dit à un lecteur de flux ce qu'il a déjà vu, et
+`npm run valider` refuse qu'un id de `main` disparaisse du fichier — attention
+en résolvant un conflit, quatre entrées s'y sont déjà perdues. La date
 est celle de la mise en ligne ; une donnée qui n'arrive qu'à la réingestion
 suivante s'annonce quand elle est en ligne, pas avant.
 

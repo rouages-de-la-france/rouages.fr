@@ -51,6 +51,17 @@ export function nouveautes(racine = process.cwd()): Nouveaute[] {
   return cache;
 }
 
+/**
+ * Les id d'une version antérieure du fichier qui n'y sont plus. Un id publié ne disparaît pas : c'est lui qui
+ * dit à un lecteur de flux ce qu'il a déjà vu. Le 17 décembre 2026, un commit d'une autre branche, en
+ * résolvant un conflit, a retiré quatre nouveautés déjà en ligne sans que rien ne le signale.
+ */
+export function idsRetires(ancienYaml: string, liste = nouveautes()): string[] {
+  const ancien = parse(ancienYaml) as { nouveautes?: { id?: unknown }[] } | null;
+  const presents = new Set(liste.map((n) => n.id));
+  return (ancien?.nouveautes ?? []).map((n) => String(n.id ?? '')).filter((id) => id && !presents.has(id));
+}
+
 export function controlerNouveautes(liste = nouveautes(), jour = new Date().toISOString().slice(0, 10)): { erreurs: string[] } {
   const erreurs: string[] = [];
   const vus = new Set<string>();

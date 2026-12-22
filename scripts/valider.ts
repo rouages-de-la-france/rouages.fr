@@ -14,7 +14,8 @@ import { construireReseau } from '../src/modele/reseau.ts';
 import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
 import { aidesDeCommune, aidesLocales, controlerAidesLocales } from '../src/modele/aides-locales.ts';
-import { controlerNouveautes } from '../src/modele/nouveautes.ts';
+import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
+import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
 import { controlerDispositifs } from '../src/modele/dispositifs.ts';
 import { controlerJeuxClasse } from '../src/modele/jeux-classe.ts';
@@ -409,6 +410,20 @@ if (existsSync(META)) {
 /* Les nouveautés du site (`contenu/nouveautes.yaml`) : un id stable et lisible,
  * une date passée, un lien vers une page du site, aucune personne nommée. */
 erreurs.push(...controlerNouveautes().erreurs);
+// Et aucune de celles de la branche principale ne disparaît (`ROUAGES_BASE` pour comparer à une autre
+// référence). La CI récupère `origin/main` avant de valider ; sans elle, le contrôle est sauté et le dit.
+{
+  const base = process.env.ROUAGES_BASE ?? 'origin/main';
+  let ancien: string | null = null;
+  try {
+    ancien = execFileSync('git', ['show', `${base}:contenu/nouveautes.yaml`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+  } catch {
+    avertissements.push(`nouveautés : « ${base} » introuvable, le contrôle des id retirés est sauté`);
+  }
+  if (ancien !== null)
+    for (const id of idsRetires(ancien))
+      erreurs.push(`nouveautés, « ${id} » : publiée sur ${base}, elle a disparu du fichier — un id publié ne se retire pas (une entrée se corrige, elle ne se renomme pas)`);
+}
 
 // Les synonymes de recherche (`contenu/synonymes.yaml`) : écrits comme la
 // recherche les compare, sans équivalent vide ni en double.
