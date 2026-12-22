@@ -1,0 +1,43 @@
+{
+  "id": "pv-cm-3-du-23-05-2020",
+  "url": "https://www.sainteagathe.fr/wp-content/uploads/2020/06/PV-CM-3-du-23.05.2020.pdf",
+  "sha256": "965a320953ee685b7d52b5a9fe919e31f2fbc698c23c0b5a1202c10cf8bca113",
+  "nature": "proces-verbal",
+  "seance": "2020-05-23",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "02",
+      "objet": "DÉTERMINATION DU NOMBRE D'ADJOINTS AU MAIRE",
+      "famille": 4,
+      "resume": "Le conseil décide la création de deux postes d'adjoints.",
+      "resultat": "non_indique",
+      "voix": [
+        9,
+        2,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "04",
+      "objet": "FIXATION DES INDEMNITÉS DU MAIRE ET DES ADJOINTS",
+      "famille": 4,
+      "resume": "Le conseil fixe les indemnités de fonction à 17 % de l'indice brut terminal pour le maire et à 6,60 % pour les adjoints.",
+      "resultat": "non_indique",
+      "voix": [
+        10,
+        1,
+        0
+      ],
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "02 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "04 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

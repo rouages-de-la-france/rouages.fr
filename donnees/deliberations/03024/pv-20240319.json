@@ -1,0 +1,70 @@
+{
+  "id": "pv-20240319",
+  "url": "https://www.bert03.fr/wp-content/uploads/2024/05/PV-20240319.pdf",
+  "sha256": "e812f718a1ffbec6e194ea4ff978b97e09cbdd0214fbfd77aadf7e3a91f6bfea",
+  "nature": "proces-verbal",
+  "seance": "2024-03-19",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "D15.2024",
+      "objet": "Modification du tableau du conseil municipal suite démission",
+      "famille": 4,
+      "resume": "Le conseil modifie le tableau du conseil municipal, à la suite de la démission d'une conseillère, et la commission de contrôle des listes électorales.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "D16.2024",
+      "objet": "Délégation au maire pour dépôt dossiers d'urbanisme",
+      "famille": 4,
+      "resume": "Le conseil délègue au maire, pour la durée de son mandat, le dépôt des demandes d'autorisation d'urbanisme concernant les propriétés communales.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "D17.2024",
+      "objet": "Fongibilité des crédits nomenclature M57",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à procéder à des virements de crédits de chapitre à chapitre, hors dépenses de personnel, dans la limite de 7.5 % des dépenses réelles de chaque section, à compter du 01 janvier 2024.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "D18.2024",
+      "objet": "Demande de subvention définitive au Département : maison des associations",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à déposer la demande de subvention définitive auprès du Département pour les travaux de la maison des associations.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "D20.2024",
+      "objet": "Avis sur projet parc éolien Liernolles",
+      "famille": 7,
+      "resume": "Le conseil s'oppose au projet de parc éolien sur les communes de Liernolles et Montcombroux les Mines.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "D19.2024",
+      "objet": "Rectificatif subvention école le Donjon",
+      "famille": 6,
+      "resume": "Le conseil attribue une subvention de 50 € pour le voyage scolaire d'un enfant de Bert scolarisé au Donjon.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "D20.2024 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

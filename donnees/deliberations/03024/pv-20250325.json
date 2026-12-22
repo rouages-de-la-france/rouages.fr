@@ -1,0 +1,34 @@
+{
+  "id": "pv-20250325",
+  "url": "https://www.bert03.fr/wp-content/uploads/2025/04/PV-20250325.pdf",
+  "sha256": "25062309c202579bab752adea99687c9176aee7948dde1d4db018a3b400099a1",
+  "nature": "proces-verbal",
+  "seance": "2025-03-25",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "D14.2025",
+      "objet": "Vidéoprojecteur pur la maison des associations",
+      "famille": 0,
+      "resume": "Le conseil accepte le devis de la société ABICOM pour l'achat du vidéoprojecteur de la maison des associations, pour 2 065.00 € HT.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "D15.2025",
+      "objet": "Recours à l’emprunt pour l’achat du tracteur communal",
+      "famille": 6,
+      "resume": "Le conseil retient la proposition de la Caisse d'Epargne pour un emprunt de 47 000 € à taux fixe de 3.34 % sur 7 ans, à échéance trimestrielle, avec 100 € de frais de dossiers.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "D14.2025 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

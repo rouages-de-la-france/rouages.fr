@@ -1,0 +1,62 @@
+{
+  "id": "pv-20230221",
+  "url": "https://www.bert03.fr/wp-content/uploads/2023/12/PV-20230221.pdf",
+  "sha256": "a3cbb40104e4910f156c6d7813215c3bd34e981a88547da8b8e5a5692a045ddd",
+  "nature": "proces-verbal",
+  "seance": "2023-02-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "07.2023",
+      "objet": "Panneau Led d’Informations fourni par le Département",
+      "famille": 7,
+      "resume": "Le conseil répond favorablement à la proposition du Conseil Départemental d’installer un panneau LED d’informations, sur la place Pierre Gonard.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "08.2023",
+      "objet": "Décision concernant les écoles où doivent se rendre les enfants de la commune",
+      "famille": 7,
+      "resume": "Le conseil décide de solliciter l’intégration de la commune au RPI Varennes sur Têche – Trézelles, avec établissement d’une convention.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 0,
+      "resume": "Le conseil autorise à contacter un maître d’œuvre pour l’étude de la réhabilitation des anciennes école et cantine en maison des associations.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Autorisation au maire pour signer les mandats de vente de l’immobilier 3 et 5 rue du moulin",
+      "famille": 2,
+      "resume": "Le maire est autorisé à signer les mandats de vente de l’immobilier des 3 et 5 rue du moulin.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "soutien des populations de Turquie et de Syrie touchées par les séismes",
+      "famille": 6,
+      "resume": "Les membres présents refusent le soutien aux populations de Turquie et de Syrie touchées par les séismes.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 3 : l'intitulé nomme quelqu'un, retiré",
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
