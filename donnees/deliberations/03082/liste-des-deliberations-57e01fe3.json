@@ -1,0 +1,47 @@
+{
+  "id": "liste-des-deliberations-57e01fe3",
+  "url": "https://commentry.fr/wp-content/uploads/2026/10/Liste-des-deliberations.pdf",
+  "sha256": "b1239fbed36fb0c1d9508ee6a68c759ca32764943e1495272a14f6245b8a89f2",
+  "nature": "liste",
+  "seance": "2026-09-23",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 36,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Convention relative à une opération de recyclage foncier d'une friche dégradée et création d'un espace public paysager, apaisé et connecté - Signature",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : l'intitulé nomme quelqu'un, retiré",
+    "1 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

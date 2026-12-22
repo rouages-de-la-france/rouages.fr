@@ -1,0 +1,47 @@
+{
+  "id": "pv-election-maire-20-mars-2026",
+  "url": "https://mairie-bessay-sur-allier.fr/wp-content/uploads/2026/03/PV-election-Maire-20-mars-2026.pdf",
+  "sha256": "32ffd84f179fbc4063cc31ec24b3bde2f02e964d3dd7105152602e5eaa223778",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 7,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3.1",
+      "objet": "Nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à quatre le nombre d'adjoints au maire.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3.1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
