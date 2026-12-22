@@ -8,6 +8,7 @@ import { boutonPhoto } from './photo-commune.ts';
 import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 import { brancherPartage, EMOJI, hasard, jourDuJeu, memoire, progression, type Case, type Resultat } from './jeux-commun.ts';
 import { carte, direction, distance, nombre, perimetre, type Communes, type CommuneJeu } from './jeux-communes.ts';
+import { deLieu } from '../modele/article-lieu.ts';
 
 const ESSAIS = 6;
 const MINIMUM = 8;
@@ -141,7 +142,7 @@ export function brancherJeuMystere(): void {
     $('jx-verdict').hidden = false;
     const contexte = $('jx-contexte');
     contexte.textContent = '';
-    contexte.append(Object.assign(document.createElement('a'), { href: `/commune/${cible}`, textContent: `La page de ${nom}` }), ' : d’où viennent les indices.');
+    contexte.append(Object.assign(document.createElement('a'), { href: `/commune/${cible}`, textContent: `La page ${deLieu(nom)}` }), ' : d’où viennent les indices.');
     contexte.hidden = false;
     boutonPhoto($('jx-photo'), cible, nom);
     $('jx-photo').hidden = false;

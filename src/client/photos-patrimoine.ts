@@ -11,6 +11,7 @@
  * aucun fichier de Rouages.
  */
 import { boutonGalerie, credits, fichierDe, json, morceaux, SPARQL, type Credit } from './commons.ts';
+import { deLieu } from '../modele/article-lieu.ts';
 
 /** Les identifiants par requête SPARQL. */
 const PAR_SPARQL = 150;
@@ -73,7 +74,7 @@ export function boutonPhotosPatrimoine(conteneur: HTMLElement): void {
   const { dep, code, nom } = conteneur.dataset as { dep: string; code: string; nom: string };
   boutonGalerie(conteneur, '📷 Voir les monuments et les objets en photo', async () => {
     const { photos, total } = await photosPatrimoine(dep, code);
-    if (photos.length === 0) return `Aucune photo des monuments ni des objets de ${nom} sur Wikidata.`;
+    if (photos.length === 0) return `Aucune photo des monuments ni des objets ${deLieu(nom)} sur Wikidata.`;
     return {
       vignettes: photos.map((p) => ({ ...p, lien: `https://pop.culture.gouv.fr/notice/${p.base}/${p.reference}`, externe: true })),
       bilan:

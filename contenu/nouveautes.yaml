@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: articles-des-communes
+  date: 2026-12-22
+  genre: correction
+  titre: « Du Breuil », et non plus « de Le Breuil »
+  texte: >-
+    Le site écrivait « la carte de Le Breuil » ou « qui exerce chaque
+    compétence à Les Aix-d’Angillon ». L’article des communes se contracte
+    désormais après « de » et « à » : « du Breuil », « aux Aix-d’Angillon »,
+    tandis que « La » et « L’ » restent tels quels (« à La Chabanne »).
+  lien: /commune/03042
 - id: deliberations-le-breuil
   date: 2026-12-21
   genre: donnees

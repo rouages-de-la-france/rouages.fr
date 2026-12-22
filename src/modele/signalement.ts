@@ -1,3 +1,4 @@
+import { aLieu } from './article-lieu.ts';
 /**
  * Le signalement d'erreur.
  *
@@ -64,18 +65,7 @@ export function titreSignalement(ctx: Contexte): string {
   return 'Signalement sur le site';
 }
 
-/**
- * « au Mayet-de-Montagne », pas « à Le Mayet-de-Montagne ».
- *
- * Un tiers des communes françaises portent un article, et la contraction est
- * ce qui distingue un texte écrit d'un texte assemblé. « La » et « L' » ne se
- * contractent pas : on va à La Rochelle et à L'Aigle.
- */
-export function aLieu(nom: string): string {
-  if (nom.startsWith('Le ')) return `au ${nom.slice(3)}`;
-  if (nom.startsWith('Les ')) return `aux ${nom.slice(4)}`;
-  return `à ${nom}`;
-}
+export { aLieu } from './article-lieu.ts';
 
 /**
  * Le corps de l'issue.

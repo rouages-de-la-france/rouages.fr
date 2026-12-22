@@ -1,4 +1,5 @@
 ---
+import { aLieu, deLieu } from '../../modele/article-lieu.ts';
 /**
  * La page d'une commune.
  *
@@ -363,7 +364,7 @@ const fonctionCourte = (f: string) => f.replace(/\s+au\s+maire$/i, '').replace(/
 const ailleurs = sitesDeCommune({ ...commune, codeRegion: meta?.codesRegion?.[commune.dep] });
 const titre = `${commune.nom} — qui décide quoi`;
 const description = fiche
-  ? `Qui exerce chaque compétence à ${commune.nom} (${commune.cp}) : intercommunalité, ` +
+  ? `Qui exerce chaque compétence ${aLieu(commune.nom)} (${commune.cp}) : intercommunalité, ` +
     `syndicats, commune. Comptes, élection, marchés publics, écoles et services, avec leurs sources.`
   : `${commune.nom} (${commune.cp})`;
 
@@ -1355,7 +1356,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         )}
         <p class="mesure">
           Ce qui manque ici, où le trouver&nbsp;: <a href={`/le-plus-proche?c=${commune.code}`}>le plus proche</a> —
-          l’équipement, l’entreprise ou l’association la plus proche de {commune.nom}.
+          l’équipement, l’entreprise ou l’association la plus proche {deLieu(commune.nom)}.
         </p>
         <Demarches bloc="equipements" />
       </section>

@@ -1,3 +1,4 @@
+import { deLieu } from '../modele/article-lieu.ts';
 /**
  * Une photo de la commune, d'après Wikidata (propriété P18, l'image
  * principale) et Wikimedia Commons, avec son auteur et sa licence.
@@ -55,7 +56,7 @@ export function boutonPhoto(conteneur: HTMLElement, code: string, nom: string): 
       const p = await photoCommune(code);
       conteneur.innerHTML = '';
       if (!p) {
-        conteneur.textContent = `Pas de photo de ${nom} sur Wikidata.`;
+        conteneur.textContent = `Pas de photo ${deLieu(nom)} sur Wikidata.`;
         return;
       }
       const figure = document.createElement('figure');

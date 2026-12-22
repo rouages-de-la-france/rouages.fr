@@ -10,6 +10,7 @@ import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type Op
 import { brancherPartage, EMOJI, hasard, jourDuJeu, memoire, progression, type Resultat } from './jeux-commun.ts';
 import { carte, direction, distance, nombre, perimetre, type Communes } from './jeux-communes.ts';
 import { caseDistance } from './jeu-mystere.ts';
+import { deLieu } from '../modele/article-lieu.ts';
 
 const ESSAIS = 6;
 const MINIMUM = 8;
@@ -103,7 +104,7 @@ export function brancherSilhouette(): void {
     $('verdict').hidden = false;
     const lien = $<HTMLAnchorElement>('lien');
     lien.href = `/commune/${cible}`;
-    lien.textContent = `La page de ${nom}`;
+    lien.textContent = `La page ${deLieu(nom)}`;
     $('contexte').hidden = false;
     const r = resultat()!;
     $('score').textContent = r.score;

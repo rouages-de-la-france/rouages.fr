@@ -1,4 +1,5 @@
 ---
+import { aLieuParties, deLieu } from '../../modele/article-lieu.ts';
 /**
  * Les gares de voyageurs de la commune, ou la plus proche de sa mairie. Ce
  * n'est pas une desserte : rien ne dit ici quels trains s'y arrêtent.
@@ -29,8 +30,8 @@ const p = g.proche;
 )}
 {p && (
   <p class="mesure">
-    <Glose texte="Pas de gare SNCF de voyageurs dans la commune. La plus proche de la mairie est celle de " />{p.nom}
-    {p.nom.toLowerCase().startsWith(p.commune.toLowerCase()) ? '' : <>{', à '}<a href={`/commune/${p.code}`}>{p.commune}</a></>}
+    <Glose texte="Pas de gare SNCF de voyageurs dans la commune. La plus proche de la mairie est celle " />{deLieu(p.nom)}
+    {p.nom.toLowerCase().startsWith(p.commune.toLowerCase()) ? '' : <>{`, ${aLieuParties(p.commune)[0]} `}<a href={`/commune/${p.code}`}>{aLieuParties(p.commune)[1]}</a></>}
     {`, à ${p.km.toLocaleString('fr-FR')} km à vol d’oiseau : ${voy(p.voyageurs)} en ${g.annee}, selon l’estimation de SNCF.`}
   </p>
 )}

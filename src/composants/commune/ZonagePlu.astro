@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../../modele/article-lieu.ts';
 /**
  * Le zonage du document d'urbanisme sur la carte de la commune, chargé à la
  * demande depuis la Géoplateforme de l'IGN (`src/client/zonage-plu.ts`). La
@@ -33,7 +34,7 @@ const id = `zp-clip-${Math.round(Math.abs(x0))}`;
   </p>
   <p class="zp-etat" role="status"></p>
   <figure class="zp-carte">
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte de ${nom} et du zonage de son document d’urbanisme, une fois chargé. La liste des zones suit.`}>
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte ${deLieu(nom)} et du zonage de son document d’urbanisme, une fois chargé. La liste des zones suit.`}>
       <defs>
         <clipPath id={id}><path d={vue(contour)} fill-rule="evenodd" /></clipPath>
         <pattern id={`${id}-au`} width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">

@@ -1,4 +1,5 @@
 ---
+import { aLieu } from '../../modele/article-lieu.ts';
 /**
  * Les aides locales à la rénovation qui valent dans la commune : celles de
  * la commune, de l'intercommunalité, du département et de la région, écrites
@@ -124,7 +125,7 @@ const enPartie = (s: SiteNonLu) => [...aides, ...horsPerimetre].some((a) => a.po
 ))}
 {horsOuvertes.length > 0 && (
   <p class="al-hors">
-    {`Ne valent pas à ${commune.nom}, hors de leur périmètre : `}
+    {`Ne valent pas ${aLieu(commune.nom)}, hors de leur périmètre : `}
     {horsOuvertes.map((a, i) => (
       <>
         {i > 0 && ' ; '}

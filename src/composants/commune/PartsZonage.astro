@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../../modele/article-lieu.ts';
 /**
  * Ce que le document d'urbanisme en vigueur destine à chaque partie de la
  * commune : une barre empilée aux couleurs de la carte du zonage, la part de
@@ -28,7 +29,7 @@ const segments = z.parts.map((p) => `${p.nom} : ${p.part} %`).join(', ');
     {`${urbaine < 1 ? 'Moins de 1 %' : `${urbaine} %`} du territoire de la commune est ${quoi}` +
       (z.repere ? `, pour une médiane de ${z.repere.mediane} % parmi les ${z.repere.communes.toLocaleString('fr-FR')} communes ${departement} sous ${z.carteCommunale ? 'carte communale' : 'PLU ou PLUi'}.` : '.')}
   </p>
-  <div class="pz-barre" role="img" aria-label={`Répartition du territoire de ${nom} : ${segments}.`}>
+  <div class="pz-barre" role="img" aria-label={`Répartition du territoire ${deLieu(nom)} : ${segments}.`}>
     {z.parts.map((p) => <span class={`pz-seg zp-cle-${p.cle}`} style={`flex-grow: ${p.part}`} title={`${p.nom} : ${p.part} %`}></span>)}
   </div>
   <ul class="zp-legende">
