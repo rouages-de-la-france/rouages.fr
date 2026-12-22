@@ -788,22 +788,46 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
   }
   // Une ligne de présence, et celles qui la suivent jusqu'à la ligne vide.
   let presence = false;
+  // Ce que ne porte qu'une ligne de pouvoir ou de secrétariat : moins sûr qu'une civilité ou une liste de présents.
+  const faibles = new Set<string>();
+  // « Prime de pouvoir d'achat », « donne pouvoir au maire », « poste de secrétaire de mairie » ne nomment personne.
+  const matiere = /pouvoirs?\s+(?:d.\s?achat|de police|(?:sp[ée]ciaux\s+)?(?:au|du|à|a)\s+(?:m\.?\s|monsieur\s|madame\s)?(?:le\s+|la\s+)?maire)|(?:donne|donnent|donner|d[ée]l[ée]gations?\s+de)\s+(?:tous?\s+)?pouvoirs?|secr[ée]taires?\s+(?:g[ée]n[ée]rale?s?\s+)?(?:de|des)\s+mairies?/i;
   for (const l of texte.split('\n')) {
     // La liste des présents court sur plusieurs lignes ; elle s'arrête à la ligne vide ou à la rubrique suivante.
     if (!l.trim() || /d[ée]lib[ée]ration|lesquels|vote|ordre du jour/i.test(l)) presence = false;
-    const seule = /secr[ée]taire|pouvoir|procuration/i.test(l);
+    const seule = /secr[ée]taire|pouvoir|procuration/i.test(l) && !(matiere.test(l) && !/\b(?:M\.|Mme|Mlle|MM\.|Monsieur|Madame)\s+(?!le\b|la\b|l['’])[A-ZÀ-Ý]/.test(l));
     if (/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = true;
     if (!presence && !seule) continue;
     if (seule && !/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = false;
-    for (const n of l.match(mot) ?? []) for (const x of plier(n).split(' ')) noms.add(x);
+    for (const n of l.match(mot) ?? [])
+      for (const x of plier(n).split(' ')) {
+        if (presence) faibles.delete(x);
+        else if (!noms.has(x)) faibles.add(x);
+        noms.add(x);
+      }
   }
+  // Un mot que le document écrit aussi en minuscules est un mot de la langue, si seule une ligne de pouvoir le porte.
+  const minuscules = new Set((texte.match(/(?<!\p{L})\p{Ll}[\p{L}-]{2,}/gu) ?? []).map(plier));
+  for (const x of faibles) if (minuscules.has(x)) noms.delete(x);
   // Les mots de la langue courante qu'une ligne de présence porte aussi.
   for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
   // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
   const connus = new Set(elus.map(plier));
+  // Le vocabulaire des intitulés, qu'une colonne voisine de la liste des présents y fait entrer.
+  for (const x of VOCABULAIRE) if (!connus.has(x)) noms.delete(x);
   for (const m of texte.matchAll(/(?<!\p{L})(?:l['’]|(?:la|les|au|aux) )(\p{Lu}[\p{L}-]{2,})/gu)) if (m[1] && !connus.has(plier(m[1]))) noms.delete(plier(m[1]));
   return noms;
 }
+
+/** Les mots des intitulés de délibération et les territoires de la région : jamais, ici, le nom de quelqu'un. */
+const VOCABULAIRE = (
+  'accord achat adhesion adjoints administratif administration affectation affaires agence agents agglomeration amenagement annexe annule annulation approbation arrete assainissement associations attribution autorisation autorisent avenant avis ' +
+  'batiment batiments budget budgets cantine ccas cdg centre cession changement choix classement comite commission commissions communal communale communaute commune communes compte comptes confondues conseillere contrat convention conventions creation credits ' +
+  'decision delegation delegations deliberation deliberations demande demandes departement departemental depenses designation detr devis directeur division eau eclairage ecole ecoles effectifs elagage election emploi emplois energies entretien epci exceptionnelle exercice ' +
+  'finances fixation fonds fonctionnement france general generale gestion groupement indemnites informations instauration investissement location mairie maintenance marche mise modification nomination ordre parcelle participation personnel plan pmr police poste pour prefet prefecture prime prise programme projet public ' +
+  'questions rapport recettes recrutement redacteur regime reglement regional remplacement renouvellement restes resultat resultats revision rifseep rpqs sdis secretariat service services siel signature sivom social sps statuts subvention subventions syndicat tableau tarif tarifs taux taxe taxes terrain toutes transfert travaux ttc une urbanisme vente versement vidange virement voirie vote votes ' +
+  'allier auvergne bourbonnais forez loire montagne puy-de-dome rhone roannais'
+).split(' ');
 
 /**
  * Un lieu public garde le nom qu'on lui a donné en hommage : « avenue Jean Jaurès » ne nomme pas l'élu qui s'appelle
@@ -813,7 +837,10 @@ const sansLieux = (t: string) =>
   t.replace(
     /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[ÉéE]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
     '$1',
-  );
+  )
+    // Une commune : « Saint Martin de Boisy », « la commune de Commentry », « communauté de communes du Pays d'Urfé ».
+    .replace(/(?<!\p{L})(?:S(?:ain)?te?|SAINTE?|STE?)\.?[ -]\p{Lu}[\p{L}'’-]*(?: (?:de|des|du|d['’]) ?(?:la |l['’])?\p{Lu}[\p{L}'’-]*)?/gu, ' ')
+    .replace(/(?<!\p{L})([Cc]ommunes?|[Cc]ommunauté de communes)(?: déléguée)?(?: du [Pp]ays)? (?:de |d['’]|du |des )(?:la |le |les |l['’])?\p{Lu}[\p{L}'’-]*(?: \p{Lu}[\p{L}'’-]*)?/gu, '$1');
 
 /**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté

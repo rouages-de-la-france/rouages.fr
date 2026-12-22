@@ -218,6 +218,16 @@ ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favor
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
 
+// Une prime de « pouvoir d'achat » n'est pas une procuration, et un intitulé voisin des présents n'est pas un nom.
+{
+  const texte = "Présents : M. DURAND Paul, Mme BUDGET Anne\nPIERREFEU Luc\n\nPrime de Pouvoir d'Achat Exceptionnelle\nCREATION D'UN POSTE DE SECRETAIRE DE MAIRIE\nM. Lenoir donne pouvoir à M. Vasseur\nPouvoir : ROUSSILLON à DURAND";
+  const noms = nomsDu(texte, []);
+  ok(['durand', 'pierrefeu', 'lenoir', 'vasseur', 'roussillon'].every((n) => noms.has(n)), 'les présents et les pouvoirs restent des noms à retirer');
+  ok(!noms.has('exceptionnelle') && !noms.has('poste') && !noms.has('creation') && !noms.has('achat'), 'les mots d’un intitulé ne sont pas des noms');
+  const garde = (objet: string) => controler([lu({ numero: '', objet, resume: '', pour: null, contre: null, abstention: null, resultat: 'non_indique' })], [`${texte}\n${objet}`], nomsDu(texte, ['Martin'])).deliberations[0].objet;
+  ok(garde('Bâtiment de Saint Martin de Boisy') !== '' && garde('Terrain vendu à Martin') === '', 'une commune dont le nom est aussi celui d’un élu ne le nomme pas');
+}
+
 // Les numéros d'acte, sous toutes leurs formes.
 ok(
   numeroRetrouve('20251905-02', '20251905-02 réhabilitation de la salle') && numeroRetrouve('DEL2026-063', 'Délibération DEL2026-063') && numeroRetrouve('DE_2025_38', 'objet : DE 2025 38 vote') && numeroRetrouve('12/2024', 'n° 12 / 2024'),

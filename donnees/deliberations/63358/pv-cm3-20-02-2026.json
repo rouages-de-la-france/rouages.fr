@@ -1,0 +1,53 @@
+{
+  "id": "pv-cm3-20-02-2026",
+  "url": "https://www.sainthilairelacroix.fr/app/download/9279953320/PV+CM3+20+02+2026.pdf",
+  "sha256": "0c244ddeb55a8d080b870c9a217cc48ba966862a9376943eaf49e5fad1f483e0",
+  "nature": "proces-verbal",
+  "seance": "2026-02-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "D20260220-01",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Installation de borne en charge rapide pour véhicule électrique",
+      "famille": 7,
+      "resume": "Estime que l’installation d’une borne de charge rapide pour véhicule électrique, proposée à la mairie, ne présente pas d’intérêt pour la commune.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Label des Villes et Villages Fleuris",
+      "famille": 8,
+      "resume": "Estime qu’il n’est pas nécessaire de participer au label des Villes et Villages Fleuris.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Modification du PLU",
+      "famille": 1,
+      "resume": "Valide les propositions de modification du PLU : classement d’une parcelle Anc en A, définition des zones Ah et implantation des constructions par rapport aux voies en zone Ug.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "D20260220-01 : porte sur une personne, compté sans objet ni résumé",
+    "D20260220-01 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

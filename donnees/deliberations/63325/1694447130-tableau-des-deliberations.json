@@ -1,0 +1,45 @@
+{
+  "id": "1694447130-tableau-des-deliberations",
+  "url": "https://www.saintbonnetlesallier.fr/userfile/fichier-telechargement/1694447130-TABLEAU-DES-DELIBERATIONS.pdf",
+  "sha256": "6a1c9f74f717c082e47fd1705c893281471aa4a93e2933c9316154835c11d4b9",
+  "nature": "liste",
+  "seance": "",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "04092023-001",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04092023-002",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DM2VC22023",
+      "objet": "Décision modificative budgétaire n°2 : vote de virement de crédits",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "04092023-001 : porte sur une personne, compté sans objet ni résumé",
+    "04092023-002 : porte sur une personne, compté sans objet ni résumé",
+    "date de séance 2023-09-04 absente de la lecture de Tesseract, retirée"
+  ]
+}

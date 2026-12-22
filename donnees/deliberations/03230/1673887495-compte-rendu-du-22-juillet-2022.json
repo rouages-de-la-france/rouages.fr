@@ -22,7 +22,7 @@
       "numero": "2",
       "objet": "Atelier Communal",
       "famille": 0,
-      "resume": "",
+      "resume": "Le devis de 384 € TTC pour le contrat d’entretien de la porte sectionnelle motorisée de l’atelier communal est validé.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
@@ -31,7 +31,7 @@
       "numero": "3",
       "objet": "Cuve à fioul",
       "famille": 0,
-      "resume": "",
+      "resume": "Le devis d’une entreprise est retenu pour l’achat d’une cuve à fioul, pour 1 860 € TTC.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
@@ -40,14 +40,14 @@
       "numero": "4",
       "objet": "Réparation porte école",
       "famille": 0,
-      "resume": "",
+      "resume": "La réparation d’une porte de l’école s’élève à 1 378,80 € TTC, pris en charge par l’assurance.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Eglise : Remplacement du tableau de commande et mise en conformité du coffret électrique des cloches",
       "famille": 0,
       "resume": "",
       "resultat": "unanimite",
@@ -92,10 +92,6 @@
     }
   ],
   "ecartes": [
-    "2 : le résumé nomme quelqu'un, retiré",
-    "3 : le résumé nomme quelqu'un, retiré",
-    "4 : le résumé nomme quelqu'un, retiré",
-    "5 : l'intitulé nomme quelqu'un, retiré",
     "5 : le résumé nomme quelqu'un, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]

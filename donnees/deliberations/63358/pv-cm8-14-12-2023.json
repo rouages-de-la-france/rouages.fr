@@ -1,0 +1,36 @@
+{
+  "id": "pv-cm8-14-12-2023",
+  "url": "https://www.sainthilairelacroix.fr/app/download/9181290320/PV+CM8+14+12+2023.pdf",
+  "sha256": "40e7dd57b65e81532c9d54d6ac43e661e1b2a7616e5ded1aa0dd20367b7e6a79",
+  "nature": "proces-verbal",
+  "seance": "2023-12-14",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "D14122023-01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "D14122023-02",
+      "objet": "PRESENTATION D'UNE DEMANDE DE SUBVENTION DEPARTEMENTALE FORFAITAIRE POUR LA POSE D'UNE CENTRALE PHOTOVOLTAIQUE",
+      "famille": 6,
+      "resume": "Le conseil approuve le plan de financement de l'installation d'une centrale photovoltaïque de 9 kWc sur les garages municipaux, d'un total de 17 780 € HT, et charge le maire de demander une subvention au Département, prévue pour 5 000 €.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "D14122023-01 : porte sur une personne, compté sans objet ni résumé",
+    "D14122023-01 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "D14122023-02 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
