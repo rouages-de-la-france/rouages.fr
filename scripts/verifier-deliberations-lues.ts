@@ -222,6 +222,18 @@ const commune = (acces: 'robots' | 'robots-ia', malgre?: boolean) =>
 ok(commune('robots').bloque === 'robots' && commune('robots').malgre === '', 'un refus du robots.txt sans déclaration bloque la commune');
 ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre === 'robots-ia' && commune('robots-ia', true).d.length === 2, 'une déclaration malgreRobots fait lire la commune, et le refus reste dit');
 
+// Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
+const nomme = (objet: string) =>
+  controler(
+    [{ numero: '', objet, famille: 1, resume: '', resultat: 'non_indique', pour: null, contre: null, abstention: null, sur_une_personne: false, page: 1 }],
+    [objet],
+    new Set(['jean', 'philippe', 'martin', 'durand']),
+  ).ecartes.length > 0;
+for (const lieu of ['Bail au 60 avenue Jean Jaurès', 'Travaux au musée Charles-Louis Philippe', 'Toiture de l’école Jean Moulin', 'Voirie de la rue de la mairie'])
+  ok(!nomme(lieu), `un lieu garde son nom : ${lieu}`);
+for (const qui of ['Vente à Durand', 'Salle louée à Martin', 'Mise à disposition de la salle des fêtes à Durand', 'Propriété Durand, rue Neuve', 'École Jean Moulin et Martin', 'Terrain de Durand, rue Jean Jaurès'])
+  ok(nomme(qui), `un particulier ne reste pas nommé : ${qui}`);
+
 // Un refus nommé des agents qui lisent pour une personne, ou de Rouages, ne se lève pas (décision du 17 décembre 2026).
 ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nDisallow: /', '/deliberations') === 'robots-agent', 'un refus de Claude-User passe avant le refus générique');
 ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent', 'un refus qui nomme Rouages est un refus des agents');

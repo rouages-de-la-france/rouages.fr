@@ -92,7 +92,7 @@
     },
     {
       "numero": "1.10",
-      "objet": "",
+      "objet": "Fixation et vote des taux d'imposition 2015",
       "famille": 6,
       "resume": "Le conseil maintient pour 2015 les taux d'imposition à 12,00 % pour la taxe d'habitation, 15,30 % pour le foncier bâti et 50,00 % pour le foncier non bâti, pour un produit fiscal attendu de 515 693 €.",
       "resultat": "unanimite",
@@ -112,14 +112,14 @@
       "numero": "1.12",
       "objet": "Subventions 2015 attributions",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil attribue les subventions 2015 pour un total de 7 540 €, dont 3 500 € de subvention exceptionnelle et 150 € de contribution au Jardin de cocagne, 1 800 € à l'ATDA et 1 000 € au Comité des fêtes du Vernet.",
       "resultat": "unanimite",
       "voix": null,
       "page": 2
     },
     {
       "numero": "2.1",
-      "objet": "",
+      "objet": "Création d'un emploi de secrétaire général de mairie",
       "famille": 3,
       "resume": "Le conseil décide qu'en cas de recrutement infructueux d'un fonctionnaire, l'emploi de secrétaire général de mairie sera occupé par un agent contractuel sur le fondement de l'article 3-3-2 de la loi du 26 janvier 1984.",
       "resultat": "adoptee",
@@ -137,8 +137,6 @@
     }
   ],
   "ecartes": [
-    "1.10 : l'intitulé nomme quelqu'un, retiré",
-    "1.12 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "2.1 : l'intitulé nomme quelqu'un, retiré"
+    "1.12 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

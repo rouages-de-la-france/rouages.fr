@@ -38,9 +38,9 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Création d'un Conseil Municipal d'Enfants",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil approuve la création d'un conseil municipal d'enfants, comité consultatif présidé par le maire ou un adjoint, pour l'année scolaire 2021-2022.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -67,7 +67,7 @@
       "numero": "6",
       "objet": "Actualisation n°1 de l'Autorisation de Programme/Crédit de Paiement pour la phase n°2 de la réhabilitation du groupe scolaire",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil approuve l'actualisation n°1 de l'autorisation de programme « réhabilitation du groupe scolaire – phase 2 » pour un montant total de 880 500 € HT, soit 1 056 600 € TTC.",
       "resultat": "adoptee",
       "voix": null,
       "page": 5
@@ -94,7 +94,7 @@
       "numero": "9",
       "objet": "ONF : l'Etat d'Assiette complémentaire des coupes de l'année 2021",
       "famille": 2,
-      "resume": "",
+      "resume": "Le conseil approuve l'état d'assiette complémentaire des coupes 2021 lié au dépérissement des sapins, demande à l'ONF de désigner les coupes et précise leur mode de commercialisation.",
       "resultat": "unanimite",
       "voix": null,
       "page": 6
@@ -102,11 +102,7 @@
   ],
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : l'intitulé nomme quelqu'un, retiré",
-    "3 : le résumé nomme quelqu'un, retiré",
-    "6 : le résumé nomme quelqu'un, retiré",
     "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : le résumé nomme quelqu'un, retiré",
     "date de séance 2021-07-01 absente de la lecture de Tesseract, retirée"
   ]
 }

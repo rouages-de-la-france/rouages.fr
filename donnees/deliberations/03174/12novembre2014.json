@@ -20,7 +20,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Demande d'annulation de réservation de la salle polyvalente par VICHY-GYM",
       "famille": 6,
       "resume": "Le conseil valide le remboursement de la caution versée par l'association VICHY-GYM pour la réservation annulée de la salle polyvalente.",
       "resultat": "adoptee",
@@ -83,7 +83,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : l'intitulé nomme quelqu'un, retiré",
     "page 1 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé",
     "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",

@@ -747,6 +747,16 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
 }
 
 /**
+ * Un lieu public garde le nom qu'on lui a donné en hommage : « avenue Jean Jaurès » ne nomme pas l'élu qui s'appelle
+ * Jean. Ôte ces noms avant de chercher ceux des présents ; « la maison de », « la propriété de » n'y sont pas.
+ */
+const sansLieux = (t: string) =>
+  t.replace(
+    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[Éé]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
+    '$1',
+  );
+
+/**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
  * pour `scripts/verifier-deliberations-lues.ts`.
  */
@@ -768,7 +778,7 @@ export function controler(
     return true;
   };
   const nommeQuelquun = (t: string) =>
-    nommeUnePersonne(t) || nommeUnParticulier(t) || aplatir(t).split(/[^a-z-]+/).some((m) => m.length >= 3 && noms.has(m));
+    nommeUnePersonne(t) || nommeUnParticulier(t) || (sansLieux(t).match(/(?<![\p{L}])\p{Lu}[\p{L}-]{2,}/gu) ?? []).some((m) => noms.has(aplatir(m)));
   const motsRetrouves = (t: string, seuil: number) => {
     const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
     return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
@@ -891,7 +901,7 @@ export function anneeEnLettres(annee: number): string {
   return `${D[d]}-${u < 17 ? U[u] : `dix-${U[u - 10]}`}`;
 }
 
-function elusDe(code: string): string[] {
+export function elusDe(code: string): string[] {
   const f = join(RACINE, 'public', 'territoires', 'dep', `${code.slice(0, code.startsWith('97') ? 3 : 2)}-elus.json`);
   if (!existsSync(f)) return [];
   const d = JSON.parse(readFileSync(f, 'utf8')) as { c: Record<string, [string, string, ...unknown[]][]> };

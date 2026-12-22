@@ -22,7 +22,7 @@
       "numero": "II",
       "objet": "Modification du RIFSEEP",
       "famille": 3,
-      "resume": "",
+      "resume": "Le conseil approuve le relèvement des plafonds annuels de l'IFSE par grade (de 4 000 € pour les assistants territoriaux à 15 000 € pour les attachés) et la fin de sa suspension en cas de mi-temps thérapeutique et d'accident de service ou de travail, la proposition devant être soumise au centre de gestion avant un vote définitif en décembre.",
       "resultat": "adoptee",
       "voix": null,
       "page": 2
@@ -56,9 +56,9 @@
     },
     {
       "numero": "VI",
-      "objet": "",
+      "objet": "Devis d'un géomètre",
       "famille": 0,
-      "resume": "",
+      "resume": "Le conseil accepte le devis de 4 200 € d'un géomètre pour accompagner la commune dans l'aménagement de la rue.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -67,7 +67,7 @@
       "numero": "VII",
       "objet": "Validation de devis de l'architecte",
       "famille": 0,
-      "resume": "",
+      "resume": "Le conseil approuve l'estimation de l'architecte pour la rénovation de la toiture de l'école primaire, dont 541 000 € de travaux et 42 000 € de maîtrise d'œuvre, la partie préau devant s'y ajouter pour 37 000 €, avant le lancement d'un appel d'offres.",
       "resultat": "adoptee",
       "voix": null,
       "page": 3
@@ -138,10 +138,6 @@
   ],
   "ecartes": [
     "I : porte sur une personne, compté sans objet ni résumé",
-    "II : le résumé nomme quelqu'un, retiré",
-    "VI : l'intitulé nomme quelqu'un, retiré",
-    "VI : le résumé nomme quelqu'un, retiré",
-    "VII : le résumé nomme quelqu'un, retiré",
     "XII : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }

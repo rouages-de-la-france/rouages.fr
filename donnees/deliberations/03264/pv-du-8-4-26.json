@@ -38,9 +38,9 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Fixation du nombre de membres au Conseil d'administration du Centre Communal d'Action Sociale (CCAS)",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil fixe à 4 élus et 4 personnalités extérieures le nombre de membres du conseil d'administration du CCAS.",
       "resultat": "unanimite",
       "voix": null,
       "page": 5
@@ -58,7 +58,7 @@
       "numero": "5",
       "objet": "Décision de procéder aux désignations à main levée",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil renonce au scrutin secret pour l'ensemble des désignations de la séance et décide d'y procéder à main levée.",
       "resultat": "unanimite",
       "voix": null,
       "page": 6
@@ -193,7 +193,7 @@
       "numero": "19",
       "objet": "Subvention exceptionnelle à la Boule Amicale",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil attribue une subvention exceptionnelle de 350 € à l'association La Boule Amicale saint-yorraise pour l'organisation du Challenge Marcel Cote.",
       "resultat": "unanimite",
       "voix": null,
       "page": 17
@@ -202,7 +202,7 @@
       "numero": "20",
       "objet": "Renouvellement de la dérogation aux rythmes scolaires",
       "famille": 7,
-      "resume": "",
+      "resume": "Le conseil renouvelle pour 3 ans, à compter de la rentrée de septembre 2026, la dérogation organisant la semaine scolaire sur 4 jours dans les écoles maternelle et élémentaire publiques, sous réserve des avis des conseils d'école.",
       "resultat": "unanimite",
       "voix": null,
       "page": 17
@@ -211,10 +211,7 @@
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
     "2 : porte sur une personne, compté sans objet ni résumé",
-    "3 : l'intitulé nomme quelqu'un, retiré",
-    "3 : le résumé nomme quelqu'un, retiré",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : le résumé nomme quelqu'un, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "7 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
@@ -228,8 +225,6 @@
     "15 : porte sur une personne, compté sans objet ni résumé",
     "16 : porte sur une personne, compté sans objet ni résumé",
     "17 : porte sur une personne, compté sans objet ni résumé",
-    "18 : porte sur une personne, compté sans objet ni résumé",
-    "19 : le résumé nomme quelqu'un, retiré",
-    "20 : le résumé nomme quelqu'un, retiré"
+    "18 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

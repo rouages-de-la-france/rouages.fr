@@ -47,7 +47,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Transfert des pouvoirs de police",
       "famille": 5,
       "resume": "Le conseil décide de transférer au président de l'intercommunalité les pouvoirs de police relatifs aux aires d'accueil des gens du voyage et à la collecte des déchets ménagers, et de conserver ceux relatifs à la voirie et à l'habitat.",
       "resultat": "adoptee",
@@ -137,7 +137,6 @@
     }
   ],
   "ecartes": [
-    "page 1 : l'intitulé nomme quelqu'un, retiré",
     "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]

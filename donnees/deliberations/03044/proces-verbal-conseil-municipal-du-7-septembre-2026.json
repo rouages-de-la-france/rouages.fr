@@ -39,7 +39,7 @@
       "numero": "2026-56",
       "objet": "Validation devis climatisation pôle médical",
       "famille": 0,
-      "resume": "",
+      "resume": "Le conseil retient le devis de la SARL LMF2C, de 23 059 € TTC, pour la climatisation du pôle médical.",
       "resultat": "adoptee",
       "voix": [
         18,
@@ -156,7 +156,7 @@
       "numero": "2026-65",
       "objet": "Adhésion à la mission de médiation préalable obligatoire et conventionnelle CDG03",
       "famille": 3,
-      "resume": "",
+      "resume": "Le conseil adhère à la mission de médiation préalable obligatoire du Centre de gestion de l'Allier, au tarif de 60 € de l'heure, et autorise le maire à signer la convention.",
       "resultat": "adoptee",
       "voix": [
         18,
@@ -169,7 +169,7 @@
       "numero": "2026-66",
       "objet": "Dispositif de signalement des actes de violence, de discrimination, de harcèlement et d'agissements sexistes",
       "famille": 3,
-      "resume": "",
+      "resume": "Le conseil confie par convention au Centre de gestion de l'Allier le dispositif de signalement des actes de violence, de discrimination, de harcèlement et d'agissements sexistes pour les agents.",
       "resultat": "adoptee",
       "voix": [
         18,
@@ -204,7 +204,7 @@
       "numero": "",
       "objet": "Courrier habitants des Tauraux",
       "famille": 7,
-      "resume": "",
+      "resume": "Le conseil donne un accord de principe aux demandes des habitants des Tauraux, sous réserve d'une estimation du coût.",
       "resultat": "adoptee",
       "voix": null,
       "page": 8
@@ -213,7 +213,7 @@
       "numero": "",
       "objet": "Devis tracteur communal",
       "famille": 0,
-      "resume": "",
+      "resume": "Le conseil décide de faire réparer un tracteur communal sur devis de l'entreprise LGS Agri de 6 198,88 € TTC.",
       "resultat": "adoptee",
       "voix": null,
       "page": 8
@@ -221,15 +221,10 @@
   ],
   "ecartes": [
     "2026-54 : porte sur une personne, compté sans objet ni résumé",
-    "2026-56 : le résumé nomme quelqu'un, retiré",
     "2026-57 : porte sur une personne, compté sans objet ni résumé",
     "2026-60 : porte sur une personne, compté sans objet ni résumé",
     "2026-64 : porte sur une personne, compté sans objet ni résumé",
-    "2026-65 : le résumé nomme quelqu'un, retiré",
-    "2026-66 : le résumé nomme quelqu'un, retiré",
     "page 8 : porte sur une personne, compté sans objet ni résumé",
-    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
-    "page 8 : le résumé nomme quelqu'un, retiré",
-    "page 8 : le résumé nomme quelqu'un, retiré"
+    "page 8 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

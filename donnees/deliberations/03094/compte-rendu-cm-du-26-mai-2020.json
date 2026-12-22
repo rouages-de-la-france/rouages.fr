@@ -20,9 +20,9 @@
     },
     {
       "numero": "2",
-      "objet": "",
+      "objet": "Fixation du nombre d'adjoints",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil fixe à cinq le nombre d'adjoints au maire.",
       "resultat": "unanimite",
       "voix": null,
       "page": 1
@@ -40,8 +40,6 @@
   "ecartes": [
     "1 : porte sur une personne, compté sans objet ni résumé",
     "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2 : l'intitulé nomme quelqu'un, retiré",
-    "2 : le résumé nomme quelqu'un, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé",
     "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]

@@ -29,9 +29,9 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Urbanisme : cession d'une parcelle rue de la Corre",
       "famille": 2,
-      "resume": "",
+      "resume": "Le conseil cède une parcelle rue de la Corre pour 18 500 €.",
       "resultat": "unanimite",
       "voix": null,
       "page": 1
@@ -92,8 +92,6 @@
     }
   ],
   "ecartes": [
-    "3 : l'intitulé nomme quelqu'un, retiré",
-    "3 : le résumé nomme quelqu'un, retiré",
     "5 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]

@@ -20,9 +20,9 @@
     },
     {
       "numero": "6",
-      "objet": "",
+      "objet": "Election d'un nouvel adjoint au maire suite à un retrait de délégations : rang du nouvel adjoint dans l'ordre du tableau",
       "famille": 4,
-      "resume": "",
+      "resume": "Le conseil décide que l'adjoint à désigner occupera dans l'ordre du tableau le même rang que l'élu qui occupait précédemment le poste devenu vacant.",
       "resultat": "adoptee",
       "voix": null,
       "page": 3
@@ -49,7 +49,7 @@
       "numero": "8",
       "objet": "Motion pour la liaison ferroviaire BORDEAUX-LYON par le Massif Central",
       "famille": 8,
-      "resume": "",
+      "resume": "Le conseil adopte une motion qui soutient les demandes du Conseil départemental de l'Allier pour la relance d'une liaison ferroviaire Bordeaux–Lyon par le Massif central sur la ligne historique réhabilitée et appelle l'État à engager sa reconstruction, motion transmise au préfet, aux parlementaires de l'Allier, au président du Département et au président de Vichy Communauté.",
       "resultat": "unanimite",
       "voix": null,
       "page": 4
@@ -102,11 +102,8 @@
   ],
   "ecartes": [
     "5 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "6 : l'intitulé nomme quelqu'un, retiré",
-    "6 : le résumé nomme quelqu'un, retiré",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "7 : porte sur une personne, compté sans objet ni résumé",
-    "8 : le résumé nomme quelqu'un, retiré",
     "13 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]
 }
