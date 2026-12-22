@@ -201,6 +201,66 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     pages: ['/page/cm2', '/page/cm4', '/page/cm07072021', '/page/cm03092021', '/page/cm24112021', '/page/cm_1', '/page/cm_2'],
     quoi: ['les comptes rendus du conseil'],
   },
+  // Relevé du 22 décembre 2026, deuxième série : robots.txt ouverts (seuls les dossiers des logiciels refusés), PDF
+  // liés directement depuis la page.
+  // Lapalisse : la page lie les procès-verbaux depuis octobre 2023, mais aussi chaque délibération une à une
+  // (« 99_DE-003-… »), les convocations et des annexes : seuls les procès-verbaux sont lus, comme à Saint-Yorre.
+  '03138': {
+    site: 'https://www.ville-lapalisse.fr',
+    pages: ['/mairie/les-comptes-rendus.html'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/[^/]*proc[^/]*$/i,
+  },
+  // Isserpent : comptes rendus depuis 2012, sur six pages. Le bulletin et les articles de presse ne sont pas lus.
+  '03131': {
+    site: 'https://www.mairie-isserpent.fr',
+    pages: ['/document-category/conseil-municipal/', ...[2, 3, 4, 5, 6].map((n) => `/document-category/conseil-municipal/page/${n}/`)],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*(bulletin|montagne|journal))[^/]*$/i,
+  },
+  // Bellenaves : comptes rendus depuis 2020. La délibération qui désigne les délégués aux sénatoriales n'est pas lue.
+  '03022': {
+    site: 'https://www.bellenaves.fr',
+    pages: ['/votre-mairie/conseils-municipaux/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*senateur)[^/]*$/i,
+  },
+  // Gannat : listes et procès-verbaux depuis 2024. Le « sens des votes » de chaque séance, vote par élu, n'est pas lu.
+  '03118': {
+    site: 'https://ville-gannat.fr',
+    pages: ['/ma-mairie/vie-municipale/les-seances-du-conseil-municipal/'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(?![^/]*sens-des-votes)[^/]*$/i,
+  },
+  // Varennes-sur-Allier : listes, comptes rendus et procès-verbaux de 2026, sur deux pages.
+  '03298': {
+    site: 'https://www.varennes-sur-allier.fr',
+    pages: ['/ma-mairie/les-seances-du-conseil/', '/ma-mairie/les-seances-du-conseil/?jsf=jet-engine:listing-seances&pagenum=2'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+  },
+  // Saint-Pourçain-sur-Sioule : les listes des délibérations de l'année écoulée, que la page ne garde pas plus.
+  '03254': {
+    site: 'https://www.ville-saint-pourcain-sur-sioule.com',
+    pages: ['/votre-mairie/publications/actes-administratifs/conseil-municipal/'],
+    quoi: ['les listes des délibérations'],
+  },
+  // La Guillermie : comptes rendus de 2020-2021 et de 2026 (IntraMuros).
+  '03125': {
+    site: 'https://www.la-guillermie.fr',
+    pages: ['/page/compterendureunionconseilmunicipal'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Saint-Nicolas-des-Biefs : procès-verbaux et comptes rendus de 2026 (IntraMuros) ; les ordres du jour ne sont pas lus.
+  '03248': {
+    site: 'https://www.saint-nicolas-des-biefs.fr',
+    pages: ['/page/conseils-municipaux'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?!oj_)[^/]*$/i,
+  },
+  // Pas encore : Ébreuil publie par un partage Nextcloud dont le robots.txt refuse tout et dont les pages se
+  // remplissent par script ; Billezois ne répond pas d'ici. Laprugne, Châtelus, Le Mayet-d'École, Saint-Prix,
+  // Droiturier, Andelaroche, Servilly, Périgny et Bost n'ont pas de site qui publie ses délibérations ; Lavoine
+  // n'en publie pas, Nizerolles s'est arrêtée en 2022.
   // Pas encore : Saint-Germain-des-Fossés et Charmeil ne lient pas leurs PDF depuis la page du conseil, mais
   // renvoient à une page par document, qui n'a pas non plus de lien vers le PDF (Saint-Germain l'affiche par un
   // script, Charmeil n'en montre que la vignette). Cognat-Lyonne (Akamai) oppose une barrière
