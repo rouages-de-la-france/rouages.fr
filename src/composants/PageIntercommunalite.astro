@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../modele/article-lieu.ts';
 /**
  * La page d'une intercommunalité à fiscalité propre : ce que ses communes lui
  * ont transféré, ses comptes comparés à ceux de sa strate, ce qu'elle perçoit
@@ -121,7 +122,7 @@ const rapprochementsMarches = parTitulaire([...rapprochementsParElu.values()].fl
     {carte && (
       <CarteCommunes
         carte={carte}
-        libelle={`Carte des ${nf(n)} communes de ${e.nom} : ${e.communes.map((c) => c.nom).join(', ')}.`}
+        libelle={`Carte des ${nf(n)} communes ${deLieu(e.nom)} : ${e.communes.map((c) => c.nom).join(', ')}.`}
         legende={n > 1 ? 'Chaque commune mène à sa page ; le trait fort est la limite de l’intercommunalité.' : undefined}
       />
     )}

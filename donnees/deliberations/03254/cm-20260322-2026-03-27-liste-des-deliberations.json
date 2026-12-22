@@ -1,0 +1,67 @@
+{
+  "id": "cm-20260322-2026-03-27-liste-des-deliberations",
+  "url": "https://www.ville-saint-pourcain-sur-sioule.com/wp-content/uploads/2026/03/CM-20260322_2026-03-27_Liste-des-deliberations.pdf",
+  "sha256": "34cdfaf05b9961f0a89c056e183a52f312a09180894364ce0b9578695f232be5",
+  "nature": "liste",
+  "seance": "2026-03-22",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "02",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03",
+      "objet": "Fixation du nombre d'Adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "06",
+      "objet": "Personnel – Création d'un emploi de Collaborateur de cabinet",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "07",
+      "objet": "Délégation au Maire de certaines attributions du Conseil Municipal",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "02 : porte sur une personne, compté sans objet ni résumé",
+    "02 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "03 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "04 : porte sur une personne, compté sans objet ni résumé",
+    "04 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "06 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "07 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "49",
+  "url": "https://mariol.fr/documents/comptes-rendus/49.pdf",
+  "sha256": "dd732cca8be4bc75c4374694ede11fbc1db0804422285ca18b2f8c649b174454",
+  "nature": "liste",
+  "seance": "2026-07-07",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "BP 2026 Commune - Annule et remplace la délibération DE_038B_2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_045_2026",
+      "objet": "Vente parcelles AB129/130",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_046_2026",
+      "objet": "Signature convention de prêt de matériel entre les communes de Mariol et Busset",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "DE_044_2026 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

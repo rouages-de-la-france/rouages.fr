@@ -43,6 +43,7 @@ import {
   type CommuneBreve,
   type Territoire,
 } from './territoire.ts';
+import { aLieu, deLieu } from '../modele/article-lieu.ts';
 
 const NS = 'http://www.w3.org/2000/svg';
 
@@ -714,7 +715,7 @@ function demarrer(reseau: Reseau) {
         transform: `translate(${x - l / 2} ${y - b.h / 2})`,
         tabindex: 0,
         role: 'button',
-        'aria-label': `Déplier les ${membres.length} relations « ${libelle} » de ${centre.nom}`,
+        'aria-label': `Déplier les ${membres.length} relations « ${libelle} » ${deLieu(centre.nom)}`,
         'data-famille': fam,
       });
       g.append(el('rect', { class: 'n-fond', width: l, height: b.h, rx: 8 }));
@@ -794,7 +795,7 @@ function demarrer(reseau: Reseau) {
 
     if (idCompetence) {
       const v = territoire.verdict(idCompetence);
-      bloc.append(ligne('h3', 'p-titre-section', `Chez vous, à ${territoire.commune.nom}`));
+      bloc.append(ligne('h3', 'p-titre-section', `Chez vous, ${aLieu(territoire.commune.nom)}`));
       if (v.etat === 'transferee' || v.etat === 'transferee-par-loi') {
         const ul = document.createElement('ul');
         ul.className = 'p-structures';
@@ -851,7 +852,7 @@ function demarrer(reseau: Reseau) {
     // sait faire et la page non — chaque ligne ouvre la compétence à sa place
     // dans le réseau. Tout le reste de ce que le site sait de la commune est
     // sur sa page : le panneau en portait une seconde copie, qui avait dérivé.
-    bloc.append(ligne('h3', 'p-titre-section', `Chez vous, à ${territoire.commune.nom}`));
+    bloc.append(ligne('h3', 'p-titre-section', `Chez vous, ${aLieu(territoire.commune.nom)}`));
     const permalienCommune = document.createElement('p');
     permalienCommune.className = 'p-permalien-commune';
     const versCommune = document.createElement('a');

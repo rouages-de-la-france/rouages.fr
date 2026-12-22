@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../../modele/article-lieu.ts';
 /**
  * Les toilettes publiques de la commune, d'après OpenStreetMap : une carte et
  * une liste. Voir `scripts/toilettes-emettre.ts` — la source, sa licence
@@ -42,7 +43,7 @@ const details = (x: (typeof t.liste)[number]) =>
     </p>
     {vue && (
       <figure class="wc-carte">
-        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte des toilettes publiques de ${nom} : ` + compte.map((c) => `${c.n} ${c.n > 1 ? PLURIEL[c.a] : LIBELLE[c.a]}`).join(', ') + '.'}>
+        <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte des toilettes publiques ${deLieu(nom)} : ` + compte.map((c) => `${c.n} ${c.n > 1 ? PLURIEL[c.a] : LIBELLE[c.a]}`).join(', ') + '.'}>
           <path class="wc-commune" d={vue(contour!)} />
           {t.liste.map((x) => {
             const [cx, cy] = ecran(x.x, x.y);

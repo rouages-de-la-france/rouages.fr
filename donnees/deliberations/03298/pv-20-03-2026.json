@@ -1,0 +1,48 @@
+{
+  "id": "pv-20-03-2026",
+  "url": "https://www.varennes-sur-allier.fr/wp-content/uploads/2026/08/PV_20_03_2026.pdf",
+  "sha256": "f9fe416f182bf4e3ed040379eb36f9d303e2af53f830b032b5c7f0f8a2a77962",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "Détermination du nombre d'Adjoints au Maire",
+      "famille": 4,
+      "resume": "Le conseil fixe à 6 le nombre d'adjoints au maire pour toute la durée du mandat.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

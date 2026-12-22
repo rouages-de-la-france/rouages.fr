@@ -15,6 +15,47 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-communes-voisines
+  date: 2026-12-22
+  genre: donnees
+  titre: Les délibérations de vingt-trois communes de l’Allier
+  texte: >-
+    Les procès-verbaux et les listes de délibérations que publient
+    vingt-trois communes de l’Allier, autour du Mayet-de-Montagne, de Vichy,
+    de Lapalisse et de Gannat, sont lus et rangés par thème, chacun avec le
+    lien vers son document : Bellerive-sur-Allier (1 352 délibérations,
+    depuis 2014), Creuzier-le-Vieux (1 019, depuis 2012), Molles (972,
+    depuis 2011), Le Vernet (740, depuis 2014), Bellenaves (391, depuis
+    2020), Isserpent (381, depuis 2017), Abrest (370, depuis 2022),
+    Saint-Yorre (355, depuis 2023), Gannat (321, depuis 2024), Seuillet
+    (307, depuis 2021), Saint-Clément (302, depuis 2022), Lapalisse (301,
+    depuis 2023), Magnet (262, depuis 2020), Espinasse-Vozelle (197, depuis
+    2024), Mariol (184, depuis 2024), Brugheas (176, depuis 2022),
+    Varennes-sur-Allier (125, en 2026), Saint-Pourçain-sur-Sioule (120,
+    depuis décembre 2025), Vendat (105, depuis 2025), La Guillermie (75,
+    depuis 2020), La Chabanne (57, en 2026), Saint-Nicolas-des-Biefs (50, en
+    2026) et Serbannes (39, de 2021 à 2022).
+  lien: /commune/03174/conseil
+- id: articles-des-communes
+  date: 2026-12-22
+  genre: correction
+  titre: « Du Breuil », et non plus « de Le Breuil »
+  texte: >-
+    Le site écrivait « la carte de Le Breuil » ou « qui exerce chaque
+    compétence à Les Aix-d’Angillon ». L’article des communes se contracte
+    désormais après « de » et « à » : « du Breuil », « aux Aix-d’Angillon »,
+    tandis que « La » et « L’ » restent tels quels (« à La Chabanne »).
+  lien: /commune/03042
+- id: deliberations-le-breuil
+  date: 2026-12-21
+  genre: donnees
+  titre: Les délibérations du Breuil, lues depuis 2017
+  texte: >-
+    Les listes de délibérations et les procès-verbaux que la commune du
+    Breuil, dans l’Allier, publie sur son site sont lus et rangés par
+    thème, comme ceux du Mayet-de-Montagne : 591 délibérations, de 2017 à
+    2026, chacune avec le lien vers son document.
+  lien: /commune/03042/conseil
 - id: missions-dans-la-duree
   date: 2026-12-21
   genre: page

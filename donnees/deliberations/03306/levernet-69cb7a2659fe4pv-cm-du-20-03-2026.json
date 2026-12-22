@@ -1,0 +1,54 @@
+{
+  "id": "levernet-69cb7a2659fe4pv-cm-du-20-03-2026",
+  "url": "http://www.levernet.fr/uploads/document_page/levernet_69cb7a2659fe4PV_CM_du_20.03.2026.pdf",
+  "sha256": "7a54405f02603aa1361fbca7b289273128ed7a99d98337bb69c8f81b7f06d745",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 7,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "Détermination du nombre d'adjoints au maire",
+      "famille": 4,
+      "resume": "Le conseil fixe à cinq le nombre de postes d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "6",
+      "objet": "Délégation du Conseil Municipal au Maire",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "6 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../../modele/article-lieu.ts';
 /**
  * Les réseaux qui arrivent jusqu'aux maisons : l'eau du robinet, la fibre, et
  * l'électricité et le gaz. Pour chacun, ce qu'on en sait ici, et qui en répond
@@ -89,7 +90,7 @@ const liste = (l: ServiceAssainissement[]) => l.map(gestion).join(' ; ');
     <h3 class="p-titre-echelon">Les eaux usées</h3>
     {assainissement && <p class="mesure">
       {assainissement.collectif.length > 0
-        ? `L’assainissement collectif — le réseau d’égouts et la station d’épuration — relève de ${liste(assainissement.collectif)}. `
+        ? `L’assainissement collectif — le réseau d’égouts et la station d’épuration — relève ${deLieu(liste(assainissement.collectif))}. `
         : 'Aucun service d’assainissement collectif n’est déclaré pour la commune : les maisons y ont leur propre installation. '}
       {assainissement.nonCollectif.length > 0 &&
         `Le contrôle des installations individuelles, celles que le réseau ne dessert pas, revient au service public d’assainissement non collectif (SPANC) : ${liste(assainissement.nonCollectif)}.`}

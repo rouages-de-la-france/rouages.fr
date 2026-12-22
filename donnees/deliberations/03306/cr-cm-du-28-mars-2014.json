@@ -1,0 +1,46 @@
+{
+  "id": "cr-cm-du-28-mars-2014",
+  "url": "http://www.levernet.fr/uploads/document_page/CR_CM_du_28_mars_2014.pdf",
+  "sha256": "ae7e8c624c9785f5c6c5376099c712ffdc00321213784db721d43142584d59e1",
+  "nature": "proces-verbal",
+  "seance": "2014-03-28",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "Détermination du nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil décide la création de 5 postes d'adjoints.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

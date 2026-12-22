@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../../modele/article-lieu.ts';
 /**
  * Ce qui s'applique ici depuis l'international : le bout local des
  * engagements que la colonne « International » du réseau décrit.
@@ -93,7 +94,7 @@ const LIEN_NOEUD: Record<number, { id: string; texte: string }> = {
 ---
 {dessin && (
   <figure class="espaces-carte">
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte de ${nom} et de ce qui la touche au titre d’engagements internationaux : ${nomsCarte.join(', ')}.`}>
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Carte ${deLieu(nom)} et de ce qui la touche au titre d’engagements internationaux : ${nomsCarte.join(', ')}.`}>
       <defs>
         <clipPath id={`${idCarte}-limite`}><path d={dessin.commune} /></clipPath>
         <pattern id={`${idCarte}-hachures`} width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">

@@ -1,0 +1,26 @@
+{
+  "id": "1784703860-pv-cm-05-06-senat",
+  "url": "https://www.chantelle-bourbonnais.fr/userfile/fichier-telechargement/1784703860-PV-CM-05-06-SENAT.pdf",
+  "sha256": "59e2ad689b1f429719b207df8ccd54b8a05a7088209edf7988a98af8e0e1839f",
+  "nature": "proces-verbal",
+  "seance": "2026-06-05",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

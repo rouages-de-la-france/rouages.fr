@@ -1,0 +1,55 @@
+{
+  "id": "2juin2021",
+  "url": "https://www.molles.fr/images/stories/documents/CRconseilmunicipal/2juin2021.pdf",
+  "sha256": "9b569e775f3c7a5ddf9e3a563e8113e30b38d97dbc3a56fc502de5582e4e39e0",
+  "nature": "proces-verbal",
+  "seance": "2021-06-02",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Demande de subventions",
+      "famille": 6,
+      "resume": "Le conseil attribue une subvention de 127,26 € à l'association « Allier à livre ouvert » et de 92 € à l'IFI 03 pour les deux apprentis de la commune.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "8",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Projet de territoire Vichy Communauté « AGIR 2035 »",
+      "famille": 4,
+      "resume": "Le conseil valide le projet de territoire « AGIR 2035 » de Vichy Communauté, articulé autour de l'attractivité, de la qualité de vie, de l'action contre le changement climatique et de la reconquête des cœurs de bourgs et de villes.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "6 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "8 : porte sur une personne, compté sans objet ni résumé",
+    "8 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

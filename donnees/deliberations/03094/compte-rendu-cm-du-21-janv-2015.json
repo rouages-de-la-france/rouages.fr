@@ -1,0 +1,62 @@
+{
+  "id": "compte-rendu-cm-du-21-janv-2015",
+  "url": "https://www.creuzier-le-vieux.com/contenu/fck/Compte-rendu%20CM%20du%2021%20janv%202015.pdf",
+  "sha256": "b552ec51b408d8918bd6353c5a92bed6125fc76a4f1a68599ad0f8e0306b7d19",
+  "nature": "proces-verbal",
+  "seance": "2015-01-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Personnel : création de poste",
+      "famille": 3,
+      "resume": "Le conseil crée un poste d'adjoint technique territorial de 2e classe au service technique, destiné à un agent en contrat aidé par l'État (CUI/CAE).",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Mairie : avenants",
+      "famille": 0,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "ALSH : versement d'arrhes",
+      "famille": 6,
+      "resume": "Le conseil fixe à 80 € par enfant les arrhes demandées aux familles pour le voyage de l'ALSH en Belgique en juillet 2015.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "6",
+      "objet": "Budget : cession et sortie d'inventaire",
+      "famille": 2,
+      "resume": "Le conseil cède pour 4 000 € à la société F1 SAS une balayeuse de voirie, un camion-benne et une remorque devenus inutiles, et les sort de l'inventaire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "7",
+      "objet": "DETR : demande de subvention",
+      "famille": 6,
+      "resume": "Le conseil décide de solliciter la dotation d'équipement des territoires ruraux pour la création d'un équipement multisports rue des Arloings.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

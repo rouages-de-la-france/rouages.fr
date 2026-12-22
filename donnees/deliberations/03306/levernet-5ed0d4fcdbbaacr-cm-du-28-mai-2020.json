@@ -1,0 +1,66 @@
+{
+  "id": "levernet-5ed0d4fcdbbaacr-cm-du-28-mai-2020",
+  "url": "http://www.levernet.fr/uploads/document_page/levernet_5ed0d4fcdbbaaCR_CM_du_28_mai_2020.pdf",
+  "sha256": "d52e56b4d3d0d636df9a4db3c21b304e67d03fcc42c41ece336ecb285cbcfa84",
+  "nature": "proces-verbal",
+  "seance": "2020-05-28",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2",
+      "objet": "Détermination du nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil décide la création de 5 postes d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "5",
+      "objet": "Délégations du conseil municipal au maire",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "4 : porte sur une personne, compté sans objet ni résumé",
+    "5 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

@@ -1,4 +1,5 @@
 ---
+import { aLieuParties } from '../../modele/article-lieu.ts';
 /**
  * Les arrêts de transport en commun de la commune et les réseaux qui les
  * inscrivent dans leurs horaires ; à défaut, l'arrêt le plus proche de son
@@ -42,7 +43,7 @@ const faible = !!p || t.aucunPassage || (!!d && passages < 14);
 {p && (
   <p class="mesure">
     <Glose texte="Aucun arrêt de transport en commun dans la commune. Le plus proche de son centre est « " />{p.nom}
-    {' », à '}<a href={`/commune/${p.code}`}>{p.commune}</a>
+    {` », ${aLieuParties(p.commune)[0]} `}<a href={`/commune/${p.code}`}>{aLieuParties(p.commune)[1]}</a>
     {`, à ${p.km.toLocaleString('fr-FR')} km à vol d’oiseau, inscrit dans les horaires de :`}
   </p>
 )}

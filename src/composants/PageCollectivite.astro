@@ -1,4 +1,5 @@
 ---
+import { deLieu } from '../modele/article-lieu.ts';
 /**
  * La page d'un département ou d'une région : ses comptes, poste par poste, et
  * les chemins vers ses communes et vers l'échelon voisin.
@@ -162,7 +163,7 @@ const titre = c.echelon === 'departement' ? c.nom : `${c.nom}${unique ? '' : ' (
     {carte && (
       <CarteCommunes
         carte={carte}
-        libelle={`Carte des ${carte.communes.length.toLocaleString('fr-FR')} communes de ${c.nom}, avec les limites de ses intercommunalités.`}
+        libelle={`Carte des ${carte.communes.length.toLocaleString('fr-FR')} communes ${deLieu(c.nom)}, avec les limites de ses intercommunalités.`}
         legende="Chaque commune mène à sa page ; le trait fort sépare les intercommunalités."
         thematiques={thematiques}
       />

@@ -1,0 +1,45 @@
+{
+  "id": "3-pv-cm-du-20-mars-2026",
+  "url": "https://www.lachabanne.fr/wp-content/uploads/2026/09/3-PV-CM-du-20-mars-2026.pdf",
+  "sha256": "10fcc86f08d213f79fe6d2b1b32b15840efe9cd58c4942e48784f0045133eefa",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "012/2026",
+      "objet": "Délibération définissant le nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à deux le nombre d'adjoints au maire.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "013/2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "01 : porte sur une personne, compté sans objet ni résumé",
+    "012/2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "013/2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

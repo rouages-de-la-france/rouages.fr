@@ -5,7 +5,10 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { COMMUNES, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -65,6 +68,56 @@ ok(!ecartes.some((e) => /machinchose|trucmuche/i.test(e)), 'les motifs de retrai
 
 ok(seanceVerifiee('2026-09-28', OCR) === '2026-09-28', 'une date de séance lue en lettres est gardée');
 ok(seanceVerifiee('2026-09-29', OCR) === '', 'une date de séance absente de Tesseract est retirée');
+ok(
+  seanceVerifiee('2026-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre à 20 heures 00"]) === '2026-12-09',
+  "une date de séance écrite « l'an deux mil vingt-six, le 09 décembre » est gardée",
+);
+ok(
+  seanceVerifiee('2016-12-01', ["L’an deux mille seize, le premier décembre à vingt heures"]) === '2016-12-01' &&
+    seanceVerifiee('2021-02-04', ["L’an deux mille vingt et un, le quatre février"]) === '2021-02-04' &&
+    seanceVerifiee('2016-02-11', ["L’an deux mille seize, le onze février"]) === '2016-02-11',
+  'un jour écrit en lettres après l’année en lettres est reconnu',
+);
+ok(
+  seanceVerifiee('2016-12-02', ["L’an deux mille seize, le premier décembre"]) === '',
+  'le jour en lettres doit être celui de la séance',
+);
+ok(
+  seanceVerifiee('2025-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre"]) === '',
+  "l'année en lettres doit être celle de la séance",
+);
+ok(
+  seanceVerifiee('2026-06-05', ['SEANCE DU O5 juin 2026']) === '2026-06-05' &&
+    seanceVerifiee('2017-10-18', ['CONSEIL MUNICIPAL DU 18 OCTOBRE2017']) === '2017-10-18' &&
+    seanceVerifiee('2026-02-25', ['CONSEIL MUNICIPAL DU 25FÉVRIER 2026']) === '2026-02-25' &&
+    seanceVerifiee('2026-02-05', ['CONSEIL MUNICIPAL DU 25FÉVRIER 2026']) === '',
+  'une espace perdue ou un zéro lu « O » ne font pas perdre la date, et le 25 ne vaut pas le 5',
+);
+ok(
+  lisible('Le conseil municipal, après en avoir délibéré, décide à l’unanimité des membres présents et représentés de voter le budget de la commune pour l’année et autorise le maire à signer les pièces du dossier') &&
+    !lisible('PAL FR NIdSINNEIS SIOSUI on AN Hans SoSuoex Tu STOZ un IY InS AL ALININYNN Se ne ng SjeUU esue uoneqoiddy zz euuY LIWYAIHI NVIIYI Wepen ANS AH I E GU P HE AOPIA SUUY LINH NVIIV ALININVNN NOILVIOHddY quanou') &&
+    !lisible('= F = = = Z 3 5 = ü © © Z 5 Y a Qu LU PA =! | 2 < 2 2 FF m © (e] < = = = u ui un © £o Ô = | ou | ou | ou | ou | vu sus eus LA — U v ne Lu [°] © Lu L 4 = £ > n n Lu Lu N N LU Li œ œŒ © [o) 2 À Ë ai Z 35 3 [es O à & Z Q W X K') &&
+    lisible('Page 3'),
+  'une page lue à l’envers se reconnaît',
+);
+ok(
+  seanceVerifiee('2020-07-28', ['Conseil municipal du 28/7/2020 — Compte rendu']) === '2020-07-28' &&
+    seanceVerifiee('2020-10-14', ['Compte rendu du conseil municipal du 14 / 10 /2020']) === '2020-10-14' &&
+    seanceVerifiee('2020-07-28', ['Conseil municipal du 28/7/2021']) === '' &&
+    seanceVerifiee('2020-01-28', ['Conseil municipal du 28/10/2020']) === '',
+  'une date en chiffres se lit sans le zéro du mois et avec des espaces autour des barres',
+);
+ok(
+  seanceVerifiee('2024-02-01', ['JEUDI 1°’ FEVRIER 2024']) === '2024-02-01' &&
+    seanceVerifiee('2024-03-01', ['du vendredi 1°" mars 2024']) === '2024-03-01' &&
+    seanceVerifiee('2019-10-01', ['CONSEIL MUNICIPAL du 1” octobre 2019']) === '2019-10-01' &&
+    seanceVerifiee('2024-02-11', ['JEUDI 1°’ FEVRIER 2024']) === '',
+  "« 1er » lu « 1° » par Tesseract vaut le premier du mois, et lui seul",
+);
+ok(
+  seanceVerifiee('2026-12-09', ['ID : 003-210300018-20261209-2026DEL632026-DE']) === '2026-12-09',
+  "la date de l'identifiant de l'acte transmis en préfecture vaut lecture de la séance",
+);
 ok(seanceVerifiee('2026-07-28', ['Liste délibération CM 7 du 28.07.26']) === '2026-07-28', 'une date en chiffres (28.07.26) est retrouvée');
 
 // Le robots.txt : refus général, refus des robots d'intelligence artificielle, ouvert.
@@ -169,6 +222,22 @@ const commune = (acces: 'robots' | 'robots-ia', malgre?: boolean) =>
 ok(commune('robots').bloque === 'robots' && commune('robots').malgre === '', 'un refus du robots.txt sans déclaration bloque la commune');
 ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre === 'robots-ia' && commune('robots-ia', true).d.length === 2, 'une déclaration malgreRobots fait lire la commune, et le refus reste dit');
 
+{
+  const noms = nomsDu('Secrétaire de séance : Mme DUVERT Anne, Conseil départemental de l’Allier\nSubvention demandée au Département de l’Allier, avis de la Commission.', ['ALLIER-DUPRE']);
+  ok(noms.has('duvert') && !noms.has('allier'), 'un mot précédé d’un article dans le document n’est pas un nom : l’Allier');
+}
+// Le nom d'un lieu public est un hommage : il ne se confond pas avec celui d'un élu. Celui d'un particulier part.
+const nomme = (objet: string) =>
+  controler(
+    [{ numero: '', objet, famille: 1, resume: '', resultat: 'non_indique', pour: null, contre: null, abstention: null, sur_une_personne: false, page: 1 }],
+    [objet],
+    new Set(['jean', 'philippe', 'martin', 'durand']),
+  ).ecartes.length > 0;
+for (const lieu of ['Bail au 60 avenue Jean Jaurès', 'Travaux au musée Charles-Louis Philippe', 'Toiture de l’école Jean Moulin', 'Voirie de la rue de la mairie'])
+  ok(!nomme(lieu), `un lieu garde son nom : ${lieu}`);
+for (const qui of ['Vente à Durand', 'Salle louée à Martin', 'Mise à disposition de la salle des fêtes à Durand', 'Propriété Durand, rue Neuve', 'École Jean Moulin et Martin', 'Terrain de Durand, rue Jean Jaurès'])
+  ok(nomme(qui), `un particulier ne reste pas nommé : ${qui}`);
+
 // Un refus nommé des agents qui lisent pour une personne, ou de Rouages, ne se lève pas (décision du 17 décembre 2026).
 ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nDisallow: /', '/deliberations') === 'robots-agent', 'un refus de Claude-User passe avant le refus générique');
 ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent', 'un refus qui nomme Rouages est un refus des agents');
@@ -182,6 +251,24 @@ ok(acces('User-agent: *\nDisallow: /images/', '/index.php') === 'ouvert' && acce
 const garde = (code: string, nom: string) => COMMUNES[code].garder!.test(`/wp-content/uploads/2026/04/${nom}`);
 ok(['LISTE-DES-DELIBERATIONS-8.4.26.pdf', 'PV-du-27.04.26.pdf', 'Liste-deliberations-du-17-septembre-2026.pdf'].every((n) => garde('03264', n)) && !['20-26.pdf', 'DELIBERATIONS-60-A-70.pdf'].some((n) => garde('03264', n)), 'Saint-Yorre : listes et procès-verbaux, pas les délibérations une à une');
 ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pdf', 'PROCES-VERBAL-CM-26-mai-2020.pdf'].every((n) => garde('03023', n)) && !['2026-DECEMBRE-16-ODJ-du-CM.pdf', 'RECUEIL-DES-ACTES-ADMINISTRATIFS-DU-2eme-TRIMESTRE-2020.pdf'].some((n) => garde('03023', n)), 'Bellerive-sur-Allier : ni ordres du jour ni recueils d’actes');
+
+// Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
+ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
+ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
+
+// Deux documents de même nom dans deux dossiers de téléversement : chacun son identifiant, et celui qui est déjà rangé garde le sien.
+{
+  const a = 'https://x.fr/wp-content/uploads/2023/06/Liste-des-deliberations.pdf';
+  const b = 'https://x.fr/wp-content/uploads/2024/12/Liste-des-deliberations.pdf';
+  const seul = 'https://x.fr/wp-content/uploads/2024/12/PV-du-5-juin.pdf';
+  const vide = mkdtempSync(join(tmpdir(), 'delib-'));
+  departager([a, b, seul], vide);
+  ok(idDe(a) !== idDe(b) && idDe(a).startsWith('liste-des-deliberations-') && idDe(seul) === 'pv-du-5-juin', 'deux documents de même nom ont chacun leur identifiant');
+  const range = mkdtempSync(join(tmpdir(), 'delib-'));
+  writeFileSync(join(range, 'liste-des-deliberations.json'), JSON.stringify({ url: b }));
+  departager([a, b, seul], range);
+  ok(idDe(b) === 'liste-des-deliberations' && idDe(a) !== idDe(b), 'le document déjà rangé sous le nom seul le garde');
+}
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);

@@ -1,0 +1,46 @@
+{
+  "id": "compte-rendu-cm-du-26-mai-2020",
+  "url": "https://www.creuzier-le-vieux.com/wp-content/uploads/2020/06/Compte-rendu-CM-du-26-mai-2020.pdf",
+  "sha256": "5486e6f5d4d9b4158ccec64a2c742e076bc8dc33cde3b41f87606eb6938c7a3b",
+  "nature": "proces-verbal",
+  "seance": "2020-05-26",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Fixation du nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à cinq le nombre d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

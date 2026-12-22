@@ -134,6 +134,13 @@ se verse dans `donnees/deliberations/<commune>/a-lire/` avec un fichier
 `COMMUNES` dans `scripts/deliberations-lues-emettre.ts`. Tesseract s'installe
 ici par `apt-get install tesseract-ocr tesseract-ocr-fra`.
 
+La lecture peut aussi se faire dans une session de Claude Code, sans l'API :
+`--lire --session` dépose chaque document nouveau et sa lecture par Tesseract
+dans `.cache/lecture-session/<commune>/`, avec la consigne (`CONSIGNE.md`) ; la
+session écrit `<id>.reponse.json` à côté de chaque PDF, et la même commande,
+relancée, passe ces réponses par les mêmes contrôles et range le document
+(`modele: "session"`, `cout: 0`).
+
 Chaque collecte de `scripts/*-emettre.ts` se lance aussi seule — `npx tsx
 scripts/dvf-emettre.ts` — et réécrit ses fichiers `dep/XX-<jeu>.json`. Depuis
 ici, le tunnel coupe parfois un gros téléchargement sans erreur : le

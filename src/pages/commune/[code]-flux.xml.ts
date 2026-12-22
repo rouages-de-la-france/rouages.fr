@@ -15,6 +15,7 @@
 import type { APIRoute } from 'astro';
 import { communes, journalCommune } from '../../modele/territoires.ts';
 import { flux, type EntreeFlux } from '../../modele/flux.ts';
+import { aLieu } from '../../modele/article-lieu.ts';
 
 /**
  * Combien d'entrées le flux porte.
@@ -53,7 +54,7 @@ export const GET: APIRoute = ({ site, props }) => {
     page,
     titre: `Rouages — ${c.nom}`,
     resume:
-      `Ce qui bouge à ${c.nom} et dans les structures dont la commune dépend : ` +
+      `Ce qui bouge ${aLieu(c.nom)} et dans les structures dont la commune dépend : ` +
       `marchés notifiés, délibérations publiées, associations créées.`,
     // Le domaine et une année fixe : un identifiant d'entrée ne doit jamais
     // changer, sans quoi l'agrégateur remontrerait tout à chaque ingestion.

@@ -20,6 +20,7 @@ import {
 import { decalageTexte, formeNoeud, largeurPastille } from './formes.ts';
 import { expansions, type Glossaire } from '../modele/glossaire.ts';
 import { echapper, svg, couper } from './commun.ts';
+import { deLieu, suiviDe } from '../modele/article-lieu.ts';
 
 export interface Voisin {
   noeud: Noeud;
@@ -129,10 +130,10 @@ export function schemaVoisinage(
     `<g class="couche-aretes">${aretes.join('')}</g>` +
     `<g class="couche-noeuds">${noeuds.join('')}${pastille(centre, bCentre, 15, true, glossaire)}</g>`;
 
-  const description = `${centre.nom} : ${voisins.map((v) => `${v.label} ${v.noeud.nom}`).join(' ; ')}.`;
+  const description = `${centre.nom} : ${voisins.map((v) => suiviDe(v.label, v.noeud.nom)).join(' ; ')}.`;
   return {
     titre: 'Ses relations',
-    svg: svg(id, hauteur, `Relations de ${centre.nom}`, description, contenu, LARGEUR),
+    svg: svg(id, hauteur, `Relations ${deLieu(centre.nom)}`, description, contenu, LARGEUR),
     tableau: tableau(voisins),
   };
 }

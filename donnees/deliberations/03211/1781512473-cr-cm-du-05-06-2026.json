@@ -1,0 +1,36 @@
+{
+  "id": "1781512473-cr-cm-du-05-06-2026",
+  "url": "https://www.premilhat.fr/userfile/fichier-telechargement/1781512473-CR-CM-du-05-06-2026.pdf",
+  "sha256": "a88b76f9ee548e060540a38bbe7213d181351ad1ed2208ddec1adc3cf830c4f5",
+  "nature": "proces-verbal",
+  "seance": "2026-06-05",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Chantier route du Château de Fontbouillant",
+      "famille": 0,
+      "resume": "Le conseil retient la proposition de l'entreprise SMC à 9 828 € TTC, avec un enrobé à chaud, pour la réfection d'une partie de la route du Château de Fontbouillant, plutôt qu'un enduit bicouche à 6 708 € TTC.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

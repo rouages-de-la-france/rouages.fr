@@ -154,9 +154,295 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
     garder: /\/[^/]*(liste|pv|proces)[^/]*$/i,
   },
+  // Relevé du 22 décembre 2026 : robots.txt ouverts, PDF servis par le site lui-même (Brugheas : IntraMuros).
+  // Le Vernet : comptes rendus depuis 2014 ; le certificat HTTPS ne porte pas le nom du site, seul HTTP répond.
+  '03306': {
+    site: 'http://www.levernet.fr',
+    pages: ['/index.php/levernet/page/comptes-rendus-du-conseil-municipal'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Magnet : comptes rendus depuis 2020. Les copies « SLOW » doublent un document, le règlement n'en est pas un.
+  '03157': {
+    site: 'https://www.magnet03.fr',
+    pages: ['/vie-municipale/comptes-rendus-du-conseil/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*(slow|reglement))[^/]*$/i,
+  },
+  // Espinasse-Vozelle : procès-verbaux depuis 2024.
+  '03110': {
+    site: 'https://espinasse-vozelle.fr',
+    pages: ['/la-vie-municipale/les-decisions-du-conseil/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Vendat : procès-verbaux depuis 2025.
+  '03304': {
+    site: 'https://www.vendat.fr',
+    pages: ['/conseils-municipaux-mairie-vendat-03'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Brugheas : la même page publie les procès-verbaux du conseil d'administration du CCAS, qui ne sont pas lus.
+  '03044': {
+    site: 'https://www.brugheas.fr',
+    pages: ['/page/conseil-delib'],
+    quoi: ['les délibérations et les procès-verbaux'],
+    garder: /\/(?![^/]*administration)[^/]*$/i,
+  },
+  // Seuillet : procès-verbaux depuis 2021, ceux de l'année sur l'accueil, les autres sur une page d'archives par
+  // année. Le magazine municipal et l'autorisation de programme, publiés à côté, ne sont pas lus.
+  '03273': {
+    site: 'https://seuillet.fr',
+    pages: ['/', '/archives-2025/', '/archives-2024/', '/archives-2023-2/', '/archives-2022/', '/archives-2021/'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?![^/]*(leptitmag|ap20))[^/]*$/i,
+  },
+  // Serbannes : une page par séance, de 2021 à avril 2022 ; rien depuis.
+  '03271': {
+    site: 'https://www.serbannes.fr',
+    pages: ['/page/cm2', '/page/cm4', '/page/cm07072021', '/page/cm03092021', '/page/cm24112021', '/page/cm_1', '/page/cm_2'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Relevé du 22 décembre 2026, deuxième série : robots.txt ouverts (seuls les dossiers des logiciels refusés), PDF
+  // liés directement depuis la page.
+  // Lapalisse : la page lie les procès-verbaux depuis octobre 2023, mais aussi chaque délibération une à une
+  // (« 99_DE-003-… »), les convocations et des annexes : seuls les procès-verbaux sont lus, comme à Saint-Yorre.
+  '03138': {
+    site: 'https://www.ville-lapalisse.fr',
+    pages: ['/mairie/les-comptes-rendus.html'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/[^/]*proc[^/]*$/i,
+  },
+  // Isserpent : comptes rendus depuis 2012, sur six pages. Le bulletin et les articles de presse ne sont pas lus.
+  '03131': {
+    site: 'https://www.mairie-isserpent.fr',
+    pages: ['/document-category/conseil-municipal/', ...[2, 3, 4, 5, 6].map((n) => `/document-category/conseil-municipal/page/${n}/`)],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*(bulletin|montagne|journal))[^/]*$/i,
+  },
+  // Bellenaves : comptes rendus depuis 2020. La délibération qui désigne les délégués aux sénatoriales n'est pas lue.
+  '03022': {
+    site: 'https://www.bellenaves.fr',
+    pages: ['/votre-mairie/conseils-municipaux/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*senateur)[^/]*$/i,
+  },
+  // Gannat : procès-verbaux depuis 2024. Les « listes des délibérations » sont des recueils de 25 à 227 pages qui
+  // reprennent chaque délibération en entier, ce que le procès-verbal de la séance dit déjà : seuls les
+  // procès-verbaux sont lus. Le « sens des votes » de chaque séance, vote par élu, ne l'est pas non plus.
+  '03118': {
+    site: 'https://ville-gannat.fr',
+    pages: ['/ma-mairie/vie-municipale/les-seances-du-conseil-municipal/'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/pv-[^/]*$/i,
+  },
+  // Varennes-sur-Allier : listes, comptes rendus et procès-verbaux de 2026, sur deux pages.
+  '03298': {
+    site: 'https://www.varennes-sur-allier.fr',
+    pages: ['/ma-mairie/les-seances-du-conseil/', '/ma-mairie/les-seances-du-conseil/?jsf=jet-engine:listing-seances&pagenum=2'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+  },
+  // Saint-Pourçain-sur-Sioule : les listes des délibérations de l'année écoulée, que la page ne garde pas plus.
+  '03254': {
+    site: 'https://www.ville-saint-pourcain-sur-sioule.com',
+    pages: ['/votre-mairie/publications/actes-administratifs/conseil-municipal/'],
+    quoi: ['les listes des délibérations'],
+  },
+  // La Guillermie : comptes rendus de 2020-2021 et de 2026 (IntraMuros).
+  '03125': {
+    site: 'https://www.la-guillermie.fr',
+    pages: ['/page/compterendureunionconseilmunicipal'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Saint-Nicolas-des-Biefs : procès-verbaux et comptes rendus de 2026 (IntraMuros) ; les ordres du jour ne sont pas lus.
+  '03248': {
+    site: 'https://www.saint-nicolas-des-biefs.fr',
+    pages: ['/page/conseils-municipaux'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?!oj_)[^/]*$/i,
+  },
+  // Relevé du 22 décembre 2026, troisième série : robots.txt ouverts, PDF liés directement depuis la page.
+  // Creuzier-le-Neuf : comptes rendus depuis 2016, listes et résumés depuis 2022, sur la page des téléchargements,
+  // mêlés aux affiches, au bulletin et aux arrêtés, qui ne sont pas lus. La convocation non plus. Trois séances de
+  // 2022-2023 y renvoient au même fichier : une seule se lit.
+  '03093': {
+    site: 'https://www.commune-creuzier-le-neuf.fr',
+    pages: ['/index.php?idPage=telechargepdf.php'],
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations'],
+    garder: /\/(?![^/]*convoc)[^/]*(d[ée]lib|rendu|r[ée]sum[ée]|cm\s|conseil|DOC130924)[^/]*$|\/\d[^/]*\.pdf$/i,
+  },
+  // Commentry : comptes rendus et listes des délibérations depuis 2015, sur neuf pages. Les procès-verbaux
+  // « complets » et deux listes de 2026 joignent toutes les annexes (de 77 à 1 616 pages) : ils ne sont pas lus.
+  '03082': {
+    site: 'https://commentry.fr',
+    pages: [1, 2, 3, 4, 5, 6, 7, 8, 9].map(
+      (n) =>
+        `/ma-ville/vie-municipale/conseils-municipaux/listes-des-deliberations-du-conseil-municipal/?jsf=jet-engine:delib&pagenum=${n}`,
+    ),
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations'],
+    garder: /\/(?![^/]*complet)[^/]*$/i,
+  },
+  // Busset : listes et procès-verbaux de 2026, sur le site propre de la commune (busset03.fr) ; l'ordre du jour et
+  // les délibérations d'approbation des procès-verbaux (« document principal ») ne sont pas lus.
+  '03045': {
+    site: 'https://www.busset03.fr',
+    pages: ['/page/seance-du-09122025-proces-verbal'],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(?![^/]*(ordre-du-jour|document.principal))[^/]*$/i,
+  },
+  // Relevé du 22 décembre 2026, quatrième série : aucun robots.txt n'y refuse ces pages, PDF liés directement.
+  // Cosne-d'Allier : procès-verbaux depuis avril 2025.
+  '03084': {
+    site: 'https://www.cosnedallier.fr',
+    pages: ['/comptes-rendus-2/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Bourbon-l'Archambault : procès-verbaux depuis 2023. Les noms de fichiers sont des empreintes, sans date.
+  '03036': {
+    site: 'https://www.bourbonlarchambault.com',
+    pages: ['/compte-rendu'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Lurcy-Lévis : comptes rendus et procès-verbaux depuis 2025. Le bulletin n'est pas lu.
+  '03155': {
+    site: 'https://lurcylevis.fr',
+    pages: ['/la-mairie/'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?![^/]*bulletin)[^/]*$/i,
+  },
+  // Huriel : procès-verbaux depuis septembre 2025. Les délibérations sont sur publis2low.adullact.org, dont le
+  // robots.txt refuse tous les robots : elles ne sont pas lues.
+  '03128': {
+    site: 'https://huriel.fr',
+    pages: ['/votre-mairie/le-conseil-municipal/documents-administratifs/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Domérat : listes et procès-verbaux, une page par année, une par séance en 2022. Les délibérations une à une
+  // (« del260303-01_… »), près de quatre cents fichiers, ne sont pas lues. La liste du 10 juillet 2025 s'appelle « Registre ».
+  '03101': {
+    site: 'https://www.domerat.fr',
+    pages: [
+      '/deliberation/conseils-municipaux-2026/',
+      '/deliberation/proces-verbaux-2026/',
+      '/deliberation/conseils-municipaux-2025/',
+      '/deliberation/proces-verbaux-2025/',
+      '/deliberation/conseils-municipaux-2024/',
+      '/deliberation/proces-verbaux-2024/',
+      '/deliberation/conseils-municipaux-2023/',
+      '/deliberation/proces-verbaux/',
+      '/deliberation/conseil-municipal-du-17-decembre-2022/',
+      '/deliberation/conseil-municipal-du-22-octobre-2022/',
+      '/deliberation/conseil-municipal-du-8-juin-2022/',
+    ],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(liste|pv|proces|registre)[^/]*$/i,
+  },
+  // Prémilhat : comptes rendus et procès-verbaux depuis 2024.
+  '03211': {
+    site: 'https://www.premilhat.fr',
+    pages: ['/proces-verbaux'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+  },
+  // Saint-Victor : comptes rendus de 2021 à février 2022, puis de 2026. Les fichiers sont numérotés ; le 277, au
+  // menu de toutes les pages, est une fiche sur le budget.
+  '03262': {
+    site: 'https://www.saint-victor.org',
+    pages: ['/pp-p-v-des-seances-du-c-m.html'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!277\.pdf)[^/]*$/i,
+  },
+  // Cérilly : comptes rendus depuis 2018. Les listes de concessions du cimetière et les tarifs, sur la même page, ne
+  // sont pas lus.
+  '03048': {
+    site: 'https://mairiecerilly.fr',
+    pages: ['/la-mairie/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(compte|cr|pv-seance)[^/]*$/i,
+  },
+  // Montmarault : procès-verbaux depuis 2020, quatre listes. Les quinze comptes rendus de 2020 à 2022, dont deux sous
+  // un nom de numériseur, doublent le procès-verbal de la même séance et ne sont pas lus.
+  '03186': {
+    site: 'https://www.montmarault.fr',
+    pages: ['/comptes-rendus-du-conseil-mairie-montmarault-allier'],
+    quoi: ['les procès-verbaux', 'les listes des délibérations'],
+    garder: /\/(?!\d+-(CR-|Compte-rendu|doc008917|doc005610))[^/]*$/i,
+  },
+  // Souvigny : procès-verbaux depuis 2023. Une délibération isolée de 2022 n'est pas lue.
+  '03275': {
+    site: 'https://souvigny.fr',
+    pages: ['/mairie-et-services/'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?!delib)[^/]*$/i,
+  },
+  // Avermes : comptes rendus et procès-verbaux depuis 2013. Les « délibérations » de chaque séance depuis 2023 sont des
+  // recueils (14 Mo pour les deux mesurés) : seuls les procès-verbaux sont lus, comme à Gannat. Le bulletin non plus.
+  '03013': {
+    site: 'https://www.avermes.fr',
+    pages: ['/la-mairie/le-conseil-municipal/les-comptes-rendus.html'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?![^/]*(d[ée]lib[ée]ration|bulletin))[^/]*$/i,
+  },
+  // Le Donjon : comptes rendus de 2020 à avril 2022, puis listes et procès-verbaux depuis juillet 2022. La seconde page
+  // publie aussi les arrêtés et les autorisations d'urbanisme, au nom des demandeurs : le motif ne nomme donc que ce
+  // qui est lu. Neuf listes et procès-verbaux portent un nom de numériseur (« DOC100826.pdf »), relevés un à un.
+  '03103': {
+    site: 'https://www.mairie-le-donjon.fr',
+    pages: ['/le-bulletin-municipal-et-les-comptes-rendus-du-conseil', '/publicite-actes-administratifs'],
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations et les procès-verbaux'],
+    garder:
+      /\/[^/]*(compte-rendu|liste|pv (?:du |approuv|definitif|\d)|proc[^/]*verbal|DOC(100826(-002)?|240426|150425-001|060225(-001)?|300426|180825|030725)\.pdf)[^/]*$/i,
+  },
+  // Chantelle : comptes rendus et procès-verbaux depuis 2022. Celui du 28 mars 2025 est déposé deux fois.
+  '03053': {
+    site: 'https://www.chantelle-bourbonnais.fr',
+    pages: ['/cm-conseil-municipal-allier-03'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!1743672657-)[^/]*$/i,
+  },
+  // Broût-Vernet (IntraMuros) : listes et procès-verbaux depuis 2024. Les titres des pages ne suivent pas les années :
+  // « 2023 » porte 2024, « 2025-1 » porte janvier et février 2026. Les délibérations une à une ne sont pas lues.
+  '03043': {
+    site: 'https://www.brout-vernet.fr',
+    pages: [
+      '/page/conseils-municipaux-2026',
+      '/page/conseils-municipaux-2025-1',
+      '/page/conseils-municipaux-2025',
+      '/page/conseils-municipaux-2023',
+    ],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(\d{4}-\d\d-\d\d-)?(pv|listes?)_[^/]*$/i,
+  },
+  // Bessay-sur-Allier : comptes rendus et procès-verbaux depuis 2025. Les délibérations de quatre séances de 2025, déjà
+  // dites par leur compte rendu, et la seconde copie du procès-verbal du 5 novembre 2025 ne sont pas lues.
+  '03025': {
+    site: 'https://mairie-bessay-sur-allier.fr',
+    pages: ['/mairie/'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!2025\/12\/pv-reunion)\d{4}\/\d\d\/(cr|pv|compte|liste)[^/]*$/i,
+  },
+  // Neuilly-le-Réal : comptes rendus depuis 2020 ; neuillylereal.fr n'est qu'un cadre vers ce site.
+  '03197': {
+    site: 'https://neuillylereal.wordpress.com',
+    pages: ['/2021/07/01/conseils-municipaux/'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Pas encore : Tronget répond 403 dès le robots.txt. Désertines ne répond pas d'ici. Néris-les-Bains lie presque
+  // tous ses actes sur Google Drive, puis depuis juin 2025 sur publis2low.adullact.org, dont le robots.txt refuse tous
+  // les robots. Le site du Montet est en construction. Jaligny-sur-Besbre n'a pas d'acte du conseil sur les pages lues
+  // (constaté le 22 décembre 2026).
+  // Pas encore : Ébreuil publie par un partage Nextcloud dont le robots.txt refuse tout et dont les pages se
+  // remplissent par script ; Billezois ne répond pas d'ici. Laprugne, Châtelus, Le Mayet-d'École, Saint-Prix,
+  // Droiturier, Andelaroche, Servilly, Périgny et Bost n'ont pas de site qui publie ses délibérations ; Lavoine
+  // n'en publie pas, Nizerolles s'est arrêtée en 2022.
+  // Pas encore : Saint-Germain-des-Fossés et Charmeil ne lient pas leurs PDF depuis la page du conseil, mais
+  // renvoient à une page par document, qui n'a pas non plus de lien vers le PDF (Saint-Germain l'affiche par un
+  // script, Charmeil n'en montre que la vignette). Cognat-Lyonne (Akamai) oppose une barrière
+  // technique ; Hauterive et Saint-Pont ne répondent pas d'ici (constaté le 22 décembre 2026), Saint-Rémy-en-Rollat
+  // affiche une erreur de base de données.
   // Pas encore : Cusset publie des procès-verbaux signés et scannés de 66 à 98 pages, à lire quand le coût des
-  // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare),
-  // Busset et Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas.
+  // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare) et
+  // Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas ; Busset aussi sur intramuros.org, mais
+  // son site propre est ouvert. Yzeure exige une vérification par JavaScript, une barrière technique. Moulins
+  // affiche ses actes par un script de publiact.fr, sans lien vers un PDF. Montluçon, et les archives de
+  // Dompierre-sur-Besbre (dematdoc.eu), ne répondent pas d'ici (22 décembre 2026).
   // Châtel-Montagne n'y est pas : son robots.txt ne refuse rien d'utile (les robots
   // d'intelligence artificielle y partagent le groupe de « * »), mais ses actes
   // (« /publicite-des-actes ») sont des fichiers Google Drive qu'un script affiche :
@@ -239,13 +525,13 @@ export const Delib = z.object({
   sur_une_personne: z.boolean().describe('Vrai si la délibération statue sur le cas d’une personne physique (vente à un particulier, aide, recrutement, indemnité nominative…).'),
   page: z.number().int(),
 });
-const Reponse = z.object({
+export const Reponse = z.object({
   nature: z.enum(['liste', 'proces-verbal', 'autre']),
   seance: z.string().describe('La date de la séance, AAAA-MM-JJ ; vide si absente.'),
   deliberations: z.array(Delib),
 });
 
-const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
+export const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
 
 Relève chaque délibération, dans l'ordre :
 - son numéro tel qu'imprimé, et son intitulé tel qu'imprimé ;
@@ -256,6 +542,34 @@ Relève chaque délibération, dans l'ordre :
 N'écris AUCUN nom de personne, ni d'élu ni de particulier, ni dans l'intitulé ni dans le résumé : écris « le maire », « un adjoint », « un particulier », « un agent ». Les noms d'entreprises, d'associations, d'organismes et de lieux restent. Ne rapporte pas les débats ni qui a voté quoi. Si la délibération porte sur le cas d'une personne, mets sur_une_personne à vrai.
 
 L'approbation du procès-verbal précédent et la désignation du secrétaire de séance ne sont pas des délibérations à relever. N'invente rien : ce qui n'est pas imprimé reste vide ou nul.`;
+
+/** La consigne de la lecture en séance : celle du modèle, et le format de la réponse attendue. */
+export const CONSIGNE_SESSION = `# Lecture en séance
+
+Pour chaque \`<id>.pdf\` de ce dossier sans \`<id>.reponse.json\` : lire le PDF (sa lecture par Tesseract,
+\`<id>.ocr.txt\`, sert à vérifier un chiffre, pas à remplacer l'image), puis écrire \`<id>.reponse.json\`.
+
+${CONSIGNE}
+
+Format de \`<id>.reponse.json\` (JSON strict) :
+
+{
+  "nature": "liste" | "proces-verbal" | "autre",
+  "seance": "AAAA-MM-JJ, vide si absente",
+  "deliberations": [
+    {
+      "numero": "tel qu'imprimé, vide s'il n'y en a pas",
+      "objet": "intitulé tel qu'imprimé, sans nom de personne",
+      "famille": 0 à 9 (0 si on ne sait pas),
+      "resume": "procès-verbal seulement, une phrase neutre ; vide pour une liste",
+      "resultat": "unanimite" | "adoptee" | "rejetee" | "retiree" | "non_indique",
+      "pour": nombre ou null, "contre": nombre ou null, "abstention": nombre ou null,
+      "sur_une_personne": true | false,
+      "page": numéro de la page du PDF, à partir de 1
+    }
+  ]
+}
+`;
 
 export interface DelibLue {
   numero: string;
@@ -312,7 +626,54 @@ export function pdfsDe(html: string, base: string): string[] {
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
   const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
-  return plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
+  const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
+  const suffixe = SUFFIXES.get(url);
+  return suffixe ? `${base}-${suffixe}` : base;
+}
+
+/**
+ * Les documents d'une commune dont le nom de fichier en recouvre un autre (« liste-des-deliberations.pdf » dans
+ * deux dossiers de téléversement) : leur identifiant prend un suffixe tiré de l'adresse. Celui qui est déjà rangé
+ * sous le nom seul le garde, pour n'être pas relu.
+ */
+const SUFFIXES = new Map<string, string>();
+export function departager(urls: string[], dossier: string) {
+  const groupes = new Map<string, string[]>();
+  for (const u of urls) {
+    SUFFIXES.delete(u);
+    const id = idDe(u);
+    groupes.set(id, [...(groupes.get(id) ?? []), u]);
+  }
+  for (const [id, membres] of groupes) {
+    if (membres.length < 2) continue;
+    const fichier = join(dossier, `${id}.json`);
+    const garde = existsSync(fichier) ? (JSON.parse(readFileSync(fichier, 'utf8')) as { url?: string }).url : undefined;
+    for (const u of membres) if (u !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
+  }
+}
+
+/** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry. */
+const PAGES_MAX = 120;
+
+/** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
+const tesseract = (image: string, mode: string, options: string[] = []) =>
+  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode, ...options], {
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'ignore'],
+    maxBuffer: 1 << 26,
+    env: { ...process.env, OMP_THREAD_LIMIT: '1' },
+  });
+
+/** La part des petits mots du français dans une page : un cinquième à un tiers d'un texte, presque rien d'une page
+ * lue à l'envers. « à » ne compte pas : c'est aussi ce que Tesseract voit dans le bruit. */
+export function petitsMots(page: string): number {
+  const mots = page.toLowerCase().split(/[^a-zà-ÿ]+/).filter(Boolean);
+  return mots.filter((m) => /^(de|du|des|la|le|les|et|au|en|un|une|par|pour)$/.test(m)).length / Math.max(1, mots.length);
+}
+
+/** Une page presque vide passe. */
+export function lisible(page: string): boolean {
+  return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
 /** La lecture de Tesseract, page par page, en mémoire seulement. */
@@ -320,11 +681,32 @@ export function ocr(octets: Uint8Array): string[] {
   const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
   try {
     writeFileSync(join(dossier, 'd.pdf'), octets);
+    const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
+    if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
     execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
     return readdirSync(dossier)
       .filter((f) => f.endsWith('.png'))
       .sort()
-      .map((f) => execFileSync('tesseract', [join(dossier, f), '-', '-l', 'fra', '--psm', '4'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 }));
+      .map((f) => {
+        const page = tesseract(join(dossier, f), '4');
+        if (lisible(page)) return page;
+        // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
+        const redressee = tesseract(join(dossier, f), '1');
+        return petitsMots(redressee) > petitsMots(page) ? redressee : page;
+      });
+  } finally {
+    rmSync(dossier, { recursive: true, force: true });
+  }
+}
+
+/** La première page relue avec un seuil calculé zone par zone : une date imprimée dans un cadre de couleur échappe
+ * au seuil unique de la page (Saint-Victor, 2026). Ne sert qu'à la date de séance. */
+export function entete(octets: Uint8Array): string {
+  const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
+  try {
+    writeFileSync(join(dossier, 'd.pdf'), octets);
+    execFileSync('pdftoppm', ['-r', '300', '-gray', '-l', '1', '-singlefile', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
+    return tesseract(join(dossier, 'p.png'), '4', ['-c', 'thresholding_method=2']);
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }
@@ -361,8 +743,21 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
   }
   // Les mots de la langue courante qu'une ligne de présence porte aussi.
   for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
+  // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
+  const connus = new Set(elus.map(plier));
+  for (const m of texte.matchAll(/(?<!\p{L})(?:l['’]|(?:la|les|au|aux) )(\p{Lu}[\p{L}-]{2,})/gu)) if (m[1] && !connus.has(plier(m[1]))) noms.delete(plier(m[1]));
   return noms;
 }
+
+/**
+ * Un lieu public garde le nom qu'on lui a donné en hommage : « avenue Jean Jaurès » ne nomme pas l'élu qui s'appelle
+ * Jean. Ôte ces noms avant de chercher ceux des présents ; « la maison de », « la propriété de » n'y sont pas.
+ */
+const sansLieux = (t: string) =>
+  t.replace(
+    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[Éé]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
+    '$1',
+  );
 
 /**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
@@ -386,7 +781,7 @@ export function controler(
     return true;
   };
   const nommeQuelquun = (t: string) =>
-    nommeUnePersonne(t) || nommeUnParticulier(t) || aplatir(t).split(/[^a-z-]+/).some((m) => m.length >= 3 && noms.has(m));
+    nommeUnePersonne(t) || nommeUnParticulier(t) || (sansLieux(t).match(/(?<![\p{L}])\p{Lu}[\p{L}-]{2,}/gu) ?? []).some((m) => noms.has(aplatir(m)));
   const motsRetrouves = (t: string, seuil: number) => {
     const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
     return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
@@ -467,25 +862,108 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const texte = aplatir(pagesOcr.join('\n'));
   const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   const j = String(Number(m[3]));
-  const enLettres = new RegExp(`\\b0?${j}(?:er)?\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
-  const enChiffres = new RegExp(`\\b0?${j}[./]${m[2]}[./](?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
-  return enLettres || enChiffres ? seance : '';
+  // « 1er » que Tesseract lit « 1° » : le petit « er » en exposant devient un degré.
+  const er = j === '1' ? '(?:er|[°"”]{1,2})?' : '(?:er)?';
+  // « O5 juin » : un zéro lu comme la lettre O. « 25FÉVRIER 2026 », « OCTOBRE2017 » : une espace perdue.
+  const enLettres = new RegExp(`\\b[0o]?${j}${er}\\s*${MOIS[Number(m[2]) - 1]}\\s*(?:${m[1]}|deux mil)`).test(texte);
+  // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
+  const enChiffres = new RegExp(`\\b0?${j}\\s?[./]\\s?0?${Number(m[2])}\\s?[./]\\s?(?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
+  // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
+  // en lettres avant le jour, écrit en chiffres ou en lettres.
+  const an = anneeEnLettres(Number(m[1]));
+  const lettres = (s: string) => s.replace(/[ -]/g, '[ -]');
+  const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
+  const anAvant =
+    an !== '' &&
+    new RegExp(`\\bdeux mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+  // L'identifiant de l'acte transmis en préfecture porte la date de la décision : 003-210300018-20261209-…
+  const actes = new RegExp(`\\b\\d{3}-\\d{9}-${m[1]}${m[2]}${m[3]}-`).test(texte);
+  return enLettres || enChiffres || anAvant || actes ? seance : '';
 }
 
-function elusDe(code: string): string[] {
+/** Le jour du mois en lettres, comme l'écrit un procès-verbal : 1 → « premier », 21 → « vingt et un ». */
+export function jourEnLettres(jour: number): string {
+  return jour === 1 ? 'premier' : anneeEnLettres(2000 + jour);
+}
+
+/** 2026 → « vingt-six », 2000 → « » (« deux mil » seul), au-delà de 2099 rien. */
+export function anneeEnLettres(annee: number): string {
+  const n = annee - 2000;
+  if (n < 1 || n > 99) return '';
+  const U = ['', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze',
+    'treize', 'quatorze', 'quinze', 'seize'];
+  const D = ['', 'dix', 'vingt', 'trente', 'quarante', 'cinquante', 'soixante', 'soixante', 'quatre-vingt', 'quatre-vingt'];
+  if (n <= 16) return U[n];
+  if (n < 20) return `dix-${U[n - 10]}`;
+  const d = Math.floor(n / 10);
+  let u = n % 10;
+  if (d === 7 || d === 9) u += 10;
+  if (u === 0) return d === 8 ? 'quatre-vingts' : D[d];
+  if (u === 1 && d !== 8 && d !== 9) return `${D[d]} et ${u === 1 ? 'un' : U[u]}`;
+  if (u === 11 && d === 7) return 'soixante et onze';
+  return `${D[d]}-${u < 17 ? U[u] : `dix-${U[u - 10]}`}`;
+}
+
+export function elusDe(code: string): string[] {
   const f = join(RACINE, 'public', 'territoires', 'dep', `${code.slice(0, code.startsWith('97') ? 3 : 2)}-elus.json`);
   if (!existsSync(f)) return [];
   const d = JSON.parse(readFileSync(f, 'utf8')) as { c: Record<string, [string, string, ...unknown[]][]> };
   return (d.c[code] ?? []).flatMap(([prenom, nom]) => [prenom, ...nom.split(/[\s-]+/)]);
 }
 
-export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array): Promise<DocumentLu> {
-  const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
-  const prix = PRIX[modele];
-  if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
-  const octets = verse ?? await lireSite(url);
-  const pagesOcr = ocr(octets);
-  const rep = await appelerApi((client) => client.messages.parse({
+/**
+ * Qui lit le document. Par défaut, le modèle par l'API (le workflow, payant). En séance (`--session`), la lecture
+ * est faite dans une session de Claude Code : le script dépose le PDF et sa lecture par Tesseract dans
+ * `.cache/lecture-session/<commune>/`, la session écrit à côté `<id>.reponse.json` au format de `Reponse`, en
+ * suivant `CONSIGNE`, et une seconde passe la reprend. Dans les deux cas, la réponse passe par les mêmes
+ * contrôles (`controler`, `seanceVerifiee`) : un chiffre ou une date absents de Tesseract sont retirés, un nom
+ * de personne aussi.
+ */
+export interface Lecteur {
+  /** Les octets déjà déposés, pour ne pas télécharger deux fois. */
+  octets?: (code: string, url: string) => Uint8Array | undefined;
+  /** La lecture de Tesseract déjà faite, pour ne pas la refaire. */
+  ocr?: (code: string, url: string) => string[] | undefined;
+  /** La réponse, ou `null` si elle n'est pas encore écrite (le document attend la session). */
+  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof Reponse>; cout: number; modele: string } | null>;
+}
+
+export const SESSION = join(RACINE, '.cache', 'lecture-session');
+const baseSession = (code: string, url: string) => join(SESSION, code, idDe(url));
+
+/** Le dépôt de séance est-il bien celui de cette adresse ? */
+const deposeDe = (code: string, url: string) => {
+  const base = baseSession(code, url);
+  return existsSync(`${base}.url`) && readFileSync(`${base}.url`, 'utf8').trim() === url;
+};
+
+export const lecteurSession: Lecteur = {
+  octets: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.pdf`) ? new Uint8Array(readFileSync(`${baseSession(code, url)}.pdf`)) : undefined),
+  ocr: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
+  lire: async ({ octets, url, code, pagesOcr }) => {
+    const base = baseSession(code, url);
+    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
+    mkdirSync(join(SESSION, code), { recursive: true });
+    writeFileSync(`${base}.pdf`, octets);
+    writeFileSync(`${base}.url`, url + '\n');
+    writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
+    writeFileSync(`${base}.ocr.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    return null;
+  },
+};
+
+/** Retire les fichiers de séance d'un document lu et versé. */
+export function nettoyerSession(code: string, url: string) {
+  const base = baseSession(code, url);
+  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.reponse.json']) rmSync(base + ext, { force: true });
+}
+
+const lecteurApi = (modele: string): Lecteur => ({
+  lire: async ({ octets, dire }) => {
+    const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+    const prix = PRIX[modele];
+    if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
+    const rep = await appelerApi((client) => client.messages.parse({
     model: modele,
     max_tokens: 16000,
     system: CONSIGNE,
@@ -500,12 +978,22 @@ export async function lireDocument(url: string, code: string, modele: string, di
     ],
     output_config: { format: zodOutputFormat(Reponse), effort: 'low' },
   }), dire);
-  const u = rep.usage;
-  const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
-  if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`${url} : réponse inutilisable (${rep.stop_reason}).`);
-  const r = rep.parsed_output;
+    const u = rep.usage;
+    const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
+    if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`réponse inutilisable (${rep.stop_reason}).`);
+    return { r: rep.parsed_output, cout, modele };
+  },
+});
+
+export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array, lecteur: Lecteur = lecteurApi(modele)): Promise<DocumentLu | null> {
+  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url);
+  const pagesOcr = lecteur.ocr?.(code, url) ?? ocr(octets);
+  const lu = await lecteur.lire({ octets, url, code, pagesOcr, dire });
+  if (!lu) return null;
+  const { r, cout } = lu;
+  modele = lu.modele;
   const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
-  const seance = seanceVerifiee(r.seance, pagesOcr);
+  const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '');
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
   return {
@@ -524,10 +1012,15 @@ export async function lireDocument(url: string, code: string, modele: string, di
   };
 }
 
+/** Une erreur de `lireSite` qui dit l'absence du fichier (4xx), et non une panne. */
+export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ? e.message : String(e));
+
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
-export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>()): Promise<number> {
+export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>(), lecteur?: Lecteur): Promise<number> {
   let depense = 0;
   let lus = 0;
+  /** En séance : les documents déposés pour la session, qui attendent leur réponse. */
+  let attente = 0;
   for (const code of codes) {
     const c = COMMUNES[code];
     if (!c) {
@@ -538,26 +1031,44 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     mkdirSync(dossier, { recursive: true });
     // Le robots.txt de chaque hôte, lu une fois : celui du site pour ses pages, et celui de l'hôte de chaque
     // document, que la page désigne parfois ailleurs (IntraMuros les sert depuis files.appli-intramuros.com).
+    // Un robots.txt absent (4xx) ne refuse rien ; injoignable (5xx, réseau), il ne dit pas s'il refuse
+    // (RFC 9309, 2.3.1) : la commune est alors reportée, plutôt que lue à tort ou dite bloquée à tort.
     const robotsDe = new Map<string, Promise<string>>();
     const accesDe = async (u: string) => {
       const o = new URL(u).origin;
-      if (!robotsDe.has(o)) robotsDe.set(o, lireSite(`${o}/robots.txt`, 2).then((x) => new TextDecoder().decode(x)).catch(() => ''));
+      if (!robotsDe.has(o))
+        robotsDe.set(o, lireSite(`${o}/robots.txt`, 2).then((x) => new TextDecoder().decode(x), (e) => {
+          if (robotsAbsent(e)) return '';
+          throw e;
+        }));
       return acces(await robotsDe.get(o)!, new URL(u).pathname);
     };
     const pages = c.pages.map((p) => new URL(p, c.site).toString());
-    const relevés = await Promise.all(pages.map(accesDe));
-    const pagesPermises = relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent'));
+    let injoignable = '';
+    const relevés = await Promise.all(pages.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), [] as Acces[]));
+    const pagesPermises = !injoignable && (relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent')));
     const urls: string[] = [];
     if (pagesPermises) {
       for (const p of pages) {
-        const html = new TextDecoder().decode(await lireSite(p));
-        urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+        try {
+          const html = new TextDecoder().decode(await lireSite(p));
+          urls.push(...pdfsDe(html, c.site).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+        } catch (e) {
+          injoignable = e instanceof Error ? e.message : String(e);
+          break;
+        }
         await new Promise((ok) => setTimeout(ok, 1000));
       }
     }
     const documents = [...new Set(urls)];
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
-    relevés.push(...(await Promise.all(documents.map(accesDe))));
+    if (!injoignable) relevés.push(...(await Promise.all(documents.map(accesDe)).catch((e) => ((injoignable = `${e instanceof Error ? e.message : String(e)} (robots.txt)`), []))));
+    // Un site en panne (503 à Molles, le 21 décembre 2026) ne fait pas tomber la lecture des autres communes :
+    // celle-ci est reportée à la lecture suivante, et sa fiche reste celle de la dernière lecture réussie.
+    if (injoignable) {
+      dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Site injoignable::' : '⚠ '}${code} : ${injoignable} — commune reportée à la prochaine lecture.`);
+      continue;
+    }
     const pire = relevés.find((a) => a === 'robots-agent') ?? relevés.find((a) => a !== 'ouvert') ?? 'ouvert';
     // Un refus des agents qui lisent pour une personne, ou de Rouages, n'est jamais levé : il se signale.
     const malgre = pire !== 'ouvert' && pire !== 'robots-agent' && !!c.malgreRobots;
@@ -578,7 +1089,12 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         continue;
       }
       try {
-        const d = await lireDocument(url, code, modele, dire, new Uint8Array(readFileSync(join(versement, nom))));
+        const d = await lireDocument(url, code, modele, dire, new Uint8Array(readFileSync(join(versement, nom))), lecteur);
+        if (!d) {
+          attente++;
+          continue;
+        }
+        if (lecteur === lecteurSession) nettoyerSession(code, url);
         writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
         rmSync(join(versement, nom));
         rmSync(source);
@@ -593,10 +1109,11 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       continue;
     }
     if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
+    departager(documents, dossier);
     const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
-      if (depense >= plafond || lus >= limite) {
+      if (depense >= plafond || lus + attente >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
         return lus;
       }
@@ -605,7 +1122,12 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         return lus;
       }
       try {
-        const d = await lireDocument(url, code, modele, dire);
+        const d = await lireDocument(url, code, modele, dire, undefined, lecteur);
+        if (!d) {
+          attente++;
+          continue;
+        }
+        if (lecteur === lecteurSession) nettoyerSession(code, url);
         writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
         depense += d.cout;
         lus++;
@@ -620,7 +1142,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       await new Promise((ok) => setTimeout(ok, 1000));
     }
   }
-  dire(`Lecture finie : ${lus} documents, ${depense.toFixed(2)} $.`);
+  dire(`Lecture finie : ${lus} documents, ${depense.toFixed(2)} $${attente ? ` ; ${attente} déposés dans ${SESSION}, en attente de leur lecture en séance` : ''}.`);
   return lus;
 }
 
@@ -822,7 +1344,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
             .filter(Boolean)
         : [],
     );
-    await lire(arg('communes', Object.keys(COMMUNES).join(',')).split(','), Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja);
+    const session = process.argv.includes('--session');
+    if (session) {
+      mkdirSync(SESSION, { recursive: true });
+      writeFileSync(join(SESSION, 'CONSIGNE.md'), CONSIGNE_SESSION);
+    }
+    await lire(arg('communes', Object.keys(COMMUNES).join(',')).split(','), session ? Infinity : Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja, session ? lecteurSession : undefined);
   }
   emettreDeliberationsLues(join(RACINE, 'public', 'territoires'), console.log);
 }
