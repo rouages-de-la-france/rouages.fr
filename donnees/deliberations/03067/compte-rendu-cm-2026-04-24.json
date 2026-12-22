@@ -1,0 +1,62 @@
+{
+  "id": "compte-rendu-cm-2026-04-24",
+  "url": "https://www.chatelperron03.fr/wp-content/uploads/2026/04/Compte-Rendu-CM-2026-04-24.pdf",
+  "sha256": "eb983df39ceae25328367579d8fcabda15fe09820580261803830c58c97ebc42",
+  "nature": "proces-verbal",
+  "seance": "2026-04-24",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "20260424_25",
+      "objet": "VOTE BP 2026 Commune",
+      "famille": 6,
+      "resume": "Le conseil adopte le budget primitif 2026, de 225 307 € en fonctionnement et 25 904.51 € en investissement, sans augmenter les taux d’imposition (foncier bâti 32.80 %, non bâti 26.91 %, résidences secondaires 14.22 %).",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "20260424_26",
+      "objet": "Affectation des résultats de l’exercice 2025",
+      "famille": 6,
+      "resume": "Le conseil affecte le résultat 2025, avec un excédent de fonctionnement reporté de 71 852.00 € et un déficit d’investissement reporté de 12 734.51 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "20260424_27",
+      "objet": "Subventions communales 2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "20260424_28",
+      "objet": "Création poste sur emploi permanent",
+      "famille": 3,
+      "resume": "Le conseil crée un emploi permanent de rédacteur, pour la fonction de secrétaire de mairie, à raison de 20 h par semaine.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Groupe Valéco – Projets éoliens",
+      "famille": 7,
+      "resume": "Le conseil refuse de donner suite aux demandes de développement de projets éoliens.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "20260424_27 : le résumé nomme quelqu'un, retiré",
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

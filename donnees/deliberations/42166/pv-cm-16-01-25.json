@@ -1,0 +1,49 @@
+{
+  "id": "pv-cm-16-01-25",
+  "url": "http://www.parigny.fr/images/conseil/PV%20CM%2016-01-25.pdf",
+  "sha256": "dbe7a2bfb3885b49e041dbd584bfabba9ca33071871e8501f79310a270c5d9d2",
+  "nature": "proces-verbal",
+  "seance": "2025-01-16",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2025/001",
+      "objet": "DEMANDE DE SUBVENTION DETR 2025",
+      "famille": 6,
+      "resume": "Le conseil approuve le dépôt d'une demande de subvention DETR 2025 pour des travaux d'un total de 20 998.80 € HT, dont la réfection du pont de la Goutte Orinay.",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 6,
+      "resume": "Le conseil conserve le montant de 40 € par enfant pour les fournitures scolaires, soit un budget de 3 080 € pour 2025.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : l'intitulé nomme quelqu'un, retiré",
+    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

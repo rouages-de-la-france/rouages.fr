@@ -2,12 +2,51 @@
   "id": "liste-des-deliberations-du-cm-du-8-octobre-20241-1",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2024/10/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_8_octobre_20241-1.pdf",
   "sha256": "9a611e412e6cf8ab96b97042e701c500e4b9205f83b0baf2323f7171068c5a3f",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-10-08",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "DM1",
+      "objet": "DM1",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "01-10-2024",
+      "objet": "Approbation du projet de Convention Territoriale Globale 2025-2029 avec la CAF",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-10-2024",
+      "objet": "Convention de service unifié de délégué à la protection des données",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-10-2024",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "03-10-2024 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

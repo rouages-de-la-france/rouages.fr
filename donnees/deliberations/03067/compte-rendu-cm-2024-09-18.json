@@ -1,0 +1,72 @@
+{
+  "id": "compte-rendu-cm-2024-09-18",
+  "url": "https://www.chatelperron03.fr/wp-content/uploads/2024/11/Compte-Rendu_CM_2024-09-18.pdf",
+  "sha256": "98d4713314f5fd85cb18c19c70c01f9c502c7c3463ad33c41b2119670d4ee73b",
+  "nature": "proces-verbal",
+  "seance": "2024-09-18",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "DCM20240918_19",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DCM20240918_20",
+      "objet": "Commission Locale d’Evaluation des Charges Transférées (CLECT) – Rapport 25 juin 2024",
+      "famille": 6,
+      "resume": "Le conseil approuve le rapport de la CLECT sur les charges liées au transfert, au 1er janvier 2024, des médiathèques d’intérêt communautaire et de la maison de santé du Donjon.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "DCM20240918_21",
+      "objet": "Création d’un emploi permanent",
+      "famille": 3,
+      "resume": "Le conseil crée à compter du 1er décembre 2024 un emploi permanent à temps non complet de Rédacteur, pour une durée hebdomadaire de 20 heures.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "DCM20240918_22",
+      "objet": "Tableau des effectifs",
+      "famille": 3,
+      "resume": "Le tableau des effectifs est mis à jour avec l’emploi de Rédacteur à 20h/35h, non pourvu.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Fonds de Solidarité Logement (FSL)",
+      "famille": 7,
+      "resume": "Le conseil donne un avis défavorable à la participation financière volontaire au Fonds de Solidarité Logement, à hauteur de 1€ par habitant, sollicitée par le Conseil Départemental de l’Allier.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Évènement festif et gratuit",
+      "famille": 7,
+      "resume": "Les élus refusent pour cette année la proposition d’une société d’organiser une animation itinérante dans la commune.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "DCM20240918_19 : porte sur une personne, compté sans objet ni résumé",
+    "page 4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "page 5 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

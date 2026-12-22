@@ -2,12 +2,150 @@
   "id": "liste-deliberations-cm-07-09-26",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2026/liste_deliberations_cm_07_09_26.pdf",
   "sha256": "161deb42232a1f11d37da9a6c9f999225a53aa565810971f08edf455489592d3",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2026-09-07",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 2,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "95/2026",
+      "objet": "Institution de la taxe sur la vacance des locaux d’habitation",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "96/2026",
+      "objet": "Fixation prix de vente des parcelles AA 423 et AA 455 « Quartier des Deux Chênes »",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "97/2026",
+      "objet": "Admission en non-valeur de titres de recettes de 2026 du budget communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "98/2026",
+      "objet": "Admission en non-valeur de titres de recettes de 2016 et 2017 du budget Assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "99/2026",
+      "objet": "Demande d’accord définitif pour la réalisation d’espaces verts pour le projet d’habitat inclusif",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "100/2026",
+      "objet": "Demande d’accord définitif au Conseil Départemental pour la création d’une liaison douce entre la rue des Tilleuls et la rue de la Chaume",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "101/2026",
+      "objet": "Adhésion à la mission de médiation préalable obligatoire et conventionnelle du CDG 03",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "102/2026",
+      "objet": "Convention portant sur le dispositif de signalement des actes de violence, de discrimination, de harcèlement et d’agissements sexistes avec le CDG 03",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "103/2026",
+      "objet": "Modification quotité de travail poste d’adjoint d’animation",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "104/2026",
+      "objet": "Modification quotité de travail poste d’adjoint technique territorial",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "105/2026",
+      "objet": "Signature de la convention d’occupation du domaine public avec ATC France pour la parcelle ZM 124",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "106/2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "107/2026",
+      "objet": "Subvention au Comité des Fêtes",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "108/2026",
+      "objet": "Subvention à l’association Artistes Associés d’Europe",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "109/2026",
+      "objet": "Versement d’une subvention de soutien aux communes sinistrées par les incendies de Gironde et des Landes",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "106/2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

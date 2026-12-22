@@ -2,12 +2,107 @@
   "id": "liste-deliberations-seance-230128",
   "url": "https://www.domerat.fr/wp-content/uploads/2023/01/Liste-deliberations-seance-230128.pdf",
   "sha256": "01ab0459697347097335bc2e13780f119110f94175b3028779cb7c647c3dc295",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-01-28",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "Autorisation anticipée d’investissement sur l’exercice 2023",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Demandes de subventions auprès de l’Etat, la région, le département et l’agence nationale du sport",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Demande de subvention auprès du conseil départemental au titre des travaux de voirie",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Tarifs restauration scolaire",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "7",
+      "objet": "Demandes de subventions écoles",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "Agence France locale : garantie d’emprunt 2023",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "9",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10",
+      "objet": "Approbation du règlement relatif à l’organisation de fêtes d’anniversaire à Co-Libris Médiathèque et fixation du tarif",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11",
+      "objet": "Montluçon communauté : approbation des nouveaux statuts (modification des compétences)",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "12",
+      "objet": "Recours à un contrat d’apprentissage",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "6 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "9 : porte sur une personne, compté sans objet ni résumé",
+    "11 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
 }

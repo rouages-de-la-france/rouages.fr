@@ -2,12 +2,49 @@
   "id": "liste-des-deliberations-du-cm-du-mercredi-2-juillet-2025",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2025/07/Liste-des-d%C3%A9lib%C3%A9rations-du-CM-du-mercredi-2-juillet-2025.pdf",
   "sha256": "e10384b7b4570ef23b99792142ac65d7dfe5ba5d6f4fcd2a1e60dec56a433791",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-07-02",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-07-2025",
+      "objet": "Avenant N° 1 à la convention d’adhésion à la mission d’Assistance et de Conseil du référent déontologue",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-07-2025",
+      "objet": "Convention de service commun « formation à destination des agents »",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-07-2025",
+      "objet": "Bail de location de la Maison rue des Puits",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DM N° 3",
+      "objet": "DM 3",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

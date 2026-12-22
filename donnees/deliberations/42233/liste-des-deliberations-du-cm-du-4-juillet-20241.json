@@ -2,12 +2,76 @@
   "id": "liste-des-deliberations-du-cm-du-4-juillet-20241",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2024/07/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_4_juillet_20241.pdf",
   "sha256": "f83d6435a16a2d907548b3ca27616a1f12aaf286c43c8ea6eee85b4c3ebbb256",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-07-04",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-07-2024",
+      "objet": "Mise en place d’une redevance pour l’occupation provisoire du domaine public pour les chantiers de travaux de gaz",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-07-2024",
+      "objet": "Avis sur le projet Programme Local de l’Habitat 2025-2030",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-07-2024",
+      "objet": "Charte de la dotation pour l’investissement communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04-07-2024",
+      "objet": "Avenant N° 1 au lot 4 du marché « rénovation de l’église »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "05-07-2024",
+      "objet": "Avenant N° 1 au lot 2 du marché « vestiaires de foot »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "06-07-2024",
+      "objet": "Avenant N° 1 au lot 5 du marché « vestiaires de foot »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "07-07-2024",
+      "objet": "Approbation du rapport 2024 sur la consommation des Espaces Naturels Agricoles et Forestiers (ENAF)",
+      "famille": 1,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

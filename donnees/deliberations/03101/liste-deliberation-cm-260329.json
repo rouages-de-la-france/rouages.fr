@@ -2,12 +2,61 @@
   "id": "liste-deliberation-cm-260329",
   "url": "https://www.domerat.fr/wp-content/uploads/2026/01/Liste-deliberation-CM_260329.pdf",
   "sha256": "38bf11b1d08cc39419da851740f9b536d21f11aa96064f917002ea360cc701fb",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2026-03-29",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Installation du conseil municipal",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Fixation du nombre des adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Lecture de la carte de l'élu(e) local(e)",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "4 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

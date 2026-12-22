@@ -2,12 +2,40 @@
   "id": "liste-des-deliberations-du-cm-du-jeudi-6-mars-2025",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2025/03/Liste-des-d%C3%A9lib%C3%A9rations-du-CM-du-jeudi-6-mars-2025.pdf",
   "sha256": "0542d2b72877bfb7e004a5ae38499e27a77134c3ed298e124bb639d3143fc6c5",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-03-06",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-03-2025",
+      "objet": "Avenant N° 1 au lot 6 électricité du marché « Vestiaires Foot »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-03-2025",
+      "objet": "Avenant N° 1 au lot 8 carrelage du marché « Vestiaires Foot »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-03-2025",
+      "objet": "Avenant N° 2 au lot 7 peinture du marché « Eglise »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

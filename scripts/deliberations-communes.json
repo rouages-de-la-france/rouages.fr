@@ -2270,7 +2270,8 @@
   "quoi": [
    "les délibérations"
   ],
-  "note": "Fichiers aux noms illisibles : contenu à vérifier au premier document lu (séances entières ou délibérations une par une)."
+  "note": "Fichiers aux noms illisibles : contenu à vérifier au premier document lu (séances entières ou délibérations une par une).",
+  "malgreRobots": "Des délibérations du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
  },
  "42300": {
   "site": "https://mairiesevelinges.fr/",
@@ -3089,7 +3090,8 @@
    "les procès-verbaux"
   ],
   "garder": "/(\\d+-)?PV-[^/]*$",
-  "note": "les séances de juin et juillet 2026 n'ont encore que des délibérations une par une, écartées en attendant leur procès-verbal"
+  "note": "les séances de juin et juillet 2026 n'ont encore que des délibérations une par une, écartées en attendant leur procès-verbal",
+  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026."
  },
  "63201": {
   "site": "https://luzillat.net/",

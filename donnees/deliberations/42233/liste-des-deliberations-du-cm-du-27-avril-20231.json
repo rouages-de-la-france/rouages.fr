@@ -2,12 +2,22 @@
   "id": "liste-des-deliberations-du-cm-du-27-avril-20231",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/05/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_27_avril_20231.pdf",
   "sha256": "30905a2f80b19aef7576d5d994e768fdcff66fc7b269e180670b481edcd50cf6",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-04-27",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01bis-04-2023",
+      "objet": "Construction des vestiaires de foot – Passation des marchés de travaux",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

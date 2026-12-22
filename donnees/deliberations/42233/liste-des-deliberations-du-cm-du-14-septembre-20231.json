@@ -2,12 +2,22 @@
   "id": "liste-des-deliberations-du-cm-du-14-septembre-20231",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/09/Liste_des_D%C3%A9lib%C3%A9rations_du_CM_du_14_septembre_20231.pdf",
   "sha256": "9e51283685431cf5e62520090655bfa6d171982c9f7c1714523eee946ac6800f",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-09-14",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-09-2023",
+      "objet": "Subvention à l’AMAR-Renaison dans le cadre de la course pédestre « la treille en Côte Roannaise »",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

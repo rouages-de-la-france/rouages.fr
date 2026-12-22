@@ -2,12 +2,42 @@
   "id": "liste-des-deliberations-du-cm-du-2-mars-2023",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/03/Liste-des-d%C3%A9lib%C3%A9rations-du-CM-du-2-mars-2023.pdf",
   "sha256": "e2e4a508086d01a09fb21fd7fc4d6fc0a266a468a09afa25bb1e29b140560db7",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-03-02",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "01-03-2023",
+      "objet": "Soutien financier 2023 au FSE du collège de la Côte Roannaise",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-03-2023",
+      "objet": "Tarif pour emplacement camion Pizzas",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-03-2023",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "03-03-2023 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

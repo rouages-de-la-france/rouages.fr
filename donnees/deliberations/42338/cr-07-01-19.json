@@ -1,0 +1,34 @@
+{
+  "id": "cr-07-01-19",
+  "url": "https://vougy42.fr/wp-content/uploads/2020/12/CR-07-01-19-.pdf",
+  "sha256": "4ee0b1e412f1da8befb96a976dc0212376ad7800842924a851c09853fc2fb894",
+  "nature": "proces-verbal",
+  "seance": "2019-01-07",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "1/2019",
+      "objet": "APPROBATION INDEMNITE GROUPAMA – SINISTRE CAMION MERCEDES",
+      "famille": 6,
+      "resume": "Le conseil approuve l'indemnité de 564.92 € proposée par GROUPAMA à la suite d'un sinistre ayant endommagé le camion MERCEDES.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Courrier de l'association Les Amis des Fours à Chaux sollicitant une subvention pour la réalisation d'un panneau de présentation de leur action",
+      "famille": 6,
+      "resume": "Le conseil refuse la subvention demandée par l'association Les Amis des Fours à Chaux pour la réalisation d'un panneau de présentation.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

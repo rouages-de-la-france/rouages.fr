@@ -2,12 +2,31 @@
   "id": "liste-des-deliberations-du-cm-du-7-mars-20242",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2024/03/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_7_mars_20242.pdf",
   "sha256": "b2cfaa5233efd1d2c97f1011d002d85f728632c94287b034cb768efce72fcea2",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-03-07",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-03-2024",
+      "objet": "Soutien financier 2024 au FSE du collège de la Côte Roannaise",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-03-2024",
+      "objet": "Approbation de la convention de prestation de services pour l’instruction des actes et autorisations relatifs à la publicité extérieure par Roannais Agglomération",
+      "famille": 5,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

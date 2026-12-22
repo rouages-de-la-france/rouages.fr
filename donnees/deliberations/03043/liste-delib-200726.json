@@ -2,12 +2,112 @@
   "id": "liste-delib-200726",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2026/liste_delib_200726.pdf",
   "sha256": "12ebc6b7e7e431ee9c539cbccf21fa4af521e4ec5db9a9861261545e707e1a51",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2026-07-20",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "84/2026",
+      "objet": "Transfert Compétence Assainissement Collectif",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "85/2026",
+      "objet": "Taux de la taxe d’aménagement au 1ier Janvier 2027",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "86/2026",
+      "objet": "Demande de subvention au titre du fond vert pour les études concernant les travaux de la salle polyvalente.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "87/2026",
+      "objet": "Demande de subvention à la DRAC l’étude des travaux de l’église",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "88/2026",
+      "objet": "Demande de subvention au Conseil Régional pour l’étude des travaux de l’église au titre du Plan de préservation et de mise en valeur du patrimoine",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "89/2026",
+      "objet": "Demande de subvention pour travaux d’entretien sur monuments historiques",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "90/2026",
+      "objet": "Demande de subvention à la Caisse d’Allocation Familiale pour le mobilier de l’accueil périscolaire",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "91/2026",
+      "objet": "Décision Modificative du Budget Communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "92/2026",
+      "objet": "Décision Modificative Budget Georges Fondrat",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "93/2026",
+      "objet": "Modalités d’exercice du travail à temps partiel de pour les agents titulaires, stagiaires et contractuels",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "94/2026",
+      "objet": "Convention Allier Bourbonnais Territoire : convention d’assistance technique",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

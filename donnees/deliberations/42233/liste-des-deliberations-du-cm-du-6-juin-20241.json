@@ -2,12 +2,22 @@
   "id": "liste-des-deliberations-du-cm-du-6-juin-20241",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2024/06/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_6_juin_20241.pdf",
   "sha256": "459cc01fa34b54b4e5e6dd2a5695f76b219847387010c2bcb12668ae58b38247",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-06-06",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-06-2024",
+      "objet": "Avis du conseil sur l’installation à Saint-Germain-Lespinasse d’une plateforme de stockage de digestats solides provenant de l’unité de méthanisation de Roanne.",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

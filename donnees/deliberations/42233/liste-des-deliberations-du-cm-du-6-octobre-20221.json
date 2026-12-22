@@ -2,12 +2,31 @@
   "id": "liste-des-deliberations-du-cm-du-6-octobre-20221",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2022/10/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_6_octobre_20221.pdf",
   "sha256": "05722505b954fd30dd0037ccab68f2d1bbf4a709d0b4b5329b78e7545cf18f80",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2022-10-06",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-10-2022",
+      "objet": "Approbation du nouveau montant de l’attribution de compensation 2022 suite à l’adhésion au CRAIG",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-10-2022",
+      "objet": "Convention avec le CDG 42 pour la mise en œuvre du dispositif de signalement et de traitement d’atteintes volontaires à l’intégrité physique, des actes de violence, de discrimination, de harcèlement sexuel ou moral, d’agissement sexistes, de menaces ou d’actes d’intimidation",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

@@ -1,0 +1,61 @@
+{
+  "id": "cr-cm-mars-2019",
+  "url": "http://vollore-ville.fr/wp-content/uploads/2019/04/CR-CM-MARS-2019.pdf",
+  "sha256": "3f8952ca2d9e0361c1cd14a215055f73cfb2789a446173dc1a0305c1b7d8f7db",
+  "nature": "proces-verbal",
+  "seance": "2019-03-12",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "PROPOSITION BERGER LEVRAULT",
+      "famille": 0,
+      "resume": "Le conseil adopte l'acquisition, pour 450 €, d'une nouvelle licence MAGNUS (logiciel de comptabilité) pour équiper un deuxième poste informatique.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "COMMUNALISATION",
+      "famille": 2,
+      "resume": "Le conseil vote favorablement la transmission à la Préfecture des documents listant les villages de la commune (références cadastrales).",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "VOIRIE",
+      "famille": 6,
+      "resume": "Le conseil vote favorablement le dépôt du dossier FIC (Fonds d'intervention communal) pour la période 2019-2021, dont le montant subventionnable maximum atteint 325.000 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Appel d’offres AEP 2eme tranche (Tennis Entrée du bourg) et Barry",
+      "famille": 0,
+      "resume": "Le conseil vote favorablement l'inscription de ces appels d'offres sur la plate-forme adéquate.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "",
+      "objet": "ONF",
+      "famille": 7,
+      "resume": "Le conseil refuse que l'ONF encaisse directement le produit des coupes de bois des collectivités et prélève un pourcentage sur les travaux forestiers.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

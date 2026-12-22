@@ -2,12 +2,76 @@
   "id": "liste-delib-19-01-26",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2026/liste_delib_19_01_26.pdf",
   "sha256": "76ef3643106bc15846b09e18ca63e696efb6fab1869d3b5b2751780c95551a66",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2026-01-19",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01/2026",
+      "objet": "Décision Modificative budget Assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02/2026",
+      "objet": "Demande d’accord de principe au Conseil Départemental de l’Allier pour la création d’une salle d’activité via le dispositif Revitalisation-Centre-Ville-Centre-Bourg",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03/2026",
+      "objet": "Demande d’accord de principe au Conseil départemental de l’Allier pour la rénovation du logement communal au-dessus de la bibliothèque",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04/2026",
+      "objet": "Avenant n°1 à la convention Petites Villes de Demain signée le 22 Décembre 2022",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "05/2026",
+      "objet": "Recrutements contractuels pour accroissement d’activité",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "06/2026",
+      "objet": "Recrutement pour le remplacement d'agents fonctionnaires ou contractuels momentanément indisponibles",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "07/2026",
+      "objet": "Motion Liaison ferroviaire Bordeaux-Lyon.",
+      "famille": 8,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

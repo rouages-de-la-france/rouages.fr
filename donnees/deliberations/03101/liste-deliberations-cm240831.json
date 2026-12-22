@@ -2,14 +2,79 @@
   "id": "liste-deliberations-cm240831",
   "url": "https://www.domerat.fr/wp-content/uploads/2023/12/Liste-deliberations_CM240831.pdf",
   "sha256": "b66dc90a8d4544afe60f4088d519fa276b62ae420ad3574b605b361d89fd2ad6",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "4",
+      "objet": "Information : rapport d’activités et compte administratif 2023 Montluçon communauté",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Décision modificative",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Déblocage crédits réservés (comité des fêtes, Amitié nature, sport mécanique, Tennis club, UCDM, Classic), subvention exceptionnelle Pétanque Domératoise",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "7",
+      "objet": "Tarifs cimetière",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "9",
+      "objet": "Acquisition cabinet médical",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10",
+      "objet": "Personnel communal : modification de l’annexe sur le temps de travail des agents de la médiathèque",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": [
+    "8 : porte sur une personne, compté sans objet ni résumé",
     "date de séance 2024-08-31 absente de la lecture de Tesseract, retirée"
   ]
 }

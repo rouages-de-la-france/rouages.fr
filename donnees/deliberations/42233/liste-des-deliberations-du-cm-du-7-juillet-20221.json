@@ -2,12 +2,51 @@
   "id": "liste-des-deliberations-du-cm-du-7-juillet-20221",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2022/09/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_7_juillet_20221.pdf",
   "sha256": "ecd6ac996376726f68a349aa2c46619a473a92cc460a05ebfe64c5c945f24804",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2022-07-07",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "01-07-2022",
+      "objet": "Diminution du temps de travail d’un emploi à temps non complet et augmentation du temps de travail d’un autre emploi à temps non complet",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-07-2022",
+      "objet": "Création de 2 emplois suite à avancement de grade. Modification du tableau des effectifs à compter du 1er octobre 2022",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03-07-2022",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04-08-2022",
+      "objet": "Subvention exceptionnelle au Sou des Ecoles pour la fête de la musique",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "03-07-2022 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

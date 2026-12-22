@@ -2,12 +2,133 @@
   "id": "liste-deliberations-cm-250315",
   "url": "https://www.domerat.fr/wp-content/uploads/2024/12/Liste-deliberations-CM_250315.pdf",
   "sha256": "6c6cc8df4c0e834a945286a1f910ad63206484ea8709813385c07a6f2945a014",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-03-15",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Débat d’orientations budgétaires 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Modification règlementation et tarification salles publiques",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Demandes de subventions auprès du département au titre de l’aide à la diffusion de spectacles et du soutien aux festivals",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Subventions exceptionnelles associations",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "7",
+      "objet": "Convention Territoriale Globale (CTG) : signature d’une convention de prestation de service et de mise en œuvre de la CTG avec Montluçon communauté",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "CDG03 : adhésion au contrat d’assurance statutaire",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "9",
+      "objet": "Signature d’une convention avec IciSanté",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10",
+      "objet": "Participation des familles structure petite enfance et ALSH pour l’année 2025",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11",
+      "objet": "Acquisition local rue Marcel Cachin",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "12",
+      "objet": "Motion sur la carte scolaire 2025",
+      "famille": 8,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "13",
+      "objet": "Motion sur la hausse des cotisations CNRACL imposée aux collectivités",
+      "famille": 8,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "14",
+      "objet": "Emplois saisonniers pendant la période estivale",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "6 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

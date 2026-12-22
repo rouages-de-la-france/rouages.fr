@@ -2,12 +2,69 @@
   "id": "liste-deliberations-cm240316",
   "url": "https://www.domerat.fr/wp-content/uploads/2023/12/Liste-deliberations_CM240316.pdf",
   "sha256": "f26179eeecfc7880e566dd767ac02bac5a5bb7680cd504fbb6a4a0bea9f5281c",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-03-16",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "Débat d’orientations budgétaires 2024",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Demandes de subventions auprès du département au titre de l’aide à la diffusion de spectacles et du soutien aux festivals",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Demandes de subventions exceptionnelles (club des chiffres et des lettres, Classic-Course du Cros)",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "7",
+      "objet": "Création nouvelle autorisation de stationnement pour les taxis (ADS)",
+      "famille": 5,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "Personnel communal : création de poste",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "6 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

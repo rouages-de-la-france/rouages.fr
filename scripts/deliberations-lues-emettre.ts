@@ -490,8 +490,8 @@ export const REFUS: Record<Exclude<Acces, 'ouvert'>, string> = {
  * lisent pour une personne ou à Rouages (`robots-agent`, le plus fort, cherché
  * d'abord), refusé à tous (`robots`), refusé aux robots d'intelligence
  * artificielle (`robots-ia`), ou ouvert.
- * Lecture simple des groupes `User-agent` et `Disallow` ; `Allow` n'est pas
- * pesé, ce qui ne peut que faire renoncer à tort, jamais lire à tort.
+ * Lecture simple des groupes `User-agent`, `Disallow` et `Allow` : la règle la
+ * plus longue l'emporte.
  */
 export function acces(robots: string, chemin: string): Acces {
   type Regles = { agents: string[]; refus: string[]; permis: string[] };

@@ -2,12 +2,123 @@
   "id": "liste-delib-cm-30-09-24",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2024/liste_delib_cm_30_09_24.pdf",
   "sha256": "d89d4339d8424cf0f1761f4db6e73a6952e699c65372cb68667b503df5530469",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2024-09-30",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "58/2024",
+      "objet": "Admission en non-valeur pour le budget Assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "59/2024",
+      "objet": "Décision modificative pour le budget Assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "60/2024",
+      "objet": "Décision modificative pour le budget Cabinet Médical",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "61/2024",
+      "objet": "Décision modificative pour le budget communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "62/2024",
+      "objet": "Subventions aux associations",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "63/2024",
+      "objet": "Demande de subvention à la CARSAT pour la construction de la salle d'activité",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "64/2024",
+      "objet": "Tarification de l'assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "65/2024",
+      "objet": "Modalité de mise à disposition du dossier de modification simplifiée n°2 du Plan Local d'Urbanisme",
+      "famille": 1,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "66/2024",
+      "objet": "Création d'un emploi non permanent d'agent d'animation",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "67/2024",
+      "objet": "Création d'un emploi non permanent d'adjoint technique territorial",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "68/2024",
+      "objet": "Tarifs 2024 des encarts publicitaires",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Convention de mise à disposition de la parcelle ZS 35 pour l’implantation d’un poste de distribution publique avec ENEDIS",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "69/2024 : numéro absent de la lecture de Tesseract, retiré"
+  ]
 }

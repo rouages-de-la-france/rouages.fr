@@ -2,14 +2,81 @@
   "id": "registre-deliberation-cl250710",
   "url": "https://www.domerat.fr/wp-content/uploads/2024/12/Registre-deliberation_CL250710.pdf",
   "sha256": "70b7b3785e6c0c2de8f332f0116b1163ca531855124d6dffc641e6ae2d259dbd",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "5",
+      "objet": "Subvention exceptionnelle Tradition vignoble domératois – Déblocage crédits réservés MUREDE, RMB, écoles V Hugo, D Diderot, F Dolto, Cheval Villiers, UCDM",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Convention à signer avec l’EPF (établissement public foncier)",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "7",
+      "objet": "Recomposition de l’organe délibérant de Montluçon communauté en vue du renouvellement général des conseils municipaux : choix de la répartition des sièges",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "Avis sur la cartographie des zones d’accélérations de la production d’énergies renouvelables (ZAEnR) sur le territoire communal",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "9",
+      "objet": "Avis sur la consultation de la DDT de l’Allier concernant le document-cadre proposé par la chambre d’agriculture relatif à l’implantation d’installations photovoltaïques sur des surfaces agricoles et forestières",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10",
+      "objet": "Adhésion au groupement de commandes pour le marché d’entretien des avaloirs, des équipements d’assainissement et de balayage mécanique entre la ville de Montluçon, MonCo et les autres communes adhérentes",
+      "famille": 0,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11",
+      "objet": "Adhésion à une centrale d’achats",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": [
+    "8 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "11 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "11 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "date de séance 2025-07-10 absente de la lecture de Tesseract, retirée"
   ]
 }

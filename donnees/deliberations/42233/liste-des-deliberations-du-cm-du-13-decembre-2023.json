@@ -2,12 +2,22 @@
   "id": "liste-des-deliberations-du-cm-du-13-decembre-2023",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/12/Liste-des-d%C3%A9lib%C3%A9rations-du-CM-du-13-d%C3%A9cembre-2023.pdf",
   "sha256": "ccc3abf699238c22aa16935ead85f26ce4a3b89361174641e50073e46a052e80",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-12-13",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01bis-12-2023",
+      "objet": "Classement d’une portion du chemin rural N° 46 en voie communale N° 122",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

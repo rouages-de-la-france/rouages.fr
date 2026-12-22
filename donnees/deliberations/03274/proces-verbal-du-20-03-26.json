@@ -1,0 +1,34 @@
+{
+  "id": "proces-verbal-du-20-03-26",
+  "url": "https://www.mairie-sorbier.fr/app/download/15506535923/Proc%C3%A8s-verbal+du+20.03.26.pdf",
+  "sha256": "92ae4644e14f97564444c9bdcf97cd0d26d595e57adeabd9c3c31745266e0f37",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "DETERMINATION DU NOMBRE DES ADJOINTS",
+      "famille": 4,
+      "resume": "Le conseil fixe à deux le nombre des adjoints au maire de la commune.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "FIXATION DES INDEMNITES DES ELUS",
+      "famille": 4,
+      "resume": "Le conseil fixe, à compter du 20 mars 2026, les indemnités de fonction à 18.00 % de l'indice brut terminal pour le maire, 5.30 % pour chaque adjoint et 1.00 % pour un conseiller délégué.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

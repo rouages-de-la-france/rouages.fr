@@ -2,12 +2,88 @@
   "id": "liste-deliberations-cm-24-03-25",
   "url": "https://files.appli-intramuros.com/website/uploads/2928/2025/liste_deliberations_cm_24_03_25.pdf",
   "sha256": "0497811db63df3ea95e278fcad152d85ff06e0ff3fb1b49b33e0d804a8f1f999",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-03-24",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "23/2025",
+      "objet": "Mise à disposition de concessions funéraires à Azi la Garance",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "24/2025",
+      "objet": "Mise en place de la facturation d'un forfait ménage de la salle polyvalente suite à location.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "25/2025",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "26/2025",
+      "objet": "Renouvellement de l'éclairage public de la rue de Chatellenier par le SDE 03",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "27/2025",
+      "objet": "Adhésion au pôle métropolitain Clermont-Vichy Auvergne",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "28/2025",
+      "objet": "Organisation du service public de la petite enfance-modification des statuts de la communauté de communes",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Renouvellement de la convention territoriale globale 2025-2029",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "30/2025",
+      "objet": "Approbation de la modification simplifiée n°2 du PLU",
+      "famille": 1,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "25/2025 : l'intitulé nomme quelqu'un, retiré",
+    "29/2025 : numéro absent de la lecture de Tesseract, retiré"
+  ]
 }

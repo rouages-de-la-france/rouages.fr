@@ -2,12 +2,79 @@
   "id": "liste-delib-du-31-mars-2026",
   "url": "https://st-haon-le-vieux.fr/wp-content/uploads/2026/04/LISTE-DELIB-DU-31-MARS-2026.pdf",
   "sha256": "2b0fb33e6e440676850304135c10151a17837c546497dd7ad37a953171ad3d3c",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2026-03-31",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "01bis-03-2026",
+      "objet": "Mise en place des commissions communales",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02bis-03-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "03bis-03-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "04-03-2026",
+      "objet": "Fixation des taux pour les indemnités du Maire et des adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "05-03-2026",
+      "objet": "Convention financière entre Roannais Agglo et les communes précisant les conditions de coordination du projet et les modalités de répartition des financements",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "06-03-2026",
+      "objet": "Répartition du produit de la vente des concessions funéraires",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "07-03-2026",
+      "objet": "Admission en non-valeur de produits irrécouvrables année 2024 pour un montant de 112,30 €",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "02bis-03-2026 : porte sur une personne, compté sans objet ni résumé",
+    "03bis-03-2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

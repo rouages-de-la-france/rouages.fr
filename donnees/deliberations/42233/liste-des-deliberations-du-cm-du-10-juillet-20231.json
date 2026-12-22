@@ -2,12 +2,42 @@
   "id": "liste-des-deliberations-du-cm-du-10-juillet-20231",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/09/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_10_juillet_20231.pdf",
   "sha256": "eb848edb665f031241701f41894d4f846c0a5b90cdfecbb2784f3ed9dcb01f47",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-07-10",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "DM 1",
+      "objet": "DM 1",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "01-07-2023",
+      "objet": "Approbation de la motion « zéro artificialisation Nette » de l’AMRF",
+      "famille": 1,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "02-07-2023",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "02-07-2023 : porte sur une personne, compté sans objet ni résumé"
+  ]
 }

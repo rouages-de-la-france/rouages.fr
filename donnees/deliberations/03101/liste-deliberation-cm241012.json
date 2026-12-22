@@ -2,14 +2,55 @@
   "id": "liste-deliberation-cm241012",
   "url": "https://www.domerat.fr/wp-content/uploads/2023/12/Liste-deliberation_CM241012.pdf",
   "sha256": "fe793e703cf114e5dd304af5569bc5a568de5c55f4c1e35a78ecd451225a30c6",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 2,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "9",
+      "objet": "Avis sur l'ouverture des magasins les dimanches pur l'année 2025",
+      "famille": 5,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10",
+      "objet": "Avis ouverture les dimanches du mois de décembre pour une entreprise",
+      "famille": 5,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "11",
+      "objet": "Modalités d'attribution d'un véhicule de fonction au directeur général des services de la commune de Domérat",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "12",
+      "objet": "Personnel communal : création de poste",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
   "ecartes": [
+    "9 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "9 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "10 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "10 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "date de séance 2024-10-12 absente de la lecture de Tesseract, retirée"
   ]
 }

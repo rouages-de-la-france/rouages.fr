@@ -2,12 +2,24 @@
   "id": "liste-des-deliberations-du-cm-du-mardi-13-mai-2025",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2025/05/Liste-des-d%C3%A9lib%C3%A9rations-du-CM-du-mardi-13-mai-2025.pdf",
   "sha256": "fe6b64cc58c8fe6e3afab6253c2f11a3233cf10ba906ae2a369ec040440f32de",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2025-05-13",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
-  "ecartes": []
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "DM 1",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "DM1-2025 : numéro absent de la lecture de Tesseract, retiré"
+  ]
 }

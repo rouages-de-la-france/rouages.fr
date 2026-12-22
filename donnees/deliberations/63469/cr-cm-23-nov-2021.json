@@ -1,0 +1,36 @@
+{
+  "id": "cr-cm-23-nov-2021",
+  "url": "http://vollore-ville.fr/wp-content/uploads/2022/01/CR-CM-23-nov-2021.pdf",
+  "sha256": "ccd23bfb1f6f0e83d5da5ce87868313a48f01261ecc095a65835ad2e3ea9636a",
+  "nature": "proces-verbal",
+  "seance": "2021-11-23",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "II",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "IV",
+      "objet": "Facturation eau/assainissement 2020-2021",
+      "famille": 6,
+      "resume": "Le conseil vote pour faire un avoir sur l'abonnement de l'assainissement sur la prochaine facture des habitants du Bouchet.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "II : porte sur une personne, compté sans objet ni résumé",
+    "II : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "IV : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -2,12 +2,22 @@
   "id": "liste-des-deliberations-du-cm-du-5-janvier-20231",
   "url": "http://st-haon-le-vieux.fr/wp-content/uploads/2023/01/Liste_des_d%C3%A9lib%C3%A9rations_du_CM_du_5_janvier_20231.pdf",
   "sha256": "b2d947441003b4eb2c413a2bd9d9e8d934e7ccd51c0bee4f401b7fb6a4057a74",
-  "nature": "autre",
+  "nature": "liste",
   "seance": "2023-01-05",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
-  "deliberations": [],
+  "deliberations": [
+    {
+      "numero": "01-01-2023",
+      "objet": "Engagement et mandatement des dépenses avant l’adoption du budget primitif général 2023",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
   "ecartes": []
 }

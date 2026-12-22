@@ -1,0 +1,43 @@
+{
+  "id": "seance-08-du-15-12-2019",
+  "url": "https://www.sauviat.fr/wp-content/uploads/2020/06/S%C3%A9ance-08-du-15.12.2019.pdf",
+  "sha256": "a7ce42bac48e4a9c41be1563608ba85bbead9cb5a32a8c4851a9e3eb45d989f8",
+  "nature": "proces-verbal",
+  "seance": "2019-12-15",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "02",
+      "objet": "DÉTERMINATION DU NOMBRE D'ADJOINTS",
+      "famille": 4,
+      "resume": "Le conseil décide la création de trois postes d'adjoints.",
+      "resultat": "non_indique",
+      "voix": [
+        13,
+        1,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "04",
+      "objet": "INDEMNITÉS DES ÉLUS",
+      "famille": 4,
+      "resume": "Le conseil fixe l'indemnité des adjoints à 8,25 % de l'indice brut terminal de la fonction publique, à compter du 15 décembre 2019.",
+      "resultat": "non_indique",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "02 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "04 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "pv-cm-26-03-26-signe",
+  "url": "http://www.parigny.fr/images/conseil/PV_CM_26-03-26_sign%C3%A9.pdf",
+  "sha256": "3703e070898ec4c3d8e9afc6ba9c76f1b6ef0e13aa7f9e6a9b93fa8c996c9101",
+  "nature": "proces-verbal",
+  "seance": "2026-03-26",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2026-008",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2026-009",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2026-008 : porte sur une personne, compté sans objet ni résumé",
+    "2026-009 : porte sur une personne, compté sans objet ni résumé",
+    "2026-009 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
