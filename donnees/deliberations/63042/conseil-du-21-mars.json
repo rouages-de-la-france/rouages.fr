@@ -1,0 +1,45 @@
+{
+  "id": "conseil-du-21-mars",
+  "url": "https://www.ville-blanzat.fr/wp-content/uploads/2026/04/conseil-du-21-mars.pdf",
+  "sha256": "2a8b348cc90270213fe6dda5ff2c8b32fec4108dd137943cc2a4623c419c4737",
+  "nature": "proces-verbal",
+  "seance": "2026-03-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 16,
+  "deliberations": [
+    {
+      "numero": "001-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 11
+    },
+    {
+      "numero": "002-2026",
+      "objet": "Création de poste d'adjoints – Fixation du nombre",
+      "famille": 4,
+      "resume": "Le conseil décide la création de 7 postes d'adjoints au maire.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 13
+    },
+    {
+      "numero": "003-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 15
+    }
+  ],
+  "ecartes": [
+    "001-2026 : porte sur une personne, compté sans objet ni résumé",
+    "002-2026 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "003-2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

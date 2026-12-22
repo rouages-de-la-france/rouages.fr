@@ -2086,10 +2086,11 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
   const seanceDoc = x.docs.map(([, , s]) => s ?? '');
   for (const l of x.d) if (!seanceDoc[l[7]]) seanceDoc[l[7]] = l[0];
   const indexDe = (seance: string, nature: string) => x.docs.findIndex((t, i) => t[1] === nature && seanceDoc[i] === seance);
-  const docDe = (seance: string, nature: string) => x.docs[indexDe(seance, nature)]?.[0] ?? '';
+  // Un document émis sans adresse se montre par la page de la commune.
+  const docDe = (seance: string, nature: string) => { const t = x.docs[indexDe(seance, nature)]; return t ? t[0] || x.page : ''; };
   const documentDe = (seance: string, nature: string): DocumentSeance | null => {
     const t = x.docs[indexDe(seance, nature)];
-    return t ? { url: t[0], enLigne: t[3] ?? '', anterieur: t[4] ?? '' } : null;
+    return t ? { url: t[0] || x.page, enLigne: t[3] ?? '', anterieur: t[4] ?? '' } : null;
   };
   const dates = [...new Set([...x.d.map((l) => l[0]), ...seanceDoc.filter(Boolean)])].sort().reverse();
   return {

@@ -1,0 +1,57 @@
+{
+  "id": "conseil-2022-02-17",
+  "url": "https://www.olloix.fr/wp-content/uploads/2022/06/Conseil-2022.02.17.pdf",
+  "sha256": "c9d727995730c2085591e0b0fa82711c9d9770c06c87b3f04187998f828aa581",
+  "nature": "proces-verbal",
+  "seance": "2022-02-17",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "4",
+      "objet": "Mond'Arverne : transferts de charges",
+      "famille": 4,
+      "resume": "Le conseil refuse les transferts de charges de la navette estivale de Veyre-Monton, de 645 €, et du pôle adolescents d'Aydat, de 6 531 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "ONF",
+      "famille": 2,
+      "resume": "Le conseil approuve le projet d'aménagement forestier 2022-2041 de l'ONF, sur une surface retenue de 68,38 hectares.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "8",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": [
+        2,
+        8,
+        1
+      ],
+      "page": 2
+    },
+    {
+      "numero": "9",
+      "objet": "Travaux de l'Eglise",
+      "famille": 2,
+      "resume": "Le conseil désigne le maire comme seul référent pour demander l'accès au terrain voisin pendant les travaux d'électricité de l'église.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "8 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

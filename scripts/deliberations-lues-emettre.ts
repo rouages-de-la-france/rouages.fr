@@ -68,20 +68,24 @@ export const DONNEES = join(RACINE, 'donnees', 'deliberations');
  * Ce n'est vrai que du logiciel de certains sites : à vérifier contre l'en-tête Last-Modified avant de l'activer.
  */
 /**
+ * `sansLien` : débuts de noms de fichiers lus et affichés, mais dont la source affichée est la page de la
+ * commune, sans lien direct vers le PDF.
+ * `fiches` : les pages liées dont le chemin y répond sont lues aussi (une fiche par séance, ou les pages suivantes
+ * d'une liste) ; elles ne sont pas citées comme sources, et chacune passe par le robots.txt.
  * `garder` : seuls les documents dont le chemin y répond sont lus, quand la page mêle aux listes et aux
  * procès-verbaux des documents que l'émission ne reprend pas (délibérations une à une, ordres du jour) : leur
  * lecture serait payée pour rien.
  */
 // `enHttps` : la page donne des liens en http que le site redirige vers une adresse fausse ; ils se lisent et se publient en https.
-interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp }
+interface Declaration { site: string; pages: string[]; quoi: string[]; horodatage?: boolean; enHttps?: boolean; malgreRobots?: string; garder?: RegExp; fiches?: RegExp; sansLien?: string[] }
 
 /**
  * Les communes trouvées par `scripts/deliberations-decouvrir.ts` et relues, dans `deliberations-communes.json` : les
- * mêmes champs, `garder` en texte (insensible à la casse), `note` pour ce qui reste de côté.
+ * mêmes champs, `garder` et `fiches` en texte (insensibles à la casse), `note` pour ce qui reste de côté.
  */
 const RELEVEES: Record<string, Declaration> = Object.fromEntries(
-  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder'> & { garder?: string; note?: string }>)
-    .map(([code, { garder, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}) }]),
+  Object.entries(JSON.parse(readFileSync(new URL('./deliberations-communes.json', import.meta.url), 'utf8')) as Record<string, Omit<Declaration, 'garder' | 'fiches'> & { garder?: string; fiches?: string; note?: string }>)
+    .map(([code, { garder, fiches, note: _note, ...c }]) => [code, { ...c, ...(garder ? { garder: new RegExp(garder, 'i') } : {}), ...(fiches ? { fiches: new RegExp(fiches, 'i') } : {}) }]),
 );
 
 export const COMMUNES: Record<string, Declaration> = {
@@ -150,6 +154,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03094': {
     site: 'https://www.creuzier-le-vieux.com',
     pages: ['/conseil/reunions-conseil-municipal/'],
+    sansLien: ['Compte-rendu-du-12-avril-2017', 'Compte-rendu-23-mai-2022', 'Compte-rendu-du-10-juillet-2020'],
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
   },
   // Bellerive-sur-Allier : listes et procès-verbaux ; les ordres du jour de la même page ne sont pas lus.
@@ -172,6 +177,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03306': {
     site: 'http://www.levernet.fr',
     pages: ['/index.php/levernet/page/comptes-rendus-du-conseil-municipal'],
+    sansLien: ['levernet_656063bf59f36'],
     quoi: ['les comptes rendus du conseil'],
   },
   // Magnet : comptes rendus depuis 2020. Les copies « SLOW » doublent un document, le règlement n'en est pas un.
@@ -375,6 +381,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03186': {
     site: 'https://www.montmarault.fr',
     pages: ['/comptes-rendus-du-conseil-mairie-montmarault-allier'],
+    sansLien: ['1695364612-', '1632466299-'],
     quoi: ['les procès-verbaux', 'les listes des délibérations'],
     garder: /\/(?!\d+-(CR-|Compte-rendu|doc008917|doc005610))[^/]*$/i,
   },
@@ -435,6 +442,7 @@ export const COMMUNES: Record<string, Declaration> = {
   '03197': {
     site: 'https://neuillylereal.wordpress.com',
     pages: ['/2021/07/01/conseils-municipaux/'],
+    sansLien: ['cr-cm-du-11-04-24', 'cr-cm-du-18-10-23', 'cr-cm-du-13-02-24'],
     quoi: ['les comptes rendus du conseil'],
   },
   // Pas encore : Tronget répond 403 dès le robots.txt. Désertines ne répond pas d'ici. Néris-les-Bains lie presque
@@ -647,7 +655,23 @@ export function pdfsDe(html: string, base: string): string[] {
       /* adresse illisible */
     }
   }
+  // Les sites de Neopse servent leurs pièces jointes sans « .pdf » dans l'adresse, et donnent leur type à côté.
+  for (const m of html.matchAll(/<a\s[^>]*href="(https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*data-type="PDF"/gi)) vus.add(m[1]);
   return [...vus];
+}
+
+/** Les fiches liées depuis une page : mêmes hôte et motif, sans ancre. */
+export function fichesDe(html: string, page: string, motif: RegExp): string[] {
+  const vues = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+)(?:#[^"']*)?["']/gi)) {
+    try {
+      const u = new URL(m[1].replace(/&amp;/g, '&'), page);
+      if (u.origin === new URL(page).origin && motif.test(u.pathname)) vues.add(u.toString());
+    } catch {
+      /* adresse illisible */
+    }
+  }
+  return [...vues];
 }
 
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
@@ -1010,6 +1034,12 @@ export function seanceDuNom(seance: string, url: string): boolean {
   ).test(nom);
 }
 
+/** L'adresse d'un fichier qui nomme quelqu'un avec sa civilité (« installation-de-Mme-… », Royat, 2026). */
+export function adresseNominative(url: string): boolean {
+  const nom = plier(decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '')).replace(/[_%+]/g, ' ');
+  return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:consorts|epoux|indivision)[^a-z0-9]+(?!le |la |les |l |de |du |des |et )[a-z]{3,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
+}
+
 /** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
 function nombreDit(n: number): string {
   const lettres = n === 0 ? 'zero|aucune?' : n === 1 ? 'une?' : n < 100 ? anneeEnLettres(2000 + n).replace(/[ -]/g, '[ -]') : '';
@@ -1191,9 +1221,18 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     const pagesPermises = !injoignable && (relevés.every((a) => a === 'ouvert') || (!!c.malgreRobots && !relevés.includes('robots-agent')));
     const urls: string[] = [];
     if (pagesPermises) {
-      for (const p of pages) {
+      const aLire = [...pages];
+      for (let i = 0; i < aLire.length && i < 300; i++) {
+        const p = aLire[i];
         try {
+          // Une fiche que le robots.txt refuse n'est pas ouverte, sauf refus levé pour la commune (jamais un refus nommé).
+          const a: Acces = i < pages.length ? 'ouvert' : await accesDe(p);
+          if (a !== 'ouvert' && (!c.malgreRobots || a === 'robots-agent')) {
+            (relevés as Acces[]).push(a);
+            continue;
+          }
           const html = new TextDecoder().decode(await lireSite(p));
+          if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
           urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
@@ -1209,6 +1248,10 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       if (!lies.has(cle) || dejaRangee(dossier, u)) lies.set(cle, u);
     }
     let documents = [...lies.values()];
+    // L'adresse d'un document est publiée avec lui : si elle nomme quelqu'un, le document reste de côté.
+    const nominatives = documents.filter(adresseNominative);
+    if (nominatives.length) dire(`${code} : ${nominatives.length} documents écartés, l'adresse de leur fichier nomme une personne.`);
+    documents = documents.filter((u) => !adresseNominative(u));
     // Une page permise ne suffit pas : un robots.txt peut refuser le dossier des documents (`/images/` de Joomla).
     // Un hôte de documents injoignable ne dit pas s'il refuse : ses documents attendent, ceux des autres hôtes se
     // lisent (Ferrières-sur-Sichon, le 22 décembre 2026 : trois liens vers un serveur disparu sur soixante).
@@ -1385,6 +1428,13 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  * résumé d'une délibération sous l'intitulé de la suivante. Un numéro que
  * l'intitulé contredit n'est pas repris.
  */
+/** Un document affiché sans lien direct vers son PDF (`sansLien`). */
+export function sansLienDirect(url: string, debuts: string[] = []): boolean {
+  // Avec les paramètres : sur certains sites, seul un numéro distingue les fichiers (`imageProvider.aspx?resource=…`).
+  const fin = decodeURIComponent(url.slice(url.lastIndexOf('/', url.includes('?') ? url.indexOf('?') : undefined) + 1)).toLowerCase();
+  return debuts.some((e) => fin.startsWith(e.toLowerCase()));
+}
+
 /** Le jour, à Paris, d'un instant : AAAA-MM-JJ. */
 const jourParis = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Paris' });
 /** Les jours de dépôt que porte le nom d'un fichier horodaté : le dernier, puis un dépôt antérieur s'il y en a un. */
@@ -1420,7 +1470,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
-    const i = sortie.docs.push([doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
+    const i = sortie.docs.push([sansLienDirect(doc.url, c?.sansLien) ? '' : doc.url, doc.nature === 'liste' ? 'l' : 'p', doc.seance, ...(c?.horodatage ? deposes(doc.url) : [])] as DeliberationsCommune['docs'][number]) - 1;
     const pv = doc.nature !== 'liste';
     const extrait = pv && doc.deliberations.length === 1;
     // Les délibérations de la séance déjà connues, qu'un même document ne complète qu'une fois chacune.

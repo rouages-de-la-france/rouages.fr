@@ -1,0 +1,49 @@
+{
+  "id": "pv-cm-030724",
+  "url": "https://www.landogne.fr/wp-content/uploads/2024/09/PV_CM_030724.pdf",
+  "sha256": "d845c934bc51ba50d3345755203cb6c73bab4040dd007f330fb69df4331b2fe5",
+  "nature": "proces-verbal",
+  "seance": "2024-07-03",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Validation devis aménagement cuisine salle polyvalente",
+      "famille": 0,
+      "resume": "Le conseil se prononce favorablement sur l’aménagement de la cuisine de la salle polyvalente proposé par l’entreprise COMBRAILLES FROID, avec un devis ramené à 10 132,68 euros HT, à corriger.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Travaux au cimetière",
+      "famille": 2,
+      "resume": "Le conseil choisit le modèle du futur columbarium de 6 cases, d’un coût de 6 734.00 euros TTC.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

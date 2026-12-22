@@ -1,0 +1,92 @@
+{
+  "id": "1636445695-cr-conseil-12-03-212521",
+  "url": "https://www.parent63.fr/userfile/fichier-telechargement/1636445695-CR_CONSEIL_12-03-212521.pdf",
+  "sha256": "7848fbe7de1a738756e51ca25c6cd15910e6ac743484cfffaa18214470f366d1",
+  "nature": "proces-verbal",
+  "seance": "2021-03-12",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Compte administratif 2020",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Compte de gestion 2020",
+      "famille": 6,
+      "resume": "Le conseil approuve le compte de gestion 2020.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Site internet : changement de prestataire",
+      "famille": 0,
+      "resume": "Le conseil retient la société Net 15 pour 3 152,40 € TTC.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Adhésion au Centre de Gestion pour les missions de santé au travail",
+      "famille": 3,
+      "resume": "La commune adhère à l'option 1, pour 102 euros par an et par agent.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "API Rando",
+      "famille": 7,
+      "resume": "La commune se porte candidate et charge la commission animation de l'organisation.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "6",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "8",
+      "objet": "Motion contre la fermeture de la trésorerie de Jumeaux",
+      "famille": 8,
+      "resume": "Le conseil adopte une motion contre la fermeture de la trésorerie de Jumeaux.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "5-1 : numéro absent de la lecture de Tesseract, retiré",
+    "6 : porte sur une personne, compté sans objet ni résumé",
+    "7 : numéro absent de la lecture de Tesseract, retiré",
+    "7 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "4-pv-du-cm-du-04-07-2018-3",
+  "url": "https://www.saintcyprien.fr/wp-content/uploads/2018/10/4-PV-du-CM-du-04.07.2018-3.pdf",
+  "sha256": "e381510bbd261cc17e74099181c744ffc87f4dcc3d1421249eaef236dd147cdb",
+  "nature": "proces-verbal",
+  "seance": "2018-07-04",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 1,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        5,
+        2
+      ],
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "4 : l'intitulé nomme quelqu'un, retiré",
+    "4 : le résumé nomme quelqu'un, retiré"
+  ]
+}

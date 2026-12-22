@@ -1,0 +1,73 @@
+{
+  "id": "pv-2023-09-25",
+  "url": "http://www.saint-hilaire03.weebly.com/uploads/5/6/5/3/56537845/pv_2023_09_25.pdf",
+  "sha256": "c10888d547cf1b552168eac707f2d3a9e231c4ca220dd7c4ddba59cb9224afb9",
+  "nature": "proces-verbal",
+  "seance": "2023-09-25",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "53/2023",
+      "objet": "ZAEnr positionnement du Conseil Municipal",
+      "famille": 7,
+      "resume": "Le conseil donnera un avis favorable à l’installation de panneaux photovoltaïques en toiture, hors périmètre des monuments historiques.",
+      "resultat": "adoptee",
+      "voix": [
+        12,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "53/2023",
+      "objet": "ZAEnr positionnement du Conseil Municipal",
+      "famille": 7,
+      "resume": "Le conseil donnera un avis négatif à l’installation de panneaux photovoltaïques au sol sur terrains agricoles.",
+      "resultat": "rejetee",
+      "voix": [
+        0,
+        5,
+        7
+      ],
+      "page": 3
+    },
+    {
+      "numero": "53/2023",
+      "objet": "ZAEnr positionnement du Conseil Municipal",
+      "famille": 7,
+      "resume": "Le conseil donnera un avis favorable à l’installation de panneaux photovoltaïques au sol sur friches minières.",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        2,
+        1
+      ],
+      "page": 3
+    },
+    {
+      "numero": "53/2023",
+      "objet": "ZAEnr positionnement du Conseil Municipal",
+      "famille": 7,
+      "resume": "Le conseil, qui s’est déjà prononcé contre l’éolien en 2016, reste sur cette position.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Panneau d’informations",
+      "famille": 7,
+      "resume": "Le conseil abandonne le projet de panneau d’informations, dont 3 emplacements étaient envisagés.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "53/2023 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

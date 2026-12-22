@@ -1,0 +1,80 @@
+{
+  "id": "cm-20190510",
+  "url": "https://mairiesaintgermainlamontagne.fr/images/sampledata/documents/2019/CM2019/CM_20190510.pdf",
+  "sha256": "baf69470e05cfb96a4e8fe431808fe89151cb8379075e8bb2de7589d598594ee",
+  "nature": "proces-verbal",
+  "seance": "2019-05-10",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Remplacement de la gazinière de la salle des fêtes",
+      "famille": 0,
+      "resume": "Le conseil accepte le devis d'un fournisseur à hauteur de 2 880€.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Transfert des compétences eau potable et assainissement des eaux usées",
+      "famille": 4,
+      "resume": "Le conseil accepte le refus du transfert obligatoire des compétences eau potable et assainissement des eaux usées au 1er janvier 2020.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Adhésion à la charte de l'eau",
+      "famille": 4,
+      "resume": "Le conseil accepte l'adhésion à la charte de l'eau et aux principes guides de la démarche de transfert de la compétence Eau et Assainissement à Charlieu Belmont Communauté.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "RIFSEEP",
+      "famille": 3,
+      "resume": "Le conseil décide la mise en place du RIFSEEP au 1er juin 2019 pour les titulaires et les contractuels, avec suppression au-delà de 15 jours annuels d'arrêt maladie.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Décision modificative au budget communal",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Éclairage public",
+      "famille": 7,
+      "resume": "Mission est donnée au SIEL de retirer la lanterne qui éclaire la route devant l'église et de l'installer derrière l'église.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}
