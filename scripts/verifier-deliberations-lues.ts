@@ -8,7 +8,7 @@
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -85,6 +85,18 @@ ok(
 ok(
   seanceVerifiee('2025-12-09', ["L'an deux mil vingt-six, le mercredi 09 décembre"]) === '',
   "l'année en lettres doit être celle de la séance",
+);
+ok(
+  seanceVerifiee('2026-06-05', ['SEANCE DU O5 juin 2026']) === '2026-06-05' &&
+    seanceVerifiee('2017-10-18', ['CONSEIL MUNICIPAL DU 18 OCTOBRE2017']) === '2017-10-18' &&
+    seanceVerifiee('2026-02-25', ['CONSEIL MUNICIPAL DU 25FÉVRIER 2026']) === '2026-02-25' &&
+    seanceVerifiee('2026-02-05', ['CONSEIL MUNICIPAL DU 25FÉVRIER 2026']) === '',
+  'une espace perdue ou un zéro lu « O » ne font pas perdre la date, et le 25 ne vaut pas le 5',
+);
+ok(
+  lisible('Le conseil municipal, après en avoir délibéré, décide à l’unanimité des membres présents et représentés de voter le budget de la commune pour l’année et autorise le maire à signer les pièces du dossier') &&
+    !lisible('PAL FR NIdSINNEIS SIOSUI on AN Hans SoSuoex Tu STOZ un IY InS AL ALININYNN Se ne ng SjeUU esue uoneqoiddy zz euuY LIWYAIHI NVIIYI Wepen ANS AH I E GU P HE AOPIA SUUY LINH NVIIV ALININVNN NOILVIOHddY quanou'),
+  'une page lue à l’envers se reconnaît',
 );
 ok(
   seanceVerifiee('2020-07-28', ['Conseil municipal du 28/7/2020 — Compte rendu']) === '2020-07-28' &&

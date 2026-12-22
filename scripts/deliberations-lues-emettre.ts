@@ -515,6 +515,22 @@ export function departager(urls: string[], dossier: string) {
   }
 }
 
+/** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
+const tesseract = (image: string, mode: string) =>
+  execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode], {
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'ignore'],
+    maxBuffer: 1 << 26,
+    env: { ...process.env, OMP_THREAD_LIMIT: '1' },
+  });
+
+/** Un texte en français a ses petits mots ; une page lue à l'envers n'en a presque pas. Une page presque vide passe. */
+export function lisible(page: string): boolean {
+  const mots = page.toLowerCase().split(/[^a-zà-ÿ]+/).filter(Boolean);
+  if (mots.length < 30) return true;
+  return mots.filter((m) => /^(de|du|des|la|le|les|et|à|au|en|un|une|par|pour)$/.test(m)).length / mots.length >= 0.05;
+}
+
 /** La lecture de Tesseract, page par page, en mémoire seulement. */
 export function ocr(octets: Uint8Array): string[] {
   const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
@@ -524,7 +540,13 @@ export function ocr(octets: Uint8Array): string[] {
     return readdirSync(dossier)
       .filter((f) => f.endsWith('.png'))
       .sort()
-      .map((f) => execFileSync('tesseract', [join(dossier, f), '-', '-l', 'fra', '--psm', '4'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 1 << 26 }));
+      .map((f) => {
+        const page = tesseract(join(dossier, f), '4');
+        if (lisible(page)) return page;
+        // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens.
+        const redressee = tesseract(join(dossier, f), '1');
+        return lisible(redressee) ? redressee : page;
+      });
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }
@@ -669,7 +691,8 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const j = String(Number(m[3]));
   // « 1er » que Tesseract lit « 1° » : le petit « er » en exposant devient un degré.
   const er = j === '1' ? '(?:er|°["”]?)?' : '(?:er)?';
-  const enLettres = new RegExp(`\\b0?${j}${er}\\s+${MOIS[Number(m[2]) - 1]}\\s+(?:${m[1]}|deux mil)`).test(texte);
+  // « O5 juin » : un zéro lu comme la lettre O. « 25FÉVRIER 2026 », « OCTOBRE2017 » : une espace perdue.
+  const enLettres = new RegExp(`\\b[0o]?${j}${er}\\s*${MOIS[Number(m[2]) - 1]}\\s*(?:${m[1]}|deux mil)`).test(texte);
   // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
   const enChiffres = new RegExp(`\\b0?${j}\\s?[./]\\s?0?${Number(m[2])}\\s?[./]\\s?(?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
   // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
