@@ -1,0 +1,45 @@
+{
+  "id": "1632466299-seance-du-10-juillet",
+  "url": "https://www.montmarault.fr/userfile/fichier-telechargement/1632466299-Seance-du-10--juillet.pdf",
+  "sha256": "9ac64728b4dfc00f9bba9b4c71bc1a1956c3ac043e1db5d272ed82848716f445",
+  "nature": "proces-verbal",
+  "seance": "2020-07-10",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 18,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2020-061",
+      "objet": "Règlement intérieur",
+      "famille": 4,
+      "resume": "Le conseil adopte son règlement intérieur.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 11
+    },
+    {
+      "numero": "2020-062",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 13
+    }
+  ],
+  "ecartes": [
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "2020-061 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2020-062 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
