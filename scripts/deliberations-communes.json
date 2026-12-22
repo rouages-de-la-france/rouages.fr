@@ -233,7 +233,12 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(2026_0\\d\\d\\.|Deliberation_))[^/]*$",
-  "note": "Trois délibérations isolées de 2026 (067 à 069) écartées ; leur séance n'a peut-être pas encore de PV."
+  "note": "Trois délibérations isolées de 2026 (067 à 069) écartées ; leur séance n'a peut-être pas encore de PV.",
+  "sansLien": [
+   "Séance-ordinaire-du-conseil-municipal-du-3oct2019",
+   "Conseil_municipal_du_14nov2022",
+   "proces-verbal_du_conseil_municipal_du_10fev2025"
+  ]
  },
  "03112": {
   "site": "https://www.etroussat.fr/",
@@ -253,7 +258,11 @@
    "les procès-verbaux et les comptes rendus"
   ],
   "garder": "/(?![^/]*PV-ELECTION)[^/]*$",
-  "note": "des procès-verbaux sont joints à la délibération qui les approuve"
+  "note": "des procès-verbaux sont joints à la délibération qui les approuve",
+  "sansLien": [
+   "1767168632-202585-PV-du-09-09-25",
+   "1632128094-cm-du-10-decembre"
+  ]
  },
  "03137": {
   "site": "https://www.langy.label-destination.com/",
@@ -273,7 +282,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(BUREAU))[^/]*$"
+  "garder": "/(?![^/]*(BUREAU))[^/]*$",
+  "sansLien": [
+   "1617803478-COMPTE-RENDU-CONSEIL-MUNICIPAL-DU-23-MAI-2020",
+   "1617803442-COMPTE-RENDU-CONSEIL-MUNICIPAL-DU-18-JUIN-2020",
+   "1773488432-CR-CM-2025.10.01"
+  ]
  },
  "03148": {
   "site": "https://www.loriges.com/",
@@ -315,7 +329,14 @@
    "les comptes rendus de 2018",
    "les comptes rendus de 2021"
   ],
-  "garder": "/(?![^/]*(CCAS|arrete|charte))[^/]*$"
+  "garder": "/(?![^/]*(CCAS|arrete|charte))[^/]*$",
+  "sansLien": [
+   "Compte-rendu-du-CM-du-12.02.2024",
+   "Compte-rendu-du-CM-du-10.03.2025TDL",
+   "compte-rendu-conseil-municipal-du-12-septembre-2022",
+   "compte-rendu-CM-du-06.11.23",
+   "20200907-COMPTE-RENDU-SEANCE-CONSEIL-MUNICIPAL"
+  ]
  },
  "03173": {
   "site": "https://www.mairie-molinet.fr/",
@@ -410,7 +431,17 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!1401DELIB)[^/]*$",
-  "note": "noms de scanner : contenu non vérifiable ; 2009, 2010 et 2011 sont des recueils annuels"
+  "note": "noms de scanner : contenu non vérifiable ; 2009, 2010 et 2011 sont des recueils annuels",
+  "sansLien": [
+   "SKMBT_C22015031611250",
+   "doc01037020181029161902",
+   "1312REGISTRE+CM",
+   "CR-CM-2010",
+   "1410REGISTRE",
+   "SKMBT_C22015011412040",
+   "doc00690820180110111601",
+   "doc00326520170302114144"
+  ]
  },
  "03214": {
   "site": "https://www.rocles.net/",
@@ -632,6 +663,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1797505297-PV-CM-du-25.11.2026",
+   "1686927755-CR-du-CM-du-13.06.23",
+   "1796897357-PV-CM-du-21.10.2026"
   ]
  },
  "03265": {
@@ -847,6 +883,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-07052021",
+   "Cpte-rendu-181217"
   ]
  },
  "03314": {
@@ -2505,7 +2545,10 @@
    "les procès-verbaux",
    "les listes des délibérations"
   ],
-  "garder": "/(PV-|liste-des-d)[^/]*$"
+  "garder": "/(PV-|liste-des-d)[^/]*$",
+  "sansLien": [
+   "PV-CM-10-07-2023-signe"
+  ]
  },
  "42280": {
   "site": "https://www.saintregisducoin.fr/",
@@ -2526,7 +2569,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers opaques, gardés d’après le titre de la page"
+  "note": "noms de fichiers opaques, gardés d’après le titre de la page",
+  "sansLien": [
+   "jpk97e33trdxb9c"
+  ]
  },
  "42284": {
   "site": "http://www.st-romain-la-motte.fr/",
@@ -2754,7 +2800,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "« CR-05-07-2025 » se lit cinquième séance, juillet 2025, et non une date : prendre la date dans le document"
+  "note": "« CR-05-07-2025 » se lit cinquième séance, juillet 2025, et non une date : prendre la date dans le document",
+  "sansLien": [
+   "CR-6-12-2019",
+   "CR-4-5-2022",
+   "CR-1-2-2019"
+  ]
  },
  "42316": {
   "site": "https://www.ville-unieux.fr/",
@@ -2807,6 +2858,7 @@
   "garder": "/(?!(?!Liste des d.*15 d.{1,2}cembre 2026)(liste|\\d{8}_liste|CM\\d+_liste|delib)|BP-50|RAPPORT|Convocation|PROCES VERBAL DU DEBAT|CR 26\\.03\\.19|[^/]*(_1\\.pdf|MLM_2|signé_5|février +2025_2|23062025 SIGN.{1,2}_2))[^/]*$",
   "note": "listes écartées, sauf celle du 15 décembre 2026, sans procès-verbal",
   "sansLien": [
+   "2020 07 28 compte-rendu",
    "20240227_PV_CMsigne",
    "Procès-verbal du conseil municipal du 02 juin 2026"
   ]
@@ -2960,6 +3012,10 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "36 Séance CM 14 septembre 2020",
+   "39 Séance CM 16 décembre 2020"
   ]
  },
  "63012": {
@@ -2982,6 +3038,7 @@
   ],
   "garder": "/(?![^/]*(ordre-du-jour))[^/]*$",
   "sansLien": [
+   "Compte-rendu-du-conseil-municipal-du-19-novembre-2009",
    "Compte-rendu-du-conseil-municipal-du-24-Octobre-2013",
    "Compte-rendu-du-conseil-municipal-du-13-Fevrier-2014",
    "DEL94122017",
@@ -3067,6 +3124,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-2026-06-01"
   ]
  },
  "63042": {

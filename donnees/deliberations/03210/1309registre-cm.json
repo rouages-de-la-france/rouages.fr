@@ -1,0 +1,43 @@
+{
+  "id": "1309registre-cm",
+  "url": "https://www.mairie-pouzy-mesangy.com/app/download/5733060717/1309REGISTRE+CM.pdf",
+  "sha256": "64fa0f19f2f08ed60e7eb4d776aa2c0bbbc8b78519a5c27aa1187ba0ea0f1d5a",
+  "nature": "proces-verbal",
+  "seance": "2013-09-23",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "SDE 03 : approbation de la modification statutaire du 11 juillet 2013",
+      "famille": 4,
+      "resume": "Le conseil adopte la modification des statuts du SDE 03, qui ajoute une compétence optionnelle « réseaux publics de distribution de chaleur ».",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Décision modificative au budget n° 02",
+      "famille": 6,
+      "resume": "Le conseil inscrit des crédits complémentaires pour les cotisations URSSAF (1 500 € au 6451, 960 € au 6453, 230 € au 6531) et 800 € à l'article 6218, soit 3 490 € prélevés sur les dépenses imprévues.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Proposition d'achat d'une maison à vendre",
+      "famille": 2,
+      "resume": "La commune décline l'offre d'acquérir une maison mise en vente.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
