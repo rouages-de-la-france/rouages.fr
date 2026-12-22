@@ -154,6 +154,39 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
     garder: /\/[^/]*(liste|pv|proces)[^/]*$/i,
   },
+  // Relevé du 22 décembre 2026 : robots.txt ouverts, PDF servis par le site lui-même (Brugheas : IntraMuros).
+  // Le Vernet : comptes rendus depuis 2014 ; le certificat HTTPS ne porte pas le nom du site, seul HTTP répond.
+  '03306': {
+    site: 'http://www.levernet.fr',
+    pages: ['/index.php/levernet/page/comptes-rendus-du-conseil-municipal'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Magnet : comptes rendus depuis 2020. Les copies « SLOW » doublent un document, le règlement n'en est pas un.
+  '03157': {
+    site: 'https://www.magnet03.fr',
+    pages: ['/vie-municipale/comptes-rendus-du-conseil/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(?![^/]*(slow|reglement))[^/]*$/i,
+  },
+  // Espinasse-Vozelle : procès-verbaux depuis 2024.
+  '03110': {
+    site: 'https://espinasse-vozelle.fr',
+    pages: ['/la-vie-municipale/les-decisions-du-conseil/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Vendat : procès-verbaux depuis 2025.
+  '03304': {
+    site: 'https://www.vendat.fr',
+    pages: ['/conseils-municipaux-mairie-vendat-03'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Brugheas : la même page publie les procès-verbaux du conseil d'administration du CCAS, qui ne sont pas lus.
+  '03044': {
+    site: 'https://www.brugheas.fr',
+    pages: ['/page/conseil-delib'],
+    quoi: ['les délibérations et les procès-verbaux'],
+    garder: /\/(?![^/]*administration)[^/]*$/i,
+  },
   // Pas encore : Cusset publie des procès-verbaux signés et scannés de 66 à 98 pages, à lire quand le coût des
   // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare),
   // Busset et Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas.
