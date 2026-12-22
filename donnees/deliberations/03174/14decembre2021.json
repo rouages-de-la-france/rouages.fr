@@ -1,0 +1,45 @@
+{
+  "id": "14decembre2021",
+  "url": "https://www.molles.fr/images/stories/documents/CRconseilmunicipal/14decembre2021.pdf",
+  "sha256": "8eae58de21a7e680f773114cfbc8fd4ec7ff34ee13d7dab62c2b05bd64471906",
+  "nature": "proces-verbal",
+  "seance": "2021-12-14",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Sinistre école – Devis étude de sol",
+      "famille": 0,
+      "resume": "Le conseil retient le devis de GEODECRION pour l'étude de sol liée à la reconstruction de l'école, pour 2 950,00 € HT soit 3 540,00 € TTC, en remplacement du devis présenté le 28 avril 2021.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "7",
+      "objet": "Demande de subvention",
+      "famille": 6,
+      "resume": "Le conseil octroie à l'association « Les Restos du cœur » une subvention de 150,00 € au titre de l'année 2022.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "6 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

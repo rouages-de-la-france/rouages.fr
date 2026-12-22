@@ -1,0 +1,53 @@
+{
+  "id": "21octobre2015",
+  "url": "https://www.molles.fr/images/stories/documents/CRconseilmunicipal/21octobre2015.pdf",
+  "sha256": "6493cde0314effb53cd7c58be7c15ad8577326604012517aad6edb86dfc69458",
+  "nature": "proces-verbal",
+  "seance": "2015-10-21",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Sinistre copieur",
+      "famille": 6,
+      "resume": "Le conseil approuve le remboursement par l'assurance de 387,96 € sur 696,00 € de dépenses après le sinistre du copieur, après vétusté de 167,04 € et franchise de 141,00 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Salle Polyvalente",
+      "famille": 0,
+      "resume": "Le conseil refuse de souscrire une assurance dommages-ouvrage pour les travaux de la salle polyvalente.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Taxe d'assainissement",
+      "famille": 6,
+      "resume": "Le conseil porte la taxe d'assainissement à 0,70 € HT/m3 à partir du 1er janvier 2016.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

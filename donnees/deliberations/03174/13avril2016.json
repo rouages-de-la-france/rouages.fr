@@ -1,0 +1,62 @@
+{
+  "id": "13avril2016",
+  "url": "https://www.molles.fr/images/stories/documents/CRconseilmunicipal/13avril2016.pdf",
+  "sha256": "27569c7316e0e5aadaa70d380a79372d261efabe160dcb39a4c3f7ffa45d2330",
+  "nature": "proces-verbal",
+  "seance": "2016-04-13",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Salle Polyvalente : Attribution des marchés",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Assainissement : Gacon",
+      "famille": 0,
+      "resume": "Le devis de la Compagnie Bourbonnaise d'Assainissement de 850,00 € HT pour le remplacement de l'armoire de commandes électriques de Gacon est retenu, sur le programme 13.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Assainissement : Pompes Route de La Chapelle",
+      "famille": 0,
+      "resume": "Le conseil retient le remplacement des pièces usées d'une pompe de la route de La Chapelle par la Compagnie Bourbonnaise d'Assainissement, pour 1 231,65 € HT, sur le programme 13.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Redevance réglementée pour chantier provisoire sur des ouvrages de réseaux de transport et de distribution d'électricité et de gaz (R.O.P.D.P)",
+      "famille": 6,
+      "resume": "Le conseil décide de ne pas instaurer la redevance pour occupation provisoire du domaine public par les chantiers de réseaux d'électricité et de gaz.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "8",
+      "objet": "Distributeur de pain à Gacon",
+      "famille": 2,
+      "resume": "Le conseil accepte l'installation par la boulangerie d'un distributeur de pain à Gacon, moyennant une redevance annuelle de 100,00 € TTC.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "1 : le résumé nomme quelqu'un, retiré",
+    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
