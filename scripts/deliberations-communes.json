@@ -389,7 +389,10 @@
    "les publications par extraits et délibérations du conseil"
   ],
   "garder": "/(?!D.{1,2}lib.{1,2}rations?-(du-)?CM-(?!12-12-2019))(?!D.{1,2}lib.{1,2}rations?-(Conseil|sign))(?!Dc3a9)(?!Dossier-complet)(?!20\\.301)(?!Budgets|Note)[^/]*$",
-  "note": "Pas de procès-verbal : une « publication par extraits » et un recueil des délibérations complètes par séance. Les extraits sont gardés, plus courts ; les recueils complets seulement pour les séances sans extraits (avant 2022 surtout), et peuvent être longs."
+  "note": "Pas de procès-verbal : une « publication par extraits » et un recueil des délibérations complètes par séance. Les extraits sont gardés, plus courts ; les recueils complets seulement pour les séances sans extraits (avant 2022 surtout), et peuvent être longs.",
+  "sansLien": [
+   "15-decembre"
+  ]
  },
  "03193": {
   "site": "http://www.nassigny.fr/mairie/",
@@ -1314,6 +1317,7 @@
   "garder": "/((?:DE-)?(?:DCM_)?(?!20240206)\\d+[_-][^/]*PA(?![^/]*(recap|projetPV))[^/]*_(PV|Proces[_-]Verbal)[^/]*|CM20231205_PV_adopte-publie|2023-13-PA-CM-05[^/]*|Proces-Verbal-(adopte|CM|VD)[^/]*|CM-31\\.01\\.23_proces[^/]*|CM-28-03-2023-Liste[^/]*|DCM_20240402_01PA-PV_CM20240206)\\.pdf$|/2026/12/liste_deliberations[^/]*$",
   "note": "une page par séance ; à partir de 2023, le procès-verbal d'une séance est joint à la page de la séance suivante : « quoi » nomme donc la page, pas la séance lue. Tous les conseils depuis septembre 2022 ont leur procès-verbal, sauf ceux du 28 mars 2023 et du 1er décembre 2026 (liste des délibérations gardée)",
   "sansLien": [
+   "DCM_20240917_01PA_CM20240528_PV_adopte",
    "2023-348PA_CM20230926_PV_adopte",
    "DCM_20250408_01PA_CM_20250129_PV_adopte_signe",
    "2023-13-PA-CM-05.12.22-Proces-Verbal-adopte",
@@ -1451,6 +1455,12 @@
   "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
   "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste.",
   "sansLien": [
+   "Proces_verbal_du_Conseil_Municipal_du_1er_octobre_2020",
+   "Compte_rendu_de_la_reunion_du_Conseil_municipal_du_25_mai_2020",
+   "Proces_verbal_du_Conseil_Municipal_du_27_Janvier_2022",
+   "Proces_verbal_du_Conseil_Municipal_24_mai_2022",
+   "Proces-verbal_du_Conseil_Municipal_du_29_aout_2022",
+   "Proces_verbal_du_Conseil_Municipal_du_25_Juillet_2022",
    "Proces-Verbal_du_Conseil_Municipal_du_22_Mai_2023",
    "Proces-Verbal_du_Conseil_Municipal_du_1er_fevrier_2024",
    "Proces-Verbal_du_Conseil_Municipal_du_5_mars_2024",
@@ -2714,7 +2724,10 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/[^/]*(PV-CM|proces-verbal)[^/]*$"
+  "garder": "/[^/]*(PV-CM|proces-verbal)[^/]*$",
+  "sansLien": [
+   "2025-Conseil-municipal-Saint-Vincent-Proces-verbal"
+  ]
  },
  "42295": {
   "site": "http://www.lessalles42.fr/",
@@ -4733,7 +4746,10 @@
    "les listes des délibérations"
   ],
   "garder": "/(PV |Proc.{1,2}s verbaux|Liste.*(05\\.11|17\\.12)\\.2026)[^/]*$",
-  "note": "les procès-verbaux de 2020 à 2023 sont reliés par année, un seul fichier pour plusieurs séances ; listes gardées pour les seules séances sans procès-verbal"
+  "note": "les procès-verbaux de 2020 à 2023 sont reliés par année, un seul fichier pour plusieurs séances ; listes gardées pour les seules séances sans procès-verbal",
+  "sansLien": [
+   "PV Volvic 2021"
+  ]
  },
  "63473": {
   "site": "https://www.yssac-la-tourette.fr/",

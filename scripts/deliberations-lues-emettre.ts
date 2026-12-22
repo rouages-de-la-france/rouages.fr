@@ -353,6 +353,7 @@ export const COMMUNES: Record<string, Declaration> = {
     ],
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
     garder: /\/(liste|pv|proces|registre)[^/]*$/i,
+    sansLien: ['PV_CM250207'],
   },
   // Prémilhat : comptes rendus et procès-verbaux depuis 2024.
   '03211': {
