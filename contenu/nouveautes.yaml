@@ -15,6 +15,18 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-comptees-une-fois
+  date: 2026-12-22
+  genre: correction
+  titre: Des délibérations comptées deux fois ne le sont plus
+  texte: >-
+    Quand une commune publie la liste des délibérations et le procès-verbal
+    d’une même séance, Rouages les réunit. Il n’y parvenait pas pour les
+    délibérations qui portent sur une personne, montrées sans intitulé : elles
+    apparaissaient deux fois. C’est corrigé. Par ailleurs, une centaine de
+    documents déjà lus, dont la date de séance n’avait pu être confirmée, sont
+    maintenant datés et affichés.
+  lien: /nouveautes
 - id: deliberations-grands-proces-verbaux
   date: 2026-12-22
   genre: donnees
