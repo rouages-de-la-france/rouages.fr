@@ -391,6 +391,7 @@
   "garder": "/(?!D.{1,2}lib.{1,2}rations?-(du-)?CM-(?!12-12-2019))(?!D.{1,2}lib.{1,2}rations?-(Conseil|sign))(?!Dc3a9)(?!Dossier-complet)(?!20\\.301)(?!Budgets|Note)[^/]*$",
   "note": "Pas de procès-verbal : une « publication par extraits » et un recueil des délibérations complètes par séance. Les extraits sont gardés, plus courts ; les recueils complets seulement pour les séances sans extraits (avant 2022 surtout), et peuvent être longs.",
   "sansLien": [
+   "CM-29-juin",
    "Dossier-CM1-24-jan-2019",
    "Délibérations-CM-12-12-2019",
    "15-decembre"
@@ -1458,6 +1459,10 @@
   "garder": "/(?![^/]*(extrait_du_compte|liste_des_(?!deliberations_du_conseil_municipal_du_15_decembre_2026)))[^/]*$",
   "note": "Deux fichiers portent le nom du procès-verbal du 16 décembre 2025 : l'un est peut-être la liste.",
   "sansLien": [
+   "Proces_verbal_du_Conseil_Municipal_du_13_Avril_2022",
+   "Proces_verbal_du_Conseil_Municipal_du_22_fevrier_2021",
+   "Proces-Verbal_du_Conseil_Municipal_du_7_Mai_2024",
+   "Proces-Verbal_du_Conseil_Municipal_du_11_decembre_2023",
    "Proces_verbal_du_Conseil_Municipal_du_8_juin_2020",
    "Proces_verbal_du_Conseil_Municipal_du_17_novembre_2020",
    "Proces_verbal_du_Conseil_Municipal_du_1er_octobre_2020",
@@ -2056,6 +2061,7 @@
   ],
   "note": "de 2023 à 2026, des fichiers nommés « Classeur » sans date, sans doute les délibérations d'une séance réunies",
   "sansLien": [
+   "Compte-rendu-du-conseil-municipal-du-16-novembre-2017",
    "Compte-rendu-du-conseil-municipal-du-22-juin-2020",
    "PV-APPROUVE-AVEC-AJOUT-OPPOSITION"
   ]
