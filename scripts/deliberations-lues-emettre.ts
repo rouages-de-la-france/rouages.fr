@@ -239,13 +239,13 @@ export const Delib = z.object({
   sur_une_personne: z.boolean().describe('Vrai si la délibération statue sur le cas d’une personne physique (vente à un particulier, aide, recrutement, indemnité nominative…).'),
   page: z.number().int(),
 });
-const Reponse = z.object({
+export const Reponse = z.object({
   nature: z.enum(['liste', 'proces-verbal', 'autre']),
   seance: z.string().describe('La date de la séance, AAAA-MM-JJ ; vide si absente.'),
   deliberations: z.array(Delib),
 });
 
-const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
+export const CONSIGNE = `Tu lis un document qu'une commune française publie sur son site : la liste des délibérations d'une séance du conseil municipal, ou son procès-verbal. Le document est souvent scanné.
 
 Relève chaque délibération, dans l'ordre :
 - son numéro tel qu'imprimé, et son intitulé tel qu'imprimé ;
@@ -256,6 +256,34 @@ Relève chaque délibération, dans l'ordre :
 N'écris AUCUN nom de personne, ni d'élu ni de particulier, ni dans l'intitulé ni dans le résumé : écris « le maire », « un adjoint », « un particulier », « un agent ». Les noms d'entreprises, d'associations, d'organismes et de lieux restent. Ne rapporte pas les débats ni qui a voté quoi. Si la délibération porte sur le cas d'une personne, mets sur_une_personne à vrai.
 
 L'approbation du procès-verbal précédent et la désignation du secrétaire de séance ne sont pas des délibérations à relever. N'invente rien : ce qui n'est pas imprimé reste vide ou nul.`;
+
+/** La consigne de la lecture en séance : celle du modèle, et le format de la réponse attendue. */
+export const CONSIGNE_SESSION = `# Lecture en séance
+
+Pour chaque \`<id>.pdf\` de ce dossier sans \`<id>.reponse.json\` : lire le PDF (sa lecture par Tesseract,
+\`<id>.ocr.txt\`, sert à vérifier un chiffre, pas à remplacer l'image), puis écrire \`<id>.reponse.json\`.
+
+${CONSIGNE}
+
+Format de \`<id>.reponse.json\` (JSON strict) :
+
+{
+  "nature": "liste" | "proces-verbal" | "autre",
+  "seance": "AAAA-MM-JJ, vide si absente",
+  "deliberations": [
+    {
+      "numero": "tel qu'imprimé, vide s'il n'y en a pas",
+      "objet": "intitulé tel qu'imprimé, sans nom de personne",
+      "famille": 0 à 9 (0 si on ne sait pas),
+      "resume": "procès-verbal seulement, une phrase neutre ; vide pour une liste",
+      "resultat": "unanimite" | "adoptee" | "rejetee" | "retiree" | "non_indique",
+      "pour": nombre ou null, "contre": nombre ou null, "abstention": nombre ou null,
+      "sur_une_personne": true | false,
+      "page": numéro de la page du PDF, à partir de 1
+    }
+  ]
+}
+`;
 
 export interface DelibLue {
   numero: string;
@@ -479,13 +507,53 @@ function elusDe(code: string): string[] {
   return (d.c[code] ?? []).flatMap(([prenom, nom]) => [prenom, ...nom.split(/[\s-]+/)]);
 }
 
-export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array): Promise<DocumentLu> {
-  const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
-  const prix = PRIX[modele];
-  if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
-  const octets = verse ?? await lireSite(url);
-  const pagesOcr = ocr(octets);
-  const rep = await appelerApi((client) => client.messages.parse({
+/**
+ * Qui lit le document. Par défaut, le modèle par l'API (le workflow, payant). En séance (`--session`), la lecture
+ * est faite dans une session de Claude Code : le script dépose le PDF et sa lecture par Tesseract dans
+ * `.cache/lecture-session/<commune>/`, la session écrit à côté `<id>.reponse.json` au format de `Reponse`, en
+ * suivant `CONSIGNE`, et une seconde passe la reprend. Dans les deux cas, la réponse passe par les mêmes
+ * contrôles (`controler`, `seanceVerifiee`) : un chiffre ou une date absents de Tesseract sont retirés, un nom
+ * de personne aussi.
+ */
+export interface Lecteur {
+  /** Les octets déjà déposés, pour ne pas télécharger deux fois. */
+  octets?: (code: string, url: string) => Uint8Array | undefined;
+  /** La lecture de Tesseract déjà faite, pour ne pas la refaire. */
+  ocr?: (code: string, url: string) => string[] | undefined;
+  /** La réponse, ou `null` si elle n'est pas encore écrite (le document attend la session). */
+  lire: (o: { octets: Uint8Array; url: string; code: string; pagesOcr: string[]; dire: (m: string) => void }) => Promise<{ r: z.infer<typeof Reponse>; cout: number; modele: string } | null>;
+}
+
+export const SESSION = join(RACINE, '.cache', 'lecture-session');
+const baseSession = (code: string, url: string) => join(SESSION, code, idDe(url));
+
+export const lecteurSession: Lecteur = {
+  octets: (code, url) => (existsSync(`${baseSession(code, url)}.pdf`) ? new Uint8Array(readFileSync(`${baseSession(code, url)}.pdf`)) : undefined),
+  ocr: (code, url) => (existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
+  lire: async ({ octets, url, code, pagesOcr }) => {
+    const base = baseSession(code, url);
+    if (existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
+    mkdirSync(join(SESSION, code), { recursive: true });
+    writeFileSync(`${base}.pdf`, octets);
+    writeFileSync(`${base}.url`, url + '\n');
+    writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
+    writeFileSync(`${base}.ocr.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    return null;
+  },
+};
+
+/** Retire les fichiers de séance d'un document lu et versé. */
+export function nettoyerSession(code: string, url: string) {
+  const base = baseSession(code, url);
+  for (const ext of ['.pdf', '.url', '.ocr.json', '.ocr.txt', '.reponse.json']) rmSync(base + ext, { force: true });
+}
+
+const lecteurApi = (modele: string): Lecteur => ({
+  lire: async ({ octets, dire }) => {
+    const { zodOutputFormat } = await import('@anthropic-ai/sdk/helpers/zod');
+    const prix = PRIX[modele];
+    if (!prix) throw new Error(`Modèle « ${modele} » sans prix connu : ajoutez-le à PRIX.`);
+    const rep = await appelerApi((client) => client.messages.parse({
     model: modele,
     max_tokens: 16000,
     system: CONSIGNE,
@@ -500,10 +568,20 @@ export async function lireDocument(url: string, code: string, modele: string, di
     ],
     output_config: { format: zodOutputFormat(Reponse), effort: 'low' },
   }), dire);
-  const u = rep.usage;
-  const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
-  if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`${url} : réponse inutilisable (${rep.stop_reason}).`);
-  const r = rep.parsed_output;
+    const u = rep.usage;
+    const cout = ((u.input_tokens + (u.cache_creation_input_tokens ?? 0) * 1.25) * prix[0] + u.output_tokens * prix[1]) / 1e6;
+    if (rep.stop_reason !== 'end_turn' || !rep.parsed_output) throw new Error(`réponse inutilisable (${rep.stop_reason}).`);
+    return { r: rep.parsed_output, cout, modele };
+  },
+});
+
+export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array, lecteur: Lecteur = lecteurApi(modele)): Promise<DocumentLu | null> {
+  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url);
+  const pagesOcr = lecteur.ocr?.(code, url) ?? ocr(octets);
+  const lu = await lecteur.lire({ octets, url, code, pagesOcr, dire });
+  if (!lu) return null;
+  const { r, cout } = lu;
+  modele = lu.modele;
   const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
   const seance = seanceVerifiee(r.seance, pagesOcr);
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
@@ -528,9 +606,11 @@ export async function lireDocument(url: string, code: string, modele: string, di
 export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ? e.message : String(e));
 
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
-export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>()): Promise<number> {
+export async function lire(codes: string[], plafond: number, limite: number, modele: string, dire: (m: string) => void, deja = new Set<string>(), lecteur?: Lecteur): Promise<number> {
   let depense = 0;
   let lus = 0;
+  /** En séance : les documents déposés pour la session, qui attendent leur réponse. */
+  let attente = 0;
   for (const code of codes) {
     const c = COMMUNES[code];
     if (!c) {
@@ -599,7 +679,12 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         continue;
       }
       try {
-        const d = await lireDocument(url, code, modele, dire, new Uint8Array(readFileSync(join(versement, nom))));
+        const d = await lireDocument(url, code, modele, dire, new Uint8Array(readFileSync(join(versement, nom))), lecteur);
+        if (!d) {
+          attente++;
+          continue;
+        }
+        if (lecteur === lecteurSession) nettoyerSession(code, url);
         writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
         rmSync(join(versement, nom));
         rmSync(source);
@@ -617,7 +702,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
     const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
-      if (depense >= plafond || lus >= limite) {
+      if (depense >= plafond || lus + attente >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
         return lus;
       }
@@ -626,7 +711,12 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
         return lus;
       }
       try {
-        const d = await lireDocument(url, code, modele, dire);
+        const d = await lireDocument(url, code, modele, dire, undefined, lecteur);
+        if (!d) {
+          attente++;
+          continue;
+        }
+        if (lecteur === lecteurSession) nettoyerSession(code, url);
         writeFileSync(join(dossier, `${d.id}.json`), JSON.stringify(d, null, 2) + '\n');
         depense += d.cout;
         lus++;
@@ -641,7 +731,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       await new Promise((ok) => setTimeout(ok, 1000));
     }
   }
-  dire(`Lecture finie : ${lus} documents, ${depense.toFixed(2)} $.`);
+  dire(`Lecture finie : ${lus} documents, ${depense.toFixed(2)} $${attente ? ` ; ${attente} déposés dans ${SESSION}, en attente de leur lecture en séance` : ''}.`);
   return lus;
 }
 
@@ -843,7 +933,12 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
             .filter(Boolean)
         : [],
     );
-    await lire(arg('communes', Object.keys(COMMUNES).join(',')).split(','), Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja);
+    const session = process.argv.includes('--session');
+    if (session) {
+      mkdirSync(SESSION, { recursive: true });
+      writeFileSync(join(SESSION, 'CONSIGNE.md'), CONSIGNE_SESSION);
+    }
+    await lire(arg('communes', Object.keys(COMMUNES).join(',')).split(','), session ? Infinity : Number(arg('plafond', '2')), Number(arg('limite', '1000')), modele, console.log, deja, session ? lecteurSession : undefined);
   }
   emettreDeliberationsLues(join(RACINE, 'public', 'territoires'), console.log);
 }
