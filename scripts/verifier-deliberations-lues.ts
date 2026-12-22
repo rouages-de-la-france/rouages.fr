@@ -110,6 +110,7 @@ ok(
 ok(
   seanceVerifiee('2024-02-01', ['JEUDI 1°’ FEVRIER 2024']) === '2024-02-01' &&
     seanceVerifiee('2024-03-01', ['du vendredi 1°" mars 2024']) === '2024-03-01' &&
+    seanceVerifiee('2019-10-01', ['CONSEIL MUNICIPAL du 1” octobre 2019']) === '2019-10-01' &&
     seanceVerifiee('2024-02-11', ['JEUDI 1°’ FEVRIER 2024']) === '',
   "« 1er » lu « 1° » par Tesseract vaut le premier du mois, et lui seul",
 );

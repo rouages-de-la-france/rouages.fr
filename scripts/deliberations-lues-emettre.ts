@@ -837,7 +837,7 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   const MOIS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
   const j = String(Number(m[3]));
   // « 1er » que Tesseract lit « 1° » : le petit « er » en exposant devient un degré.
-  const er = j === '1' ? '(?:er|°["”]?)?' : '(?:er)?';
+  const er = j === '1' ? '(?:er|[°"”]{1,2})?' : '(?:er)?';
   // « O5 juin » : un zéro lu comme la lettre O. « 25FÉVRIER 2026 », « OCTOBRE2017 » : une espace perdue.
   const enLettres = new RegExp(`\\b[0o]?${j}${er}\\s*${MOIS[Number(m[2]) - 1]}\\s*(?:${m[1]}|deux mil)`).test(texte);
   // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
