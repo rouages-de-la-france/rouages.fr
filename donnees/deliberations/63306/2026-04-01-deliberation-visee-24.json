@@ -1,0 +1,26 @@
+{
+  "id": "2026-04-01-deliberation-visee-24",
+  "url": "https://larochenoire.fr/wp-content/uploads/2026-04-01-Deliberation-visee-24.pdf",
+  "sha256": "f445fea07927f6e6f9912369b3fbad1cfeefd8d392d50ff9fe152dd4776f8f83",
+  "nature": "proces-verbal",
+  "seance": "2026-04-01",
+  "lu": "2026-12-22",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026-24",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-24 : porte sur une personne, compté sans objet ni résumé",
+    "2026-24 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
