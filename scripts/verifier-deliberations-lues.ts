@@ -5,7 +5,10 @@
  *
  * `npm run verifier-deliberations-lues`
  */
-import { COMMUNES, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, nomsDu, pdfsDe, reunir, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -186,6 +189,20 @@ ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pd
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
+
+// Deux documents de même nom dans deux dossiers de téléversement : chacun son identifiant, et celui qui est déjà rangé garde le sien.
+{
+  const a = 'https://x.fr/wp-content/uploads/2023/06/Liste-des-deliberations.pdf';
+  const b = 'https://x.fr/wp-content/uploads/2024/12/Liste-des-deliberations.pdf';
+  const seul = 'https://x.fr/wp-content/uploads/2024/12/PV-du-5-juin.pdf';
+  const vide = mkdtempSync(join(tmpdir(), 'delib-'));
+  departager([a, b, seul], vide);
+  ok(idDe(a) !== idDe(b) && idDe(a).startsWith('liste-des-deliberations-') && idDe(seul) === 'pv-du-5-juin', 'deux documents de même nom ont chacun leur identifiant');
+  const range = mkdtempSync(join(tmpdir(), 'delib-'));
+  writeFileSync(join(range, 'liste-des-deliberations.json'), JSON.stringify({ url: b }));
+  departager([a, b, seul], range);
+  ok(idDe(b) === 'liste-des-deliberations' && idDe(a) !== idDe(b), 'le document déjà rangé sous le nom seul le garde');
+}
 
 if (echecs) {
   console.error(`\n${echecs} contrôle(s) en échec.`);

@@ -340,7 +340,30 @@ export function pdfsDe(html: string, base: string): string[] {
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
   const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
-  return plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
+  const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
+  const suffixe = SUFFIXES.get(url);
+  return suffixe ? `${base}-${suffixe}` : base;
+}
+
+/**
+ * Les documents d'une commune dont le nom de fichier en recouvre un autre (« liste-des-deliberations.pdf » dans
+ * deux dossiers de téléversement) : leur identifiant prend un suffixe tiré de l'adresse. Celui qui est déjà rangé
+ * sous le nom seul le garde, pour n'être pas relu.
+ */
+const SUFFIXES = new Map<string, string>();
+export function departager(urls: string[], dossier: string) {
+  const groupes = new Map<string, string[]>();
+  for (const u of urls) {
+    SUFFIXES.delete(u);
+    const id = idDe(u);
+    groupes.set(id, [...(groupes.get(id) ?? []), u]);
+  }
+  for (const [id, membres] of groupes) {
+    if (membres.length < 2) continue;
+    const fichier = join(dossier, `${id}.json`);
+    const garde = existsSync(fichier) ? (JSON.parse(readFileSync(fichier, 'utf8')) as { url?: string }).url : undefined;
+    for (const u of membres) if (u !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
+  }
 }
 
 /** La lecture de Tesseract, page par page, en mémoire seulement. */
@@ -527,12 +550,18 @@ export interface Lecteur {
 export const SESSION = join(RACINE, '.cache', 'lecture-session');
 const baseSession = (code: string, url: string) => join(SESSION, code, idDe(url));
 
+/** Le dépôt de séance est-il bien celui de cette adresse ? */
+const deposeDe = (code: string, url: string) => {
+  const base = baseSession(code, url);
+  return existsSync(`${base}.url`) && readFileSync(`${base}.url`, 'utf8').trim() === url;
+};
+
 export const lecteurSession: Lecteur = {
-  octets: (code, url) => (existsSync(`${baseSession(code, url)}.pdf`) ? new Uint8Array(readFileSync(`${baseSession(code, url)}.pdf`)) : undefined),
-  ocr: (code, url) => (existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
+  octets: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.pdf`) ? new Uint8Array(readFileSync(`${baseSession(code, url)}.pdf`)) : undefined),
+  ocr: (code, url) => (deposeDe(code, url) && existsSync(`${baseSession(code, url)}.ocr.json`) ? JSON.parse(readFileSync(`${baseSession(code, url)}.ocr.json`, 'utf8')) : undefined),
   lire: async ({ octets, url, code, pagesOcr }) => {
     const base = baseSession(code, url);
-    if (existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
+    if (deposeDe(code, url) && existsSync(`${base}.reponse.json`)) return { r: Reponse.parse(JSON.parse(readFileSync(`${base}.reponse.json`, 'utf8'))), cout: 0, modele: 'session' };
     mkdirSync(join(SESSION, code), { recursive: true });
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
@@ -699,6 +728,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       continue;
     }
     if (malgre) dire(`${code} : le robots.txt refuse ${refus} ; pages déclarées lues malgré tout — ${c.malgreRobots}`);
+    departager(documents, dossier);
     const nouveaux = documents.filter((u) => !existsSync(join(dossier, `${idDe(u)}.json`)) && !deja.has(`${code}/${idDe(u)}`));
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
     for (const url of nouveaux) {
