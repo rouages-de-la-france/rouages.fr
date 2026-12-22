@@ -95,7 +95,9 @@ ok(
 );
 ok(
   lisible('Le conseil municipal, après en avoir délibéré, décide à l’unanimité des membres présents et représentés de voter le budget de la commune pour l’année et autorise le maire à signer les pièces du dossier') &&
-    !lisible('PAL FR NIdSINNEIS SIOSUI on AN Hans SoSuoex Tu STOZ un IY InS AL ALININYNN Se ne ng SjeUU esue uoneqoiddy zz euuY LIWYAIHI NVIIYI Wepen ANS AH I E GU P HE AOPIA SUUY LINH NVIIV ALININVNN NOILVIOHddY quanou'),
+    !lisible('PAL FR NIdSINNEIS SIOSUI on AN Hans SoSuoex Tu STOZ un IY InS AL ALININYNN Se ne ng SjeUU esue uoneqoiddy zz euuY LIWYAIHI NVIIYI Wepen ANS AH I E GU P HE AOPIA SUUY LINH NVIIV ALININVNN NOILVIOHddY quanou') &&
+    !lisible('= F = = = Z 3 5 = ü © © Z 5 Y a Qu LU PA =! | 2 < 2 2 FF m © (e] < = = = u ui un © £o Ô = | ou | ou | ou | ou | vu sus eus LA — U v ne Lu [°] © Lu L 4 = £ > n n Lu Lu N N LU Li œ œŒ © [o) 2 À Ë ai Z 35 3 [es O à & Z Q W X K') &&
+    lisible('Page 3'),
   'une page lue à l’envers se reconnaît',
 );
 ok(

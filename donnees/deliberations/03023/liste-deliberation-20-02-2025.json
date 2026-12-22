@@ -3,81 +3,57 @@
   "url": "https://www.ville-bellerive-sur-allier.fr/wp-content/uploads/2025/02/LISTE_DELIBERATION_20_02_2025.pdf",
   "sha256": "a5d8b075d4e927f958e986acffa1ca396d16a77e96ec20d92513f58796ccfbe1",
   "nature": "liste",
-  "seance": "",
+  "seance": "2025-02-20",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
   "pages": 1,
   "deliberations": [
     {
-      "numero": "2",
-      "objet": "",
-      "famille": 6,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    },
-    {
       "numero": "3",
-      "objet": "",
-      "famille": 7,
+      "objet": "Rénovation énergétique – Appel à projets « ACTEE » - AMO Contrat de Performance Energétique",
+      "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
     {
-      "numero": "",
-      "objet": "",
+      "numero": "4",
+      "objet": "Travaux 2025 – Subvention Conseil départemental de l’Allier - Reconquête des Centres-Villes Centres-Bourgs - Halle de la place de la Source intermittente",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Travaux 2025 – Subvention DETR - Dispositif 6.1 « Construction ou gros entretien d’équipements communaux » - Halle de la place de la Source intermittente",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
     {
-      "numero": "",
-      "objet": "",
+      "numero": "6",
+      "objet": "Travaux 2025 – Subvention DETR - Dispositif 1.5 « Mobilité durable » - Piste cyclable",
       "famille": 6,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     },
     {
       "numero": "7",
-      "objet": "",
+      "objet": "Cession des parcelles cadastrées AH 712 et 713 situées Chemin des Tribles",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     }
   ],
-  "ecartes": [
-    "2 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "3 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "3 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "4 : numéro absent de la lecture de Tesseract, retiré",
-    "4 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "4 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "5 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "5 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "6 : numéro absent de la lecture de Tesseract, retiré",
-    "6 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "6 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "7 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "7 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "date de séance 2025-02-20 absente de la lecture de Tesseract, retirée"
-  ]
+  "ecartes": []
 }

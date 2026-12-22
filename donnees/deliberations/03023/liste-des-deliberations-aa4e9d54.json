@@ -3,7 +3,7 @@
   "url": "https://www.ville-bellerive-sur-allier.fr/wp-content/uploads/2026/11/LISTE-DES-DELIBERATIONS.pdf",
   "sha256": "61c203251052b24a41c888111e715763cef4b53e7720db9274f1861d8a2d0ca7",
   "nature": "liste",
-  "seance": "",
+  "seance": "2026-11-24",
   "lu": "2026-12-22",
   "modele": "session",
   "cout": 0,
@@ -11,17 +11,13 @@
   "deliberations": [
     {
       "numero": "2",
-      "objet": "",
+      "objet": "Vente des parcelles cadastrées AY n°796, 797 et 798",
       "famille": 2,
       "resume": "",
-      "resultat": "non_indique",
+      "resultat": "unanimite",
       "voix": null,
       "page": 1
     }
   ],
-  "ecartes": [
-    "2 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "2 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
-    "date de séance 2026-11-24 absente de la lecture de Tesseract, retirée"
-  ]
+  "ecartes": []
 }

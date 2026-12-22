@@ -269,19 +269,16 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les comptes rendus du conseil', 'les listes des délibérations'],
     garder: /\/(?![^/]*convoc)[^/]*(d[ée]lib|rendu|r[ée]sum[ée]|cm\s|conseil|DOC130924)[^/]*$|\/\d[^/]*\.pdf$/i,
   },
-  // Commentry : listes des délibérations sur neuf pages, procès-verbaux depuis 2022 sur deux.
+  // Commentry : comptes rendus et listes des délibérations depuis 2015, sur neuf pages. Les procès-verbaux
+  // « complets » et deux listes de 2026 joignent toutes les annexes (de 77 à 1 616 pages) : ils ne sont pas lus.
   '03082': {
     site: 'https://commentry.fr',
-    pages: [
-      ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map(
-        (n) =>
-          `/ma-ville/vie-municipale/conseils-municipaux/listes-des-deliberations-du-conseil-municipal/?jsf=jet-engine:delib&pagenum=${n}`,
-      ),
-      ...[1, 2].map(
-        (n) => `/ma-ville/vie-municipale/conseils-municipaux/proces-verbaux-du-conseil-municipal/?jsf=jet-engine:listing-actes&pagenum=${n}`,
-      ),
-    ],
-    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    pages: [1, 2, 3, 4, 5, 6, 7, 8, 9].map(
+      (n) =>
+        `/ma-ville/vie-municipale/conseils-municipaux/listes-des-deliberations-du-conseil-municipal/?jsf=jet-engine:delib&pagenum=${n}`,
+    ),
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations'],
+    garder: /\/(?![^/]*complet)[^/]*$/i,
   },
   // Busset : listes et procès-verbaux de 2026, sur le site propre de la commune (busset03.fr) ; l'ordre du jour et
   // les délibérations d'approbation des procès-verbaux (« document principal ») ne sont pas lus.
@@ -291,6 +288,146 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les listes des délibérations', 'les procès-verbaux'],
     garder: /\/(?![^/]*(ordre-du-jour|document.principal))[^/]*$/i,
   },
+  // Relevé du 22 décembre 2026, quatrième série : aucun robots.txt n'y refuse ces pages, PDF liés directement.
+  // Cosne-d'Allier : procès-verbaux depuis avril 2025.
+  '03084': {
+    site: 'https://www.cosnedallier.fr',
+    pages: ['/comptes-rendus-2/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Bourbon-l'Archambault : procès-verbaux depuis 2023. Les noms de fichiers sont des empreintes, sans date.
+  '03036': {
+    site: 'https://www.bourbonlarchambault.com',
+    pages: ['/compte-rendu'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Lurcy-Lévis : comptes rendus et procès-verbaux depuis 2025. Le bulletin n'est pas lu.
+  '03155': {
+    site: 'https://lurcylevis.fr',
+    pages: ['/la-mairie/'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?![^/]*bulletin)[^/]*$/i,
+  },
+  // Huriel : procès-verbaux depuis septembre 2025. Les délibérations sont sur publis2low.adullact.org, dont le
+  // robots.txt refuse tous les robots : elles ne sont pas lues.
+  '03128': {
+    site: 'https://huriel.fr',
+    pages: ['/votre-mairie/le-conseil-municipal/documents-administratifs/'],
+    quoi: ['les procès-verbaux'],
+  },
+  // Domérat : listes et procès-verbaux, une page par année, une par séance en 2022. Les délibérations une à une
+  // (« del260303-01_… »), près de quatre cents fichiers, ne sont pas lues. La liste du 10 juillet 2025 s'appelle « Registre ».
+  '03101': {
+    site: 'https://www.domerat.fr',
+    pages: [
+      '/deliberation/conseils-municipaux-2026/',
+      '/deliberation/proces-verbaux-2026/',
+      '/deliberation/conseils-municipaux-2025/',
+      '/deliberation/proces-verbaux-2025/',
+      '/deliberation/conseils-municipaux-2024/',
+      '/deliberation/proces-verbaux-2024/',
+      '/deliberation/conseils-municipaux-2023/',
+      '/deliberation/proces-verbaux/',
+      '/deliberation/conseil-municipal-du-17-decembre-2022/',
+      '/deliberation/conseil-municipal-du-22-octobre-2022/',
+      '/deliberation/conseil-municipal-du-8-juin-2022/',
+    ],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(liste|pv|proces|registre)[^/]*$/i,
+  },
+  // Prémilhat : comptes rendus et procès-verbaux depuis 2024.
+  '03211': {
+    site: 'https://www.premilhat.fr',
+    pages: ['/proces-verbaux'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+  },
+  // Saint-Victor : comptes rendus de 2021 à février 2022, puis de 2026. Les fichiers sont numérotés ; le 277, au
+  // menu de toutes les pages, est une fiche sur le budget.
+  '03262': {
+    site: 'https://www.saint-victor.org',
+    pages: ['/pp-p-v-des-seances-du-c-m.html'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!277\.pdf)[^/]*$/i,
+  },
+  // Cérilly : comptes rendus depuis 2018. Les listes de concessions du cimetière et les tarifs, sur la même page, ne
+  // sont pas lus.
+  '03048': {
+    site: 'https://mairiecerilly.fr',
+    pages: ['/la-mairie/'],
+    quoi: ['les comptes rendus du conseil'],
+    garder: /\/(compte|cr|pv-seance)[^/]*$/i,
+  },
+  // Montmarault : procès-verbaux depuis 2020, quatre listes. Les quinze comptes rendus de 2020 à 2022, dont deux sous
+  // un nom de numériseur, doublent le procès-verbal de la même séance et ne sont pas lus.
+  '03186': {
+    site: 'https://www.montmarault.fr',
+    pages: ['/comptes-rendus-du-conseil-mairie-montmarault-allier'],
+    quoi: ['les procès-verbaux', 'les listes des délibérations'],
+    garder: /\/(?!\d+-(CR-|Compte-rendu|doc008917|doc005610))[^/]*$/i,
+  },
+  // Souvigny : procès-verbaux depuis 2023. Une délibération isolée de 2022 n'est pas lue.
+  '03275': {
+    site: 'https://souvigny.fr',
+    pages: ['/mairie-et-services/'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?!delib)[^/]*$/i,
+  },
+  // Avermes : comptes rendus et procès-verbaux depuis 2013. Les « délibérations » de chaque séance depuis 2023 sont des
+  // recueils (14 Mo pour les deux mesurés) : seuls les procès-verbaux sont lus, comme à Gannat. Le bulletin non plus.
+  '03013': {
+    site: 'https://www.avermes.fr',
+    pages: ['/la-mairie/le-conseil-municipal/les-comptes-rendus.html'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?![^/]*(d[ée]lib[ée]ration|bulletin))[^/]*$/i,
+  },
+  // Le Donjon : comptes rendus de 2020 à avril 2022, puis listes et procès-verbaux depuis juillet 2022. La seconde page
+  // publie aussi les arrêtés et les autorisations d'urbanisme, au nom des demandeurs : le motif ne nomme donc que ce
+  // qui est lu. Neuf listes et procès-verbaux portent un nom de numériseur (« DOC100826.pdf »), relevés un à un.
+  '03103': {
+    site: 'https://www.mairie-le-donjon.fr',
+    pages: ['/le-bulletin-municipal-et-les-comptes-rendus-du-conseil', '/publicite-actes-administratifs'],
+    quoi: ['les comptes rendus du conseil', 'les listes des délibérations et les procès-verbaux'],
+    garder:
+      /\/[^/]*(compte-rendu|liste|pv (?:du |approuv|definitif|\d)|proc[^/]*verbal|DOC(100826(-002)?|240426|150425-001|060225(-001)?|300426|180825|030725)\.pdf)[^/]*$/i,
+  },
+  // Chantelle : comptes rendus et procès-verbaux depuis 2022. Celui du 28 mars 2025 est déposé deux fois.
+  '03053': {
+    site: 'https://www.chantelle-bourbonnais.fr',
+    pages: ['/cm-conseil-municipal-allier-03'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!1743672657-)[^/]*$/i,
+  },
+  // Broût-Vernet (IntraMuros) : listes et procès-verbaux depuis 2024. Les titres des pages ne suivent pas les années :
+  // « 2023 » porte 2024, « 2025-1 » porte janvier et février 2026. Les délibérations une à une ne sont pas lues.
+  '03043': {
+    site: 'https://www.brout-vernet.fr',
+    pages: [
+      '/page/conseils-municipaux-2026',
+      '/page/conseils-municipaux-2025-1',
+      '/page/conseils-municipaux-2025',
+      '/page/conseils-municipaux-2023',
+    ],
+    quoi: ['les listes des délibérations', 'les procès-verbaux'],
+    garder: /\/(\d{4}-\d\d-\d\d-)?(pv|listes?)_[^/]*$/i,
+  },
+  // Bessay-sur-Allier : comptes rendus et procès-verbaux depuis 2025. Les délibérations de quatre séances de 2025, déjà
+  // dites par leur compte rendu, et la seconde copie du procès-verbal du 5 novembre 2025 ne sont pas lues.
+  '03025': {
+    site: 'https://mairie-bessay-sur-allier.fr',
+    pages: ['/mairie/'],
+    quoi: ['les comptes rendus et procès-verbaux du conseil'],
+    garder: /\/(?!2025\/12\/pv-reunion)\d{4}\/\d\d\/(cr|pv|compte|liste)[^/]*$/i,
+  },
+  // Neuilly-le-Réal : comptes rendus depuis 2020 ; neuillylereal.fr n'est qu'un cadre vers ce site.
+  '03197': {
+    site: 'https://neuillylereal.wordpress.com',
+    pages: ['/2021/07/01/conseils-municipaux/'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Pas encore : Tronget répond 403 dès le robots.txt. Désertines ne répond pas d'ici. Néris-les-Bains lie presque
+  // tous ses actes sur Google Drive, puis depuis juin 2025 sur publis2low.adullact.org, dont le robots.txt refuse tous
+  // les robots. Le site du Montet est en construction. Jaligny-sur-Besbre n'a pas d'acte du conseil sur les pages lues
+  // (constaté le 22 décembre 2026).
   // Pas encore : Ébreuil publie par un partage Nextcloud dont le robots.txt refuse tout et dont les pages se
   // remplissent par script ; Billezois ne répond pas d'ici. Laprugne, Châtelus, Le Mayet-d'École, Saint-Prix,
   // Droiturier, Andelaroche, Servilly, Périgny et Bost n'ont pas de site qui publie ses délibérations ; Lavoine
@@ -515,6 +652,9 @@ export function departager(urls: string[], dossier: string) {
   }
 }
 
+/** Au-delà, ce n'est plus un procès-verbal mais un recueil avec ses annexes : jusqu'à 1 616 pages à Commentry. */
+const PAGES_MAX = 120;
+
 /** Un seul fil par page : à plusieurs communes lues à la fois, les fils de Tesseract se disputent les processeurs. */
 const tesseract = (image: string, mode: string) =>
   execFileSync('tesseract', [image, '-', '-l', 'fra', '--psm', mode], {
@@ -524,11 +664,16 @@ const tesseract = (image: string, mode: string) =>
     env: { ...process.env, OMP_THREAD_LIMIT: '1' },
   });
 
-/** Un texte en français a ses petits mots ; une page lue à l'envers n'en a presque pas. Une page presque vide passe. */
-export function lisible(page: string): boolean {
+/** La part des petits mots du français dans une page : un cinquième à un tiers d'un texte, presque rien d'une page
+ * lue à l'envers. « à » ne compte pas : c'est aussi ce que Tesseract voit dans le bruit. */
+export function petitsMots(page: string): number {
   const mots = page.toLowerCase().split(/[^a-zà-ÿ]+/).filter(Boolean);
-  if (mots.length < 30) return true;
-  return mots.filter((m) => /^(de|du|des|la|le|les|et|à|au|en|un|une|par|pour)$/.test(m)).length / mots.length >= 0.05;
+  return mots.filter((m) => /^(de|du|des|la|le|les|et|au|en|un|une|par|pour)$/.test(m)).length / Math.max(1, mots.length);
+}
+
+/** Une page presque vide passe. */
+export function lisible(page: string): boolean {
+  return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
 /** La lecture de Tesseract, page par page, en mémoire seulement. */
@@ -536,6 +681,8 @@ export function ocr(octets: Uint8Array): string[] {
   const dossier = mkdtempSync(join(tmpdir(), 'delib-'));
   try {
     writeFileSync(join(dossier, 'd.pdf'), octets);
+    const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
+    if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
     execFileSync('pdftoppm', ['-r', '300', '-gray', '-png', join(dossier, 'd.pdf'), join(dossier, 'p')]);
     return readdirSync(dossier)
       .filter((f) => f.endsWith('.png'))
@@ -543,9 +690,9 @@ export function ocr(octets: Uint8Array): string[] {
       .map((f) => {
         const page = tesseract(join(dossier, f), '4');
         if (lisible(page)) return page;
-        // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens.
+        // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
         const redressee = tesseract(join(dossier, f), '1');
-        return lisible(redressee) ? redressee : page;
+        return petitsMots(redressee) > petitsMots(page) ? redressee : page;
       });
   } finally {
     rmSync(dossier, { recursive: true, force: true });
