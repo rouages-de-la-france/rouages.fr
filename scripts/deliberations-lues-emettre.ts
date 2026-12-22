@@ -187,6 +187,25 @@ export const COMMUNES: Record<string, { site: string; pages: string[]; quoi: str
     quoi: ['les délibérations et les procès-verbaux'],
     garder: /\/(?![^/]*administration)[^/]*$/i,
   },
+  // Seuillet : procès-verbaux depuis 2021, ceux de l'année sur l'accueil, les autres sur une page d'archives par
+  // année. Le magazine municipal et l'autorisation de programme, publiés à côté, ne sont pas lus.
+  '03273': {
+    site: 'https://seuillet.fr',
+    pages: ['/', '/archives-2025/', '/archives-2024/', '/archives-2023-2/', '/archives-2022/', '/archives-2021/'],
+    quoi: ['les procès-verbaux'],
+    garder: /\/(?![^/]*(leptitmag|ap20))[^/]*$/i,
+  },
+  // Serbannes : une page par séance, de 2021 à avril 2022 ; rien depuis.
+  '03271': {
+    site: 'https://www.serbannes.fr',
+    pages: ['/page/cm2', '/page/cm4', '/page/cm07072021', '/page/cm03092021', '/page/cm24112021', '/page/cm_1', '/page/cm_2'],
+    quoi: ['les comptes rendus du conseil'],
+  },
+  // Pas encore : Saint-Germain-des-Fossés et Charmeil ne lient pas leurs PDF depuis la page du conseil, mais
+  // renvoient à une page par document, qui n'a pas non plus de lien vers le PDF (Saint-Germain l'affiche par un
+  // script, Charmeil n'en montre que la vignette). Cognat-Lyonne (Akamai) oppose une barrière
+  // technique ; Hauterive et Saint-Pont ne répondent pas d'ici (constaté le 22 décembre 2026), Saint-Rémy-en-Rollat
+  // affiche une erreur de base de données.
   // Pas encore : Cusset publie des procès-verbaux signés et scannés de 66 à 98 pages, à lire quand le coût des
   // autres sera connu. Vichy montre des dossiers Google Drive, sans lien vers un PDF. Arronnes (Cloudflare),
   // Busset et Billy (Akamai) opposent une barrière technique, qu'on ne franchit pas.
