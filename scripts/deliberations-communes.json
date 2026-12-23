@@ -1909,6 +1909,7 @@
   ],
   "garder": "/(CM|CR|D.{1,2}lib)[^/]*$",
   "sansLien": [
+   "CR_CM_28_Septembre_2017",
    "CR_CM_22_mai_2014",
    "CR_CM_28_avril_2014",
    "CR_CM_20_Juin_2014",
@@ -2661,6 +2662,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Conseil-municipal-du-10-04-2018",
+   "Conseil-municipal-du-02-12-2016",
    "Conseil-municipal-du-10-02-2015",
    "Conseil-municipal-du-16-10-2015",
    "Conseil-municipal-du-05-06-2018",
@@ -2769,6 +2772,7 @@
   ],
   "note": "remonte à 2008",
   "sansLien": [
+   "Conseil-Municipal-du-15.12.2025-PDF-297-Ko",
    "COMPTE-RENDU-REUNION-CM-10.07.2020-n1",
    "COMPTE-RENDU-REUNION-CM-25.06.2020",
    "Conseil-Municipal-du-26.02.2025-PDF-151-Ko",
@@ -3715,6 +3719,18 @@
   "fiches": "^/fr/rp/955359/",
   "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, sur un serveur dont le robots.txt refuse les téléchargements à tous les robots : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 22 décembre 2026.",
   "sansLien": [
+   "1261772",
+   "1061287",
+   "1631634",
+   "868169",
+   "939959",
+   "1293661",
+   "1024644",
+   "1135953",
+   "1106100",
+   "939965",
+   "1024646",
+   "1444314",
    "1941596",
    "2054991",
    "1313573",
@@ -4689,7 +4705,10 @@
    "les comptes rendus et les listes annuelles des délibérations"
   ],
   "garder": "/(?![^/]*(bulletin|piece-jointe))[^/]*$",
-  "note": "les fichiers « PIECE-JOINTE » datés d'une séance sont écartés : plusieurs ont été mis en ligne avant la séance, ce sont sans doute des convocations"
+  "note": "les fichiers « PIECE-JOINTE » datés d'une séance sont écartés : plusieurs ont été mis en ligne avant la séance, ce sont sans doute des convocations",
+  "sansLien": [
+   "CR-CM-31-03-2021"
+  ]
  },
  "42227": {
   "site": "https://www.saintgeorgesencouzan.fr/",
@@ -4725,7 +4744,11 @@
   "quoi": [
    "les documents des séances du conseil"
   ],
-  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes"
+  "note": "noms de fichiers illisibles (identifiants) : le tri n'a pas pu se faire, la page peut contenir aussi des ordres du jour ou des annexes",
+  "sansLien": [
+   "c8e7fd11-9fee-49a3-af5f-b9988f054a7f",
+   "decadc76-d34e-4eda-bebb-223d7b786c50"
+  ]
  },
  "42233": {
   "site": "http://www.st-haon-le-vieux.fr/",
@@ -4948,6 +4971,7 @@
   "garder": "/(?![^/]*(Fiche-Renseign|FlashInfos|Deliberation))[^/]*$",
   "note": "depuis juillet 2024, la page des comptes rendus ne donne plus que « Le San Mya Infos », qui semble avoir pris la place du compte rendu : à vérifier à la première lecture",
   "sansLien": [
+   "CR-STMD-20210702",
    "202505_LeSanMyaInfos"
   ]
  },
@@ -4963,6 +4987,7 @@
   ],
   "garder": "/(?![^/]*(ccas|liste(?!-des-deliberations-du-8-decembre-2026)|CM-juillet-2022))[^/]*$",
   "sansLien": [
+   "Compte_rendu_Conseil_municipal_16_juin_2020",
    "Pv-11-10-2022"
   ]
  },
@@ -5232,6 +5257,16 @@
   "garder": "/(PV[-_](?!SIVU|SER|approuve)|2\\d{3}-Proces-verbal|Proces-verbal-(du-CM|CM-du-(20-03|5-fevrier))|Liste-des-deliberations-examinees-en-conseil-municipal-du-(22-fevrier-2023|16-decembre-2026))[^/]*$",
   "note": "une page par séance ; liste des délibérations gardée pour les séances du 22 février 2023 et du 16 décembre 2026, sans procès-verbal ; la page « 17 novembre 2025 » porte la séance du 17 décembre 2025, « 11 novembre 2024 » celle du 13, « 22 mai 2023 » celle du 10",
   "sansLien": [
+   "PV_2022_06_29_CM-valide-signe",
+   "PV-CM-du-25-septembre-2024-approuve",
+   "Proces-verbal-CM-du-5-fevrier-2025-signe",
+   "PV-du-CM-du-17-decembre-2025-signe",
+   "PV-CM-du-18-decembre-2024-valide",
+   "PV-du-CM-du-4-novembre-2026-signe",
+   "PV-CM-13-mai-2026-signe",
+   "Proces-verbal-du-CM-du-30-septembre-2026-signe",
+   "PV-du-CM-du-13-novembre-2024-approuve",
+   "PV-du-CM-du-4-fevrier-2026-signe-1",
    "PV_2022_09_21_CM-valide-signe"
   ]
  },
@@ -6359,6 +6394,11 @@
   "garder": "/(pv-|ld-2026-03-12)[^/]*$",
   "note": "de la seconde page, seule la séance du 12 mars 2026, sans procès-verbal",
   "sansLien": [
+   "pv-2020-09-23",
+   "pv-2020-11-04",
+   "pv-2020-06-26",
+   "pv-2020-07-21",
+   "pv-2021-01-08",
    "pv-2023-06-09",
    "pv-2026-03-20",
    "pv-2022-12-12",
@@ -6718,6 +6758,7 @@
   "garder": "/(?![^/]*(arr.{1,2}t|-AR-|Avis|discours-1))[^/]*$",
   "note": "deux numérisations d'avril 2021 sans titre, gardées d'après leur place parmi les comptes rendus",
   "sansLien": [
+   "CR-du-Conseil-Municipal-du-9-juillet-2020",
    "20210430081041",
    "004-Compte-rendu-du-CM-du-07.07.22",
    "003-Compte-rendu-CM-du-15.04.22",
@@ -6848,6 +6889,36 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "2015 02 17 compte rendu délibérations",
+   "2020.07.07 CRDL",
+   "002 CM du 18 02 25 - CRDL",
+   "2022-11-08_CM_CRDL",
+   "CM 2014_04_15 Compte rendu délibérations",
+   "2022-09-27_CM_CRDL",
+   "23 02 2016 compte rendu des délibérations",
+   "2019-02-05_CRDL",
+   "23 06 2015 compte rendu délibérations",
+   "CM 13 04 2021 - Compte-rendu des délibérations",
+   "CM du 27 06 23 Compte-rendu des délibérations",
+   "002 CM du 19 12 24 - CRDL",
+   "Compte-rendu_Conseil_Municipal",
+   "2021-11-23 CM CRDL",
+   "Compte-rendu_des délibérations Conseil_Municipal 24 09 19",
+   "15 11 2016 - Compte rendu des délibérations",
+   "2022-06-07_CM_CRDL",
+   "002 CM du 13 02 24 - CRDL",
+   "2017-09-26 Compte rendu_délibérations",
+   "CM du 24 09 24 - Compte-rendu des deliberations",
+   "CR CM 12 04 22 - Compte rendu des délibérations",
+   "CM 21 09 21 - Compte-rendu des délibérations",
+   "2023-04-04_CM_CRDL",
+   "2021-06-30 CRDL",
+   "CM 2014_11_18 Compte rendu délibérations",
+   "22 09 2015 compte rendu délibérations",
+   "2021-12-14 CM CRDL",
+   "002 CM du 23 09 25 - CRDL",
+   "002 CM du 24 06 25 - CRDL",
+   "2017 04 11 Compte-rendu_délibérations",
    "CM 2014_09_30 Compte rendu délibérations",
    "05 04 2016 compte rendu des délibérations",
    "13 12 2016 Compte-rendu des délibérations",
@@ -7020,6 +7091,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "20171129110110cm-2017-06-30",
    "201503101702202014-12-09-1",
    "2015010709592914-11-07-3",
    "20150817183746cr-cm-17-06-15",
@@ -7655,7 +7727,12 @@
    "le procès-verbal du 21 avril 2026"
   ],
   "garder": "/CM-[\\d-]+-(Proces-verbal(-1)?|PV)\\.pdf$",
-  "note": "une page par séance, de juillet 2022 à septembre 2026"
+  "note": "une page par séance, de juillet 2022 à septembre 2026",
+  "sansLien": [
+   "CM-2025-04-01-Proces-verbal",
+   "CM-2026-09-29-Proces-verbal",
+   "CM-2026-02-09-Proces-verbal"
+  ]
  },
  "63126": {
   "site": "https://www.lecrest.fr/",
@@ -7777,6 +7854,8 @@
   ],
   "garder": "/(?![^/]*(bulletin|BM-|d.{1,2}lib))[^/]*$",
   "sansLien": [
+   "PV_du_31_aout_20184635",
+   "CR-du-10.03.2023",
    "PV_du_23-05-20142202",
    "PV_du_27_avril_20181653",
    "PV_14_novembre_20154918",
@@ -8043,6 +8122,10 @@
   ],
   "garder": "/(?![^/]*(liste-des?-deliberations-du-(20-05|23-04)-2026))[^/]*$",
   "sansLien": [
+   "1744631687-CR-du-28-mars-2025",
+   "1705054355-CR-du-22-decembre-23",
+   "1734009833-CR-29-11-2024",
+   "1697811081-CR-du-13-10-2023",
    "1651753171-COMPTE-RENDU-15-04-2022",
    "1647955840-COMPTE-RENDU-du-25-02-22",
    "1633095925-COMPTE_RENDU_30_Juin-pdf",
@@ -8141,6 +8224,7 @@
   "garder": "/(?!0[1-5]-LISTE)(?!06-LISTES_DELIBERATIONS)(?!LISTE)[^/]*(?<!SEPT-22-PJ\\.pdf)$",
   "note": "Liste gardée pour la seule séance du 10 décembre 2026, sans procès-verbal ; les procès-verbaux nommés « 24_29_2026 » et « 05_12_2025 » semblent être ceux du 24 septembre 2026 et du 11 décembre 2025.",
   "sansLien": [
+   "CR_CM_2013-12-_0",
    "CR_CM_2008-07-_0",
    "CR_CM_2008-05-_0",
    "CR_CM_2009-10-_7",
@@ -8261,6 +8345,7 @@
   "garder": "/(?!\\d+-(Ordre|seance|delib)|(1773338214|1751293977|1744102581|1744102619|1734625772|1732289343|1731663540|1722871553|1720766351|1719561789|1744383974)-)[^/]*$",
   "note": "une vingtaine de fichiers sont des scans nommés par leur horodatage : ceux que leur place sur la page range parmi les procès-verbaux et les listes sont gardés, ceux du bloc des délibérations écartés",
   "sansLien": [
+   "1690897342-PV-09.06",
    "1680510172-PV-23-03-03",
    "1695040896-20230918152311174",
    "1731663068-PV--24-9-6",
@@ -8318,6 +8403,8 @@
   "garder": "/(?!\\d+-Liste-dcm-(?!du-11-12-2026))[^/]*$",
   "note": "Liste gardée pour la seule séance du 11 décembre 2026, sans procès-verbal.",
   "sansLien": [
+   "1797677893-PV-23-10-2026",
+   "1777965141-PV-03-04-2026",
    "1690442865-crcm_du_17-07-2020",
    "1690442804-crcm_du_12-06-2020",
    "1693820492-pvcm_du_05-08-2022",
@@ -8445,6 +8532,7 @@
   "garder": "/(?![^/]*(ordre-du-jour|8a575c5493|980411fe04|ff09900453|89a0002546|01526f62a1|16e0336136|4fb23e65a5))[^/]*$",
   "note": "fichiers sans nom : ceux qui ouvrent chaque séance, à la place de l'ordre du jour, sont écartés ; les autres sont gardés",
   "sansLien": [
+   "PV-31-03-25-HEMERA-signe",
    "PV-du-1er-juillet-2024"
   ]
  },
@@ -8466,6 +8554,7 @@
    "les comptes rendus et les listes des délibérations"
   ],
   "sansLien": [
+   "1604926738-CONSEIL-MUNICIPAL-23-OCTOBRE-2020",
    "1633686681-SEANCE-DU-28-MAI-2021"
   ]
  },
@@ -8582,6 +8671,7 @@
   ],
   "garder": "/(liste-d|pv-|cr-|cm-)[^/]*$",
   "sansLien": [
+   "CR-du-CM-du-03-fevrier-2022-VD",
    "PV-CM-05-02-26"
   ]
  },
@@ -8818,6 +8908,7 @@
   "garder": "/(PV |Proc.{1,2}s verbaux|Liste.*(05\\.11|17\\.12)\\.2026)[^/]*$",
   "note": "les procès-verbaux de 2020 à 2023 sont reliés par année, un seul fichier pour plusieurs séances ; listes gardées pour les seules séances sans procès-verbal",
   "sansLien": [
+   "PV Conseil Municipal du 25 juin 2026 - Approuvé le 24.09.2026 - Signé LT-CM",
    "PV Volvic 2021"
   ]
  },
@@ -9534,6 +9625,8 @@
   ],
   "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
   "sansLien": [
+   "20260504-proces-verbal-",
+   "20260112-proces-verbal-",
    "20260907-proces-verbal-",
    "20260706-proces-verbal-",
    "20260211-proces-verbal-"
@@ -11024,7 +11117,10 @@
    "le procès-verbal du 7 juillet 2026"
   ],
   "garder": "/PV[^/]*$",
-  "note": "une page par séance : deux séances seulement dans le lot"
+  "note": "une page par séance : deux séances seulement dans le lot",
+  "sansLien": [
+   "PV-23092026"
+  ]
  },
  "71050": {
   "site": "https://www.bourgvilain.fr/",
@@ -11517,6 +11613,7 @@
   ],
   "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$",
   "sansLien": [
+   "CR-CM-du-2020-07-10-affichage",
    "CR-CM-du-2021-03-04-affichage"
   ]
  },
@@ -11660,6 +11757,7 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "CM du 13 octobre 2025",
    "PV CM03 du 11-03-2024 V2",
    "PV CM 04 du 13 avril 2023 V2--",
    "CM du 8 décembre 2025",
@@ -12107,6 +12205,8 @@
   "garder": "/(?![^/]*senatoriales)[^/]*(proc[^/]*verbal|PV|compte-rendu|14-03-2024_liste|14\\.12\\.2026_feuillet)[^/]*$",
   "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal",
   "sansLien": [
+   "CM-17-12-2025-Proces-Verbal-de-seance",
+   "CM-07.06.2023-PV",
    "2021-12-13-compte-rendu-conseil-municipal",
    "CM-19.11.2025_Proces-Verbal-de-seance-signe",
    "CM-15.07.2025-Proces-verbal-de-seance-signe",

@@ -326,6 +326,7 @@ export const COMMUNES: Record<string, Declaration> = {
     pages: ['/la-mairie/'],
     quoi: ['les comptes rendus et procès-verbaux du conseil'],
     garder: /\/(?![^/]*bulletin)[^/]*$/i,
+    sansLien: ['PV-10-mars-2026'],
   },
   // Huriel : procès-verbaux depuis septembre 2025. Les délibérations sont sur publis2low.adullact.org, dont le
   // robots.txt refuse tous les robots : elles ne sont pas lues.
