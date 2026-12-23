@@ -1061,6 +1061,7 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "DELIB-NOVEMBRE-2020",
    "DELIB-FEVRIER-2021",
    "DELIB-OCTOBRE-2021",
    "PV-FEV-2023",
@@ -5995,7 +5996,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/[^/]*conseil-municipal[^/]*$"
+  "garder": "/[^/]*conseil-municipal[^/]*$",
+  "sansLien": [
+   "gs547-Conseil-municipal-du-21-mars-2026"
+  ]
  },
  "43184": {
   "site": "https://st-ferreol.fr/",
@@ -6511,6 +6515,9 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil",
    "les listes des délibérations des dernières séances"
+  ],
+  "sansLien": [
+   "Proces-Verbal-CM-10042025"
   ]
  },
  "58047": {
@@ -6826,6 +6833,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1711639296-PV-cm-5--fev",
    "1711639122-pv-cm-11-janv"
   ]
  },
@@ -9024,6 +9032,7 @@
   "garder": "/[^/]*-pv(-\\d)?\\.pdf$|/pv-seance[^/]*$|/(250520-cr|231212-cr-1|22-(06-28|05-10|03-29|01-18)-cr|21-[^/]*cr(\\.docx)?|compte-rendus?-[^/]*|deliberations-site-internet)\\.pdf$",
   "note": "la page s'appelle « bulletins » mais publie aussi les séances ; comptes rendus écartés quand il y a un procès-verbal ; la liste la plus récente, sans date, est gardée",
   "sansLien": [
+   "21-01-19-cr",
    "compte-rendu-14.01.2020",
    "compte-rendu-15-12-20",
    "250408-pv"
@@ -9266,7 +9275,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(PV|PC-|CR-CM|Proc.{1,2}s-verbal|COMPTE-RENDU)[^/]*$|/2026/11/LISTE[^/]*2026-1\\.pdf$|/2025/12/LISTE-DES-DELIBERATIONS(-1)?\\.pdf$",
-  "note": "listes écartées, sauf trois sans date qui peuvent répondre à des séances sans procès-verbal (fin 2025, novembre 2026)"
+  "note": "listes écartées, sauf trois sans date qui peuvent répondre à des séances sans procès-verbal (fin 2025, novembre 2026)",
+  "sansLien": [
+   "PV-CM-03062024",
+   "PV-CM08072024"
+  ]
  },
  "69052": {
   "site": "https://www.mairiechazaydazergues.fr/",
@@ -9666,6 +9679,8 @@
   "garder": "/(?!PV-deliberations)(PV|cm_20|03_2021|23-avril-2026)[^/]*$|/(listedeliberations(19112026|04092025)|deliberations-15122022)\\.pdf$",
   "note": "la page de téléchargement mêle tout ; listes gardées pour les trois séances sans procès-verbal",
   "sansLien": [
+   "cm_2022_03",
+   "cm_2022_02",
    "PV-CM-24112022"
   ]
  },
@@ -10005,6 +10020,7 @@
   "garder": "/(?![^/]*(convoc|elections|odj))([^/]*(PV|CR-|compte-rendu|proces|delib)|20230712163221913)[^/]*$",
   "note": "le scan 20230712163221913, à la place du procès-verbal du 25 mai 2023, est gardé ; les autres scans tiennent la place des convocations et sont écartés",
   "sansLien": [
+   "PV-12-CONSEIL-21-DEC-2023",
    "18.6.26-PV-CR",
    "Compte-rendu-conseil-municipal-05-02-2026"
   ]
@@ -10020,7 +10036,10 @@
    "les listes des délibérations des séances sans procès-verbal"
   ],
   "garder": "/vie-municipale-2/|/(?!20\\d\\d\\.\\d\\d\\.liste)[^/]*$|/2026\\.(09|11|12)\\.listes[^/]*$",
-  "note": "le fichier 2026.07.20.PV-CM-1, mis en ligne en novembre 2026, est peut-être le procès-verbal de septembre mal nommé"
+  "note": "le fichier 2026.07.20.PV-CM-1, mis en ligne en novembre 2026, est peut-être le procès-verbal de septembre mal nommé",
+  "sansLien": [
+   "CR-CM-2023.09.11"
+  ]
  },
  "69157": {
   "site": "http://www.vindrysurturdine.fr/",
@@ -11613,6 +11632,9 @@
   ],
   "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$",
   "sansLien": [
+   "PV-30-11-22-affichage",
+   "PV-du-12-07-2022",
+   "CR-05-04-22",
    "CR-CM-du-2020-07-10-affichage",
    "CR-CM-du-2021-03-04-affichage"
   ]
@@ -11671,7 +11693,10 @@
    "les comptes rendus du conseil de 2020 et 2021"
   ],
   "garder": "/(?!DEL-)[^/]*$",
-  "note": "la page 1 avance à chaque publication"
+  "note": "la page 1 avance à chaque publication",
+  "sansLien": [
+   "Compte-rendu-18-10-2022"
+  ]
  },
  "71267": {
   "site": "https://lugnyenmaconnais.fr/",
@@ -12137,7 +12162,10 @@
    "les comptes rendus de 2018"
   ],
   "garder": "/\\d+_\\d+_(pv|cr)[-_][^/]*$",
-  "note": "aucune page pour 2019 et 2021 dans le lot"
+  "note": "aucune page pour 2019 et 2021 dans le lot",
+  "sansLien": [
+   "0860296918_236_pv-cm-25-05-signe"
+  ]
  },
  "71468": {
   "site": "https://stpierredevarennes.fr/",
@@ -12181,6 +12209,7 @@
   ],
   "garder": "/(?![^/]*(registe|registre|liste))[^/]*$",
   "sansLien": [
+   "2021-01-saint-point",
    "20260417 PV CONSEIL"
   ]
  },
@@ -12339,6 +12368,7 @@
   "garder": "/([^/]*(PV|PC CM)[^/]*|liste d&eacute[^/]*|liste delib 19-02\\.pdf|28-04-23 - D[^/]*)$",
   "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger",
   "sansLien": [
+   "2016-07-08-PV-CM",
    "2017-04-28--PV-CM",
    "2016-02-26-PV-CM",
    "2020-07-10-PV-CM",
