@@ -1700,6 +1700,7 @@
   ],
   "note": "fichiers simplement numérotés de 7 à 115 : contenu et dates à vérifier au premier document lu",
   "sansLien": [
+   "12",
    "21",
    "7.pdf",
    "8.pdf",
@@ -2789,6 +2790,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "13-fevrier-2019",
+   "30-novembre-2020"
   ]
  },
  "23179": {
@@ -2982,6 +2987,7 @@
   ],
   "garder": "/(?![^/]*liste)(pv[ _]|proc.{1,2}s-verbal|cr[ _\\d])[^/]*$",
   "sansLien": [
+   "PV séance CM du 24-04-2026 approuvé le 05-06-2026",
    "pv approuvé cm18092026_0"
   ]
  },
@@ -5824,6 +5830,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "1784183516-PV-CONSEIL-MUNICIPAL-15-JUIN-2026",
    "1698735874-COMPTE-RENDU-DU-CONSEIL-MUNICIPAL-DE-SAINT",
    "1711027951-COMPTE-RENDU-DU-CONSEIL-1-09022024",
    "1704383406-CM041223",
@@ -10443,7 +10450,10 @@
    "les comptes rendus du conseil de 2018 à 2022",
    "les comptes rendus du conseil de 2015 à 2017"
   ],
-  "note": "rien après juin 2022 dans le lot"
+  "note": "rien après juin 2022 dans le lot",
+  "sansLien": [
+   "CM-062021"
+  ]
  },
  "69291": {
   "site": "http://www.saintsymphoriendozon.fr/",
@@ -11550,6 +11560,8 @@
   "garder": "/(?![^/]*senatoriales)[^/]*(proc[^/]*verbal|PV|compte-rendu|14-03-2024_liste|14\\.12\\.2026_feuillet)[^/]*$",
   "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal",
   "sansLien": [
+   "CM-19.11.2025_Proces-Verbal-de-seance-signe",
+   "CM-15.07.2025-Proces-verbal-de-seance-signe",
    "CM-25.02.2026_Proces-verbal-de-seance",
    "CM-2026-09-24_Proces-verbal"
   ]
