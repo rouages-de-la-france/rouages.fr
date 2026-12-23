@@ -6237,7 +6237,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(arr.{1,2}t|-AR-|Avis|discours-1))[^/]*$",
-  "note": "deux numérisations d'avril 2021 sans titre, gardées d'après leur place parmi les comptes rendus"
+  "note": "deux numérisations d'avril 2021 sans titre, gardées d'après leur place parmi les comptes rendus",
+  "sansLien": [
+   "Discours-2-PV-CM-du-09.06.23"
+  ]
  },
  "58159": {
   "site": "https://www.mairie-de-marigny-sur-yonne.fr/",
@@ -9291,6 +9294,9 @@
    "les procès-verbaux et comptes rendus du conseil de 2026",
    "les comptes rendus du conseil de 2025",
    "les comptes rendus du conseil de 2024"
+  ],
+  "sansLien": [
+   "66e42add0b5f83237a650fa8_CR CM 11.07.2024"
   ]
  },
  "69170": {
@@ -10526,6 +10532,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "compte rendu mars 2021",
+   "pv180925",
    "CR112021b",
    "cr122021",
    "CR17022022",
