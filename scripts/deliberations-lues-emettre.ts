@@ -1047,13 +1047,14 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
   const enChiffres = new RegExp(`\\b0?${j}\\s?[./]\\s?0?${Number(m[2])}\\s?[./]\\s?(?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
   // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
-  // en lettres avant le jour, écrit en chiffres ou en lettres.
+  // en lettres avant le jour, écrit en chiffres ou en lettres. Le procès-verbal officiel de l'élection du maire écrit
+  // « le vingt du mois de mars ».
   const an = anneeEnLettres(Number(m[1]));
   const lettres = (s: string) => s.replace(/[ -]/g, '[ -]');
   const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
-    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+(?:du mois d(?:e |.\\s?))?${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
   // « Séance du vingt quatre novembre deux mil vingt trois » : tout en lettres. « Quatre » n'y est pas le jour, ni
   // « vingt » l'année.
   const toutLettres =

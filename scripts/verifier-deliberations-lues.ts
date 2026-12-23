@@ -363,6 +363,12 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
   ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
 }
 ok(seanceVerifiee('2026-05-20', ["L'an deux-mille-vingt-six, le mercredi 20 mai à 18h30"]) === '2026-05-20', "l'année en lettres avec des traits d'union (Ambierle)");
+ok(
+  seanceVerifiee('2026-03-20', ["L'an deux mille vingt-six, le vingt du mois de mars à 18 heures"]) === '2026-03-20' &&
+    seanceVerifiee('2026-04-20', ["L'an deux mille vingt-six, le vingt du mois d’avril à 18 heures"]) === '2026-04-20' &&
+    seanceVerifiee('2026-03-27', ["L'an deux mille vingt-six, le vingt du mois de mars à 18 heures"]) === '',
+  'le procès-verbal officiel de l’élection du maire écrit « le vingt du mois de mars » (Mazille)',
+);
 {
   const thiers = 'User-agent: *\nDisallow: /wp-content/\nAllow: /wp-content/uploads/\n';
   ok(acces(thiers, '/wp-content/uploads/2021/pv.pdf') === 'ouvert', 'un « Allow » plus précis rouvre un sous-dossier (Thiers)');

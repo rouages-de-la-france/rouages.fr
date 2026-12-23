@@ -1061,6 +1061,7 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "DELIB-FEVRIER-2021",
    "DELIB-OCTOBRE-2021",
    "PV-FEV-2023",
    "DELIB-SEPTEMBRE-2021",
@@ -11514,7 +11515,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$"
+  "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$",
+  "sansLien": [
+   "CR-CM-du-2021-03-04-affichage"
+  ]
  },
  "71252": {
   "site": "https://www.mairie-lalheue.com/",
@@ -12235,6 +12239,8 @@
   "garder": "/([^/]*(PV|PC CM)[^/]*|liste d&eacute[^/]*|liste delib 19-02\\.pdf|28-04-23 - D[^/]*)$",
   "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger",
   "sansLien": [
+   "2017-04-28--PV-CM",
+   "2016-02-26-PV-CM",
    "2020-07-10-PV-CM",
    "2019-10-22-PV-CM",
    "2016-04-29-PV-CM",
