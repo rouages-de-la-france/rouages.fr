@@ -5254,6 +5254,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1636453575-COMPTE-RENDU-DU-CONSEIL-MUNICIPAL-DU-10-mai-2021-1",
    "1639386615-compte-rendu-conseil-16_11_21"
   ]
  },
@@ -5388,7 +5389,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "cinq scans sans titre déposés le 1er juin 2026, sans doute les séances du début de 2026"
+  "note": "cinq scans sans titre déposés le 1er juin 2026, sans doute les séances du début de 2026",
+  "sansLien": [
+   "1626701315-2-Compte-rendu-CM-16.07.2020-pdf"
+  ]
  },
  "43112": {
   "site": "https://www.langeac.fr/",
@@ -6154,6 +6158,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "2025-09-24-PV-retranscrit"
   ]
  },
  "58102": {
@@ -6254,6 +6261,9 @@
   "garder": "/(?![^/]*(arr.{1,2}t|-AR-|Avis|discours-1))[^/]*$",
   "note": "deux numérisations d'avril 2021 sans titre, gardées d'après leur place parmi les comptes rendus",
   "sansLien": [
+   "20210430081041",
+   "004-Compte-rendu-du-CM-du-07.07.22",
+   "003-Compte-rendu-CM-du-15.04.22",
    "Compte-rendu-CM-du-16.02.22",
    "CR_CM110423",
    "Discours-2-PV-CM-du-09.06.23"
@@ -6467,6 +6477,10 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "CM-PV20230609",
+   "PV-2026-04-27-"
   ]
  },
  "58260": {
@@ -8308,6 +8322,8 @@
   "garder": "^(?!.*Ctes_rendus_1[23]/)(?!.*(crscm-15-02-2021|crscm-14-12-2020|cr-23-05-2022_62a7)).*/(\\d\\d-)?(pv|cr)[^/]*$",
   "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés",
   "sansLien": [
+   "pv-detaille-14-11-2022_63b301a3501e6",
+   "crcm-15-02-2021-retoursmc-definitif_60f570bcdcf36",
    "pv-detaille-3avril2023_65770cec70970",
    "01-pv-de-taille-12-02-24_675814be6c10e"
   ]
@@ -8469,6 +8485,7 @@
   "garder": "/(?!liste-)[^/]*$|/liste-deliberations-(16-12-2026|23-05-2024|12-09-2023)[^/]*$",
   "note": "listes gardées pour les trois séances sans procès-verbal",
   "sansLien": [
+   "Compte-Rendu-du-Conseil-Municipal-du-25-mai-2020",
    "21_CR_CM_14_03_2016",
    "CR_CM_21_07_2014",
    "CR_CM_02_06_2014"
@@ -8589,7 +8606,14 @@
    "les comptes rendus du conseil"
   ],
   "garder": "(?<!/2025/12)(?<!/2026/0[36])/(?!ODJ|CM-29-01-2026-site)[^/]*$|/CM-05-06-2026-site\\.pdf$",
-  "note": "les fichiers CM-… du premier bloc, parmi les ordres du jour, doublent les séances du second : écartés"
+  "note": "les fichiers CM-… du premier bloc, parmi les ordres du jour, doublent les séances du second : écartés",
+  "sansLien": [
+   "CM-30-11-2023-site",
+   "CM-01-06-23-site",
+   "CM-19-06-2025-site.doc",
+   "CM-27-11-2025-site",
+   "CM-30-04-2026-site"
+  ]
  },
  "69053": {
   "site": "http://www.chenas.org/",
@@ -8861,7 +8885,10 @@
   "quoi": [
    "les comptes rendus des réunions du conseil"
   ],
-  "note": "noms de fichiers illisibles (identifiants) : la nature des documents est à vérifier à la lecture ; la page des délibérations prises (76 PDF opaques) est laissée de côté"
+  "note": "noms de fichiers illisibles (identifiants) : la nature des documents est à vérifier à la lecture ; la page des délibérations prises (76 PDF opaques) est laissée de côté",
+  "sansLien": [
+   "00582ae5f0753729f8ab925b98aac082a5f681bc"
+  ]
  },
  "69088": {
   "site": "https://www.fontaines-sur-saone.fr/",
@@ -9343,6 +9370,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-CM-20250526"
   ]
  },
  "69174": {
@@ -9426,7 +9456,12 @@
    "les procès-verbaux"
   ],
   "garder": "/pv-[^/]*$",
-  "note": "délibérations une par une écartées ; en 2025, seuls mars et avril ont un procès-verbal, et rien après juin 2026"
+  "note": "délibérations une par une écartées ; en 2025, seuls mars et avril ont un procès-verbal, et rien après juin 2026",
+  "sansLien": [
+   "pv-elections-du-maire-et-adjoints-signe",
+   "pv-cm-2024-11-05",
+   "pv-cm-2024-09-17-def"
+  ]
  },
  "69191": {
   "site": "https://www.stcyraumontdor.fr/",
@@ -9948,6 +9983,10 @@
   ],
   "note": "noms opaques : la page mêle ordres du jour et procès-verbaux, à trier à la lecture ; la page des délibérations (551 PDF opaques) et celle du CCAS sont laissées de côté",
   "sansLien": [
+   "a608a3376ea334abfc5c4991a700eb955517c77c",
+   "b6197ff6a4eec4d45c32ba31ac765db25858ef2e",
+   "6a7fe9c8f507b6738876d2703b1703ed209c8a27",
+   "b7cae1d4db526cc2efb53d37ec64ea9242ac6e55",
    "604d13a450bc001d1faefcdb12d3147e219357ff",
    "f3b2e8394b710eb9523290a200a8e07de5661a7e"
   ]
@@ -10261,6 +10300,7 @@
   ],
   "garder": "/(?!Annexes)[^/]*$",
   "sansLien": [
+   "CRCM DU 16042026",
    "CRCM DU 11092026",
    "CRCM du 14_11_2022_V1",
    "CRCM 03 03 22",

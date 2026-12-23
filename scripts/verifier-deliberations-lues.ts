@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -422,6 +422,16 @@ ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robots
   writeFileSync(join(range, 'liste-des-deliberations.json'), JSON.stringify({ url: b }));
   departager([a, b, seul], range);
   ok(idDe(b) === 'liste-des-deliberations' && idDe(a) !== idDe(b), 'le document déjà rangé sous le nom seul le garde');
+}
+
+{
+  // Une page de texte sous un grand logo garde son texte ; le texte caché d'un scan, ou une page de signatures seule, non.
+  const entete = 'page num type width height color comp bpc enc interp object ID x-ppi y-ppi size ratio\n------';
+  const s = surfacesImages(`${entete}\n 1 0 image 1200 1200 rgb 3 8 jpeg no 10 0 600 600 90K 2%\n 1 1 smask 5000 5000 gray 1 8 image no 11 0 100 100 1K 1%\n 2 2 image 2480 3508 rgb 3 8 jpeg no 12 0 300 300 1M 4%`);
+  const prose = 'Le conseil municipal décide à l’unanimité de voter le budget de la commune pour l’année et autorise le maire à signer. '.repeat(4);
+  ok(Math.round(s.get(1)!) === 4 && Math.round(s.get(2)!) === 97, 'la surface d’une image se compte en pouces, sans son masque');
+  ok(pageNumerique(prose, s.get(1)!) && !pageNumerique(prose, s.get(2)!), 'un logo garde à la page son texte, une image de la page entière non');
+  ok(!pageNumerique('Le maire', 0) && pageNumerique('Le maire', 0, true), 'une page courte n’est crue que dans un document qui a son texte');
 }
 
 if (echecs) {

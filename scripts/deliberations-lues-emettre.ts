@@ -753,29 +753,49 @@ export function lisible(page: string): boolean {
   return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
+/** La surface des images de chaque page, en pouces carrés, d'après `pdfimages -list`. Une résolution illisible compte
+ * pour une page entière. Un masque de transparence double son image : il ne compte pas. */
+export function surfacesImages(liste: string): Map<number, number> {
+  const s = new Map<number, number>();
+  for (const l of liste.split('\n').slice(2)) {
+    const c = l.trim().split(/\s+/);
+    if (c.length < 14 || c[2] === 'smask') continue;
+    const aire = (Number(c[3]) / Number(c.at(-4))) * (Number(c[4]) / Number(c.at(-3)));
+    s.set(Number(c[0]), (s.get(Number(c[0])) ?? 0) + (Number.isFinite(aire) ? aire : 999));
+  }
+  return s;
+}
+
+/** Une page porte son propre texte si aucune image n'en couvre plus d'un douzième (une page A4 fait 97 pouces carrés) :
+ * au-delà, une partie du texte peut être dans l'image, et le texte caché d'un scan est lui-même une reconnaissance.
+ * Une page courte (des signatures) n'est crue que dans un document dont le reste a son texte : ailleurs, ses lettres
+ * peuvent être des dessins. */
+export function pageNumerique(texte: string, aire: number, courte = false): boolean {
+  return aire < 8 && (courte || texte.replace(/\s/g, '').length >= 200) && lisible(texte);
+}
+
 /**
- * Le texte d'un PDF produit par un traitement de texte, page par page, ou `null` pour un scan. Ce texte est celui que
- * la commune a publié : il contrôle mieux qu'une reconnaissance de caractères. Une page illisible (police sans
- * correspondance), un texte trop court ou une image de la taille d'une page fait revenir tout le document à Tesseract :
- * le texte caché d'un scan est lui-même une reconnaissance, dont on ne sait rien.
+ * Le texte que le PDF contient, page par page, `null` pour une page à lire par Tesseract. Ce texte est celui que la
+ * commune a publié : il contrôle mieux qu'une reconnaissance de caractères. La décision se prend page par page : un
+ * grand logo ou une annexe scannée ne renvoie pas tout le document à Tesseract.
  */
-function texteNumerique(pdf: string, pages: number): string[] | null {
+function texteNumerique(pdf: string, pages: number): (string | null)[] {
   const lire = (cmd: string, args: string[]) => execFileSync(cmd, args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
   try {
-    const grande = lire('pdfimages', ['-list', pdf]).split('\n').slice(2).some((l) => {
-      const c = l.trim().split(/\s+/);
-      return Number(c[3]) > 800 && Number(c[4]) > 800;
-    });
-    if (grande) return null;
+    const aires = surfacesImages(lire('pdfimages', ['-list', pdf]));
     const textes = lire('pdftotext', ['-layout', pdf, '-']).split('\f').slice(0, pages);
-    return textes.length === pages && textes.join('').length > 600 * pages && textes.every(lisible) ? textes : null;
+    if (textes.length !== pages) return Array(pages).fill(null);
+    const fourni = textes.join('').length > 600 * pages;
+    return textes.map((t, i) => (pageNumerique(t, aires.get(i + 1) ?? 0, fourni) ? t : null));
   } catch {
-    return null;
+    return Array(pages).fill(null);
   }
 }
 
 /** Les textes venus du document lui-même : en séance, ils se lisent à la place de l'image. */
 const NUMERIQUES = new WeakSet<string[]>();
+/** Dans un document en partie scanné, les pages qui ont leur propre texte. */
+const PROPRES = new WeakMap<string[], boolean[]>();
 
 /** Le texte du document, page par page, en mémoire seulement : le sien s'il en a un, sinon la lecture de Tesseract. */
 export function ocr(octets: Uint8Array): string[] {
@@ -785,13 +805,14 @@ export function ocr(octets: Uint8Array): string[] {
     const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
     if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
     const numerique = texteNumerique(join(dossier, 'd.pdf'), pages);
-    if (numerique) {
-      NUMERIQUES.add(numerique);
-      return numerique;
+    if (numerique.every((x) => x !== null)) {
+      NUMERIQUES.add(numerique as string[]);
+      return numerique as string[];
     }
     // En PGM, non en PNG : les mêmes pixels, sans la compression, qui prenait l'essentiel du temps de rendu.
     // Une page à la fois : un procès-verbal de trois cents pages en image prendrait trois gigaoctets.
-    return Array.from({ length: pages }, (_, i) => {
+    const textes = Array.from({ length: pages }, (_, i) => {
+      if (numerique[i] !== null) return numerique[i]!;
       const image = join(dossier, 'p.pgm');
       execFileSync('pdftoppm', ['-r', '300', '-gray', '-f', String(i + 1), '-l', String(i + 1), '-singlefile', join(dossier, 'd.pdf'), join(dossier, 'p')]);
       const page = tesseract(image, '4');
@@ -800,6 +821,8 @@ export function ocr(octets: Uint8Array): string[] {
       const redressee = tesseract(image, '1');
       return petitsMots(redressee) > petitsMots(page) ? redressee : page;
     });
+    PROPRES.set(textes, numerique.map((x) => x !== null));
+    return textes;
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }
@@ -1138,7 +1161,7 @@ export const lecteurSession: Lecteur = {
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
     writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
-    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===${PROPRES.get(pagesOcr)?.[i] ? ' texte du document' : ''}\n${t}`).join('\n'));
     return null;
   },
 };

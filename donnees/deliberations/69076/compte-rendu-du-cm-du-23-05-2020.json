@@ -1,0 +1,35 @@
+{
+  "id": "compte-rendu-du-cm-du-23-05-2020",
+  "url": "https://www.mairiedommartin.fr/wp-content/uploads/2022/07/Compte-rendu-du-CM-du-23-05-2020.pdf",
+  "sha256": "be4e77e73b5884ae82370c1773c580f81d9d0ae95cbd76bac8eead845f960f33",
+  "nature": "proces-verbal",
+  "seance": "2020-05-23",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "37-2020",
+      "objet": "Détermination du nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil crée cinq postes d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "Délégation du Conseil Municipal au Maire",
+      "famille": 4,
+      "resume": "Le conseil délègue au maire des attributions de l'article L.2122-22 du CGCT, dont les marchés jusqu'à 25 000 € HT, la première adjointe les exerçant en son absence.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "37-2020 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "5 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
