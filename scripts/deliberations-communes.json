@@ -1636,6 +1636,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "reunion-du-07-juin-2024",
    "cr180330"
   ]
  },
@@ -1754,7 +1755,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!(?!b7746415c13b)[^/]*list)[^/]*$",
-  "note": "la liste de la dernière séance est gardée, faute de procès-verbal"
+  "note": "la liste de la dernière séance est gardée, faute de procès-verbal",
+  "sansLien": [
+   "1633704649-Pv-approuve"
+  ]
  },
  "18167": {
   "site": "https://nohant-en-gracay.fr/",
@@ -1812,7 +1816,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?![^/]*election)[^/]*$",
-  "note": "la page des délibérations, une par une, est écartée"
+  "note": "la page des délibérations, une par une, est écartée",
+  "sansLien": [
+   "1789133636-Proces-verbal-du-25-Juin-2026"
+  ]
  },
  "18189": {
   "site": "https://www.mairiequantilly.fr/",
@@ -2232,7 +2239,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/\\d+-(PV|Compte-rendu)[^/]*$",
-  "note": "délibérations une par une et recueils d'actes écartés ; dernier procès-verbal en novembre 2025"
+  "note": "délibérations une par une et recueils d'actes écartés ; dernier procès-verbal en novembre 2025",
+  "sansLien": [
+   "1621343079-Compte-rendu-CM-du-2020-11-12"
+  ]
  },
  "18274": {
   "site": "https://www.verdigny.fr/accueil/",
@@ -2380,6 +2390,9 @@
   ],
   "note": "l'autre page donne 78 délibérations une par une sous des noms aléatoires : écartée ; pas de compte rendu entre juillet 2025 et avril 2026, ni en 2020",
   "sansLien": [
+   "4-avril-2025",
+   "22-octobre-2021",
+   "6-mars-2024",
    "30-juin-2023"
   ]
  },
@@ -2532,6 +2545,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CM-2023-01-26",
    "CM-2025-09-04-V4",
    "CM-2023-07-27"
   ]
@@ -3022,6 +3036,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "pv_20170314",
    "vf_pv_cm_27_01_26",
    "vf_pv_cm_19_05_26_signe"
   ]
@@ -3145,6 +3160,10 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1782126670-2026-06-PV-CM-05-JUIN-2026",
+   "1709825443-10-2023-PV"
   ]
  },
  "23241": {
@@ -3216,6 +3235,9 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "CM-20-09-2021-Proces-verbal",
+   "CM-10-11-2020-Proces-verbal",
+   "CM-12-02-2024-Proces-verbal",
    "CM-05-12-2022-Proces-verbal",
    "CM-28-03-2022-Proces-verbal",
    "CM-03-04-2023-Proces-verbal",
@@ -5543,6 +5565,10 @@
   "garder": "/(?!deliberations-|liste-deliberations-1er|\\d\\d-|20260523115542|20260303172416|12042024)[^/]*$",
   "note": "les recueils de délibérations complètes sont écartés ; le scan 20260123182852 est gardé, sa place sur la page en fait le procès-verbal du 29 décembre 2025",
   "sansLien": [
+   "2013.01.24",
+   "2012.12.19",
+   "2014.09.10",
+   "2015.06.10",
    "2012.07.19",
    "2014.07.07",
    "2022.09.23",
@@ -6329,6 +6355,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1648720125-CR-CM-2021.12.06",
    "1633074116-CR-CM-2021.09.06"
   ]
  },
@@ -6482,7 +6509,12 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(PV-|Proc.s-verbal|Compte-rendu)[^/]*$",
-  "note": "les délibérations une par une, publiées sur la même page, sont écartées ; les comptes rendus mis en ligne en 2022 n'ont pas d'année dans leur nom"
+  "note": "les délibérations une par une, publiées sur la même page, sont écartées ; les comptes rendus mis en ligne en 2022 n'ont pas d'année dans leur nom",
+  "sansLien": [
+   "PV-du-CM-du-26-juin-2024",
+   "PV-CM-14-novembre-2024",
+   "Proces-verbal-CM-17-12-25"
+  ]
  },
  "58087": {
   "site": "https://www.cossaye.fr/",
@@ -10617,6 +10649,10 @@
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
   "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
   "sansLien": [
+   "PVelection",
+   "CR-CM-24-avril",
+   "CR-CM-26.06.17",
+   "CR_-Conseil-municipal-du-20-novembre-2020",
    "CRCM-du-30-juin-2020",
    "2021-09-27-CR-CM-COM",
    "PV-CM-DU-24.06.2024",
