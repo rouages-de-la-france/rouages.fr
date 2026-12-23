@@ -2603,7 +2603,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(PV-|DELIB4MAI26)[^/]*$|/2026/12/DELIB[^/]*$",
-  "note": "listes gardées pour le 4 mai et décembre 2026, sans procès-verbal"
+  "note": "listes gardées pour le 4 mai et décembre 2026, sans procès-verbal",
+  "sansLien": [
+   "PV-CM-SIGNE"
+  ]
  },
  "23096": {
   "site": "https://www.ville-gueret.fr/",
@@ -2792,6 +2795,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "18-janvier-2017",
+   "17-mars-2017",
    "19-decembre-2018",
    "4-janvier-2020",
    "5-janvier-2020",
@@ -2993,6 +2998,8 @@
   ],
   "garder": "/(?![^/]*liste)(pv[ _]|proc.{1,2}s-verbal|cr[ _\\d])[^/]*$",
   "sansLien": [
+   "PV 01.08.2025",
+   "CR 26 septembre 2022 approuvé le 24.10.2022",
    "cr_17_juin_2022_0",
    "PV du 07 juin 2024",
    "cr17.10.13_1",
@@ -6522,6 +6529,7 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "002 CM du 09 04 24 - CRDL",
    "002 CM du 19 05 26 - CRDL"
   ]
  },
@@ -10103,6 +10111,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Conseil-municipal-C-R-2020-novembre-2020",
+   "Conseil-municipal-C-R-2026-avril-13-2"
   ]
  },
  "69254": {
@@ -10471,6 +10483,9 @@
   ],
   "note": "rien après juin 2022 dans le lot",
   "sansLien": [
+   "CRCM29032018",
+   "CM-12-2018",
+   "CRCM_30_janvier_2020",
    "crcm30avril2015",
    "CRCM10-2018",
    "CRCM-09-2018",
@@ -11591,6 +11606,7 @@
   "garder": "/(?![^/]*senatoriales)[^/]*(proc[^/]*verbal|PV|compte-rendu|14-03-2024_liste|14\\.12\\.2026_feuillet)[^/]*$",
   "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal",
   "sansLien": [
+   "2021-12-13-compte-rendu-conseil-municipal",
    "CM-19.11.2025_Proces-Verbal-de-seance-signe",
    "CM-15.07.2025-Proces-verbal-de-seance-signe",
    "CM-25.02.2026_Proces-verbal-de-seance",
