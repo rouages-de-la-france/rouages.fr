@@ -1,0 +1,45 @@
+{
+  "id": "compte-rendu-cm-20-juin-2014",
+  "url": "http://www.felletin.fr/wp-content/uploads/2014/07/compte-rendu-CM-20-juin-2014.pdf",
+  "sha256": "eb1d44881060092ff215c8a24cf5ba5bd62b9e4b395532cf4e07d11ce50ceac0",
+  "nature": "proces-verbal",
+  "seance": "2014-06-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Décision budgétaire modificative",
+      "famille": 6,
+      "resume": "Les crédits d'investissement du programme Voirie sont diminués de 6 000.00 € au profit des acquisitions de matériels, pour un achat de matériel informatique de 5 619.20 € TTC.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "4",
+      "objet": "Déclaration d’intention d’aliéner",
+      "famille": 1,
+      "resume": "Aucune préemption n'est demandée pour les biens situés 17, route de Crocq, 27, rue de Chanteloube et 17, route d’Aubusson.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "4 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

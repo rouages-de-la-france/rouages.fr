@@ -2554,6 +2554,7 @@
   "garder": "/(?!(2011-07-21|2011-03-24|2012-03-22|compte-rendu-CM-28-septe091)\\.pdf)(?![^/]*(avis|odj|oj-du|ordre|convocation|motion|tableau-CM-2014|extrait-PV|r[^/]{1,2}union-du-CM))([^/]*(23-Novembre-2026|du-4-Novembre-2026|15-D[^/]{1,2}cembre-2023|6-F[^/]{1,2}vrier-2023|25-novembre-2024|2016-04-13-CR|2016-02-16-CR|2015-11-19-CR|2014-04-30-CR|2014-04-04-CR|2014-03-05-CR|2013-02-01-CR|2013-01-25-CR)[^/]*|(?![^/]*d[^/]{1,2}lib)[^/]*)$",
   "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance",
   "sansLien": [
+   "2017-04-11-CR-CM",
    "CR-CM-170225"
   ]
  },
@@ -6549,6 +6550,8 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "24 11 2015 compte rendu des délibérations",
+   "24 05 2016 compte rendu des délibérations",
    "20 09 2016 - Compte rendu des délibérations",
    "2017-12-05 Compte-rendu_deliberations",
    "2023-02-28_CM_CRDL",
@@ -10469,6 +10472,7 @@
   "garder": "/(?!Note_de_synthese)[^/]*$",
   "note": "le procès-verbal du 20 février 2025 est en deux fichiers",
   "sansLien": [
+   "ProcesVerbal_CM-07.07.22-signe",
    "PV-CM-141124-SIGNE",
    "PV-CM-25.09.25",
    "PV-CM-18.06.26-VF",
