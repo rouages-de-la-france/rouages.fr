@@ -9285,6 +9285,7 @@
   "garder": "/(PV|PC-|CR-CM|Proc.{1,2}s-verbal|COMPTE-RENDU)[^/]*$|/2026/11/LISTE[^/]*2026-1\\.pdf$|/2025/12/LISTE-DES-DELIBERATIONS(-1)?\\.pdf$",
   "note": "listes écartées, sauf trois sans date qui peuvent répondre à des séances sans procès-verbal (fin 2025, novembre 2026)",
   "sansLien": [
+   "Compte-rendu-C-M-du-16052022",
    "PV-05012026",
    "PV-CONSEIL-11-05-2026-1",
    "PV-CM-03062024",
@@ -9648,6 +9649,7 @@
   ],
   "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
   "sansLien": [
+   "20250603-proces-verbal-",
    "20250908-proces-verbal-",
    "20251201-proces-verbal",
    "20251006-proces-verbal-",
@@ -10714,6 +10716,8 @@
   ],
   "garder": "/(?!CM-15-janvier-2024)[^/]*$",
   "sansLien": [
+   "07-PV-du-Conseil-Municipal-du-05-JUIN-2026",
+   "03-PV-cu-conseil-Municipal-du-02-MARS-2026",
    "03-PV-du-Conseil-Municipal-du-13-mars-2023",
    "CONSEIL-MUNICIPAL-du-15-Mars",
    "CONSEIL-MUNICIPAL-du-7-novembre-2022",
@@ -11669,6 +11673,7 @@
   ],
   "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$",
   "sansLien": [
+   "cr-cm-du-2021-05-05-affichage",
    "CR-CM-du-2020-06-09-affichage",
    "CR-CM-du-2020-10-21-affichage",
    "CR-CM-du-2020-09-22-affichage",
@@ -12208,6 +12213,7 @@
   "garder": "/\\d+_\\d+_(pv|cr)[-_][^/]*$",
   "note": "aucune page pour 2019 et 2021 dans le lot",
   "sansLien": [
+   "7927461774_130_cr-cm-10-07-2020",
    "5036729887_244_pv-du-22-janvier-2024-signe",
    "0860296918_236_pv-cm-25-05-signe"
   ]
