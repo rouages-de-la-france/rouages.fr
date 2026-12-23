@@ -1061,6 +1061,8 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "DELIB-OCTOBRE-2021",
+   "PV-FEV-2023",
    "DELIB-SEPTEMBRE-2021",
    "PV-DEC-2024",
    "PV-CM-13112025",
@@ -1906,6 +1908,8 @@
   ],
   "garder": "/(CM|CR|D.{1,2}lib)[^/]*$",
   "sansLien": [
+   "CR_CM_22_mai_2014",
+   "CR_CM_28_avril_2014",
    "CR_CM_20_Juin_2014",
    "CR_CM_1er_Septembre_2015",
    "CR_CM_11_Janvier_2018",
@@ -6778,6 +6782,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1711639122-pv-cm-11-janv"
   ]
  },
  "58182": {
@@ -8923,7 +8930,10 @@
    "les comptes rendus et procès-verbaux"
   ],
   "garder": "/[^/]*-pv(-\\d)?\\.pdf$|/pv-seance[^/]*$|/(250520-cr|231212-cr-1|22-(06-28|05-10|03-29|01-18)-cr|21-[^/]*cr(\\.docx)?|compte-rendus?-[^/]*|deliberations-site-internet)\\.pdf$",
-  "note": "la page s'appelle « bulletins » mais publie aussi les séances ; comptes rendus écartés quand il y a un procès-verbal ; la liste la plus récente, sans date, est gardée"
+  "note": "la page s'appelle « bulletins » mais publie aussi les séances ; comptes rendus écartés quand il y a un procès-verbal ; la liste la plus récente, sans date, est gardée",
+  "sansLien": [
+   "250408-pv"
+  ]
  },
  "69022": {
   "site": "http://www.mairie-bibost.fr/",
@@ -9629,6 +9639,7 @@
   ],
   "garder": "/(?![^/]*bulletin)[^/]*$",
   "sansLien": [
+   "CR-CONSEIL-25-OCTOBRE-2016",
    "CR-CM-10-11-2025",
    "CR-CONSEIL-MUNICIPAL-DU-16-octobre-2018"
   ]
@@ -9890,6 +9901,7 @@
   "garder": "/(?![^/]*(convoc|elections|odj))([^/]*(PV|CR-|compte-rendu|proces|delib)|20230712163221913)[^/]*$",
   "note": "le scan 20230712163221913, à la place du procès-verbal du 25 mai 2023, est gardé ; les autres scans tiennent la place des convocations et sont écartés",
   "sansLien": [
+   "18.6.26-PV-CR",
    "Compte-rendu-conseil-municipal-05-02-2026"
   ]
  },
@@ -11634,6 +11646,8 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "CM du 8 décembre 2025",
+   "PV CM07 du 11-07-2024 AG TI v3",
    "CR CM 09.09.24",
    "20251024105201",
    "zProcès verbal du Conseil Municipal du 13 avril 2026",
@@ -11966,6 +11980,9 @@
   ],
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV_Conseil_27-04-2021 AFF 2"
   ]
  },
  "71456": {
@@ -12029,6 +12046,9 @@
   ],
   "note": "la page des délibérations double les procès-verbaux ; seule la séance du 3 avril 2024 pourrait y être sans procès-verbal",
   "sansLien": [
+   "CR conseil municipal du 25_01_2021",
+   "CR conseil municipal du 12_01_2021",
+   "6_03_24 PV CONSEIL MUNICIPAL",
    "Compte Rendu du conseil du 11 10 2021",
    "12_12_23 PV CONSEIL MUNICIPAL",
    "Compte Rendu du conseil du 8 07 2021",
@@ -12045,7 +12065,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(registe|registre|liste))[^/]*$"
+  "garder": "/(?![^/]*(registe|registre|liste))[^/]*$",
+  "sansLien": [
+   "20260417 PV CONSEIL"
+  ]
  },
  "71475": {
   "site": "https://www.saint-remy71.fr/",
@@ -12198,7 +12221,10 @@
    "les procès-verbaux"
   ],
   "garder": "/([^/]*(PV|PC CM)[^/]*|liste d&eacute[^/]*|liste delib 19-02\\.pdf|28-04-23 - D[^/]*)$",
-  "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger"
+  "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger",
+  "sansLien": [
+   "PV 25 03 2022"
+  ]
  },
  "71546": {
   "site": "https://www.trambly.fr/accueil",
