@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        null,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -195,7 +199,11 @@
       "famille": 0,
       "resume": "Le conseil approuve des avenants au marché de la piscine du Fraisse pour un montant restant de 14 532,18 € HT ; le coût définitif des travaux s’élève à 701 344,87 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        null,
+        null,
+        1
+      ],
       "page": 5
     },
     {
