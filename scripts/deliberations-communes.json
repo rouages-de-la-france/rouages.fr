@@ -7894,6 +7894,7 @@
   "garder": "/(?![^/]*(^BM_|BM_|comite))[^/]*$",
   "note": "la page s'appelle « commissions » et beaucoup de fichiers ne portent que le mois : pris pour les comptes rendus du conseil, à confirmer à la lecture",
   "sansLien": [
+   "juin-2026",
    "Decembre-2024",
    "Decembre-2023",
    "Février-2022",
@@ -8864,6 +8865,10 @@
   "garder": "/(?!ODJ|OD-|Ordre|R[^/]{1,2}glement)[^/]*$",
   "note": "quelques fichiers au nom ambigu gardés (CM-1, trois scans, « 21-JUILET-2025 », « réunion-10-03 ») : peut-être des ordres du jour",
   "sansLien": [
+   "COMPTE-RENDU-CM-20-JUIN-2017",
+   "COMPTE-RENDU-CM-18-JUILLET-2016",
+   "compte-rendu-du-conseil-du-15-octobre-2018",
+   "Compte-rendu-du-CM-du-11-septembre",
    "2023-05-16-Proces-verbal-conseil-municipal-16-mai-2023",
    "COMTE-RENDU-CM-13-OCTOBRE-2016",
    "CRendu-CM-du-06-09-2016",
@@ -9537,7 +9542,23 @@
    "les procès-verbaux de 2023",
    "les procès-verbaux de fin 2022"
   ],
-  "garder": "/(?!DELIB|TABLEAU)[^/]*$"
+  "garder": "/(?!DELIB|TABLEAU)[^/]*$",
+  "sansLien": [
+   "Scan_20260606_092901",
+   "PV-CM-28-11-2023",
+   "141014-14-Octobre-2014",
+   "140618-18-Juin-2014",
+   "140513-13-Mai-2014",
+   "141125-25-Novembre-2014",
+   "140204-4-fevrier-2014",
+   "131126-26-novembre-2013",
+   "130618-18-juin-2013",
+   "CR-CM-03-05-2022",
+   "151006-06-Octobre-2015",
+   "CR-conseil-100516",
+   "CR-25_08_16",
+   "CR-CM-16-09-2021"
+  ]
  },
  "69219": {
   "site": "https://www.saint-laurent-dagny.fr/",
@@ -9630,6 +9651,8 @@
   "garder": "/[^/]*(PV|CM_2026_12_14_liste)[^/]*$",
   "note": "la liste du 14 décembre 2026 attend son procès-verbal ; la page des actes (décisions, arrêtés, CCAS, comité syndical) est écartée",
   "sansLien": [
+   "CM_2022_09_26_PV",
+   "CM_2023_01_30_PV_signe",
    "CM_2021_05_31_PV"
   ]
  },
@@ -9669,6 +9692,7 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "234dd1e2f84c58456a3907938a1308abfcb20b90",
    "2626f89c35dce2f3c6f1939cfb9484abe9d22d86",
    "549862da3ed545f28a64f0d1cb02a1f1f2b97386",
    "c4d7c24f3e573dcdfc75193cfd7acba10b0f0b80",
@@ -10460,6 +10484,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR 042025",
+   "pv 16112023",
+   "CR16032022"
   ]
  },
  "71182": {
@@ -11246,6 +11275,19 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Proces verbal du 05 juin 2026",
+   "Procès-verbal CM 24 avril 2026",
+   "8.Procès-verbal 16 décembre 2025",
+   "compte-rendu 15 septembre 2023",
+   "compte-rendu 07 juillet 2023",
+   "compte rendu 16 septembre 2022",
+   "compte rendu 13 mai 2022",
+   "compte rendu 04 mars 2022.1",
+   "compte rendu 01 avril 2022",
+   "4.compte-rendu-17-juillet-2020",
+   "4.compte-rendu-10-juillet-2020"
   ]
  }
 }
