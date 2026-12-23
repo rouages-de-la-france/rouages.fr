@@ -1888,7 +1888,10 @@
   "quoi": [
    "les listes des délibérations depuis septembre 2022 et les comptes rendus du conseil auparavant"
   ],
-  "garder": "/(CM|CR|D.{1,2}lib)[^/]*$"
+  "garder": "/(CM|CR|D.{1,2}lib)[^/]*$",
+  "sansLien": [
+   "CM_20221129_Liste"
+  ]
  },
  "18211": {
   "site": "http://www.saint-georges-sur-moulon.fr/",
@@ -2529,6 +2532,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CM-2025-09-04-V4",
    "CM-2023-07-27"
   ]
  },
@@ -3016,6 +3020,10 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "vf_pv_cm_27_01_26",
+   "vf_pv_cm_19_05_26_signe"
   ]
  },
  "23193": {
@@ -3181,6 +3189,7 @@
   "garder": "/(?!inscription|livret|CR-[^/]*(26-JANVIER-2026|02-03-2026|31-03-2026|20-04-2026|28-04-2026|01-06-2026|05-06-2026|01-07-26|20-07-2026|13-01-2025|01-04-2025|20-05-2025|30-06-2025|07-10-2025|09-12-2025|25-03-24|08-04-24|21-05-2024|25-06-2024|25-09-2024|05-11-2024|02-12-2024))[^/]*$",
   "note": "de 2024 à 2026, le compte rendu d'affichage est écarté quand la séance a son procès-verbal ; un fichier « CR.pdf » sans date, gardé",
   "sansLien": [
+   "PV-CM-du-01-07-26-1",
    "PV-reunion-CM-du-28-10-26"
   ]
  },
@@ -3207,6 +3216,8 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "CM-05-12-2022-Proces-verbal",
+   "CM-28-03-2022-Proces-verbal",
    "CM-03-04-2023-Proces-verbal",
    "CM-25-09-2023-Proces-verbal",
    "CM-08-03-2021-Compte-rendu"
@@ -5532,6 +5543,9 @@
   "garder": "/(?!deliberations-|liste-deliberations-1er|\\d\\d-|20260523115542|20260303172416|12042024)[^/]*$",
   "note": "les recueils de délibérations complètes sont écartés ; le scan 20260123182852 est gardé, sa place sur la page en fait le procès-verbal du 29 décembre 2025",
   "sansLien": [
+   "2012.07.19",
+   "2014.07.07",
+   "2022.09.23",
    "2020.12.18",
    "PV-du-17-septembre-2024"
   ]
@@ -6313,6 +6327,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1633074116-CR-CM-2021.09.06"
   ]
  },
  "58014": {
@@ -10600,6 +10617,8 @@
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
   "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
   "sansLien": [
+   "CRCM-du-30-juin-2020",
+   "2021-09-27-CR-CM-COM",
    "PV-CM-DU-24.06.2024",
    "PV-CM-DU-28.04.2025",
    "PV-CM-du-30.03.2026"
