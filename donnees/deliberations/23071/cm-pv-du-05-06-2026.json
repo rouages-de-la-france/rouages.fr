@@ -1,0 +1,45 @@
+{
+  "id": "cm-pv-du-05-06-2026",
+  "url": "https://www.croze-en-creuse.fr/wp-content/uploads/2026/09/CM-PV-du-05.06.2026.pdf",
+  "sha256": "0be4e445c568d1c5ae68beae91405f8cac4804230d753a317a9b0824a419cf89",
+  "nature": "proces-verbal",
+  "seance": "2026-06-05",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2026_25",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026_26",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "PLUI",
+      "famille": 1,
+      "resume": "Le conseil valide la carte et le tableau réalisés pour la réunion du 30 juin.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2026_25 : porte sur une personne, compté sans objet ni résumé",
+    "2026_26 : porte sur une personne, compté sans objet ni résumé",
+    "2026_26 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1150,6 +1150,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "conseil du 07 juillet 2026"
   ]
  },
  "18039": {
@@ -1818,7 +1821,10 @@
    "les relevés des délibérations et comptes rendus du conseil"
   ],
   "garder": "/(?!Relev[^/]*11 juin 2026 - Copy)(Relev|Compte.rendu|Liste des d|Fichier pour site|CM du 6 mars 2025|CM du 29 juin 2023|Conseil Municipal du 13 mars 2023|D[^/]{1,3}lib[^/]*CM du 8 d|Conseil Municipal du 3 avril 2025|Conseil Municipal du (11 avril|14 mars) 2024 - Relev|Conseil Municipal du (18 d[^/]*|17 septembre) 2026 - D)[^/]*$",
-  "note": "le recueil « délibérations et annexes », long, n'est gardé que pour les six séances sans relevé (8 décembre 2022, 13 mars et 29 juin 2023, 6 mars 2025, 17 septembre et 18 décembre 2026) ; « Fichier pour site internet » est à vérifier"
+  "note": "le recueil « délibérations et annexes », long, n'est gardé que pour les six séances sans relevé (8 décembre 2022, 13 mars et 29 juin 2023, 6 mars 2025, 17 septembre et 18 décembre 2026) ; « Fichier pour site internet » est à vérifier",
+  "sansLien": [
+   "Conseil Municipal du 17 septembre 2026 - Délibérations et annexes-avec compression"
+  ]
  },
  "18205": {
   "site": "https://www.mairie-saintdoulchard.fr/",
@@ -2349,6 +2355,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV-du-conseil-municipal-de-Blessac-du-29-juin-2022"
   ]
  },
  "23025": {
@@ -2554,6 +2563,11 @@
   "garder": "/(?!(2011-07-21|2011-03-24|2012-03-22|compte-rendu-CM-28-septe091)\\.pdf)(?![^/]*(avis|odj|oj-du|ordre|convocation|motion|tableau-CM-2014|extrait-PV|r[^/]{1,2}union-du-CM))([^/]*(23-Novembre-2026|du-4-Novembre-2026|15-D[^/]{1,2}cembre-2023|6-F[^/]{1,2}vrier-2023|25-novembre-2024|2016-04-13-CR|2016-02-16-CR|2015-11-19-CR|2014-04-30-CR|2014-04-04-CR|2014-03-05-CR|2013-02-01-CR|2013-01-25-CR)[^/]*|(?![^/]*d[^/]{1,2}lib)[^/]*)$",
   "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance",
   "sansLien": [
+   "PV-CM-5-JUILLET-2012",
+   "2008-04-09",
+   "CR-CM-21-02-22",
+   "Délibérations-du-15-Décembre-2023",
+   "PV-2011-10-10",
    "2017-04-11-CR-CM",
    "CR-CM-170225"
   ]
@@ -5538,7 +5552,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?!bul|BM-|menu)[^/]*$"
+  "garder": "/(?!bul|BM-|menu)[^/]*$",
+  "sansLien": [
+   "Conseil-municipal-du-28-novembre-2019"
+  ]
  },
  "43135": {
   "site": "https://lemonastiersurgazeille.fr/",
@@ -5676,6 +5693,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV-CM-21-07-2025"
   ]
  },
  "43177": {
@@ -6550,6 +6570,9 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "CM 2014_09_30 Compte rendu délibérations",
+   "05 04 2016 compte rendu des délibérations",
+   "13 12 2016 Compte-rendu des délibérations",
    "24 11 2015 compte rendu des délibérations",
    "24 05 2016 compte rendu des délibérations",
    "20 09 2016 - Compte rendu des délibérations",
@@ -10390,6 +10413,8 @@
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
   "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
   "sansLien": [
+   "PV-CM-DU-24.06.2024",
+   "PV-CM-DU-28.04.2025",
    "PV-CM-du-30.03.2026"
   ]
  },
@@ -10510,6 +10535,7 @@
   "garder": "/(SPdC_CM_CR|Deliberations_CM_2026-11-05)[^/]*$",
   "note": "les comptes rendus de 2009 à 2025 sont réunis en un fichier par année : 17 volumes sans doute longs, à lire séance par séance ; les délibérations du 5 novembre 2026 sont gardées faute de compte rendu",
   "sansLien": [
+   "SPdC_CM_CR_2025",
    "SPdC_CM_CR_2010",
    "SPdC_CM_CR_2018",
    "SPdC_CM_CR_2026-05-06",
@@ -10616,7 +10642,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!liste|Compte-rendu-CM-18-septembre-2024)[^/]*$|/Liste-des-Deliberations-signee\\.pdf$",
-  "note": "la première liste, sans date, est gardée : elle précède les procès-verbaux et semble être celle de la dernière séance"
+  "note": "la première liste, sans date, est gardée : elle précède les procès-verbaux et semble être celle de la dernière séance",
+  "sansLien": [
+   "PV-CM-30.11.2022"
+  ]
  },
  "71003": {
   "site": "https://www.mairieallereysursaone.fr/",
@@ -11168,7 +11197,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(ccas))[^/]*$"
+  "garder": "/(?![^/]*(ccas))[^/]*$",
+  "sansLien": [
+   "05 - CR Conseil du 07 07 2022"
+  ]
  },
  "71256": {
   "site": "https://www.mairielessardenbresse.fr/",
