@@ -3,5 +3,10 @@
   "site": "http://www.mairie-larbresle.fr/",
   "page": "http://www.mairie-larbresle.fr/ma-mairie/conseil-municipal/reunions-du-conseil/ordres-du-jour-comptes-rendus.html",
   "acces": "ouvert",
-  "verifie": "2026-12-23"
+  "verifie": "2026-12-23",
+  "manque": {
+    "morts": 2,
+    "illisibles": 0,
+    "longs": 0
+  }
 }

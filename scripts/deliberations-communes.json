@@ -6160,6 +6160,10 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "2025-03-26-PV-retranscrit",
+   "2025-12-17-proces-verbal",
+   "2023-07-05-proces-verbal",
+   "2024-10-09-proces-verbal",
    "2025-09-24-PV-retranscrit"
   ]
  },
@@ -6479,6 +6483,12 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "SLDV-PVCM-2020-09-29",
+   "SLDV-PVCM-2020-06-18",
+   "SLDV-PVCM-2021-09-28",
+   "SLDV-PVCM20220201",
+   "SLDV-PVCM-2020-01-13",
+   "PV-2026-06-22",
    "CM-PV20230609",
    "PV-2026-04-27-"
   ]
@@ -6523,6 +6533,13 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CM-2021-05-28-2",
+   "CM-2021-04-22-1",
+   "CM-2021-04-09-delib-1",
+   "CM-2021-04-01-1",
+   "CR-CM-2026-06-01"
   ]
  },
  "58286": {
@@ -8322,6 +8339,10 @@
   "garder": "^(?!.*Ctes_rendus_1[23]/)(?!.*(crscm-15-02-2021|crscm-14-12-2020|cr-23-05-2022_62a7)).*/(\\d\\d-)?(pv|cr)[^/]*$",
   "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés",
   "sansLien": [
+   "crcm21-05-2012_57fb847cb6e88",
+   "crcm-09-11-2020-version-smc_60250da2a445e",
+   "crcm-26-03-2018_5afd8449d66bb",
+   "crcm15-02-16_57fb745ad936d",
    "pv-detaille-14-11-2022_63b301a3501e6",
    "crcm-15-02-2021-retoursmc-definitif_60f570bcdcf36",
    "pv-detaille-3avril2023_65770cec70970",
@@ -8608,6 +8629,9 @@
   "garder": "(?<!/2025/12)(?<!/2026/0[36])/(?!ODJ|CM-29-01-2026-site)[^/]*$|/CM-05-06-2026-site\\.pdf$",
   "note": "les fichiers CM-… du premier bloc, parmi les ordres du jour, doublent les séances du second : écartés",
   "sansLien": [
+   "CM-03-06-21-site",
+   "CM-02-06-2022-site",
+   "CM-27-06-2024-site",
    "CM-30-11-2023-site",
    "CM-01-06-23-site",
    "CM-19-06-2025-site.doc",
@@ -8731,7 +8755,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(PROCESVERBAL(?!DESIGNATION)|PV_CM|COMPTE_?RENDU|CONSEILMUNICIPALDU(17DECEMBRE2026|24FEVRIER2026|25MARS2025))[^/]*$",
-  "note": "trois listes gardées, pour les séances sans procès-verbal (25 mars 2025, 24 février et 17 décembre 2026) ; deux procès-verbaux portent la date du 20 mai 2025"
+  "note": "trois listes gardées, pour les séances sans procès-verbal (25 mars 2025, 24 février et 17 décembre 2026) ; deux procès-verbaux portent la date du 20 mai 2025",
+  "sansLien": [
+   "ProcesVerbalduConseilMunicipaldu16decembre2025",
+   "PROCESVERBALDUCONSEILMUNICIPALDU5JUIN2026"
+  ]
  },
  "69075": {
   "site": "https://www.dieme.com/",
@@ -9087,7 +9115,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!convoc)[^/]*$"
+  "garder": "/(?!convoc)[^/]*$",
+  "sansLien": [
+   "Seance-du-Conseil-Municipal-du-03092024"
+  ]
  },
  "69118": {
   "site": "https://www.loire-sur-rhone.fr/",
@@ -9279,6 +9310,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "06-cr-cm-5septembre2023"
   ]
  },
  "69155": {
@@ -9324,7 +9358,18 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/(PV(?!ETLISTE)|proces|CRCM|CRS|Liste|2026\\d{4}-PV)[^/]*$"
+  "garder": "/(PV(?!ETLISTE)|proces|CRCM|CRS|Liste|2026\\d{4}-PV)[^/]*$",
+  "sansLien": [
+   "PV-CM_20241510",
+   "PV09062020def",
+   "PV809202020V3",
+   "PV_CM_06122022_v3_apres_conseil",
+   "CRS-20250325",
+   "PV-20250909_vde",
+   "PV_CM_04102022_v5-1",
+   "PV-du_CM_100924",
+   "PV02052023"
+  ]
  },
  "69164": {
   "site": "https://mairie-ranchal.fr/",
@@ -9372,6 +9417,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "Proces-verbal-CM-20250127",
    "PV-CM-20250526"
   ]
  },
@@ -9983,6 +10029,13 @@
   ],
   "note": "noms opaques : la page mêle ordres du jour et procès-verbaux, à trier à la lecture ; la page des délibérations (551 PDF opaques) et celle du CCAS sont laissées de côté",
   "sansLien": [
+   "0f484b1e82c8596907fef15785defe83481c8d73",
+   "739cb32fd47b66b4692c3e7cda1879d8353322b5",
+   "68de28f57a0e9a0d1bad30c64037a9e0cbb17cef",
+   "047cd24a1d5e780b147a2a801983da8a935e07b4",
+   "fc6aac4a9d75ead8ea47bebe3f9fe8b0097c2c1c",
+   "d2d0b3e7146cf78ed7f9981276a45a0a12418119",
+   "302102494d13fadfb7fbd86ff0c9f423295640d1",
    "a608a3376ea334abfc5c4991a700eb955517c77c",
    "b6197ff6a4eec4d45c32ba31ac765db25858ef2e",
    "6a7fe9c8f507b6738876d2703b1703ed209c8a27",
@@ -10532,7 +10585,12 @@
    "les procès-verbaux et, pour les séances qui n'en ont pas, les délibérations"
   ],
   "garder": "/(?![^/]*(senatoriales|rpqs|tableau|feuille))(?=[^/]*(pv|cm-?202[01]-\\d\\d-\\d\\d\\.pdf|cm-?2026-(04-08|1[0-2])|cm-?202[7-9]))[^/]*$",
-  "note": "le recueil des délibérations n'est gardé que pour les séances sans procès-verbal (8 avril, 28 octobre et 9 décembre 2026)"
+  "note": "le recueil des délibérations n'est gardé que pour les séances sans procès-verbal (8 avril, 28 octobre et 9 décembre 2026)",
+  "sansLien": [
+   "CM-2025-10-01-pv",
+   "CM-2025-11-12-PV",
+   "CM-2026-03-04-PV"
+  ]
  },
  "71147": {
   "site": "https://cortevaix.fr/",
@@ -10541,6 +10599,12 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "C.R.-DU-07-10-2022",
+   "C.R.-DU-17-11-2022",
+   "Compte-rendu-CM-du-28-09-26",
+   "Proces-verbal-C.M.-du-03-10-2025"
   ]
  },
  "71150": {
@@ -11052,7 +11116,12 @@
    "les procès-verbaux"
   ],
   "garder": "/(PV-|Liste-des-deliberations-07\\.10)[^/]*$",
-  "note": "la séance du 7 octobre 2026 n'a que sa liste"
+  "note": "la séance du 7 octobre 2026 n'a que sa liste",
+  "sansLien": [
+   "PV-04.06.2025",
+   "PV-17.12.2025",
+   "PV-18.05.26"
+  ]
  },
  "71378": {
   "site": "https://mairie-rully.fr/",
@@ -11341,7 +11410,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers aléatoires : tout est gardé, la nature des documents est à confirmer à la lecture"
+  "note": "noms de fichiers aléatoires : tout est gardé, la nature des documents est à confirmer à la lecture",
+  "sansLien": [
+   "5db246_c1cdd32dad124c398fc10d48db749d27",
+   "5db246_32b6b95077384123a50e5390b13b32d2",
+   "5db246_1344635a46084b919ec699d31bf6a58f",
+   "5db246_aee467923fa24b3995a023ea7147e803"
+  ]
  },
  "71522": {
   "site": "https://www.simandre.fr/",
