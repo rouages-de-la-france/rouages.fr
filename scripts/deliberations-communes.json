@@ -1260,6 +1260,16 @@
    "les procès-verbaux et comptes rendus de 2020 à 2025"
   ],
   "sansLien": [
+   "PV-CONSEIL-26052021",
+   "PV-CONSEIL-26112025",
+   "PV-CONSEIL-MUNICIPAL-3-MARS-2026",
+   "PV-CONSEIL-MUNICIPAL-04092025",
+   "PV-CONSEIL-MUNICIPAL-04-02-2026",
+   "PV-CONSEIL-29112022",
+   "PV-CM-29-11-2023",
+   "PV-CM-30102026",
+   "PV-CM-27082026",
+   "COMPTE-RENDU-SESSION-DU-14-AVRIL-2025",
    "PV-CONSEIL-13102021",
    "PV-CONSEIL-07102020",
    "PV-CONSEIL-09122020",
@@ -2020,6 +2030,8 @@
   ],
   "garder": "/(?![^/]*bulletin)[^/]*$",
   "sansLien": [
+   "1637783570-PV10072020",
+   "1637783592-PV12062020",
    "1789738973-PV05062026",
    "1671475262-DOC191222-19122022163343"
   ]
@@ -2164,6 +2176,14 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1738141695-PV-24-octobre-2024",
+   "1790064609-PV-16--juillet-2026",
+   "1621947330-CR-29-mai-2020-",
+   "1621947489-CR-15-septembre-2020",
+   "1621947663-CR-15-fevrier-2021",
+   "1621947374-CR-29-juin-2020-",
+   "1632898217-CR-du-10-octobre-2017",
+   "1632898230-CR-du-23-NOVEMBRE-2017",
    "1666877757-CR-du-9-aout-2022",
    "1663923671-CR-19-juillet--2022",
    "1688113004-CR-11-avril-2023"
@@ -2284,7 +2304,10 @@
   "quoi": [
    "les comptes rendus du conseil de 2021"
   ],
-  "note": "seule l'année 2021 est dans le lot : chercher les pages des autres années"
+  "note": "seule l'année 2021 est dans le lot : chercher les pages des autres années",
+  "sansLien": [
+   "Compte-rendu-Conseil-Municipal-du-04-janvier-2021"
+  ]
  },
  "23004": {
   "site": "https://www.anzeme.fr/",
@@ -2383,6 +2406,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Procès-Verbal-du-Conseil-Municipal-du-28-avril-2026",
    "CR-conseil-municipal-du-06-décembre-2021",
    "CR-Conseil-Municipal-Blessac-03-mars-2021",
    "Procès-Verbal-du-Conseil-Municipal-du-14-avril-2026",
@@ -2529,6 +2553,8 @@
   ],
   "garder": "/(?![^/]*affichage)[^/]*$",
   "sansLien": [
+   "CM-Cpte-rendu-du-15.04.2021",
+   "CM-Cpte-rendu-du-13.01.2022",
    "CM-PV-du-6.06.2025",
    "CM-PV-du-25.03.2025-1",
    "CM-PV-du-29.11.2024",
@@ -2640,6 +2666,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV-23_01_26"
   ]
  },
  "23092": {
@@ -5743,6 +5772,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV-CM-30-04-2026",
    "PV-04-10-2021",
    "PV-CM-21-07-2025"
   ]
@@ -6677,6 +6707,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "1792071842-PV-27-07-2026",
    "1760087425-PV-05-07-2022",
    "1765873153-PV-08-09-2025"
   ]
@@ -10184,6 +10215,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "2e2de1d84bc41cdc32350af1c1c16200bd308fb2",
+   "ad99647c5a98b88fd8ef27e9c6f3a205cdaac359",
    "5295f559050f40a819838fdb9cf6c5a2ca127e9e",
    "01e14cc74740bcfc68da77b2bf201b3d06af95c7",
    "71a3a5a4217553bb8f57b34cb0dc214982c01874",
@@ -11266,6 +11299,7 @@
   ],
   "garder": "/(?![^/]*(ccas))[^/]*$",
   "sansLien": [
+   "05- PV Conseil du 25 05 2023",
    "05 - CR Conseil du 07 07 2022"
   ]
  },
@@ -11455,6 +11489,12 @@
   "garder": "/(?!convoc|Succession|D.{1,2}lib)[^/]*$|/D.{1,2}lib[^/]*(10.janvier.2019|19.janvier.2018|10.mars.2016)[^/]*$",
   "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023",
   "sansLien": [
+   "Compte-rendu+CM+26+juillet+2018",
+   "Compte-rendu+CM+26+mars+2021",
+   "Compte-rendu+CM+13+avril+2017",
+   "Compte-rendu+CM+17+septembre+2021",
+   "Compte-rendu+CM+17+novembre+2017",
+   "Compte-rendu+CM+6+décembre+2016",
    "Compte-rendu+CM+19+juin+2020",
    "Compte-rendu+CM+6+février+2018"
   ]

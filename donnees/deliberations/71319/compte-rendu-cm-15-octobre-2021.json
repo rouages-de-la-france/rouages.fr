@@ -1,0 +1,100 @@
+{
+  "id": "compte-rendu-cm-15-octobre-2021",
+  "url": "https://www.montret71.fr/app/download/10183810750/Compte-rendu+CM+15+octobre+2021.pdf",
+  "sha256": "2fa8d0f615cbd9120c32b6279cb65a1aeacd93fc2eeebfcae03a76b44007a2a8",
+  "nature": "proces-verbal",
+  "seance": "2021-10-15",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": [
+        2,
+        8,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Demandes de subvention : MARPA de Simard",
+      "famille": 6,
+      "resume": "Le conseil accorde une subvention de 300 € à la MARPA de Simard.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Demandes de subvention : Association Valentin HAÜY",
+      "famille": 6,
+      "resume": "Le conseil refuse la demande de subvention de l'Association Valentin Haüy.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Demandes de subvention : AFMTéléthon",
+      "famille": 6,
+      "resume": "Le conseil refuse la demande de subvention de l'AFMTéléthon.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "7",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2.b : numéro absent de la lecture de Tesseract, retiré",
+    "2.b : porte sur une personne, compté sans objet ni résumé",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "4 : porte sur une personne, compté sans objet ni résumé",
+    "5 : porte sur une personne, compté sans objet ni résumé",
+    "6.a : numéro absent de la lecture de Tesseract, retiré",
+    "6.b : numéro absent de la lecture de Tesseract, retiré",
+    "6.c : numéro absent de la lecture de Tesseract, retiré",
+    "7 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
