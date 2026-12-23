@@ -1061,6 +1061,7 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "DELIB-SEPTEMBRE-2021",
    "PV-DEC-2024",
    "PV-CM-13112025",
    "PV-CM-170925"
@@ -9887,7 +9888,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?![^/]*(convoc|elections|odj))([^/]*(PV|CR-|compte-rendu|proces|delib)|20230712163221913)[^/]*$",
-  "note": "le scan 20230712163221913, à la place du procès-verbal du 25 mai 2023, est gardé ; les autres scans tiennent la place des convocations et sont écartés"
+  "note": "le scan 20230712163221913, à la place du procès-verbal du 25 mai 2023, est gardé ; les autres scans tiennent la place des convocations et sont écartés",
+  "sansLien": [
+   "Compte-rendu-conseil-municipal-05-02-2026"
+  ]
  },
  "69156": {
   "site": "https://www.mairie-pommiers.fr/",
@@ -10704,6 +10708,8 @@
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
   "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
   "sansLien": [
+   "Compte-rendu-du-9-octobre-2008",
+   "CR-Conseil-municipal-250210",
    "Compte-rendu-du-24-avril-2008",
    "Compte-rendu-du-23-juillet-2009",
    "COMPTE-RENDU-CM-09-AVRIL-2014",
@@ -11628,6 +11634,7 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "CR CM 09.09.24",
    "20251024105201",
    "zProcès verbal du Conseil Municipal du 13 avril 2026",
    "Proces verbal du Conseil Munic ipal du 12102026 affichage"
