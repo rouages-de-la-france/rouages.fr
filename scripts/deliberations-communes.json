@@ -6066,7 +6066,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "les noms donnent rarement l'année"
+  "note": "les noms donnent rarement l'année",
+  "sansLien": [
+   "1764838857-27-octobre",
+   "1764838842-15-septembre",
+   "1782206305-18-mai",
+   "1782206290-20-avril"
+  ]
  },
  "58065": {
   "site": "https://www.ville-chatillon-en-bazois.fr/",
@@ -8367,7 +8373,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "la page s'appelle « bulletin municipal » mais publie les comptes rendus ; rien après septembre 2020"
+  "note": "la page s'appelle « bulletin municipal » mais publie les comptes rendus ; rien après septembre 2020",
+  "sansLien": [
+   "CR CM10.01.2014"
+  ]
  },
  "69031": {
   "site": "https://www.brussieu.com/",
@@ -8789,7 +8798,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!24-09-03-CR-CM-31-affichage-1\\.)[^/]*$",
-  "note": "la page des délibérations une par une est écartée"
+  "note": "la page des délibérations une par une est écartée",
+  "sansLien": [
+   "2026-09-21-CR-CM-05-affichage"
+  ]
  },
  "69084": {
   "site": "http://www.fleurie.fr/",
@@ -9133,7 +9145,10 @@
    "les procès-verbaux et les comptes rendus du conseil de 2019 à 2023"
   ],
   "garder": "/(CR-CM-|COMPTE-RENDU|Proces-verbal|SEANCE-DU-CONSEIL-MUNICIPAL-DU-(17-DECEMBRE-2026-LISTE|[^/]*PROCES-VERBAL))[^/]*$",
-  "note": "une liste gardée, pour la séance sans procès-verbal (17 décembre 2026)"
+  "note": "une liste gardée, pour la séance sans procès-verbal (17 décembre 2026)",
+  "sansLien": [
+   "CR-CM-du-3-07-2019"
+  ]
  },
  "69140": {
   "site": "https://morance.fr/",
@@ -9657,6 +9672,7 @@
   "garder": "/[^/]*(PV|CM_2026_12_14_liste)[^/]*$",
   "note": "la liste du 14 décembre 2026 attend son procès-verbal ; la page des actes (décisions, arrêtés, CCAS, comité syndical) est écartée",
   "sansLien": [
+   "CM_2025_12_01_PV_signe",
    "CM_2022_09_26_PV",
    "CM_2023_01_30_PV_signe",
    "CM_2021_05_31_PV"
@@ -9698,6 +9714,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "532e1e4d8101ef56f050621b49ad14b5e43f40e7",
+   "fddfd7b99a6c07241e686d648a287c836e10570b",
    "75397df38bb937dc3650ca8690b65d432e03ad2d",
    "138a9fa9a2484e4a30645f4973d05382c66b2dfc",
    "234dd1e2f84c58456a3907938a1308abfcb20b90",
@@ -9855,6 +9873,12 @@
   "garder": "/(?!SCAN|Liste)[^/]*$|/SCAN-(7098|7102|6780|6764|5451|5453|4929|4928)\\.pdf$",
   "note": "les fichiers SCAN qui doublent un compte rendu daté sont écartés ; huit sont gardés, pour quatre séances de 2025 sans compte rendu nommé (compte rendu et liste, sans qu'on sache lequel est lequel)",
   "sansLien": [
+   "Seance-du-5-juillet-2023",
+   "SCAN-7102",
+   "SCAN-7098",
+   "Seance-du-11-janvier-2023",
+   "Conseil-municipal-du-16-janvier-2024-02",
+   "Compte-rendu-du-9-juillet-2025",
    "PV-du-Conseil-Municipal-du-22-septembre-2026"
   ]
  },
@@ -10397,6 +10421,8 @@
   "garder": "/(?!PV designation|Liste d)(?![^/]*d.{1,8}lib)[^/]*$|/DELIB 11-12-26[^/]*$",
   "note": "la liste du 11 décembre 2026 est gardée faute de procès-verbal",
   "sansLien": [
+   "conseil du 3 JUILLET 2020",
+   "compte rendu conseil du 16 octobre",
    "PV conseil du 24 juin 2025"
   ]
  },
@@ -10500,6 +10526,16 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CR112021b",
+   "cr122021",
+   "CR17022022",
+   "cr20012022",
+   "CR042024",
+   "PV112025",
+   "Compte-rendu28072022",
+   "CR 191224 (1)",
+   "CR191222",
+   "CR DU  150922",
    "CR102023",
    "CR092023",
    "compte rendu150721b",
@@ -11299,6 +11335,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "5.compte-rendu-14-juin-2017",
    "compte rendu 26 novembre 2021",
    "5.compte-rendu-18-juillet-2018",
    "4.compte-rendu-23-mai-2018",
