@@ -2552,7 +2552,10 @@
    "les procès-verbaux de 2011"
   ],
   "garder": "/(?!(2011-07-21|2011-03-24|2012-03-22|compte-rendu-CM-28-septe091)\\.pdf)(?![^/]*(avis|odj|oj-du|ordre|convocation|motion|tableau-CM-2014|extrait-PV|r[^/]{1,2}union-du-CM))([^/]*(23-Novembre-2026|du-4-Novembre-2026|15-D[^/]{1,2}cembre-2023|6-F[^/]{1,2}vrier-2023|25-novembre-2024|2016-04-13-CR|2016-02-16-CR|2015-11-19-CR|2014-04-30-CR|2014-04-04-CR|2014-03-05-CR|2013-02-01-CR|2013-01-25-CR)[^/]*|(?![^/]*d[^/]{1,2}lib)[^/]*)$",
-  "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance"
+  "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance",
+  "sansLien": [
+   "CR-CM-170225"
+  ]
  },
  "23081": {
   "site": "https://www.flayat.fr/",
@@ -2820,6 +2823,7 @@
   "garder": "^(?!.*/2023/(06/|08/(?!PV-du-24-03)))(?!.*/(AP-|centre)).*$",
   "note": "la page 11 des publications est paginée et son contenu glisse : elle ne sert que pour le 24 mars 2023 ; les délibérations une par une sont écartées",
   "sansLien": [
+   "PV-du-01-mars-20241",
    "PV-08-07-2025"
   ]
  },
@@ -5882,7 +5886,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!1768375152|1768375384)[^/]*$",
-  "note": "les doublons du 4 février et du 2 octobre 2025 sont écartés"
+  "note": "les doublons du 4 février et du 2 octobre 2025 sont écartés",
+  "sansLien": [
+   "1680006191-PV-20-02-23"
+  ]
  },
  "43223": {
   "site": "https://saint-romain-lachalm.fr/",
@@ -5998,7 +6005,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(CR|compte-rendu)[^/]*$",
-  "note": "2020, 2021 et 2022 tiennent chacune en un seul fichier, sans doute long ; les recueils de délibérations des mêmes séances sont écartés"
+  "note": "2020, 2021 et 2022 tiennent chacune en un seul fichier, sans doute long ; les recueils de délibérations des mêmes séances sont écartés",
+  "sansLien": [
+   "CRs-de-lannee-2022"
+  ]
  },
  "43256": {
   "site": "https://venteuges.fr/",
@@ -6537,6 +6547,8 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "2023-02-28_CM_CRDL",
+   "Compte-rendu des délibérations - CM 17 11 2020",
    "CM du 26 11 24 - Compte-rendu des dlibrations",
    "CM_du_031023_CRDL",
    "002 CM du 09 04 24 - CRDL",
@@ -10369,7 +10381,10 @@
    "les comptes rendus, procès-verbaux et listes des délibérations"
   ],
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
-  "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés"
+  "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
+  "sansLien": [
+   "PV-CM-du-30.03.2026"
+  ]
  },
  "69278": {
   "site": "https://www.villedegenay.com/",
@@ -10450,6 +10465,7 @@
   "garder": "/(?!Note_de_synthese)[^/]*$",
   "note": "le procès-verbal du 20 février 2025 est en deux fichiers",
   "sansLien": [
+   "PV-CM-141124-SIGNE",
    "PV-CM-25.09.25",
    "PV-CM-18.06.26-VF",
    "PV-CM-061125"
@@ -10486,6 +10502,7 @@
   "garder": "/(SPdC_CM_CR|Deliberations_CM_2026-11-05)[^/]*$",
   "note": "les comptes rendus de 2009 à 2025 sont réunis en un fichier par année : 17 volumes sans doute longs, à lire séance par séance ; les délibérations du 5 novembre 2026 sont gardées faute de compte rendu",
   "sansLien": [
+   "SPdC_CM_CR_2010",
    "SPdC_CM_CR_2018",
    "SPdC_CM_CR_2026-05-06",
    "SPdC_CM_CR_2022",
