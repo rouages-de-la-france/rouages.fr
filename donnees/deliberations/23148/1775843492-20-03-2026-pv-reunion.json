@@ -1,0 +1,50 @@
+{
+  "id": "1775843492-20-03-2026-pv-reunion",
+  "url": "https://www.nouziers.fr/userfile/fichier-telechargement/1775843492-20-03-2026-pv-reunion.pdf",
+  "sha256": "1e0980ea08903078dcfdd8ad081ce3d1b7aad33cda6746fa944a131e33766113",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2026-003",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-004",
+      "objet": "DÉTERMINATION DU NOMBRE D'AJOINTS",
+      "famille": 4,
+      "resume": "Le conseil fixe à 3 le nombre d'adjoints au maire.",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2026-005",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2026-003 : porte sur une personne, compté sans objet ni résumé",
+    "2026-003 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2026-005 : porte sur une personne, compté sans objet ni résumé",
+    "2026-005 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

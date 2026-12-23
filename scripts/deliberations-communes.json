@@ -2179,6 +2179,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1773834458-PV-12-01-2026",
+   "1632898199-CR-du-11-septembre-2017",
+   "1632898186-CR-du-31-juillet-2017",
+   "1731676637-CR-07-mars-2024",
+   "1779116235-PV-27-mars-2026",
    "1657198056-CR-07-mars-2022",
    "1632898344-CR-du-10-avril-2017",
    "1738141695-PV-24-octobre-2024",
@@ -2677,6 +2682,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV-19_09_25",
+   "Compte-rendu-Conseil-Municipal-101118",
    "Compte-rendu-Conseil-Municipal-020819",
    "PV-23_01_26"
   ]
@@ -2691,6 +2698,7 @@
   ],
   "note": "remonte à 2008",
   "sansLien": [
+   "COMPTE-RENDU-REUNION-CM-17.06.2019",
    "COMPTE-RENDU-REUNION-CM-04.03.2019",
    "COMPTE-RENDU-REUNION-CM-01.04.2019",
    "PV-REUNION-CM-07.09.2021"
@@ -2945,6 +2953,7 @@
   ],
   "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$",
   "sansLien": [
+   "CONSEIL-MUNICIPAL-DU-12.06.2023",
    "CR-CONSEIL-MUNICIPAL-DU-27-05-2025"
   ]
  },
@@ -3074,7 +3083,11 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!Affichage)[^/]*$",
-  "note": "le compte rendu du 19 octobre 2026 est publié deux fois sous des adresses différentes"
+  "note": "le compte rendu du 19 octobre 2026 est publié deux fois sous des adresses différentes",
+  "sansLien": [
+   "5+-+24+juillet+2026",
+   "4+-+05+juin+2026"
+  ]
  },
  "23235": {
   "site": "https://saint-priest-la-feuille.fr/",
@@ -5664,6 +5677,7 @@
   "garder": "/(?!Releve)[^/]*$|/Releve[^/]*(29-octobre\\.|17-decembre-2026)[^/]*$",
   "note": "deux relevés de délibérations gardés, pour les séances d'octobre et de décembre 2026, sans compte rendu ; comptes rendus depuis 2012",
   "sansLien": [
+   "CR-2012-01-26",
    "CR-2015-08-27"
   ]
  },
@@ -5972,7 +5986,10 @@
    "les procès-verbaux et les tableaux des délibérations"
   ],
   "garder": "/(?![^/]*(adoption|approbation))[^/]*(PV-|PROCES-VERBAL|TABLEAU-DES-DELIB|\\d-CM-20\\d\\d)[^/]*$",
-  "note": "2026 seulement ; « CM-2026-12-19 » est ambigu (séance ou convocation) ; aucun procès-verbal pour le 5 mars 2026 ; délibérations une par une écartées"
+  "note": "2026 seulement ; « CM-2026-12-19 » est ambigu (séance ou convocation) ; aucun procès-verbal pour le 5 mars 2026 ; délibérations une par une écartées",
+  "sansLien": [
+   "1789542876-PV-du-CM-du-19-mai-2026-"
+  ]
  },
  "43216": {
   "site": "https://www.saint-paulien.fr/",
@@ -11512,6 +11529,15 @@
   "garder": "/(?!convoc|Succession|D.{1,2}lib)[^/]*$|/D.{1,2}lib[^/]*(10.janvier.2019|19.janvier.2018|10.mars.2016)[^/]*$",
   "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023",
   "sansLien": [
+   "Procès+Verbal+23+mai+2025",
+   "Procès+Verbal+20+février+2025",
+   "PV+du+31+janvier+2025",
+   "Compte-rendu+CM+7+septembre+2018",
+   "Compte-rendu+CM+9+septembre+2016",
+   "2026_04_21+Procès+vebal+21+avril+2026+signé",
+   "Compte-rendu+CM+10+juillet+2020",
+   "Compte-rendu+CM+27+juillet+2020",
+   "Compte-rendu+CM+15+octobre+2021",
    "2026_05_21+Procès+verbal+21+mai+2026+VF",
    "Compte-rendu+CM+26+février+2016",
    "Compte-rendu+CM+15+janvier+2016",
