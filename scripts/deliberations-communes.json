@@ -1634,6 +1634,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "cr180330"
   ]
  },
  "18152": {
@@ -2372,7 +2375,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "l'autre page donne 78 délibérations une par une sous des noms aléatoires : écartée ; pas de compte rendu entre juillet 2025 et avril 2026, ni en 2020"
+  "note": "l'autre page donne 78 délibérations une par une sous des noms aléatoires : écartée ; pas de compte rendu entre juillet 2025 et avril 2026, ni en 2020",
+  "sansLien": [
+   "30-juin-2023"
+  ]
  },
  "23013": {
   "site": "https://www.ville-auzances.fr/",
@@ -2407,7 +2413,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "la page des délibérations, aux noms illisibles, est écartée : elle fait sans doute double emploi"
+  "note": "la page des délibérations, aux noms illisibles, est écartée : elle fait sans doute double emploi",
+  "sansLien": [
+   "27-octobre-2023",
+   "20-septembre-2023",
+   "21-juin-2023"
+  ]
  },
  "23015": {
   "site": "http://www.azerables-mairie.fr/",
@@ -2492,6 +2503,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1678260801-CM-07-01-2022",
+   "1678260757-CM-27-08-2021",
+   "1678260829-CM-09-12-2022"
   ]
  },
  "23036": {
@@ -2511,6 +2527,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CM-2023-07-27"
   ]
  },
  "23045": {
@@ -2970,6 +2989,7 @@
   ],
   "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$",
   "sansLien": [
+   "CONSEIL-MUNICPAL-9-JANVIER-2015",
    "CONSEIL-MUNICIPAL-DU-21.04.2026v",
    "20260608091435077",
    "1_CR_CONSEIL_MUNICIPAL_DU_28.08.2025_06",
@@ -3159,7 +3179,10 @@
    "les procès-verbaux et les comptes rendus du conseil"
   ],
   "garder": "/(?!inscription|livret|CR-[^/]*(26-JANVIER-2026|02-03-2026|31-03-2026|20-04-2026|28-04-2026|01-06-2026|05-06-2026|01-07-26|20-07-2026|13-01-2025|01-04-2025|20-05-2025|30-06-2025|07-10-2025|09-12-2025|25-03-24|08-04-24|21-05-2024|25-06-2024|25-09-2024|05-11-2024|02-12-2024))[^/]*$",
-  "note": "de 2024 à 2026, le compte rendu d'affichage est écarté quand la séance a son procès-verbal ; un fichier « CR.pdf » sans date, gardé"
+  "note": "de 2024 à 2026, le compte rendu d'affichage est écarté quand la séance a son procès-verbal ; un fichier « CR.pdf » sans date, gardé",
+  "sansLien": [
+   "PV-reunion-CM-du-28-10-26"
+  ]
  },
  "23246": {
   "site": "https://mairiestsulpiceleschamps.com/",
@@ -3182,6 +3205,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "CM-03-04-2023-Proces-verbal",
+   "CM-25-09-2023-Proces-verbal",
+   "CM-08-03-2021-Compte-rendu"
   ]
  },
  "23248": {
@@ -5504,6 +5532,7 @@
   "garder": "/(?!deliberations-|liste-deliberations-1er|\\d\\d-|20260523115542|20260303172416|12042024)[^/]*$",
   "note": "les recueils de délibérations complètes sont écartés ; le scan 20260123182852 est gardé, sa place sur la page en fait le procès-verbal du 29 décembre 2025",
   "sansLien": [
+   "2020.12.18",
    "PV-du-17-septembre-2024"
   ]
  },
@@ -6009,6 +6038,7 @@
   "garder": "/(?![^/]*(adoption|approbation))[^/]*(PV-|PROCES-VERBAL|TABLEAU-DES-DELIB|\\d-CM-20\\d\\d)[^/]*$",
   "note": "2026 seulement ; « CM-2026-12-19 » est ambigu (séance ou convocation) ; aucun procès-verbal pour le 5 mars 2026 ; délibérations une par une écartées",
   "sansLien": [
+   "1789542572-Compte-rendu-PV-du-05-avril-2026",
    "1789542713-PV-du-Conseil-du-26-avril-2026",
    "1789542876-PV-du-CM-du-19-mai-2026-"
   ]
@@ -6969,7 +6999,12 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "le 14 décembre 2026 n'a encore que sa liste des délibérations"
+  "note": "le 14 décembre 2026 n'a encore que sa liste des délibérations",
+  "sansLien": [
+   "2026.04.20 PV",
+   "2024.09.06 PV",
+   "2020.10.08 CM"
+  ]
  },
  "58298": {
   "site": "https://www.tronsanges.fr/",
