@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-departements-voisins
+  date: 2026-12-23
+  genre: donnees
+  titre: Les délibérations de communes de Saône-et-Loire, premières d’un tour des départements voisins
+  texte: >-
+    Après l’Allier, la Loire et le Puy-de-Dôme, Rouages commence à lire ce que
+    les conseils municipaux des départements voisins ont voté, d’après les
+    documents que les communes publient sur leur site. Les communes arrivent au
+    fil de la lecture, en commençant par la Saône-et-Loire.
+  lien: /nouveautes
 - id: deliberations-ce-qui-manque
   date: 2026-12-22
   genre: page

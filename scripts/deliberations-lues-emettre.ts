@@ -654,12 +654,28 @@ export interface Echecs { morts: number; illisibles: number; longs: number }
 export const categorieEchec = (msg: string): keyof Echecs | null =>
   / : (?:403|404|410|500)$/.test(msg) ? 'morts' : /pages, au-delà de/.test(msg) ? 'longs' : /Command failed: pdf/.test(msg) ? 'illisibles' : null;
 
+/** Ce que `garder` examine : le chemin du document, ou le paramètre qui le porte (« conseil-municipal.html?file=…/PV.pdf », Vierzon). */
+export function cheminDe(url: string): string {
+  const u = new URL(url);
+  const enParametre = /\.pdf$/i.test(u.pathname) ? undefined : [...u.searchParams.values()].find((v) => /\.pdf$/i.test(v));
+  return enParametre ? `/${enParametre}` : decodeURIComponent(u.pathname);
+}
+
+/** Une adresse écrite avec des entités HTML (« proc&egrave;s.pdf », Verosvres) : la lettre, non son nom. */
+const ACCENTS: Record<string, string> = { grave: '\u0300', acute: '\u0301', circ: '\u0302', uml: '\u0308', cedil: '\u0327' };
+const sansEntites = (u: string) =>
+  u
+    .replace(/&([a-z])(grave|acute|circ|uml|cedil);/gi, (_, l: string, a: string) => (l + ACCENTS[a.toLowerCase()]).normalize('NFC'))
+    .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
+    .replace(/&(?:rsquo|lsquo);/g, '’')
+    .replace(/&amp;/g, '&');
+
 /** Les liens vers des PDF d'une page HTML, en adresses absolues. */
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(?:[?#][^"']*)?["']/gi)) {
     try {
-      vus.add(new URL(m[1].replace(/&amp;/g, '&'), base).toString());
+      vus.add(new URL(sansEntites(m[1]), base).toString());
     } catch {
       /* adresse illisible */
     }
@@ -1242,7 +1258,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
           }
           const html = new TextDecoder().decode(await lireSite(p));
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
-          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;

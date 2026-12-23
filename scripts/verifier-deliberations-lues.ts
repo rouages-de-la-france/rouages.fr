@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -173,6 +173,14 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
   ok(z.d.length === 4, 'deux procès-verbaux sans liste peuvent être deux parties d’une séance : rien n’est retiré');
 }
 
+ok(
+  decodeURIComponent(pdfsDe('<a href="/proc&egrave;s-verbal-ao&ucirc;t.pdf">', 'https://www.exemple.fr')[0]) === 'https://www.exemple.fr/procès-verbal-août.pdf',
+  'une adresse écrite avec des entités HTML retrouve ses accents',
+);
+ok(
+  cheminDe('https://www.exemple.fr/conseil.html?file=files/Compte rendu.pdf') === '/files/Compte rendu.pdf' && cheminDe('https://www.exemple.fr/a%20b.pdf?v=1') === '/a b.pdf',
+  'un document donné en paramètre se trie par son nom',
+);
 // Ce qu'on sait qu'il manque se dit ; quand on ne sait rien, rien n'est affirmé.
 {
   const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
