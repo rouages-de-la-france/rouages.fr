@@ -1059,7 +1059,10 @@
    "les procès-verbaux et les listes des délibérations (page 20)"
   ],
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
-  "note": "la pagination glisse à chaque ajout"
+  "note": "la pagination glisse à chaque ajout",
+  "sansLien": [
+   "PV-CM-170925"
+  ]
  },
  "18016": {
   "site": "https://www.aubinges.fr/",
@@ -1757,6 +1760,7 @@
   "garder": "/(?!(?!b7746415c13b)[^/]*list)[^/]*$",
   "note": "la liste de la dernière séance est gardée, faute de procès-verbal",
   "sansLien": [
+   "1633704460-PV-approuve-PDF",
    "1633704649-Pv-approuve"
   ]
  },
@@ -1897,6 +1901,7 @@
   ],
   "garder": "/(CM|CR|D.{1,2}lib)[^/]*$",
   "sansLien": [
+   "CR_CM_11_Janvier_2018",
    "CM_20221129_Liste"
   ]
  },
@@ -2390,6 +2395,8 @@
   ],
   "note": "l'autre page donne 78 délibérations une par une sous des noms aléatoires : écartée ; pas de compte rendu entre juillet 2025 et avril 2026, ni en 2020",
   "sansLien": [
+   "13-fevrier-2025",
+   "8-mars-2019",
    "4-avril-2025",
    "22-octobre-2021",
    "6-mars-2024",
@@ -3007,6 +3014,7 @@
   ],
   "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$",
   "sansLien": [
+   "03-CONSEIL-MUNICIPAL-MARS-2014INSTALLATION",
    "CONSEIL-MUNICPAL-9-JANVIER-2015",
    "CONSEIL-MUNICIPAL-DU-21.04.2026v",
    "20260608091435077",
@@ -3036,6 +3044,10 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "pv_cm_23_02_2022",
+   "pv_20180920",
+   "pv_20211207",
+   "pv_20211109",
    "pv_20170314",
    "vf_pv_cm_27_01_26",
    "vf_pv_cm_19_05_26_signe"
@@ -6355,6 +6367,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1633074277-Compte-rendu-du-14-decembre-2020",
    "1648720125-CR-CM-2021.12.06",
    "1633074116-CR-CM-2021.09.06"
   ]
@@ -6511,6 +6524,7 @@
   "garder": "/(PV-|Proc.s-verbal|Compte-rendu)[^/]*$",
   "note": "les délibérations une par une, publiées sur la même page, sont écartées ; les comptes rendus mis en ligne en 2022 n'ont pas d'année dans leur nom",
   "sansLien": [
+   "PV-du-Conseil-du-21-mars-2025",
    "PV-du-CM-du-26-juin-2024",
    "PV-CM-14-novembre-2024",
    "Proces-verbal-CM-17-12-25"
@@ -10465,7 +10479,10 @@
    "les procès-verbaux, les listes et les délibérations"
   ],
   "garder": "/CM-\\d\\d\\.\\d\\d\\.20\\d\\d[^/]*$|/liste-des-deliberations-du-(1er-decembre-2026|1er-juillet-2025)[^/]*$|/(2022|2023)/\\d\\d/\\d+-[^/]*$|/2024/0[1-5]/\\d+-[^/]*$",
-  "note": "procès-verbaux depuis juin 2024 ; avant (octobre 2022 à mai 2024), seules les délibérations une par une existent et sont gardées"
+  "note": "procès-verbaux depuis juin 2024 ; avant (octobre 2022 à mai 2024), seules les délibérations une par une existent et sont gardées",
+  "sansLien": [
+   "CM-06.05.2025"
+  ]
  },
  "69258": {
   "site": "https://www.vauxrenard.fr/",
