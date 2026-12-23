@@ -1,0 +1,71 @@
+{
+  "id": "pv-conseil-2025-06",
+  "url": "http://www.pomeys.fr/wp-content/uploads/2025/09/PV-conseil-2025-06.pdf",
+  "sha256": "502b5ac982f67b8a45971db2f767f44f96f4eaf19e52404db9f40af87a152660",
+  "nature": "proces-verbal",
+  "seance": "2025-06-19",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Décision modificative n°2 au budget communal",
+      "famille": 6,
+      "resume": "Le conseil approuve une décision modificative de 25 000 € au budget communal 2025 pour rembourser les emprunts.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Sectorisation du taux de taxe d’aménagement sur la commune",
+      "famille": 6,
+      "resume": "Le conseil approuve un taux de taxe d’aménagement de 3.5% à compter du 1er janvier 2026 pour les parcelles des zones d’activités économiques ; le taux reste de 3 % sur le reste de la commune.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Tarif du ticket de cantine",
+      "famille": 6,
+      "resume": "Le conseil approuve la revalorisation du tarif du ticket de cantine, de 4.80 € à 5 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "Marché des travaux de l’école St Exupéry – Attribution des lots et autorisation de signer les marchés : ANNULEE",
+      "famille": 0,
+      "resume": "La délibération est annulée par le conseil, qui souhaite relancer le marché de travaux ultérieurement, les offres présentées étant supérieures au montant initial du projet.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Décision d’achat d’une tyrolienne vers le city-stade",
+      "famille": 0,
+      "resume": "Le conseil choisit le modèle ADEQUAT pour l’achat d’une tyrolienne vers le city-stade.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "5 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

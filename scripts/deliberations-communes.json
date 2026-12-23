@@ -8932,6 +8932,8 @@
   "garder": "/[^/]*-pv(-\\d)?\\.pdf$|/pv-seance[^/]*$|/(250520-cr|231212-cr-1|22-(06-28|05-10|03-29|01-18)-cr|21-[^/]*cr(\\.docx)?|compte-rendus?-[^/]*|deliberations-site-internet)\\.pdf$",
   "note": "la page s'appelle « bulletins » mais publie aussi les séances ; comptes rendus écartés quand il y a un procès-verbal ; la liste la plus récente, sans date, est gardée",
   "sansLien": [
+   "compte-rendu-14.01.2020",
+   "compte-rendu-15-12-20",
    "250408-pv"
   ]
  },
@@ -9529,7 +9531,12 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$"
+  "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
+  "sansLien": [
+   "20260907-proces-verbal-",
+   "20260706-proces-verbal-",
+   "20260211-proces-verbal-"
+  ]
  },
  "69093": {
   "site": "http://www.grandris.org/",
@@ -9563,7 +9570,10 @@
    "les procès-verbaux et comptes rendus"
   ],
   "garder": "/(?!PV-deliberations)(PV|cm_20|03_2021|23-avril-2026)[^/]*$|/(listedeliberations(19112026|04092025)|deliberations-15122022)\\.pdf$",
-  "note": "la page de téléchargement mêle tout ; listes gardées pour les trois séances sans procès-verbal"
+  "note": "la page de téléchargement mêle tout ; listes gardées pour les trois séances sans procès-verbal",
+  "sansLien": [
+   "PV-CM-24112022"
+  ]
  },
  "69096": {
   "site": "https://www.grignysurrhone.fr/",
@@ -11646,6 +11656,8 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "PV CM03 du 11-03-2024 V2",
+   "PV CM 04 du 13 avril 2023 V2--",
    "CM du 8 décembre 2025",
    "PV CM07 du 11-07-2024 AG TI v3",
    "CR CM 09.09.24",
@@ -12223,6 +12235,10 @@
   "garder": "/([^/]*(PV|PC CM)[^/]*|liste d&eacute[^/]*|liste delib 19-02\\.pdf|28-04-23 - D[^/]*)$",
   "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger",
   "sansLien": [
+   "2020-07-10-PV-CM",
+   "2019-10-22-PV-CM",
+   "2016-04-29-PV-CM",
+   "2020 09 28 PV CM",
    "PV 25 03 2022"
   ]
  },

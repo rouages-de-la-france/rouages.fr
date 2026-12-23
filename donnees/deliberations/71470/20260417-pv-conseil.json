@@ -1,0 +1,76 @@
+{
+  "id": "20260417-pv-conseil",
+  "url": "https://www.saintpoint.fr/uploads/saint-point/documents/comptes-rendus/20260417%20PV%20CONSEIL.pdf",
+  "sha256": "1e208de13791ba863f56027b2f9faf59daf19cb2c7ebb6a033cb456d443a1d6e",
+  "nature": "proces-verbal",
+  "seance": "2026-04-17",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "12-26",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        7,
+        0,
+        3
+      ],
+      "page": 1
+    },
+    {
+      "numero": "13-26",
+      "objet": "MODIFICATION BUDGETAIRE 01-26",
+      "famille": 6,
+      "resume": "Le conseil prend une décision modificative qui transfère 1 336,22 du compte bâtiments publics vers les dépôts et cautionnements reçus, pour des remboursements de cautions.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "14-26",
+      "objet": "TAUX DES IMPOTS DIRECTS LOCAUX / ANNEE 2026",
+      "famille": 6,
+      "resume": "Le conseil fixe les taux pour 2026 : taxe foncière sur les propriétés bâties 30.90 %, sur les propriétés non bâties 20.59 % et taxe d’habitation 7.07 %, portée de 5,78 % à 7,07 %.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "15-26",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "16-26",
+      "objet": "DEMANDE DE SUBVENTION SUR LE FOND D’ACCELERATION DE LA TRANSITION ECOLOGIQUE DANS LES TERRITOIRES (FONDS VERT) POUR LE 1843 ROUTE DU LAC",
+      "famille": 6,
+      "resume": "Le conseil approuve le projet de rénovation énergétique d’un logement communal et sollicite une subvention de 65 660€ dans le cadre du Fonds Vert.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "",
+      "objet": "Apéro village du 14 juillet",
+      "famille": 7,
+      "resume": "Le conseil décide de reconduire l’apéro-repas village du 14 juillet.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "12-26 : porte sur une personne, compté sans objet ni résumé",
+    "15-26 : porte sur une personne, compté sans objet ni résumé",
+    "15-26 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
