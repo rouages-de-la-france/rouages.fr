@@ -5551,7 +5551,18 @@
    "les listes des délibérations"
   ],
   "garder": "/(?!PV_Election)([^/]*PV_[^/]*|Liste_des_deliberations_17\\.12\\.2026\\.pdf)$",
-  "note": "une page par année : celle de 2027 sera à ajouter ; la liste ne sert que pour le 17 décembre 2026, encore sans procès-verbal"
+  "note": "une page par année : celle de 2027 sera à ajouter ; la liste ne sert que pour le 17 décembre 2026, encore sans procès-verbal",
+  "sansLien": [
+   "1_-_PV_300125",
+   "PV_CM_11.06.26",
+   "5_-_PV_170926",
+   "5_-_PV_120625",
+   "7_-_PV_181225",
+   "6_-_PV_191126",
+   "5_-_PV_180925",
+   "pv_10-04-2026_SIGNE",
+   "2_-_PV_030425"
+  ]
  },
  "43032": {
   "site": "https://www.blavozy.fr/",
@@ -6002,6 +6013,7 @@
   ],
   "garder": "/[^/]*conseil-municipal[^/]*$",
   "sansLien": [
+   "gs54i-Conseil-municipal-du-18-avril-2026",
    "gs547-Conseil-municipal-du-21-mars-2026"
   ]
  },
@@ -9285,6 +9297,7 @@
   "garder": "/(PV|PC-|CR-CM|Proc.{1,2}s-verbal|COMPTE-RENDU)[^/]*$|/2026/11/LISTE[^/]*2026-1\\.pdf$|/2025/12/LISTE-DES-DELIBERATIONS(-1)?\\.pdf$",
   "note": "listes écartées, sauf trois sans date qui peuvent répondre à des séances sans procès-verbal (fin 2025, novembre 2026)",
   "sansLien": [
+   "PV-CM-061025",
    "Compte-rendu-C-M-du-16052022",
    "PV-05012026",
    "PV-CONSEIL-11-05-2026-1",
@@ -9547,7 +9560,12 @@
    "le procès-verbal du 4 juillet 2023"
   ],
   "garder": "/(PV_CM|LISTE_DES_DELIBERATIONS_20251218|proces_verbal|CR_CM_20211215|CR_SEANCE_CM(_20200923|20200729|_20200715))[^/]*$",
-  "note": "une page par séance depuis 2023"
+  "note": "une page par séance depuis 2023",
+  "sansLien": [
+   "proces_verbal_séance_15_decembre_2022",
+   "PV_CM_20221116",
+   "PV_CM_20220629"
+  ]
  },
  "69082": {
   "site": "http://www.emeringes.fr/",
@@ -9649,6 +9667,14 @@
   ],
   "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
   "sansLien": [
+   "pv-signe-du-cm-du-4-mar",
+   "proces-verbal-du-consei",
+   "pv-du-cm-du-9-septembre",
+   "pv-du-cm-du-10-juin-202",
+   "pv-du-cm-du-15-janvier-",
+   "pv-cm-25-mars-2024-sign",
+   "pv-6-11-2023-signe",
+   "20241104-pv-cm-du-04112",
    "20250113-pv-cm-",
    "20250603-proces-verbal-",
    "20250908-proces-verbal-",
@@ -9814,6 +9840,10 @@
   "garder": "/(?!Convocation|2026-0[46]-\\d\\d-CM-Delib)(?<!2023/10/)[^/]*$|/2023/10/(?!Convocation|CR-CM-0[1-69]-2023)[^/]*$",
   "note": "les comptes rendus de 2023 sont publiés deux fois, un seul exemplaire est gardé ; les délibérations du 15 octobre 2026 sont gardées faute de compte rendu ; la séance du 10 février 2022 n'a qu'une convocation",
   "sansLien": [
+   "CR-CM-13-02-2025",
+   "CR-CM-10-07-2025",
+   "CR-CM-04-2024-1",
+   "CR-CM-09-2022",
    "CR-CM-05-2023"
   ]
  },
@@ -9984,7 +10014,12 @@
    "les procès-verbaux et les relevés de décisions"
   ],
   "garder": "/(PV |Liste des d[^E/]{1,2}lib[^/]*_8|[^/]*-Pv-|241120201642242329|0[67]\\d*-Releves?-de-decision|161020191031422567|300120200820477735|170320201348193068|270520201743573405|1206202009501791)[^/]*$",
-  "note": "la seule liste gardée est la dernière (« Liste des délibérations_8 »), dont la séance n'a pas encore de procès-verbal ; relevés de décisions gardés en 2019 et 2020 quand il n'y a pas de procès-verbal ; délibérations et décisions du maire écartées"
+  "note": "la seule liste gardée est la dernière (« Liste des délibérations_8 »), dont la séance n'a pas encore de procès-verbal ; relevés de décisions gardés en 2019 et 2020 quand il n'y a pas de procès-verbal ; délibérations et décisions du maire écartées",
+  "sansLien": [
+   "PV - CM 17 novembre 2026_signé_compressed (2)",
+   "PV - CM 28 septembre 2026_signé_bn",
+   "PV CM 20 avril 2026 signé"
+  ]
  },
  "69148": {
   "site": "https://www.orlienas.fr/",
@@ -10369,7 +10404,11 @@
    "les procès-verbaux d'octobre 2019 à avril 2020"
   ],
   "garder": "/(Annexe-1-)?(PV|CR)[-_ ][^/]*$|/(\\d{4}-\\d\\d-\\d\\d-CR|20200618SgmoPV_CM-)\\.pdf$",
-  "note": "les séances de septembre et novembre 2026 n'ont encore que des délibérations une par une, écartées"
+  "note": "les séances de septembre et novembre 2026 n'ont encore que des délibérations une par une, écartées",
+  "sansLien": [
+   "PV-du-27-05-2024",
+   "PV-du-25-11-2024"
+  ]
  },
  "69212": {
   "site": "https://www.saintjeandesvignes.fr/",
@@ -10448,6 +10487,17 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "pvcm-01-12-2025-tampon-pref-2",
+   "pvcm-2025-11-03",
+   "pvcm-04052026tampon-pref",
+   "pv-du-conseil-seance-du-7-avril-2025",
+   "pv-seance-du-07072025-mis-en-ligne-le-15072025",
+   "20250319085710459",
+   "pv-seance-du-08092025-mis-en-ligne-le12092025",
+   "pv-seance-du-19-mai",
+   "pvcm-16-06-2025"
   ]
  },
  "69227": {
@@ -10580,6 +10630,11 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "baf87393521ed0078b679e387ead0d9d1735299c",
+   "56f9ef4988ee9994e8d540a9d55942eb62bf01dd",
+   "78283c3855f2bb87936240087532d0fa6d1bac5c",
+   "3ed594828e34e4b4dcbbcb0ac8efedffe25236e2",
+   "3fc0a432aa08f89f3ce8cdade83b39a85ef8a71b",
    "b585f2566b9a70f15f548ce6020ef3db16b40194",
    "2e2de1d84bc41cdc32350af1c1c16200bd308fb2",
    "ad99647c5a98b88fd8ef27e9c6f3a205cdaac359",
@@ -10612,6 +10667,8 @@
   "garder": "/(?!liste-des)[^/]*$",
   "note": "de 2014 à début 2022, un recueil de délibérations par séance ; listes écartées, chaque séance ayant son procès-verbal",
   "sansLien": [
+   "deliberations-2016-10",
+   "deliberations-2015-12",
    "deliberations-2019-05"
   ]
  },
@@ -10654,6 +10711,7 @@
   ],
   "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 95 fichiers gardés sur la foi du titre de la page ; l'autre page (« conseils municipaux », 63 fichiers) est écartée, elle porte peut-être les convocations ou les listes",
   "sansLien": [
+   "8dcca2932464dd638343bc77087454cda2e75afb",
    "16f2cda70419f659beb3e1862e1d3e5ddec7f436",
    "36d1d3210b87cab70f69b6efaf7fd52a28412b88",
    "5e0255dc6ea50458c9cb53b4e9274ab5f01cb0d5"
@@ -10721,6 +10779,11 @@
   ],
   "garder": "/(?!CM-15-janvier-2024)[^/]*$",
   "sansLien": [
+   "02-PV-du-Conseil-Municipal-du-6-février-2023-1",
+   "CONSEIL-MUNICIPAL-du-5-OCTOBRE-2020.doc",
+   "CONSEIL-MUNICIPAL-du-10-janvier-2022",
+   "CONSEIL-MUNICIPAL-du-7-février-2022",
+   "06-PV-du-Conseil-Municipal-du-08-JUILLET-2024-",
    "07-PV-du-Conseil-Municipal-du-05-JUIN-2026",
    "03-PV-cu-conseil-Municipal-du-02-MARS-2026",
    "03-PV-du-Conseil-Municipal-du-13-mars-2023",
@@ -12218,6 +12281,9 @@
   "garder": "/\\d+_\\d+_(pv|cr)[-_][^/]*$",
   "note": "aucune page pour 2019 et 2021 dans le lot",
   "sansLien": [
+   "0519827383_102_cr-cm-29-06-2020",
+   "0261196322_232_pv-cm-01-12-2022-signe-et-approuve",
+   "3925128157_80_cr_2017_08_04",
    "0627611772_252_pv-cm-du-25-11-2024-signe",
    "7927461774_130_cr-cm-10-07-2020",
    "5036729887_244_pv-du-22-janvier-2024-signe",
