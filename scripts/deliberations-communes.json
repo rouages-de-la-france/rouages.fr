@@ -5252,6 +5252,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1639386615-compte-rendu-conseil-16_11_21"
   ]
  },
  "43051": {
@@ -6068,6 +6071,13 @@
   ],
   "note": "les noms donnent rarement l'année",
   "sansLien": [
+   "1710165092-13-novembre",
+   "1718092460-13-MAI",
+   "1746000517-11-avril",
+   "1734532945-16-decembre",
+   "1734532922-28-octobre",
+   "1734532904-23-septembre",
+   "1665669386-26-septembre",
    "1764838857-27-octobre",
    "1764838842-15-septembre",
    "1782206305-18-mai",
@@ -6196,6 +6206,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1646924168-Conseil-Municipal-du-11-09-2020",
+   "1646924154-Conseil-Municipal-du-12-06-2020",
+   "1646924143-Conseil-municipal-janvier-2020"
   ]
  },
  "58121": {
@@ -6239,6 +6254,8 @@
   "garder": "/(?![^/]*(arr.{1,2}t|-AR-|Avis|discours-1))[^/]*$",
   "note": "deux numérisations d'avril 2021 sans titre, gardées d'après leur place parmi les comptes rendus",
   "sansLien": [
+   "Compte-rendu-CM-du-16.02.22",
+   "CR_CM110423",
    "Discours-2-PV-CM-du-09.06.23"
   ]
  },
@@ -8289,7 +8306,11 @@
    "les procès-verbaux et les comptes rendus du conseil"
   ],
   "garder": "^(?!.*Ctes_rendus_1[23]/)(?!.*(crscm-15-02-2021|crscm-14-12-2020|cr-23-05-2022_62a7)).*/(\\d\\d-)?(pv|cr)[^/]*$",
-  "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés"
+  "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés",
+  "sansLien": [
+   "pv-detaille-3avril2023_65770cec70970",
+   "01-pv-de-taille-12-02-24_675814be6c10e"
+  ]
  },
  "69012": {
   "site": "https://lesardillats.fr/fr/",
@@ -8318,6 +8339,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-09.18.2026-du-18-septembre-2026",
+   "CR-du-7-mai-2026",
+   "CR-du-9-juillet-2026-1"
   ]
  },
  "69021": {
@@ -8391,6 +8417,9 @@
   ],
   "note": "noms illisibles (empreintes)",
   "sansLien": [
+   "c3414e_b99b753267ab4144be8cf0aed4748a69",
+   "c3414e_2a5539e2a5d84d4d9de38fc9a90be704",
+   "c3414e_c2b60c2e23314844a28b55180be3ead9",
    "c3414e_e0b01396897a4a3fb4b277d076b64e44"
   ]
  },
@@ -8438,7 +8467,12 @@
    "les listes des délibérations"
   ],
   "garder": "/(?!liste-)[^/]*$|/liste-deliberations-(16-12-2026|23-05-2024|12-09-2023)[^/]*$",
-  "note": "listes gardées pour les trois séances sans procès-verbal"
+  "note": "listes gardées pour les trois séances sans procès-verbal",
+  "sansLien": [
+   "21_CR_CM_14_03_2016",
+   "CR_CM_21_07_2014",
+   "CR_CM_02_06_2014"
+  ]
  },
  "69036": {
   "site": "http://www.cercie.fr/",
@@ -8696,7 +8730,10 @@
    "les procès-verbaux de 2026"
   ],
   "garder": "/(pv[-_]|cr-cm|compt|proces-verbal|projet_proces|20261106_liste)[^/]*$",
-  "note": "une liste gardée, celle du 6 novembre 2026, sans procès-verbal"
+  "note": "une liste gardée, celle du 6 novembre 2026, sans procès-verbal",
+  "sansLien": [
+   "Compte-rendu-conseil-municipal-12-06-2020"
+  ]
  },
  "69077": {
   "site": "http://www.drace.fr/",
@@ -9678,6 +9715,7 @@
   "garder": "/[^/]*(PV|CM_2026_12_14_liste)[^/]*$",
   "note": "la liste du 14 décembre 2026 attend son procès-verbal ; la page des actes (décisions, arrêtés, CCAS, comité syndical) est écartée",
   "sansLien": [
+   "CM_2026_06_29_PV_signe",
    "CM_2025_12_01_PV_signe",
    "CM_2022_09_26_PV",
    "CM_2023_01_30_PV_signe",
@@ -9908,7 +9946,11 @@
   "quoi": [
    "les ordres du jour et les procès-verbaux"
   ],
-  "note": "noms opaques : la page mêle ordres du jour et procès-verbaux, à trier à la lecture ; la page des délibérations (551 PDF opaques) et celle du CCAS sont laissées de côté"
+  "note": "noms opaques : la page mêle ordres du jour et procès-verbaux, à trier à la lecture ; la page des délibérations (551 PDF opaques) et celle du CCAS sont laissées de côté",
+  "sansLien": [
+   "604d13a450bc001d1faefcdb12d3147e219357ff",
+   "f3b2e8394b710eb9523290a200a8e07de5661a7e"
+  ]
  },
  "69270": {
   "site": "http://www.mairie-chaponnay.fr/",
@@ -10217,7 +10259,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!Annexes)[^/]*$"
+  "garder": "/(?!Annexes)[^/]*$",
+  "sansLien": [
+   "CRCM DU 11092026",
+   "CRCM du 14_11_2022_V1",
+   "CRCM 03 03 22",
+   "CRCM du 181023"
+  ]
  },
  "71051": {
   "site": "https://www.bouzeron.fr/",
@@ -10347,7 +10395,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers illisibles"
+  "note": "noms de fichiers illisibles",
+  "sansLien": [
+   "3oxvrid3hhjhike"
+  ]
  },
  "71109": {
   "site": "https://www.chassey-le-camp.com/",
@@ -10763,7 +10814,13 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!LISTE)[^/]*$",
-  "note": "la commune s'appelle Le Rousset-Marizy ; l'autre page est celle du conseil communautaire"
+  "note": "la commune s'appelle Le Rousset-Marizy ; l'autre page est celle du conseil communautaire",
+  "sansLien": [
+   "CM 12 OCTOBRE 2016",
+   "CM 16 MAI 2019",
+   "CM 10 FEVRIER 2016",
+   "CM 18 MAI 2017"
+  ]
  },
  "71282": {
   "site": "https://www.mairie-marmagne.fr/",
