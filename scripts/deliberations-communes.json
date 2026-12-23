@@ -1061,6 +1061,7 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "PV-CM-13112025",
    "PV-CM-170925"
   ]
  },
@@ -1760,6 +1761,7 @@
   "garder": "/(?!(?!b7746415c13b)[^/]*list)[^/]*$",
   "note": "la liste de la dernière séance est gardée, faute de procès-verbal",
   "sansLien": [
+   "1633082092-PV-CM-13-AVRIL-2018",
    "1794933101-pv-approuve-lors-CM-du-31.10.2026",
    "1633704460-PV-approuve-PDF",
    "1633704649-Pv-approuve"
@@ -1902,6 +1904,8 @@
   ],
   "garder": "/(CM|CR|D.{1,2}lib)[^/]*$",
   "sansLien": [
+   "CR_CM_20_Juin_2014",
+   "CR_CM_1er_Septembre_2015",
    "CR_CM_11_Janvier_2018",
    "CM_20221129_Liste"
   ]
@@ -3050,6 +3054,10 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "vf_pv_cm_08_04_2025",
+   "pv_cm_10_09_2024_vf",
+   "pv_seance_du_24_juin_2019",
+   "vf_pv_cm_06_03_24",
    "pv_cm_04_10_22_vf",
    "pv_seance_20200218",
    "pv_cm_24_04_2026",
@@ -11602,6 +11610,7 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "zProcès verbal du Conseil Municipal du 13 avril 2026",
    "Proces verbal du Conseil Munic ipal du 12102026 affichage"
   ]
  },
@@ -11994,6 +12003,8 @@
   ],
   "note": "la page des délibérations double les procès-verbaux ; seule la séance du 3 avril 2024 pourrait y être sans procès-verbal",
   "sansLien": [
+   "PV Conseil Municipal du 05 06 26",
+   "07_09_23 PV CONSEIL MUNICIPAL",
    "Compte rendu Conseil du 01 03 2021"
   ]
  },
