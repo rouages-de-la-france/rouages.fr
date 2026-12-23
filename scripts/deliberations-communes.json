@@ -9473,7 +9473,10 @@
   "quoi": [
    "les listes des délibérations"
   ],
-  "note": "noms de fichiers illisibles (identifiants) : la nature des documents est à vérifier à la lecture"
+  "note": "noms de fichiers illisibles (identifiants) : la nature des documents est à vérifier à la lecture",
+  "sansLien": [
+   "871ac68f9387c845fac64b3515a3225a76011301"
+  ]
  },
  "69233": {
   "site": "https://saintromainaumontdor.fr/",
@@ -9569,6 +9572,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "2626f89c35dce2f3c6f1939cfb9484abe9d22d86",
+   "549862da3ed545f28a64f0d1cb02a1f1f2b97386",
    "c4d7c24f3e573dcdfc75193cfd7acba10b0f0b80",
    "a7c1dacf4a3a2e1585aa2d6afa3fde7da6f6a81a",
    "9e3689e41e46c5d18ae2986d808f7e310d2fdd81",
@@ -9603,7 +9608,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/\\d\\d-\\d\\d-\\d\\d-[^/]*$"
+  "garder": "/\\d\\d-\\d\\d-\\d\\d-[^/]*$",
+  "sansLien": [
+   "21-01-08-CR",
+   "25-04-25-CR"
+  ]
  },
  "69255": {
   "site": "https://www.vaugneray.com/fr/",
@@ -10236,7 +10245,12 @@
    "les listes des délibérations des séances sans procès-verbal"
   ],
   "garder": "/(?!D20|20\\d\\d_)(?!LISTE-DELIB)[^/]*$|/(2026/12/LISTE-DELIB-decembre|2026/03/LISTE-DELIB-mars-2|2025/12/LISTE-DELIB-decembre|2025/09/LISTE-DELIB-AOUT)\\.pdf$",
-  "note": "quatre listes gardées, pour les séances sans procès-verbal (août et décembre 2025, 20 mars et décembre 2026)"
+  "note": "quatre listes gardées, pour les séances sans procès-verbal (août et décembre 2025, 20 mars et décembre 2026)",
+  "sansLien": [
+   "CR-01.25",
+   "CR-04.12",
+   "PV-CM7_16-09-2024"
+  ]
  },
  "71134": {
   "site": "https://www.navoursurgrosne.fr/accueil",
@@ -10371,6 +10385,7 @@
   "garder": "/(?!convoc|\\d-delib|delib|avis|ordre-du-jour|\\d{17}|CM11032026|Skonica-mai21102814471)[^/]*$",
   "note": "une dizaine de scans sans titre (Skonica, SKMBT) gardés : certains peuvent être des convocations",
   "sansLien": [
+   "pv-05062026",
    "pv-18052026",
    "8-CR-2024-10-17",
    "9-CR-2024-10-22-extraordinaire"
@@ -10415,6 +10430,7 @@
    "les délibérations de chaque séance"
   ],
   "sansLien": [
+   "2023_0324",
    "2023_1124",
    "2023_1013",
    "2023_0915",
@@ -10529,6 +10545,8 @@
   ],
   "garder": "/(?![^/]*(convocation|nouvelles.regles))[^/]*$",
   "sansLien": [
+   "Y2020-M12-J11-+Compte+Rendu-Conseil+Municipal+Ordinaire",
+   "Y2015-M06-J12-+Compte+Rendu-Conseil+Municipal",
    "Y2019-M09-J20-+Compte+Rendu-Conseil+Municipal+Ordinaire",
    "Y2018-M09-J18-+Compte+Rendu-Conseil+Municipal+Ordinaire",
    "Y2016-M06-J17-+Compte+Rendu-Conseil+Municipal",
