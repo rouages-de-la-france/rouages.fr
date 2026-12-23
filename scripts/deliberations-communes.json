@@ -1692,7 +1692,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "fichiers simplement numérotés de 7 à 115 : contenu et dates à vérifier au premier document lu"
+  "note": "fichiers simplement numérotés de 7 à 115 : contenu et dates à vérifier au premier document lu",
+  "sansLien": [
+   "32",
+   "14"
+  ]
  },
  "18165": {
   "site": "https://www.neuvy-sur-barangeon.fr/",
@@ -6008,7 +6012,14 @@
    "les listes des délibérations"
   ],
   "garder": "/(pv-|ld-2026-03-12)[^/]*$",
-  "note": "de la seconde page, seule la séance du 12 mars 2026, sans procès-verbal"
+  "note": "de la seconde page, seule la séance du 12 mars 2026, sans procès-verbal",
+  "sansLien": [
+   "pv-2023-06-09",
+   "pv-2026-03-20",
+   "pv-2022-12-12",
+   "pv-2025-06-19",
+   "pv-2023-07-07"
+  ]
  },
  "58003": {
   "site": "https://www.alligny-en-morvan.fr/",
@@ -6418,6 +6429,7 @@
   "garder": "/(?![^/]*(Liste.*(24022026|25072025|14102025|16122025)))[^/]*$",
   "note": "d'avril 2023 à juin 2025, des listes seulement ; les comptes rendus plus anciens n'ont pas d'année dans leur nom",
   "sansLien": [
+   "04.13 CR CM",
    "CRPV DU 25072025"
   ]
  },
@@ -9269,6 +9281,7 @@
   ],
   "garder": "/(?!convoc)[^/]*$",
   "sansLien": [
+   "Seance-du-Conseil-Municipal-du-25052021",
    "Seance-du-Conseil-Municipal-du-15052023",
    "Seance-du-Conseil-Municipal-du-19122023",
    "Seance-du-Conseil-Municipal-du-07112023",
@@ -10003,6 +10016,7 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "01e14cc74740bcfc68da77b2bf201b3d06af95c7",
    "71a3a5a4217553bb8f57b34cb0dc214982c01874",
    "75b369897932bef84c1598855becbd0bf3766c5c",
    "cf499477bd7b3fc42ba608f5f50f64b6780dc1d5",
@@ -11112,6 +11126,7 @@
   ],
   "note": "noms de fichiers sans signification : contenu à contrôler à la lecture",
   "sansLien": [
+   "d0564bd9043327c456361bbd541e38ffe5d08a47",
    "3cb6c2a7a2832474227d20ac3fd6ac13b3c62fcf",
    "092a4f92f3ad6dbed6b9b21b1586cd8424b3a58c"
   ]
