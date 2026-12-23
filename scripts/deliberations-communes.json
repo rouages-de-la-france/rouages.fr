@@ -8774,7 +8774,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?!ODJ|OD-|Ordre|R[^/]{1,2}glement)[^/]*$",
-  "note": "quelques fichiers au nom ambigu gardés (CM-1, trois scans, « 21-JUILET-2025 », « réunion-10-03 ») : peut-être des ordres du jour"
+  "note": "quelques fichiers au nom ambigu gardés (CM-1, trois scans, « 21-JUILET-2025 », « réunion-10-03 ») : peut-être des ordres du jour",
+  "sansLien": [
+   "PV-01-09-2026"
+  ]
  },
  "69095": {
   "site": "http://www.grezieulemarche.fr/",
@@ -9566,6 +9569,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "c4d7c24f3e573dcdfc75193cfd7acba10b0f0b80",
+   "a7c1dacf4a3a2e1585aa2d6afa3fde7da6f6a81a",
    "9e3689e41e46c5d18ae2986d808f7e310d2fdd81",
    "5bcd7d759eb6b18d25a14194bfffc0ea0b84db82"
   ]
@@ -10366,6 +10371,7 @@
   "garder": "/(?!convoc|\\d-delib|delib|avis|ordre-du-jour|\\d{17}|CM11032026|Skonica-mai21102814471)[^/]*$",
   "note": "une dizaine de scans sans titre (Skonica, SKMBT) gardés : certains peuvent être des convocations",
   "sansLien": [
+   "pv-18052026",
    "8-CR-2024-10-17",
    "9-CR-2024-10-22-extraordinaire"
   ]
@@ -10523,6 +10529,7 @@
   ],
   "garder": "/(?![^/]*(convocation|nouvelles.regles))[^/]*$",
   "sansLien": [
+   "Y2019-M09-J20-+Compte+Rendu-Conseil+Municipal+Ordinaire",
    "Y2018-M09-J18-+Compte+Rendu-Conseil+Municipal+Ordinaire",
    "Y2016-M06-J17-+Compte+Rendu-Conseil+Municipal",
    "Y2016-M04-J08-+Compte+Rendu-Conseil+Municipal"
@@ -10607,6 +10614,9 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV CONSEIL MUNICIPAL DU 06-02-2024",
+   "COMPTE RENDU REUNION DU 12 SEPTEMBRE 2023",
+   "COMPTE RENDU CONSEIL DU 24 NOVEMBRE 2020",
    "PV CONSEIL DU 24-08-2026",
    "PV CONSEIL MUNICIPAL DU 7 Mai 2025",
    "PV CONSEIL DU 07-07-2026",
@@ -10822,6 +10832,7 @@
   ],
   "garder": "/conseil_municipal_[^/]*$",
   "sansLien": [
+   "conseil_municipal_2021-02-26_revu_par_dr_0",
    "conseil_municipal_2023-10-19_revu_par_dr_0",
    "conseil_municipal_2023-01-20_revu_par_dr_0",
    "conseil_municipal_2025-05-22_revu_par_dr",
