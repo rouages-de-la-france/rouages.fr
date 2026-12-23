@@ -973,7 +973,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!1789139743|1762176978|1712324929|1642762002|1642762032)[^/]*$",
-  "note": "une quinzaine de scans sans nom : certains sont sans doute des listes de délibérations de séances déjà couvertes"
+  "note": "une quinzaine de scans sans nom : certains sont sans doute des listes de délibérations de séances déjà couvertes",
+  "sansLien": [
+   "1642761770-Conseil-15_12_20",
+   "1642761746-Conseil-15_10_20"
+  ]
  },
  "18008": {
   "site": "https://www.arcay-cher.fr/",
@@ -1694,6 +1698,11 @@
   ],
   "note": "fichiers simplement numérotés de 7 à 115 : contenu et dates à vérifier au premier document lu",
   "sansLien": [
+   "7.pdf",
+   "70",
+   "25",
+   "13",
+   "24",
    "32",
    "14"
   ]
@@ -5698,7 +5707,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "rien après avril 2025"
+  "note": "rien après avril 2025",
+  "sansLien": [
+   "04-PV-CM-22.06.23"
+  ]
  },
  "43190": {
   "site": "https://www.saintgermainlaprade.fr/",
@@ -5802,6 +5814,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1771574109-CR-DU-CONSEIL-MUNICIPAL-9-19122025"
   ]
  },
  "43217": {
@@ -6429,6 +6444,7 @@
   "garder": "/(?![^/]*(Liste.*(24022026|25072025|14102025|16122025)))[^/]*$",
   "note": "d'avril 2023 à juin 2025, des listes seulement ; les comptes rendus plus anciens n'ont pas d'année dans leur nom",
   "sansLien": [
+   "04.06 - CR - CM",
    "04.13 CR CM",
    "CRPV DU 25072025"
   ]
@@ -9281,6 +9297,8 @@
   ],
   "garder": "/(?!convoc)[^/]*$",
   "sansLien": [
+   "Seance-du-Conseil-Municipal-du-28022020",
+   "Seance-du-Conseil-Municipal-du-16052022",
    "Seance-du-Conseil-Municipal-du-25052021",
    "Seance-du-Conseil-Municipal-du-15052023",
    "Seance-du-Conseil-Municipal-du-19122023",
@@ -11518,7 +11536,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*senatoriales)[^/]*(proc[^/]*verbal|PV|compte-rendu|14-03-2024_liste|14\\.12\\.2026_feuillet)[^/]*$",
-  "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal"
+  "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal",
+  "sansLien": [
+   "CM-2026-09-24_Proces-verbal"
+  ]
  },
  "71482": {
   "site": "https://saint-symphorien-de-marmagne.fr/",
