@@ -1,0 +1,52 @@
+{
+  "id": "deliberations-pv-2024-02",
+  "url": "https://thurins-commune.fr/wp-content/uploads/deliberations-pv-2024-02.pdf",
+  "sha256": "022da5058a7c4d777dc6876e05a1fca37e7dd4e443873fcaee19c44d072d41ad",
+  "nature": "proces-verbal",
+  "seance": "2024-02-15",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2024-006",
+      "objet": "Adhésion au service commun comptabilité / finances de la CCVL",
+      "famille": 4,
+      "resume": "Le conseil approuve l’adhésion au service commun comptabilité / finances de la CCVL au 1er janvier 2024, pour un coût de 16 881 € en 2024.",
+      "resultat": "adoptee",
+      "voix": [
+        18,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2024-007",
+      "objet": "Approbation de la convention de mise en valeur d’un poste de distribution électrique",
+      "famille": 7,
+      "resume": "Le conseil approuve la convention de mise en valeur d’un poste de distribution électrique, un graff des jeunes sur le transformateur de la Valotte, financé à hauteur de 500 € par la commune et de 500 € par Enedis.",
+      "resultat": "adoptee",
+      "voix": [
+        18,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Panneaux lumineux",
+      "famille": 7,
+      "resume": "Le conseil refuse la pose d'un panneau lumineux : la commune n’en installera pas.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}
