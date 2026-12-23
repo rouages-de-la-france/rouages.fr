@@ -1,0 +1,61 @@
+{
+  "id": "seance-du-conseil-municipal-du-29102020",
+  "url": "https://www.lissieu.fr/wp-content/uploads/2025/02/Seance-du-Conseil-Municipal-du-29102020.pdf",
+  "sha256": "7761248685b1d7a967e5d77a3ca4e5de553daa38c84b532d417b903dc18cf67d",
+  "nature": "proces-verbal",
+  "seance": "2020-10-29",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Vote à l'unanimité sur les conditions de convocation en urgence à la séance du jour",
+      "famille": 4,
+      "resume": "Le conseil se prononce sur les conditions de convocation en urgence à la séance du jour.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020-52",
+      "objet": "Approbation du Règlement Intérieur du Conseil Municipal",
+      "famille": 4,
+      "resume": "Le conseil approuve son règlement intérieur pour le mandat 2020/2026 et accepte qu'il soit modifié lors d'une prochaine séance.",
+      "resultat": "adoptee",
+      "voix": [
+        19,
+        0,
+        4
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020-53",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        23,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020-54",
+      "objet": "Approbation du budget supplémentaire 2020",
+      "famille": 6,
+      "resume": "Le conseil approuve le budget supplémentaire 2020 : 123 238.53 € en fonctionnement et 1 128 357.02 € en investissement.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2020-53 : porte sur une personne, compté sans objet ni résumé",
+    "2020-54 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

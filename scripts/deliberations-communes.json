@@ -2818,7 +2818,10 @@
    "le procès-verbal du 24 mars 2023"
   ],
   "garder": "^(?!.*/2023/(06/|08/(?!PV-du-24-03)))(?!.*/(AP-|centre)).*$",
-  "note": "la page 11 des publications est paginée et son contenu glisse : elle ne sert que pour le 24 mars 2023 ; les délibérations une par une sont écartées"
+  "note": "la page 11 des publications est paginée et son contenu glisse : elle ne sert que pour le 24 mars 2023 ; les délibérations une par une sont écartées",
+  "sansLien": [
+   "PV-08-07-2025"
+  ]
  },
  "23182": {
   "site": "https://www.saintavitdetardes.fr/",
@@ -6529,6 +6532,7 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "CM_du_031023_CRDL",
    "002 CM du 09 04 24 - CRDL",
    "002 CM du 19 05 26 - CRDL"
   ]
@@ -10438,7 +10442,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!Note_de_synthese)[^/]*$",
-  "note": "le procès-verbal du 20 février 2025 est en deux fichiers"
+  "note": "le procès-verbal du 20 février 2025 est en deux fichiers",
+  "sansLien": [
+   "PV-CM-061125"
+  ]
  },
  "69284": {
   "site": "https://www.commune-montanay.fr/",
@@ -10481,8 +10488,9 @@
    "les comptes rendus du conseil de 2018 à 2022",
    "les comptes rendus du conseil de 2015 à 2017"
   ],
-  "note": "rien après juin 2022 dans le lot",
+  "note": "après juin 2022 : saint-priest.dematdoc.eu/public/14 et /18, connexion coupée depuis cet environnement le 23 décembre 2026, robots.txt non lu ; à réessayer",
   "sansLien": [
+   "crcmmars2016",
    "CRCM29032018",
    "CM-12-2018",
    "CRCM_30_janvier_2020",
