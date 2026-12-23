@@ -9564,7 +9564,11 @@
   "quoi": [
    "les comptes rendus et délibérations du conseil"
   ],
-  "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire"
+  "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
+  "sansLien": [
+   "9e3689e41e46c5d18ae2986d808f7e310d2fdd81",
+   "5bcd7d759eb6b18d25a14194bfffc0ea0b84db82"
+  ]
  },
  "69249": {
   "site": "http://www.thurins-commune.fr/",
@@ -10120,6 +10124,7 @@
   ],
   "note": "noms illisibles : contenu à vérifier au premier document lu",
   "sansLien": [
+   "15p7ye",
    "k0pi1v"
   ]
  },
@@ -10197,6 +10202,7 @@
   ],
   "note": "rien après mai 2022",
   "sansLien": [
+   "cr-cm-21-04-09_3918b1013e5894bf737b23d78bc118e3",
    "cr-cm-2021-07-12_a63049d3566ae15d29d17224002d5054",
    "20211222082527667_a80174f452ccb1b8283536fa3a693984"
   ]
@@ -10358,7 +10364,11 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!convoc|\\d-delib|delib|avis|ordre-du-jour|\\d{17}|CM11032026|Skonica-mai21102814471)[^/]*$",
-  "note": "une dizaine de scans sans titre (Skonica, SKMBT) gardés : certains peuvent être des convocations"
+  "note": "une dizaine de scans sans titre (Skonica, SKMBT) gardés : certains peuvent être des convocations",
+  "sansLien": [
+   "8-CR-2024-10-17",
+   "9-CR-2024-10-22-extraordinaire"
+  ]
  },
  "71194": {
   "site": "https://www.fargesleschalon.fr/",
@@ -10399,6 +10409,11 @@
    "les délibérations de chaque séance"
   ],
   "sansLien": [
+   "2023_1124",
+   "2023_1013",
+   "2023_0915",
+   "2025_1121",
+   "2025_1017",
    "2026_0520",
    "2026_0410",
    "2025_0221",
@@ -10506,7 +10521,12 @@
    "les comptes rendus du conseil",
    "les délibérations de 2022 et 2023"
   ],
-  "garder": "/(?![^/]*(convocation|nouvelles.regles))[^/]*$"
+  "garder": "/(?![^/]*(convocation|nouvelles.regles))[^/]*$",
+  "sansLien": [
+   "Y2018-M09-J18-+Compte+Rendu-Conseil+Municipal+Ordinaire",
+   "Y2016-M06-J17-+Compte+Rendu-Conseil+Municipal",
+   "Y2016-M04-J08-+Compte+Rendu-Conseil+Municipal"
+  ]
  },
  "71276": {
   "site": "http://www.marcillylagueurce.fr/",
@@ -10587,6 +10607,9 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV CONSEIL DU 24-08-2026",
+   "PV CONSEIL MUNICIPAL DU 7 Mai 2025",
+   "PV CONSEIL DU 07-07-2026",
    "PV CONSEIL MUNICIPAL DU 18-02-2025",
    "PV CONSEIL DU 3 novembre 2026",
    "PV CONSEIL MUNICIPAL DU 29 OCTOBRE 2025"
@@ -10799,6 +10822,15 @@
   ],
   "garder": "/conseil_municipal_[^/]*$",
   "sansLien": [
+   "conseil_municipal_2023-10-19_revu_par_dr_0",
+   "conseil_municipal_2023-01-20_revu_par_dr_0",
+   "conseil_municipal_2025-05-22_revu_par_dr",
+   "conseil_municipal_2023-07-21_revu_par_dr_0",
+   "conseil_municipal_2023-05-25_revu_par_dr_0",
+   "conseil_municipal_2021-01-22_revu_par_dr_0",
+   "conseil_municipal_2024-02-22_revu_par_dr",
+   "conseil_municipal_2023-03-24_revu_par_dr_0",
+   "conseil_municipal_2022-04-28_revu_par_dr_0",
    "conseil_municipal_2026-05-21_revu_par_dr",
    "conseil_municipal_2025-04-17_revu_par_dr",
    "conseil_municipal_2024-07-25_revu_par_dr",
@@ -10952,6 +10984,9 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "4-septembre-2017",
+   "CR-CM-26-07-2022-VDef-2022-09-14",
+   "CR-CM-03-02-2022-VDef-2022-03-01-1",
    "Proces-Verbal-28.04.2023",
    "PV-du-CM-du-26-10-23",
    "PV-du-CM-du-12-06-23-Projet-Version-12-07-3"
@@ -11037,6 +11072,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV07 CM 06_09_24",
    "PV06 CM 05_06_26",
    "PV08 CM 11_09_26"
   ]
@@ -11069,7 +11105,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers illisibles"
+  "note": "noms de fichiers illisibles",
+  "sansLien": [
+   "410a8e70ab27a80c793ba69ea460d1a3"
+  ]
  },
  "71571": {
   "site": "https://www.verosvres.fr/accueil",
