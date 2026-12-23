@@ -1,0 +1,63 @@
+{
+  "id": "1637783613-pv16012020",
+  "url": "https://www.saintpierrelesbois.fr/userfile/fichier-telechargement/1637783613-PV16012020.pdf",
+  "sha256": "b6e1efdfc7e357e2377ece4e217a927c2afc5e7a23ecee31872149410f088bc4",
+  "nature": "proces-verbal",
+  "seance": "2020-01-16",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2020-01",
+      "objet": "ACCEPTATION D’UN DON DE 30€",
+      "famille": 6,
+      "resume": "Le conseil accepte un don de 30 € de l'association Les Amis Berrichons de Paris.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020-02",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "POSTE D’ATSEM",
+      "famille": 3,
+      "resume": "Le conseil renvoie la création d'un poste d'ATSEM au conseil élu en mars 2020, si l'école reste ouverte.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020-03",
+      "objet": "Devis pour le remplacement de l’éclairage de la salle de classe",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Empoissonnement",
+      "famille": 7,
+      "resume": "Le conseil décide de consulter une autre pisciculture pour la livraison de 200 kg de gardons et 200 kg de tanches.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2020-02 : porte sur une personne, compté sans objet ni résumé",
+    "3 : résultat « retiree » absent de la lecture de Tesseract, retiré",
+    "2020-03 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

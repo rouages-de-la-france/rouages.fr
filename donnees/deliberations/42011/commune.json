@@ -3,5 +3,10 @@
   "site": "http://www.balbigny.fr/",
   "page": "http://www.balbigny.fr/la-mairie/les-comptes-rendus",
   "acces": "ouvert",
-  "verifie": "2026-12-22"
+  "verifie": "2026-12-22",
+  "manque": {
+    "morts": 2,
+    "illisibles": 1,
+    "longs": 0
+  }
 }

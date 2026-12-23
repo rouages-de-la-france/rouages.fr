@@ -1,0 +1,35 @@
+{
+  "id": "20230127-pv-conseil",
+  "url": "https://www.saintpoint.fr/uploads/saint-point/documents/comptes-rendus/20230127%20PV%20CONSEIL.pdf",
+  "sha256": "2a02d4c85f6399437db32d11cc753251048b98b7f43f297505d6e76d8e82dd0c",
+  "nature": "proces-verbal",
+  "seance": "2023-01-27",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "01-23",
+      "objet": "Délibération pour autoriser le maire à remplir et signer tous les documents relatifs aux demandes de subventions pour bénéficier de la DETR-DSIL 2023.",
+      "famille": 6,
+      "resume": "Le conseil autorise le maire à remplir et signer tous les documents relatifs aux demandes de subventions DETR-DSIL 2023.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "B",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "B : porte sur une personne, compté sans objet ni résumé",
+    "B : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

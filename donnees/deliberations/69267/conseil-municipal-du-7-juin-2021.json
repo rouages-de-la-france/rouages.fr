@@ -1,0 +1,63 @@
+{
+  "id": "conseil-municipal-du-7-juin-2021",
+  "url": "https://www.commune-villie-morgon.com/wp-content/uploads/2021/09/Conseil-Municipal-du-7-juin-2021.pdf",
+  "sha256": "0fe1dd2f6c2397c06931023ef20dedf8e3311a7e1faa69b363993d6d5b676062",
+  "nature": "proces-verbal",
+  "seance": "2021-06-07",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "SIEVA",
+      "famille": 4,
+      "resume": "Le conseil valide la modification des statuts du SIEVA et sa conversion en syndicat mixte fermé, qui s’intitulera désormais SMEVA.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5.1",
+      "objet": "Dénomination des rues",
+      "famille": 2,
+      "resume": "Le conseil adopte les dénominations impasse du Greffeur, passage Calot et chemin de Traverse.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "5.2",
+      "objet": "Dénomination des écoles maternelle et élémentaire",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "6",
+      "objet": "Utilisation du parc",
+      "famille": 2,
+      "resume": "Le conseil accepte les cérémonies laïques dans l’allée du parc et fixe la participation à 350 € jusqu’au 31 juillet 2021 et 400 € à compter du 1er août 2021.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "5.2 : le résumé nomme quelqu'un, retiré"
+  ]
+}

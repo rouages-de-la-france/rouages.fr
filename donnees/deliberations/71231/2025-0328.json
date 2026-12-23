@@ -1,0 +1,36 @@
+{
+  "id": "2025-0328",
+  "url": "https://laguiche.fr/pdf/comptes_rendus/2025_0328.pdf",
+  "sha256": "6c2a2800e8e711e0ee19dffe39f60c33cbf94ed6a811140bfbbe228ca2f06ef2",
+  "nature": "proces-verbal",
+  "seance": "2025-03-28",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Demande pour l’installation d’un Food Truck « Au petit mistral » sur la place de la gare tous les 15 jours",
+      "famille": 2,
+      "resume": "Le conseil accepte l'installation d'un food truck « Au petit mistral » sur la place de la gare tous les 15 jours.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : l'intitulé nomme quelqu'un, retiré",
+    "page 1 : le résumé nomme quelqu'un, retiré",
+    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

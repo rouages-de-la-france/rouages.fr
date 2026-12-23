@@ -1,0 +1,91 @@
+{
+  "id": "seance-du-20190506",
+  "url": "https://www.saint-leger-le-petit.fr/tel/seance_du_20190506.pdf",
+  "sha256": "0bb1e14d6c094498ab68612127e9b5956c3b323e97b1d00caa4a415a49e0ba69",
+  "nature": "proces-verbal",
+  "seance": "2019-05-06",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Délibération concernant le nombre et la répartition des sièges de conseillers communautaires",
+      "famille": 4,
+      "resume": "Le conseil reporte ce point au prochain conseil.",
+      "resultat": "retiree",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Délibération concernant la suite du projet PLUI",
+      "famille": 1,
+      "resume": "Le conseil vote contre la version arrêtée du PLUI.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Délibération pour le maintien dans l’état de la gestion par la commune de l’assainissement",
+      "famille": 7,
+      "resume": "Le conseil ne souhaite pas prendre de délibération sur le report de la date de transfert de la compétence assainissement à la communauté de commune.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Délibération sur l’adhésion de la commune d’Appremont sur Allier au SIVOM",
+      "famille": 4,
+      "resume": "Le conseil émet un avis favorable à l'adhésion de la commune d'Apremont sur Allier au SIVOM Loire et Canal.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "5",
+      "objet": "Vœu relatif aux principes et valeurs devant guider les évolutions du système de santé issus d’une demande de l’AMF",
+      "famille": 8,
+      "resume": "Le conseil approuve le vœu de l'Association des Maires de France sur les évolutions du système de santé.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "6",
+      "objet": "Pré-réservation des rosiers de l’association des St Léger",
+      "famille": 6,
+      "resume": "Le conseil approuve la pré-réservation de 10 rosiers.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "7",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "9",
+      "objet": "",
+      "famille": 5,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré",
+    "7 : porte sur une personne, compté sans objet ni résumé",
+    "9 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

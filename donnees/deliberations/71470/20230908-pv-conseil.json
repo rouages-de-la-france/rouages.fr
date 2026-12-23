@@ -1,0 +1,25 @@
+{
+  "id": "20230908-pv-conseil",
+  "url": "https://www.saintpoint.fr/uploads/saint-point/documents/comptes-rendus/20230908%20PV%20CONSEIL.pdf",
+  "sha256": "2e55f73c4d49838c094e88e1f08656a05b8211a4489551400715fb5ff2d3d385",
+  "nature": "proces-verbal",
+  "seance": "2023-09-08",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "Délibération juridique",
+      "famille": 4,
+      "resume": "Aucune délibération n'est prise : les conseillers présents demandent un complément d'information.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "3 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

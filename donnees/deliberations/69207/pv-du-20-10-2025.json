@@ -1,0 +1,43 @@
+{
+  "id": "pv-du-20-10-2025",
+  "url": "https://www.saintgermainaumontdor.org/wp-content/uploads/2026/01/PV-du-20-10-2025.pdf",
+  "sha256": "27b6ace56aad90fe7be7e59912859ef792b86c6b0f4f21dae1ebfe6635635a79",
+  "nature": "proces-verbal",
+  "seance": "2025-10-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "2025-49",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        18,
+        0,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2025-50",
+      "objet": "DECISION BUDGETAIRE MODIFICATIVE N°2",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        19,
+        0,
+        0
+      ],
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "2025-49 : porte sur une personne, compté sans objet ni résumé",
+    "2025-50 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

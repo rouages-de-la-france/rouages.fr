@@ -1,0 +1,44 @@
+{
+  "id": "2025-04-pv-cm",
+  "url": "https://www.mairie-pommiers.fr/wp-content/uploads/2025/06/2025.04-PV-CM.pdf",
+  "sha256": "e661c8f4e1a0e58da96d39c82d348bbbc2df948b78cc96e90cac112632b42b8c",
+  "nature": "proces-verbal",
+  "seance": "2025-04-14",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Déclarations d’intention d’aliéner",
+      "famille": 2,
+      "resume": "La commune ne souhaite pas préempter pour deux déclarations d'intention d'aliéner.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "IV",
+      "objet": "Demande de subvention au titre des amendes de police – Exercice 2025.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "V",
+      "objet": "Révision du règlement communal des aires de jeux",
+      "famille": 4,
+      "resume": "Le conseil approuve le nouveau règlement intérieur du City-Stade, dont l'application fera l'objet d'un arrêté.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "III : numéro absent de la lecture de Tesseract, retiré",
+    "IV : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

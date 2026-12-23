@@ -1,0 +1,62 @@
+{
+  "id": "fin1y2",
+  "url": "https://www.chambilly.fr/documents/document/fin1y2.pdf",
+  "sha256": "9b224c4e88b88d264f2c8d8aa9be7ffc5f7abb692e7fe188418fc26604e56f91",
+  "nature": "proces-verbal",
+  "seance": "2025-06-11",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Vente de poteaux",
+      "famille": 2,
+      "resume": "Le conseil fixe le prix de vente aux particuliers à 15€ pour un poteau bois et 20€ pour un poteau béton.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Maitrise d'œuvre Réalités",
+      "famille": 0,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Achat four à chaux",
+      "famille": 2,
+      "resume": "La parcelle de 59 ares contenant les restes du four à chaux est en vente au prix de 2000€ ; le conseil propose de réserver le reste de la surface pour des plantations d'arbres, voire la pose de bancs.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Devis panneaux parcours de santé",
+      "famille": 0,
+      "resume": "Le conseil décide de faire retirer deux pupitres inutiles et de valider le devis de l'entreprise PVP pour les panneaux du parcours découverte.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "page 3 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

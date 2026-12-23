@@ -1,0 +1,25 @@
+{
+  "id": "compte-rendu-du-conseil-du-28-janvier-delib-1",
+  "url": "https://www.cornusse.fr/files/Blocs/pieces_jointes/COMPTE%20RENDU%20DU%20CONSEIL%20DU%2028%20JANVIER%20(D%C3%A9lib%201).pdf",
+  "sha256": "e11a30881bd785f36151416036b178f7955cc2d882088249080dc99d3238cdcc",
+  "nature": "proces-verbal",
+  "seance": "2020-01-28",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2020 - 01",
+      "objet": "Délibération annulée et remplacée par la délibération n° 2020-06.",
+      "famille": -1,
+      "resume": "La délibération est annulée et remplacée par la délibération n° 2020-06.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2020 - 01 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

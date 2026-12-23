@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu } from './deliberations-lues-emettre.ts';
+import { adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -171,6 +171,27 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
   ok(y.d.length === 3 && y.d.filter((l) => l[3]).length === 3, 'le surplus ne se prend jamais sur une délibération qui a un intitulé');
   const z = reunir(fiche, [doc('proces-verbal', 'a', [vide(''), vide('')]), doc('proces-verbal', 'b', [vide(''), vide('')])]);
   ok(z.d.length === 4, 'deux procès-verbaux sans liste peuvent être deux parties d’une séance : rien n’est retiré');
+}
+
+ok(
+  decodeURIComponent(pdfsDe('<a href="/proc&egrave;s-verbal-ao&ucirc;t.pdf">', 'https://www.exemple.fr')[0]) === 'https://www.exemple.fr/procès-verbal-août.pdf',
+  'une adresse écrite avec des entités HTML retrouve ses accents',
+);
+ok(
+  cheminDe('https://www.exemple.fr/conseil.html?file=files/Compte rendu.pdf') === '/files/Compte rendu.pdf' && cheminDe('https://www.exemple.fr/a%20b.pdf?v=1') === '/a b.pdf',
+  'un document donné en paramètre se trie par son nom',
+);
+// Ce qu'on sait qu'il manque se dit ; quand on ne sait rien, rien n'est affirmé.
+{
+  const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  const un = [{ numero: '1/2026', objet: 'Vote du budget', famille: 6, resume: '', resultat: 'unanimite' as const, voix: null, page: 1 }];
+  ok(reunir(fiche, [doc('proces-verbal', 'pv', un)]).manque === undefined, 'rien de connu comme manquant : pas de message');
+  const x = reunir({ ...fiche, manque: { morts: 2, illisibles: 0, longs: 1 } }, [doc('proces-verbal', 'pv', un), { ...doc('proces-verbal', 'sans-date', un), seance: '' }]);
+  ok(x.manque?.morts === 2 && x.manque.longs === 1 && x.manque.sansDate === 1 && x.d.length === 1, 'liens morts, recueil trop long et document sans date de séance se comptent');
+  ok(
+    categorieEchec('https://www.exemple.fr/a.pdf : 404') === 'morts' && categorieEchec('1180 pages, au-delà de 420 : un recueil') === 'longs' && categorieEchec('fetch failed') === null,
+    'une panne de réseau n’est pas un document manquant',
+  );
 }
 
 // Deux délibérations publiées chacune dans son fichier, la seconde annulant la première : deux entrées.
@@ -342,6 +363,12 @@ ok(commune('robots-ia', true).bloque === '' && commune('robots-ia', true).malgre
   ok(textesRevenus({ deliberations: [{ ...x, numero: '', resume: 'Le budget.' }], ecartes: ["page 3 : l'intitulé nomme quelqu'un, retiré"] }).length === 1, 'un intitulé retiré, mais présent, est refusé, désigné par sa page');
 }
 ok(seanceVerifiee('2026-05-20', ["L'an deux-mille-vingt-six, le mercredi 20 mai à 18h30"]) === '2026-05-20', "l'année en lettres avec des traits d'union (Ambierle)");
+ok(
+  seanceVerifiee('2026-03-20', ["L'an deux mille vingt-six, le vingt du mois de mars à 18 heures"]) === '2026-03-20' &&
+    seanceVerifiee('2026-04-20', ["L'an deux mille vingt-six, le vingt du mois d’avril à 18 heures"]) === '2026-04-20' &&
+    seanceVerifiee('2026-03-27', ["L'an deux mille vingt-six, le vingt du mois de mars à 18 heures"]) === '',
+  'le procès-verbal officiel de l’élection du maire écrit « le vingt du mois de mars » (Mazille)',
+);
 {
   const thiers = 'User-agent: *\nDisallow: /wp-content/\nAllow: /wp-content/uploads/\n';
   ok(acces(thiers, '/wp-content/uploads/2021/pv.pdf') === 'ouvert', 'un « Allow » plus précis rouvre un sous-dossier (Thiers)');
@@ -375,6 +402,16 @@ const garde = (code: string, nom: string) => COMMUNES[code].garder!.test(`/wp-co
 ok(['LISTE-DES-DELIBERATIONS-8.4.26.pdf', 'PV-du-27.04.26.pdf', 'Liste-deliberations-du-17-septembre-2026.pdf'].every((n) => garde('03264', n)) && !['20-26.pdf', 'DELIBERATIONS-60-A-70.pdf'].some((n) => garde('03264', n)), 'Saint-Yorre : listes et procès-verbaux, pas les délibérations une à une');
 ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pdf', 'PROCES-VERBAL-CM-26-mai-2020.pdf'].every((n) => garde('03023', n)) && !['2026-DECEMBRE-16-ODJ-du-CM.pdf', 'RECUEIL-DES-ACTES-ADMINISTRATIFS-DU-2eme-TRIMESTRE-2020.pdf'].some((n) => garde('03023', n)), 'Bellerive-sur-Allier : ni ordres du jour ni recueils d’actes');
 
+// Une liste qui dit « Approuvée » et un extrait qui donne neuf voix contre : la page ne dit pas « adoptée ».
+{
+  const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  const vote = (resultat: 'adoptee' | 'rejetee', voix: DocumentLu['deliberations'][number]['voix']) => [{ numero: '23-2024', objet: 'Signature de la convention', famille: 3, resume: '', resultat, voix, page: 1 }] as DocumentLu['deliberations'];
+  const fusion = (l: DocumentLu['deliberations'], e: DocumentLu['deliberations']) => reunir(fiche, [doc('liste', 'liste', l), doc('proces-verbal', 'pv', e)]).d;
+  const avec = fusion(vote('adoptee', null), vote('rejetee', [0, 9, 1]));
+  ok(avec.length === 1 && avec[0][5] === 'r', 'résultats contraires : la lecture qui donne les voix l’emporte');
+  ok(fusion(vote('adoptee', null), vote('rejetee', null))[0][5] === '', 'résultats contraires sans aucune voix : le résultat n’est pas indiqué');
+}
+
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
@@ -391,6 +428,16 @@ ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robots
   writeFileSync(join(range, 'liste-des-deliberations.json'), JSON.stringify({ url: b }));
   departager([a, b, seul], range);
   ok(idDe(b) === 'liste-des-deliberations' && idDe(a) !== idDe(b), 'le document déjà rangé sous le nom seul le garde');
+}
+
+{
+  // Une page de texte sous un grand logo garde son texte ; le texte caché d'un scan, ou une page de signatures seule, non.
+  const entete = 'page num type width height color comp bpc enc interp object ID x-ppi y-ppi size ratio\n------';
+  const s = surfacesImages(`${entete}\n 1 0 image 1200 1200 rgb 3 8 jpeg no 10 0 600 600 90K 2%\n 1 1 smask 5000 5000 gray 1 8 image no 11 0 100 100 1K 1%\n 2 2 image 2480 3508 rgb 3 8 jpeg no 12 0 300 300 1M 4%`);
+  const prose = 'Le conseil municipal décide à l’unanimité de voter le budget de la commune pour l’année et autorise le maire à signer. '.repeat(4);
+  ok(Math.round(s.get(1)!) === 4 && Math.round(s.get(2)!) === 97, 'la surface d’une image se compte en pouces, sans son masque');
+  ok(pageNumerique(prose, s.get(1)!) && !pageNumerique(prose, s.get(2)!), 'un logo garde à la page son texte, une image de la page entière non');
+  ok(!pageNumerique('Le maire', 0) && pageNumerique('Le maire', 0, true), 'une page courte n’est crue que dans un document qui a son texte');
 }
 
 if (echecs) {

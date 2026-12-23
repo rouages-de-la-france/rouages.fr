@@ -1,0 +1,53 @@
+{
+  "id": "1711639296-pv-cm-5-fev",
+  "url": "https://www.montambert.fr/userfile/fichier-telechargement/1711639296-PV-cm-5--fev.pdf",
+  "sha256": "5712201d5490abfb7e67039326ad2a8e6e8bb41496efc353b36c53017fe578b3",
+  "nature": "proces-verbal",
+  "seance": "2024-02-05",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "24 003",
+      "objet": "Création d’un poste d’agent technique",
+      "famille": 3,
+      "resume": "Le conseil adopte la création d'un emploi d'agent technique à temps non complet, à 26/35ème annualisé, à compter du 19 février 2024, ainsi que la modification du tableau des emplois et des effectifs.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "24 004",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "24 005",
+      "objet": "Instauration de la Prime PEPA",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Rapport sur le prix et la qualité du service public d’eau potable 2022",
+      "famille": 7,
+      "resume": "Le conseil approuve le rapport sur le prix et la qualité de l'eau 2022.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "24 004 : porte sur une personne, compté sans objet ni résumé",
+    "24 005 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

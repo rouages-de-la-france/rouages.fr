@@ -1,0 +1,44 @@
+{
+  "id": "2026-03-20-liste-deliberations",
+  "url": "https://genas.fr/wp-content/uploads/2026/04/2026.03.20-Liste-deliberations.pdf",
+  "sha256": "77af4fb521cb99c67aee5eb01a4f2cf8b9ebde6da7eeb09da0b44c631f7c3bf3",
+  "nature": "liste",
+  "seance": "2026-03-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026.02.01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026.02.02",
+      "objet": "Détermination du nombre d'adjoints au Maire",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026.02.03",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026.02.01 : porte sur une personne, compté sans objet ni résumé",
+    "2026.02.03 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

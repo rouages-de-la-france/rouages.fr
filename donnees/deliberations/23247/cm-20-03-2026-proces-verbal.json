@@ -1,0 +1,45 @@
+{
+  "id": "cm-20-03-2026-proces-verbal",
+  "url": "https://saint-vaury.fr/wp-content/uploads/2026/05/CM-20-03-2026-Proces-verbal.pdf",
+  "sha256": "5054f267dcb1bc14024bb787c73125659737e7ad147b00030acc940e417e3214",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 7,
+  "deliberations": [
+    {
+      "numero": "DE-2603-01",
+      "objet": "Fixation du nombre d'adjoints",
+      "famille": 4,
+      "resume": "Le conseil décide la création de 5 postes d'adjoints.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "DE-2603-02",
+      "objet": "Indemnités des élus",
+      "famille": 4,
+      "resume": "Le conseil fixe les indemnités à 50.00% de l'indice brut terminal pour le maire, 15.35% pour les adjoints et 4.90% pour les conseillers délégués.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "DE-2603-03",
+      "objet": "Indemnités des élus (majoration – article L2123-21 1° du CGCT)",
+      "famille": 4,
+      "resume": "Le conseil décide de majorer de 15% les indemnités des élus, la commune étant chef-lieu de canton.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "DE-2603-01 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "DE-2603-02 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "DE-2603-03 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

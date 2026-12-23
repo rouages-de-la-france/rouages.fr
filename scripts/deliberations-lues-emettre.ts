@@ -326,6 +326,7 @@ export const COMMUNES: Record<string, Declaration> = {
     pages: ['/la-mairie/'],
     quoi: ['les comptes rendus et procès-verbaux du conseil'],
     garder: /\/(?![^/]*bulletin)[^/]*$/i,
+    sansLien: ['PV-10-mars-2026'],
   },
   // Huriel : procès-verbaux depuis septembre 2025. Les délibérations sont sur publis2low.adullact.org, dont le
   // robots.txt refuse tous les robots : elles ne sont pas lues.
@@ -644,14 +645,38 @@ export interface CommuneLue {
   /** Lue malgré le refus du robots.txt, par la déclaration `malgreRobots`. */
   malgre?: boolean;
   verifie: string;
+  /** Les documents que la page de la commune annonce et que la dernière lecture n'a pas pu ouvrir. */
+  manque?: Echecs;
 }
+
+/** Un lien qui ne mène plus à un fichier, un fichier abîmé, un recueil trop long pour être lu. */
+export interface Echecs { morts: number; illisibles: number; longs: number }
+/** Dans quelle catégorie range-t-on un échec ? Une panne de réseau ou de lecture n'est pas un document manquant. */
+export const categorieEchec = (msg: string): keyof Echecs | null =>
+  / : (?:403|404|410|500)$/.test(msg) ? 'morts' : /pages, au-delà de/.test(msg) ? 'longs' : /Command failed: pdf/.test(msg) ? 'illisibles' : null;
+
+/** Ce que `garder` examine : le chemin du document, ou le paramètre qui le porte (« conseil-municipal.html?file=…/PV.pdf », Vierzon). */
+export function cheminDe(url: string): string {
+  const u = new URL(url);
+  const enParametre = /\.pdf$/i.test(u.pathname) ? undefined : [...u.searchParams.values()].find((v) => /\.pdf$/i.test(v));
+  return enParametre ? `/${enParametre}` : decodeURIComponent(u.pathname);
+}
+
+/** Une adresse écrite avec des entités HTML (« proc&egrave;s.pdf », Verosvres) : la lettre, non son nom. */
+const ACCENTS: Record<string, string> = { grave: '\u0300', acute: '\u0301', circ: '\u0302', uml: '\u0308', cedil: '\u0327' };
+const sansEntites = (u: string) =>
+  u
+    .replace(/&([a-z])(grave|acute|circ|uml|cedil);/gi, (_, l: string, a: string) => (l + ACCENTS[a.toLowerCase()]).normalize('NFC'))
+    .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
+    .replace(/&(?:rsquo|lsquo);/g, '’')
+    .replace(/&amp;/g, '&');
 
 /** Les liens vers des PDF d'une page HTML, en adresses absolues. */
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(?:[?#][^"']*)?["']/gi)) {
     try {
-      vus.add(new URL(m[1].replace(/&amp;/g, '&'), base).toString());
+      vus.add(new URL(sansEntites(m[1]), base).toString());
     } catch {
       /* adresse illisible */
     }
@@ -729,29 +754,49 @@ export function lisible(page: string): boolean {
   return page.replace(/\s/g, '').length < 100 || petitsMots(page) >= 0.12;
 }
 
+/** La surface des images de chaque page, en pouces carrés, d'après `pdfimages -list`. Une résolution illisible compte
+ * pour une page entière. Un masque de transparence double son image : il ne compte pas. */
+export function surfacesImages(liste: string): Map<number, number> {
+  const s = new Map<number, number>();
+  for (const l of liste.split('\n').slice(2)) {
+    const c = l.trim().split(/\s+/);
+    if (c.length < 14 || c[2] === 'smask') continue;
+    const aire = (Number(c[3]) / Number(c.at(-4))) * (Number(c[4]) / Number(c.at(-3)));
+    s.set(Number(c[0]), (s.get(Number(c[0])) ?? 0) + (Number.isFinite(aire) ? aire : 999));
+  }
+  return s;
+}
+
+/** Une page porte son propre texte si aucune image n'en couvre plus d'un douzième (une page A4 fait 97 pouces carrés) :
+ * au-delà, une partie du texte peut être dans l'image, et le texte caché d'un scan est lui-même une reconnaissance.
+ * Une page courte (des signatures) n'est crue que dans un document dont le reste a son texte : ailleurs, ses lettres
+ * peuvent être des dessins. */
+export function pageNumerique(texte: string, aire: number, courte = false): boolean {
+  return aire < 8 && (courte || texte.replace(/\s/g, '').length >= 200) && lisible(texte);
+}
+
 /**
- * Le texte d'un PDF produit par un traitement de texte, page par page, ou `null` pour un scan. Ce texte est celui que
- * la commune a publié : il contrôle mieux qu'une reconnaissance de caractères. Une page illisible (police sans
- * correspondance), un texte trop court ou une image de la taille d'une page fait revenir tout le document à Tesseract :
- * le texte caché d'un scan est lui-même une reconnaissance, dont on ne sait rien.
+ * Le texte que le PDF contient, page par page, `null` pour une page à lire par Tesseract. Ce texte est celui que la
+ * commune a publié : il contrôle mieux qu'une reconnaissance de caractères. La décision se prend page par page : un
+ * grand logo ou une annexe scannée ne renvoie pas tout le document à Tesseract.
  */
-function texteNumerique(pdf: string, pages: number): string[] | null {
+function texteNumerique(pdf: string, pages: number): (string | null)[] {
   const lire = (cmd: string, args: string[]) => execFileSync(cmd, args, { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] });
   try {
-    const grande = lire('pdfimages', ['-list', pdf]).split('\n').slice(2).some((l) => {
-      const c = l.trim().split(/\s+/);
-      return Number(c[3]) > 800 && Number(c[4]) > 800;
-    });
-    if (grande) return null;
+    const aires = surfacesImages(lire('pdfimages', ['-list', pdf]));
     const textes = lire('pdftotext', ['-layout', pdf, '-']).split('\f').slice(0, pages);
-    return textes.length === pages && textes.join('').length > 600 * pages && textes.every(lisible) ? textes : null;
+    if (textes.length !== pages) return Array(pages).fill(null);
+    const fourni = textes.join('').length > 600 * pages;
+    return textes.map((t, i) => (pageNumerique(t, aires.get(i + 1) ?? 0, fourni) ? t : null));
   } catch {
-    return null;
+    return Array(pages).fill(null);
   }
 }
 
 /** Les textes venus du document lui-même : en séance, ils se lisent à la place de l'image. */
 const NUMERIQUES = new WeakSet<string[]>();
+/** Dans un document en partie scanné, les pages qui ont leur propre texte. */
+const PROPRES = new WeakMap<string[], boolean[]>();
 
 /** Le texte du document, page par page, en mémoire seulement : le sien s'il en a un, sinon la lecture de Tesseract. */
 export function ocr(octets: Uint8Array): string[] {
@@ -761,13 +806,14 @@ export function ocr(octets: Uint8Array): string[] {
     const pages = Number(/^Pages:\s+(\d+)/m.exec(execFileSync('pdfinfo', [join(dossier, 'd.pdf')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))?.[1] ?? 0);
     if (pages > PAGES_MAX) throw new Error(`${pages} pages, au-delà de ${PAGES_MAX} : un recueil avec ses annexes, non lu.`);
     const numerique = texteNumerique(join(dossier, 'd.pdf'), pages);
-    if (numerique) {
-      NUMERIQUES.add(numerique);
-      return numerique;
+    if (numerique.every((x) => x !== null)) {
+      NUMERIQUES.add(numerique as string[]);
+      return numerique as string[];
     }
     // En PGM, non en PNG : les mêmes pixels, sans la compression, qui prenait l'essentiel du temps de rendu.
     // Une page à la fois : un procès-verbal de trois cents pages en image prendrait trois gigaoctets.
-    return Array.from({ length: pages }, (_, i) => {
+    const textes = Array.from({ length: pages }, (_, i) => {
+      if (numerique[i] !== null) return numerique[i]!;
       const image = join(dossier, 'p.pgm');
       execFileSync('pdftoppm', ['-r', '300', '-gray', '-f', String(i + 1), '-l', String(i + 1), '-singlefile', join(dossier, 'd.pdf'), join(dossier, 'p')]);
       const page = tesseract(image, '4');
@@ -776,6 +822,8 @@ export function ocr(octets: Uint8Array): string[] {
       const redressee = tesseract(image, '1');
       return petitsMots(redressee) > petitsMots(page) ? redressee : page;
     });
+    PROPRES.set(textes, numerique.map((x) => x !== null));
+    return textes;
   } finally {
     rmSync(dossier, { recursive: true, force: true });
   }
@@ -1000,13 +1048,14 @@ export function seanceVerifiee(seance: string, pagesOcr: string[]): string {
   // « 28/07/2020 », « 28/7/2020 », « 14 / 10 /2020 ».
   const enChiffres = new RegExp(`\\b0?${j}\\s?[./]\\s?0?${Number(m[2])}\\s?[./]\\s?(?:${m[1]}|${m[1].slice(2)})\\b`).test(texte);
   // « L'an deux mil vingt-six, le mercredi 09 décembre », « l'an deux mille seize, le premier décembre » : l'année
-  // en lettres avant le jour, écrit en chiffres ou en lettres.
+  // en lettres avant le jour, écrit en chiffres ou en lettres. Le procès-verbal officiel de l'élection du maire écrit
+  // « le vingt du mois de mars ».
   const an = anneeEnLettres(Number(m[1]));
   const lettres = (s: string) => s.replace(/[ -]/g, '[ -]');
   const jour = `(?:0?${j}${er}|${lettres(jourEnLettres(Number(m[3])))})`;
   const anAvant =
     an !== '' &&
-    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
+    new RegExp(`\\bdeux[ -]mil(?:le)?[ -]${lettres(an)}\\b[^.]{0,60}?\\b${jour}\\s+(?:du mois d(?:e |.\\s?))?${MOIS[Number(m[2]) - 1]}\\b`).test(texte);
   // « Séance du vingt quatre novembre deux mil vingt trois » : tout en lettres. « Quatre » n'y est pas le jour, ni
   // « vingt » l'année.
   const toutLettres =
@@ -1114,7 +1163,7 @@ export const lecteurSession: Lecteur = {
     writeFileSync(`${base}.pdf`, octets);
     writeFileSync(`${base}.url`, url + '\n');
     writeFileSync(`${base}.ocr.json`, JSON.stringify(pagesOcr));
-    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===\n${t}`).join('\n'));
+    writeFileSync(`${base}.${NUMERIQUES.has(pagesOcr) ? 'texte' : 'ocr'}.txt`, pagesOcr.map((t, i) => `=== page ${i + 1} ===${PROPRES.get(pagesOcr)?.[i] ? ' texte du document' : ''}\n${t}`).join('\n'));
     return null;
   },
 };
@@ -1234,7 +1283,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
           }
           const html = new TextDecoder().decode(await lireSite(p));
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
-          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(decodeURIComponent(new URL(u).pathname))));
+          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;
@@ -1319,6 +1368,10 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       nouveaux.sort((a, b) => rang(a) - rang(b));
     }
     dire(`${code} : ${documents.length} documents, ${nouveaux.length} nouveaux.`);
+    const manque: Echecs = { morts: 0, illisibles: 0, longs: 0 };
+    const noter = () => {
+      if (manque.morts + manque.illisibles + manque.longs) writeFileSync(join(dossier, 'commune.json'), JSON.stringify({ ...fiche, manque }, null, 2) + '\n');
+    };
     for (const url of nouveaux) {
       if (depense >= plafond || lus + attente >= limite) {
         dire(`Plafond atteint (${depense.toFixed(2)} $, ${lus} documents) : la suite à la prochaine lecture.`);
@@ -1341,6 +1394,9 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       } catch (e) {
         const msg = e instanceof Error ? e.message : String(e);
         dire(`  ${idDe(url)} : échec — ${msg}`);
+        const categorie = categorieEchec(msg);
+        if (categorie) manque[categorie]++;
+        noter();
         if (/\b(401|403)\b/.test(msg)) {
           process.exitCode = 1;
           return lus;
@@ -1375,7 +1431,12 @@ export interface DeliberationsCommune {
    */
   docs: [string, string, string, string?, string?][];
   d: LigneDelib[];
+  /** Ce qu'on sait qu'il manque : documents non ouverts, lus sans date de séance sûre, et remarques. Absent s'il ne manque rien. */
+  manque?: Echecs & { sansDate: number; notes: string[] };
 }
+
+/** Ce qui manque et que seule une lecture a relevé (pages absentes d'un scan) : une phrase par document. */
+const REMARQUES = JSON.parse(readFileSync(new URL('./deliberations-manques.json', import.meta.url), 'utf8')) as Record<string, string[]>;
 
 const RESULTAT: Record<DelibLue['resultat'], string> = { unanimite: 'u', adoptee: 'a', rejetee: 'r', retiree: 'w', non_indique: '' };
 
@@ -1496,6 +1557,10 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     const memes = docs.filter((o) => o.seance && o.nature !== 'autre' && o.nature !== d.nature && numeros(o) === numeros(d));
     return memes.length === 1 ? { ...d, seance: memes[0].seance } : d;
   });
+  const sansDate = new Set(docs.filter((d) => !d.seance && d.nature !== 'autre' && d.deliberations.length).map((d) => d.id)).size;
+  const notes = REMARQUES[fiche.code] ?? [];
+  const echecs = fiche.manque ?? { morts: 0, illisibles: 0, longs: 0 };
+  if (sansDate || notes.length || fiche.manque) sortie.manque = { ...echecs, sansDate, notes };
   const ordre = [...docs].sort((a, b) => (a.nature === 'liste' ? 0 : 1) - (b.nature === 'liste' ? 0 : 1) || a.id.localeCompare(b.id));
   for (const doc of ordre) {
     if (doc.nature === 'autre' || !doc.seance) continue;
@@ -1541,7 +1606,10 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       if (!deja[3] && x.objet) deja[3] = x.objet;
       if (!deja[4] && x.resume) deja[4] = x.resume;
       if (deja[2] < 0) deja[2] = x.famille;
-      if (!deja[5]) deja[5] = RESULTAT[x.resultat];
+      const lu = RESULTAT[x.resultat];
+      if (!deja[5]) deja[5] = lu;
+      // « Approuvée » dans la liste, neuf contre dans l'extrait : la lecture qui donne les voix l'emporte ; sinon, rien.
+      else if (lu && (lu === 'r') !== (deja[5] === 'r')) deja[5] = x.voix && !deja[6] ? lu : deja[6] && !x.voix ? deja[5] : '';
       if (x.voix && deja[6] === 0) deja[6] = x.voix;
       else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
       if (pv) {

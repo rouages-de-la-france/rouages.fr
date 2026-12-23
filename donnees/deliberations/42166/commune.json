@@ -3,5 +3,10 @@
   "site": "http://www.parigny.fr/",
   "page": "http://www.parigny.fr/vie-municipale/conseils-municipaux/proces-verbaux.html",
   "acces": "ouvert",
-  "verifie": "2026-12-22"
+  "verifie": "2026-12-22",
+  "manque": {
+    "morts": 1,
+    "illisibles": 0,
+    "longs": 0
+  }
 }

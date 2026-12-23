@@ -1,0 +1,35 @@
+{
+  "id": "cm-10-07-2020-proces-verbal",
+  "url": "https://saint-vaury.fr/wp-content/uploads/2025/05/CM-10-07-2020-Proces-verbal.pdf",
+  "sha256": "a23e0f17d9afdd18679ac97654fcc25e114bb1a60e7091ecdda0592328533469",
+  "nature": "proces-verbal",
+  "seance": "2020-07-10",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "DE-2007-21",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "DE-2007-22",
+      "objet": "Agglomération du Grand Guéret – Demande de délégation des compétences « eau », « assainissement » et « gestion des eaux pluviales urbaines »",
+      "famille": 7,
+      "resume": "Le conseil demande à la Communauté d’Agglomération du Grand Guéret, à compter du 1er janvier 2021, la délégation à la commune de la totalité des compétences « eau », « assainissement des eaux usées » et « gestion des eaux pluviales urbaines ».",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "DE-2007-21 : porte sur une personne, compté sans objet ni résumé",
+    "DE-2007-22 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

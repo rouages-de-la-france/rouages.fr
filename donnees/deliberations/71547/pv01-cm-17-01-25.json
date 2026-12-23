@@ -1,0 +1,34 @@
+{
+  "id": "pv01-cm-17-01-25",
+  "url": "https://www.trivy.fr/uploads/Trivy/documents/comptes-rendus/2025/PV01%20CM%2017_01_25.pdf",
+  "sha256": "ad9933ea06295f96deb2f64aaff4e9a443460667fc37bee21ff7d699dd971413",
+  "nature": "proces-verbal",
+  "seance": "2025-01-17",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Délibérations",
+      "famille": 7,
+      "resume": "Dans le cadre des ZAER, une délibération pour « avis conforme » reprécise les choix faits en mars 2024 : pas d'éoliennes, méthanisation inadaptée à la taille de la commune, géothermie en privé, panneaux photovoltaïques à développer.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "Présentation du projet GEOPTIS de la Poste pour analyser et suivre notre voirie",
+      "famille": 7,
+      "resume": "Le conseil ne donne pas suite au projet GEOPTIS de la Poste en raison de son coût, environ 4k€.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "3 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

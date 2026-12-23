@@ -1,0 +1,58 @@
+{
+  "id": "pv08-cm-11-09-26",
+  "url": "https://www.trivy.fr/uploads/Trivy/documents/comptes-rendus/2026/PV08%20CM%2011_09_26.pdf",
+  "sha256": "fb27c87b898243bf9ddf7b2a12799f7b8411a9374210a305cb9afbc37f84b63a",
+  "nature": "proces-verbal",
+  "seance": "2026-09-11",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "Convention Centre de Gestion à signer",
+      "famille": 4,
+      "resume": "Le conseil autorise le maire à signer la convention cadre avec le Centre de Gestion.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "Rallye RAID BLEU",
+      "famille": 5,
+      "resume": "Le conseil refuse le passage du rallye Raid Bleu sur la commune.",
+      "resultat": "rejetee",
+      "voix": [
+        1,
+        6,
+        3
+      ],
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "7.f : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

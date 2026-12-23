@@ -1,0 +1,51 @@
+{
+  "id": "2026-04-14-pv-valide",
+  "url": "http://www.stjustdavray.fr/V2/wp-content/uploads/2026/05/2026-04-14-PV-valide.pdf",
+  "sha256": "66fec9e6d04d906d41afab83a8bb47846512a6aaa2c5166f125f8105ef6af01d",
+  "nature": "proces-verbal",
+  "seance": "2026-04-14",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2026-19",
+      "objet": "Approbation du Compte Financier Unique (CFU) 2025",
+      "famille": 6,
+      "resume": "Le conseil approuve le compte financier unique 2025 de la commune, avec un résultat de clôture de 31 288,69 € en investissement et de 154 624,32 € en fonctionnement.",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2026-20",
+      "objet": "Adoption des contributions directes - Vote des taux d’imposition pour 2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2026-21",
+      "objet": "Contribution aux charges du SYDER",
+      "famille": 6,
+      "resume": "Le conseil décide de fiscaliser totalement les charges dues au SYDER pour l'exercice 2026, d'un montant de 8 790,53 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2026-20 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

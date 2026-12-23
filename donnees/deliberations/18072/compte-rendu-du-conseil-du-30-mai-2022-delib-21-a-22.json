@@ -1,0 +1,38 @@
+{
+  "id": "compte-rendu-du-conseil-du-30-mai-2022-delib-21-a-22",
+  "url": "https://www.cornusse.fr/files/Blocs/pieces_jointes/COMPTE-RENDU%20DU%20CONSEIL%20DU%2030%20MAI%202022%20(D%C3%A9lib%2021%20%C3%A0%2022).pdf",
+  "sha256": "37daf432dc6f6b09f8d13a877d1162f983cd09f401f9708b1579104e447f51ea",
+  "nature": "proces-verbal",
+  "seance": "2022-05-30",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2022 - 021",
+      "objet": "Délibération annulée et remplacée par la délibération 2022 - 25.",
+      "famille": -1,
+      "resume": "La délibération est annulée et remplacée par la délibération 2022 - 25.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2022 - 022",
+      "objet": "Délibération relative aux modalités de publicité des actes pris par les communes de moins de 3 500 habitants.",
+      "famille": 4,
+      "resume": "Le conseil choisit la publicité des actes par affichage sur les tableaux extérieurs de la mairie à compter du 1er juillet 2022.",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2022 - 021 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

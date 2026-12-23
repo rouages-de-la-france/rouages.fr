@@ -1,0 +1,75 @@
+{
+  "id": "1789806497518-xe8kk9",
+  "url": "https://vpefiafcuwgoeamqyklk.supabase.co/storage/v1/object/public/media/1789806497518-xe8kk9.pdf",
+  "sha256": "efceba33236ee72725b60f96e732752439296c25d7e14de39f0bfc552718c49d",
+  "nature": "proces-verbal",
+  "seance": "2026-04-29",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "VOTE DU BUDGET PRIMITIF COMMMUNAL 2026",
+      "famille": 6,
+      "resume": "Le conseil vote le budget primitif communal 2026, équilibré à 447 498.12€ en fonctionnement et à 174 950€ en investissement, avec un transfert de 10000€ au budget annexe assainissement.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "6",
+      "objet": "VOTE DU BUDGET ANNEXE ASSAINISSEMENT",
+      "famille": 6,
+      "resume": "Le conseil vote le budget annexe assainissement 2026, équilibré à 65 621.87€ en fonctionnement et à 77 223.16€ en investissement.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "7",
+      "objet": "QUESTIONS ET INFORMATIONS DIVERSES - Show Games",
+      "famille": 7,
+      "resume": "Le conseil refuse la proposition d’une association de mettre en place un chapiteau avec un show games.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "4 : porte sur une personne, compté sans objet ni résumé",
+    "5 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "6 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "7 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

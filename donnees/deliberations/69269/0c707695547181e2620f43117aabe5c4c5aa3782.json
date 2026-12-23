@@ -1,0 +1,26 @@
+{
+  "id": "0c707695547181e2620f43117aabe5c4c5aa3782",
+  "url": "https://static.neopse.com/medias/p/3127/site/0c/70/76/0c707695547181e2620f43117aabe5c4c5aa3782.pdf",
+  "sha256": "167dce9a03aefb04207bed9caef61952b16fa6156e64584690c8adbc5bb0cf7b",
+  "nature": "proces-verbal",
+  "seance": "2020-07-10",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

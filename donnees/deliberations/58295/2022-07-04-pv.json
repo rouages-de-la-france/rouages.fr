@@ -1,0 +1,53 @@
+{
+  "id": "2022-07-04-pv",
+  "url": "https://www.tracy-sur-loire.fr/uploads/CM/2022/2022.07.04%20PV.pdf",
+  "sha256": "a379e7664cd64c864c623f1e29c701d63e976a7a5e5fd1babb420ab12282c4c1",
+  "nature": "proces-verbal",
+  "seance": "2022-07-04",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2022-16",
+      "objet": "Décision modificative n° 1",
+      "famille": 6,
+      "resume": "Le conseil crée une opération d’achat d’un vidéoprojecteur et procède à des réajustements budgétaires, dont 2 880 € pour le vidéoprojecteur et 1 910 € pour la maison de santé pluridisciplinaire.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2022-17",
+      "objet": "Modification des horaires d’accueil des élèves pour la rentrée de 2023",
+      "famille": 7,
+      "resume": "Le conseil valide les horaires proposés par le conseil d’école à compter de la rentrée scolaire de 2023, avec deux pauses méridiennes selon les classes.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "II",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "III",
+      "objet": "Horaires de la garderie",
+      "famille": 7,
+      "resume": "Le conseil refuse l’ouverture de la garderie à 7h15, demandée par une famille.",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "II : porte sur une personne, compté sans objet ni résumé",
+    "III : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

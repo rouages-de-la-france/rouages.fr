@@ -1,0 +1,86 @@
+{
+  "id": "compte-rendu-du-10-decembre-2018",
+  "url": "http://mairie-ranchal.fr/wp-content/uploads/2018/12/compte-rendu-du-10-d%C3%A9cembre-2018.pdf",
+  "sha256": "c999c8e1e83c61e3c0899f5d9e426d940f66885bd2eb9ba89db4dbfd36da2ee3",
+  "nature": "proces-verbal",
+  "seance": "2018-12-10",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 7,
+  "deliberations": [
+    {
+      "numero": "1.4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "1.6",
+      "objet": "Vie de la Cor",
+      "famille": 7,
+      "resume": "Le conseil adopte le rapport annuel 2017 du service de gestion des déchets de la Cor.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2.1",
+      "objet": "Projet « centre bourg» impliquant le maire et les adjoints",
+      "famille": 0,
+      "resume": "Le conseil retient le cabinet « Réalités » comme bureau d’étude pour le projet d’aménagement du centre bourg.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2.3",
+      "objet": "lotissement",
+      "famille": 2,
+      "resume": "Le conseil décide de mettre les lots du lotissement en vente au prix de 26 € du m².",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2.4",
+      "objet": "Ecole",
+      "famille": 7,
+      "resume": "Le conseil délibère pour le renouvellement du contrat enfance jeunesse avec la CAF.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "3.7",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "4.2",
+      "objet": "Salle des fêtes",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "1.4 : porte sur une personne, compté sans objet ni résumé",
+    "1.4 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "2.1 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "2.4 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "3.7 : porte sur une personne, compté sans objet ni résumé",
+    "3.7 : résultat « unanimite » absent de la lecture de Tesseract, retiré",
+    "4.2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "4.2 : résultat « unanimite » absent de la lecture de Tesseract, retiré"
+  ]
+}
