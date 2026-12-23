@@ -2700,6 +2700,7 @@
   "garder": "/(?!bm|bat-bm|maquette|bulletin)[^/]*$",
   "note": "deux fichiers datés du 20 juillet 2023 et deux du 20 mars 2026, peut-être des doublons",
   "sansLien": [
+   "cr-12-05-2022-net",
    "pv-29-08-2024-net",
    "cr-21-01-2021",
    "cr-20-07-2023",
@@ -2886,7 +2887,11 @@
    "les listes des délibérations de quatre séances sans compte rendu"
   ],
   "garder": "/((?!journal|BM-|bulletin|convoc|d.lib)(?=(PV-(CM|du|\\d|Compte)|CR-|CM-|Conseil-municipal|Compte-rendu))[^/]*|delibs-10-juin|Delib151225|delibs-3-mars|deliberations-CM-26-03-2026)\\.pdf$",
-  "note": "du tableau d'affichage, seules les listes des séances sans compte rendu sont gardées : 10 juin 2024, 15 décembre 2025, 3 et 26 mars 2026 ; l'année de « delibs-10-juin » et de « delibs-3-mars » est déduite de leur place dans la page"
+  "note": "du tableau d'affichage, seules les listes des séances sans compte rendu sont gardées : 10 juin 2024, 15 décembre 2025, 3 et 26 mars 2026 ; l'année de « delibs-10-juin » et de « delibs-3-mars » est déduite de leur place dans la page",
+  "sansLien": [
+   "PV-CM-05-11-2024-1",
+   "CM-18-12-2024"
+  ]
  },
  "23217": {
   "site": "https://saintmartinsaintecatherine.sitew.fr/",
@@ -6411,7 +6416,10 @@
    "les procès-verbaux et comptes rendus du conseil et les listes des délibérations sans procès-verbal"
   ],
   "garder": "/(?![^/]*(Liste.*(24022026|25072025|14102025|16122025)))[^/]*$",
-  "note": "d'avril 2023 à juin 2025, des listes seulement ; les comptes rendus plus anciens n'ont pas d'année dans leur nom"
+  "note": "d'avril 2023 à juin 2025, des listes seulement ; les comptes rendus plus anciens n'ont pas d'année dans leur nom",
+  "sansLien": [
+   "CRPV DU 25072025"
+  ]
  },
  "58185": {
   "site": "https://www.mouxenmorvan.fr/",
@@ -8543,6 +8551,7 @@
   "garder": "/([^/]*_(pv|crs)[-_]cm|20261216_liste_deliberations[^/]*|2026_deliberations-(080|081-a-095|096-a-114|115-a-118)|2026_deliberations_119_141)\\.pdf$",
   "note": "cinq recueils de délibérations gardés (nos 80 à 141 de 2026), pour les séances sans procès-verbal ; l'un d'eux fait sans doute double emploi avec le procès-verbal du 30 septembre 2026",
   "sansLien": [
+   "24_09-18_pv-cm",
    "20260321_pv_cm",
    "24_02-14_pv-cm"
   ]
@@ -8557,6 +8566,7 @@
   ],
   "note": "noms illisibles (empreintes) : la page mêle peut-être convocations et procès-verbaux, à sonder avant de tout lire",
   "sansLien": [
+   "a931003cb3bd0767d75e572afbb01a731e554594",
    "6970bd806e97696bb413ffc653f7ca17ecede1ab",
    "bf76525614fdce6e860dbc9150054c7e3bb6ed46"
   ]
@@ -9079,7 +9089,10 @@
    "les délibérations"
   ],
   "garder": "/(?!Liste|Delib|\\d{4}-\\d+-|cloture|classeur)(?![^/]*delib)[^/]*(CR|compte.rendu|PV_|PV-CM|proces.verbal|cm_)[^/]*$|/Liste-des-deliberations-CM-du-10-dec-2026\\.pdf$|/(Classeur_deliberations_20_fevrier_2025|delib_mars_2017_francheville)\\.pdf$",
-  "note": "de la page des délibérations, seuls deux recueils sont gardés, pour les séances sans compte rendu (mars 2017, 20 février 2025)"
+  "note": "de la page des délibérations, seuls deux recueils sont gardés, pour les séances sans compte rendu (mars 2017, 20 février 2025)",
+  "sansLien": [
+   "Proces-verbal-du-Conseil-Municipal-du-26-juin-2025"
+  ]
  },
  "69091": {
   "site": "https://www.givors.fr/",
@@ -9990,6 +10003,7 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "71a3a5a4217553bb8f57b34cb0dc214982c01874",
    "75b369897932bef84c1598855becbd0bf3766c5c",
    "cf499477bd7b3fc42ba608f5f50f64b6780dc1d5",
    "532e1e4d8101ef56f050621b49ad14b5e43f40e7",
@@ -11096,7 +11110,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture"
+  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture",
+  "sansLien": [
+   "3cb6c2a7a2832474227d20ac3fd6ac13b3c62fcf",
+   "092a4f92f3ad6dbed6b9b21b1586cd8424b3a58c"
+  ]
  },
  "71289": {
   "site": "https://www.matour.fr/",
