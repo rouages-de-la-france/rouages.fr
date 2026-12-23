@@ -1,0 +1,52 @@
+{
+  "id": "compte-rendu-du-conseil-du-8-fevrier-2017-delib-1-a-3",
+  "url": "https://www.cornusse.fr/files/Blocs/pieces_jointes/COMPTE%20RENDU%20DU%20CONSEIL%20DU%208%20F%C3%89VRIER%202017%20(D%C3%A9lib%201%20%C3%A0%203).pdf",
+  "sha256": "e1f2661ef207067c68cffb551e2424237df9e7905f2a78572fd949e3eb2cf00b",
+  "nature": "proces-verbal",
+  "seance": "2017-02-08",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2017-01",
+      "objet": "Utilisation partielle anticipée des crédits d’investissement de l’exercice 2017.",
+      "famille": 6,
+      "resume": "Le conseil autorise par anticipation les dépenses d’investissement 2017, dans la limite de 48 437.16 €, pour une dalle béton (2 320 euros) et des gouttières à l’atelier communal (1 510 euros).",
+      "resultat": "unanimite",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2017-02",
+      "objet": "Délibération annulée et remplacée par la délibération 2017 - 03.",
+      "famille": 8,
+      "resume": "La délibération est annulée et remplacée.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2017-03",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2017-02 : résultat « retiree » absent de la lecture de Tesseract, retiré",
+    "2017-03 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

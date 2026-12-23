@@ -1152,6 +1152,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "PV DU 16 FEVRIER 2026",
    "conseil du 07 juillet 2026"
   ]
  },
@@ -1257,6 +1258,11 @@
   "quoi": [
    "les procès-verbaux de 2026",
    "les procès-verbaux et comptes rendus de 2020 à 2025"
+  ],
+  "sansLien": [
+   "COMPTE-RENDU-30102024",
+   "COMPTE-RENDU-CONSEIL-11122024",
+   "COMPTE-RENDU-CM-10062025"
   ]
  },
  "18064": {
@@ -1758,7 +1764,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!PV-ELECTIONS)[^/]*$"
+  "garder": "/(?!PV-ELECTIONS)[^/]*$",
+  "sansLien": [
+   "conseil-municipal-2020-07"
+  ]
  },
  "18179": {
   "site": "https://www.pigny.fr/fr/",
@@ -2357,6 +2366,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Procès-Verbal-du-Conseil-Municipal-du-14-avril-2026",
+   "Procès-verbal-du-conseil-municipal-du-19-septembre-20221",
    "PV-du-conseil-municipal-de-Blessac-du-29-juin-2022"
   ]
  },
@@ -2497,7 +2508,12 @@
    "les procès-verbaux de 2024",
    "les comptes rendus de 2021"
   ],
-  "garder": "/(?![^/]*affichage)[^/]*$"
+  "garder": "/(?![^/]*affichage)[^/]*$",
+  "sansLien": [
+   "CM-PV-du-25.03.2025-1",
+   "CM-PV-du-29.11.2024",
+   "CM-PV-du-12.12.2025-1"
+  ]
  },
  "23074": {
   "site": "http://www.le-donzeil.fr/",
@@ -2563,6 +2579,8 @@
   "garder": "/(?!(2011-07-21|2011-03-24|2012-03-22|compte-rendu-CM-28-septe091)\\.pdf)(?![^/]*(avis|odj|oj-du|ordre|convocation|motion|tableau-CM-2014|extrait-PV|r[^/]{1,2}union-du-CM))([^/]*(23-Novembre-2026|du-4-Novembre-2026|15-D[^/]{1,2}cembre-2023|6-F[^/]{1,2}vrier-2023|25-novembre-2024|2016-04-13-CR|2016-02-16-CR|2015-11-19-CR|2014-04-30-CR|2014-04-04-CR|2014-03-05-CR|2013-02-01-CR|2013-01-25-CR)[^/]*|(?![^/]*d[^/]{1,2}lib)[^/]*)$",
   "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance",
   "sansLien": [
+   "CR-CM-110724",
+   "2013-05-16-CR-CM",
    "PV-CM-5-JUILLET-2012",
    "2008-04-09",
    "CR-CM-21-02-22",
@@ -5554,6 +5572,7 @@
   ],
   "garder": "/(?!bul|BM-|menu)[^/]*$",
   "sansLien": [
+   "2021-16-Juin-Conseil-municipal-du-16-juin-2021",
    "Conseil-municipal-du-28-novembre-2019"
   ]
  },
@@ -6623,6 +6642,10 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1760087425-PV-05-07-2022",
+   "1765873153-PV-08-09-2025"
   ]
  },
  "58226": {
@@ -10535,6 +10558,7 @@
   "garder": "/(SPdC_CM_CR|Deliberations_CM_2026-11-05)[^/]*$",
   "note": "les comptes rendus de 2009 à 2025 sont réunis en un fichier par année : 17 volumes sans doute longs, à lire séance par séance ; les délibérations du 5 novembre 2026 sont gardées faute de compte rendu",
   "sansLien": [
+   "SPdC_CM_CR_2024",
    "SPdC_CM_CR_2025",
    "SPdC_CM_CR_2010",
    "SPdC_CM_CR_2018",
@@ -10644,6 +10668,10 @@
   "garder": "/(?!liste|Compte-rendu-CM-18-septembre-2024)[^/]*$|/Liste-des-Deliberations-signee\\.pdf$",
   "note": "la première liste, sans date, est gardée : elle précède les procès-verbaux et semble être celle de la dernière séance",
   "sansLien": [
+   "PV-CM-29.05.2024",
+   "3.-PV-du-14-mai-2025",
+   "PV-CM-11.10.2023",
+   "ANNEXE-2026-06-87-PV-seance-du-29-avril-2026",
    "PV-CM-30.11.2022"
   ]
  },
@@ -10713,6 +10741,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "30-novembre-2024",
+   "24-septembre-2024"
   ]
  },
  "71052": {
@@ -11499,7 +11531,11 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?!tableau)[^/]*$",
-  "note": "six séances n'ont qu'une liste"
+  "note": "six séances n'ont qu'une liste",
+  "sansLien": [
+   "Proces-verbal-2026-06-05",
+   "20230522_PV"
+  ]
  },
  "71379": {
   "site": "https://www.mairiesagy71.fr/",

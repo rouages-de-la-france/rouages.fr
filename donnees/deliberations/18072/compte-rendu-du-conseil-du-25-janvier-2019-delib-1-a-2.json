@@ -1,0 +1,38 @@
+{
+  "id": "compte-rendu-du-conseil-du-25-janvier-2019-delib-1-a-2",
+  "url": "https://www.cornusse.fr/files/Blocs/pieces_jointes/COMPTE%20RENDU%20DU%20CONSEIL%20DU%2025%20JANVIER%202019%20(D%C3%A9lib%201%20%C3%A0%202).pdf",
+  "sha256": "0e401fb4fbe913e85b090cc0d06b7461fa208f06bc743bc3101f16116aa54aa7",
+  "nature": "proces-verbal",
+  "seance": "2019-01-25",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "2019 - 01",
+      "objet": "Délibération annulée et remplacée par la délibération 2019 – 02",
+      "famille": -1,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2019 – 02",
+      "objet": "Utilisation anticipée des crédits d'investissement 2019",
+      "famille": 6,
+      "resume": "Le conseil ouvre par anticipation au budget 2019 un crédit d’investissement de 3.704,60 € pour une fresque de la Grande Guerre au cimetière.",
+      "resultat": "unanimite",
+      "voix": [
+        10,
+        0,
+        0
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2019 - 01 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}
