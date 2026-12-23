@@ -8377,7 +8377,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms illisibles (empreintes)"
+  "note": "noms illisibles (empreintes)",
+  "sansLien": [
+   "c3414e_e0b01396897a4a3fb4b277d076b64e44"
+  ]
  },
  "69033": {
   "site": "https://www.mairie-caillouxsurfontaines.fr/",
@@ -8701,7 +8704,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "un fichier nommé « Convoc » (décembre 2020) est gardé : il tient la place du compte rendu et a été versé après la séance"
+  "note": "un fichier nommé « Convoc » (décembre 2020) est gardé : il tient la place du compte rendu et a été versé après la séance",
+  "sansLien": [
+   "Conseil-Municipal"
+  ]
  },
  "69081": {
   "site": "https://www.ecully.fr/",
@@ -9692,6 +9698,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "75397df38bb937dc3650ca8690b65d432e03ad2d",
+   "138a9fa9a2484e4a30645f4973d05382c66b2dfc",
    "234dd1e2f84c58456a3907938a1308abfcb20b90",
    "2626f89c35dce2f3c6f1939cfb9484abe9d22d86",
    "549862da3ed545f28a64f0d1cb02a1f1f2b97386",
@@ -9845,7 +9853,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!SCAN|Liste)[^/]*$|/SCAN-(7098|7102|6780|6764|5451|5453|4929|4928)\\.pdf$",
-  "note": "les fichiers SCAN qui doublent un compte rendu daté sont écartés ; huit sont gardés, pour quatre séances de 2025 sans compte rendu nommé (compte rendu et liste, sans qu'on sache lequel est lequel)"
+  "note": "les fichiers SCAN qui doublent un compte rendu daté sont écartés ; huit sont gardés, pour quatre séances de 2025 sans compte rendu nommé (compte rendu et liste, sans qu'on sache lequel est lequel)",
+  "sansLien": [
+   "PV-du-Conseil-Municipal-du-22-septembre-2026"
+  ]
  },
  "69268": {
   "site": "https://www.vourles.fr/",
@@ -10384,7 +10395,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!PV designation|Liste d)(?![^/]*d.{1,8}lib)[^/]*$|/DELIB 11-12-26[^/]*$",
-  "note": "la liste du 11 décembre 2026 est gardée faute de procès-verbal"
+  "note": "la liste du 11 décembre 2026 est gardée faute de procès-verbal",
+  "sansLien": [
+   "PV conseil du 24 juin 2025"
+  ]
  },
  "71137": {
   "site": "https://cluny.fr/",
@@ -10486,6 +10500,11 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CR102023",
+   "CR092023",
+   "compte rendu150721b",
+   "compte rendu mai 2021",
+   "PV DU 16 JUILLET ",
    "CR 042025",
    "pv 16112023",
    "CR16032022"
@@ -10923,7 +10942,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!Guide)[^/]*$",
-  "note": "deux comptes rendus seulement ; l'autre page ne porte que des notes budgétaires"
+  "note": "deux comptes rendus seulement ; l'autre page ne porte que des notes budgétaires",
+  "sansLien": [
+   "CR-Conseil-Municipal-3-mars-2026"
+  ]
  },
  "71404": {
   "site": "http://www.saint-desert.fr/",
@@ -11277,6 +11299,15 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "compte rendu 26 novembre 2021",
+   "5.compte-rendu-18-juillet-2018",
+   "4.compte-rendu-23-mai-2018",
+   "7.Procès-verbal 07 novembre 2025",
+   "6.Procès-verbal 26 septembre 2025",
+   "5.Procès-verbal  07 juillet 2025",
+   "4.Procès-verbal  13 mai 2025 2",
+   "3.Procès-verbal  28 mars 2025",
+   "2.Procès-verbal  07 mars 2025",
    "Proces verbal du 05 juin 2026",
    "Procès-verbal CM 24 avril 2026",
    "8.Procès-verbal 16 décembre 2025",
