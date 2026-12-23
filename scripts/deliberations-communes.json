@@ -975,6 +975,8 @@
   "garder": "/(?!1789139743|1762176978|1712324929|1642762002|1642762032)[^/]*$",
   "note": "une quinzaine de scans sans nom : certains sont sans doute des listes de délibérations de séances déjà couvertes",
   "sansLien": [
+   "1642761610-Conseil-10_07_20",
+   "1642761942-Conseil-23_05_20",
    "1642761770-Conseil-15_12_20",
    "1642761746-Conseil-15_10_20"
   ]
@@ -1698,7 +1700,9 @@
   ],
   "note": "fichiers simplement numérotés de 7 à 115 : contenu et dates à vérifier au premier document lu",
   "sansLien": [
+   "21",
    "7.pdf",
+   "8.pdf",
    "70",
    "25",
    "13",
@@ -2976,7 +2980,10 @@
    "les comptes rendus de février 2013 à avril 2015",
    "les comptes rendus de 2011 et 2012"
   ],
-  "garder": "/(?![^/]*liste)(pv[ _]|proc.{1,2}s-verbal|cr[ _\\d])[^/]*$"
+  "garder": "/(?![^/]*liste)(pv[ _]|proc.{1,2}s-verbal|cr[ _\\d])[^/]*$",
+  "sansLien": [
+   "pv approuvé cm18092026_0"
+  ]
  },
  "23245": {
   "site": "https://www.saintsulpicelegueretois.fr/",
@@ -5709,6 +5716,7 @@
   ],
   "note": "rien après avril 2025",
   "sansLien": [
+   "10-PV-CM-12.12.24",
    "04-PV-CM-22.06.23"
   ]
  },
@@ -5816,6 +5824,9 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "1698735874-COMPTE-RENDU-DU-CONSEIL-MUNICIPAL-DE-SAINT",
+   "1711027951-COMPTE-RENDU-DU-CONSEIL-1-09022024",
+   "1704383406-CM041223",
    "1771574109-CR-DU-CONSEIL-MUNICIPAL-9-19122025"
   ]
  },
@@ -6444,6 +6455,7 @@
   "garder": "/(?![^/]*(Liste.*(24022026|25072025|14102025|16122025)))[^/]*$",
   "note": "d'avril 2023 à juin 2025, des listes seulement ; les comptes rendus plus anciens n'ont pas d'année dans leur nom",
   "sansLien": [
+   "12.08 - CR - CM",
    "04.06 - CR - CM",
    "04.13 CR CM",
    "CRPV DU 25072025"
@@ -11538,6 +11550,7 @@
   "garder": "/(?![^/]*senatoriales)[^/]*(proc[^/]*verbal|PV|compte-rendu|14-03-2024_liste|14\\.12\\.2026_feuillet)[^/]*$",
   "note": "séances des 14 mars 2024 et 14 décembre 2026 : liste ou feuillet de clôture, faute de procès-verbal",
   "sansLien": [
+   "CM-25.02.2026_Proces-verbal-de-seance",
    "CM-2026-09-24_Proces-verbal"
   ]
  },
