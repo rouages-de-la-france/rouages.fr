@@ -923,7 +923,10 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "deux fichiers datés du 11 avril 2024, dont l'un est peut-être une autre séance"
+  "note": "deux fichiers datés du 11 avril 2024, dont l'un est peut-être une autre séance",
+  "sansLien": [
+   "1700476640-PV-CM-2022.07.01"
+  ]
  },
  "03316": {
   "site": "https://www.villeneuvesurallier.fr/",
@@ -4940,6 +4943,7 @@
   ],
   "garder": "/[^/]*(PV|Proces-Verbal|Compte-rendu)[^/]*$",
   "sansLien": [
+   "PV-du-310823-signe",
    "Compte-rendu-12-mai-2022",
    "PV-CM-DU-110523-signe",
    "PV-02052024-signe",
@@ -8232,6 +8236,8 @@
   "garder": "/(?!0[1-5]-LISTE)(?!06-LISTES_DELIBERATIONS)(?!LISTE)[^/]*(?<!SEPT-22-PJ\\.pdf)$",
   "note": "Liste gardée pour la seule séance du 10 décembre 2026, sans procès-verbal ; les procès-verbaux nommés « 24_29_2026 » et « 05_12_2025 » semblent être ceux du 24 septembre 2026 et du 11 décembre 2025.",
   "sansLien": [
+   "2-juin",
+   "05-PV_CM_26_09_2024",
    "CR_CM_2013-12-_0",
    "CR_CM_2008-07-_0",
    "CR_CM_2008-05-_0",
@@ -8976,6 +8982,8 @@
   "garder": "^(?!.*Ctes_rendus_1[23]/)(?!.*(crscm-15-02-2021|crscm-14-12-2020|cr-23-05-2022_62a7)).*/(\\d\\d-)?(pv|cr)[^/]*$",
   "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés",
   "sansLien": [
+   "crcm-14-12-2020-at_60460815701be",
+   "crcm-25-05-2021-at_60f557842c486",
    "crcm03-11-14_57fb812e874cb",
    "crcm21-05-2012_57fb847cb6e88",
    "crcm-09-11-2020-version-smc_60250da2a445e",
@@ -9277,6 +9285,8 @@
   "garder": "/(PV|PC-|CR-CM|Proc.{1,2}s-verbal|COMPTE-RENDU)[^/]*$|/2026/11/LISTE[^/]*2026-1\\.pdf$|/2025/12/LISTE-DES-DELIBERATIONS(-1)?\\.pdf$",
   "note": "listes écartées, sauf trois sans date qui peuvent répondre à des séances sans procès-verbal (fin 2025, novembre 2026)",
   "sansLien": [
+   "PV-05012026",
+   "PV-CONSEIL-11-05-2026-1",
    "PV-CM-03062024",
    "PV-CM08072024"
   ]
@@ -9638,6 +9648,9 @@
   ],
   "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
   "sansLien": [
+   "20250908-proces-verbal-",
+   "20251201-proces-verbal",
+   "20251006-proces-verbal-",
    "20260504-proces-verbal-",
    "20260112-proces-verbal-",
    "20260907-proces-verbal-",
@@ -9679,6 +9692,9 @@
   "garder": "/(?!PV-deliberations)(PV|cm_20|03_2021|23-avril-2026)[^/]*$|/(listedeliberations(19112026|04092025)|deliberations-15122022)\\.pdf$",
   "note": "la page de téléchargement mêle tout ; listes gardées pour les trois séances sans procès-verbal",
   "sansLien": [
+   "cm_2021_05",
+   "03_2021",
+   "cm_2021_02",
    "cm_2022_03",
    "cm_2022_02",
    "PV-CM-24112022"
@@ -9985,7 +10001,11 @@
    "les procès-verbaux"
   ],
   "garder": "/(\\d{8}_liste_deliberations|[^/]*PV_(?!signe))[^/]*$",
-  "note": "la page des procès-verbaux mêle ceux d'avant la fusion de 2024 (2022 et 2023, dont Pierre-Bénite) ; les délibérations une par une et leurs annexes (750 fichiers) sont écartées, les listes couvrent les séances sans procès-verbal"
+  "note": "la page des procès-verbaux mêle ceux d'avant la fusion de 2024 (2022 et 2023, dont Pierre-Bénite) ; les délibérations une par une et leurs annexes (750 fichiers) sont écartées, les listes couvrent les séances sans procès-verbal",
+  "sansLien": [
+   "20260707_liste_deliberations_approuvees",
+   "OPB_PV_CM_20260707_signe"
+  ]
  },
  "69151": {
   "site": "http://www.leperreon.fr/",
@@ -10062,6 +10082,7 @@
   ],
   "garder": "/(PV(?!ETLISTE)|proces|CRCM|CRS|Liste|2026\\d{4}-PV)[^/]*$",
   "sansLien": [
+   "PV-20260629",
    "PV-CM_20241510",
    "PV09062020def",
    "PV809202020V3",
@@ -10292,7 +10313,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(cr_cm|ldd_cm|pv_cm)[^/]*$",
-  "note": "cinq procès-verbaux seulement sur la page (2020, 2024, 2025) ; ses autres pages portent des arrêtés et des décisions ; les délibérations une par une, d’août à décembre 2026, sont écartées"
+  "note": "cinq procès-verbaux seulement sur la page (2020, 2024, 2025) ; ses autres pages portent des arrêtés et des décisions ; les délibérations une par une, d’août à décembre 2026, sont écartées",
+  "sansLien": [
+   "pv_cm_20241205"
+  ]
  },
  "69205": {
   "site": "http://www.mairie-stgenislesollieres.fr/",
@@ -10580,7 +10604,10 @@
    "les procès-verbaux, comptes rendus et délibérations de chaque séance"
   ],
   "garder": "/(?!liste-des)[^/]*$",
-  "note": "de 2014 à début 2022, un recueil de délibérations par séance ; listes écartées, chaque séance ayant son procès-verbal"
+  "note": "de 2014 à début 2022, un recueil de délibérations par séance ; listes écartées, chaque séance ayant son procès-verbal",
+  "sansLien": [
+   "deliberations-2019-05"
+  ]
  },
  "69253": {
   "site": "https://tupinetsemons.fr/",
@@ -10619,7 +10646,11 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 95 fichiers gardés sur la foi du titre de la page ; l'autre page (« conseils municipaux », 63 fichiers) est écartée, elle porte peut-être les convocations ou les listes"
+  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 95 fichiers gardés sur la foi du titre de la page ; l'autre page (« conseils municipaux », 63 fichiers) est écartée, elle porte peut-être les convocations ou les listes",
+  "sansLien": [
+   "36d1d3210b87cab70f69b6efaf7fd52a28412b88",
+   "5e0255dc6ea50458c9cb53b4e9274ab5f01cb0d5"
+  ]
  },
  "69256": {
   "site": "http://vaulx-en-velin.net/",
@@ -10681,7 +10712,13 @@
    "les procès-verbaux de 2021",
    "les procès-verbaux de 2020"
   ],
-  "garder": "/(?!CM-15-janvier-2024)[^/]*$"
+  "garder": "/(?!CM-15-janvier-2024)[^/]*$",
+  "sansLien": [
+   "03-PV-du-Conseil-Municipal-du-13-mars-2023",
+   "CONSEIL-MUNICIPAL-du-15-Mars",
+   "CONSEIL-MUNICIPAL-du-7-novembre-2022",
+   "02-PV-du-Conseil-Municipal-du-09-FEVRIER-2026"
+  ]
  },
  "69259": {
   "site": "https://venissieux.fr/",
@@ -11632,6 +11669,10 @@
   ],
   "garder": "^(?!.*/(2026/12/2026-06-10|2023/12/PV-211123)).*/(?![^/]*(bulletin|comite))(?!\\d{2}-\\d{4}\\.pdf)[^/]*$",
   "sansLien": [
+   "CR-CM-du-2020-06-09-affichage",
+   "CR-CM-du-2020-10-21-affichage",
+   "CR-CM-du-2020-09-22-affichage",
+   "pv050923-002",
    "PV-30-11-22-affichage",
    "PV-du-12-07-2022",
    "CR-05-04-22",
@@ -11801,7 +11842,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?![\\d-]+-deliberations\\.pdf|2026_033|liste-des-deliberations-du-)[^/]*$"
+  "garder": "/(?![\\d-]+-deliberations\\.pdf|2026_033|liste-des-deliberations-du-)[^/]*$",
+  "sansLien": [
+   "CR-conseil-2-fevrier-2018"
+  ]
  },
  "71300": {
   "site": "https://www.le-miroir.fr/",
@@ -12164,6 +12208,7 @@
   "garder": "/\\d+_\\d+_(pv|cr)[-_][^/]*$",
   "note": "aucune page pour 2019 et 2021 dans le lot",
   "sansLien": [
+   "5036729887_244_pv-du-22-janvier-2024-signe",
    "0860296918_236_pv-cm-25-05-signe"
   ]
  },
@@ -12209,6 +12254,9 @@
   ],
   "garder": "/(?![^/]*(registe|registre|liste))[^/]*$",
   "sansLien": [
+   "2020-07-10-saintpoint",
+   "2020-09-saintpoint",
+   "20220401 CR CONSEIL ",
    "2021-01-saint-point",
    "20260417 PV CONSEIL"
   ]
@@ -12368,6 +12416,7 @@
   "garder": "/([^/]*(PV|PC CM)[^/]*|liste d&eacute[^/]*|liste delib 19-02\\.pdf|28-04-23 - D[^/]*)$",
   "note": "listes gardées pour les séances sans procès-verbal ; l'adresse de la liste du 30-09-26 contient « &eacute; », à décoder en « é » avant de télécharger",
   "sansLien": [
+   "2017-07-28-PV-CM",
    "2016-07-08-PV-CM",
    "2017-04-28--PV-CM",
    "2016-02-26-PV-CM",
