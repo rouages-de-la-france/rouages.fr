@@ -2289,7 +2289,12 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?=[^/]*(-pv-(cm|\\d)|-pv\\.pdf|-cr-cm|liste[-_]des?-?.*delib|liste[-_]delib))[^/]*$",
-  "note": "page générale de la mairie, surtout des arrêtés ; les listes complètent les séances sans procès-verbal"
+  "note": "page générale de la mairie, surtout des arrêtés ; les listes complètent les séances sans procès-verbal",
+  "sansLien": [
+   "1788716782-PV-CM-05-06-2026",
+   "1642186130-PV-CM-01-02-2021",
+   "1642186356-PV-CM-27.09.2021"
+  ]
  },
  "23014": {
   "site": "https://www.azat-chatenet.fr/",
@@ -2474,6 +2479,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Conseil-municipal-du-23-01-2018"
   ]
  },
  "23077": {
@@ -5724,7 +5732,17 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/([^/]*261218-LISTE[^/]*|(?!1747057887|1747057740|1747057249|1747057063|1747056446)(?![^/]*LISTE)[^/]*)$",
-  "note": "de la première page, seule la séance du 18 décembre 2026, sans procès-verbal"
+  "note": "de la première page, seule la séance du 18 décembre 2026, sans procès-verbal",
+  "sansLien": [
+   "1758798957-PV15juin2025",
+   "1747057016-241017",
+   "1622712115-200524",
+   "1666014927-221003",
+   "1661174719-220603",
+   "1668533898-221107",
+   "1661186176-220811",
+   "1649838882-220403-SITE"
+  ]
  },
  "43215": {
   "site": "https://www.saint-paul-de-tartas.fr/",
@@ -6242,6 +6260,14 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-CM-25.11.21",
+   "CR-CM-06.12.22",
+   "CR-CM-11.12.2020-corrige",
+   "CR-CM-04.02.2021",
+   "CR-CM-08.09.26",
+   "CR-CM-02.04.26-corrige"
   ]
  },
  "58146": {
@@ -6535,6 +6561,25 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CM-2020-09-25",
+   "CM-2021-12-03-3",
+   "CR-CM-2023-12-15",
+   "CR-CM-2023-11-10",
+   "CR-CM-2025-02-13",
+   "CR-CM-2025-04-02",
+   "CR-CM-2026-04-03",
+   "CR-CM-2020-11-13",
+   "CM-2019-04-05-1",
+   "CR-CM-2023-07-21",
+   "CR-CM-2023-06-09-site",
+   "CR-CM-2023-04-14-site",
+   "CR-CM-2024-07-24-1",
+   "CM-2022-07-01-1",
+   "CM-2022-04-15",
+   "CR-CM-2025-12-05",
+   "CR-CM-2025-10-24",
+   "CR-CM-2025-07-11",
+   "CR-CM-2024-12-03",
    "CM-2021-05-28-2",
    "CM-2021-04-22-1",
    "CM-2021-04-09-delib-1",
@@ -8339,6 +8384,7 @@
   "garder": "^(?!.*Ctes_rendus_1[23]/)(?!.*(crscm-15-02-2021|crscm-14-12-2020|cr-23-05-2022_62a7)).*/(\\d\\d-)?(pv|cr)[^/]*$",
   "note": "comptes rendus depuis 2011 ; les doublons et les comptes rendus succincts doublés d'un compte rendu complet sont écartés",
   "sansLien": [
+   "crcm03-11-14_57fb812e874cb",
    "crcm21-05-2012_57fb847cb6e88",
    "crcm-09-11-2020-version-smc_60250da2a445e",
    "crcm-26-03-2018_5afd8449d66bb",
@@ -8429,7 +8475,10 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "noms illisibles (empreintes) : la page mêle peut-être convocations et procès-verbaux, à sonder avant de tout lire"
+  "note": "noms illisibles (empreintes) : la page mêle peut-être convocations et procès-verbaux, à sonder avant de tout lire",
+  "sansLien": [
+   "bf76525614fdce6e860dbc9150054c7e3bb6ed46"
+  ]
  },
  "69030": {
   "site": "http://www.brullioles.fr/",
@@ -8744,7 +8793,10 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*convoc)[^/]*$"
+  "garder": "/(?![^/]*convoc)[^/]*$",
+  "sansLien": [
+   "04-CR-CM-26-01-2022"
+  ]
  },
  "69072": {
   "site": "http://www.dardilly.fr/",
@@ -9117,6 +9169,7 @@
   ],
   "garder": "/(?!convoc)[^/]*$",
   "sansLien": [
+   "Seance-du-Conseil-Municipal-du-07112023",
    "Seance-du-Conseil-Municipal-du-03092024"
   ]
  },
@@ -10478,7 +10531,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/[^/]*(Liste[-_]|PV[-_]CM|PV-Conseil|Proces-verbal)[^/]*$",
-  "note": "de février à septembre 2023, des listes seulement ; procès-verbaux et listes ensuite ; les délibérations une par une sont écartées"
+  "note": "de février à septembre 2023, des listes seulement ; procès-verbaux et listes ensuite ; les délibérations une par une sont écartées",
+  "sansLien": [
+   "CM-Proces-verbal-02-04-2024-signe"
+  ]
  },
  "71108": {
   "site": "http://www.village-chasselas.fr/",
@@ -10601,6 +10657,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "C.R.-DU-C.M.-DU-5-5-2023",
    "C.R.-DU-07-10-2022",
    "C.R.-DU-17-11-2022",
    "Compte-rendu-CM-du-28-09-26",
