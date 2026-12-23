@@ -1260,6 +1260,14 @@
    "les procès-verbaux et comptes rendus de 2020 à 2025"
   ],
   "sansLien": [
+   "PV-CONSEIL-13102021",
+   "PV-CONSEIL-07102020",
+   "PV-CONSEIL-09122020",
+   "PV-CONSEIL-07072023",
+   "PV-CONSEIL-10042024",
+   "PV-CONSEIL-21072026",
+   "PV-CONSEIL-23032021",
+   "PV-CONSEIL-18092024A",
    "COMPTE-RENDU-30102024",
    "COMPTE-RENDU-CONSEIL-11122024",
    "COMPTE-RENDU-CM-10062025"
@@ -2010,7 +2018,11 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/(?![^/]*bulletin)[^/]*$"
+  "garder": "/(?![^/]*bulletin)[^/]*$",
+  "sansLien": [
+   "1789738973-PV05062026",
+   "1671475262-DOC191222-19122022163343"
+  ]
  },
  "18232": {
   "site": "https://stpriestlamarche.fr/",
@@ -2150,6 +2162,11 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1666877757-CR-du-9-aout-2022",
+   "1663923671-CR-19-juillet--2022",
+   "1688113004-CR-11-avril-2023"
   ]
  },
  "18271": {
@@ -2366,6 +2383,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CR-conseil-municipal-du-06-décembre-2021",
+   "CR-Conseil-Municipal-Blessac-03-mars-2021",
    "Procès-Verbal-du-Conseil-Municipal-du-14-avril-2026",
    "Procès-verbal-du-conseil-municipal-du-19-septembre-20221",
    "PV-du-conseil-municipal-de-Blessac-du-29-juin-2022"
@@ -2510,6 +2529,7 @@
   ],
   "garder": "/(?![^/]*affichage)[^/]*$",
   "sansLien": [
+   "CM-PV-du-6.06.2025",
    "CM-PV-du-25.03.2025-1",
    "CM-PV-du-29.11.2024",
    "CM-PV-du-12.12.2025-1"
@@ -2579,6 +2599,8 @@
   "garder": "/(?!(2011-07-21|2011-03-24|2012-03-22|compte-rendu-CM-28-septe091)\\.pdf)(?![^/]*(avis|odj|oj-du|ordre|convocation|motion|tableau-CM-2014|extrait-PV|r[^/]{1,2}union-du-CM))([^/]*(23-Novembre-2026|du-4-Novembre-2026|15-D[^/]{1,2}cembre-2023|6-F[^/]{1,2}vrier-2023|25-novembre-2024|2016-04-13-CR|2016-02-16-CR|2015-11-19-CR|2014-04-30-CR|2014-04-04-CR|2014-03-05-CR|2013-02-01-CR|2013-01-25-CR)[^/]*|(?![^/]*d[^/]{1,2}lib)[^/]*)$",
   "note": "les délibérations ne sont gardées que pour les séances sans compte rendu ; CR-CM-160924.pdf, placé avec la séance du 25 novembre 2024, porte la date d'une autre séance",
   "sansLien": [
+   "CR-CM-140421",
+   "CR-CM-27112020",
    "CR-CM-110724",
    "2013-05-16-CR-CM",
    "PV-CM-5-JUILLET-2012",
@@ -5395,7 +5417,10 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/(?!deliberations-|liste-deliberations-1er|\\d\\d-|20260523115542|20260303172416|12042024)[^/]*$",
-  "note": "les recueils de délibérations complètes sont écartés ; le scan 20260123182852 est gardé, sa place sur la page en fait le procès-verbal du 29 décembre 2025"
+  "note": "les recueils de délibérations complètes sont écartés ; le scan 20260123182852 est gardé, sa place sur la page en fait le procès-verbal du 29 décembre 2025",
+  "sansLien": [
+   "PV-du-17-septembre-2024"
+  ]
  },
  "43056": {
   "site": "https://www.chanteuges.fr/",
@@ -5572,6 +5597,7 @@
   ],
   "garder": "/(?!bul|BM-|menu)[^/]*$",
   "sansLien": [
+   "2026-11-Mars-2026-Compte-rendu-Conseil-Municipal-du-11-mars-2026",
    "2021-16-Juin-Conseil-municipal-du-16-juin-2021",
    "Conseil-municipal-du-28-novembre-2019"
   ]
@@ -5585,7 +5611,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!Releve)[^/]*$|/Releve[^/]*(29-octobre\\.|17-decembre-2026)[^/]*$",
-  "note": "deux relevés de délibérations gardés, pour les séances d'octobre et de décembre 2026, sans compte rendu ; comptes rendus depuis 2012"
+  "note": "deux relevés de délibérations gardés, pour les séances d'octobre et de décembre 2026, sans compte rendu ; comptes rendus depuis 2012",
+  "sansLien": [
+   "CR-2015-08-27"
+  ]
  },
  "43136": {
   "site": "https://www.monistroldallier.fr/",
@@ -5714,6 +5743,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV-04-10-2021",
    "PV-CM-21-07-2025"
   ]
  },
@@ -5769,7 +5799,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/[0-9a-f]+-(listes?-des-delib|pv-(?!compl|transfert)|proces-verbal|cr-|skm_)[^/]*$",
-  "note": "les listes ne sont pas datées dans leur nom ; elles servent aux séances de l'été 2026, sans procès-verbal"
+  "note": "les listes ne sont pas datées dans leur nom ; elles servent aux séances de l'été 2026, sans procès-verbal",
+  "sansLien": [
+   "1631886235-CR---CM-27-AOUT"
+  ]
  },
  "43187": {
   "site": "http://www.saint-geneys.fr/",
@@ -10151,6 +10184,7 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "5295f559050f40a819838fdb9cf6c5a2ca127e9e",
    "01e14cc74740bcfc68da77b2bf201b3d06af95c7",
    "71a3a5a4217553bb8f57b34cb0dc214982c01874",
    "75b369897932bef84c1598855becbd0bf3766c5c",
@@ -10743,6 +10777,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "16-decembre-2025",
    "30-novembre-2024",
    "24-septembre-2024"
   ]
@@ -11418,7 +11453,11 @@
    "les procès-verbaux depuis septembre 2023"
   ],
   "garder": "/(?!convoc|Succession|D.{1,2}lib)[^/]*$|/D.{1,2}lib[^/]*(10.janvier.2019|19.janvier.2018|10.mars.2016)[^/]*$",
-  "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023"
+  "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023",
+  "sansLien": [
+   "Compte-rendu+CM+19+juin+2020",
+   "Compte-rendu+CM+6+février+2018"
+  ]
  },
  "71330": {
   "site": "https://www.neuvy-grandchamp.com/",
@@ -11533,6 +11572,9 @@
   "garder": "/(?!tableau)[^/]*$",
   "note": "six séances n'ont qu'une liste",
   "sansLien": [
+   "20230130_ProcesVerbal",
+   "20210721_CompteRendu",
+   "Liste-des-deliberations-2025-07-08-1",
    "Proces-verbal-2026-06-05",
    "20230522_PV"
   ]

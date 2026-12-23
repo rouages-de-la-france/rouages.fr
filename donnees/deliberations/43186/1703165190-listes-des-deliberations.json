@@ -1,0 +1,116 @@
+{
+  "id": "1703165190-listes-des-deliberations",
+  "url": "http://www.saintfront43.fr/userfile/fichier-telechargement/1703165190-LISTES-DES-DELIBERATIONS.pdf",
+  "sha256": "7cfcdf69d7de533d75606862720e28e0d63950d23802936836c244160d8c10ce",
+  "nature": "liste",
+  "seance": "2023-12-20",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "23-12-001",
+      "objet": "Augmentation des tarifs communaux",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-002",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-003",
+      "objet": "Paiement des dépenses d’investissement 2024 – budget assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-004",
+      "objet": "Paiement des dépenses d’investissement 2024 – budget centre d’accueil",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-005",
+      "objet": "Paiement des dépenses d’investissement 2024 – budget commune",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-006",
+      "objet": "Paiement des dépenses d’investissement 2024 – budget eau",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-007",
+      "objet": "Restes à réaliser 2023 – budget assainissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-008",
+      "objet": "Restes à réaliser 2023 – budget centre d’accueil",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-009",
+      "objet": "Restes à réaliser 2023 – budget eau",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-010",
+      "objet": "Versement du CIA",
+      "famille": 3,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-12-011",
+      "objet": "Paiement des dépenses d’investissement 2024 – budget centre d’accueil",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "23-12-002 : porte sur une personne, compté sans objet ni résumé",
+    "23-12-004 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}
