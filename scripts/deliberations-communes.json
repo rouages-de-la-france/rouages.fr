@@ -2291,6 +2291,7 @@
   "garder": "/(?=[^/]*(-pv-(cm|\\d)|-pv\\.pdf|-cr-cm|liste[-_]des?-?.*delib|liste[-_]delib))[^/]*$",
   "note": "page générale de la mairie, surtout des arrêtés ; les listes complètent les séances sans procès-verbal",
   "sansLien": [
+   "1703075952-CR-CM-25.09.2023",
    "1703003522-PV-27.11.2023",
    "1655229111-PV-CM-28.03.2022",
    "1775679514-pv-cm26012026",
@@ -2697,7 +2698,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!bm|bat-bm|maquette|bulletin)[^/]*$",
-  "note": "deux fichiers datés du 20 juillet 2023 et deux du 20 mars 2026, peut-être des doublons"
+  "note": "deux fichiers datés du 20 juillet 2023 et deux du 20 mars 2026, peut-être des doublons",
+  "sansLien": [
+   "12-07-2018"
+  ]
  },
  "23138": {
   "site": "http://www.moutier-d-ahun.fr/",
@@ -5947,7 +5951,11 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!OJ|[^/]*PV-(CCAS|CDE))[^/]*$",
-  "note": "cinq scans sans titre (S25C…) gardés, dont ceux de 2026 pourraient être du CCAS ou de la caisse des écoles"
+  "note": "cinq scans sans titre (S25C…) gardés, dont ceux de 2026 pourraient être du CCAS ou de la caisse des écoles",
+  "sansLien": [
+   "1643294530-PV-DU-14-decembre-2021.doc3",
+   "1664787226-PV-DU-13-SEPTEMBRE--2022"
+  ]
  },
  "43263": {
   "site": "https://mairievielprat.wixsite.com/website",
@@ -6549,7 +6557,10 @@
    "les procès-verbaux et comptes rendus du conseil, et la liste des délibérations quand elle est seule"
   ],
   "garder": "/(?![^/]*(convoc|ordre-du-jour|note-|1773869540|liste(?!-deliberations-conseil-municipal-jeudi-11-decembre-2026|-des-deliberations-du-23\\.12\\.2024)))[^/]*$",
-  "note": "listes gardées pour les seules séances sans procès-verbal, 23 décembre 2024 et 11 décembre 2026 ; un second « compte rendu » du 17 décembre 2025, rangé parmi les listes, est écarté"
+  "note": "listes gardées pour les seules séances sans procès-verbal, 23 décembre 2024 et 11 décembre 2026 ; un second « compte rendu » du 17 décembre 2025, rangé parmi les listes, est écarté",
+  "sansLien": [
+   "1791196131-Proces-verbal-conseil-municipal-vendredi-19-juin-2026--APPROUVE"
+  ]
  },
  "58266": {
   "site": "https://www.saintreverien.com/",
@@ -8527,6 +8538,7 @@
   ],
   "note": "noms illisibles (empreintes) : la page mêle peut-être convocations et procès-verbaux, à sonder avant de tout lire",
   "sansLien": [
+   "6970bd806e97696bb413ffc653f7ca17ecede1ab",
    "bf76525614fdce6e860dbc9150054c7e3bb6ed46"
   ]
  },
@@ -10696,6 +10708,7 @@
   "garder": "/(?![^/]*(senatoriales|rpqs|tableau|feuille))(?=[^/]*(pv|cm-?202[01]-\\d\\d-\\d\\d\\.pdf|cm-?2026-(04-08|1[0-2])|cm-?202[7-9]))[^/]*$",
   "note": "le recueil des délibérations n'est gardé que pour les séances sans procès-verbal (8 avril, 28 octobre et 9 décembre 2026)",
   "sansLien": [
+   "PV-2023-04-26",
    "CM-2025-10-01-pv",
    "CM-2025-11-12-PV",
    "CM-2026-03-04-PV"
