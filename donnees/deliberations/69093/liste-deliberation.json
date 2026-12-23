@@ -1,0 +1,41 @@
+{
+  "id": "liste-deliberation",
+  "url": "http://www.grandris.org/wp-content/uploads/Liste-d%C3%A9lib%C3%A9ration.pdf",
+  "sha256": "7382d9ad643467d166583e8110760dd80622bf885fd59bbc84fbc985ee9aee35",
+  "nature": "proces-verbal",
+  "seance": "2024-05-28",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "27-2024",
+      "objet": "Prime de pouvoir d’achat",
+      "famille": 3,
+      "resume": "Le conseil adopte l'attribution d'une prime de pouvoir d'achat aux agents de la commune, versée avec le salaire du mois de juin.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "28-2024",
+      "objet": "Accès au transfert automatisé au service de Contrôle de la légalité",
+      "famille": 4,
+      "resume": "Le conseil adopte l'accès au transfert automatisé au service de contrôle de la légalité.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "29-2024",
+      "objet": "Règlement et tarifs du service périscolaire",
+      "famille": 7,
+      "resume": "Le conseil modifie le règlement du service périscolaire pour les désinscriptions en cas de sortie scolaire et laisse les tarifs inchangés.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": []
+}

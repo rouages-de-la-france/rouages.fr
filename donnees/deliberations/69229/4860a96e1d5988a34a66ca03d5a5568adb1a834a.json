@@ -1,0 +1,34 @@
+{
+  "id": "4860a96e1d5988a34a66ca03d5a5568adb1a834a",
+  "url": "https://static.neopse.com/medias/p/3773/site/48/60/a9/4860a96e1d5988a34a66ca03d5a5568adb1a834a.pdf",
+  "sha256": "57c68730b50d458c52eef6c255be4b78efbcee9b62c02488ecf3163cfbe18bb8",
+  "nature": "proces-verbal",
+  "seance": "2024-01-10",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "1/2024",
+      "objet": "Approbation du Procès-verbal du 6 décembre 2023",
+      "famille": 4,
+      "resume": "Le conseil approuve le procès-verbal de la séance du 6 décembre 2023.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2-2024",
+      "objet": "Dépôt d'un dossier de demande de subvention pour la rénovation énergétique de l'APC et des appartements communaux supérieurs au titre de la DSIL et/ou de la DETR",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2-2024 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

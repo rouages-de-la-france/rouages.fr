@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-resultats-contraires
+  date: 2026-12-23
+  genre: correction
+  titre: Une délibération refusée ne s’affiche plus comme adoptée
+  texte: >-
+    Quand la liste des délibérations dit « approuvée » et que le procès-verbal
+    dit le contraire, la page suivait la liste. Elle suit maintenant le document
+    qui donne les voix, et n’indique pas de résultat si rien ne tranche. Huit
+    délibérations de six communes de la Loire et du Rhône sont concernées.
+  lien: /nouveautes
 - id: deliberations-departements-voisins
   date: 2026-12-23
   genre: donnees

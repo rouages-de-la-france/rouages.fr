@@ -2566,27 +2566,77 @@
  "23096": {
   "site": "https://www.ville-gueret.fr/",
   "pages": [
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-5-decembre-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-17-octobre-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-29-septembre-2022/",
-   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-5-decembre-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-27-juin-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-30-mai-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-11-avril-2022/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-21-mars-2022/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-14-fevrier-2022/",
    "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-20-decembre-2021/",
-   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-27-septembre-2021/"
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-22-novembre-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-27-septembre-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-28-juin-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-25-avril-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-13-avril-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-19-mars-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-22-fevrier-2021/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-21-decembre-2020/",
+   "https://www.ville-gueret.fr/deliberation/8815/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-28-septembre-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-31-aout-2020-2/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-31-aout-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-23-juillet-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-17-juillet-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-25-juin-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-29-mai-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-17-fevrier-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-20-janvier-2020/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-23-decembre-2019/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-16-decembre-2019/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-25-novembre-2019/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-16-septembre/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-du-26-juin-2019/",
+   "https://www.ville-gueret.fr/deliberation/conseil-municipal-15-avril-2019/"
   ],
   "quoi": [
+   "la liste des délibérations de la séance du 5 décembre 2022",
    "le procès-verbal de la séance du 17 octobre 2022",
    "le procès-verbal de la séance du 29 septembre 2022",
-   "la liste des délibérations de la séance du 5 décembre 2022",
    "le procès-verbal de la séance du 27 juin 2022",
    "le procès-verbal de la séance du 30 mai 2022",
    "le procès-verbal de la séance du 11 avril 2022",
+   "le procès-verbal du 21 mars 2022",
+   "le procès-verbal du 14 février 2022",
    "le procès-verbal de la séance du 20 décembre 2021",
-   "le procès-verbal de la séance du 27 septembre 2021"
+   "le procès-verbal du 22 novembre 2021",
+   "le procès-verbal de la séance du 27 septembre 2021",
+   "le procès-verbal du 28 juin 2021",
+   "le procès-verbal du 25 mai 2021",
+   "le procès-verbal du 13 avril 2021",
+   "le procès-verbal du 19 mars 2021",
+   "le procès-verbal du 22 février 2021",
+   "le procès-verbal du 21 décembre 2020",
+   "le procès-verbal du 23 novembre 2020",
+   "le procès-verbal du 28 septembre 2020",
+   "le procès-verbal du 10 juillet 2020",
+   "le procès-verbal du 31 août 2020",
+   "le procès-verbal du 23 juillet 2020",
+   "le procès-verbal du 17 juillet 2020",
+   "le procès-verbal du 25 juin 2020",
+   "le procès-verbal du 29 mai 2020",
+   "le procès-verbal du 17 février 2020",
+   "le procès-verbal du 20 janvier 2020",
+   "le procès-verbal du 23 décembre 2019",
+   "le procès-verbal du 16 décembre 2019",
+   "le procès-verbal du 25 novembre 2019",
+   "le procès-verbal du 16 septembre 2019",
+   "le procès-verbal du 26 juin 2019",
+   "le procès-verbal du 15 avril 2019"
   ],
-  "garder": "/(?!PV-CM-27-06-22\\.pdf)(PV|PROCES-VERBAL|listedesdeliberations)[^/]*$",
-  "note": "le lot ne contient que des séances de septembre 2021 à décembre 2022, une page par séance : les séances plus récentes sont à rechercher"
+  "garder": "/(?!PV-CM-27-06-22\\.pdf)(PV|Proc[^/]{1,9}s-verbal|listedesdeliberations)[^/]*$",
+  "note": "une page par séance, 33 séances d’avril 2019 à décembre 2022 ; rien trouvé après"
  },
  "23100": {
   "site": "http://www.jarnages.fr/",
@@ -8661,7 +8711,26 @@
    "https://www.ecully.fr/conseil-municipal/conseils-municipaux-de-2026/conseil-municipal-du-1er-avril-795.html",
    "https://www.ecully.fr/conseil-municipal/conseils-municipaux-de-2026/conseil-municipal-du-22-avril-2026-796.html",
    "https://www.ecully.fr/conseil-municipal/conseils-municipaux-de-2026/conseil-municipal-du-5-juin-2026-senatoriales-800.html",
-   "https://www.ecully.fr/conseil-municipal/conseils-municipaux-de-2026/conseil-municipal-du-24-juin-2026-797.html"
+   "https://www.ecully.fr/conseil-municipal/conseils-municipaux-de-2026/conseil-municipal-du-24-juin-2026-797.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-13-fevrier-2024-738.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-13-novembre-2024-743.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-18-decembre-2024-746.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-24-septembre-2024-742.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-27-juin-2024-741.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2024/conseil-municipal-du-3-avril-2024-739.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-12-fevrier-2025-750.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-12-novembre-2025-771.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-18-decembre-2025-772.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-23-septembre-2025-755.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-9-avril-2025-751.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-2025/conseil-municipal-du-9-juillet-2025-753.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-13-avril-2023-726.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-13-fevrier-2023-724.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-14-novembre-2023-732.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-20-decembre-2023-734.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-25-septembre-2023-730.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-26-avril-727.html",
+   "https://www.ecully.fr/archives-conseils-municipaux-2020-2021-2022-2023-2024-et-2025/conseils-municipaux-de-2023/conseil-municipal-du-4-juillet-2023-729.html"
   ],
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil de 2020 à 2022",
@@ -8670,10 +8739,29 @@
    "le procès-verbal du 1er avril 2026",
    "le procès-verbal du 22 avril 2026",
    "le procès-verbal du 5 juin 2026",
-   "le procès-verbal du 24 juin 2026"
+   "le procès-verbal du 24 juin 2026",
+   "le procès-verbal du 13 février 2024",
+   "le procès-verbal du 13 novembre 2024",
+   "le procès-verbal du 18 décembre 2024",
+   "le procès-verbal du 24 septembre 2024",
+   "le procès-verbal du 27 juin 2024",
+   "le procès-verbal du 3 avril 2024",
+   "le procès-verbal du 12 février 2025",
+   "le procès-verbal du 12 novembre 2025",
+   "la liste des délibérations du 18 décembre 2025",
+   "le procès-verbal du 23 septembre 2025",
+   "le procès-verbal du 9 avril 2025",
+   "le procès-verbal du 9 juillet 2025",
+   "le procès-verbal du 13 avril 2023",
+   "le procès-verbal du 13 février 2023",
+   "le procès-verbal du 14 novembre 2023",
+   "le procès-verbal du 20 décembre 2023",
+   "le procès-verbal du 25 septembre 2023",
+   "le procès-verbal du 26 avril 2023",
+   "le procès-verbal du 4 juillet 2023"
   ],
-  "garder": "/(PV_CM|proces_verbal|CR_CM_20211215|CR_SEANCE_CM(_20200923|20200729|_20200715))[^/]*$",
-  "note": "les années 2023 à 2025, annoncées par le titre de la page d'archives, n'ont aucun PDF dans le lot : elles sont sans doute sur des sous-pages à découvrir"
+  "garder": "/(PV_CM|LISTE_DES_DELIBERATIONS_20251218|proces_verbal|CR_CM_20211215|CR_SEANCE_CM(_20200923|20200729|_20200715))[^/]*$",
+  "note": "une page par séance depuis 2023"
  },
  "69082": {
   "site": "http://www.emeringes.fr/",
@@ -8776,6 +8864,11 @@
   "garder": "/(?!ODJ|OD-|Ordre|R[^/]{1,2}glement)[^/]*$",
   "note": "quelques fichiers au nom ambigu gardés (CM-1, trois scans, « 21-JUILET-2025 », « réunion-10-03 ») : peut-être des ordres du jour",
   "sansLien": [
+   "2023-05-16-Proces-verbal-conseil-municipal-16-mai-2023",
+   "COMTE-RENDU-CM-13-OCTOBRE-2016",
+   "CRendu-CM-du-06-09-2016",
+   "COMPTE-RENDU-CM-22-NOVEMBRE-2016",
+   "CR-CM-26-07-2021-1",
    "PV-01-09-2026"
   ]
  },
@@ -9343,7 +9436,7 @@
    "les procès-verbaux"
   ],
   "garder": "/(cr_cm|ldd_cm|pv_cm)[^/]*$",
-  "note": "les procès-verbaux ne montrent que cinq séances : la page est paginée et les autres pages ne sont pas dans le lot ; les délibérations une par une, d'août à décembre 2026, sont écartées"
+  "note": "cinq procès-verbaux seulement sur la page (2020, 2024, 2025) ; ses autres pages portent des arrêtés et des décisions ; les délibérations une par une, d’août à décembre 2026, sont écartées"
  },
  "69205": {
   "site": "http://www.mairie-stgenislesollieres.fr/",
@@ -9475,6 +9568,7 @@
   ],
   "note": "noms de fichiers illisibles (identifiants) : la nature des documents est à vérifier à la lecture",
   "sansLien": [
+   "1f069458315a93b4a2449766e31c1e0d1a804aa4",
    "871ac68f9387c845fac64b3515a3225a76011301"
   ]
  },
@@ -9534,7 +9628,10 @@
    "la liste des délibérations du 14 décembre 2026"
   ],
   "garder": "/[^/]*(PV|CM_2026_12_14_liste)[^/]*$",
-  "note": "la liste du 14 décembre 2026 attend son procès-verbal ; la page des actes (décisions, arrêtés, CCAS, comité syndical) est écartée"
+  "note": "la liste du 14 décembre 2026 attend son procès-verbal ; la page des actes (décisions, arrêtés, CCAS, comité syndical) est écartée",
+  "sansLien": [
+   "CM_2021_05_31_PV"
+  ]
  },
  "69244": {
   "site": "http://www.tassinlademilune.fr/",
@@ -9610,6 +9707,8 @@
   ],
   "garder": "/\\d\\d-\\d\\d-\\d\\d-[^/]*$",
   "sansLien": [
+   "24-01-12-CR",
+   "20-01-10-cr",
    "21-01-08-CR",
    "25-04-25-CR"
   ]
@@ -10632,6 +10731,7 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV CONSEIL MUNICIPAL DU 12-12-2023",
    "PV CONSEIL MUNICIPAL DU 06-02-2024",
    "COMPTE RENDU REUNION DU 12 SEPTEMBRE 2023",
    "COMPTE RENDU CONSEIL DU 24 NOVEMBRE 2020",

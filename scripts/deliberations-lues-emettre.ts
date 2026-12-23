@@ -1581,7 +1581,10 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       if (!deja[3] && x.objet) deja[3] = x.objet;
       if (!deja[4] && x.resume) deja[4] = x.resume;
       if (deja[2] < 0) deja[2] = x.famille;
-      if (!deja[5]) deja[5] = RESULTAT[x.resultat];
+      const lu = RESULTAT[x.resultat];
+      if (!deja[5]) deja[5] = lu;
+      // « Approuvée » dans la liste, neuf contre dans l'extrait : la lecture qui donne les voix l'emporte ; sinon, rien.
+      else if (lu && (lu === 'r') !== (deja[5] === 'r')) deja[5] = x.voix && !deja[6] ? lu : deja[6] && !x.voix ? deja[5] : '';
       if (x.voix && deja[6] === 0) deja[6] = x.voix;
       else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
       if (pv) {

@@ -396,6 +396,16 @@ const garde = (code: string, nom: string) => COMMUNES[code].garder!.test(`/wp-co
 ok(['LISTE-DES-DELIBERATIONS-8.4.26.pdf', 'PV-du-27.04.26.pdf', 'Liste-deliberations-du-17-septembre-2026.pdf'].every((n) => garde('03264', n)) && !['20-26.pdf', 'DELIBERATIONS-60-A-70.pdf'].some((n) => garde('03264', n)), 'Saint-Yorre : listes et procès-verbaux, pas les délibérations une à une');
 ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pdf', 'PROCES-VERBAL-CM-26-mai-2020.pdf'].every((n) => garde('03023', n)) && !['2026-DECEMBRE-16-ODJ-du-CM.pdf', 'RECUEIL-DES-ACTES-ADMINISTRATIFS-DU-2eme-TRIMESTRE-2020.pdf'].some((n) => garde('03023', n)), 'Bellerive-sur-Allier : ni ordres du jour ni recueils d’actes');
 
+// Une liste qui dit « Approuvée » et un extrait qui donne neuf voix contre : la page ne dit pas « adoptée ».
+{
+  const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  const vote = (resultat: 'adoptee' | 'rejetee', voix: DocumentLu['deliberations'][number]['voix']) => [{ numero: '23-2024', objet: 'Signature de la convention', famille: 3, resume: '', resultat, voix, page: 1 }] as DocumentLu['deliberations'];
+  const fusion = (l: DocumentLu['deliberations'], e: DocumentLu['deliberations']) => reunir(fiche, [doc('liste', 'liste', l), doc('proces-verbal', 'pv', e)]).d;
+  const avec = fusion(vote('adoptee', null), vote('rejetee', [0, 9, 1]));
+  ok(avec.length === 1 && avec[0][5] === 'r', 'résultats contraires : la lecture qui donne les voix l’emporte');
+  ok(fusion(vote('adoptee', null), vote('rejetee', null))[0][5] === '', 'résultats contraires sans aucune voix : le résultat n’est pas indiqué');
+}
+
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
