@@ -1853,6 +1853,7 @@
   "garder": "/(?!Relev[^/]*11 juin 2026 - Copy)(Relev|Compte.rendu|Liste des d|Fichier pour site|CM du 6 mars 2025|CM du 29 juin 2023|Conseil Municipal du 13 mars 2023|D[^/]{1,3}lib[^/]*CM du 8 d|Conseil Municipal du 3 avril 2025|Conseil Municipal du (11 avril|14 mars) 2024 - Relev|Conseil Municipal du (18 d[^/]*|17 septembre) 2026 - D)[^/]*$",
   "note": "le recueil « délibérations et annexes », long, n'est gardé que pour les six séances sans relevé (8 décembre 2022, 13 mars et 29 juin 2023, 6 mars 2025, 17 septembre et 18 décembre 2026) ; « Fichier pour site internet » est à vérifier",
   "sansLien": [
+   "Compte-rendu du Conseil Municipal du 06 05 2021",
    "Conseil Municipal du 17 septembre 2026 - Délibérations et annexes-avec compression"
   ]
  },
@@ -1944,7 +1945,11 @@
    "les délibérations et comptes rendus de 2026",
    "les délibérations des années précédentes"
   ],
-  "garder": "/(?!arrete|convoc)[^/]*$"
+  "garder": "/(?!arrete|convoc)[^/]*$",
+  "sansLien": [
+   "juin23",
+   "septembre24"
+  ]
  },
  "18219": {
   "site": "https://saintlaurent18.fr/",
@@ -2179,6 +2184,8 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1632898254-CR-05-janvier-2018",
+   "1632898240-CR-04-avril-2018",
    "1773834458-PV-12-01-2026",
    "1632898199-CR-du-11-septembre-2017",
    "1632898186-CR-du-31-juillet-2017",
@@ -2682,6 +2689,9 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Compte-rendu-Conseil-Municipal-010618",
+   "Compte-rendu-Conseil-Municipal-260119",
+   "Compte-rendu-Conseil-Municipal-011018",
    "PV-19_09_25",
    "Compte-rendu-Conseil-Municipal-101118",
    "Compte-rendu-Conseil-Municipal-020819",
@@ -2698,6 +2708,9 @@
   ],
   "note": "remonte à 2008",
   "sansLien": [
+   "COMPTE-RENDU-REUNION-CM-10.07.2020-n1",
+   "COMPTE-RENDU-REUNION-CM-25.06.2020",
+   "Conseil-Municipal-du-26.02.2025-PDF-151-Ko",
    "COMPTE-RENDU-REUNION-CM-17.06.2019",
    "COMPTE-RENDU-REUNION-CM-04.03.2019",
    "COMPTE-RENDU-REUNION-CM-01.04.2019",
@@ -2862,6 +2875,10 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1749106881-PV-du-18-avril-2025",
+   "1772544931-PV-11-12-25"
   ]
  },
  "23168": {
@@ -2953,6 +2970,10 @@
   ],
   "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$",
   "sansLien": [
+   "CONSEIL-MUNICIPAL-DU-21.04.2026v",
+   "20260608091435077",
+   "1_CR_CONSEIL_MUNICIPAL_DU_28.08.2025_06",
+   "CONSEIL-MUNICIPAL-DU-05-032018",
    "CONSEIL-MUNICIPAL-DU-12.06.2023",
    "CR-CONSEIL-MUNICIPAL-DU-27-05-2025"
   ]
@@ -5988,6 +6009,7 @@
   "garder": "/(?![^/]*(adoption|approbation))[^/]*(PV-|PROCES-VERBAL|TABLEAU-DES-DELIB|\\d-CM-20\\d\\d)[^/]*$",
   "note": "2026 seulement ; « CM-2026-12-19 » est ambigu (séance ou convocation) ; aucun procès-verbal pour le 5 mars 2026 ; délibérations une par une écartées",
   "sansLien": [
+   "1789542713-PV-du-Conseil-du-26-avril-2026",
    "1789542876-PV-du-CM-du-19-mai-2026-"
   ]
  },
@@ -11529,6 +11551,13 @@
   "garder": "/(?!convoc|Succession|D.{1,2}lib)[^/]*$|/D.{1,2}lib[^/]*(10.janvier.2019|19.janvier.2018|10.mars.2016)[^/]*$",
   "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023",
   "sansLien": [
+   "PV+du+12+décembre+2025",
+   "2026-11+-+PV+Séance+du+conseil+municipal+du+19+novembre+2026",
+   "24_05",
+   "Compte-rendu+CM+13+février+2017",
+   "2026_02_06+Procès+verbal+6+février",
+   "Compte-rendu+CM+14+mars+2017",
+   "Compte-rendu+CM+13+janvier+2017",
    "Procès+Verbal+23+mai+2025",
    "Procès+Verbal+20+février+2025",
    "PV+du+31+janvier+2025",
@@ -11785,7 +11814,11 @@
    "les procès-verbaux"
   ],
   "garder": "/[^/]*(-PV|proces-verbal|deliberations-du-08-decembre-2026)[^/]*$",
-  "note": "séance du 8 décembre 2026 : liste seule"
+  "note": "séance du 8 décembre 2026 : liste seule",
+  "sansLien": [
+   "CM-28-MAI-PV",
+   "CM-09-AVRIL-PV"
+  ]
  },
  "71463": {
   "site": "https://www.st-maurice.fr/",
