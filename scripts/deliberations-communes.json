@@ -2792,6 +2792,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "19-decembre-2018",
    "4-janvier-2020",
    "5-janvier-2020",
    "9-avril-2021",
@@ -2992,6 +2993,8 @@
   ],
   "garder": "/(?![^/]*liste)(pv[ _]|proc.{1,2}s-verbal|cr[ _\\d])[^/]*$",
   "sansLien": [
+   "cr_17_juin_2022_0",
+   "PV du 07 juin 2024",
    "cr17.10.13_1",
    "PV séance CM du 24-04-2026 approuvé le 05-06-2026",
    "pv approuvé cm18092026_0"
@@ -6517,7 +6520,10 @@
    "les comptes rendus des délibérations"
   ],
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
-  "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014"
+  "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
+  "sansLien": [
+   "002 CM du 19 05 26 - CRDL"
+  ]
  },
  "58205": {
   "site": "https://www.mairieourouxenmorvan.fr/",
@@ -10305,6 +10311,7 @@
   "garder": "/(?![^/]*(convoc|or?dre|odj)|Seance-du|PV_CM_6_10_2022)[^/]*$",
   "note": "les noms des procès-verbaux sont souvent sans date (PV-SIGNE, TRANS-SIGN) : les listes sont gardées aussi, faute de pouvoir dire lesquelles font double emploi",
   "sansLien": [
+   "Compte-rendu-Seance-du-10-fevrier-2022",
    "PVSIGNE_CM_16_10_25"
   ]
  },
@@ -10464,6 +10471,9 @@
   ],
   "note": "rien après juin 2022 dans le lot",
   "sansLien": [
+   "crcm30avril2015",
+   "CRCM10-2018",
+   "CRCM-09-2018",
    "CM-07-2018",
    "CM-03-2019",
    "CM042022",
@@ -11077,6 +11087,7 @@
   ],
   "garder": "/(?![^/]*liste)[^/]*$",
   "sansLien": [
+   "cm-pv-17-01-2023",
    "cm-pv-10-07-2020-election-du-college-electoral-seanatorial"
   ]
  },
