@@ -3028,6 +3028,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "06.-proces-verbal-reunion-cm-05.09.2024-1",
+   "6.-proces-verbal-reunion-cm-08.06.2023",
+   "10.-proces-verbal-reunion-cm-23.10.2023"
   ]
  },
  "23247": {
@@ -6532,6 +6537,7 @@
   "garder": "/(CM du 29 09 26 - Liste|(?![^/]*(CRDB|d.{1,2}bat|vote|ordre du jour|LDL|Liste)))[^/]*$",
   "note": "chaque séance a aussi un compte rendu des débats (CRDB), bien plus long, une liste et un relevé des votes : écartés ; pour le 29 septembre 2026, la liste seule existe ; remonte à 2014",
   "sansLien": [
+   "CM du 26 11 24 - Compte-rendu des dlibrations",
    "CM_du_031023_CRDL",
    "002 CM du 09 04 24 - CRDL",
    "002 CM du 19 05 26 - CRDL"
@@ -10444,6 +10450,8 @@
   "garder": "/(?!Note_de_synthese)[^/]*$",
   "note": "le procès-verbal du 20 février 2025 est en deux fichiers",
   "sansLien": [
+   "PV-CM-25.09.25",
+   "PV-CM-18.06.26-VF",
    "PV-CM-061125"
   ]
  },
@@ -10476,7 +10484,18 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(SPdC_CM_CR|Deliberations_CM_2026-11-05)[^/]*$",
-  "note": "les comptes rendus de 2009 à 2025 sont réunis en un fichier par année : 17 volumes sans doute longs, à lire séance par séance ; les délibérations du 5 novembre 2026 sont gardées faute de compte rendu"
+  "note": "les comptes rendus de 2009 à 2025 sont réunis en un fichier par année : 17 volumes sans doute longs, à lire séance par séance ; les délibérations du 5 novembre 2026 sont gardées faute de compte rendu",
+  "sansLien": [
+   "SPdC_CM_CR_2018",
+   "SPdC_CM_CR_2026-05-06",
+   "SPdC_CM_CR_2022",
+   "SPdC_CM_CR_2021",
+   "SPdC_CM_CR_2020",
+   "SPdC_CM_CR_2014",
+   "SPdC_CM_CR_2013",
+   "SPdC_CM_CR_2015",
+   "SPdC_CM_CR_2012"
+  ]
  },
  "69290": {
   "site": "https://www.ville-saint-priest.fr/accueil",
@@ -10490,6 +10509,8 @@
   ],
   "note": "après juin 2022 : saint-priest.dematdoc.eu/public/14 et /18, connexion coupée depuis cet environnement le 23 décembre 2026, robots.txt non lu ; à réessayer",
   "sansLien": [
+   "crcm28janvier2016",
+   "crcm29janvier2015",
    "crcmmars2016",
    "CRCM29032018",
    "CM-12-2018",
