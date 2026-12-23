@@ -2700,6 +2700,15 @@
   "garder": "/(?!bm|bat-bm|maquette|bulletin)[^/]*$",
   "note": "deux fichiers datés du 20 juillet 2023 et deux du 20 mars 2026, peut-être des doublons",
   "sansLien": [
+   "pv-29-08-2024-net",
+   "cr-21-01-2021",
+   "cr-20-07-2023",
+   "cr-20-07-2023-net",
+   "cr-19-11-2020-net",
+   "cr-24-09-2020-net",
+   "compte-rendu-reunion-du-conseil-net",
+   "cr-19-12-2019-net",
+   "cr-28-11-2019-net1",
    "12-07-2018"
   ]
  },
@@ -5953,6 +5962,12 @@
   "garder": "/(?!OJ|[^/]*PV-(CCAS|CDE))[^/]*$",
   "note": "cinq scans sans titre (S25C…) gardés, dont ceux de 2026 pourraient être du CCAS ou de la caisse des écoles",
   "sansLien": [
+   "1700045773-PV-DU-17-OCTOBRE-2023",
+   "1629382261-PV-DU-23-FEV-2021",
+   "1629382288-PV-DU-6-AVRIL-2021--",
+   "1629381864-PV-30-07-2019-version-definitive",
+   "1704881834-S25C-0i-vie24011011320",
+   "1674053670-PV-DU-12-DECEMBRE--2022.doc2",
    "1643294530-PV-DU-14-decembre-2021.doc3",
    "1664787226-PV-DU-13-SEPTEMBRE--2022"
   ]
@@ -8526,7 +8541,11 @@
    "les délibérations de juin à novembre 2026"
   ],
   "garder": "/([^/]*_(pv|crs)[-_]cm|20261216_liste_deliberations[^/]*|2026_deliberations-(080|081-a-095|096-a-114|115-a-118)|2026_deliberations_119_141)\\.pdf$",
-  "note": "cinq recueils de délibérations gardés (nos 80 à 141 de 2026), pour les séances sans procès-verbal ; l'un d'eux fait sans doute double emploi avec le procès-verbal du 30 septembre 2026"
+  "note": "cinq recueils de délibérations gardés (nos 80 à 141 de 2026), pour les séances sans procès-verbal ; l'un d'eux fait sans doute double emploi avec le procès-verbal du 30 septembre 2026",
+  "sansLien": [
+   "20260321_pv_cm",
+   "24_02-14_pv-cm"
+  ]
  },
  "69028": {
   "site": "http://www.brindas.fr/",
@@ -8686,7 +8705,12 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "les 581 délibérations une par une sont écartées, les procès-verbaux couvrent les mêmes années"
+  "note": "les 581 délibérations une par une sont écartées, les procès-verbaux couvrent les mêmes années",
+  "sansLien": [
+   "PV_16_12_20",
+   "PV_14_04_21",
+   "PV_18_09_24"
+  ]
  },
  "69044": {
   "site": "https://www.charbonnieres.com/",
@@ -9680,7 +9704,11 @@
    "les listes des délibérations des séances sans procès-verbal"
   ],
   "garder": "/([^/]*PV[^/]*|Proces-verbal[^/]*|26\\.\\d\\d\\.\\d\\d-Liste-des-deliberations)\\.pdf$",
-  "note": "quatre listes gardées, pour les séances de juin à décembre 2026"
+  "note": "quatre listes gardées, pour les séances de juin à décembre 2026",
+  "sansLien": [
+   "Proces-verbal-du-19.12.24",
+   "PV-masque-CM_Sainte-Foy-les-Lyon_08-04-2026-1"
+  ]
  },
  "69203": {
   "site": "http://www.saintgenislargentiere.fr/",
@@ -9930,7 +9958,12 @@
    "les procès-verbaux et comptes rendus de fin 2021 à 2024"
   ],
   "garder": "/(PV |Proces verbal|Compte rendu CM|CR_|SYNTHETIQUE)[^/]*$|/TASSIN - PV ELECTION[^/]*$|/D2025-18 - Annexe[^/]*$",
-  "note": "presque rien depuis 2025 : seuls le procès-verbal d'élection du maire (mars 2026) et une annexe de 2025, supposée être un procès-verbal"
+  "note": "presque rien depuis 2025 : seuls le procès-verbal d'élection du maire (mars 2026) et une annexe de 2025, supposée être un procès-verbal",
+  "sansLien": [
+   "PV 14.12.2022",
+   "PV CM 09.11.2023",
+   "PV du 20.06.2023"
+  ]
  },
  "69246": {
   "site": "http://www.theize-en-beaujolais.com/",
@@ -9957,6 +9990,8 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "75b369897932bef84c1598855becbd0bf3766c5c",
+   "cf499477bd7b3fc42ba608f5f50f64b6780dc1d5",
    "532e1e4d8101ef56f050621b49ad14b5e43f40e7",
    "fddfd7b99a6c07241e686d648a287c836e10570b",
    "75397df38bb937dc3650ca8690b65d432e03ad2d",
@@ -10598,6 +10633,7 @@
   "garder": "/[^/]*(Liste[-_]|PV[-_]CM|PV-Conseil|Proces-verbal)[^/]*$",
   "note": "de février à septembre 2023, des listes seulement ; procès-verbaux et listes ensuite ; les délibérations une par une sont écartées",
   "sansLien": [
+   "PV_CM_060726_Signe",
    "CM-Proces-verbal-02-04-2024-signe"
   ]
  },
@@ -10708,6 +10744,9 @@
   "garder": "/(?![^/]*(senatoriales|rpqs|tableau|feuille))(?=[^/]*(pv|cm-?202[01]-\\d\\d-\\d\\d\\.pdf|cm-?2026-(04-08|1[0-2])|cm-?202[7-9]))[^/]*$",
   "note": "le recueil des délibérations n'est gardé que pour les séances sans procès-verbal (8 avril, 28 octobre et 9 décembre 2026)",
   "sansLien": [
+   "CM-2020-07-10",
+   "pv-2021-12-15",
+   "pv-2021-11-24",
    "PV-2023-04-26",
    "CM-2025-10-01-pv",
    "CM-2025-11-12-PV",
