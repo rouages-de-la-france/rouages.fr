@@ -1260,6 +1260,9 @@
    "les procès-verbaux et comptes rendus de 2020 à 2025"
   ],
   "sansLien": [
+   "PV-CONSEIL-29092021",
+   "PV-CONSEIL-07012025",
+   "PV-CONSEIL-29072020",
    "PV-CONSEIL-26052021",
    "PV-CONSEIL-26112025",
    "PV-CONSEIL-MUNICIPAL-3-MARS-2026",
@@ -2176,6 +2179,8 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1657198056-CR-07-mars-2022",
+   "1632898344-CR-du-10-avril-2017",
    "1738141695-PV-24-octobre-2024",
    "1790064609-PV-16--juillet-2026",
    "1621947330-CR-29-mai-2020-",
@@ -2294,7 +2299,11 @@
    "les listes des délibérations"
   ],
   "garder": "/\\d+-(PV|CM)-[^/]*$|FEUILLETS-RECAP-231126\\.pdf$",
-  "note": "la page des délibérations ne sert que pour la séance du 23 novembre 2026, encore sans procès-verbal"
+  "note": "la page des délibérations ne sert que pour la séance du 23 novembre 2026, encore sans procès-verbal",
+  "sansLien": [
+   "1675166353-PV-CM-01-12-2022",
+   "1668628408-CM-05-10-22-CR"
+  ]
  },
  "23002": {
   "site": "https://www.ajain.fr/",
@@ -2668,6 +2677,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Compte-rendu-Conseil-Municipal-020819",
    "PV-23_01_26"
   ]
  },
@@ -2679,7 +2689,12 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "remonte à 2008"
+  "note": "remonte à 2008",
+  "sansLien": [
+   "COMPTE-RENDU-REUNION-CM-04.03.2019",
+   "COMPTE-RENDU-REUNION-CM-01.04.2019",
+   "PV-REUNION-CM-07.09.2021"
+  ]
  },
  "23093": {
   "site": "https://www.gouzon23.com/",
@@ -2928,7 +2943,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$"
+  "garder": "/(?!PV-ELECTIONS|TAB-CM|RECTIFICATION)[^/]*$",
+  "sansLien": [
+   "CR-CONSEIL-MUNICIPAL-DU-27-05-2025"
+  ]
  },
  "23189": {
   "site": "https://www.stdiziermasbaraud.fr/",
@@ -5400,7 +5418,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "rien après octobre 2020"
+  "note": "rien après octobre 2020",
+  "sansLien": [
+   "1634808249-septembre-2020",
+   "1634808263-octobre-2020"
+  ]
  },
  "43041": {
   "site": "https://www.brives-charensac.fr/",
@@ -10215,6 +10237,7 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "b585f2566b9a70f15f548ce6020ef3db16b40194",
    "2e2de1d84bc41cdc32350af1c1c16200bd308fb2",
    "ad99647c5a98b88fd8ef27e9c6f3a205cdaac359",
    "5295f559050f40a819838fdb9cf6c5a2ca127e9e",
@@ -11489,6 +11512,11 @@
   "garder": "/(?!convoc|Succession|D.{1,2}lib)[^/]*$|/D.{1,2}lib[^/]*(10.janvier.2019|19.janvier.2018|10.mars.2016)[^/]*$",
   "note": "de 2016 à 2022 chaque séance a un compte rendu et un recueil de délibérations : le compte rendu est gardé, le recueil seulement pour les trois séances qui n'ont que lui ; rien entre mai 2022 et août 2023",
   "sansLien": [
+   "2026_05_21+Procès+verbal+21+mai+2026+VF",
+   "Compte-rendu+CM+26+février+2016",
+   "Compte-rendu+CM+15+janvier+2016",
+   "Compte-rendu+CM+21+janvier+2022",
+   "PV+5+septembre+25",
    "Compte-rendu+CM+26+juillet+2018",
    "Compte-rendu+CM+26+mars+2021",
    "Compte-rendu+CM+13+avril+2017",
