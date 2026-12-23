@@ -1,0 +1,45 @@
+{
+  "id": "pvelection",
+  "url": "https://genas.fr/wp-content/uploads/2022/09/PVelection.pdf",
+  "sha256": "ebb6cace7768cc4fe7d3130bc4661e039db1f8b889e01f91f89d61b8c0ef1bc7",
+  "nature": "proces-verbal",
+  "seance": "",
+  "lu": "2026-12-23",
+  "modele": "session",
+  "cout": 0,
+  "pages": 9,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3.1",
+      "objet": "Nombre d’adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à huit le nombre des adjoints au maire.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "date de séance 2020-05-25 absente de la lecture de Tesseract, retirée"
+  ]
+}

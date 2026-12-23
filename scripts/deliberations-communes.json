@@ -1061,6 +1061,7 @@
   "garder": "/(PV-|Liste-|DELIB-)[^/]*$",
   "note": "la pagination glisse à chaque ajout",
   "sansLien": [
+   "PV-DEC-2024",
    "PV-CM-13112025",
    "PV-CM-170925"
   ]
@@ -3054,6 +3055,8 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "pv_cm_12_09_23_vf21_09_23",
+   "pv_20170711",
    "vf_pv_cm_08_04_2025",
    "pv_cm_10_09_2024_vf",
    "pv_seance_du_24_juin_2019",
@@ -6546,6 +6549,7 @@
   "garder": "/(PV-|Proc.s-verbal|Compte-rendu)[^/]*$",
   "note": "les délibérations une par une, publiées sur la même page, sont écartées ; les comptes rendus mis en ligne en 2022 n'ont pas d'année dans leur nom",
   "sansLien": [
+   "Pv-du-Conseil-municipal-du-4-novembre-2022",
    "Compte-rendu-CM-10_novembre",
    "Proces-verbal-du-CM-du-2-decembre-2022",
    "PV-du-Conseil-du-21-mars-2025",
@@ -6690,7 +6694,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "fichiers numérotés de 2 à 132, sans date ni titre : rien dans les noms ne dit ce qu'ils contiennent"
+  "note": "fichiers numérotés de 2 à 132, sans date ni titre : rien dans les noms ne dit ce qu'ils contiennent",
+  "sansLien": [
+   "64",
+   "62",
+   "23"
+  ]
  },
  "58149": {
   "site": "https://www.luzy.fr/",
@@ -9617,7 +9626,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*bulletin)[^/]*$"
+  "garder": "/(?![^/]*bulletin)[^/]*$",
+  "sansLien": [
+   "CR-CM-10-11-2025",
+   "CR-CONSEIL-MUNICIPAL-DU-16-octobre-2018"
+  ]
  },
  "69112": {
   "site": "https://www.mairie-lentilly.fr/",
@@ -10505,6 +10518,7 @@
   "garder": "/CM-\\d\\d\\.\\d\\d\\.20\\d\\d[^/]*$|/liste-des-deliberations-du-(1er-decembre-2026|1er-juillet-2025)[^/]*$|/(2022|2023)/\\d\\d/\\d+-[^/]*$|/2024/0[1-5]/\\d+-[^/]*$",
   "note": "procès-verbaux depuis juin 2024 ; avant (octobre 2022 à mai 2024), seules les délibérations une par une existent et sont gardées",
   "sansLien": [
+   "13-2024-remise-sur-convention-occupation-domaine-public",
    "CM-06.05.2025"
   ]
  },
@@ -10690,6 +10704,10 @@
   "garder": "/(?!ARAO?\\d)(PV-|PVelection|PROJET-PV|Projet-PV|PROCES-VERBAL|CR[-_C]|COMPTE-RENDU|Compte-rendu)[^/]*$|/[23]\\d{3}-\\d\\d-\\d\\d-(CR|Compte-rendu)-[^/]*$|/20220915-PV[^/]*$|/2026-02-CM-du-20\\.03\\.2026-PV[^/]*$|/(2026\\.12\\.14-Liste|2026\\.06\\.05-Liste|2026\\.03\\.20-Liste|2025\\.06\\.30-Deliberations-votees|2023\\.09\\.25-Liste)[^/]*$",
   "note": "listes gardées pour les seules séances sans procès-verbal complet ; recueils « délibérations et annexes » écartés",
   "sansLien": [
+   "Compte-rendu-du-24-avril-2008",
+   "Compte-rendu-du-23-juillet-2009",
+   "COMPTE-RENDU-CM-09-AVRIL-2014",
+   "CR-CM-du-29.02.16",
    "CR-CM-19.12.16",
    "CR-CM-24-09-2013",
    "PVelection",
@@ -11610,6 +11628,7 @@
   "garder": "/(?!D.{1,2}cision)[^/]*$",
   "note": "six numérisations sans titre (2024 à 2026) sont gardées",
   "sansLien": [
+   "20251024105201",
    "zProcès verbal du Conseil Municipal du 13 avril 2026",
    "Proces verbal du Conseil Munic ipal du 12102026 affichage"
   ]
@@ -12003,6 +12022,9 @@
   ],
   "note": "la page des délibérations double les procès-verbaux ; seule la séance du 3 avril 2024 pourrait y être sans procès-verbal",
   "sansLien": [
+   "Compte Rendu du conseil du 11 10 2021",
+   "12_12_23 PV CONSEIL MUNICIPAL",
+   "Compte Rendu du conseil du 8 07 2021",
    "PV Conseil Municipal du 05 06 26",
    "07_09_23 PV CONSEIL MUNICIPAL",
    "Compte rendu Conseil du 01 03 2021"
