@@ -19,7 +19,9 @@
 #                     affichage: anonyme      # « Entreprise individuelle »
 #                 Un nom commercial qui contient un mot du prénom ou du nom, ou absent,
 #                 donne une annonce anonyme. Le titulaire d'un marché ou
-#                 l'exploitant d'un site n'est plus nommé dans tous les cas.
+#                 l'exploitant d'un site n'est plus nommé dans tous les cas ;
+#                 le titulaire reste au marché sous son SIREN seul, avec la
+#                 mention « retrait du nom demandé ».
 #                 Appliqué à l'ingestion, et dès le build pour les annonces
 #                 du BODACC. Vérifié par `npm run verifier-retraits` ;
 #   elus        : le code INSEE de la commune et la fonction, telle que le
@@ -53,6 +55,15 @@ entreprises:
   # mise à jour le 1er du mois, le disait encore diffusible. Retrait complet :
   # l'annonce reste comptée.
   - "103715736"
+  # Reçue le 19 décembre 2026 : retirer le nom, ou à défaut l'anonymiser. Retrait
+  # complet : l'annonce (une radiation) reste comptée.
+  - "752331074"
+  # Reçue le 26 décembre 2026 : retrait complet d'une annonce de création, demandé
+  # par la société ; l'annonce reste comptée.
+  - "131785958"
+  # Même demande, pour la société qui la préside (BODACC, relu le 26 décembre
+  # 2026) : aucune annonce reprise à ce jour, le retrait vaut pour les suivantes.
+  - "908949613"
 elus: []
 declarations: []
 sites: []

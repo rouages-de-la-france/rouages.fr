@@ -52,6 +52,11 @@
  * alors combien de titulaires il ne nomme pas. Les lots regroupés d'un
  * accord-cadre réunissent leurs titulaires.
  *
+ * **Le titulaire qui a demandé le retrait de son nom, depuis le 26 décembre
+ * 2026.** Il n'est plus effacé du marché : il y reste sous son SIREN seul
+ * (`ts`), sans nom, et sans situation ni recoupement (`retraits.yaml`,
+ * `src/modele/retraits-entreprises.ts`).
+ *
  * **Le département et la région, depuis le 9 octobre 2026.** Ils achètent
  * autant que le bloc communal — collèges, lycées, routes, transports —, et qui
  * répond aux marchés publics les a pour clients. Leur SIREN vient d'une table
@@ -87,6 +92,7 @@ import { collecterContacts, contactDe, prenomsConnus, type Contact, type FicheAn
 import { collecterAvis, lireAvisPrecedents, plierNom, rattacherAvis, type AvisCollectes } from './boamp-avis.ts';
 import { telechargerSiAbsent } from './par-departement.ts';
 import { retraits } from './retraits.ts';
+import { titulairesMontres } from '../src/modele/retraits-entreprises.ts';
 import { nomsSirene } from './sirene-noms.ts';
 import { jugementsBodacc, MOIS_RETENUS, situations as situationsDe, type Situation } from './titulaires-situation.ts';
 import { COLLECTIVITES_SIRENS, echelonsDuDepartement } from '../src/modele/collectivites-sirens.ts';
@@ -204,6 +210,8 @@ export interface Marche {
   offres?: number;
   /** Les titulaires nommés : SIREN et nom, d'après SIRENE. */
   t?: [string, string][];
+  /** Les titulaires montrés par leur SIREN seul : ils ont demandé le retrait de leur nom (`retraits.yaml`). */
+  ts?: string[];
   /** Les titulaires que le site ne nomme pas : non diffusibles, inconnus du répertoire, ou hors de France. */
   tx?: number;
   /** Le détail déclaré : voir `DetailMarche`. */
@@ -614,23 +622,21 @@ export async function collecterMarches(
     for (const [s, n] of noms) if (n.cessee) cessees.add(s);
     const retires = retraits().entreprises;
     let nommes = 0;
+    let seuls = 0;
     let tus = 0;
     for (const [marche, ids] of titulaires) {
-      const t: [string, string][] = [];
-      let tx = 0;
-      for (const id of ids) {
-        const n = id.startsWith('?') || retires.has(id) ? undefined : noms.get(id);
-        if (n && t.length < MAX_TITULAIRES) t.push([id, n.nom]);
-        else tx++;
-      }
+      const { t, ts, tx } = titulairesMontres(ids, (s) => noms.get(s)?.nom, retires, MAX_TITULAIRES);
       if (t.length > 0) marche.t = t;
+      if (ts.length > 0) marche.ts = ts;
       if (tx > 0) marche.tx = tx;
       nommes += t.length;
+      seuls += ts.length;
       tus += tx;
     }
     dire(
       `  titulaires : ${tous.size.toLocaleString('fr-FR')} SIREN relus au répertoire, ${noms.size.toLocaleString('fr-FR')} nommables ; ` +
-        `${nommes.toLocaleString('fr-FR')} mentions nommées, ${tus.toLocaleString('fr-FR')} non nommées.`,
+        `${nommes.toLocaleString('fr-FR')} mentions nommées, ${seuls.toLocaleString('fr-FR')} sous le SIREN seul (retrait du nom demandé), ` +
+        `${tus.toLocaleString('fr-FR')} non nommées.`,
     );
   }
 

@@ -141,6 +141,44 @@ anonyme. Depuis le
 site : chaque annonce garde les SIREN des personnes qu'elle nomme, et le
 build relit `retraits.yaml`, sans attendre la réingestion.
 
+**Le titulaire d'un marché qui demande le retrait de son nom (26 décembre
+2026).** Jusqu'ici, une opposition l'effaçait du marché : il rejoignait les
+« titulaires non nommés », un simple nombre. Deux demandes reçues en décembre
+— un entrepreneur individuel, une société et celle qui la préside — ont fait
+revoir la règle avant qu'elle ne serve : aucun des trois n'était titulaire
+d'un marché publié. Désormais le titulaire reste au marché sous son **SIREN
+seul**, avec le lien vers sa fiche de l'annuaire des entreprises et la
+mention « retrait du nom demandé ».
+
+- **Pourquoi ne pas l'effacer.** Les données essentielles de la commande
+  publique sont publiées pour qu'on sache à qui va la dépense, et c'est le
+  SIRET qu'elles donnent. Effacer le titulaire retirait de la page la
+  réponse à cette question, pour une société comme pour une personne ;
+  l'opposition, elle, porte sur le nom. C'est la règle déjà tenue pour les
+  opérateurs bio, les entreprises RGE et les établissements alimentaires :
+  on sait que l'opérateur existe, sans son nom.
+- **Ce que la personne peut en attendre.** Son nom n'est plus écrit par
+  Rouages, ni sur ses pages ni dans ses fichiers. Le numéro reste, et il mène
+  à l'annuaire des entreprises, qui nomme selon ses propres règles : pour un
+  entrepreneur individuel, c'est la diffusion partielle au répertoire SIRENE
+  qui y masque le nom, et elle se demande à l'INSEE. La réponse à une
+  demande de retrait le dit.
+- **Ce qui ne suit pas le SIREN seul.** Ni la situation (procédure
+  collective, cessation), ni la mention du répertoire des représentants
+  d'intérêts, ni le rapprochement par le nom avec la déclaration d'un élu, ni
+  le recoupement avec une subvention : ils ne valent que pour un titulaire
+  nommé.
+- **La mention.** Elle dit pourquoi la page montre un numéro et pas un nom ;
+  c'est un fait, pas une appréciation. Un entrepreneur non diffusible, un
+  titulaire inconnu du répertoire ou hors de France restent comptés, comme
+  avant.
+- **Mise en œuvre.** Le champ `ts` des fichiers de marchés, à côté de `t`
+  (nommés) et de `tx` (comptés) ; un lecteur de ces fichiers qui ne le
+  connaît pas ne voit simplement pas ce titulaire. La page applique une
+  opposition dès la publication suivante ; les fichiers, et la suite des
+  marchés que le navigateur va y chercher, à la collecte suivante des
+  marchés. Vérifié par `npm run verifier-retraits`.
+
 ### Les nuances politiques et l'année de naissance (1er octobre 2026)
 
 Décision du mainteneur, le même jour : **les élus ont choisi leur engagement
@@ -427,7 +465,8 @@ service qui suit les marchés publics doit être complet sur qui les tient.
 - **Le site ne conclut rien.** Il écrit le jugement tel que publié, avec sa
   date et son lien ; jamais « en difficulté » ni « à risque ».
 - **Le retrait.** Une opposition reçue par `/signaler` va dans `retraits.yaml`,
-  par SIREN, et s'applique à l'ingestion suivante, comme pour les titulaires.
+  par SIREN, et s'applique à l'ingestion suivante, comme pour les titulaires :
+  le titulaire reste sous son SIREN seul, sans sa situation (26 décembre 2026).
 
 ### Les bénéficiaires des aides de la PAC (8 octobre 2026)
 
