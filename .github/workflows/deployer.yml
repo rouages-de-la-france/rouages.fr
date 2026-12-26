@@ -59,7 +59,14 @@ jobs:
         # La mesure d'audience (src/modele/audience.ts) : deux variables
         # publiques du dépôt, ni secrètes ni obligatoires. Sans elles, le site
         # se construit sans script ni mention.
+        # 12 Go de tas pour Node : au plafond par défaut de 4 Go, le build du
+        # 26 décembre 2026 a manqué de mémoire en écrivant les plans du site,
+        # après vingt-huit minutes et toutes les pages. Mesuré le même jour sur
+        # une machine de même taille (4 cœurs, 15 Go) : 38 902 pages, 8,1 Go de
+        # mémoire au plus fort. Le contrôle de la CI, qui ne construit que
+        # quatre départements, ne peut pas le voir.
         env:
+          NODE_OPTIONS: --max-old-space-size=12288
           PUBLIC_UMAMI_SCRIPT: ${{ vars.UMAMI_SCRIPT }}
           PUBLIC_UMAMI_SITE: ${{ vars.UMAMI_SITE }}
         run: npm run publier
