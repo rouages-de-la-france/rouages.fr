@@ -1,4 +1,19 @@
-# Conventions de travail sur Rouages
+# Conventions de travail sur Rouages.fr
+
+## Le nom du projet : Rouages.fr, ou Rouages de la France
+
+Le projet s'appelle **Rouages.fr** ou **Rouages de la France**, jamais
+« Rouages » tout court (décision du 26 décembre 2026). Le mot seul est trop
+vague : l'éditeur a d'autres projets sous ce nom — rouages.net en est un, et
+ce n'est pas celui-ci —, et ni un lecteur, ni un correspondant, ni une
+recherche ne sait duquel on parle.
+
+La règle vaut pour tout ce qui s'écrit : les pages, les nouveautés, la
+documentation, les messages de commit et les PR, et les réponses envoyées à
+qui nous écrit. « Rouages Pro » est le nom d'un service et reste tel quel ;
+les identifiants techniques (`ROUAGES_…`, les noms de fichiers et de
+branches) ne changent pas. Un texte ancien qui dit « Rouages » seul se
+corrige quand on y touche.
 
 ## La commune de référence : Le Mayet-de-Montagne
 
@@ -89,7 +104,7 @@ réutilise, et sans lui il faut compter le téléchargement en plus.
 
 La réingestion complète se lance aussi en intégration continue : workflow
 « Réingestion des territoires » (onglet Actions, à la main). Il tourne sur le
-runner auto-hébergé de Rouages seul, qui joint les sources sans tunnel et
+runner auto-hébergé de Rouages.fr seul, qui joint les sources sans tunnel et
 garde le cache des gros fichiers six jours (`ROUAGES_CACHE_JOURS`), refait le
 contrôle de la CI et ouvre une PR avec les fichiers réécrits et la liste des
 collectes en échec. C'est la voie à préférer pour tout rafraîchir. Les
@@ -222,7 +237,7 @@ qui refuse les robots — génériques ou d'intelligence artificielle — quand 
 cible est **déclarée** dans le script (pages exactes, motif, date) ; la page
 le dit, et une demande de l'éditeur du site l'arrête. **Sauf un refus nommé
 des agents qui lisent pour une personne** (Claude-User, ChatGPT-User,
-Perplexity-User) **ou de Rouages** : il n'est jamais levé, et la lecture le
+Perplexity-User) **ou de Rouages.fr** : il n'est jamais levé, et la lecture le
 signale (journal, encadré de la PR, émission). **Une barrière
 technique ne se franchit jamais par la machine** : pas de faux User-Agent, pas
 de navigateur automatisé, ni captcha, ni pare-feu, ni authentification

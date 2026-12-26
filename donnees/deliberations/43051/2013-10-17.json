@@ -132,11 +132,7 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": [
-        null,
-        1,
-        null
-      ],
+      "voix": null,
       "page": 3
     },
     {
@@ -199,11 +195,7 @@
       "famille": 0,
       "resume": "Le conseil approuve des avenants au marché de la piscine du Fraisse pour un montant restant de 14 532,18 € HT ; le coût définitif des travaux s’élève à 701 344,87 € HT.",
       "resultat": "adoptee",
-      "voix": [
-        null,
-        null,
-        1
-      ],
+      "voix": null,
       "page": 5
     },
     {
@@ -317,6 +309,8 @@
     "c : porte sur une personne, compté sans objet ni résumé",
     "e : porte sur une personne, compté sans objet ni résumé",
     "f : porte sur une personne, compté sans objet ni résumé",
-    "a : porte sur une personne, compté sans objet ni résumé"
+    "a : porte sur une personne, compté sans objet ni résumé",
+    "a (page 3) : décompte des voix incomplet (1 contre, sans les voix pour ni les abstentions), retiré",
+    "Avenants au marché public de la piscine du Fraisse : décompte des voix incomplet (1 abstention, sans les voix pour ni contre), retiré"
   ]
 }
