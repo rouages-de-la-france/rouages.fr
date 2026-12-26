@@ -2115,7 +2115,8 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
     liste: x.d.map(([seance, numero, famille, objet, resume, resultat, voix, doc, page]) => ({
       seance, numero, famille: d.familles[famille] ?? '', objet, resume,
       resultat: RESULTATS[resultat as keyof typeof RESULTATS] ?? '',
-      voix: voix ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
+      // Un décompte n'est montré qu'entier : un fichier qui n'en donnerait qu'une partie ne fait pas tomber le build.
+      voix: voix && voix.length === 3 && voix.every((n) => Number.isInteger(n)) ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
       url: x.docs[doc]?.[0] ?? '', document: x.docs[doc]?.[1] === 'l' ? 'liste' : 'proces-verbal', page,
       pv: docDe(seance, 'p'),
     })),

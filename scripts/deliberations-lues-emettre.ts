@@ -1090,6 +1090,10 @@ export function adresseNominative(url: string): boolean {
   return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:consorts|epoux|indivision)[^a-z0-9]+(?!le |la |les |l |de |du |des |et )[a-z]{3,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
 }
 
+/** Pour, contre et abstentions, tous les trois en nombres entiers : le seul décompte qui se montre. */
+export const voixEntieres = (v: unknown): v is [number, number, number] =>
+  Array.isArray(v) && v.length === 3 && v.every((n) => Number.isInteger(n) && n >= 0);
+
 /** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
 function nombreDit(n: number): string {
   const lettres = n === 0 ? 'zero|aucune?' : n === 1 ? 'une?' : n < 100 ? anneeEnLettres(2000 + n).replace(/[ -]/g, '[ -]') : '';
@@ -1572,7 +1576,10 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     const prendre = (l: LigneDelib) => libres.splice(libres.indexOf(l), 1);
     // Les écarts de numéros de ce document, d'après les intitulés qui se reconnaissent sans doute possible.
     const ecarts = ecartsDe(doc.deliberations, libres);
-    for (const [k, x] of doc.deliberations.entries()) {
+    for (const [k, brute] of doc.deliberations.entries()) {
+      // Un décompte ne s'émet qu'entier : une lecture gardée qui n'en porte qu'une partie (le Chambon-sur-Lignon,
+      // séance du 17 octobre 2013, a fait tomber le build du 23 décembre 2026) est émise sans décompte.
+      const x = voixEntieres(brute.voix) ? brute : { ...brute, voix: null };
       const num = x.numero.replace(/\s/g, '');
       const parNumero = num ? libres.find((l) => l[1].replace(/\s/g, '') === num) : undefined;
       // 1. Même numéro, et des intitulés qui s'accordent ou dont l'un manque.

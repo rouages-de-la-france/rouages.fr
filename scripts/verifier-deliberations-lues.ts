@@ -160,6 +160,19 @@ ok(r.d.length === 2 && r.d[0][3] === 'Fond de soutien aux communes sinistrées' 
 ok(r.d[0][6] !== 0 && r.d[1][6] === 0, 'des voix qui diffèrent entre les deux lectures sont retirées');
 ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, qui dit ce qui a été décidé, pas à la liste des titres');
 
+// Un décompte incomplet dans une lecture gardée : émis sans décompte. Le cas réel (« 1 contre », sans les voix pour
+// ni les abstentions) a fait tomber le build du 23 décembre 2026 sur la page de la commune.
+{
+  const partiel = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert', verifie: '' }, [
+    doc('proces-verbal', 'pv', [
+      { numero: '82/2026', objet: 'Avenant au marché de voirie', famille: 0, resume: '', resultat: 'adoptee', voix: [null, 1, null] as unknown as [number, number, number], page: 2 },
+      { numero: '83/2026', objet: 'Tarifs de la cantine', famille: 6, resume: '', resultat: 'adoptee', voix: [12, 2, 1], page: 3 },
+    ]),
+  ]);
+  ok(partiel.d.length === 2 && partiel.d[0][6] === 0, 'un décompte des voix incomplet n’est pas émis');
+  ok(JSON.stringify(partiel.d[1][6]) === '[12,2,1]', 'un décompte entier l’est toujours');
+}
+
 // Des nominations, sans intitulé ni résumé dans aucune des deux lectures : comptées une fois.
 {
   const vide = (numero: string, resultat: 'unanimite' | 'non_indique' = 'unanimite') => ({ numero, objet: '', famille: 4, resume: '', resultat, voix: null, page: 1 });
