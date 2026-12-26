@@ -42,9 +42,17 @@ const FICHE = 'https://annuaire-entreprises.data.gouv.fr/entreprise/';
  * l'acheteur, ouverte sans compte ; la page publique n'en dépend pas.
  */
 const PRO = 'https://pro.rouages.fr';
+/**
+ * Ce qui suit le SIREN d'un titulaire qui a demandé le retrait de son nom : le
+ * marché garde son titulaire, par le numéro que les données essentielles
+ * publient, et la page dit pourquoi il n'y a pas de nom.
+ */
+const RETRAIT = ' (retrait du nom demandé)';
+/** Les titulaires montrés : nommés, ou sous leur SIREN seul. */
+const montres = (m: AcheteurMarches['liste'][number]) => m.titulaires.length + m.sirenSeuls.length;
 const autres = (m: AcheteurMarches['liste'][number]) =>
   m.autresTitulaires > 0
-    ? `${m.titulaires.length > 0 ? 'et ' : ''}${m.autresTitulaires} titulaire${m.autresTitulaires > 1 ? 's' : ''} non nommé${m.autresTitulaires > 1 ? 's' : ''}`
+    ? `${montres(m) > 0 ? 'et ' : ''}${m.autresTitulaires} titulaire${m.autresTitulaires > 1 ? 's' : ''} non nommé${m.autresTitulaires > 1 ? 's' : ''}`
     : '';
 const offres = (n: number | null) => (n === null ? [] : [`${n} offre${n > 1 ? 's' : ''} reçue${n > 1 ? 's' : ''}`]);
 const detail = (m: AcheteurMarches['liste'][number]) => [
@@ -122,7 +130,7 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
                 <>{i > 0 && ' · '}{typeof x === 'string' ? x : <abbr title={x.titre}>{x.sigle}</abbr>}</>
               ))}
             </span>
-            {m.titulaires.length > 0 && (
+            {montres(m) > 0 && (
               <span class="p-marche-detail p-marche-titulaires">
                 <span class="visuellement-cache">titulaire : </span><span aria-hidden="true">→ </span>
                 {m.titulaires.map((t, i) => (
@@ -130,6 +138,9 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
                     {i > 0 && ', '}<a href={FICHE + t.siren} target="_blank" rel="noopener">{t.nom}</a>{t.representant && <Representant siren={t.siren} />}
                     {rapprochements.get(`${sirenDe.get(m.acheteur)}|${t.siren}`) && <RapprochementNom r={rapprochements.get(`${sirenDe.get(m.acheteur)}|${t.siren}`)!} />}
                   </>
+                ))}
+                {m.sirenSeuls.map((s, i) => (
+                  <>{(i > 0 || m.titulaires.length > 0) && ', '}<a href={FICHE + s} target="_blank" rel="noopener">{`SIREN ${s}`}</a>{RETRAIT}</>
                 ))}
                 {autres(m) && ` ${autres(m)}`}
               </span>
@@ -210,7 +221,7 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
                   <>{i > 0 && ' · '}{typeof x === 'string' ? x : <abbr title={x.titre}>{x.sigle}</abbr>}</>
                 ))}
               </span>
-              {(m.titulaires.length > 0 || m.autresTitulaires > 0) && (
+              {(montres(m) > 0 || m.autresTitulaires > 0) && (
                 <span class="p-marche-detail p-marche-titulaires">
                   <span class="visuellement-cache">titulaire : </span><span aria-hidden="true">→ </span>
                   {m.titulaires.map((t, i) => (
@@ -219,7 +230,10 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
                       {rapprochements.get(`${a.siren}|${t.siren}`) && <RapprochementNom r={rapprochements.get(`${a.siren}|${t.siren}`)!} />}
                     </>
                   ))}
-                  {autres(m) && `${m.titulaires.length > 0 ? ' ' : ''}${autres(m)}`}
+                  {m.sirenSeuls.map((s, i) => (
+                    <>{(i > 0 || m.titulaires.length > 0) && ', '}<a href={FICHE + s} target="_blank" rel="noopener">{`SIREN ${s}`}</a>{RETRAIT}</>
+                  ))}
+                  {autres(m) && `${montres(m) > 0 ? ' ' : ''}${autres(m)}`}
                 </span>
               )}
               {m.detail && <Fragment set:html={detailMarcheHtml(m.detail, { nom: a.nom, siren: a.siren })} />}
@@ -264,7 +278,8 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
     'Le titulaire y figure par son SIRET ; son nom vient du répertoire SIRENE, et chaque nom mène à sa ' +
     'fiche sur l’annuaire des entreprises de l’État. Une société est nommée par sa dénomination, un ' +
     'entrepreneur individuel seulement si le répertoire le dit diffusible ; un titulaire hors de France ou ' +
-    'inconnu du répertoire est compté, pas nommé. Une demande de retrait s’adresse à l’éditeur (voir « Signaler »).'}
+    'inconnu du répertoire est compté, pas nommé. Une demande de retrait s’adresse à l’éditeur (voir « Signaler ») : ' +
+    'le titulaire reste alors au marché sous son seul numéro SIREN, que ces données publient, sans son nom.'}
 </p>
 <script is:inline type="application/json" id="marches-rapprochements" set:html={JSON.stringify(
   Object.fromEntries(
@@ -323,6 +338,8 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
     lots: number;
     offres?: number;
     t?: [string, string][];
+    /** Les titulaires sous leur SIREN seul : retrait du nom demandé. */
+    ts?: string[];
     tx?: number;
     x?: DetailBrut;
   };
@@ -354,7 +371,7 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
     // Certains objets arrivent avec des entités HTML (« d&#8217;électricité ») : on les rend en clair.
     const objet = m.objet.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
     droite.append(span('p-marche-objet', objet), detail);
-    if ((m.t ?? []).length > 0 || m.tx) {
+    if ((m.t ?? []).length > 0 || (m.ts ?? []).length > 0 || m.tx) {
       const t = span('p-marche-detail p-marche-titulaires', '');
       t.append(span('visuellement-cache', 'titulaire : '));
       const fleche = span('', '→ ');
@@ -371,7 +388,16 @@ const detailEcheance = (m: (typeof echeances)[number]) =>
         const r = rapprochements[`${acheteur.siren}|${siren}`];
         if (r) t.append(mentionRapprochement(r));
       });
-      if (m.tx) t.append(`${(m.t ?? []).length > 0 ? ' et ' : ''}${m.tx} titulaire${m.tx > 1 ? 's' : ''} non nommé${m.tx > 1 ? 's' : ''}`);
+      (m.ts ?? []).forEach((siren, i) => {
+        if (i > 0 || (m.t ?? []).length > 0) t.append(', ');
+        const a = document.createElement('a');
+        a.href = `https://annuaire-entreprises.data.gouv.fr/entreprise/${siren}`;
+        a.target = '_blank';
+        a.rel = 'noopener';
+        a.textContent = `SIREN ${siren}`;
+        t.append(a, ' (retrait du nom demandé)');
+      });
+      if (m.tx) t.append(`${(m.t ?? []).length + (m.ts ?? []).length > 0 ? ' et ' : ''}${m.tx} titulaire${m.tx > 1 ? 's' : ''} non nommé${m.tx > 1 ? 's' : ''}`);
       droite.append(t);
     }
     const volet = detailDepuisBrut(m.x);

@@ -285,7 +285,10 @@ Ce qui est autorisé à ce jour :
   données essentielles et le nom que publie SIRENE : sous le marché obtenu,
   avec un lien vers la fiche de l'annuaire des entreprises. Mêmes exclusions
   de diffusion que pour les entrepreneurs individuels ; les oppositions vont dans
-  `retraits.yaml` ;
+  `retraits.yaml`. **Un titulaire qui a demandé le retrait de son nom n'est
+  pas effacé du marché** (décision du 26 décembre 2026) : il y reste sous son
+  SIREN seul, avec la mention « retrait du nom demandé », sans situation ni
+  recoupement ;
 - **les exploitants des sites et sols pollués et des installations classées**,
   d'après Géorisques et le BRGM, sous le site ou l'installation, avec le lien
   vers sa fiche : le nom tel que le registre le publie, anciennes entreprises

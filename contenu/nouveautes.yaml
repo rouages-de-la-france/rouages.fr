@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: marches-titulaire-siren-seul
+  date: 2026-12-26
+  genre: page
+  titre: Un titulaire de marché qui retire son nom reste sous son numéro
+  texte: >-
+    Le titulaire d’un marché public qui demande à ne plus être nommé n’est plus
+    effacé du marché. Son nom n’est plus écrit ; le marché garde son titulaire
+    sous son seul numéro SIREN, suivi de la mention « retrait du nom demandé ».
+  lien: /signaler#retrait
 - id: deliberations-resultats-contraires
   date: 2026-12-23
   genre: correction

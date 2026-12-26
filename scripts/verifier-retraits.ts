@@ -8,7 +8,7 @@
  */
 import { nomAffiche, nommables, type PersonneAnnonce } from './entreprises-emettre.ts';
 import { retraitsDe } from './retraits.ts';
-import { annonceRetenue, type AnnonceFichier } from '../src/modele/retraits-entreprises.ts';
+import { annonceRetenue, titulairesMontres, titulairesRetenus, type AnnonceFichier } from '../src/modele/retraits-entreprises.ts';
 
 const ROUGE = '\x1b[31m', VERT = '\x1b[32m', GRIS = '\x1b[90m', RAZ = '\x1b[0m';
 let echecs = 0;
@@ -105,6 +105,34 @@ for (const [siren, commercial] of [['222222222', 'Gîte Les Tilleuls'], ['222222
   const p = pp(siren, 'Jeanne', 'DURAND-FICTIF', commercial);
   attendre(build(fichier(p.nom, [siren])), vu([p]), `ingestion et build d’accord (${siren}, « ${commercial} »)`);
 }
+
+// Le titulaire d'un marché qui a demandé le retrait de son nom : il reste au
+// marché, sous son SIREN seul (décision du 26 décembre 2026).
+const sirene = new Map([['999999999', 'TRAVAUX FICTIFS SARL'], ['111111111', 'Jeanne DURAND-FICTIF'], ['888888888', 'ÉTUDES FICTIVES']]);
+const nomDe = (s: string) => sirene.get(s);
+attendre(titulairesMontres(['999999999'], nomDe, r.entreprises), { t: [['999999999', 'TRAVAUX FICTIFS SARL']], ts: [], tx: 0 }, 'marché, sans opposition : le titulaire est nommé');
+attendre(titulairesMontres(['111111111'], nomDe, r.entreprises), { t: [], ts: ['111111111'], tx: 0 }, 'marché, opposition : le SIREN seul, jamais le nom, et pas un simple nombre');
+attendre(
+  titulairesMontres(['999999999', '111111111', '777777777', '?DE123'], nomDe, r.entreprises),
+  { t: [['999999999', 'TRAVAUX FICTIFS SARL']], ts: ['111111111'], tx: 2 },
+  'marché à plusieurs : un nommé, un sous son SIREN, un non diffusible et un étranger comptés',
+);
+attendre(titulairesMontres(['333333333'], nomDe, r.entreprises), { t: [], ts: ['333333333'], tx: 0 }, 'une opposition vaut même si SIRENE ne donne pas de nom');
+attendre(
+  titulairesMontres(['999999999', '111111111', '888888888'], nomDe, r.entreprises, 2),
+  { t: [['999999999', 'TRAVAUX FICTIFS SARL']], ts: ['111111111'], tx: 1 },
+  'le plafond des titulaires montrés compte aussi les SIREN seuls',
+);
+attendre(JSON.stringify(titulairesMontres(['111111111'], nomDe, r.entreprises)).includes('DURAND'), false, 'le nom d’un opposé ne s’écrit dans aucun champ');
+// Au build : une opposition inscrite après la collecte, sur un fichier qui nomme encore.
+attendre(
+  titulairesRetenus([['999999999', 'TRAVAUX FICTIFS SARL'], ['111111111', 'Jeanne DURAND-FICTIF']], undefined, r),
+  { t: [['999999999', 'TRAVAUX FICTIFS SARL']], ts: ['111111111'] },
+  'build : le fichier nomme encore, la page montre le SIREN seul',
+);
+attendre(titulairesRetenus([['999999999', 'TRAVAUX FICTIFS SARL']], ['111111111'], r), { t: [['999999999', 'TRAVAUX FICTIFS SARL']], ts: ['111111111'] }, 'build après la collecte : rien à refaire');
+attendre(titulairesRetenus([['111111111', 'Jeanne DURAND-FICTIF']], ['111111111'], r).ts, ['111111111'], 'build : un SIREN n’est pas montré deux fois');
+attendre(titulairesRetenus(undefined, undefined, r), { t: [], ts: [] }, 'build : un marché sans titulaire');
 
 console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises conformes.${RAZ}`);
 process.exit(echecs ? 1 : 0);

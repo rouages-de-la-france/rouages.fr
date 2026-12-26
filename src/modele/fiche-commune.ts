@@ -16,7 +16,7 @@
  * reste.
  */
 import { deliberationRetiree } from './retraits-deliberations.ts';
-import { annonceRetenue, type AnnonceFichier } from './retraits-entreprises.ts';
+import { annonceRetenue, titulairesRetenus, type AnnonceFichier } from './retraits-entreprises.ts';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { detailDepuisBrut, type DetailAffiche, type DetailBrut } from '../vues/detail-marche.ts';
 import { join } from 'node:path';
@@ -197,6 +197,12 @@ export interface Marche {
    * répertoire des représentants d'intérêts de la HATVP.
    */
   titulaires: { siren: string; nom: string; representant: boolean }[];
+  /**
+   * Les titulaires qui ont demandé le retrait de leur nom (`retraits.yaml`) :
+   * leur SIREN seul, que les données essentielles donnent, sans nom ni
+   * recoupement.
+   */
+  sirenSeuls: string[];
   /** Les titulaires que le site ne nomme pas. */
   autresTitulaires: number;
   /** Ce que les données essentielles déclarent en plus, quand la collecte l'a écrit. */
@@ -693,6 +699,8 @@ type MarcheBrut = {
   lots: number;
   offres?: number;
   t?: [string, string][];
+  /** Les titulaires sous leur SIREN seul : retrait du nom demandé. */
+  ts?: string[];
   tx?: number;
   x?: DetailBrut;
 };
@@ -1093,17 +1101,22 @@ export const enClair = (t: string) =>
 function acheteurMarches(d: MarchesDep, siren: string, nom: string, natureLibelle: string | null): AcheteurMarches | null {
   const e = d.h[siren];
   if (!e || e.m.length === 0) return null;
-  const lire = (m: MarcheBrut): Marche => ({
-    objet: enClair(m.objet),
-    montant: m.montant,
-    date: m.date,
-    procedure: d.procedures[m.procedure] ?? null,
-    lots: m.lots,
-    offres: m.offres ?? null,
-    titulaires: (m.t ?? []).map(([siren, nom]) => ({ siren, nom, representant: estRepresentant(siren) })),
-    autresTitulaires: m.tx ?? 0,
-    detail: detailDepuisBrut(m.x),
-  });
+  const lire = (m: MarcheBrut): Marche => {
+    // Une opposition inscrite depuis la collecte s'applique dès ce build (`retraits-entreprises.ts`).
+    const { t, ts } = titulairesRetenus(m.t, m.ts);
+    return {
+      objet: enClair(m.objet),
+      montant: m.montant,
+      date: m.date,
+      procedure: d.procedures[m.procedure] ?? null,
+      lots: m.lots,
+      offres: m.offres ?? null,
+      titulaires: t.map(([siren, nom]) => ({ siren, nom, representant: estRepresentant(siren) })),
+      sirenSeuls: ts,
+      autresTitulaires: m.tx ?? 0,
+      detail: detailDepuisBrut(m.x),
+    };
+  };
   return {
     siren,
     nom,
@@ -1144,7 +1157,8 @@ function assemblerMarches(commune: CommuneFiche, structures: StructureFiche[]): 
 function titulairesDe(dep: string, acheteur: string): Set<string> {
   const e = marchesDep.get(dep)?.h[acheteur];
   const s = new Set<string>();
-  for (const m of [...(e?.m ?? []), ...(e?.e ?? [])]) for (const [siren] of m.t ?? []) s.add(siren);
+  // Sans ceux qui ont demandé le retrait de leur nom : aucun recoupement ne les suit.
+  for (const m of [...(e?.m ?? []), ...(e?.e ?? [])]) for (const [siren] of titulairesRetenus(m.t).t) s.add(siren);
   return s;
 }
 
@@ -1158,7 +1172,8 @@ export function marchesCompletsDe(dep: string, acheteur: string): { objet: strin
   const complet = lire<{ m: MarcheBrut[] }>(`marches/${acheteur}.json`);
   const e = marchesDep.get(dep)?.h[acheteur];
   const liste = complet?.m?.length ? complet.m : [...(e?.m ?? []), ...(e?.e ?? [])];
-  return liste.map((m) => ({ objet: m.objet, date: m.date, t: m.t ?? [] }));
+  // Les titulaires nommés seulement : qui a demandé le retrait de son nom n'est rapproché de personne.
+  return liste.map((m) => ({ objet: m.objet, date: m.date, t: titulairesRetenus(m.t).t }));
 }
 
 /**

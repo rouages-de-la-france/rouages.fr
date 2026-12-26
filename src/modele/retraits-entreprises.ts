@@ -73,6 +73,52 @@ export function commercialNomme(commercial: string, nom: string): boolean {
 export const anonymat = (pp: boolean) => (pp ? 'Entreprise individuelle' : 'Société');
 
 /**
+ * Les titulaires d'un marché, selon les oppositions : celui qui a demandé le
+ * retrait de son nom n'est pas effacé du marché, il y reste sous son SIREN
+ * seul — que les données essentielles de la commande publique donnent —, sans
+ * nom ni rien d'autre (décision du 26 décembre 2026, `docs/07-risques.md`).
+ *
+ * `noms` : le nom que SIRENE permet de montrer, par SIREN ; un identifiant qui
+ * n'y figure pas (non diffusible, inconnu, hors de France) est compté.
+ * Au-delà de `maximum` titulaires montrés, les suivants sont comptés aussi.
+ */
+export function titulairesMontres(
+  ids: Iterable<string>,
+  noms: (siren: string) => string | undefined,
+  opposes: Set<string>,
+  maximum = Infinity,
+): { t: [string, string][]; ts: string[]; tx: number } {
+  const t: [string, string][] = [];
+  const ts: string[] = [];
+  let tx = 0;
+  for (const id of ids) {
+    const place = t.length + ts.length < maximum;
+    const nom = /^\d{9}$/.test(id) ? noms(id) : undefined;
+    if (place && opposes.has(id)) ts.push(id);
+    else if (place && nom) t.push([id, nom]);
+    else tx++;
+  }
+  return { t, ts, tx };
+}
+
+/**
+ * Les mêmes, au build : un titulaire que le fichier nomme encore et qui s'est
+ * opposé depuis passe sous son SIREN seul dès la publication suivante, sans
+ * attendre la collecte des marchés.
+ */
+export function titulairesRetenus(
+  t: [string, string][] = [],
+  ts: string[] = [],
+  r: RetraitsEntreprises = retraitsEntreprises(),
+): { t: [string, string][]; ts: string[] } {
+  if (!t.some(([s]) => r.entreprises.has(s))) return { t, ts };
+  return {
+    t: t.filter(([s]) => !r.entreprises.has(s)),
+    ts: [...new Set([...ts, ...t.filter(([s]) => r.entreprises.has(s)).map(([s]) => s)])],
+  };
+}
+
+/**
  * Une annonce du fichier d'une commune : date, rang de la famille, nom,
  * identifiant au BODACC, activité, 1 pour un entrepreneur individuel, puis les
  * SIREN des personnes que l'ingestion a nommées, et leur nombre quand il
