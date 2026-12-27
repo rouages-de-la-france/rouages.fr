@@ -9,6 +9,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
+import { lireJsonDe, lireObstinement, raisonDuRefus } from './refus.ts';
 import { ecrireProvenanceEnSortant, garderVersion, journaliserLesLectures, noterDuCache } from './provenance.ts';
 
 export function departementDe(code: string): string {
@@ -163,8 +164,9 @@ export function telechargerSiAbsent(racine: string) {
     for (let i = 0; i < 8; i++) {
       try {
         const r = await fetch(url, { headers: entetes, signal: AbortSignal.timeout(600_000) });
-        if (r.ok) return r;
-        derniere = new Error(`${url} : ${r.status}`);
+        const refus = await raisonDuRefus(r);
+        if (!refus) return r;
+        derniere = new Error(`${url} : ${refus}`);
       } catch (e) {
         derniere = e;
       }
@@ -195,6 +197,6 @@ export function telechargerSiAbsent(racine: string) {
     }
     throw new Error(`${url} : réponse tronquée six fois de suite`);
   };
-  const lireJson = async (url: string): Promise<unknown> => (await obstine(url)).json();
+  const lireJson = async (url: string): Promise<unknown> => lireObstinement(url, () => obstine(url), (r) => lireJsonDe<unknown>(r));
   return { cache, telecharger, lireJson, obstine, sortie: join(racine, 'public', 'territoires') };
 }

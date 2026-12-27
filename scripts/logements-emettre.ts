@@ -23,6 +23,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ressourcesDuJeu } from './donnees-ouvertes.ts';
 import { indisponible } from './echecs.ts';
+import { direErreur } from './refus.ts';
 
 /**
  * Le jeu des séries mensuelles communales, par son identifiant : son intitulé
@@ -105,6 +106,32 @@ export function sitadelEntier(chemin: string): boolean {
   return mois.every((m) => tous.get(m)! >= 30_000 && individuel.get(m) === tous.get(m));
 }
 
+/** Ce que la fiche DiDo d'un fichier dit de ses éditions. */
+export interface FicheDido {
+  /** La dernière édition enregistrée, publiée ou non : « 2026-12 ». */
+  millesime?: string;
+  /** Quand elle devient lisible. */
+  date_diffusion?: string;
+  /** La page de l'édition d'avant, malgré son nom ; elle se termine par `datafileMillesime=2026-11`. */
+  next_millesime_href?: string;
+}
+
+/**
+ * L'édition à demander, ou `null` si la fiche ne permet pas de choisir.
+ *
+ * DiDo enregistre l'édition suivante quelques jours avant sa diffusion, et sert
+ * par défaut la plus récente : il répond alors 400 à qui n'en demande aucune
+ * (26 décembre 2026, quatre jours avant l'édition de décembre). La précédente,
+ * elle, se lit toujours.
+ */
+export function editionLisible(fiche: FicheDido, maintenant = new Date()): string | null {
+  const derniere = /^\d{4}-\d{2}$/.test(fiche.millesime ?? '') ? fiche.millesime! : null;
+  if (!derniere) return null;
+  const diffusion = Date.parse(fiche.date_diffusion ?? '');
+  if (!(diffusion > maintenant.getTime())) return derniere;
+  return /[?&]datafileMillesime=(\d{4}-\d{2})(?:&|$)/.exec(fiche.next_millesime_href ?? '')?.[1] ?? null;
+}
+
 export async function collecterLogements(
   telecharger: (url: string, vers: string) => Promise<void>,
   cache: string,
@@ -128,10 +155,24 @@ export async function collecterLogements(
   // 14 novembre l'a vu couper quatre fois à trente minutes. On ne demande que
   // ce que la fenêtre lit — les dernières années, les deux types de logement,
   // six colonnes —, une année par requête, à l'API DiDo qui filtre pour nous.
+  // Une seule édition pour toutes les années : sans la nommer, une diffusion
+  // pendant la collecte mêlerait deux états de la même série.
+  let edition: string | null = null;
+  try {
+    const fiche = await json<FicheDido>(adresse.replace(/\/csv$/, ''));
+    edition = editionLisible(fiche);
+    if (edition && edition !== fiche.millesime) {
+      dire(`Logements : l’édition ${fiche.millesime} de Sitadel paraît le ${fiche.date_diffusion!.slice(0, 10)}, on lit celle de ${edition}.`);
+    }
+  } catch (e) {
+    dire(`Logements : la fiche de Sitadel ne se lit pas (${direErreur(e)}), on demande l’édition par défaut.`);
+  }
+
   const fichiers: string[] = [];
   const cetteAnnee = new Date().getUTCFullYear();
   for (let annee = cetteAnnee - ANNEES - 1; annee <= cetteAnnee; annee++) {
     const filtre = new URLSearchParams({
+      ...(edition ? { millesime: edition } : {}),
       withColumnName: 'true',
       withColumnDescription: 'false',
       withColumnUnit: 'false',
@@ -142,7 +183,7 @@ export async function collecterLogements(
     const fichier = join(cache, `sitadel-logements-${annee}.csv`);
     try {
       await telecharger(`${adresse}${adresse.includes('?') ? '&' : '?'}${filtre}`, fichier);
-    } catch {
+    } catch (e) {
       // L'année en cours est vide tant que janvier n'est pas publié — DiDo
       // répond alors 400, « Le fichier est vide ». Sans elle, la fenêtre est
       // la même : une année en cours n'est jamais pleine.
@@ -150,7 +191,7 @@ export async function collecterLogements(
         dire(`Logements : rien de ${annee} chez Sitadel pour l'instant.`);
         continue;
       }
-      return indisponible(dire, `Logements : Sitadel n’a pas répondu pour ${annee}, les fichiers précédents restent en place.`);
+      return indisponible(dire, `Logements : Sitadel n’a pas répondu pour ${annee} (${direErreur(e)}), les fichiers précédents restent en place.`);
     }
     fichiers.push(fichier);
   }

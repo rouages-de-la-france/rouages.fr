@@ -36,6 +36,7 @@ import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { chargerGraphe, RACINE } from '../src/modele/graphe.ts';
 import { ECHECS, noterEchec } from './echecs.ts';
+import { direErreur, lireJsonDe, lireObstinement, raisonDuRefus } from './refus.ts';
 import { ecrireProvenance, garderVersion, journaliserLesLectures, noter, noterDuCache } from './provenance.ts';
 
 // Le `fetch` intégré de Node ne lit la configuration de proxy qu'à son
@@ -76,14 +77,20 @@ async function obstine(url: string, essais = 8, options: { delai?: number; entet
         headers: { 'accept-language': 'fre', ...options.entetes },
         signal: AbortSignal.timeout(options.delai ?? 180_000),
       });
-      if (r.ok) return r;
-      derniere = new Error(`HTTP ${r.status}`);
+      const refus = await raisonDuRefus(r);
+      if (!refus) return r;
+      derniere = new Error(refus);
     } catch (e) {
       derniere = e;
     }
     await new Promise((r) => setTimeout(r, (i + 1) * 2000));
   }
-  throw new Error(`${url} : ${(derniere as Error)?.message ?? 'injoignable'}`);
+  throw new Error(`${url} : ${derniere ? direErreur(derniere) : 'injoignable'}`);
+}
+
+/** Le JSON d'une adresse : la lecture du corps recommence elle aussi. */
+async function obstineJson<T>(url: string): Promise<T> {
+  return lireObstinement(url, () => obstine(url), (r) => lireJsonDe<T>(r), { dire: (m) => dire(`${GRIS}${m}${RAZ}`) });
 }
 
 /**
@@ -527,7 +534,7 @@ async function principal() {
   const comptesLongs = await tenter('Comptes des communes depuis 2000', () =>
     collecterComptesLongs(
       async (u) => (await obstine(u)).text(),
-      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -538,7 +545,7 @@ async function principal() {
   const longsEchelons = await tenter('Comptes des intercommunalités, départements et régions (DGFiP)', () =>
     collecterComptesLongsEchelons(
       async (u) => (await obstine(u)).text(),
-      async <T,>(u: string) => (await obstine(u)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -564,7 +571,7 @@ async function principal() {
   const { collecterServices, FINESS } = await import('./services-emettre.ts');
   await telechargerEnCache(FINESS, FINESS_CACHE, reutiliser, 'Référentiel FINESS (environ 244 Mo)');
   const services = await collecterServices(
-    async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+    obstineJson,
     () => lignesCsv(FINESS_CACHE),
     (m) => dire(`${GRIS}${m}${RAZ}`),
   );
@@ -575,7 +582,7 @@ async function principal() {
   const { collecterEffectifs } = await import('./ecoles-emettre.ts');
   const effectifs = await tenter('Effectifs scolaires', () =>
     collecterEffectifs(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -605,7 +612,7 @@ async function principal() {
   }
   const marches = await tenter('Marchés publics', () =>
     collecterMarches(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       sirensSuivis,
       (m) => dire(`${GRIS}${m}${RAZ}`),
       async (url: string) => (await obstine(url)).text(),
@@ -621,7 +628,7 @@ async function principal() {
         collecterEchelons(
           reperes,
           finances.annee,
-          async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+          obstineJson,
           (m) => dire(`${GRIS}${m}${RAZ}`),
         ),
       )
@@ -631,7 +638,7 @@ async function principal() {
   const { collecterDmto } = await import('./dmto-emettre.ts');
   const dmto = await tenter('Droits de mutation', () =>
     collecterDmto(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -640,7 +647,7 @@ async function principal() {
   const { collecterSru } = await import('./sru-emettre.ts');
   const sru = await tenter('Inventaire SRU', () =>
     collecterSru(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -650,7 +657,7 @@ async function principal() {
   const { collecterMaires } = await import('./elus-emettre.ts');
   const elus = await tenter('Répertoire des élus', () =>
     collecterMaires(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -689,7 +696,7 @@ async function principal() {
       // Des octets, pas du texte : tous les producteurs n'écrivent pas en
       // UTF-8, et c'est le module qui sait le reconnaître.
       async (url: string) => new Uint8Array(await (await obstine(url)).arrayBuffer()),
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       estSuivi,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
@@ -702,7 +709,7 @@ async function principal() {
   const subventions = await tenter('Subventions', () =>
     collecterSubventions(
       async (url: string) => new Uint8Array(await (await obstine(url)).arrayBuffer()),
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       estSuivi,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
@@ -739,7 +746,7 @@ async function principal() {
         telechargerEnCache(url, vers, reutiliser, 'Répertoire des élus — conseillers (75 Mo)'),
       CACHE,
       (chemin) => createReadStream(chemin) as unknown as AsyncIterable<Uint8Array>,
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -771,7 +778,7 @@ async function principal() {
         telecharger,
         CACHE,
         (chemin) => createReadStream(chemin) as unknown as AsyncIterable<Uint8Array>,
-        async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+        obstineJson,
         (m) => dire(`${GRIS}${m}${RAZ}`),
       ),
     );
@@ -804,7 +811,7 @@ async function principal() {
       (url, vers) =>
         telechargerEnCache(url, vers, reutiliser, 'Enquête SuDocUH (environ 5 Mo)'),
       CACHE,
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -814,7 +821,7 @@ async function principal() {
   const { collecterPlu } = await import('./plu-emettre.ts');
   const plu = await tenter('Géoportail de l’urbanisme', () =>
     collecterPlu(
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -842,7 +849,7 @@ async function principal() {
       // (réingestion du 14 novembre 2026, « aucune ligne lue »).
       (chemin) => lignesCsv(chemin, ';'),
       decoupage.populations,
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -857,7 +864,7 @@ async function principal() {
       (url, vers) => telechargerEnCache(url, vers, reutiliser, 'REI — taux d’imposition (18 Mo)'),
       CACHE,
       (lire) => lignesCsvOuvert('rei', lire),
-      async <T,>(url: string) => (await obstine(url)).json() as Promise<T>,
+      obstineJson,
       (m) => dire(`${GRIS}${m}${RAZ}`),
     ),
   );
@@ -929,7 +936,8 @@ async function principal() {
   // votes nationaux. Dix collectes, chacune isolée : celle qui échoue laisse en
   // place ses fichiers de l'ingestion précédente.
   const grise = (m: string) => dire(`${GRIS}${m}${RAZ}`);
-  const lireJson = async (url: string) => (await obstine(url)).json();
+  // `any`, comme le rendait `Response.json()` : chaque collecte dit la forme qu'elle attend.
+  const lireJson = async (url: string) => obstineJson<any>(url);
   const enCache = (annonce: string) => (url: string, vers: string) => telechargerEnCache(url, vers, reutiliser, annonce);
 
   const { collecterSante, ecrireSante } = await import('./sante-emettre.ts');
@@ -959,21 +967,21 @@ async function principal() {
   // Les logements vacants du parc privé (LOVAC, DGALN et Cerema).
   const { collecterVacance, ecrireVacance } = await import('./vacance-emettre.ts');
   const vacance = await tenter('Logements vacants (LOVAC)', () =>
-    collecterVacance(enCache('LOVAC — communes (8 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterVacance(enCache('LOVAC — communes (8 Mo)'), obstineJson, CACHE, grise),
   );
   if (vacance) grise(`${ecrireVacance(SORTIE, vacance)} départements de vacance écrits.`);
 
   // La police municipale (enquête annuelle du ministère de l'Intérieur).
   const { collecterPolice, ecrirePolice } = await import('./police-emettre.ts');
   const police = await tenter('Police municipale', () =>
-    collecterPolice(enCache('Police municipale — enquête (0,2 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterPolice(enCache('Police municipale — enquête (0,2 Mo)'), obstineJson, CACHE, grise),
   );
   if (police) grise(`${ecrirePolice(SORTIE, police)} départements de police municipale écrits.`);
 
   // Les interventions des services d'incendie et de secours (sécurité civile), cinq ans.
   const { collecterSecours, ecrireSecours } = await import('./secours-emettre.ts');
   const secours = await tenter('Interventions des secours', () =>
-    collecterSecours(enCache('Interventions des SIS (0,2 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterSecours(enCache('Interventions des SIS (0,2 Mo)'), obstineJson, CACHE, grise),
   );
   if (secours) {
     ecrireSecours(SORTIE, secours);
@@ -1012,14 +1020,14 @@ async function principal() {
   // Les restaurants collectifs et leurs achats (Ma Cantine, ministère de l'Agriculture).
   const { collecterCantines, ecrireCantines } = await import('./cantines-emettre.ts');
   const cantines = await tenter('Cantines', () =>
-    collecterCantines(enCache('Ma Cantine — registre et campagne (33 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterCantines(enCache('Ma Cantine — registre et campagne (33 Mo)'), obstineJson, CACHE, grise),
   );
   if (cantines) grise(`${ecrireCantines(SORTIE, cantines)} départements de cantines écrits.`);
 
   // Les collectivités qui publient en open data (Observatoire d'OpenDataFrance, édition datée).
   const { collecterOuverture, ecrireOuverture } = await import('./opendata-emettre.ts');
   const ouverture = await tenter('Open data des territoires', () =>
-    collecterOuverture(enCache('Observatoire open data des territoires (0,3 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterOuverture(enCache('Observatoire open data des territoires (0,3 Mo)'), obstineJson, CACHE, grise),
   );
   if (ouverture) {
     ecrireOuverture(SORTIE, ouverture);
@@ -1035,7 +1043,7 @@ async function principal() {
   // recalculés seulement quand le CSTB publie un nouveau millésime, trois fois par an.
   const { collecterBatiments } = await import('./batiments-emettre.ts');
   await tenter('Bâtiments (BDNB)', () =>
-    collecterBatiments(SORTIE, async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, telecharger, CACHE, grise),
+    collecterBatiments(SORTIE, obstineJson, telecharger, CACHE, grise),
   );
 
   const { collecterFibre, ecrireFibre } = await import('./fibre-emettre.ts');
@@ -1219,7 +1227,8 @@ async function principal() {
   // les friches de Cartofriches qui tombent dans leur périmètre.
   const { collecterZonesActivite, ecrireZonesActivite } = await import('./zones-activite-emettre.ts');
   const zonesActivite = await tenter('Zones d’activité (BD TOPO)', () =>
-    collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, async (url) => (await obstine(url)).text(), grise),
+    // L'export de SIRENE pour Paris approche les deux minutes, quand la source va bien : dix, et trois essais.
+    collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, (url) => obstineTexte(url, 3, 600_000), grise),
   );
   if (zonesActivite) grise(`${ecrireZonesActivite(SORTIE, zonesActivite)} départements de zones d’activité écrits.`);
 
@@ -1385,7 +1394,7 @@ async function principal() {
   // Les zones à faibles émissions en vigueur (base nationale, ODbL : écrites dans un fichier à part).
   const { collecterZfe, ecrireZfe } = await import('./zfe-emettre.ts');
   const zones = await tenter('Zones à faibles émissions', () =>
-    collecterZfe(SORTIE, enCache('ZFE — base nationale (2 Mo)'), async <T,>(url: string) => (await obstine(url)).json() as Promise<T>, CACHE, grise),
+    collecterZfe(SORTIE, enCache('ZFE — base nationale (2 Mo)'), obstineJson, CACHE, grise),
   );
   if (zones) {
     ecrireZfe(SORTIE, zones);

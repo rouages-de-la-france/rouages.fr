@@ -24,6 +24,7 @@ import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { indisponible } from './echecs.ts';
+import { direErreur } from './refus.ts';
 
 /** Un seul fichier, mis à jour par le ministère, dont le nom ne change pas. */
 const ARCHIVE = 'http://files.georisques.fr/GASPAR/gaspar.zip';
@@ -113,8 +114,8 @@ export async function collecterRisques(
   const archive = join(cache, 'gaspar.zip');
   try {
     await telecharger(ARCHIVE, archive);
-  } catch {
-    return indisponible(dire, 'GASPAR indisponible : les risques restent ceux de l’ingestion précédente.');
+  } catch (e) {
+    return indisponible(dire, `GASPAR indisponible (${direErreur(e)}) : les risques restent ceux de l’ingestion précédente.`);
   }
 
   const dossier = mkdtempSync(join(tmpdir(), 'gaspar-'));
