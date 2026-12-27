@@ -1,8 +1,11 @@
 {
- "debut": "2026-12-19T11:06:51.108Z",
- "fin": "2026-12-19T17:06:57.078Z",
+ "debut": "2026-12-26T10:45:47.252Z",
+ "fin": "2026-12-27T01:20:51.984Z",
  "echecs": [
-  "Séries de population indisponibles : celles de l’ingestion précédente restent en place.",
-  "Espaces naturels"
+  "GASPAR indisponible : les risques restent ceux de l’ingestion précédente.",
+  "Logements : Sitadel n’a pas répondu pour 2015, les fichiers précédents restent en place.",
+  "Pollutions des sols instruites (ex-BASOL)",
+  "Zones d’activité (BD TOPO)",
+  "Zonage : l’API du Géoportail n’a pas dit l’état de 12922 documents sur 12922, on garde l’ingestion précédente."
  ]
 }

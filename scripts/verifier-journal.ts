@@ -217,6 +217,36 @@ attendre(
   "sa création ne « transfère » rien : c'est le rattachement des communes qui le dit",
 );
 
+// --- ce qui change de notre côté n'est pas un transfert ---
+//
+// 5010 et 7584 portent la même compétence : les écoles. En décembre 2026, des
+// syndicats scolaires sont passés de l'une à l'autre, que le site ne lisait pas.
+const ECOLES = new Map([['5010', ['ecoles-primaires']], ['7584', ['ecoles-primaires']]]);
+const LIB_ECOLES = new Map([['5010', 'Écoles'], ['7584', 'Service des écoles']]);
+const sivos = (maj: string, codes: string[] | null): EtatDep => ({
+  maj,
+  g: codes ? [['251800000', 'SIVOS', 'SIVU', codes]] : [],
+  c: [['03165', 'Le Mayet-de-Montagne', 1383, codes ? [0] : [], '03250']],
+});
+const comparer = (avant: string[] | null, apres: string[] | null, suivisAvant: string[], auRegistre: boolean) =>
+  comparerTransferts(sivos('2026-01-01', avant), sivos('2026-02-01', apres), LIB_ECOLES, {
+    suivisAvant: new Set(suivisAvant),
+    suivis: ECOLES,
+    registre: () => new Set(auRegistre ? ['251800000'] : []),
+  }).map((e) => e.quoi);
+attendre('un syndicat passé à une rubrique non suivie', comparer(['5010'], null, ['5010'], true), [],
+  'il existe toujours au registre : la commune ne l’a pas quitté');
+attendre('un syndicat dissous', comparer(['5010'], null, ['5010'], false), ['Sortie de SIVOS'],
+  'il n’est plus au registre : la sortie s’annonce');
+attendre('une rubrique qu’on se met à suivre', comparer(null, ['7584'], ['5010'], true), [],
+  'le syndicat était peut-être là depuis vingt ans');
+attendre('un vrai rattachement', comparer(null, ['7584'], ['5010', '7584'], true), ['Rattachement à SIVOS'],
+  'la rubrique était déjà lue : le rattachement est un fait');
+attendre('un groupement déjà connu, une rubrique de plus à lire', comparer(['5010'], ['5010', '7584'], ['5010'], true), [],
+  'il ne vient pas de prendre cette compétence');
+attendre('un syndicat qui change de rubrique', comparer(['5010'], ['7584'], ['5010'], true), [],
+  'la même compétence sous une autre rubrique n’est pas une reprise');
+
 console.log(
   echecs === 0
     ? `\n${VERT}Journal conforme.${RAZ}`
