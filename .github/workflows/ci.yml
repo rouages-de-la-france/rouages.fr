@@ -42,6 +42,8 @@ jobs:
         run: npm run verifier-journal
       - name: Comparaison d'une réingestion à la précédente
         run: npm run verifier-comparaison
+      - name: Le motif d'une source qui refuse, et l'édition de Sitadel à lire
+        run: npm run verifier-refus
       - name: Rattachement des annonces du BODACC
         run: npm run verifier-rattachement
       - name: Oppositions des entreprises (nom commercial, annonce anonyme)

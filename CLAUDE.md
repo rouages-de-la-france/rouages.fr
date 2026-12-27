@@ -41,6 +41,7 @@ npm run verifier-recherche   le classement des communes homonymes
 npm run verifier-journal     la fenêtre et les plafonds du journal
 npm run comparer-reingestion  ce qu'une réingestion a changé, jeu par jeu, contre HEAD (repris dans sa PR)
 npm run verifier-comparaison  les alertes de cette comparaison : baisses, fichiers vidés ou supprimés
+npm run verifier-refus       le motif d'une source qui refuse (maintenance, message d'une API), l'édition de Sitadel à lire
 npm run verifier-rattachement  les annonces du BODACC rattachées à la bonne commune
 npm run verifier-retraits    une opposition : annonce retirée, sous le nom commercial seul, ou anonyme
 npm run verifier-diffusion   le statut de diffusion des entrepreneurs, relu à l'INSEE

@@ -28,6 +28,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { departementDe, ecrireParDepartement } from './par-departement.ts';
 import { indisponible } from './echecs.ts';
+import { direErreur, lireJsonDe, raisonDuRefus } from './refus.ts';
 import { anneauxDe, cadreDe, contoursDesCommunes, decouper, dedans, ECHELLE, type Anneau } from './espaces-emettre.ts';
 
 const WFS = 'https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetFeature&outputFormat=application/json&srsName=EPSG:4326';
@@ -101,8 +102,9 @@ async function lireJson<T>(url: string, essais = 6): Promise<T> {
   for (let k = 1; ; k++) {
     try {
       const r = await fetch(url, { signal: AbortSignal.timeout(300_000) });
-      if (!r.ok) throw new Error(`${r.status}`);
-      return (await r.json()) as T;
+      const refus = await raisonDuRefus(r);
+      if (refus) throw new Error(refus);
+      return await lireJsonDe<T>(r);
     } catch (e) {
       if (k >= essais) throw e;
       await new Promise((ok) => setTimeout(ok, 2000 * k));
@@ -151,6 +153,28 @@ async function documentGpu(id: string): Promise<{ vigueur: boolean; titre: strin
   };
 }
 
+/** Passé ce nombre d'échecs d'affilée, ce n'est plus un document qui manque mais le Géoportail. */
+const ECHECS_DE_SUITE = 30;
+
+/**
+ * Le Géoportail dit-il l'état d'un document ? Demandé avant de lire la France :
+ * en maintenance le 26 décembre 2026, il a fait tourner la collecte près de
+ * cinq heures pour rien. Rend la raison du refus, ou `null` s'il répond — ou si
+ * c'est ce seul document qu'il ne connaît pas.
+ */
+async function refusDuGeoportail(): Promise<string | null> {
+  const { features } = await lireJson<{ features: Entite[] }>(`${WFS}&typeNames=wfs_du:zone_urba&count=1&propertyName=gpu_doc_id`);
+  const id = texte(features[0]?.properties.gpu_doc_id);
+  if (!id) return null;
+  try {
+    await documentGpu(id);
+    return null;
+  } catch (e) {
+    const raison = direErreur(e);
+    return raison.startsWith('HTTP 404') ? null : raison;
+  }
+}
+
 export async function collecterZonage(
   sortie: string,
   cache: string,
@@ -169,11 +193,16 @@ export async function collecterZonage(
     parDep.get(dep)!.push([code, anneaux]);
   }
 
+  const refus = await refusDuGeoportail();
+  if (refus) return indisponible(dire, `Zonage : le Géoportail de l’urbanisme ne répond pas (${refus}), on garde l’ingestion précédente.`);
+
   const etats = new Map<string, Awaited<ReturnType<typeof documentGpu>> | null>();
   const resultat = new Map<string, ZonageCommune>();
   const documents = new Map<string, DocumentZonage>();
   let ecartes = 0;
   let illisibles = 0;
+  let deSuite = 0;
+  let derniereErreur: unknown;
 
   for (const [dep, liste] of [...parDep].sort()) {
     let cadreDep = cadreDe(liste.flatMap(([, a]) => a));
@@ -193,12 +222,18 @@ export async function collecterZonage(
         nouveaux.slice(i, i + 6).map(async (id) => {
           try {
             etats.set(id, await documentGpu(id));
-          } catch {
+            deSuite = 0;
+          } catch (e) {
             etats.set(id, null);
             illisibles++;
+            deSuite++;
+            derniereErreur = e;
           }
         }),
       );
+      if (deSuite >= ECHECS_DE_SUITE) {
+        return indisponible(dire, `Zonage : le Géoportail de l’urbanisme ne répond plus (${direErreur(derniereErreur)}), on garde l’ingestion précédente.`);
+      }
     }
 
     const zones: Zone[] = [];

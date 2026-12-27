@@ -33,6 +33,7 @@ import { departementsFrance } from './francetravail-emettre.ts';
 import { dedans, type Anneau } from './espaces-emettre.ts';
 import { pointInterieur } from './leader-emettre.ts';
 import { indisponible } from './echecs.ts';
+import { lireObstinement } from './refus.ts';
 
 const WFS = 'https://data.geopf.fr/wfs/ows';
 const COUCHE = 'BDTOPO_V3:zone_d_activite_ou_d_interet';
@@ -294,6 +295,6 @@ export function ecrireZonesActivite(sortie: string, x: ZonesActivite): number {
 // Lancé seul : réécrit les fichiers. `ROUAGES_DEPS=03` pour un essai sur un département.
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const { lireJson, obstine, sortie } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
-  const x = await collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, async (url) => (await obstine(url)).text(), console.log);
+  const x = await collecterZonesActivite(lireJson as <T>(url: string) => Promise<T>, (url) => lireObstinement(url, () => obstine(url), (r) => r.text()), console.log);
   if (x) console.log(`${ecrireZonesActivite(sortie, x)} départements écrits.`);
 }
