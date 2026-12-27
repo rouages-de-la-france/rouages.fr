@@ -247,9 +247,9 @@ export async function collecterElections(
   try {
     nuances = lireNuances(await texteDe(NUANCES));
   } catch {
-    // Sans le référentiel, la page montre le code, comme aux législatives.
+    // Sans le référentiel, `ecrireElections` garde les libellés du fichier en place.
   }
-  if (Object.keys(nuances).length === 0) dire('Élections : le référentiel des nuances n’a pas répondu, les codes seront montrés seuls.');
+  if (Object.keys(nuances).length === 0) dire('Élections : le référentiel des nuances n’a pas répondu, les libellés de l’ingestion précédente sont gardés.');
   let tetes = new Map<string, [string, string]>();
   try {
     tetes = lireTetes(await texteDe(CANDIDATURES));
@@ -367,6 +367,21 @@ export async function collecterElections(
 }
 
 /**
+ * Les libellés des nuances à écrire : ceux du référentiel, ou, s'il n'a pas
+ * répondu, ceux du fichier en place pour le même scrutin. Le 26 décembre 2026,
+ * une panne du ministère avait vidé les libellés des 101 départements.
+ */
+export function nuancesAEcrire(lues: Record<string, string>, chemin: string, scrutin: string): Record<string, string> {
+  if (Object.keys(lues).length > 0 || !existsSync(chemin)) return lues;
+  try {
+    const avant = JSON.parse(readFileSync(chemin, 'utf8')) as { scrutin?: string; nuances?: Record<string, string> };
+    return avant.scrutin === scrutin ? (avant.nuances ?? lues) : lues;
+  } catch {
+    return lues;
+  }
+}
+
+/**
  * Un fichier par département. Les repères nationaux y sont recopiés — quelques
  * dizaines d'octets — pour que le fichier se suffise à lui-même.
  */
@@ -385,15 +400,16 @@ export function ecrireElections(
     n++;
   }
   if (n === 0) return 0;
+  const chemin = join(sortie, 'dep', `${dep}-elections.json`);
   writeFileSync(
-    join(sortie, 'dep', `${dep}-elections.json`),
+    chemin,
     JSON.stringify({
       scrutin: e.scrutin,
       maj: e.maj,
       medianes: e.medianes,
       listeUnique: e.partListeUnique,
       medianeTete: e.medianeTete,
-      nuances: e.nuances,
+      nuances: nuancesAEcrire(e.nuances, chemin, e.scrutin),
       c,
     }),
   );
