@@ -18,7 +18,10 @@ competences:
     acteur: commune
     resume: "La commune possède et entretient les bâtiments et paie les agents ; l'État recrute et paie les enseignants."
     partagee_avec: [rectorat]
-    banatic: ["5010"]
+    # 7584, « Service des écoles » : des syndicats scolaires ne déclarent plus que
+    # cette rubrique (19 dans le Cher en décembre 2026). Sans elle, ils
+    # disparaissent des pages de leurs communes alors qu'ils existent toujours.
+    banatic: ["5010", "7584"]
     liens: [code-education, vp-competences, od-annuaire-education]
     verifie_le: 2026-09-05
     confiance: etabli
