@@ -308,6 +308,8 @@ export function emettre(o: {
   let equipementsEcrits = 0;
   let journalEcrit = 0;
   let transfertsVus = 0;
+  // Se lit avant que meta.json soit réécrit, en fin d'émission.
+  const suivisAvant = rubriquesSuiviesAvant(join(sortie, 'meta.json'));
   let electionsEcrites = 0;
   let delibEcrites = 0;
   let rechercheEcrite = 0;
@@ -479,11 +481,17 @@ export function emettre(o: {
 
     // Ce que le registre a changé depuis l'export précédent. Se lit avant
     // d'écrire : le fichier qu'on s'apprête à remplacer est l'état d'avant.
+    const sirenDuCode = new Map(liste.map((c) => [c.code, c.siren!]));
     const etatNouveau: EtatDep = { maj: dateExport, g: table, c: rows };
     const transferts = comparerTransferts(
       lireEtat(join(sortie, 'dep', `${dep}.json`)),
       etatNouveau,
       o.libelleDeCode,
+      {
+        suivisAvant,
+        suivis: codesSuivis,
+        registre: (code) => new Set(closure(sirenDuCode.get(code) ?? '')),
+      },
     );
     transfertsVus += transferts.length;
 
@@ -790,6 +798,16 @@ export function emettre(o: {
 function lireEtat(chemin: string): EtatDep | null {
   try {
     return JSON.parse(readFileSync(chemin, 'utf8')) as EtatDep;
+  } catch {
+    return null;
+  }
+}
+
+/** Les rubriques BANATIC que suivait l'ingestion précédente, ou `null`. */
+function rubriquesSuiviesAvant(chemin: string): Set<string> | null {
+  try {
+    const { codes } = JSON.parse(readFileSync(chemin, 'utf8')) as { codes?: Record<string, string[]> };
+    return codes ? new Set(Object.keys(codes)) : null;
   } catch {
     return null;
   }
