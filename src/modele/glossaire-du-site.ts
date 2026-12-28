@@ -7,7 +7,15 @@
  * dizaines de fois par page, trente-quatre mille fois de suite.
  */
 import { chargerGraphe } from './graphe.ts';
-import { construireGlossaire, type Glossaire } from './glossaire.ts';
+import { chercheurDeMots, construireGlossaire, type Glossaire } from './glossaire.ts';
+
+let chercher: ReturnType<typeof chercheurDeMots> | null = null;
+
+/** Les mots du glossaire dans un texte, à leur première occurrence. */
+export function motsDuTexte(...args: Parameters<ReturnType<typeof chercheurDeMots>>) {
+  chercher ??= chercheurDeMots([...chargerGraphe().mots.values()]);
+  return chercher(...args);
+}
 
 let cache: Glossaire | null = null;
 

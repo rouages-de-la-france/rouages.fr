@@ -1,4 +1,5 @@
 ---
+import TitreBloc from './TitreBloc.astro';
 import { deLieu } from '../modele/article-lieu.ts';
 /**
  * La page d'un département ou d'une région : ses comptes, poste par poste, et
@@ -225,13 +226,13 @@ const sommaire: [string, string, unknown][] = [
     })()}
     {contact && (
       <section id="joindre">
-        <h2 class="badge">{c.echelon === 'departement' ? 'Joindre la collectivité' : 'Joindre la région'}</h2>
+        <TitreBloc bloc="joindre">{c.echelon === 'departement' ? 'Joindre la collectivité' : 'Joindre la région'}</TitreBloc>
         <Joindre c={contact} />
       </section>
     )}
     {comptes ? (
       <section id="comptes" class="p-finances p-echelons">
-        <h2 class="badge">{`Ses comptes, en ${annee}`}</h2>
+        <TitreBloc bloc="comptes">{`Ses comptes, en ${annee}`}</TitreBloc>
         {annee && <CentEuros lignes={comptes.lignes} annee={annee} qui={c.echelon === 'departement' ? 'la collectivité' : 'la région'} />}
         <ComptesCollectivite
           c={comptes}
@@ -252,13 +253,13 @@ const sommaire: [string, string, unknown][] = [
     )}
     {investissement && (
       <section id="investissement">
-        <h2 class="badge">Les projets que l’État a subventionnés</h2>
+        <TitreBloc bloc="investissement">Les projets que l’État a subventionnés</TitreBloc>
         <Investissement i={investissement} echelon="departement" />
       </section>
     )}
     {associations && (
       <section id="associations">
-        <h2 class="badge">Les financements des associations</h2>
+        <TitreBloc bloc="associations">Les financements des associations</TitreBloc>
         <p class="mesure">
           <a href={`https://pro.rouages.fr/associations/${deps[0]}`}>{'Ce qu’obtiennent les associations du département, dispositif par dispositif'}</a>
           {' — de l’État, de l’ADEME et des collectivités qui publient leurs subventions. Sur Rouages Pro, le service de l’éditeur, gratuit pour les associations et les structures de l’économie sociale et solidaire.'}
@@ -267,19 +268,19 @@ const sommaire: [string, string, unknown][] = [
     )}
     {marches && (
       <section id="marches" class="p-marches">
-        <h2 class="badge">Ses marchés publics</h2>
+        <TitreBloc bloc="marches">Ses marchés publics</TitreBloc>
         <Marches liste={marches.liste} depuis={marches.depuis} fenetre={marches.fenetre} procedures={marches.procedures} rapprochements={rapprochementsMarches} departement={deps.length === 1 ? deps[0] : undefined} />
       </section>
     )}
     {zonages && (
       <section id="zonages">
-        <h2 class="badge">Les programmes de l’État et les zonages de ses communes</h2>
+        <TitreBloc bloc="zonages">Les programmes de l’État et les zonages de ses communes</TitreBloc>
         <ZonagesGroupe z={zonages} />
       </section>
     )}
     {protections && (
       <section id="protections">
-        <h2 class="badge">Ce qui protège et engage ses communes</h2>
+        <TitreBloc bloc="protections">Ce qui protège et engage ses communes</TitreBloc>
         <BilanProtections
           b={protections}
           ou={c.echelon === 'departement' ? 'ce département' : 'cette région'}
@@ -289,38 +290,38 @@ const sommaire: [string, string, unknown][] = [
     )}
     {portee && (
       <section id="portee">
-        <h2 class="badge">Le réseau mobile, le car, les services du quotidien</h2>
+        <TitreBloc bloc="portee">Le réseau mobile, le car, les services du quotidien</TitreBloc>
         <BilanPortee b={portee} ou={c.echelon === 'departement' ? 'ce département' : 'cette région'} />
       </section>
     )}
     {petiteEnfance && (
       <section id="petite-enfance">
-        <h2 class="badge">L’accueil des tout-petits</h2>
+        <TitreBloc bloc="petite-enfance">L’accueil des tout-petits</TitreBloc>
         <PetiteEnfance p={petiteEnfance} />
       </section>
     )}
     {voirieDep && (
       <section id="voirie">
-        <h2 class="badge">Sa voirie</h2>
+        <TitreBloc bloc="voirie">Sa voirie</TitreBloc>
         <VoirieDepartementBloc v={voirieDep} />
       </section>
     )}
     {secours && (
       <section id="secours">
-        <h2 class="badge">Les secours</h2>
+        <TitreBloc bloc="secours">Les secours</TitreBloc>
         <Secours s={secours} />
       </section>
     )}
     {elus && (
       <section id="elus" class="p-echelons">
-        <h2 class="badge">Ses élus</h2>
+        <TitreBloc bloc="elus">Ses élus</TitreBloc>
         <ElusCollectivite e={elus} nomsDeps={nomsDeps} rapprochements={rapprochementsParElu} />
         <AilleursElus />
       </section>
     )}
     {intercos.length > 0 && (
       <section id="intercommunalites" class="p-echelons">
-        <h2 class="badge">Ses intercommunalités</h2>
+        <TitreBloc bloc="intercommunalites">Ses intercommunalités</TitreBloc>
         <ul class="c-communes">
           {intercos.map((e) => (
             <li>
@@ -336,7 +337,7 @@ const sommaire: [string, string, unknown][] = [
     )}
     {listes.length > 0 && (
       <section id="communes" class="p-echelons">
-        <h2 class="badge">Ses communes</h2>
+        <TitreBloc bloc="communes">Ses communes</TitreBloc>
         <ul class="c-departements">
           {listes.map(({ d, nom, n }) => (
             <li>

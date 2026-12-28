@@ -19,6 +19,7 @@ import {
   type Decouverte,
   type Editeur,
   type Repere,
+  type Mot,
   type Sigle,
   type Surveillance,
   type Source,
@@ -47,6 +48,7 @@ export interface Graphe {
   flux: Map<string, Flux>;
   sources: Map<string, Source>;
   sigles: Map<string, Sigle>;
+  mots: Map<string, Mot>;
   reperes: Map<string, Repere>;
   surveillances: Map<string, Surveillance>;
   /** Les localisations de projets européens corrigées par Rouages.fr, par identifiant Kohesio. */
@@ -84,6 +86,7 @@ export function chargerGraphe(): Graphe {
     flux: new Map(),
     sources: new Map(),
     sigles: new Map(),
+    mots: new Map(),
     reperes: new Map(),
     surveillances: new Map(),
     correctionsKohesio: new Map(),
@@ -156,6 +159,7 @@ export function chargerGraphe(): Graphe {
     ranger(contenu.processus, g.processus, 'processus');
     ranger(contenu.flux, g.flux, 'flux');
     ranger(contenu.sigles, g.sigles, 'sigles');
+    ranger(contenu.mots, g.mots, 'mots');
     ranger(contenu.reperes, g.reperes, 'reperes');
     ranger(contenu.surveillances, g.surveillances, 'surveillances');
     ranger(contenu.corrections_kohesio, g.correctionsKohesio, 'corrections_kohesio');
@@ -232,6 +236,7 @@ function verifierReferences(g: Graphe): void {
     vus.add(r.id);
   }
 
+  for (const m of g.mots.values()) exigeLiens(m.liens, `mot « ${m.mot} »`);
   for (const s of g.sigles.values()) {
     exigeLiens(s.liens, `sigle ${s.sigle}`);
     if (s.noeud) {

@@ -388,6 +388,19 @@ export const Sigle = z.object({
 });
 
 /**
+ * Un mot de l'administration et son explication : « canton », « régie ».
+ * L'explication est courte, et l'article ou la page qui la fonde est cité.
+ */
+export const Mot = z.object({
+  id: Id,
+  mot: z.string().min(3).max(60),
+  /** Le mot tel qu'il s'écrit dans une phrase, singulier et pluriel, avec l'apostrophe droite. */
+  formes: z.array(z.string().min(3)).min(1),
+  definition: z.string().min(20).max(240),
+  liens: z.array(Id).min(1),
+});
+
+/**
  * Un repère financier : un agrégat des comptes publics, rendu comparable.
  *
  * Un montant seul ne dit rien. Chaque repère est donc restitué en euros par
@@ -641,6 +654,7 @@ export const FichierContenu = z.object({
   flux: z.array(Flux).default([]),
   sources: z.array(Source).default([]),
   sigles: z.array(Sigle).default([]),
+  mots: z.array(Mot).default([]),
   reperes: z.array(Repere).default([]),
   surveillances: z.array(Surveillance).default([]),
   corrections_kohesio: z.array(CorrectionKohesio).default([]),
@@ -655,6 +669,7 @@ export type Repere = z.infer<typeof Repere>;
 export type Surveillance = z.infer<typeof Surveillance>;
 export type CorrectionKohesio = z.infer<typeof CorrectionKohesio>;
 export type Jeu = z.infer<typeof Jeu>;
+export type Mot = z.infer<typeof Mot>;
 export type Sigle = z.infer<typeof Sigle>;
 export type Source = z.infer<typeof Source>;
 export type Acteur = z.infer<typeof Acteur>;

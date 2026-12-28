@@ -75,6 +75,7 @@ const GENRE_SUJET: Record<GenreSujet, string> = {
   officiel: 'Service-Public',
   institution: 'Institution',
   sigle: 'Sigle',
+  mot: 'Définition',
 };
 
 function versSujet({ sujet: [nom, genre, lien, bloc] }: SujetTrouve, c: CommuneConnue | null): Proposition[] {
@@ -82,7 +83,7 @@ function versSujet({ sujet: [nom, genre, lien, bloc] }: SujetTrouve, c: CommuneC
   const local = bloc && c ? p(`/commune/${c.code}#${bloc}`, `la réponse ${aLieu(c.nom)}`, 'Dans la commune') : null;
   const general =
     genre === 'officiel' ? p(lien, 'la fiche officielle, sur service-public.gouv.fr')
-    : genre === 'sigle' ? p(lien, 'dans le glossaire')
+    : genre === 'sigle' || genre === 'mot' ? p(lien, 'dans le glossaire')
     : lien ? p(lien, genre === 'fiche' ? 'qui décide, partout en France' : genre === 'demarche' ? 'étape par étape' : '')
     : null;
   if (local) return general && genre === 'fiche' ? [local, general] : [local];

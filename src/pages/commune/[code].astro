@@ -1,4 +1,5 @@
 ---
+import TitreBloc from '../../composants/TitreBloc.astro';
 import { aLieu, deLieu } from '../../modele/article-lieu.ts';
 /**
  * La page d'une commune.
@@ -680,11 +681,14 @@ import Synonymes from '../../composants/Synonymes.astro';
         )}
         {/* Un canton n'administre rien (code électoral, art. L191) : sans le dire, on le prend pour l'intercommunalité. */}
         <span class="c-canton-role">
-          {canton && circos.length > 0
-            ? 'Le canton et la circonscription servent à élire ces représentants, pas à rendre des services.'
-            : canton
-              ? 'Le canton sert à élire les conseillers départementaux, pas à rendre des services.'
-              : 'La circonscription sert à élire le député, pas à rendre des services.'}
+          <Glose
+            mots
+            texte={canton && circos.length > 0
+              ? 'Le canton et la circonscription législative servent à élire ces représentants, pas à rendre des services.'
+              : canton
+                ? 'Le canton sert à élire les conseillers départementaux, pas à rendre des services.'
+                : 'La circonscription législative sert à élire le député, pas à rendre des services.'}
+          />
         </span>
       </p>
     )}
@@ -854,7 +858,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {(plus.histoire || plus.etatCivil || plus.ages) && (
       <section id="habitants" class="p-habitants">
-        <h2 class="badge">Combien d’habitants</h2>
+        <TitreBloc bloc="habitants">Combien d’habitants</TitreBloc>
         <Habitants h={plus.histoire} ec={plus.etatCivil} ag={plus.ages} />
         <Demarches bloc="habitants" />
       </section>
@@ -862,7 +866,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {(plus.niveauDeVie || plus.diplomes || vie.emploi) && (
       <section id="niveaux" class="p-habitants">
-        <h2 class="badge">De quoi ils vivent, ce qu’ils ont étudié</h2>
+        <TitreBloc bloc="niveaux">De quoi ils vivent, ce qu’ils ont étudié</TitreBloc>
         {plus.niveauDeVie && <NiveauDeVie n={plus.niveauDeVie} depNom={SEULE_DE_SON_DEPARTEMENT.has(commune.code) ? null : commune.depNom} />}
         {!plus.niveauDeVie && SANS_FILOSOFI.has(commune.dep) && (
           <p class="p-strate">
@@ -877,7 +881,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {plus.scrutin && (
       <section id="election" class="p-scrutin">
-        <h2 class="badge">{`Comment le conseil a été élu — ${plus.scrutin.nom}`}</h2>
+        <TitreBloc bloc="election">{`Comment le conseil a été élu — ${plus.scrutin.nom}`}</TitreBloc>
         <Scrutin sc={plus.scrutin}>
           {fiche?.conseil && fiche.conseil.sieges > 0 && (
             <p class="p-scrutin-sieges">
@@ -903,21 +907,21 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {fiche?.conseil && fiche.conseil.elus > 0 && (
       <section id="conseil" class="p-conseil">
-        <h2 class="badge">De quoi le conseil est fait</h2>
+        <TitreBloc bloc="conseil">De quoi le conseil est fait</TitreBloc>
         <Conseil k={fiche.conseil} />
       </section>
     )}
 
     {vie.votes && (
       <section id="votes" class="p-scrutin">
-        <h2 class="badge">Comment la commune vote aux élections nationales</h2>
+        <TitreBloc bloc="votes">Comment la commune vote aux élections nationales</TitreBloc>
         <Votes scrutins={vie.votes.scrutins} resultats={vie.votes.resultats} voix={vie.votes.voix} maj={vie.votes.maj} />
       </section>
     )}
 
     {fiche && fiche.structures.length > 0 && (
       <section id="qui-exerce">
-        <h2 class="badge">Les structures dont elle dépend</h2>
+        <TitreBloc bloc="qui-exerce">Les structures dont elle dépend</TitreBloc>
         <ul class="c-structures">
           {fiche.structures.map((s) => (
             <li>
@@ -928,7 +932,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                   <Glose texte={s.nom} />
                 )}
               </strong>
-              <span class="v-nature">{s.natureLibelle}</span>
+              <span class="v-nature"><Glose texte={s.natureLibelle} mots /></span>
               {contactsStructures.get(s.siren) && <div id={`joindre-${s.siren}`} class="c-joindre"><Joindre c={contactsStructures.get(s.siren)!} bref /></div>}
             </li>
           ))}
@@ -955,7 +959,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {lignes.length > 0 && (
       <section id="competences">
-        <h2 class="badge">Qui exerce quoi, et à qui s’adresser</h2>
+        <TitreBloc bloc="competences">Qui exerce quoi, et à qui s’adresser</TitreBloc>
         <dl class="c-verdicts">
           {lignes.map((l) => (
             <div id={`exerce-${l.noeud.id}`}>
@@ -965,7 +969,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                   <>
                     <span class="c-verdict">
                       <strong><Glose texte={l.agit.acteurs.map(libelleActeur).join(' · ')} /></strong>
-                      {l.agit.mode && `, ${l.agit.mode}`}
+                      {l.agit.mode && <Glose texte={`, ${l.agit.mode}`} mots />}
                     </span>
                     <span class="c-incise">
                       {`Qui ${l.agit.fait} dans la commune : d’après ${l.agit.source}.`}
@@ -1051,13 +1055,13 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {(plus.finances || vie.investissement || vie.europe) && (
       <section id="financeurs">
-        <h2 class="badge">Qui finance la commune</h2>
+        <TitreBloc bloc="financeurs">Qui finance la commune</TitreBloc>
         <Financeurs finances={plus.finances} investissement={vie.investissement} europe={vie.europe} population={commune.population} />
       </section>
     )}
     {plus.finances && (
       <section id="comptes" class="p-finances">
-        <h2 class="badge">{`Ses comptes, en ${plus.finances.annee}`}</h2>
+        <TitreBloc bloc="comptes">{`Ses comptes, en ${plus.finances.annee}`}</TitreBloc>
         <CentEuros lignes={plus.finances.lignes} annee={plus.finances.annee} qui="la commune" />
         <Comptes f={plus.finances} code={commune.code} />
         <Demarches bloc="comptes" />
@@ -1067,21 +1071,21 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.dotations && (
       <section id="dotations" class="p-finances">
-        <h2 class="badge">Ce que l’État lui verse</h2>
+        <TitreBloc bloc="dotations">Ce que l’État lui verse</TitreBloc>
         <Dotations d={vie.dotations} />
       </section>
     )}
 
     {vie.investissement && (
       <section id="investissement">
-        <h2 class="badge">Les projets que l’État a subventionnés</h2>
+        <TitreBloc bloc="investissement">Les projets que l’État a subventionnés</TitreBloc>
         <Investissement i={vie.investissement} />
       </section>
     )}
 
     {plus.centres && (
       <section id="ccas" class="p-finances p-echelons p-assos">
-        <h2 class="badge">L’action sociale : le CCAS</h2>
+        <TitreBloc bloc="ccas">L’action sociale : le CCAS</TitreBloc>
         <CentresSociaux cs={plus.centres} />
         <Demarches bloc="ccas" />
       </section>
@@ -1089,7 +1093,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.caf && (
       <section id="caf" class="p-finances">
-        <h2 class="badge">Les allocataires de la CAF</h2>
+        <TitreBloc bloc="caf">Les allocataires de la CAF</TitreBloc>
         <Caf
           c={vie.caf}
           population={plus.histoire ? { valeur: plus.histoire.actuelle, annee: plus.histoire.anneeActuelle } : null}
@@ -1100,7 +1104,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {fisc && (
       <section id="preleve" class="p-fiscalite">
-        <h2 class="badge">Ce qui est prélevé ici</h2>
+        <TitreBloc bloc="preleve">Ce qui est prélevé ici</TitreBloc>
         <Fiscalite f={fisc} />
         <Demarches bloc="preleve" />
       </section>
@@ -1108,105 +1112,105 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {plus.fluxPercus.length > 0 && (
       <section id="intercommunalite" class="p-finances p-flux-percus">
-        <h2 class="badge">Ce que perçoit l’intercommunalité</h2>
+        <TitreBloc bloc="intercommunalite">Ce que perçoit l’intercommunalité</TitreBloc>
         <FluxPercus liste={plus.fluxPercus} annees={plus.anneesFlux} />
       </section>
     )}
 
     {vie.raa && (
       <section id="prefecture">
-        <h2 class="badge">Ce que la préfecture a publié sur la commune</h2>
+        <TitreBloc bloc="prefecture">Ce que la préfecture a publié sur la commune</TitreBloc>
         <ActesPrefecture a={vie.raa} />
       </section>
     )}
 
     {echelonsMontres && (
       <section id="echelons" class="p-finances p-echelons">
-        <h2 class="badge">Les comptes des échelons au-dessus</h2>
+        <TitreBloc bloc="echelons">Les comptes des échelons au-dessus</TitreBloc>
         <Echelons echelons={plus.echelons} />
       </section>
     )}
 
     {(vie.parc || vie.immobilier || vie.loyers) && (
       <section id="logement-bref">
-        <h2 class="badge">Se loger, en bref</h2>
+        <TitreBloc bloc="logement-bref">Se loger, en bref</TitreBloc>
         <LogementBref parc={vie.parc} immobilier={vie.immobilier} loyers={vie.loyers} vacance={vie.vacance} />
       </section>
     )}
 
     {vie.zonages && (
       <section id="zonages">
-        <h2 class="badge">Les programmes de l’État et les zonages</h2>
+        <TitreBloc bloc="zonages">Les programmes de l’État et les zonages</TitreBloc>
         <Zonages z={vie.zonages} />
       </section>
     )}
 
     {(vie.parc || vie.immobilier) && (
       <section id="logements" class="p-logements">
-        <h2 class="badge">Ses logements, et ce qu’ils coûtent</h2>
+        <TitreBloc bloc="logements">Ses logements, et ce qu’ils coûtent</TitreBloc>
         <Logement parc={vie.parc} immobilier={vie.immobilier} depNom={SEULE_DE_SON_DEPARTEMENT.has(commune.code) ? null : commune.depNom} />
       </section>
     )}
 
     {(vie.immobilier || vie.vacance || log) && (
       <section id="marche">
-        <h2 class="badge">Le marché du logement, côte à côte</h2>
+        <TitreBloc bloc="marche">Le marché du logement, côte à côte</TitreBloc>
         <Marche immobilier={vie.immobilier} batiments={vie.batiments} parc={vie.parc} vacance={vie.vacance} logements={log} depNom={SEULE_DE_SON_DEPARTEMENT.has(commune.code) ? null : commune.depNom} dep={commune.dep} abc={vie.zonages?.abc ?? null} />
       </section>
     )}
 
     {vie.batiments && (
       <section id="batiments">
-        <h2 class="badge">Ses bâtiments</h2>
+        <TitreBloc bloc="batiments">Ses bâtiments</TitreBloc>
         <Batiments b={vie.batiments} parc={vie.parc} />
       </section>
     )}
 
     {vie.vacance && (
       <section id="vacance">
-        <h2 class="badge">La vacance dans le parc privé</h2>
+        <TitreBloc bloc="vacance">La vacance dans le parc privé</TitreBloc>
         <Vacance v={vie.vacance} />
       </section>
     )}
 
     {vie.loyers && (
       <section id="loyers">
-        <h2 class="badge">Les loyers</h2>
+        <TitreBloc bloc="loyers">Les loyers</TitreBloc>
         <Loyers l={vie.loyers} dep={commune.dep} />
       </section>
     )}
 
     {vie.dpe && (
       <section id="dpe" class="p-logements">
-        <h2 class="badge">L’étiquette énergétique des logements vendus ou loués</h2>
+        <TitreBloc bloc="dpe">L’étiquette énergétique des logements vendus ou loués</TitreBloc>
         <Dpe d={vie.dpe} depNom={SEULE_DE_SON_DEPARTEMENT.has(commune.code) ? null : commune.depNom} />
       </section>
     )}
 
     {(aidesIci.length > 0 || aidesAilleurs.length > 0 || aidesNonLues.length > 0) && (
       <section id="aides-locales" class="p-aides-locales">
-        <h2 class="badge">Les aides locales à la rénovation</h2>
+        <TitreBloc bloc="aides-locales">Les aides locales à la rénovation</TitreBloc>
         <AidesLocales aides={aidesIci} horsPerimetre={aidesAilleurs} nonLus={aidesNonLues} commune={{ code: commune.code, nom: commune.nom }} />
       </section>
     )}
 
     {vie.rge && (
       <section id="rge">
-        <h2 class="badge">Les entreprises RGE de la commune</h2>
+        <TitreBloc bloc="rge">Les entreprises RGE de la commune</TitreBloc>
         <Rge r={vie.rge} />
       </section>
     )}
 
     {plus.dmto && dmtoDernier >= 0 && (
       <section id="vente" class="p-finances p-dmto">
-        <h2 class="badge">Ce que rapporte une vente immobilière</h2>
+        <TitreBloc bloc="vente">Ce que rapporte une vente immobilière</TitreBloc>
         <Dmto d={plus.dmto} dernier={dmtoDernier} />
       </section>
     )}
 
     {urb && (
       <section id="urbanisme">
-        <h2 class="badge">Ce qui peut s’y construire</h2>
+        <TitreBloc bloc="urbanisme">Ce qui peut s’y construire</TitreBloc>
         <p class="c-urbanisme">{phraseUrbanisme}</p>
         {urb.enCours && (
           <p class="c-urbanisme-en-cours">
@@ -1269,21 +1273,21 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {log && (
       <section id="construit" class="p-logements">
-        <h2 class="badge">Ce qui s’y construit</h2>
+        <TitreBloc bloc="construit">Ce qui s’y construit</TitreBloc>
         <Logements g={log} />
       </section>
     )}
 
     {vie.artificialisation && (
       <section id="sols">
-        <h2 class="badge">Les terres naturelles, agricoles et forestières consommées</h2>
+        <TitreBloc bloc="sols">Les terres naturelles, agricoles et forestières consommées</TitreBloc>
         <Sols a={vie.artificialisation} />
       </section>
     )}
 
     {risquesMontres && (
       <section id="risques">
-        <h2 class="badge">À quoi la commune est exposée</h2>
+        <TitreBloc bloc="risques">À quoi la commune est exposée</TitreBloc>
         {fiche?.risques && fiche.risques.recenses.length > 0 && (
           <p class="mesure">
             <strong>Recensés au dossier départemental</strong>&nbsp;:
@@ -1345,28 +1349,28 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.installations && (
       <section id="installations">
-        <h2 class="badge">Les installations classées</h2>
+        <TitreBloc bloc="installations">Les installations classées</TitreBloc>
         <Installations i={vie.installations} />
       </section>
     )}
 
     {vie.solsPollues && (
       <section id="sols-pollues">
-        <h2 class="badge">Les sites et sols pollués</h2>
+        <TitreBloc bloc="sols-pollues">Les sites et sols pollués</TitreBloc>
         <SolsPollues s={vie.solsPollues} />
       </section>
     )}
 
     {vie.friches && (
       <section id="friches">
-        <h2 class="badge">Les friches</h2>
+        <TitreBloc bloc="friches">Les friches</TitreBloc>
         <Friches f={vie.friches} />
       </section>
     )}
 
     {plus.sru && (
       <section id="logement-social" class="p-sru">
-        <h2 class="badge">Logement social : ce que la loi exige</h2>
+        <TitreBloc bloc="logement-social">Logement social : ce que la loi exige</TitreBloc>
         <Sru s={plus.sru} maj={plus.sruMaj} />
         <Demarches bloc="logement-social" />
       </section>
@@ -1374,7 +1378,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {plus.marches.length > 0 && (
       <section id="marches" class="p-marches">
-        <h2 class="badge">Ce qui est commandé</h2>
+        <TitreBloc bloc="marches">Ce qui est commandé</TitreBloc>
         {marchesAffiches.length > 0 && (
           <Marches liste={marchesAffiches} depuis={plus.marchesDepuis} fenetre={plus.marchesFenetre} procedures={plus.marchesProcedures} rapprochements={rapprochementsMarches} departement={commune.dep} />
         )}
@@ -1405,7 +1409,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {plus.deliberations.length > 0 && (
       <section id="deliberations" class="p-marches p-delibs">
-        <h2 class="badge">Ce qui a été délibéré</h2>
+        <TitreBloc bloc="deliberations">Ce qui a été délibéré</TitreBloc>
         <Deliberations liste={plus.deliberations} depuis={plus.delibDepuis} />
         {rechercheDelib && (
           <p class="mesure"><a href={`/deliberations?dep=${commune.dep}`}>Chercher dans les délibérations du département</a>, par mot, famille d’actes et année.</p>
@@ -1416,35 +1420,35 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.deliberationsLues && (
       <section id="conseil-vote" class="p-marches p-delibs">
-        <h2 class="badge">Ce que le conseil municipal a voté</h2>
+        <TitreBloc bloc="conseil-vote">Ce que le conseil municipal a voté</TitreBloc>
         <DeliberationsLues d={vie.deliberationsLues} commune={commune.nom} apercu={{ n: 5, page: `/commune/${commune.code}/conseil` }} />
       </section>
     )}
 
     {plus.subventions.length > 0 && (
       <section id="subventions" class="p-marches p-subventions">
-        <h2 class="badge">Ce qui est versé aux associations</h2>
+        <TitreBloc bloc="subventions">Ce qui est versé aux associations</TitreBloc>
         <Subventions liste={plus.subventions} seuil={plus.subventionsSeuil} />
       </section>
     )}
 
     {ouvertureIci && (
       <section id="donnees-ouvertes">
-        <h2 class="badge">Ses données ouvertes</h2>
+        <TitreBloc bloc="donnees-ouvertes">Ses données ouvertes</TitreBloc>
         <Ouverture o={ouvertureIci} />
       </section>
     )}
 
     {vie.europe && (
       <section id="europe">
-        <h2 class="badge">Ce que l’Europe a cofinancé</h2>
+        <TitreBloc bloc="europe">Ce que l’Europe a cofinancé</TitreBloc>
         <Europe e={vie.europe} />
       </section>
     )}
 
     {plus.associations && (plus.associations.total > 0 || plus.associations.existantes > 0) && (
       <section id="associations" class="p-assos">
-        <h2 class="badge">Les associations</h2>
+        <TitreBloc bloc="associations">Les associations</TitreBloc>
         <Associations a={plus.associations} code={commune.code} />
         <p class="mesure">
           Pour une activité qui n’a pas d’association ici&nbsp;: <a href={`/le-plus-proche?c=${commune.code}`}>la plus proche</a>, domaine par domaine.
@@ -1461,7 +1465,7 @@ import Synonymes from '../../composants/Synonymes.astro';
     )}
     {droitLocal && (
       <section id="associations" class="p-assos">
-        <h2 class="badge">Ce qui se crée en associations</h2>
+        <TitreBloc bloc="associations">Ce qui se crée en associations</TitreBloc>
         <p class="p-strate">
           Ici, le répertoire national ne sait rien. En Alsace-Moselle, une association ne se
           déclare pas en préfecture : elle s’inscrit au registre des associations tenu par le
@@ -1473,7 +1477,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {(plus.presentes || plus.entreprises) && (
       <section id="entreprises" class="p-assos">
-        <h2 class="badge">Ses entreprises</h2>
+        <TitreBloc bloc="entreprises">Ses entreprises</TitreBloc>
         {plus.presentes && <EntreprisesPresentes p={plus.presentes} />}
         {plus.entreprises && (
           <>
@@ -1487,21 +1491,21 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.zonesActivite && vie.zonesActivite.zones.length > 0 && (
       <section id="zones-activite">
-        <h2 class="badge">Les zones d’activité</h2>
+        <TitreBloc bloc="zones-activite">Les zones d’activité</TitreBloc>
         <ZonesActivite z={vie.zonesActivite} epci={epciFp ? { siren: epciFp.siren, nom: epciFp.nom } : null} />
       </section>
     )}
 
     {plus.representants && (
       <section id="representants" class="p-assos">
-        <h2 class="badge">Ses représentants d’intérêts</h2>
+        <TitreBloc bloc="representants">Ses représentants d’intérêts</TitreBloc>
         <Representants r={plus.representants} />
       </section>
     )}
 
     {vie.travail && (
       <section id="travail">
-        <h2 class="badge">Le travail sur place</h2>
+        <TitreBloc bloc="travail">Le travail sur place</TitreBloc>
         <Travail t={vie.travail} />
         <Demarches bloc="travail" />
       </section>
@@ -1509,14 +1513,14 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {franceTravailIci && (
       <section id="france-travail">
-        <h2 class="badge">France Travail : l’agence et les offres</h2>
+        <TitreBloc bloc="france-travail">France Travail : l’agence et les offres</TitreBloc>
         <FranceTravail f={franceTravailIci} />
       </section>
     )}
 
     {(equ || vie.acces?.services.length || vie.decheteries) && (
       <section id="equipements" class="p-equipements">
-        <h2 class="badge">Ce qu’on trouve sur place</h2>
+        <TitreBloc bloc="equipements">Ce qu’on trouve sur place</TitreBloc>
         {equ && <Equipements e={equ} />}
         {vie.decheteries && <Decheteries d={vie.decheteries} />}
         {vie.acces && vie.acces.services.length > 0 && (
@@ -1535,14 +1539,14 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {fiche && fiche.services.length > 0 && (
       <section id="services" class="p-services">
-        <h2 class="badge">Les services publics sur place</h2>
+        <TitreBloc bloc="services">Les services publics sur place</TitreBloc>
         <Services services={fiche.services} voisines={fiche.voisines} sdis={fiche.sdis} maj={fiche.servicesMaj} />
       </section>
     )}
 
     {(vie.sante || vie.acces?.medecin) && (
       <section id="sante">
-        <h2 class="badge">Voir un médecin généraliste</h2>
+        <TitreBloc bloc="sante">Voir un médecin généraliste</TitreBloc>
         {vie.sante && <Sante s={vie.sante} depNom={SEULE_DE_SON_DEPARTEMENT.has(commune.code) ? null : commune.depNom} />}
         {vie.acces?.medecin && <Distances a={vie.acces} quoi="medecin" />}
       </section>
@@ -1550,14 +1554,14 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.defibrillateurs && (
       <section id="defibrillateurs">
-        <h2 class="badge">Les défibrillateurs</h2>
+        <TitreBloc bloc="defibrillateurs">Les défibrillateurs</TitreBloc>
         <Defibrillateurs d={vie.defibrillateurs} />
       </section>
     )}
 
     {vie.petiteEnfance && (
       <section id="petite-enfance">
-        <h2 class="badge">L’accueil des tout-petits</h2>
+        <TitreBloc bloc="petite-enfance">L’accueil des tout-petits</TitreBloc>
         <PetiteEnfance p={vie.petiteEnfance} />
         <Demarches bloc="petite-enfance" />
       </section>
@@ -1565,56 +1569,56 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.ecoles && (
       <section id="ecoles">
-        <h2 class="badge">Qui fréquente ses écoles</h2>
+        <TitreBloc bloc="ecoles">Qui fréquente ses écoles</TitreBloc>
         <Ecoles e={vie.ecoles} depNom={commune.depNom} />
       </section>
     )}
 
     {vie.cantines && (
       <section id="cantines">
-        <h2 class="badge">Ses cantines</h2>
+        <TitreBloc bloc="cantines">Ses cantines</TitreBloc>
         <Cantines c={vie.cantines} />
       </section>
     )}
 
     {vie.alimconfiance && vie.alimconfiance.controles.length > 0 && (
       <section id="alimentation">
-        <h2 class="badge">Les contrôles sanitaires des établissements alimentaires</h2>
+        <TitreBloc bloc="alimentation">Les contrôles sanitaires des établissements alimentaires</TitreBloc>
         <Alimconfiance a={vie.alimconfiance} />
       </section>
     )}
 
     {(vie.eau || vie.assainissement || vie.stations || vie.fibre || vie.energie) && (
       <section id="reseaux">
-        <h2 class="badge">Les réseaux qui y arrivent</h2>
+        <TitreBloc bloc="reseaux">Les réseaux qui y arrivent</TitreBloc>
         <Reseaux eau={vie.eau} assainissement={vie.assainissement} stations={vie.stations} fibre={vie.fibre} energie={vie.energie} />
       </section>
     )}
 
     {vie.secheresse && (
       <section id="secheresse">
-        <h2 class="badge">Les restrictions d’eau pour sécheresse</h2>
+        <TitreBloc bloc="secheresse">Les restrictions d’eau pour sécheresse</TitreBloc>
         <Secheresse s={vie.secheresse} />
       </section>
     )}
 
     {espaces && (
       <section id="nature">
-        <h2 class="badge">Les espaces naturels</h2>
+        <TitreBloc bloc="nature">Les espaces naturels</TitreBloc>
         <EspacesNaturels e={espaces} nom={commune.nom} />
       </section>
     )}
 
     {vie.forets && (
       <section id="forets">
-        <h2 class="badge">Ses forêts</h2>
+        <TitreBloc bloc="forets">Ses forêts</TitreBloc>
         <Forets f={vie.forets} />
       </section>
     )}
 
     {(epciFp || designations.length > 0 || biensMondiaux.length > 0) && (
       <section id="international">
-        <h2 class="badge">Ce qui s’applique ici depuis l’international</h2>
+        <TitreBloc bloc="international">Ce qui s’applique ici depuis l’international</TitreBloc>
         <International
           nom={commune.nom}
           epci={epciFp ? { siren: epciFp.siren, nom: epciFp.nom } : null}
@@ -1631,7 +1635,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {(vie.antennes || vie.couvertureMobile) && (
       <section id="mobile">
-        <h2 class="badge">Le téléphone mobile : antennes et couverture</h2>
+        <TitreBloc bloc="mobile">Le téléphone mobile : antennes et couverture</TitreBloc>
         {vie.antennes && <Antennes a={vie.antennes} />}
         {vie.couvertureMobile && (
           <>
@@ -1644,7 +1648,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.production && (
       <section id="production">
-        <h2 class="badge">L’électricité produite sur la commune</h2>
+        <TitreBloc bloc="production">L’électricité produite sur la commune</TitreBloc>
         <Production p={vie.production} />
         <Ailleurs sites={ailleurs.filter((x) => x.id === 'terristory')} titre="Pour aller plus loin" />
       </section>
@@ -1652,56 +1656,56 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.culture && (
       <section id="culture">
-        <h2 class="badge">Les lieux culturels</h2>
+        <TitreBloc bloc="culture">Les lieux culturels</TitreBloc>
         <Culture c={vie.culture} />
       </section>
     )}
 
     {vie.monuments && (
       <section id="monuments">
-        <h2 class="badge">Les monuments historiques</h2>
+        <TitreBloc bloc="monuments">Les monuments historiques</TitreBloc>
         <Monuments m={vie.monuments} code={commune.code} dep={commune.dep} nom={commune.nom} />
       </section>
     )}
 
     {vie.lieux && (
       <section id="a-voir">
-        <h2 class="badge">À voir</h2>
+        <TitreBloc bloc="a-voir">À voir</TitreBloc>
         <Lieux l={vie.lieux} />
       </section>
     )}
 
     {vie.sport && (
       <section id="sport">
-        <h2 class="badge">Les équipements sportifs</h2>
+        <TitreBloc bloc="sport">Les équipements sportifs</TitreBloc>
         <Sport s={vie.sport} />
       </section>
     )}
 
     {vie.toilettes && (
       <section id="toilettes">
-        <h2 class="badge">Les toilettes publiques</h2>
+        <TitreBloc bloc="toilettes">Les toilettes publiques</TitreBloc>
         <Toilettes t={vie.toilettes} contour={contourDe(commune)} nom={commune.nom} />
       </section>
     )}
 
     {vie.baignade && (
       <section id="baignade">
-        <h2 class="badge">La baignade</h2>
+        <TitreBloc bloc="baignade">La baignade</TitreBloc>
         <Baignade b={vie.baignade} />
       </section>
     )}
 
     {vie.hebergements && (
       <section id="hebergements">
-        <h2 class="badge">Les hébergements classés</h2>
+        <TitreBloc bloc="hebergements">Les hébergements classés</TitreBloc>
         <Hebergements h={vie.hebergements} />
       </section>
     )}
 
     {(vie.delinquance || vie.police) && (
       <section id="securite">
-        <h2 class="badge">La sécurité</h2>
+        <TitreBloc bloc="securite">La sécurité</TitreBloc>
         {vie.police && <Police p={vie.police} rappel={!vie.delinquance} />}
         {vie.delinquance && (
           <>
@@ -1714,21 +1718,21 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.route && (
       <section id="route">
-        <h2 class="badge">Les accidents de la route</h2>
+        <TitreBloc bloc="route">Les accidents de la route</TitreBloc>
         <Route r={vie.route} />
       </section>
     )}
 
     {vie.gares && (
       <section id="gares">
-        <h2 class="badge">Prendre le train</h2>
+        <TitreBloc bloc="gares">Prendre le train</TitreBloc>
         <Gares g={vie.gares} />
       </section>
     )}
 
     {vie.transports && (
       <section id="transports">
-        <h2 class="badge">Les transports en commun</h2>
+        <TitreBloc bloc="transports">Les transports en commun</TitreBloc>
         <Transports t={vie.transports} code={commune.code} />
         {vie.acces?.arrets && <Distances a={vie.acces} quoi="arrets" />}
       </section>
@@ -1736,55 +1740,55 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {zfeIci && (
       <section id="zfe">
-        <h2 class="badge">La zone à faibles émissions</h2>
+        <TitreBloc bloc="zfe">La zone à faibles émissions</TitreBloc>
         <Zfe z={zfeIci} />
       </section>
     )}
 
     {vie.carburants && (
       <section id="carburants">
-        <h2 class="badge">Les stations-service</h2>
+        <TitreBloc bloc="carburants">Les stations-service</TitreBloc>
         <Carburants c={vie.carburants} />
       </section>
     )}
 
     {vie.recharge && (
       <section id="recharge">
-        <h2 class="badge">Recharger, covoiturer</h2>
+        <TitreBloc bloc="recharge">Recharger, covoiturer</TitreBloc>
         <Recharge r={vie.recharge} />
       </section>
     )}
 
     {vie.agriculture && (
       <section id="agriculture">
-        <h2 class="badge">Sa surface agricole</h2>
+        <TitreBloc bloc="agriculture">Sa surface agricole</TitreBloc>
         <Agriculture a={vie.agriculture} />
       </section>
     )}
 
     {vie.terres && (
       <section id="terres">
-        <h2 class="badge">Ses terres cultivées</h2>
+        <TitreBloc bloc="terres">Ses terres cultivées</TitreBloc>
         <Terres t={vie.terres} />
       </section>
     )}
 
     {vie.bio && (
       <section id="bio">
-        <h2 class="badge">L’agriculture biologique</h2>
+        <TitreBloc bloc="bio">L’agriculture biologique</TitreBloc>
         <Bio b={vie.bio} />
       </section>
     )}
 
     {vie.appellations && (
       <section id="appellations">
-        <h2 class="badge">Les appellations d’origine</h2>
+        <TitreBloc bloc="appellations">Les appellations d’origine</TitreBloc>
         <Appellations a={vie.appellations} />
       </section>
     )}
 
     <section id="ailleurs">
-      <h2 class="badge">La commune vue d’ailleurs</h2>
+      <TitreBloc bloc="ailleurs">La commune vue d’ailleurs</TitreBloc>
       <p class="mesure">
         D’autres sites montrent {ailleurs.length > 0 ? 'la commune' : 'la vie publique'} sous un autre angle. Rouages.fr ne
         reprend rien d’eux et ne vérifie pas leurs calculs : ce sont des renvois, avec leur éditeur.
@@ -1795,7 +1799,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {journal.length > 0 && (
       <section id="journal" class="releve">
-        <h2 class="badge">Ce qui a bougé récemment</h2>
+        <TitreBloc bloc="journal">Ce qui a bougé récemment</TitreBloc>
         <p class="mesure">
           Les six derniers faits datés — ici et dans les structures dont la commune dépend,
           qui agissent le plus souvent pour elle. <a href={`/pres-de-chez-moi?c=${commune.code}`}>Tous ceux des six derniers mois</a>,

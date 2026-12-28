@@ -78,7 +78,7 @@ const theme = THEMES.find((t) => t.fiche === noeud.id);
       {perime && <span class="badge--alerte">{' · '}à revérifier</span>}
     </p>
     <h1><Glose texte={noeud.nom} /></h1>
-    {noeud.resume && <p class="resume"><Glose texte={noeud.resume} /></p>}
+    {noeud.resume && <p class="resume"><Glose texte={noeud.resume} mots /></p>}
     {publie && noeud.banatic && noeud.banatic.length > 0 && <ChezVous competence={noeud.id} nom={noeud.court ?? noeud.nom} />}
 
     <h2 class="badge">Pour en savoir plus</h2>

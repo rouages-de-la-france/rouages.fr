@@ -10,18 +10,23 @@
  * L'`<abbr>` tient sur une ligne : un retour à la ligne autour du sigle
  * deviendrait une espace dans le rendu d'Astro 7 (« ( SDIS ) »).
  */
-import { glossaireDuSite } from '../modele/glossaire-du-site.ts';
+import { glossaireDuSite, motsDuTexte } from '../modele/glossaire-du-site.ts';
 
 interface Props {
   texte: string;
+  /** Expliquer aussi les mots de l'administration (« canton », « régie »), à leur première occurrence. */
+  mots?: boolean;
 }
-const { texte } = Astro.props;
+const { texte, mots = false } = Astro.props;
+const vus = new Set<string>();
 const glossaire = glossaireDuSite();
 const segments = glossaire.decouper(texte);
 ---
 {segments.map((s) =>
   s.sigle ? (
     <abbr title={s.sigle.definition ? `${s.sigle.developpe} — ${s.sigle.definition}` : s.sigle.developpe}>{s.texte}</abbr>
+  ) : mots ? (
+    motsDuTexte(s.texte, vus).map((m) => (m.mot ? <abbr title={m.mot.definition}>{m.texte}</abbr> : m.texte))
   ) : (
     s.texte
   ),

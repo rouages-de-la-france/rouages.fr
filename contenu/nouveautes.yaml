@@ -15,6 +15,25 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: icones-blocs
+  date: 2026-12-28
+  genre: page
+  titre: Une icône devant chaque rubrique
+  texte: >-
+    Sur la page d’une commune, d’un syndicat, d’une intercommunalité, d’un
+    département ou d’une région, chaque rubrique porte une icône à la couleur
+    de son thème, pour la retrouver plus vite.
+  lien: /commune/03165
+- id: glossaire-mots
+  date: 2026-12-28
+  genre: page
+  titre: Le glossaire explique aussi les mots
+  texte: >-
+    Canton, régie, syndicat mixte, délibération : trente mots de
+    l’administration ont maintenant leur explication au glossaire, en une ou
+    deux phrases, avec l’article de loi dont elle vient. Certains s’expliquent
+    aussi au survol ou au toucher, sur la page de commune et les fiches.
+  lien: /glossaire
 - id: menu-commune-stable
   date: 2026-12-28
   genre: correction
