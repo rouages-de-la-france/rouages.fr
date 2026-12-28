@@ -563,10 +563,6 @@ async function principal() {
     );
   }
 
-  // Le prix de l'eau, rattaché à la structure qui la distribue réellement.
-  const { collecterEau } = await import('./eau-emettre.ts');
-  const eau = await collecterEau(telecharger, CACHE, (m) => dire(`${GRIS}${m}${RAZ}`));
-
   // Où sont les services publics : écoles, France services, CCAS, santé.
   const { collecterServices, FINESS } = await import('./services-emettre.ts');
   await telechargerEnCache(FINESS, FINESS_CACHE, reutiliser, 'Référentiel FINESS (environ 244 Mo)');
@@ -957,6 +953,16 @@ async function principal() {
   );
   if (assainissement) grise(`${ecrireAssainissement(SORTIE, assainissement)} départements d’assainissement écrits.`);
 
+  // L'eau potable : le service qui dessert la commune, et son prix (SISPEA).
+  const { collecterEau, ecrireEau } = await import('./eau-emettre.ts');
+  const eau = await tenter('Eau potable', () => collecterEau(enCache('SISPEA — services d’eau potable (17 Mo)'), CACHE, grise));
+  if (eau) grise(`${ecrireEau(SORTIE, eau)} départements de services d’eau écrits.`);
+
+  // Qui ramasse les ordures ménagères, commune par commune (SINOE, ADEME).
+  const { collecterCollecteDechets, ecrireCollecteDechets } = await import('./dechets-collecte-emettre.ts');
+  const collecteDechets = await tenter('Collecte des déchets', () => collecterCollecteDechets(lireJson, grise));
+  if (collecteDechets) grise(`${ecrireCollecteDechets(SORTIE, collecteDechets)} départements de collecte des déchets écrits.`);
+
   // Les déchèteries, et qui les exploite (SINOE, ADEME).
   const { collecterDecheteries, ecrireDecheteries } = await import('./decheteries-emettre.ts');
   const decheteries = await tenter('Déchèteries', () =>
@@ -1191,7 +1197,7 @@ async function principal() {
   if (mairies) grise(`${ecrireMairies(SORTIE, mairies)} départements de mairies écrits.`);
   // Comment joindre les intercommunalités, les départements et les régions : le même annuaire.
   const { collecterContactsStructures, ecrireContactsStructures } = await import('./contacts-emettre.ts');
-  const contacts = await tenter('Contacts des structures', () => collecterContactsStructures(lireJson, SORTIE, grise));
+  const contacts = await tenter('Contacts des structures', () => collecterContactsStructures(lireJson, SORTIE, CACHE, grise));
   if (contacts) ecrireContactsStructures(SORTIE, contacts);
 
   const { collecterRadon, ecrireRadon } = await import('./radon-emettre.ts');
@@ -1527,7 +1533,6 @@ async function principal() {
     dateExport,
     natures,
     finances,
-    eau,
     services,
     reperesGfp,
     fluxGfp,
@@ -1684,7 +1689,6 @@ async function ecrire(
   dateExport: string,
   natures: Map<string, string>,
   finances: Awaited<ReturnType<typeof import('./finances-emettre.ts')['collecterFinances']>>,
-  eau: Awaited<ReturnType<typeof import('./eau-emettre.ts')['collecterEau']>>,
   services: Awaited<ReturnType<typeof import('./services-emettre.ts')['collecterServices']>>,
   reperesGfp: import('../src/modele/schemas.ts').Repere[],
   fluxGfp: Awaited<ReturnType<typeof import('./flux-emettre.ts')['collecterFluxGroupements']>>,
@@ -1728,7 +1732,6 @@ async function ecrire(
     dateExport,
     natures,
     finances,
-    eau,
     services,
     reperesGfp,
     fluxGfp,

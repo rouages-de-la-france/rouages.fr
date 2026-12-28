@@ -12,10 +12,14 @@ export function brancherCartesThematiques(): void {
     const choix = figure.querySelector<HTMLFieldSetElement>('.cc-choix')!;
     const legende = figure.querySelector<HTMLElement>('.cc-legende')!;
     const titres = communes.map((a) => a.querySelector('title')?.textContent ?? '');
-    choix.hidden = false;
+    const reglages = figure.querySelector<HTMLDetailsElement>('.cc-reglages')!;
+    reglages.hidden = false;
+    // Sur un téléphone, les choix prenaient la hauteur de la carte : ils s'ouvrent à la demande.
+    reglages.open = matchMedia('(min-width: 40rem)').matches;
     choix.addEventListener('change', () => {
       const id = (choix.querySelector('input:checked') as HTMLInputElement | null)?.value ?? '';
       const t = donnees.find((x) => x.id === id);
+      reglages.querySelector('.cc-teinte-choisie')!.textContent = (t?.nom ?? 'les intercommunalités').replace(/^./, (x) => x.toLowerCase());
       figure.classList.toggle('cc-teintee', !!t);
       legende.hidden = !t;
       communes.forEach((a, i) => {

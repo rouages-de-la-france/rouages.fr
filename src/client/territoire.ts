@@ -25,6 +25,7 @@ export { origineVerdict, resumerVerdict, type Verdict };
 export { aplatir, chargerIndex, chercher, classer, normaliser, type CommuneBreve } from './recherche-commune.ts';
 // La mémoire du choix : on ne redemande pas sa commune à chaque visite.
 export { memoriser, memorisee } from './memoire.ts';
+import { serviceEau, type EauDep, type ServiceEau } from '../modele/service-eau.ts';
 import { chargerIndex, indexCharge, type CommuneBreve } from './recherche-commune.ts';
 
 
@@ -35,21 +36,6 @@ import { chargerIndex, indexCharge, type CommuneBreve } from './recherche-commun
  */
 export interface Structure extends StructureExercante {
   competences: string[];
-}
-
-export interface ServiceEau {
-  /** Euros TTC par m³, pour la consommation de référence de 120 m³. */
-  prix: number | null;
-  nom: string;
-  /** Régie ou délégation. */
-  gestion: string;
-  /** Le délégataire, s'il y en a un. */
-  operateur: string;
-  annee: number;
-  /** Prix médian national, pour situer le sien. */
-  median: number | null;
-  /** La compétence à laquelle rattacher cette information. */
-  competence: string;
 }
 
 export interface Territoire {
@@ -81,7 +67,6 @@ let meta: {
   aDefaut?: Record<string, 'region' | 'departement' | 'etat'>;
   /** Département -> nom de sa région. */
   regions?: Record<string, string>;
-  eau?: { annee: number; indicateur: string; competence: string; prixMedian: number | null };
   maj: string;
 } | null = null;
 
@@ -95,10 +80,7 @@ type DepStructure = {
 };
 
 const departements = new Map<string, unknown>();
-const eauDep = new Map<
-  string,
-  { annee: number; c: Record<string, [number | null, string, string, string]> } | null
->();
+const eauDep = new Map<string, EauDep | null>();
 
 async function json<T>(url: string): Promise<T> {
   const r = await fetch(url);
@@ -165,9 +147,7 @@ export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
     // peut-être déjà là, si `trouverParCode` l'a chargée.
     const [structure, eau] = await Promise.all([
       departements.get(commune.dep) ?? json(`${BASE}/dep/${commune.dep}.json`),
-      json<{ annee: number; c: Record<string, [number | null, string, string, string]> }>(
-        `${BASE}/dep/${commune.dep}-eau.json`,
-      ).catch(() => null),
+      json<EauDep>(`${BASE}/dep/${commune.dep}-eau.json`).catch(() => null),
     ]);
     departements.set(commune.dep, structure);
     eauDep.set(commune.dep, eau);
@@ -218,24 +198,8 @@ export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
     parCompetence,
     verdict,
     reserve: (c: string) => meta!.reserves?.[c] ?? null,
-    eau: assemblerEau(commune),
+    eau: serviceEau(eauDep.get(commune.dep), commune.code),
     maj: dep.maj,
   };
 }
 
-function assemblerEau(commune: CommuneBreve): ServiceEau | null {
-  const m = meta?.eau;
-  const dep = eauDep.get(commune.dep);
-  const v = m && dep ? dep.c[commune.code] : undefined;
-  if (!m || !dep || !v) return null;
-  const [prix, nom, gestion, operateur] = v;
-  return {
-    prix,
-    nom,
-    gestion,
-    operateur,
-    annee: dep.annee,
-    median: m.prixMedian,
-    competence: m.competence,
-  };
-}

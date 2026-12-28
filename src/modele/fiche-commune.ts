@@ -22,6 +22,7 @@ import { detailDepuisBrut, type DetailAffiche, type DetailBrut } from '../vues/d
 import { join } from 'node:path';
 import { anneePlausible } from './annees.ts';
 import { lienWeb } from './lien-web.ts';
+import { serviceEau, type EauDep, type ServiceEau } from './service-eau.ts';
 import { COLLECTIVITES_SIRENS } from './collectivites-sirens.ts';
 
 const BASE = join(process.cwd(), 'public', 'territoires');
@@ -522,16 +523,6 @@ export interface Sru {
   prelevement: number | null;
 }
 
-export interface ServiceEau {
-  prix: number | null;
-  nom: string;
-  gestion: string;
-  operateur: string;
-  annee: number;
-  median: number | null;
-  competence: string;
-}
-
 /* ------------------------------------------------------------------ *
  * Les fichiers, tels que l'ingestion les écrit.
  * ------------------------------------------------------------------ */
@@ -551,13 +542,11 @@ interface Meta {
   regions?: Record<string, string>;
   codesRegion?: Record<string, string>;
   finances?: MetaFinances;
-  eau?: { annee: number; indicateur: string; competence: string; prixMedian: number | null };
 }
 
 /** Par commune : les séries des repères de tête, le montant de chaque repère au dernier exercice, la population. */
 type LigneFinances = [(number | null)[][], (number | null)[], number | null];
 type FinancesDep = { annee: number; annees: number[]; c: Record<string, LigneFinances> };
-type EauDep = { annee: number; c: Record<string, [number | null, string, string, string]> };
 type SruDep = { maj: string; c: Record<string, Sru> };
 type AssoDep = {
   maj: string;
@@ -911,14 +900,7 @@ export function assemblerFinances(commune: CommuneFiche, population: number): Fi
   };
 }
 
-function assemblerEau(commune: CommuneFiche): ServiceEau | null {
-  const m = metaFichier()?.eau;
-  const dep = eauDep.get(commune.dep);
-  const v = m && dep ? dep.c[commune.code] : undefined;
-  if (!m || !dep || !v) return null;
-  const [prix, nom, gestion, operateur] = v;
-  return { prix, nom, gestion, operateur, annee: dep.annee, median: m.prixMedian, competence: m.competence };
-}
+const assemblerEau = (commune: CommuneFiche): ServiceEau | null => serviceEau(eauDep.get(commune.dep), commune.code);
 
 function assemblerPopulation(commune: CommuneFiche): Population | null {
   const d = popDep.get(commune.dep);

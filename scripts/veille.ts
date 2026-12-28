@@ -115,7 +115,7 @@ function lireEtat(): Etat {
   return JSON.parse(readFileSync(ETAT, 'utf8')) as Etat;
 }
 
-function lireMeta(): { finances?: { annee: number }; eau?: { annee: number } } {
+function lireMeta(): { finances?: { annee: number } } {
   return existsSync(META) ? JSON.parse(readFileSync(META, 'utf8')) : {};
 }
 
@@ -233,23 +233,23 @@ const controles: Record<
     return { gravite: 'ok', message: `à jour (millésime ${embarque})`, millesime: dernier };
   },
 
-  /** Le catalogue liste ses pièces jointes : on y lit les millésimes publiés. */
-  async 'sispea-millesime'(s, { meta }) {
+  /** La page de téléchargement liste les fichiers par exercice : on y lit ceux que la collecte de l'eau lit. */
+  async 'sispea-millesime'(s) {
     const xml = await (await obstine(s.url)).text();
-    const annees = [...xml.matchAll(/SISPEA_extraction_(\d{4})_AEP/g)].map((m) => Number(m[1]));
+    const annees = [...xml.matchAll(/CompositionCommunaleServices_AEP_(\d{4})\.zip/g)].map((m) => Number(m[1]));
     if (annees.length === 0) {
-      return { gravite: 'alerte', message: 'aucune extraction listée : le catalogue a changé de forme' };
+      return { gravite: 'alerte', message: 'aucun exercice listé : la page a changé de forme' };
     }
     const dernier = Math.max(...annees);
-    const embarque = meta.eau?.annee ?? 0;
+    const embarque = (JSON.parse(readFileSync(join(RACINE, 'public/territoires/dep/03-eau.json'), 'utf8')) as { annee: number }).annee;
     if (dernier > embarque) {
       return {
         gravite: 'a-regarder',
-        message: `extraction ${dernier} publiée, le site est en ${embarque} — relancer « npm run territoires »`,
+        message: `exercice ${dernier} publié, le site est en ${embarque} — relancer « npm run territoires »`,
         millesime: dernier,
       };
     }
-    return { gravite: 'ok', message: `à jour (extraction ${embarque})`, millesime: dernier };
+    return { gravite: 'ok', message: `à jour (exercice ${embarque})`, millesime: dernier };
   },
 
   /**

@@ -181,18 +181,6 @@ const sommaire: [string, string, unknown][] = [
     <p class="resume">
       {`Ce que la collectivité encaisse et dépense${annee ? ` en ${annee}` : ''}, poste par poste.`}
     </p>
-    {carte && (
-      <CarteCommunes
-        carte={carte}
-        libelle={`Carte des ${carte.communes.length.toLocaleString('fr-FR')} communes ${deLieu(c.nom)}, avec les limites de ses intercommunalités.`}
-        legende="Chaque commune mène à sa page ; le trait fort sépare les intercommunalités."
-        thematiques={thematiques}
-      />
-    )}
-    {carte && (() => {
-      const ici = new Set(carte.communes.map((x) => x.code));
-      return <PhotosCommunes communes={communes().filter((x) => ici.has(x.code))} />;
-    })()}
     {c.code === '67A' && (
       <p class="p-strate">
         Depuis 2021, la Collectivité européenne d’Alsace exerce les compétences des départements du Bas-Rhin et du
@@ -223,6 +211,18 @@ const sommaire: [string, string, unknown][] = [
       </p>
     )}
     <SommaireBlocs de={deLieu(titre)} entrees={sommaire} />
+    {carte && (
+      <CarteCommunes
+        carte={carte}
+        libelle={`Carte des ${carte.communes.length.toLocaleString('fr-FR')} communes ${deLieu(c.nom)}, avec les limites de ses intercommunalités.`}
+        legende="Chaque commune mène à sa page ; le trait fort sépare les intercommunalités."
+        thematiques={thematiques}
+      />
+    )}
+    {carte && (() => {
+      const ici = new Set(carte.communes.map((x) => x.code));
+      return <PhotosCommunes communes={communes().filter((x) => ici.has(x.code))} />;
+    })()}
     {contact && (
       <section id="joindre">
         <h2 class="badge">{c.echelon === 'departement' ? 'Joindre la collectivité' : 'Joindre la région'}</h2>

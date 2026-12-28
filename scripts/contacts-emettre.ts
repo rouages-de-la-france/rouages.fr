@@ -7,7 +7,17 @@
  * La page d'une commune disait qui exerce une compétence sans dire comment le
  * joindre. L'annuaire a une fiche pour chaque intercommunalité à fiscalité
  * propre, et pour les départements et les régions, sauf une ; il n'en a pour
- * aucun des 5 500 syndicats (28 décembre 2026), et la page le dit.
+ * aucun syndicat (28 décembre 2026).
+ *
+ * **Les syndicats** viennent donc d'ailleurs, et la page le dit :
+ * - le téléphone et le courriel du siège déclarés à BANATIC, dans l'export
+ *   national que l'ingestion lit déjà. Ce registre vieillit : là où l'annuaire
+ *   permet de le contrôler — les intercommunalités —, 893 numéros sur 1 021
+ *   sont les mêmes (87 %) ;
+ * - le site internet que BANATIC ou SINOE (ADEME, pour les déchets) donne ;
+ * - `VERIFIES`, un numéro relevé à la main sur le site de la structure quand
+ *   celui de BANATIC est faux.
+ * L'export contient aussi le nom des présidents : on ne le lit pas.
  *
  * Ce sont des coordonnées d'institutions : une adresse qui nomme une personne
  * n'est pas reprise (`nominative`, dans `acheteurs-contacts.ts`), ni une fiche
@@ -16,12 +26,14 @@
  * Lancé seul — `npx tsx scripts/contacts-emettre.ts` —, il réécrit
  * `public/territoires/contacts.json`.
  */
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { spawn } from 'node:child_process';
+import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COLLECTIVITES_SIRENS } from '../src/modele/collectivites-sirens.ts';
 import type { ContactStructure } from '../src/modele/contacts.ts';
 import { ANNUAIRE, nominative, prenomsConnus } from './acheteurs-contacts.ts';
+import { acteursSinoe } from './dechets-collecte-emettre.ts';
 import { indisponible } from './echecs.ts';
 import { adresseWeb, horaires } from './mairies-emettre.ts';
 import { telechargerSiAbsent } from './par-departement.ts';
@@ -65,12 +77,80 @@ export const telephone = (t: string) => {
   return /^0\d{9}$/.test(n) ? n.replace(/(\d{2})(?=\d)/g, '$1 ') : t;
 };
 
+/**
+ * Un numéro relevé sur le site de la structure, qui remplace celui de BANATIC.
+ * Chaque ligne dit où et quand il a été lu.
+ */
+const VERIFIES: Record<string, { tel: string }> = {
+  // SICTOM Sud-Allier : https://www.sictomsudallier.fr/, lu le 28 décembre 2026.
+  '250300050': { tel: '04 70 45 51 67' },
+};
+
+/**
+ * Dans BANATIC, l'adresse est parfois celle d'un agent, sans prénom que le
+ * filtre commun reconnaisse (« j.martin@… ») : on ne garde que celle qui
+ * commence par un mot d'institution.
+ */
+const INSTITUTION =
+  /^(mairie|commune|ville|contact|accueil|secretariat|info|courrier|direction|administration|finances|comptabilite|syndicat|synd|bureau|service|eau|ecole|college|dechets|sictom|sirtom|smictom|sitom|siaep|siae|siep|siea|sivos|sivom|sivu|sirp|sipr|rpi|smaep|smep|petr|pays|sde\d|sded|sdee|cc[.-]|si[.-]|sie[.-]|sm[.-])[^@]*@/;
+
+/** « www.sictom.fr » → « http://www.sictom.fr » : les deux registres écrivent l'adresse sans protocole. */
+const complete = (u: string) => (!u || /^https?:\/\//i.test(u) ? u : `http://${u}`);
+
+/** Le siège de chaque groupement, tel qu'il l'a déclaré à BANATIC. */
+interface Siege {
+  nom: string;
+  tel: string;
+  courriel: string;
+  site: string;
+}
+
+/** L'export national de BANATIC : 1,4 Go de XML, lus en flux, une ligne par membre d'un groupement. */
+async function siegesBanatic(chemin: string): Promise<Map<string, Siege>> {
+  const flux = spawn('unzip', ['-p', chemin, 'xl/worksheets/sheet1.xml']);
+  const fini = new Promise<void>((ok, ko) => {
+    flux.on('error', () => ko(new Error('« unzip » est requis pour lire l’export BANATIC')));
+    flux.on('close', () => ok());
+  });
+  const clair = (t: string) =>
+    t.replace(/&#0?39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  const cellule = (ligne: string, colonne: string) => {
+    const m = new RegExp(`<c r="${colonne}\\d+"[^>]*>(?:<is>)?<(?:t|v)[^>]*>([^<]*)<`).exec(ligne);
+    return m ? clair(m[1]) : '';
+  };
+  const col: Record<string, string> = {};
+  const sieges = new Map<string, Siege>();
+  let reste = '';
+  for await (const morceau of flux.stdout.setEncoding('utf8')) {
+    const rangees = (reste + (morceau as string)).split('</row>');
+    reste = rangees.pop()!;
+    for (const ligne of rangees) {
+      if (!col.siren) {
+        for (const m of ligne.matchAll(/<c r="([A-Z]+)\d+"[^>]*>(?:<is>)?<(?:t|v)[^>]*>([^<]*)</g)) {
+          const cle = { 'N° SIREN': 'siren', 'Nom du groupement': 'nom', 'Téléphone du siège': 'tel', 'Courriel du siège': 'courriel', 'Site internet du siège': 'site' }[clair(m[2])];
+          if (cle) col[cle] = m[1];
+        }
+        if (Object.keys(col).length < 5) throw new Error('colonnes du siège absentes — l’export a changé de forme');
+        continue;
+      }
+      // Les trente premières colonnes suffisent : la ligne entière en a plus de deux cents.
+      const debut = ligne.slice(0, 6000);
+      const siren = cellule(debut, col.siren);
+      if (!siren || sieges.has(siren)) continue;
+      sieges.set(siren, { nom: cellule(debut, col.nom), tel: cellule(debut, col.tel), courriel: cellule(debut, col.courriel), site: cellule(debut, col.site) });
+    }
+  }
+  await fini;
+  return sieges;
+}
+
 /** L'accueil de la structure, pas une maison départementale ni des archives qui portent son SIREN. */
 const EST_ACCUEIL = /"type_service_local": ?"(epci|cg|cr)"/;
 
 export async function collecterContactsStructures(
   lireJson: (url: string) => Promise<unknown>,
   sortie: string,
+  cache: string,
   dire: (m: string) => void,
 ): Promise<Contacts | null> {
   const fiches = (await lireJson(URL_CONTACTS)) as Fiche[];
@@ -103,6 +183,8 @@ export async function collecterContactsStructures(
     ];
   }
   const n = Object.keys(c).length;
+  const syndicats = await contactsSyndicats(lireJson, connus, c, prenoms, cache, sortie, dire);
+  Object.assign(c, syndicats);
   if (n < 1000) return indisponible(dire, `Contacts : ${n} structures seulement, on garde l’ingestion précédente.`);
   dire(
     `Contacts : ${n.toLocaleString('fr-FR')} structures, dont ${[...COLLECTIVITES_SIRENS.keys()].filter((s) => c[s]).length} départements et régions ` +
@@ -111,13 +193,53 @@ export async function collecterContactsStructures(
   return { maj: new Date().toISOString().slice(0, 10), c };
 }
 
+/**
+ * Les structures que l'annuaire ne connaît pas. Si BANATIC ou SINOE manquent,
+ * les coordonnées de l'ingestion précédente restent, plutôt que de disparaître.
+ */
+async function contactsSyndicats(
+  lireJson: (url: string) => Promise<unknown>,
+  connus: Set<string>,
+  annuaire: Record<string, ContactStructure>,
+  prenoms: ReturnType<typeof prenomsConnus>,
+  cache: string,
+  sortie: string,
+  dire: (m: string) => void,
+): Promise<Record<string, ContactStructure>> {
+  const r: Record<string, ContactStructure> = {};
+  try {
+    const export_ = join(cache, 'banatic-france.xlsx');
+    if (!existsSync(export_)) throw new Error('l’export national de BANATIC n’est pas dans le cache');
+    const sieges = await siegesBanatic(export_);
+    const sites = new Map((await acteursSinoe(lireJson)).filter((a) => a.siret && a.site_internet_acteur).map((a) => [a.siret!.slice(0, 9), a.site_internet_acteur!]));
+    for (const siren of [...connus].sort()) {
+      if (annuaire[siren]) continue;
+      const s = sieges.get(siren);
+      if (!s) continue;
+      const brut = VERIFIES[siren]?.tel ?? telephone(s.tel);
+      const tel = /^0[1-9]( \d{2}){4}$/.test(brut) ? brut : '';
+      const adresse = /[^\s<>;,]+@[^\s<>;,]+\.[a-z]{2,}/i.exec(s.courriel)?.[0].toLowerCase() ?? '';
+      const courriel = INSTITUTION.test(adresse) && !nominative(adresse, s.nom, prenoms) ? adresse : '';
+      const site = web(complete(s.site)) || web(complete(sites.get(siren) ?? ''));
+      if (tel || courriel || site) r[siren] = [tel, courriel, site, '', '', '', VERIFIES[siren] ? 'site' : 'banatic'];
+    }
+  } catch (e) {
+    dire(`  coordonnées des syndicats : ${(e as Error).message} ; celles de l’ingestion précédente restent.`);
+    const avant = join(sortie, 'contacts.json');
+    if (existsSync(avant)) for (const [siren, x] of Object.entries((JSON.parse(readFileSync(avant, 'utf8')) as Contacts).c)) if (x[6] && !annuaire[siren]) r[siren] = x;
+  }
+  const v = Object.values(r);
+  dire(`Contacts des syndicats : ${v.length.toLocaleString('fr-FR')} sur ${[...connus].filter((s) => !annuaire[s]).length.toLocaleString('fr-FR')}, dont ${v.filter((x) => x[0]).length} téléphones, ${v.filter((x) => x[1]).length} courriels, ${v.filter((x) => x[2]).length} sites.`);
+  return r;
+}
+
 export function ecrireContactsStructures(sortie: string, contacts: Contacts): void {
   writeFileSync(join(sortie, 'contacts.json'), JSON.stringify(contacts));
 }
 
 // Lancé seul.
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const { lireJson, sortie } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
-  const r = await collecterContactsStructures(lireJson, sortie, console.log);
+  const { lireJson, sortie, cache } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
+  const r = await collecterContactsStructures(lireJson, sortie, cache, console.log);
   if (r) ecrireContactsStructures(sortie, r);
 }

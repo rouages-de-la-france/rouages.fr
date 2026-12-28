@@ -15,6 +15,46 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: qui-appeler-eau-dechets
+  date: 2026-12-28
+  genre: page
+  titre: Eau, déchets, qui appeler dans votre commune
+  texte: >-
+    Le registre national nomme souvent plusieurs structures pour la même
+    compétence. Pour l’eau, l’assainissement et la collecte des déchets, la page
+    d’une commune dit maintenant laquelle agit chez vous, d’après SISPEA et
+    SINOE, et donne son numéro. Au Mayet-de-Montagne, l’eau est à Vichy
+    Communauté, les déchets au SICTOM Sud-Allier.
+  lien: /commune/03165#competences
+- id: correction-prix-eau
+  date: 2026-12-28
+  genre: correction
+  titre: Le prix de l’eau revient, et c’est le bon
+  texte: >-
+    Il manquait aux pages des communes depuis fin novembre, sa source ne
+    répondant plus. Il revient avec les prix de 2025, et corrigé : dans plus de
+    5 600 communes, le prix que nous avions retenu était celui d’un service
+    voisin. Il vient désormais du service qui dessert la commune.
+  lien: /commune/03165#exerce-eau-potable
+- id: contacts-syndicats
+  date: 2026-12-28
+  genre: donnees
+  titre: Comment joindre 4 300 syndicats
+  texte: >-
+    Eau, déchets, écoles, énergie : l’annuaire de l’administration ne recense
+    pas les syndicats. Leur téléphone, leur courriel ou leur site viennent
+    maintenant du registre national des intercommunalités. Il est parfois
+    ancien : la page le dit, et renvoie à la mairie si le numéro ne répond pas.
+  lien: /commune/03165#qui-exerce
+- id: flux-votes-prefecture
+  date: 2026-12-28
+  genre: page
+  titre: S’abonner à tout ce qui se passe chez soi
+  texte: >-
+    Le flux d’une commune porte aussi les actes de la préfecture et les votes
+    lus dans les comptes rendus du conseil. « Près de chez moi » y mène, sans
+    compte ni adresse à donner.
+  lien: /pres-de-chez-moi
 - id: declarations-collaborateur-sans-nom
   date: 2026-12-28
   genre: page

@@ -16,7 +16,7 @@
 import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { collecterMarches, ecrireSuitesMarches, ordreDesLots, ordreDesMarches, type Marche } from './marches-emettre.ts';
+import { collecterMarches, couper, ecrireSuitesMarches, nettoyer, ordreDesLots, ordreDesMarches, type Marche } from './marches-emettre.ts';
 
 const ROUGE = '\x1b[31m', VERT = '\x1b[32m', GRIS = '\x1b[90m', RAZ = '\x1b[0m';
 let echecs = 0;
@@ -55,6 +55,15 @@ function ligne(id: string, objet: string, montant: number | null, date: string, 
     marcheinnovant: 'non',
   };
 }
+
+// L'intitulé : l'apostrophe perdue revient devant un mot de la liste, et seulement là ; la coupe tombe entre deux mots.
+for (const [brut, voulu] of [
+  ['Marché dexploitation / dentretien-maintenance', 'Marché d’exploitation / d’entretien-maintenance'],
+  ['PRESTATIONS DINSTALLATIONS DECLAIRAGE PUBLIC', 'PRESTATIONS D’INSTALLATIONS D’ECLAIRAGE PUBLIC'],
+  ['Mission daccompagnement, étude dun réseau', 'Mission d’accompagnement, étude d’un réseau'],
+  ['Travaux à Dun-sur-Auron, cordon de dune, l’entretien', 'Travaux à Dun-sur-Auron, cordon de dune, l’entretien'],
+]) attendre(`« ${brut} »`, nettoyer(brut) === voulu, 'l’apostrophe manque chez l’acheteur', nettoyer(brut));
+attendre('la coupe', couper(`${'mot '.repeat(100)}`, 30) === 'mot mot mot mot mot mot mot…' && couper('court', 30) === 'court', 'entre deux mots, et rien sous la limite', couper(`${'mot '.repeat(100)}`, 30));
 
 // Une consultation en lots, notifiée le même jour, dont deux lots de même
 // montant ; des marchés distincts de même date et de même montant ; un

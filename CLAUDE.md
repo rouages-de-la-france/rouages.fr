@@ -46,6 +46,7 @@ npm run verifier-rattachement  les annonces du BODACC rattachées à la bonne co
 npm run verifier-retraits    une opposition : annonce retirée, sous le nom commercial seul, ou anonyme
 npm run verifier-diffusion   le statut de diffusion des entrepreneurs, relu à l'INSEE
 npm run verifier-marches     les fichiers des marchés, identiques quel que soit l'ordre de lecture
+npm run verifier-communes-temoins  les réponses connues du Mayet-de-Montagne, de Paris, Lyon et Marseille
 npm run verifier-liens       une adresse venue d'un registre ne devient un lien qu'en http(s)
 npm run verifier-ressources  une ressource data.gouv.fr se trouve par son titre, puis par son adresse
 npm run verifier-geo         la projection Lambert 93 et les lecteurs GML et Shapefile
@@ -68,7 +69,9 @@ npm run build                valide puis génère (le build refuse un contenu in
 npm run relire               les fiches encore à vérifier contre leur source
 npm run veille               l'état des sources surveillées
 npm run territoires -- --cache   réingère tout en réutilisant les gros fichiers
-npx tsx scripts/contacts-emettre.ts  téléphone, horaires et site des intercommunalités, départements et régions
+npx tsx scripts/contacts-emettre.ts  téléphone, horaires et site des intercommunalités, départements et régions ; ceux des syndicats, déclarés à BANATIC
+npx tsx scripts/eau-emettre.ts   le service d'eau de chaque commune et son prix (SISPEA)
+npx tsx scripts/dechets-collecte-emettre.ts  qui ramasse les ordures dans chaque commune (SINOE, ADEME)
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)
 npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (DGFiP, budget principal)
 npx tsx scripts/comptes-longs-echelons-emettre.ts  intercommunalités, départements, régions depuis 2007-2008 (DGFiP)
