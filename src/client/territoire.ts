@@ -23,6 +23,8 @@ import {
 
 export { origineVerdict, resumerVerdict, type Verdict };
 export { aplatir, chargerIndex, chercher, classer, normaliser, type CommuneBreve } from './recherche-commune.ts';
+// La mémoire du choix : on ne redemande pas sa commune à chaque visite.
+export { memoriser, memorisee } from './memoire.ts';
 import { chargerIndex, indexCharge, type CommuneBreve } from './recherche-commune.ts';
 
 
@@ -66,7 +68,6 @@ export interface Territoire {
 }
 
 const BASE = '/territoires';
-const CLE_MEMOIRE = 'rouages.commune';
 
 let meta: {
   codes: Record<string, string[]>;
@@ -237,24 +238,4 @@ function assemblerEau(commune: CommuneBreve): ServiceEau | null {
     median: m.prixMedian,
     competence: m.competence,
   };
-}
-
-/* --- mémoire du choix : on ne redemande pas sa commune à chaque visite --- */
-
-export function memoriser(c: CommuneBreve | null): void {
-  try {
-    if (c) localStorage.setItem(CLE_MEMOIRE, JSON.stringify(c));
-    else localStorage.removeItem(CLE_MEMOIRE);
-  } catch {
-    // Navigation privée, stockage refusé : le choix vaut pour la session, c'est tout.
-  }
-}
-
-export function memorisee(): CommuneBreve | null {
-  try {
-    const brut = localStorage.getItem(CLE_MEMOIRE);
-    return brut ? (JSON.parse(brut) as CommuneBreve) : null;
-  } catch {
-    return null;
-  }
 }

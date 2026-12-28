@@ -31,7 +31,7 @@ const tel = (t: string) => `tel:${t.replace(/[^\d+]/g, '')}`;
 const NATURE = { page: 'voir ses messages', site: 'présentation', ios: 'App Store', android: 'Google Play' } as const;
 const applis = [...new Set(mairie.applis.map((a) => a.nom))].map((n) => ({ nom: n || 'une application propre', liens: mairie.applis.filter((a) => a.nom === n) }));
 ---
-<div class="c-mairie">
+<div class="c-mairie" id="mairie">
   <p class="badge">La mairie</p>
   {mairie.adresse && (
     <p class="c-mairie-ligne">

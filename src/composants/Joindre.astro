@@ -1,0 +1,34 @@
+---
+/**
+ * Joindre une institution : téléphone, courriel, site, horaires, d'après
+ * l'annuaire de service-public.fr. `bref` : sur une ligne, sans la source, pour
+ * la liste des structures d'une commune, qui la cite une fois.
+ */
+import type { Contact } from '../modele/contacts.ts';
+
+interface Props {
+  c: Contact;
+  bref?: boolean;
+}
+const { c, bref = false } = Astro.props;
+const domaine = (u: string) => new URL(u).hostname.replace(/^www\./, '');
+const tel = `tel:${c.tel.replace(/[^\d+]/g, '')}`;
+const [annee, mois, jour] = c.maj.split('-');
+---
+<p class:list={['c-mairie-ligne', 'joindre', { 'joindre--bref': bref }]}>
+  {[
+    c.tel && <a href={tel}>{c.tel}</a>,
+    c.courriel && <a href={`mailto:${c.courriel}`}>{c.courriel}</a>,
+    !c.courriel && c.formulaire && <a href={c.formulaire} target="_blank" rel="noopener">formulaire de contact</a>,
+    c.site && <a href={c.site} target="_blank" rel="noopener">{domaine(c.site)}</a>,
+  ]
+    .filter(Boolean)
+    .map((x, i) => <>{i > 0 && ' · '}{x}</>)}
+</p>
+{!bref && c.horaires && <p class="c-mairie-ligne">{`Accueil ouvert ${c.horaires}.`}</p>}
+{!bref && (
+  <p class="p-source-territoire">
+    {`D’après l’Annuaire de l’administration de service-public.fr, lu le ${jour}/${mois}/${annee}. `}
+    {c.fiche && <><a href={c.fiche} target="_blank" rel="noopener">Sa fiche dans l’annuaire</a>.</>}
+  </p>
+)}

@@ -1948,12 +1948,18 @@ function periodeEurope(d: EuropeDep, code: string): EuropePeriode {
   };
 }
 
+/**
+ * La mairie centrale d'abord : l'annuaire range Paris et Lyon par numéro
+ * d'arrondissement, et « La mairie » de Paris était celle du 10e.
+ */
+const secondaire = (nom: string) => Number(/arrondissement|d[ée]l[ée]guée|annexe/i.test(nom));
+
 function mairies(c: CommuneFiche): Mairies | null {
   const d = mairiesDep.get(c.dep);
   const l = d?.c[c.code];
   if (!d || !l || l.length === 0) return null;
   return {
-    liste: l.map(([nom, site, telephone, courriel, adresse, lat, lon, horaires, precision, fiche, applis]) => ({
+    liste: [...l].sort((a, b) => secondaire(a[0]) - secondaire(b[0])).map(([nom, site, telephone, courriel, adresse, lat, lon, horaires, precision, fiche, applis]) => ({
       nom,
       site: site || null,
       telephone: telephone || null,
@@ -2607,6 +2613,9 @@ function secheresse(c: CommuneFiche): Secheresse | null {
     maj: d.maj,
   };
 }
+
+/** Ce que « Près de chez moi » ajoute au journal, sans assembler toute la page de la commune. */
+export const vieLocale = (c: CommuneFiche) => ({ raa: raa(c), deliberationsLues: deliberationsLues(c), secheresse: secheresse(c) });
 
 export function complementsVie(c: CommuneFiche): ComplementsVie {
   return {

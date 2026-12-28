@@ -1189,6 +1189,10 @@ async function principal() {
   const { collecterMairies, ecrireMairies } = await import('./mairies-emettre.ts');
   const mairies = await tenter('Mairies', () => collecterMairies(lireJson, grise));
   if (mairies) grise(`${ecrireMairies(SORTIE, mairies)} départements de mairies écrits.`);
+  // Comment joindre les intercommunalités, les départements et les régions : le même annuaire.
+  const { collecterContactsStructures, ecrireContactsStructures } = await import('./contacts-emettre.ts');
+  const contacts = await tenter('Contacts des structures', () => collecterContactsStructures(lireJson, SORTIE, grise));
+  if (contacts) ecrireContactsStructures(SORTIE, contacts);
 
   const { collecterRadon, ecrireRadon } = await import('./radon-emettre.ts');
   const radon = await tenter('Potentiel radon', () => collecterRadon(enCache('Zonage radon (1 Mo)'), CACHE, grise));

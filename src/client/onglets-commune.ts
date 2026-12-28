@@ -6,12 +6,10 @@
  * famille — `familles-commune` dit laquelle, et un bloc qui n'y figure pas
  * suit celle du bloc qui le précède — et un seul onglet est montré à la fois.
  *
- * Chaque bloc est une boîte qui ne montre d'abord que son premier constat ; le
- * reste se déplie par le bouton du pied de la boîte, qui dit ce qu'il cache
- * (`modele/details-blocs.ts`), et s'ouvre seul quand une recherche ou un lien
- * y mène. Ce qui se déplie avec le bloc ne se replie pas une seconde fois.
- * « Tout déplier » et « Tout replier », en tête de chaque onglet, valent pour
- * tous les onglets, et le choix est gardé d'une commune à l'autre.
+ * Chaque bloc est une boîte qui ne montre d'abord que son premier constat
+ * (`blocs.ts`, partagé avec les pages des autres échelons) ; le reste s'ouvre
+ * seul quand une recherche ou un lien y mène. « Tout déplier » et « Tout
+ * replier », en tête de chaque onglet, valent pour tous les onglets.
  *
  * Un lien vers un bloc (`#risques`), depuis le sommaire, « L'essentiel » ou
  * une adresse partagée, ouvre l'onglet qui le contient avant d'y descendre.
@@ -21,9 +19,10 @@
  * majuscules : les visiteurs connaissent rarement Ctrl+F, et Ctrl+F ne voit
  * pas ce qu'un onglet cache.
  */
-import { libelleDuDetail } from '../modele/details-blocs.ts';
 import { equivalents } from '../modele/synonymes.ts';
+import { auDefilement, brancherTout, replierBlocs, situerSommaire } from './blocs.ts';
 import { compter } from './mesure.ts';
+import { nomDuBloc } from './recherche.ts';
 
 const conteneur = document.querySelector<HTMLElement>('[data-onglets]');
 const carte = document.getElementById('familles-commune');
@@ -60,115 +59,9 @@ if (conteneur && carte) {
   }
   const familleDuBloc = (el: Element) => blocs.find((b) => b.section.contains(el))?.famille;
 
-  // Un constat par bloc, le détail sur demande. Sous le titre reste le premier
-  // élément qui dit quelque chose — « Sources et méthode » et les intertitres
-  // ne comptent pas —, et d'une longue liste ses trois premières lignes ; le
-  // reste se replie derrière un bouton. Rien n'est retiré de la page : la
-  // recherche y lit toujours, et y conduire déplie.
-  const NEUTRES = 'details.sm, script, style, h3, h4';
-  const LIGNES = 3;
-  type Pli = { bouton: HTMLButtonElement; caches: HTMLElement[]; suite: HTMLElement; section: HTMLElement; titre: string; quoi: string };
-  const pliDe = new Map<Element, Pli>();
-  const longueur = (els: Element[]) =>
-    els.filter((e) => !e.matches('details.sm, script')).reduce((n, e) => n + (e.textContent?.trim().length ?? 0), 0);
-  let numero = 0;
-  for (const { section, famille } of blocs) {
-    if (famille === 'apercu') continue;
-    const enfants = [...section.children].filter((e) => !e.matches('h2')) as HTMLElement[];
-    const premier = enfants.findIndex((e) => !e.matches(NEUTRES));
-    if (premier === -1) continue;
-    const tete = enfants[premier];
-    const reste = enfants.slice(premier + 1);
-    const lignes = tete.matches('ul, ol, dl') ? ([...tete.children] as HTMLElement[]).slice(LIGNES) : [];
-    const lignesCachees = lignes.length > 1 ? lignes : [];
-    // Ne replier que ce qui en vaut la peine : un encadré de sources seul, ou deux lignes, restent.
-    if (longueur(reste) + longueur(lignesCachees) < 250) continue;
-    const suite = document.createElement('div');
-    suite.className = 'c-bloc-suite';
-    suite.id = `${section.id || 'bloc'}-suite-${++numero}`;
-    const bouton = document.createElement('button');
-    bouton.type = 'button';
-    bouton.className = 'c-bloc-deplier';
-    bouton.setAttribute('aria-controls', suite.id);
-    bouton.append(document.createElement('span'));
-    // Au pied de la boîte, après le détail : au même endroit pour replier que
-    // pour déplier, sans remonter.
-    tete.after(suite);
-    suite.append(...reste);
-    section.append(bouton);
-    // Un seul repli par bloc : qui a demandé le détail voit tout, sans
-    // avoir à rouvrir une liste repliée dedans. Restent fermés les encadrés de
-    // sources, les tableaux qui doublent un graphique, et ce qui le demande
-    // (`data-replie`).
-    for (const d of suite.querySelectorAll<HTMLDetailsElement>(':scope > details:not(.sm):not(.pyr-tableau):not([data-replie])')) d.open = true;
-    // Les lignes de la première liste, ou du premier tableau, du détail.
-    const liste = reste.find((e) => e.matches('ul, ol') || e.querySelector('tbody'));
-    const listees = liste ? (liste.matches('ul, ol') ? liste.children.length : liste.querySelectorAll('tbody tr').length) : 0;
-    const pli: Pli = {
-      bouton, suite, section, caches: [suite, ...lignesCachees],
-      titre: section.querySelector('h2')?.textContent?.trim() ?? '',
-      quoi: libelleDuDetail(section.id, tete.textContent ?? '', listees, lignesCachees.length),
-    };
-    for (const e of pli.caches) {
-      pliDe.set(e, pli);
-      e.classList.add('c-pli-cache');
-    }
-    suite.tabIndex = -1;
-    bouton.addEventListener('click', () => {
-      const ouvrir = bouton.getAttribute('aria-expanded') !== 'true';
-      if (ouvrir) {
-        deplier(pli, true);
-        // Le détail s'ouvre au-dessus du bouton : le clavier et le lecteur d'écran y reprennent.
-        if (reste.length) suite.focus({ preventScroll: true });
-      } else enPlace(bouton, () => deplier(pli, false));
-    });
-    deplier(pli, false);
-  }
-
-  function deplier(pli: Pli, ouvrir: boolean) {
-    for (const e of pli.caches) e.hidden = !ouvrir;
-    const libelle = ouvrir ? 'Replier' : pli.quoi;
-    pli.bouton.setAttribute('aria-expanded', String(ouvrir));
-    pli.bouton.firstElementChild!.textContent = libelle;
-    if (pli.titre) pli.bouton.setAttribute('aria-label', `${libelle} — ${pli.titre}`);
-    pli.section.classList.toggle('c-bloc-ouvert', ouvrir);
-  }
-
-  /**
-   * Fait un changement qui raccourcit ou allonge la page en gardant un élément
-   * à la même hauteur de l'écran : replier un long bloc ne perd pas le lecteur.
-   */
-  function enPlace(repere: Element, faire: () => void) {
-    const avant = repere.getBoundingClientRect().top;
-    document.documentElement.style.overflowAnchor = 'none';
-    faire();
-    scrollBy({ top: repere.getBoundingClientRect().top - avant, behavior: 'instant' });
-    requestAnimationFrame(() => document.documentElement.style.removeProperty('overflow-anchor'));
-  }
-
-  // « Tout déplier », « Tout replier » : pour tous les onglets, et retenu dans
-  // ce navigateur. Replier est l'état ordinaire : le demander efface le choix.
-  const CLE_BLOCS = 'rouages:blocs';
-  const plis = [...new Set(pliDe.values())];
-  const tout = document.querySelector<HTMLElement>('[data-tout]');
-  tout?.addEventListener('click', (e) => {
-    const b = (e.target as Element).closest<HTMLButtonElement>('button[data-tout-ouvrir]');
-    if (!b) return;
-    const ouvrir = b.dataset.toutOuvrir === 'oui';
-    enPlace(b, () => plis.forEach((p) => deplier(p, ouvrir)));
-    try {
-      if (ouvrir) localStorage.setItem(CLE_BLOCS, 'deplies');
-      else localStorage.removeItem(CLE_BLOCS);
-    } catch {
-      // Sans stockage, le choix vaut pour cette page.
-    }
-    tout.querySelector('[data-tout-dit]')!.textContent = ouvrir ? 'Tous les blocs sont dépliés.' : 'Tous les blocs sont repliés.';
-  });
-  try {
-    if (localStorage.getItem(CLE_BLOCS) === 'deplies') plis.forEach((p) => deplier(p, true));
-  } catch {
-    // Pas de stockage : tout reste replié.
-  }
+  // Un constat par bloc, le détail sur demande (`blocs.ts`).
+  const { plis, pliDe, deplier } = replierBlocs(blocs.filter((b) => b.famille !== 'apercu').map((b) => b.section));
+  const tout = brancherTout(plis);
 
   const suivants = document.querySelector<HTMLElement>('[data-suivants]');
 
@@ -207,24 +100,7 @@ if (conteneur && carte) {
     situer();
   }
 
-  /** La rubrique en cours de lecture, marquée dans le sommaire. */
-  function situer() {
-    if (!sommaire || sommaire.hidden) return;
-    const seuil = conteneur!.getBoundingClientRect().bottom + innerHeight * 0.2;
-    let lu = '';
-    for (const { section } of blocs) if (!section.hidden && section.id && section.getBoundingClientRect().top <= seuil) lu = section.id;
-    for (const l of liens) {
-      const ici = !!lu && l.getAttribute('href') === `#${lu}`;
-      if (ici === l.hasAttribute('aria-current')) continue;
-      if (!ici) {
-        l.removeAttribute('aria-current');
-        continue;
-      }
-      l.setAttribute('aria-current', 'true');
-      // Dans la marge, un sommaire plus haut que l'écran suit la lecture.
-      if (sommaire.scrollHeight > sommaire.clientHeight) sommaire.scrollTop = l.offsetTop - sommaire.clientHeight / 2;
-    }
-  }
+  const situer = () => situerSommaire(sommaire, liens, blocs.map((b) => b.section), conteneur!.getBoundingClientRect().bottom);
 
   /** Un onglet s'ouvre par son début, pas au milieu : on revient à la barre si on l'avait dépassée. */
   const seuilOnglets = document.querySelector<HTMLElement>('[data-debut-onglets]');
@@ -264,7 +140,24 @@ if (conteneur && carte) {
       montrer(cible);
       return true;
     }
+    if (id && !cible) direAbsent(id);
     return false;
+  }
+
+  /**
+   * La recherche mène à une rubrique que cette commune n'a pas : le dire,
+   * plutôt que d'ouvrir la page sur autre chose sans un mot.
+   */
+  function direAbsent(id: string) {
+    if (!/^[a-z][a-z0-9-]*$/.test(id) || document.querySelector('.c-sujet-absent') || id === 'en-30-secondes') return;
+    void nomDuBloc(id).then((nom) => {
+      if (!nom) return;
+      const p = document.createElement('p');
+      p.className = 'c-sujet-absent';
+      p.setAttribute('role', 'status');
+      p.textContent = `« ${nom} » : rien sur cette page. Les données publiques n’en disent rien pour cette commune, ou elle n’en a pas.`;
+      conteneur!.after(p);
+    });
   }
 
   conteneur.hidden = false;
@@ -299,13 +192,7 @@ if (conteneur && carte) {
     history.replaceState(null, '', location.pathname + location.search);
   });
 
-  let trame = 0;
-  addEventListener('scroll', () => {
-    trame ||= requestAnimationFrame(() => {
-      trame = 0;
-      situer();
-    });
-  }, { passive: true });
+  auDefilement(situer);
 
   // Tout lien interne vers un bloc : sommaire, « L'essentiel », liens dans le texte.
   document.addEventListener('click', (e) => {

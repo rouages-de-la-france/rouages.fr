@@ -1,5 +1,5 @@
 /**
- * Vérifie le classement de la recherche de communes, sur l'index réel.
+ * Vérifie le classement de la recherche, sur l'index réel : les communes, puis les sujets.
  *
  * Une régression de tri ne se voit pas : le champ répond, la liste s'affiche, et
  * elle propose la mauvaise commune. Or plus d'une commune sur dix porte un nom
@@ -9,7 +9,11 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { classer, type CommuneBreve } from '../src/client/recherche-commune.ts';
+import { composer, type CommuneConnue } from '../src/client/recherche.ts';
 import { RACINE } from '../src/modele/graphe.ts';
+import { sujetsDuSite } from '../src/modele/sujets.ts';
+import { synonymesDuSite } from '../src/modele/synonymes-du-site.ts';
+import type { TerritoireAutre } from '../src/pages/territoires-autres.json.ts';
 
 const brut = JSON.parse(
   readFileSync(join(RACINE, 'public', 'territoires', 'index.json'), 'utf8'),
@@ -73,6 +77,46 @@ attendre('ST ETIENNE', '42218', "« St » vaut « Saint »");
 attendre('Ste Colombe', '69189', "« Ste » vaut « Sainte », et la plus peuplée passe devant");
 attendre('saint-etienne', '42218', 'sans accent ni casse, on trouve quand même');
 attendre('Ajaccio', '2A004', 'un code INSEE non numérique reste géré');
+
+// --- les sujets -----------------------------------------------------------
+// Le champ de l'en-tête comprend aussi « poubelle » ou « passeport ». Ce qui
+// ne doit pas bouger : un sujet nommé passe devant les communes qui le
+// contiennent, et un nom de commune reste une commune.
+const LE_MAYET: CommuneConnue = { code: '03165', nom: 'Le Mayet-de-Montagne' };
+const autres: TerritoireAutre[] = [
+  ['departement', 'Allier', '/departement/03', 'Département · 03', 0],
+  ['interco', 'CA Vichy Communauté', '/intercommunalite/200071363', "Communauté d'agglomération", 83990],
+];
+const donnees = { index, autres, sujets: sujetsDuSite(), synonymes: synonymesDuSite() };
+
+/** `commune` nulle : le visiteur n'en a pas choisi. */
+function attendreLien(requete: string, attendu: string, commune: CommuneConnue | null, pourquoi: string) {
+  const trouve = composer(requete, donnees, commune)[0];
+  const ok = trouve?.lien === attendu;
+  if (!ok) echecs++;
+  console.log(
+    `${ok ? VERT + '  ok  ' : ROUGE + 'ÉCHEC '}${RAZ}« ${requete} » → ${trouve ? `${trouve.nom} (${trouve.lien})` : 'rien'}\n      ${GRIS}${pourquoi}${RAZ}`,
+  );
+}
+function attendreAbsent(requete: string, code: string, pourquoi: string) {
+  const ok = !composer(requete, donnees, null).some((p) => p.lien === `/commune/${code}`);
+  if (!ok) echecs++;
+  console.log(`${ok ? VERT + '  ok  ' : ROUGE + 'ÉCHEC '}${RAZ}« ${requete} » ne propose pas ${code}\n      ${GRIS}${pourquoi}${RAZ}`);
+}
+
+attendreLien('poubelle', '/commune/03165#exerce-dechets-menagers', LE_MAYET, 'la commune est connue : droit à la réponse locale');
+attendreLien('qui ramasse mes poubelles ?', '/commune/03165#exerce-dechets-menagers', LE_MAYET, 'une question entière se comprend');
+attendreLien('poubelles', '/n/dechets-menagers', null, 'sans commune choisie : la fiche, qui la demande');
+attendreLien('cantine', '/chez-moi?sujet=cantines', null, 'une rubrique sans fiche : choisir sa commune d’abord');
+attendreLien('Permis de construire', '/n/permis-de-construire', null, 'la démarche avant la compétence');
+attendreLien('comment refaire mon passeport', 'https://www.service-public.gouv.fr/particuliers/vosdroits/N360', LE_MAYET, 'hors du site : la fiche officielle');
+attendreLien('docteur', '/commune/03165#sante', LE_MAYET, 'un synonyme de contenu/synonymes.yaml');
+attendreLien('eau', '/commune/03165#exerce-eau-potable', LE_MAYET, 'un sujet entier avant Eaubonne');
+attendreLien('Allier', '/departement/03', null, 'le département avant la commune des Hautes-Pyrénées');
+attendreLien('03250', '/commune/03165', null, 'un code postal n’est jamais un sujet');
+attendreLien('Le Mayet-de-Montagne', '/commune/03165', null, 'un nom de commune reste une commune');
+attendreLien('cant', '/commune/76157', null, 'un nom commencé reste une commune (Canteleu)');
+attendreAbsent('rsa', '78646', '« rsa » est au milieu de « Versailles » : ce n’est pas ce qu’on cherche');
 
 console.log(
   echecs === 0

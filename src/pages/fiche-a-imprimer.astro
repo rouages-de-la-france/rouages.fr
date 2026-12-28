@@ -1,0 +1,32 @@
+---
+/**
+ * Une commune sur une page A4, à imprimer, à afficher, à distribuer. Rien n'y
+ * est recalculé : la page reprend celle de la commune (`src/client/fiche-a-imprimer.ts`).
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+---
+<Base
+  titre="La fiche d’une commune, à imprimer"
+  description="Une commune sur une page A4 : la mairie et ses horaires, ses chiffres, qui exerce quoi et à qui s’adresser. À imprimer, à afficher, à distribuer."
+  section="chez-moi"
+>
+  <div class="page page--etroite page--fiche">
+    <p class="badge">Données de chez moi</p>
+    <h1>La fiche d’une commune, à imprimer</h1>
+    <p class="resume">
+      La mairie et ses horaires, les chiffres de la commune, qui exerce quoi&nbsp;: une page A4, à afficher ou à emporter.
+      Le bouton ouvre l’impression de votre navigateur, qui sait aussi l’enregistrer en PDF.
+    </p>
+    <ChampCommune id="fiche-champ" etiquette="La commune, ou son code postal" />
+    <p class="fiche-actions" id="fiche-actions" hidden>
+      <button type="button" id="fiche-imprimer">Imprimer</button>
+      <a id="fiche-page" href="/communes">Ouvrir la page de la commune</a>
+    </p>
+    <p class="pres-etat" id="fiche-etat" role="status"></p>
+    <article class="fiche" id="fiche" hidden></article>
+  </div>
+</Base>
+<script>
+  import '../client/fiche-a-imprimer.ts';
+</script>

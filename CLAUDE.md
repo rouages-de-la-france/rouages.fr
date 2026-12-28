@@ -61,13 +61,14 @@ npm run relecture-autorisations  réécrit la fiche de relecture du praticien (d
 npm run verifier-parcelle    le test d'appartenance de la lecture du PLU, sans réseau
 npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (docs/11-…), en lisant le Géoportail
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
-npm run verifier-accessibilite  axe-core sur trente et une pages du build, en clair, en sombre et à 390 px
+npm run verifier-accessibilite  axe-core sur trente-cinq pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)
 npm run relire               les fiches encore à vérifier contre leur source
 npm run veille               l'état des sources surveillées
 npm run territoires -- --cache   réingère tout en réutilisant les gros fichiers
+npx tsx scripts/contacts-emettre.ts  téléphone, horaires et site des intercommunalités, départements et régions
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)
 npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (DGFiP, budget principal)
 npx tsx scripts/comptes-longs-echelons-emettre.ts  intercommunalités, départements, régions depuis 2007-2008 (DGFiP)
@@ -80,7 +81,7 @@ docker compose run --rm sonde    ce que la connexion de la machine joint
 ```
 
 `npm run territoires` dure une quarantaine de minutes et touche plus de trente
-sources — dont quatre-vingt-treize collectes facultatives, isolées : celle qui échoue laisse en
+sources — dont quatre-vingt-quatorze collectes facultatives, isolées : celle qui échoue laisse en
 place les fichiers de l'ingestion précédente plutôt que de tout emporter. Ce qui
 reste fatal, ce sont les référentiels dont dépend la structure du réseau,
 BANATIC et le découpage.

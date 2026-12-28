@@ -1,0 +1,16 @@
+---
+/** Le champ d'une page qui se remplit pour une commune (`src/client/champ-commune.ts`). */
+interface Props {
+  id: string;
+  etiquette: string;
+}
+const { id, etiquette } = Astro.props;
+---
+<div class="cm-champ cm-champ--page">
+  <label for={id}>{etiquette}</label>
+  <input id={id} type="search" placeholder="Le Mayet-de-Montagne, 03250…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls={`${id}-liste`} />
+  <ul id={`${id}-liste`} class="cm-liste" role="listbox" aria-label="Communes trouvées"></ul>
+</div>
+<noscript>
+  <p class="c-vide">Cette page a besoin de JavaScript&nbsp;: elle se remplit dans votre navigateur. Sans lui, <a href="/communes">la page de votre commune</a> dit les mêmes choses.</p>
+</noscript>

@@ -115,6 +115,19 @@ export async function chercher(requete: string, limite = 8): Promise<CommuneBrev
  * cherche la sienne.
  */
 export function classer(liste: CommuneBreve[], requete: string, limite = 8): CommuneBreve[] {
+  return classerAvecRang(liste, requete)
+    .slice(0, limite)
+    .map((r) => r.c);
+}
+
+/**
+ * Le même classement, avec le rang : 0, le nom exact ; 1 et 2, le nom qui
+ * commence ainsi, avec ou sans son article ; 3, le nom qui le contient. La
+ * recherche de l'en-tête s'en sert pour placer les sujets — « rsa » est dans
+ * « Versailles », et ce n'est pas ce qu'on cherchait. Un code postal est
+ * toujours une commune : son rang est 0.
+ */
+export function classerAvecRang(liste: CommuneBreve[], requete: string): { c: CommuneBreve; rang: number }[] {
   const q = normaliser(requete);
   if (q.length < 2) return [];
   const parCode = /^\d{2,5}$/.test(q);
@@ -146,6 +159,5 @@ export function classer(liste: CommuneBreve[], requete: string, limite = 8): Com
         b.c.population - a.c.population ||
         a.c.nom.localeCompare(b.c.nom, 'fr'),
     )
-    .slice(0, limite)
-    .map((r) => r.c);
+    .map((r) => (parCode ? { c: r.c, rang: 0 } : r));
 }

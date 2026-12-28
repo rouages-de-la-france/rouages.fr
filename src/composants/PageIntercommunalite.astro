@@ -14,6 +14,9 @@ import PhotosCommunes from './PhotosCommunes.astro';
 import CarteCommunes from './CarteCommunes.astro';
 import { carteDeCommunes } from '../modele/carte.ts';
 import Base from '../layouts/Base.astro';
+import SommaireBlocs from './SommaireBlocs.astro';
+import Joindre from './Joindre.astro';
+import { contactDuSiren } from '../modele/contacts.ts';
 import ComptesCollectivite from './ComptesCollectivite.astro';
 import ComptesLongsEchelon from './ComptesLongsEchelon.astro';
 import FluxPercus from './commune/FluxPercus.astro';
@@ -100,13 +103,25 @@ if (marches) {
   }
 }
 const rapprochementsMarches = parTitulaire([...rapprochementsParElu.values()].flat());
+const contact = contactDuSiren(e.siren);
+const sommaire: [string, string, unknown][] = [
+  ['joindre', 'La joindre', contact],
+  ['competences', 'Ce qu’elle exerce', competences.length > 0],
+  ['comptes', 'Ses comptes', comptes],
+  ['percu', 'Ce qu’elle perçoit', flux.length > 0],
+  ['marches', 'Ses marchés', marches],
+  ['investissement', 'Les projets subventionnés', investissement],
+  ['zonages', 'Programmes et zonages', zonages],
+  ['petite-enfance', 'Les tout-petits', petiteEnfance],
+  ['communes', 'Ses communes', true],
+];
 ---
 <Base
   titre={e.nom}
   description={`${e.natureLibelle} de ${nf(n)} commune${n > 1 ? 's' : ''} : ce que ses communes lui ont transféré, ce qu’elle encaisse et dépense${annee ? ` en ${annee}` : ''}, et ce qu’elle perçoit.`}
   section="chez-moi"
 >
-  <div class="page page--etroite">
+  <div class="page page--etroite page--blocs page--echelon">
     <p class="badge">
       {e.natureLibelle}
       {uniques.map((c) => (
@@ -127,6 +142,13 @@ const rapprochementsMarches = parTitulaire([...rapprochementsParElu.values()].fl
       />
     )}
 
+    <SommaireBlocs de={deLieu(e.nom)} entrees={sommaire} />
+    {contact && (
+      <section id="joindre">
+        <h2 class="badge">La joindre</h2>
+        <Joindre c={contact} />
+      </section>
+    )}
     {competences.length > 0 && (
       <section id="competences">
         <h2 class="badge">Ce que ses communes lui ont transféré</h2>

@@ -79,11 +79,29 @@ export const DETAILS_BLOCS: Record<string, DetailDeBloc> = {
   journal: { quoi: 'les derniers faits' },
 };
 
+/**
+ * Les mêmes, sur la page d'une intercommunalité, d'un département, d'une
+ * région ou d'un syndicat : quelques rubriques y portent le même identifiant
+ * qu'à la commune sans contenir la même chose.
+ */
+const DETAILS_ECHELONS: Record<string, DetailDeBloc> = {
+  ...DETAILS_BLOCS,
+  comptes: { quoi: 'les recettes et les dépenses' },
+  percu: { quoi: 'le détail, année par année' },
+  marches: { quoi: 'la liste des marchés' },
+  protections: { quoi: 'la comparaison et les noms' },
+  portee: { quoi: 'la comparaison' },
+  secours: { quoi: 'les chiffres des secours' },
+  elus: { quoi: 'tous les élus' },
+  intercommunalites: { quoi: 'toutes les intercommunalités', autres: 'intercommunalités' },
+  communes: { quoi: 'toutes les communes', autres: 'communes' },
+};
+
 const nombre = (n: number) => n.toLocaleString('fr-FR');
 
 /** Le texte du bouton. `visible` : la phrase laissée hors du repli ; `listees`, `cachees` : les lignes comptées. */
-export function libelleDuDetail(id: string, visible: string, listees: number, cachees: number): string {
-  const d = DETAILS_BLOCS[id];
+export function libelleDuDetail(id: string, visible: string, listees: number, cachees: number, table = DETAILS_BLOCS): string {
+  const d = table[id];
   if (!d) return 'Voir le détail';
   if (d.autres && cachees > 1) return `Voir les ${nombre(cachees)} autres ${d.autres}`;
   // Le total est le premier nombre de la phrase, ou celui qui précède le nom
@@ -95,3 +113,6 @@ export function libelleDuDetail(id: string, visible: string, listees: number, ca
   }
   return `Voir ${d.quoi}`;
 }
+
+export const detailDesEchelons = (id: string, visible: string, listees: number, cachees: number) =>
+  libelleDuDetail(id, visible, listees, cachees, DETAILS_ECHELONS);

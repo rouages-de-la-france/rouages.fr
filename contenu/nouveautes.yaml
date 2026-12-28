@@ -15,6 +15,64 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: correction-mairie-centrale
+  date: 2026-12-28
+  genre: correction
+  titre: La mairie de Paris n’est pas celle du 10e
+  texte: >-
+    Dans les villes à plusieurs mairies, la page donnait parfois en tête une
+    mairie d’arrondissement, annexe ou déléguée : le 10e à Paris, le 1er à
+    Lyon. C’est maintenant la mairie centrale, les autres à la suite.
+  lien: /commune/75056
+- id: recherche-questions
+  date: 2026-12-28
+  genre: page
+  titre: La recherche comprend les questions
+  texte: >-
+    En haut de chaque page, tapez « cantine », « qui ramasse mes poubelles ? »
+    ou « permis de construire » : la recherche propose les rubriques, les
+    fiches, les démarches et les simulateurs, et plus seulement les communes.
+    Si vous avez dit quelle est votre commune, par le bouton « C’est ma
+    commune » de sa page, elle mène droit à la réponse locale.
+  lien: /chez-moi
+- id: a-qui-s-adresser
+  date: 2026-12-28
+  genre: donnees
+  titre: À qui s’adresser, compétence par compétence
+  texte: >-
+    La page d’une commune disait qui s’occupe de l’eau ou des transports ; elle
+    donne maintenant le numéro à appeler et la démarche à faire. Le téléphone,
+    le courriel, le site et les horaires des intercommunalités, des
+    départements et des régions viennent de l’annuaire de service-public.fr,
+    et sont aussi en tête de leurs pages. Cet annuaire n’a pas de fiche pour
+    les syndicats : la page le dit et renvoie à la mairie.
+  lien: /commune/03165#competences
+- id: pres-de-chez-moi
+  date: 2026-12-28
+  genre: page
+  titre: Que se passe-t-il près de chez moi ?
+  texte: >-
+    Une page réunit, par date, les faits des six derniers mois dans une commune
+    et les structures dont elle dépend : votes du conseil, arrêtés de la
+    préfecture, marchés, associations, restrictions d’eau. Elle dit aussi ce
+    qui manque, quand la commune ou la préfecture n’est pas lue.
+  lien: /pres-de-chez-moi
+- id: fiche-a-imprimer
+  date: 2026-12-28
+  genre: page
+  titre: La fiche d’une commune, sur une page à imprimer
+  texte: >-
+    La mairie et ses horaires, les chiffres essentiels, qui exerce quoi : une
+    page A4 par commune, à afficher ou à distribuer.
+  lien: /fiche-a-imprimer
+- id: echelons-en-boites
+  date: 2026-12-28
+  genre: page
+  titre: Intercommunalités, départements, régions et syndicats, plus faciles à parcourir
+  texte: >-
+    Leurs pages ont maintenant un sommaire, des rubriques qui se déplient, et
+    « Tout déplier » et « Tout replier », comme celles des communes.
+  lien: /departement/03
 - id: commune-blocs-en-boites
   date: 2026-12-28
   genre: page
