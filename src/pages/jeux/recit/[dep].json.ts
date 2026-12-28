@@ -10,16 +10,16 @@
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { parDepartement } from '../../../modele/fiche-commune.ts';
-import { communes, metaTerritoires } from '../../../modele/territoires.ts';
+import type { EauDep } from '../../../modele/service-eau.ts';
+import { communes } from '../../../modele/territoires.ts';
 
 type EtatCivil = { annees: number[]; c: Record<string, [(number | null)[], (number | null)[]]> };
 type Associations = { c: Record<string, { e?: number }> };
 type Elections = { scrutin: string; c: Record<string, { t1?: { inscrits: number; votants: number } }> };
-type Eau = { annee: number; c: Record<string, [number | null, ...unknown[]]> };
 const etatCivil = parDepartement<EtatCivil>('etat-civil');
 const associations = parDepartement<Associations>('associations');
 const elections = parDepartement<Elections>('elections');
-const eau = parDepartement<Eau>('eau');
+const eau = parDepartement<EauDep>('eau');
 
 export const getStaticPaths: GetStaticPaths = () => {
   const filtre = process.env.ROUAGES_DEPS?.split(',').map((d) => d.trim()).filter(Boolean);
@@ -33,7 +33,6 @@ export const GET: APIRoute = ({ params }) => {
   const as = associations.get(dep);
   const el = elections.get(dep);
   const ea = eau.get(dep);
-  const m = metaTerritoires() as { eau?: { prixMedian?: number } } | null;
   const derniere = ec ? ec.annees.length - 1 : -1;
   const c: Record<string, (number | null)[]> = {};
   for (const x of communes().filter((k) => k.dep === dep)) {
@@ -44,14 +43,15 @@ export const GET: APIRoute = ({ params }) => {
       e?.[1][derniere] ?? null,
       as?.c[x.code]?.e ?? null,
       t1 && t1.inscrits > 0 ? Math.round((t1.votants / t1.inscrits) * 1000) / 10 : null,
-      ea?.c[x.code]?.[0] ?? null,
+      // Un prix par commune : celles que plusieurs services se partagent, ou dont le prix date de l'exercice d'avant, sautent la carte.
+      ea && ea.c[x.code]?.[5] === ea.annee && !ea.c[x.code][6] ? ea.c[x.code][0] : null,
     ];
   }
   return new Response(
     JSON.stringify({
       etatCivil: ec ? ec.annees[derniere] : null,
       scrutin: el?.scrutin ?? null,
-      eau: ea ? { annee: ea.annee, mediane: m?.eau?.prixMedian ?? null } : null,
+      eau: ea ? { annee: ea.annee, mediane: ea.medianes[ea.annee] ?? null } : null,
       c,
     }),
     { headers: { 'Content-Type': 'application/json' } },

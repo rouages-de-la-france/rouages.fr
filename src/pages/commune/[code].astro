@@ -65,6 +65,7 @@ import Financeurs from '../../composants/commune/Financeurs.astro';
 import DeclarationElu from '../../composants/DeclarationElu.astro';
 import Joindre from '../../composants/Joindre.astro';
 import { contactCollectivite, contactDuSiren } from '../../modele/contacts.ts';
+import { quiAgit, type QuiAgit } from '../../modele/qui-agit.ts';
 import { DEMARCHES_DES_COMPETENCES } from '../../modele/demarches-des-blocs.ts';
 import Demarches from '../../composants/commune/Demarches.astro';
 import Fiscalite from '../../composants/commune/Fiscalite.astro';
@@ -255,16 +256,28 @@ const region = meta?.regions?.[commune.dep];
 const codeRegion = meta?.codesRegion?.[commune.dep];
 const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`;
 
-// À qui s'adresser : l'accueil de la mairie, et celui de chaque structure que
-// l'annuaire de service-public.fr recense — toutes les intercommunalités, les
-// départements et les régions, aucun syndicat (`scripts/contacts-emettre.ts`).
+// À qui s'adresser : l'accueil de la mairie, celui de l'intercommunalité, du
+// département et de la région d'après l'annuaire de service-public.fr, et celui
+// des syndicats, qu'il ignore, d'après BANATIC (`scripts/contacts-emettre.ts`).
 const contactsStructures = new Map((fiche?.structures ?? []).map((s) => [s.siren, contactDuSiren(s.siren)]));
 const majContacts = [...contactsStructures.values()].find(Boolean)?.maj ?? null;
+const contactsBanatic = [...contactsStructures.values()].some((c) => c?.source === 'banatic');
+const sansContact = (fiche?.structures ?? []).filter((s) => !contactsStructures.get(s.siren));
+/** Qui rend le service ici, quand une source le dit commune par commune. */
+const services = quiAgit(commune, fiche?.structures ?? [], plus.eau, vie.assainissement);
 const telMairie = vie.mairies?.liste[0]?.telephone ?? '';
 type AQui = { avant: string; tel: string; lien: string; texte: string };
 /** Le numéro à appeler pour une compétence, et où sont les autres coordonnées. */
-function aQuiSAdresser(v: Verdict): AQui[] {
+function aQuiSAdresser(v: Verdict, agit?: QuiAgit): AQui[] {
   const mairie = (avant: string): AQui[] => (vie.mairies ? [{ avant, tel: telMairie, lien: '#mairie', texte: 'ses horaires' }] : []);
+  if (agit) {
+    const connus = agit.acteurs.flatMap((a) => {
+      if (a.commune) return mairie('La mairie');
+      const c = contactsStructures.get(a.siren);
+      return c ? [{ avant: a.nom, tel: c.tel, lien: `#joindre-${a.siren}`, texte: 'ses coordonnées' }] : [];
+    });
+    return connus.length ? connus : mairie('Coordonnées non trouvées ; la mairie saura vous orienter');
+  }
   switch (v.etat) {
     case 'communale':
       return mairie('La mairie');
@@ -281,7 +294,7 @@ function aQuiSAdresser(v: Verdict): AQui[] {
         const c = contactsStructures.get(s.siren);
         return c ? [{ avant: s.nom, tel: c.tel, lien: `#joindre-${s.siren}`, texte: 'ses coordonnées' }] : [];
       });
-      return connues.length ? connues : mairie('Structure absente de l’annuaire de l’administration ; la mairie saura vous orienter');
+      return connues.length ? connues : mairie('Coordonnées non trouvées ; la mairie saura vous orienter');
     }
   }
 }
@@ -291,7 +304,13 @@ const lignes = fiche
       .map(([id, v]) => ({
         noeud: nomDe.get(id)!,
         dit: direVerdict(v),
-        contacts: aQuiSAdresser(v),
+        contacts: aQuiSAdresser(v, services.get(id)),
+        agit: services.get(id) ?? null,
+        // Les structures que le registre nomme et qui ne rendent pas ce service ici.
+        aussi:
+          v.etat === 'transferee' || v.etat === 'transferee-par-loi'
+            ? v.structures.filter((s) => !services.get(id)?.acteurs.some((a) => a.siren === s.siren)).map((s) => s.nom)
+            : [],
         demarches: (DEMARCHES_DES_COMPETENCES[id] ?? []).flatMap((d) => {
           const n = nomDe.get(d);
           return n ? [n] : [];
@@ -875,14 +894,21 @@ import Synonymes from '../../composants/Synonymes.astro';
             </li>
           ))}
         </ul>
-        {fiche.structures.some((s) => !contactsStructures.get(s.siren)) && (
+        {contactsBanatic && (
           <p class="mesure c-sans-fiche">
-            Les syndicats n’ont pas de fiche dans l’annuaire de l’administration&nbsp;: {vie.mairies ? <a href="#mairie">la mairie</a> : 'la mairie'} vous dira comment les joindre.
+            Les syndicats n’ont pas de fiche dans l’annuaire de l’administration. Leur numéro est celui qu’ils ont déclaré au registre
+            national des intercommunalités, parfois ancien&nbsp;: s’il ne répond pas, {vie.mairies ? <a href="#mairie">la mairie</a> : 'la mairie'} vous orientera.
+          </p>
+        )}
+        {sansContact.length > 0 && (
+          <p class="mesure c-sans-fiche">
+            {`Nous n’avons pas trouvé les coordonnées de ${sansContact.length > 1 ? 'ces structures' : 'cette structure'} : ${sansContact.map((s) => s.nom).join(', ')}. `}
+            {vie.mairies ? <a href="#mairie">La mairie</a> : 'La mairie'} vous dira comment {sansContact.length > 1 ? 'les' : 'la'} joindre.
           </p>
         )}
         {majContacts && (
           <p class="p-source-territoire">
-            {`Coordonnées : Annuaire de l’administration de service-public.fr, lu le ${majContacts}.`}
+            {`Coordonnées : Annuaire de l’administration de service-public.fr${contactsBanatic ? ' et, pour les syndicats, BANATIC' : ''}, lus le ${majContacts.split('-').reverse().join('/')}.`}
           </p>
         )}
       </section>
@@ -896,8 +922,24 @@ import Synonymes from '../../composants/Synonymes.astro';
             <div id={`exerce-${l.noeud.id}`}>
               <dt><a href={`/n/${l.noeud.id}`}><Glose texte={l.noeud.court} /></a></dt>
               <dd>
-                <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
-                {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
+                {l.agit ? (
+                  <>
+                    <span class="c-verdict">
+                      <strong><Glose texte={l.agit.acteurs.map((a) => (a.commune ? 'la commune' : a.nom)).join(' · ')} /></strong>
+                      {l.agit.mode && `, ${l.agit.mode}`}
+                    </span>
+                    <span class="c-incise">
+                      {`Qui ${l.agit.fait} dans la commune : d’après ${l.agit.source}.`}
+                      {l.aussi.length > 0 && <>{' La compétence est aussi déclarée au registre par '}<Glose texte={l.aussi.join(', ')} />{`, qui ${l.aussi.length > 1 ? 'peuvent' : 'peut'} l’exercer pour une autre partie du service ou du territoire.`}</>}
+                    </span>
+                  </>
+                ) : (
+                  <>
+                    <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
+                    {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
+                    {l.aussi.length > 1 && <span class="c-incise">Le registre en nomme plusieurs, sans dire laquelle agit dans la commune.</span>}
+                  </>
+                )}
                 {l.reserve && <span class="c-reserve">{l.reserve}</span>}
                 {l.contacts.length > 0 && (
                   <span class="c-aqui">
@@ -918,13 +960,13 @@ import Synonymes from '../../composants/Synonymes.astro';
                   // 17 décembre 2026). On nomme ce que le registre déclare, sans
                   // trancher quand deux structures déclarent la même chose.
                   const qui = (code: string) => fiche.structures.filter((s) => s.codes.includes(code)).map((s) => s.nom);
-                  const parts: [string, string[]][] = [['Collecte', qui('2080')], ['Traitement', qui('2085')]];
+                  const parts: [string, string[]][] = [...(l.agit ? [] : [['Collecte', qui('2080')] as [string, string[]]]), ['Traitement', qui('2085')]];
                   if (parts.every(([, n]) => n.length === 0)) return null;
                   return (
                     <span class="c-incise c-dechets-parts">
                       {parts.map(([quoi, noms], i) => (
                         <>{i > 0 && ' · '}<strong>{quoi}</strong>{' : '}{noms.length > 0 ? <Glose texte={noms.join(', ')} /> : 'aucune structure déclarée au registre'}</>
-                      ))}{parts.some(([, n]) => n.length > 1) && <>. Plusieurs structures la déclarent au registre&nbsp;: une intercommunalité peut l’avoir transférée à un syndicat, sur tout ou partie de son territoire.</>}
+                      ))}{parts.some(([, n]) => n.length > 1) && <>. Plusieurs structures {l.agit ? 'le' : 'la'} déclarent au registre&nbsp;: une intercommunalité peut l’avoir {l.agit ? 'transféré' : 'transférée'} à un syndicat, sur tout ou partie de son territoire.</>}
                     </span>
                   );
                 })()}
@@ -945,11 +987,13 @@ import Synonymes from '../../composants/Synonymes.astro';
                   // distribue : c'est le même mètre cube, mais ni le même
                   // exploitant ni le même tarif d'une commune à l'autre.
                   <span class="p-prix-eau">
-                    <span class="p-prix">{`${eau.prix!.toLocaleString('fr-FR')} € / m³`}</span>
+                    <span class="p-prix">{`${eau.prix!.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} € / m³`}</span>
                     <span class="p-prix-detail">
-                      {`TTC en ${eau.annee}, pour 120 m³ · médiane nationale ${eau.median?.toLocaleString('fr-FR')} €` +
-                        (eau.gestion ? ` · ${eau.gestion.toLowerCase()}` : '') +
-                        (eau.operateur ? ` (${eau.operateur})` : '')}
+                      {`TTC en ${eau.annee}, pour 120 m³` +
+                        (eau.median ? ` · médiane nationale ${eau.median.toLocaleString('fr-FR')} €` : '') +
+                        (eau.autres.length > 0
+                          ? ` · service de ${eau.nom} ; ailleurs dans la commune, ${eau.autres.map((a) => `${a.nom} : ${a.prix === null ? 'prix non publié' : `${a.prix.toLocaleString('fr-FR')} €${a.annee !== eau.annee ? ` en ${a.annee}` : ''}`}`).join(', ')}`
+                          : '')}
                     </span>
                   </span>
                 )}
@@ -958,6 +1002,7 @@ import Synonymes from '../../composants/Synonymes.astro';
           ))}
         </dl>
         <p class="p-source-territoire">
+          {services.size > 0 && 'Le service qui agit dans la commune : SISPEA (Office français de la biodiversité) pour l’eau et l’assainissement, SINOE (ADEME) pour les déchets. '}
           D’après les transferts de compétences déclarés à BANATIC ({fiche!.maj}). Une compétence
           exercée sans transfert déclaré — par convention, par exemple — n’y figure pas.
         </p>

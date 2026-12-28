@@ -10,7 +10,7 @@
  */
 import { vieLocale } from './fiche-vie.ts';
 import { FENETRE_MOIS } from './journal.ts';
-import { communes, intercommunalite, journalEntier, lienIntercommunalite } from './territoires.ts';
+import { communes, empreinte, intercommunalite, journalCommune, journalEntier, lienIntercommunalite, type CommuneIndex } from './territoires.ts';
 
 /** Genre (indice), date, intitulé, détail, adresse, auteur (indice, -1 : la commune ou le genre le dit), commune (vide : le groupement entier). */
 export type FaitLocal = [genre: number, date: string, quoi: string, detail: string, url: string, par: number, commune: string];
@@ -44,6 +44,54 @@ function debut(aujourdhui: Date): string {
   return d.toISOString().slice(0, 10);
 }
 
+/** Un fait que le journal ne porte pas : un acte de la préfecture, un vote lu dans un compte rendu. */
+interface FaitLu {
+  /** Stable d'une ingestion à l'autre : c'est l'identité d'une entrée de flux. */
+  cle: string;
+  genre: string;
+  date: string;
+  quoi: string;
+  detail: string;
+  url: string;
+}
+
+/** Ce que Rouages.fr a lu sur la commune en plus du journal, sans ordre ; un acte qui porte sur une personne n'est pas une nouvelle du voisinage. */
+function faitsLus(v: ReturnType<typeof vieLocale>): FaitLu[] {
+  const actes = (v.raa?.actes ?? []).flatMap((a): FaitLu[] => {
+    if (a.nominatif || !a.objet) return [];
+    const date = a.publie || a.date;
+    const nature = a.nature.charAt(0).toUpperCase() + a.nature.slice(1);
+    return [{
+      cle: `raa-${date}-${a.numero}-${a.page}`, genre: GENRE_PREFECTURE, date, quoi: a.objet,
+      detail: [`${nature} n° ${a.numero}`, a.service].filter(Boolean).join(' · '), url: a.url ? `${a.url}#page=${a.page}` : '',
+    }];
+  });
+  const lues = v.deliberationsLues;
+  const votes = (lues?.liste ?? []).map((x): FaitLu => ({
+    cle: `lue-${x.seance}-${x.page}-${empreinte(x.objet)}`, genre: GENRE_CONSEIL, date: x.seance, quoi: x.objet,
+    detail: [RESULTAT[x.resultat], x.famille].filter(Boolean).join(' · '), url: x.url ? `${x.url}#page=${x.page}` : lues!.page,
+  }));
+  return [...actes, ...votes];
+}
+
+/**
+ * Combien d'entrées un flux porte. Quinze du journal couvrent plus d'un mois
+ * dans la commune la plus active, et chacune pèse trois cents octets dans
+ * trente-trois mille flux. Les actes et les votes, que seules quelques communes
+ * ont, viennent en plus : un seul conseil peut voter trente délibérations.
+ */
+const ENTREES_JOURNAL = 15;
+const ENTREES_LUES = 40;
+
+/** Les entrées du flux d'une commune : son journal, les actes de la préfecture et les votes du conseil, du plus récent au plus ancien. */
+export function faitsDuFlux(c: CommuneIndex): (FaitLu & { par: string | null })[] {
+  const lus = faitsLus(vieLocale(c)).filter((f) => /^\d{4}-\d{2}-\d{2}$/.test(f.date));
+  return [
+    ...journalCommune(c, ENTREES_JOURNAL).map((e) => ({ cle: e.cle, genre: e.genre, date: e.date, quoi: e.quoi, detail: e.detail ?? '', url: e.url ?? '', par: e.par })),
+    ...lus.sort((a, b) => b.date.localeCompare(a.date) || a.cle.localeCompare(b.cle)).slice(0, ENTREES_LUES).map((f) => ({ ...f, par: null })),
+  ].sort((a, b) => b.date.localeCompare(a.date));
+}
+
 export function faitsDuDepartement(dep: string, aujourdhui = new Date()): FaitsDuDepartement {
   const depuis = debut(aujourdhui);
   const jour = aujourdhui.toISOString().slice(0, 10);
@@ -73,23 +121,11 @@ export function faitsDuDepartement(dep: string, aujourdhui = new Date()): FaitsD
     }
     const v = vieLocale(c);
     if (v.raa) prefecture = true;
-    for (const a of v.raa?.actes ?? []) {
-      const date = a.publie || a.date;
-      // Un acte qui porte sur une personne n'est pas une nouvelle du voisinage.
-      if (a.nominatif || !a.objet || date < depuis || date > jour) continue;
-      const nature = a.nature.charAt(0).toUpperCase() + a.nature.slice(1);
-      faits.set(`${c.code}-raa-${a.numero}-${a.page}`, [
-        genre(GENRE_PREFECTURE), date, a.objet, [`${nature} n° ${a.numero}`, a.service].filter(Boolean).join(' · '), a.url ? `${a.url}#page=${a.page}` : '', -1, c.code,
-      ]);
+    for (const f of faitsLus(v)) {
+      if (f.date < depuis || f.date > jour) continue;
+      faits.set(`${c.code}-${f.cle}`, [genre(f.genre), f.date, f.quoi, f.detail, f.url, -1, c.code]);
     }
-    const lues = v.deliberationsLues;
-    if (lues?.liste.length) deliberations = true;
-    lues?.liste.forEach((x, i) => {
-      if (x.seance < depuis || x.seance > jour) return;
-      faits.set(`${c.code}-lue-${i}`, [
-        genre(GENRE_CONSEIL), x.seance, x.objet, [RESULTAT[x.resultat], x.famille].filter(Boolean).join(' · '), x.url ? `${x.url}#page=${x.page}` : lues.page, -1, c.code,
-      ]);
-    });
+    if (v.deliberationsLues?.liste.length) deliberations = true;
     const s = v.secheresse;
     if (s) eau = { annee: s.annee, au: s.au };
     const jours: [number, number, number] | null = s && [s.jours.alerte, s.jours.renforcee, s.jours.crise];

@@ -1813,6 +1813,10 @@ a.p-sommaire-lien { text-decoration: none; }
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme='light'])) .carte-communes { --cc-0: #1e2c31; --cc-1: #2a4a55; --cc-2: #3c7085; --cc-3: #5c9cb4; --cc-4: #a3d2e3; }
 }
+.cc-reglages { margin: 0 0 .6rem; }
+.cc-reglages > summary { cursor: pointer; font-size: .84rem; color: var(--encre-douce); padding: .25rem 0; }
+.cc-reglages .cc-choix { margin: .35rem 0 0; }
+.cc-teinte-choisie { color: var(--encre); font-weight: 600; }
 .cc-choix { display: flex; flex-wrap: wrap; gap: .35rem .5rem; border: 0; padding: 0; margin: 0 0 .6rem; font-size: .84rem; }
 .cc-choix label { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .7rem; border: 1px solid var(--trait); border-radius: 999px; background: var(--fond-carte); cursor: pointer; }
 .cc-choix label:has(input:checked) { border-color: var(--accent); background: var(--accent-doux); color: var(--encre); font-weight: 600; }

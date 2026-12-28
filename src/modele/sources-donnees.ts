@@ -361,6 +361,13 @@ const ENTREES: Entree[] = [
 
   // --- Les réseaux ----------------------------------------------------------
   {
+    motif: /SINOE/,
+    liens: [
+      { titre: 'SINOE, les communes desservies par la collecte des déchets (ADEME)', url: 'https://data.ademe.fr/datasets/communes-desservies-par-annee-donnees-publiques' },
+      { titre: 'SINOE, les services de collecte (ADEME)', url: 'https://data.ademe.fr/datasets/liste-des-services-de-collecte-par-annee-donnees-publiques' },
+    ],
+  },
+  {
     motif: /SISPEA|prix de l.eau|services d.eau/i,
     liens: [{ titre: 'SISPEA, les services d’eau et d’assainissement', url: 'https://www.services.eaufrance.fr/' }],
   },

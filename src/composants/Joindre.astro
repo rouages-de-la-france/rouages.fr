@@ -25,10 +25,13 @@ const [annee, mois, jour] = c.maj.split('-');
     .filter(Boolean)
     .map((x, i) => <>{i > 0 && ' · '}{x}</>)}
 </p>
+{!bref && c.source === 'banatic' && c.tel && <p class="c-mairie-ligne">Ce registre vieillit&nbsp;: le numéro peut avoir changé. La mairie d’une commune membre saura vous orienter.</p>}
 {!bref && c.horaires && <p class="c-mairie-ligne">{`Accueil ouvert ${c.horaires}.`}</p>}
 {!bref && (
   <p class="p-source-territoire">
-    {`D’après l’Annuaire de l’administration de service-public.fr, lu le ${jour}/${mois}/${annee}. `}
+    {c.source === 'annuaire' && `D’après l’Annuaire de l’administration de service-public.fr, lu le ${jour}/${mois}/${annee}. `}
+    {c.source === 'banatic' && `D’après ce que la structure a déclaré à BANATIC, le registre national des intercommunalités, lu le ${jour}/${mois}/${annee}. `}
+    {c.source === 'site' && `Numéro relevé sur le site de la structure ; le reste d’après BANATIC et SINOE (ADEME), lus le ${jour}/${mois}/${annee}. `}
     {c.fiche && <><a href={c.fiche} target="_blank" rel="noopener">Sa fiche dans l’annuaire</a>.</>}
   </p>
 )}

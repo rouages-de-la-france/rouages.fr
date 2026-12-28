@@ -73,7 +73,7 @@ const liste = (l: ServiceAssainissement[]) => l.map(gestion).join(' ; ');
     </p>
     <p class="p-strate">
       {'L’eau est distribuée par '}<a href="/n/eau-potable">le service qui en a la compétence</a>
-      {eau.maitreOuvrage ? ` — ${eau.maitreOuvrage}` : ''}
+      {eau.maitreOuvrage ? ` — ${eau.maitreOuvrage}, selon l’agence régionale de santé` : ''}
       {eau.exploitant && eau.exploitant !== eau.maitreOuvrage ? `, exploité par ${eau.exploitant}` : ''}
       {'. Le contrôle, lui, revient à l’'}<a href="/n/ars">agence régionale de santé</a>
       {', que le distributeur doit prévenir, avec le maire, au premier dépassement d’une limite.'}

@@ -28,7 +28,7 @@ import { fileURLToPath } from 'node:url';
 import { indisponible } from './echecs.ts';
 import { communeDe, ecrireParDepartement, reportsDuDecoupage, telechargerSiAbsent } from './par-departement.ts';
 
-const ADRESSE = (service: Service, annee: number) =>
+const ADRESSE = (service: Service | 'AEP', annee: number) =>
   `https://www.services.eaufrance.fr/documents/serviceMembers/CompositionCommunaleServices_${service}_${annee}.zip`;
 
 export const SERVICES = ['AC', 'ANC'] as const;
@@ -60,14 +60,15 @@ export function dateTableur(v: unknown): string {
   return /^\d{4}-\d{2}-\d{2}/.test(s) ? s.slice(0, 10) : '';
 }
 
-const texte = (v: unknown) => {
+export const texte = (v: unknown) => {
   const s = String(v ?? '').trim();
   return s === '-' ? '' : s;
 };
 
-async function classeur(archive: string): Promise<Buffer> {
+/** Le classeur contenu dans une archive de SISPEA. */
+export async function classeur(archive: string, nom = '*.xlsx'): Promise<Buffer> {
   return new Promise<Buffer>((ok, ko) => {
-    const p = spawn('unzip', ['-p', archive, '*.xlsx']);
+    const p = spawn('unzip', ['-p', archive, nom]);
     const morceaux: Buffer[] = [];
     p.stdout.on('data', (b: Buffer) => morceaux.push(b));
     p.on('error', () => ko(new Error('« unzip » est requis pour lire l’archive de SISPEA')));
@@ -75,82 +76,117 @@ async function classeur(archive: string): Promise<Buffer> {
   });
 }
 
+/** Une ligne de la composition communale : une commune, un service qui la dessert. */
+export interface LigneComposition {
+  code: string;
+  adhesion: string;
+  entite: string;
+  idEntite: string;
+  collectivite: string;
+  siren: string;
+  /** Pour l'eau potable : le service distribue, et ne fait pas que produire ou transporter. */
+  distribution: boolean;
+  mode: string;
+  statut: string;
+  operateur: string;
+  debut: string;
+  fin: string;
+}
+
+/** L'exercice le plus récent publié : l'année en cours n'y est pas toujours. */
+export async function composition(
+  service: Service | 'AEP',
+  telecharger: (url: string, vers: string) => Promise<void>,
+  cache: string,
+  dire: (m: string) => void,
+): Promise<{ annee: number; lignes: LigneComposition[] } | null> {
+  const XLSX = await import('xlsx');
+  const { actuelles, reports } = reportsDuDecoupage();
+  const cetteAnnee = new Date().getUTCFullYear();
+  for (let annee = cetteAnnee; annee >= cetteAnnee - 3; annee--) {
+    const archive = join(cache, `sispea-composition-${service.toLowerCase()}-${annee}.zip`);
+    try {
+      // Un exercice pas encore publié répond 500 : une seule requête pour le savoir, sans
+      // les huit essais du téléchargeur, qui chargeraient le serveur pour rien.
+      const tete = await fetch(ADRESSE(service, annee), { method: 'HEAD', signal: AbortSignal.timeout(30_000) }).catch(() => null);
+      if (!tete?.ok) continue;
+      await telecharger(ADRESSE(service, annee), archive);
+      const wb = XLSX.read(await classeur(archive), { type: 'buffer' });
+      const brutes = XLSX.utils.sheet_to_json<unknown[]>(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true });
+      if (brutes.length <= 1000) continue;
+      const entete = (brutes[0] as unknown[]).map((h) => String(h ?? '').trim());
+      const c = {
+        insee: 'Code INSEE de la commune adhérente',
+        adhesion: "Type d'adhésion",
+        entite: "Nom de l'entité de gestion à laquelle la commune adhère",
+        idEntite: "Identifiant SISPEA de l'entité de gestion à laquelle la commune adhère",
+        collectivite: "Nom de la collectivité de l'entité de gestion à laquelle la commune adhère",
+        siren: 'N° SIREN',
+        mode: 'Type du mode de gestion',
+        statut: "Statut de l'opérateur",
+        operateur: "Nom de l'opérateur",
+        debut: 'Date de début du mode de gestion',
+        fin: 'Date de fin du mode de gestion',
+        ...(service === 'AEP' ? { distribution: 'Distribution' } : {}),
+      };
+      const col = Object.fromEntries(Object.entries(c).map(([n, titre]) => [n, entete.indexOf(titre)])) as Record<keyof typeof c | 'distribution', number>;
+      const manquantes = Object.entries(col).filter(([, i]) => i < 0).map(([n]) => n);
+      if (manquantes.length) {
+        dire(`  SISPEA ${service} ${annee} : colonnes absentes (${manquantes.join(', ')}) — le fichier a changé de forme.`);
+        continue;
+      }
+      const lignes: LigneComposition[] = [];
+      for (const l of brutes.slice(1)) {
+        const brut = String(l[col.insee] ?? '').trim().padStart(5, '0');
+        if (!/^[0-9AB]{5}$/.test(brut)) continue;
+        const code = communeDe(actuelles.has(brut) ? brut : (reports.get(brut) ?? ''));
+        if (!code) continue;
+        lignes.push({
+          code,
+          adhesion: texte(l[col.adhesion]),
+          entite: texte(l[col.entite]),
+          idEntite: texte(l[col.idEntite]),
+          collectivite: texte(l[col.collectivite]),
+          siren: String(l[col.siren] ?? '').replace(/\D/g, ''),
+          distribution: service !== 'AEP' || texte(l[col.distribution]) === 'Oui',
+          mode: texte(l[col.mode]),
+          statut: texte(l[col.statut]),
+          operateur: texte(l[col.operateur]),
+          debut: dateTableur(l[col.debut]),
+          fin: dateTableur(l[col.fin]),
+        });
+      }
+      return { annee, lignes };
+    } catch (e) {
+      // L'exercice suivant, plus ancien.
+      dire(`  SISPEA ${service} ${annee} : ${(e as Error).message}`);
+    }
+  }
+  return null;
+}
+
 export async function collecterAssainissement(
   telecharger: (url: string, vers: string) => Promise<void>,
   cache: string,
   dire: (m: string) => void,
 ): Promise<Assainissement | null> {
-  const XLSX = await import('xlsx');
-  const { actuelles, reports } = reportsDuDecoupage();
   const communes = new Map<string, [ServiceCommune[], ServiceCommune[]]>();
   const exercices = {} as Record<Service, number>;
-  const cetteAnnee = new Date().getUTCFullYear();
 
   for (const [rang, service] of SERVICES.entries()) {
-    // L'exercice le plus récent publié : l'année en cours n'y est pas toujours.
-    let lu: { annee: number; lignes: unknown[][] } | null = null;
-    for (let annee = cetteAnnee; annee >= cetteAnnee - 3 && !lu; annee--) {
-      const archive = join(cache, `sispea-composition-${service.toLowerCase()}-${annee}.zip`);
-      try {
-        // Un exercice pas encore publié répond 500 : une seule requête pour le savoir, sans
-        // les huit essais du téléchargeur, qui chargeraient le serveur pour rien.
-        const tete = await fetch(ADRESSE(service, annee), { method: 'HEAD', signal: AbortSignal.timeout(30_000) }).catch(() => null);
-        if (!tete?.ok) continue;
-        await telecharger(ADRESSE(service, annee), archive);
-        const wb = XLSX.read(await classeur(archive), { type: 'buffer' });
-        const lignes = XLSX.utils.sheet_to_json<unknown[]>(wb.Sheets[wb.SheetNames[0]], { header: 1, raw: true });
-        if (lignes.length > 1000) lu = { annee, lignes };
-      } catch (e) {
-        // L'exercice suivant, plus ancien.
-        dire(`  assainissement ${service} ${annee} : ${(e as Error).message}`);
-      }
-    }
+    const lu = await composition(service, telecharger, cache, dire);
     if (!lu) return indisponible(dire, `Assainissement : la composition communale « ${service} » de SISPEA est introuvable.`);
     exercices[service] = lu.annee;
-
-    const entete = (lu.lignes[0] as unknown[]).map((h) => String(h ?? '').trim());
-    const col = (nom: string) => entete.indexOf(nom);
-    const c = {
-      insee: col('Code INSEE de la commune adhérente'),
-      entite: col("Nom de l'entité de gestion à laquelle la commune adhère"),
-      collectivite: col("Nom de la collectivité de l'entité de gestion à laquelle la commune adhère"),
-      siren: col('N° SIREN'),
-      mode: col('Type du mode de gestion'),
-      statut: col("Statut de l'opérateur"),
-      operateur: col("Nom de l'opérateur"),
-      debut: col('Date de début du mode de gestion'),
-      fin: col('Date de fin du mode de gestion'),
-    };
-    const manquantes = Object.entries(c).filter(([, i]) => i < 0).map(([n]) => n);
-    if (manquantes.length) {
-      return indisponible(dire, `Assainissement « ${service} » : colonnes absentes (${manquantes.join(', ')}) — le fichier a changé de forme.`);
-    }
-
-    let lignes = 0;
-    for (const l of lu.lignes.slice(1)) {
-      const brut = String(l[c.insee] ?? '').trim().padStart(5, '0');
-      if (!/^[0-9AB]{5}$/.test(brut)) continue;
-      const code = communeDe(actuelles.has(brut) ? brut : (reports.get(brut) ?? ''));
-      if (!code) continue;
-      const s: ServiceCommune = [
-        texte(l[c.entite]),
-        texte(l[c.collectivite]),
-        String(l[c.siren] ?? '').replace(/\D/g, ''),
-        texte(l[c.mode]),
-        texte(l[c.statut]),
-        texte(l[c.operateur]),
-        dateTableur(l[c.debut]),
-        dateTableur(l[c.fin]),
-      ];
-      if (!communes.has(code)) communes.set(code, [[], []]);
-      const liste = communes.get(code)![rang];
+    for (const l of lu.lignes) {
+      const s: ServiceCommune = [l.entite, l.collectivite, l.siren, l.mode, l.statut, l.operateur, l.debut, l.fin];
+      if (!communes.has(l.code)) communes.set(l.code, [[], []]);
+      const liste = communes.get(l.code)![rang];
       // Une commune desservie par plusieurs secteurs d'un même service n'en voit qu'un par entité.
       if (!liste.some((x) => x[0] === s[0] && x[2] === s[2])) liste.push(s);
-      lignes++;
     }
     const dsp = [...communes.values()].filter((x) => x[rang].some((s) => /d[ée]l[ée]gation/i.test(s[3]))).length;
     dire(
-      `Assainissement ${service === 'AC' ? 'collectif' : 'non collectif'} ${lu.annee} : ${lignes.toLocaleString('fr-FR')} lignes, ` +
+      `Assainissement ${service === 'AC' ? 'collectif' : 'non collectif'} ${lu.annee} : ${lu.lignes.length.toLocaleString('fr-FR')} lignes, ` +
         `${[...communes.values()].filter((x) => x[rang].length > 0).length.toLocaleString('fr-FR')} communes, ` +
         `dont ${dsp.toLocaleString('fr-FR')} en délégation.`,
     );

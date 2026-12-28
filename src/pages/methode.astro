@@ -180,13 +180,15 @@ const pages = new Set(reseau.noeuds.flatMap((n) => n.liens.map((l) => l.url))).s
     <p class="mesure">
       Il n’a de sens qu’attaché au service qui la distribue&nbsp;: c’est le même
       mètre cube, mais ni le même exploitant ni le même tarif d’une commune à
-      l’autre. Le prix affiché est celui du service qui dessert votre commune,
-      pour la consommation de référence de 120&nbsp;m³, avec son mode de gestion
-      — régie ou délégation — et le nom du délégataire le cas échéant.
+      l’autre. Le prix affiché est celui du service qui dessert votre commune
+      d’après la composition communale des services, pour la consommation de
+      référence de 120&nbsp;m³, avec son mode de gestion — régie ou délégation —
+      et le nom du délégataire le cas échéant. Quand le service n’a pas publié
+      le dernier exercice, c’est celui d’avant, avec son année.
     </p>
     <p class="mesure">
       Source&nbsp;: l’observatoire <abbr title="Système d’information sur les services publics d’eau et d’assainissement">SISPEA</abbr>,
-      millésime le plus récent publié. Nous n’utilisons pas l’interface de
+      exercice le plus récent publié. Nous n’utilisons pas l’interface de
       programmation qui expose ces mêmes indicateurs&nbsp;: elle s’arrête à 2018,
       et un prix de l’eau vieux de huit ans n’est plus un prix — sur un service
       pris au hasard, l’écart avec 2024 atteint 30&nbsp;%.

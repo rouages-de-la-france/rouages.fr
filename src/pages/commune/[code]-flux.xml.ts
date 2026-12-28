@@ -13,25 +13,16 @@
  * déjà ses plans de site de la même façon.
  */
 import type { APIRoute } from 'astro';
-import { communes, journalCommune } from '../../modele/territoires.ts';
+import { communes } from '../../modele/territoires.ts';
+import { faitsDuFlux } from '../../modele/pres-de-chez-moi.ts';
 import { flux, type EntreeFlux } from '../../modele/flux.ts';
 import { aLieu } from '../../modele/article-lieu.ts';
-
-/**
- * Combien d'entrées le flux porte.
- *
- * Quinze couvre plus d'un mois dans la commune la plus active, et un
- * agrégateur garde de toute façon ce qu'il a déjà montré. Le nombre n'est pas
- * un détail de confort : chaque entrée pèse environ trois cents octets, et il
- * y a trente-trois mille flux.
- */
-const ENTREES = 15;
 
 export function getStaticPaths() {
   const filtre = process.env.ROUAGES_DEPS?.split(',').map((d) => d.trim()).filter(Boolean);
   return communes()
     .filter((c) => !filtre || filtre.includes(c.dep))
-    .filter((c) => journalCommune(c, 1).length > 0)
+    .filter((c) => faitsDuFlux(c).length > 0)
     .map((c) => ({ params: { code: c.code }, props: { commune: c } }));
 }
 
@@ -39,14 +30,14 @@ export const GET: APIRoute = ({ site, props }) => {
   const base = site?.href.replace(/\/$/, '') ?? 'https://rouages.fr';
   const c = props.commune as ReturnType<typeof communes>[number];
   const page = `${base}/commune/${c.code}`;
-  const entrees: EntreeFlux[] = journalCommune(c, ENTREES).map((e) => ({
+  const entrees: EntreeFlux[] = faitsDuFlux(c).map((e) => ({
     cle: `${c.code}/${e.cle}`,
     // Le genre en tête : dans un agrégateur, le titre est souvent tout ce
     // qu'on lit, et « Marché notifié » dit d'emblée de quoi il retourne.
     titre: `${e.genre} — ${e.quoi}`,
     date: e.date,
     texte: [e.par, e.detail].filter(Boolean).join(' · ') || e.quoi,
-    lien: e.url ?? undefined,
+    lien: e.url || undefined,
     categorie: e.genre,
   }));
   return flux({
@@ -55,7 +46,7 @@ export const GET: APIRoute = ({ site, props }) => {
     titre: `Rouages.fr — ${c.nom}`,
     resume:
       `Ce qui bouge ${aLieu(c.nom)} et dans les structures dont la commune dépend : ` +
-      `marchés notifiés, délibérations publiées, associations créées.`,
+      `marchés notifiés, votes du conseil, actes de la préfecture, associations créées.`,
     // Le domaine et une année fixe : un identifiant d'entrée ne doit jamais
     // changer, sans quoi l'agrégateur remontrerait tout à chaque ingestion.
     tag: 'rouages.fr,2026',

@@ -908,7 +908,7 @@ function demarrer(reseau: Reseau) {
         }
         const e = t.eau;
         if (e && e.competence === n.id && e.prix !== null) {
-          dd.append(ligne('span', 'p-prix-incise', `${e.prix.toLocaleString('fr-FR')} €/m³`));
+          dd.append(ligne('span', 'p-prix-incise', `${e.prix.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} €/m³`));
         }
       }
       else if (v.etat === 'a-defaut') {
@@ -934,11 +934,12 @@ function demarrer(reseau: Reseau) {
     const p = document.createElement('p');
     p.className = 'p-prix-eau';
     p.append(
-      ligne('span', 'p-prix', `${e.prix.toLocaleString('fr-FR')} € / m³`),
+      ligne('span', 'p-prix', `${e.prix.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} € / m³`),
       ligne(
         'span',
         'p-prix-detail',
-        `TTC en ${e.annee}, pour 120 m³ · médiane nationale ${e.median?.toLocaleString('fr-FR')} €` +
+        `${e.nom} · TTC en ${e.annee}, pour 120 m³` +
+          (e.median ? ` · médiane nationale ${e.median.toLocaleString('fr-FR')} €` : '') +
           (e.gestion ? ` · ${e.gestion.toLowerCase()}` : '') +
           (e.operateur ? ` (${e.operateur})` : ''),
       ),

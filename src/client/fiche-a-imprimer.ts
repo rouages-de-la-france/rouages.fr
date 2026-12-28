@@ -56,7 +56,7 @@ function quiExerce(doc: Document): HTMLElement | null {
   // Regrouper par exerçant : « la commune : cimetière, écoles » tient en une ligne, quinze lignes non.
   const par = new Map<string, string[]>();
   for (const d of doc.querySelectorAll('.c-verdicts > div')) {
-    const qui = majuscule(texte(d.querySelector('.c-verdict')));
+    const qui = majuscule(texte(d.querySelector('.c-verdict strong') ?? d.querySelector('.c-verdict')));
     const quoi = texte(d.querySelector('dt'));
     if (qui && quoi) par.set(qui, [...(par.get(qui) ?? []), quoi]);
   }
@@ -66,7 +66,9 @@ function quiExerce(doc: Document): HTMLElement | null {
   const s = balise('section', '', balise('h3', '', 'Qui exerce quoi'), dl);
   for (const li of doc.querySelectorAll('#qui-exerce .c-structures > li')) {
     const c = li.querySelector('.joindre');
-    if (c) s.append(balise('p', 'fiche-joindre', balise('strong', '', texte(li.querySelector('strong'))), ` : ${texte(c)}`));
+    const nom = texte(li.querySelector('strong'));
+    // Celles que la liste nomme : une commune dépend parfois de quinze syndicats, et la fiche tient sur une page.
+    if (c && [...par.keys()].some((qui) => qui.includes(nom))) s.append(balise('p', 'fiche-joindre', balise('strong', '', nom), ` : ${texte(c)}`));
   }
   return s;
 }

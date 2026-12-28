@@ -134,6 +134,7 @@ const sommaire: [string, string, unknown][] = [
         `ce qu’elle encaisse et dépense, et ce qu’elle perçoit à leur place.`}
     </p>
 
+    <SommaireBlocs de={deLieu(e.nom)} entrees={sommaire} />
     {carte && (
       <CarteCommunes
         carte={carte}
@@ -141,8 +142,6 @@ const sommaire: [string, string, unknown][] = [
         legende={n > 1 ? 'Chaque commune mène à sa page ; le trait fort est la limite de l’intercommunalité.' : undefined}
       />
     )}
-
-    <SommaireBlocs de={deLieu(e.nom)} entrees={sommaire} />
     {contact && (
       <section id="joindre">
         <h2 class="badge">La joindre</h2>

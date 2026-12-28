@@ -351,7 +351,21 @@ function entierPositif(v: unknown): number | undefined {
   return Number.isInteger(n) && n > 0 ? n : undefined;
 }
 
-const MAX_OBJET = 90;
+/**
+ * La longueur d'un intitulé. Elle valait 90 caractères jusqu'au 28 décembre
+ * 2026, et coupait trois marchés récents sur quatre au milieu d'une phrase. À
+ * 300, un sur huit l'est encore, entre deux mots, et la page le dit par
+ * « … » ; l'acheteur, lui, peut en écrire mille.
+ */
+const MAX_OBJET = 300;
+
+/** Coupe entre deux mots, sans dépasser `max`. */
+export function couper(texte: string, max: number): string {
+  if (texte.length <= max) return texte;
+  const debut = texte.slice(0, max);
+  const espace = debut.lastIndexOf(' ');
+  return `${(espace > max * 0.7 ? debut.slice(0, espace) : debut.slice(0, max - 1)).replace(/[\s,;:–-]+$/, '')}…`;
+}
 
 /**
  * Ce que Windows-1252 devient quand on le lit comme du Latin-1.
@@ -377,21 +391,32 @@ const CP1252 = new Map<number, string>([
 ]);
 
 /**
- * Deux accidents d'encodage, corrigés ; le reste, laissé tel quel.
+ * Trois accidents d'encodage, corrigés ; le reste, laissé tel quel.
  *
  * Le second : un caractère de remplacement traîne dans 3 603 objets sur
  * 661 873, où `¿` tient la place d'une apostrophe — « d¿un tracteur »,
  * « D¿IMPRESSION ». Toujours entre deux lettres, et le remplacer là et
  * seulement là ne peut rien abîmer d'autre.
  *
+ * Le troisième : l'apostrophe a parfois disparu chez l'acheteur, et la source
+ * porte « Marché dexploitation ». On ne la rétablit que devant les mots d'une
+ * liste fermée, courants dans les marchés, et dont la forme collée n'est pas un
+ * mot français : « dune » n'y est pas.
+ *
  * Ce qu'on ne corrige pas : les majuscules sans accents, les fautes de frappe,
  * ni les libellés jumeaux d'un même marché publié deux fois. Le premier serait
  * de la réécriture, le dernier une devinette.
  */
-function nettoyer(objet: string): string {
+const SANS_APOSTROPHE =
+  /(?<!\p{L})([dl])((?:exploitation|entretien|installation|[ée]clairage|am[ée]nagement|assurance|[ée]quipement|acquisition|assistance|impression|[ée]tude|h[ée]bergement|habillement|intervention|ex[ée]cution|[ée]cole|[ée]glise|enl[èe]vement|enfouissement|extension|accompagnement|implantation|investissement|urbanisme|[ée]nergie|isolation|[ée]tanch[ée]it[ée])s?)(?!\p{L})/giu;
+
+export function nettoyer(objet: string): string {
   return objet
     .replace(/[\u0080-\u009f]/g, (c) => CP1252.get(c.charCodeAt(0)) ?? c)
     .replace(/(\p{L})\u00bf(\p{L})/gu, '$1\u2019$2')
+    .replace(SANS_APOSTROPHE, '$1\u2019$2')
+    // En minuscules seulement : Dun est aussi une commune.
+    .replace(/(?<!\p{L})dun(?!\p{L})/gu, 'd\u2019un')
     .trim();
 }
 
@@ -563,7 +588,7 @@ export async function collecterMarches(
       const duree = entierPositif(l.dureemois);
       const offres = entierPositif(l.offresrecues);
       m.set(cle, {
-        objet: objet.length > MAX_OBJET ? `${objet.slice(0, MAX_OBJET - 1)}…` : objet,
+        objet: couper(objet, MAX_OBJET),
         // Arrondi à l'euro : les centimes d'un marché de 489 025,50 € ne
         // changent rien à ce qu'on en comprend, et pèsent sur chaque ligne.
         montant:
@@ -604,7 +629,7 @@ export async function collecterMarches(
       for (const x of g) {
         x.x![9] = g
           .filter((y) => y !== x)
-          .map((y) => [y.objet.length > 80 ? `${y.objet.slice(0, 79)}…` : y.objet, y.montant] as [string, number | null])
+          .map((y) => [couper(y.objet, 160), y.montant] as [string, number | null])
           .sort(ordreDesLots)
           .slice(0, 8);
         rapproches++;
@@ -1116,8 +1141,7 @@ export function ecrireAvisNationaux(
   // leur SIRET seulement.
   const r = rattacherAvis(marches.avis, lus.acheteurs, precedents, departements, new Set(marches.nationaux?.keys() ?? []));
   const avis = r.avis.map((a) => {
-    const objet = nettoyer(a.objet);
-    return { ...a, objet: objet.length > MAX_OBJET ? `${objet.slice(0, MAX_OBJET - 1)}…` : objet };
+    return { ...a, objet: couper(nettoyer(a.objet), MAX_OBJET) };
   });
   writeFileSync(
     join(sortie, 'avis.json'),

@@ -90,11 +90,14 @@ for (const [a, b] of segments) {
 ---
 <figure class="carte-communes" data-thematique-carte={thematiques.length ? '' : undefined}>
   {thematiques.length > 0 && (
-    <fieldset class="cc-choix" hidden>
+    <details class="cc-reglages" hidden open>
+      <summary>Colorer la carte&nbsp;: <span class="cc-teinte-choisie"></span></summary>
+      <fieldset class="cc-choix">
       <legend class="visuellement-cache">Teinter les communes selon</legend>
       <label><input type="radio" name="cc-teinte" value="" checked /> Les intercommunalités</label>
       {thematiques.map((t) => <label><input type="radio" name="cc-teinte" value={t.id} /> {t.nom}</label>)}
-    </fieldset>
+      </fieldset>
+    </details>
   )}
   {/* Au clavier, la carte fait passer par chaque commune : un lien, visible au focus, permet de la sauter. */}
   <a class="cc-sauter" href={`#${ancreFin}`}>{`Passer la carte (${formes.length} communes)`}</a>

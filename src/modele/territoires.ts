@@ -328,9 +328,16 @@ function rassemblerJournal(c: CommuneIndex, plafond = JOURNAL_MAX): EvenementCom
       // Le genre, la date, l'acteur et l'intitulé : ce qui distingue un
       // événement de tout autre, et qui ne bouge pas d'une ingestion à la
       // suivante. Un agrégateur s'en sert pour savoir ce qu'il a déjà montré.
-      cle: `${e.g}-${e.d}-${e.s ?? e.c ?? ''}-${empreinte(e.q)}`,
+      cle: `${e.g}-${e.d}-${e.s ?? e.c ?? ''}-${empreinte(intituleDIdentite(j.genres[e.g], e.q))}`,
     }));
 }
+
+/**
+ * L'intitulé qui sert d'identité. Celui d'un marché s'arrêtait à 90 caractères
+ * jusqu'au 28 décembre 2026 ; il est entier depuis, mais l'empreinte se prend
+ * toujours sur les 90 premiers, sans quoi chaque abonné reverrait ses marchés.
+ */
+const intituleDIdentite = (genre: string | undefined, q: string) => (genre === 'Marché notifié' && q.length > 90 ? `${q.slice(0, 89)}…` : q);
 
 /** La date du fait le plus récent, ou null quand la commune n'a rien vu bouger. */
 export function journalMaj(c: CommuneIndex): string | null {
@@ -343,7 +350,7 @@ export function journalMaj(c: CommuneIndex): string | null {
  * Le titre lui-même ferait un identifiant valide mais illisible et fragile :
  * il contient des espaces, des accents et jusqu'à cent trente caractères.
  */
-function empreinte(texte: string): string {
+export function empreinte(texte: string): string {
   let h = 2166136261;
   for (let i = 0; i < texte.length; i++) {
     h ^= texte.charCodeAt(i);

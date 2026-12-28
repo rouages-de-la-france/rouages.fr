@@ -82,6 +82,10 @@ async function montrer(c: CommuneBreve) {
   dessinerEau(d, ici.a ?? null, c);
   dessinerManque(d, !!ici.d, c);
   dessinerFaits(d, faits);
+  // Le flux existe dès que la commune a un fait : celui de sa page, avec les mêmes actes et les mêmes votes.
+  const abonner = el('pres-abonner');
+  abonner.hidden = faits.length === 0;
+  (abonner.querySelector('a') as HTMLAnchorElement).href = `/commune/${c.code}-flux.xml`;
 }
 
 function dessinerEau(d: FaitsDuDepartement, a: [number, number, number] | null, c: CommuneBreve) {

@@ -42,7 +42,6 @@ import { ecrireElections, type Elections } from './elections-emettre.ts';
 import { ecrireDeliberations, ecrireRechercheDeliberations, type Deliberations } from './deliberations-emettre.ts';
 import { ecrireSubventions, type Subventions } from './subventions-emettre.ts';
 import { prefixesEchelon, sirensParPrefixe } from './donnees-ouvertes.ts';
-import { ecrireEau, serviceDe, type Eau, type ServiceEau } from './eau-emettre.ts';
 import {
   ecrireServices,
   replierArrondissements,
@@ -93,7 +92,6 @@ export function emettre(o: {
   dateExport: string;
   natures: Map<string, string>;
   finances: ComptesCommunes | null;
-  eau: Eau | null;
   services: Services | null;
   reperesGfp: Repere[];
   fluxGfp: FluxGroupements | null;
@@ -123,7 +121,7 @@ export function emettre(o: {
   RAZ: string;
   GRIS: string;
 }) {
-  const { groupements, codesSuivis, dateExport, natures, finances, eau, services, sortie, dire, VERT, RAZ, GRIS } = o;
+  const { groupements, codesSuivis, dateExport, natures, finances, services, sortie, dire, VERT, RAZ, GRIS } = o;
 
   // Le découpage administratif vient d'un paquet npm plutôt que d'une API :
   // le registre est autrement plus fiable qu'un service web, et la version est
@@ -257,12 +255,6 @@ export function emettre(o: {
   );
   const couvertureNationale = new Map<string, number>(compsSuivies.map((c) => [c, 0]));
   const totalCommunes = communes.length;
-
-  // La compétence qui déclare un indicateur SISPEA : c'est elle qui dit quelle
-  // structure interroger pour le prix.
-  const compEau = [...o.graphe.competences.values()].find((c) => c.sispea)?.id;
-  const codesEau = compEau ? (codesDeComp.get(compEau) ?? []) : [];
-  let servicesEau = 0;
 
   // Une France services ne déclare pas le territoire qu'elle dessert. Mais la
   // commune qui n'en accueille pas appartient à une intercommunalité, et celle
@@ -519,19 +511,6 @@ export function emettre(o: {
       );
     }
 
-    if (eau && codesEau.length > 0) {
-      const eauxCommunes = new Map<string, ServiceEau>();
-      for (const c of liste) {
-        const competents = closure(c.siren!).filter((s) =>
-          [...(groupements.get(s)?.codes ?? [])].some((code) => codesEau.includes(code)),
-        );
-        const s = serviceDe(eau, c.siren!, c.code, competents);
-        if (s) eauxCommunes.set(c.code, s);
-      }
-      servicesEau += eauxCommunes.size;
-      ecrireEau(sortie, dep, eau, eauxCommunes);
-    }
-
     if (finances) {
       ecrireFinances(
         sortie,
@@ -641,16 +620,6 @@ export function emettre(o: {
           },
         }
       : {}),
-    ...(eau
-      ? {
-          eau: {
-            annee: eau.annee,
-            indicateur: eau.indicateur,
-            competence: compEau,
-            prixMedian: eau.prixMedian,
-          },
-        }
-      : {}),
     ...(finances
       ? {
           finances: metaFinances(finances, new Map(communes.map((c) => [c.code, c.population ?? 0]))),
@@ -658,12 +627,6 @@ export function emettre(o: {
       : {}),
   });
 
-  if (eau) {
-    dire(
-      `${GRIS}Prix de l'eau rattaché à ${servicesEau.toLocaleString('fr-FR')} communes ` +
-        `sur ${communes.length.toLocaleString('fr-FR')}.${RAZ}`,
-    );
-  }
   if (o.sru) {
     dire(`${GRIS}Inventaire SRU : ${sruEcrits.toLocaleString('fr-FR')} communes soumises.${RAZ}`);
   }
