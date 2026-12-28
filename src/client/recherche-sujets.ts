@@ -54,7 +54,7 @@ function formesDe(liste: Sujet[]): Forme[] {
 }
 
 /** À force égale, ce qui répond à un habitant passe avant ce qui décrit une institution. */
-const ORDRE: Record<GenreSujet, number> = { commune: 0, officiel: 0, probleme: 0, demarche: 1, simulateur: 2, fiche: 2, page: 3, mot: 4, institution: 5, sigle: 6 };
+const ORDRE: Record<GenreSujet, number> = { commune: 0, officiel: 0, demarche: 1, simulateur: 2, fiche: 2, probleme: 2.5, page: 3, mot: 4, institution: 5, sigle: 6 };
 
 export function sujetsPour(liste: Sujet[], requete: string, synonymes: TableSynonymes = {}): SujetTrouve[] {
   const entiers = mots(requete);
