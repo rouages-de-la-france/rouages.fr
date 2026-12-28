@@ -1,12 +1,12 @@
 ---
 /**
- * Les jeux : ceux de Rouages, puis ceux bâtis ailleurs sur les données ouvertes.
+ * Les jeux : ceux de Rouages.fr, puis ceux bâtis ailleurs sur les données ouvertes.
  *
  * La page commence par ceux qui existent ailleurs (`contenu/jeux.yaml`) :
- * Rouages ne refait pas un jeu qui marche, il y renvoie, dans le même esprit
+ * Rouages.fr ne refait pas un jeu qui marche, il y renvoie, dans le même esprit
  * que pour Wikipédia ou Légifrance.
  *
- * Un jeu de Rouages n'y entre qu'une fois jouable : ceux qui se préparent
+ * Un jeu de Rouages.fr n'y entre qu'une fois jouable : ceux qui se préparent
  * restent dans `docs/05-roadmap.md`, pas sur le site.
  */
 import Base from '../layouts/Base.astro';
@@ -24,7 +24,7 @@ const GENRES: { genre: Jeu['genre']; titre: string; chapo: string }[] = [
   { genre: 'simulation', titre: 'Décider', chapo: 'Prendre une décision publique et en voir les effets.' },
 ];
 /**
- * Les jeux de Rouages, par niveau. L'âge est un repère, pas une barrière : un
+ * Les jeux de Rouages.fr, par niveau. L'âge est un repère, pas une barrière : un
  * adulte s'amuse au puzzle de la carte, un collégien au jeu des prix.
  */
 const NIVEAUX = [

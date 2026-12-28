@@ -7,7 +7,7 @@
  * Rien ne part sans un clic : l'adresse au géocodeur de la Géoplateforme, la
  * parcelle et les couches au service WFS de l'IGN, l'état des documents à
  * l'API du Géoportail de l'urbanisme. Ces services voient l'adresse IP ;
- * Rouages ne garde rien. La parcelle choisie passe dans l'adresse de la page,
+ * Rouages.fr ne garde rien. La parcelle choisie passe dans l'adresse de la page,
  * pour qu'un lien mène à la même lecture.
  *
  * Tout ce qui vient des services est écrit en texte, jamais en HTML.
@@ -240,7 +240,7 @@ export function brancherMaParcelle(): void {
     const intro = el(
       'p',
       'mp-intro',
-      `Référence ${p.idu}${surface(p)}. Lu le ${lue.toLocaleDateString('fr-FR')} à ${lue.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} sur la Géoplateforme de l’IGN, tel que le Géoportail de l’urbanisme le publie : rien n’est gardé par Rouages.`,
+      `Référence ${p.idu}${surface(p)}. Lu le ${lue.toLocaleDateString('fr-FR')} à ${lue.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })} sur la Géoplateforme de l’IGN, tel que le Géoportail de l’urbanisme le publie : rien n’est gardé par Rouages.fr.`,
     );
     resultat.append(h, intro);
 

@@ -269,7 +269,7 @@ export async function imageDuResultat(r: Resultat): Promise<Blob> {
     while (g.measureText(texte).width > L - 160 && t > 24) g.font = `${graisse} ${(t -= 2)}px ${famille}`;
     g.fillText(texte, 80, y);
   };
-  ligne('Rouages · Jeux', 130, 36, '#5f5c55', 500);
+  ligne('Rouages.fr · Jeux', 130, 36, '#5f5c55', 500);
   ligne(r.jeu, 240, 76, '#17171a', 700, titre);
   if (r.lieu) ligne(r.lieu, 420, 56, '#17171a', 600, titre);
   ligne(`Défi du ${dateLongue(r.jour)}`, r.lieu ? 490 : 420, 40, '#5f5c55');

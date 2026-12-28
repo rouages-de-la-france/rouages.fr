@@ -1,5 +1,5 @@
 /*
- * Les jeux de Rouages : la carte d'une manche, les réponses à choisir, le
+ * Les jeux de Rouages.fr : la carte d'une manche, les réponses à choisir, le
  * score. Importé par chaque page de jeu ; le jeu des prix garde les siens.
  */
 .jeu [hidden] { display: none !important; }

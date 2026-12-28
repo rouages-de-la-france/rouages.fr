@@ -52,7 +52,7 @@ nouveautes:
   genre: donnees
   titre: Les délibérations de communes de Saône-et-Loire, premières d’un tour des départements voisins
   texte: >-
-    Après l’Allier, la Loire et le Puy-de-Dôme, Rouages commence à lire ce que
+    Après l’Allier, la Loire et le Puy-de-Dôme, Rouages.fr commence à lire ce que
     les conseils municipaux des départements voisins ont voté, d’après les
     documents que les communes publient sur leur site. Les communes arrivent au
     fil de la lecture, en commençant par la Saône-et-Loire.
@@ -64,7 +64,7 @@ nouveautes:
   texte: >-
     Certains documents publiés par les communes ne peuvent pas être lus : lien
     qui ne s’ouvre pas, fichier illisible, pages absentes, date de séance
-    incertaine. Quand Rouages le sait, la page de la commune le dit, avec la
+    incertaine. Quand Rouages.fr le sait, la page de la commune le dit, avec la
     raison et le nombre de documents. Une page sans ce message n’est pas pour
     autant complète.
   lien: /nouveautes
@@ -74,7 +74,7 @@ nouveautes:
   titre: Des délibérations comptées deux fois ne le sont plus
   texte: >-
     Quand une commune publie la liste des délibérations et le procès-verbal
-    d’une même séance, Rouages les réunit. Il n’y parvenait pas pour les
+    d’une même séance, Rouages.fr les réunit. Il n’y parvenait pas pour les
     délibérations qui portent sur une personne, montrées sans intitulé : elles
     apparaissaient deux fois. C’est corrigé. Par ailleurs, une centaine de
     documents déjà lus, dont la date de séance n’avait pu être confirmée, sont
@@ -85,7 +85,7 @@ nouveautes:
   genre: donnees
   titre: Les procès-verbaux de plus de cent vingt pages sont lus à leur tour
   texte: >-
-    Rouages écartait les procès-verbaux de conseil municipal trop longs. Ceux
+    Rouages.fr écartait les procès-verbaux de conseil municipal trop longs. Ceux
     de Montluçon, Saint-Chamond, Roche-la-Molière, Lorette, Firminy, Volvic et
     Cournon-d’Auvergne sont désormais lus jusqu’à quatre cent vingt pages. Au
     passage, cent soixante-dix intitulés que la lecture avait abrégés ou
@@ -97,7 +97,7 @@ nouveautes:
   titre: Des procès-verbaux montrés sans lien direct, pour protéger des particuliers
   texte: >-
     Certains comptes rendus de conseil municipal nomment des habitants ou des
-    agents à propos d’une dette, d’une maladie ou d’une aide sociale. Rouages
+    agents à propos d’une dette, d’une maladie ou d’une aide sociale. Rouages.fr
     ne reprenait pas ces noms, mais donnait le lien vers le document. Quand un
     tel passage est repéré, les délibérations restent affichées et leur source
     devient la page de la mairie, sans lien direct vers le fichier. Si un
@@ -121,7 +121,7 @@ nouveautes:
   genre: donnees
   titre: Les délibérations de communes de la Loire et du Puy-de-Dôme
   texte: >-
-    Rouages lit désormais les délibérations que des communes de la Loire et du
+    Rouages.fr lit désormais les délibérations que des communes de la Loire et du
     Puy-de-Dôme publient en PDF, comme il le faisait dans l’Allier. Les
     premières sont Ambierle, Changy, Saint-Alban-les-Eaux et Ris. D’autres suivent
     ces jours-ci, en partant des communes les plus proches de la Montagne
@@ -374,7 +374,7 @@ nouveautes:
   genre: page
   titre: Les nouveautés du site, et leur flux
   texte: >-
-    Cette page dit ce qui change sur Rouages : les données qui arrivent, les
+    Cette page dit ce qui change sur Rouages.fr : les données qui arrivent, les
     pages qui changent, les erreurs corrigées. Son flux Atom permet de le
     suivre dans un lecteur de flux.
   lien: /nouveautes

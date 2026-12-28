@@ -7,7 +7,7 @@ name: Réingestion des territoires
 # on relit le diff avant qu'il n'arrive en ligne.
 #
 # Déclenché à la main seulement. Il tourne sur le runner auto-hébergé de
-# Rouages seul (étiquette `rouages`, voir `docs/08-runner-auto-heberge.md`).
+# Rouages.fr seul (étiquette `rouages`, voir `docs/08-runner-auto-heberge.md`).
 # Les machines de GitHub ne suffisent plus : leurs réingestions prenaient de
 # 4 h 15 à 6 h 15 pour 5 h 50 permises, et celle du 17 décembre 2026 a été
 # coupée au temps maximum. Le cache des gros fichiers est gardé d'une

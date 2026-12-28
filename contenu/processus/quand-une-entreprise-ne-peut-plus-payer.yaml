@@ -57,7 +57,7 @@ processus:
       - ordre: 6
         acteur: greffier-tribunal-commerce
         action: "Publication du jugement au BODACC et dans un support d'annonces légales"
-        note: "Le greffier informe l'entreprise dans les huit jours et publie le jugement. C'est cette publication au BODACC qui fait courir le délai des créanciers. Ce sont ces annonces que la page de commune compte, et le dernier jugement publié que Rouages montre sous un titulaire de marché."
+        note: "Le greffier informe l'entreprise dans les huit jours et publie le jugement. C'est cette publication au BODACC qui fait courir le délai des créanciers. Ce sont ces annonces que la page de commune compte, et le dernier jugement publié que Rouages.fr montre sous un titulaire de marché."
         liens: [esp-redressement-societe, dg-bodacc]
         confiance: etabli
       - ordre: 7

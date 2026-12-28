@@ -4,7 +4,7 @@
  * bouton qui ne charge rien sans un clic, et la grille avec ses crédits.
  *
  * L'auteur et la licence sont lus sur Commons au moment de l'affichage ; ils
- * n'entrent dans aucun fichier de Rouages (décision du 13 novembre 2026).
+ * n'entrent dans aucun fichier de Rouages.fr (décision du 13 novembre 2026).
  */
 export const SPARQL = 'https://query.wikidata.org/sparql';
 const API_COMMONS = 'https://commons.wikimedia.org/w/api.php';

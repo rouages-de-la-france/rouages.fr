@@ -19,7 +19,7 @@
  *   Kohesio au fil des listes publiées par les régions.
  *
  * Le rattachement à la commune se fait par ses contours (ceux de la carte de
- * chaque page), point par point. Un point que Rouages sait faux est remplacé
+ * chaque page), point par point. Un point que Rouages.fr sait faux est remplacé
  * par celui de `contenu/corrections-kohesio.yaml`, et seulement si ce nouveau
  * point tombe bien dans la commune que la correction déclare : sinon la
  * collecte échoue, et l'ingestion précédente reste en place. Chaque projet
@@ -80,7 +80,7 @@ type Ligne = {
 };
 
 /**
- * Une localisation corrigée par Rouages : les sources [titre court, adresse],
+ * Une localisation corrigée par Rouages.fr : les sources [titre court, adresse],
  * le constat, le point qu'avait donné Kohesio s'il en avait un, et la date à
  * laquelle l'erreur lui a été signalée, s'il l'a été.
  */

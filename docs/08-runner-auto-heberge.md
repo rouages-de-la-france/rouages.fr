@@ -1,7 +1,7 @@
 # La réingestion sur une machine à nous
 
 La réingestion complète (workflow « Réingestion des territoires ») tourne
-sur un **runner auto-hébergé** : une machine que Rouages loue ou possède,
+sur un **runner auto-hébergé** : une machine que Rouages.fr loue ou possède,
 inscrite auprès de GitHub avec l'étiquette `rouages`. Elle a d'abord tourné
 par défaut sur les machines de GitHub ; depuis le 17 décembre 2026, elle ne
 tourne plus que sur le runner. Ces machines-là bornent un job à six heures,
@@ -282,7 +282,7 @@ l'approbation qui protège.
 ## La suite possible
 
 Quitter GitHub pour une forge européenne (Codeberg, ou Forgejo hébergé par
-Rouages) irait plus loin : le code, les PR et l'intégration continue
+Rouages.fr) irait plus loin : le code, les PR et l'intégration continue
 quitteraient tous un acteur américain. C'est un chantier — les workflows,
 les jetons, l'habitude des contributeurs —, à mettre en balance avec la
 visibilité qu'apporte GitHub. Le runner auto-hébergé n'engage pas ce choix.

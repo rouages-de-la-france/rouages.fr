@@ -62,7 +62,7 @@ const titre = (p: EuropePeriode) => (enCours(p) ? 'De 2021 à 2027, période en 
               <span class="v-nature c-europe-lieu">
                 {x.correction ? (
                   <>
-                    Localisation corrigée par Rouages, d’après{' '}
+                    Localisation corrigée par Rouages.fr, d’après{' '}
                     {x.correction.sources.map((s, i) => (
                       <>
                         {i > 0 && (i === x.correction!.sources.length - 1 ? ' et ' : ', ')}
@@ -106,7 +106,7 @@ const titre = (p: EuropePeriode) => (enCours(p) ? 'De 2021 à 2027, période en 
   l’organisme, et une action sans lieu précis n’apparaît nulle part. Pour 2021-2027, la base nomme les bénéficiaires,
   mais sans leur numéro SIREN&nbsp;: le site ne sait pas y distinguer une entreprise d’un entrepreneur individuel, et
   ne les reprend pas. Chaque ligne mène au point retenu&nbsp;: quand celui de Kohesio est faux et que le bon est
-  vérifié, Rouages le corrige, dit d’après quoi, et signale l’erreur à Kohesio.
+  vérifié, Rouages.fr le corrige, dit d’après quoi, et signale l’erreur à Kohesio.
 </p>
 <p class="p-strate">
   La politique de cohésion est le premier budget d’investissement de l’Union. En France, ses programmes sont gérés

@@ -97,7 +97,7 @@ opinion : lobbying, astroturfing, capture réglementaire, économie de
 l'attention, conflits d'intérêts, rhétorique manipulatoire.
 
 **Règle absolue : on décrit des mécanismes, jamais des personnes.**
-« Comment fonctionne un faux mouvement citoyen » est un nœud Rouages.
+« Comment fonctionne un faux mouvement citoyen » est un nœud Rouages.fr.
 « Untel a monté un faux mouvement citoyen » ne l’est pas. Cette règle est ce
 qui protège juridiquement le site et préserve sa crédibilité acquise sur A/B/C.
 

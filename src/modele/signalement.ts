@@ -88,7 +88,7 @@ export function corpsSignalement(ctx: Contexte, dire = ''): string {
   l.push('');
   l.push('---');
   l.push('');
-  l.push('**Ce que Rouages affichait** (relevé automatique)');
+  l.push('**Ce que Rouages.fr affichait** (relevé automatique)');
   l.push('');
   if (ctx.page) l.push(`- Page : ${ctx.page}`);
   if (ctx.noeud) l.push(`- Fiche : ${ctx.noeud.nom} (\`${ctx.noeud.id}\`)`);

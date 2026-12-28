@@ -53,7 +53,7 @@ processus:
       - ordre: 6
         acteur: citoyen
         action: "Lire le répertoire"
-        note: "Le répertoire se consulte librement, et ses données sont ouvertes : on y voit qui s'est inscrit, sur quels sujets, auprès de quel type de responsable, avec quels moyens. Rouages en reprend les dirigeants déclarés, département par département."
+        note: "Le répertoire se consulte librement, et ses données sont ouvertes : on y voit qui s'est inscrit, sur quels sujets, auprès de quel type de responsable, avec quels moyens. Rouages.fr en reprend les dirigeants déclarés, département par département."
         liens: [hatvp-repertoire, od-hatvp-repertoire]
         confiance: etabli
 

@@ -124,7 +124,7 @@ ingestion, et un SIREN inconnu de la copie vaut refus. Les oppositions sont
 tenues dans `retraits.yaml` par identifiant seulement ; la demande passe par
 le courriel de l'éditeur, jamais par une issue publique, qui exposerait la
 personne au moment même où elle demande à ne plus l'être. Une limite connue :
-le retrait vaut pour Rouages, pas pour la source, et une copie du site faite
+le retrait vaut pour Rouages.fr, pas pour la source, et une copie du site faite
 avant la mise à jour garde l'ancien état.
 
 **Retirer ou ne plus nommer (19 novembre 2026).** La première demande reçue
@@ -158,7 +158,7 @@ mention « retrait du nom demandé ».
   opérateurs bio, les entreprises RGE et les établissements alimentaires :
   on sait que l'opérateur existe, sans son nom.
 - **Ce que la personne peut en attendre.** Son nom n'est plus écrit par
-  Rouages, ni sur ses pages ni dans ses fichiers. Le numéro reste, et il mène
+  Rouages.fr, ni sur ses pages ni dans ses fichiers. Le numéro reste, et il mène
   à l'annuaire des entreprises, qui nomme selon ses propres règles : pour un
   entrepreneur individuel, c'est la diffusion partielle au répertoire SIRENE
   qui y masque le nom, et elle se demande à l'INSEE. La réponse à une
@@ -1576,7 +1576,7 @@ chaîne le traite ensuite comme le reste.
   rules » (documentation des *user-triggered fetchers*, lue le 17 décembre
   2026).
 - Les refus nommés des robots d'IA (GPTBot, ClaudeBot…) visent l'entraînement
-  des modèles sur le contenu d'un site. La lecture de Rouages n'entraîne
+  des modèles sur le contenu d'un site. La lecture de Rouages.fr n'entraîne
   rien : un modèle lit un document à la place d'un humain, pour en tirer une
   fiche sourcée qui renvoie au document. Que l'outil soit un modèle ne doit
   pas réduire ce qu'un lecteur peut obtenir.
@@ -1587,8 +1587,8 @@ chaîne le traite ensuite comme le reste.
 
 **L'exception : les agents qui lisent pour une personne.** Un `robots.txt`
 qui refuse nommément Claude-User, ChatGPT-User, Perplexity-User — les
-assistants qui lisent une page à la demande d'un utilisateur — ou Rouages
-lui-même (`rouages.fr`) refuse exactement l'usage de Rouages, pas
+assistants qui lisent une page à la demande d'un utilisateur — ou Rouages.fr
+lui-même (`rouages.fr`) refuse exactement l'usage de Rouages.fr, pas
 l'entraînement. Ce refus n'est **jamais levé** par une déclaration : la
 commune reste bloquée, sa page le dit, et la lecture le **signale** — un
 avertissement dans le journal du workflow et un encadré en tête de la PR qu'il
@@ -1604,7 +1604,7 @@ mainteneur, 17 décembre 2026).
    script et une ligne ici.
 2. **Aucune page parcourue** au-delà des pages déclarées, une seconde au
    moins entre deux requêtes, un document lu une fois.
-3. **La page le dit** : que le `robots.txt` refuse la lecture, que Rouages lit
+3. **La page le dit** : que le `robots.txt` refuse la lecture, que Rouages.fr lit
    malgré tout ces seuls documents, et que la commune peut demander l'arrêt.
 4. **Une demande de l'éditeur du site arrête la lecture** à l'ingestion
    suivante : le champ est retiré, la décision notée.

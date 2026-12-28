@@ -19,7 +19,7 @@
  * **Le service refuse les machines de GitHub.** `georisques.gouv.fr` et sa
  * copie au BRGM ont rejeté toutes les sondes faites depuis l'intégration
  * continue et depuis l'environnement de développement, et répondent depuis
- * l'hébergement français de Rouages (8 octobre 2026). La collecte est donc
+ * l'hébergement français de Rouages.fr (8 octobre 2026). La collecte est donc
  * facultative : là où elle échoue, les fichiers de l'ingestion précédente
  * restent en place (`docs/08-runner-auto-heberge.md`).
  *

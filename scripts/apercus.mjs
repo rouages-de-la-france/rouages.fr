@@ -16,19 +16,19 @@ const SORTIE = join(fileURLToPath(new URL('..', import.meta.url)), 'public', 'ap
 
 /** [fichier, surtitre, titre, phrase, cases] — les cases, comme celles qu'on partage. */
 const IMAGES = [
-  ['rouages', 'Rouages', 'Qui décide quoi, près de chez vous ?', 'L’école, l’eau, les routes, le permis de construire : quelle collectivité décide et paie, commune par commune.', []],
-  ['jeux', 'Rouages · Jeux', 'Jouer avec les données publiques', 'Un défi par jour, le même pour tout le monde, sur les données de votre territoire.', ['vert', 'jaune', 'vert', 'orange', 'vert']],
-  ['qui-decide', 'Rouages · Jeux', 'Qui décide ?', 'L’eau, les déchets, la mobilité : dans votre commune, qui s’en occupe ?', ['vert', 'vert', 'rouge', 'vert', 'vert']],
-  ['commune-mystere', 'Rouages · Jeux', 'La commune mystère', 'Une commune se cache près de chez vous : six essais, la distance et la direction.', ['rouge', 'orange', 'jaune', 'vert']],
-  ['plus-ou-moins', 'Rouages · Jeux', 'Plus ou moins', 'Deux communes face à face : laquelle a le plus d’habitants, la maison la plus chère ?', ['vert', 'rouge', 'vert', 'vert', 'vert', 'rouge', 'vert', 'vert']],
-  ['prix', 'Rouages · Jeux', 'À combien s’est-elle vendue ?', 'Cinq vraies ventes de maisons et d’appartements : devinez le prix.', ['jaune', 'vert', 'orange', 'vert', 'rouge']],
-  ['ordre', 'Rouages · Jeux', 'Le bon ordre', 'Les étapes d’une démarche publique, mélangées : remettez-les dans l’ordre.', ['vert', 'vert', 'jaune', 'jaune', 'orange']],
-  ['argent', 'Rouages · Jeux', 'Où va l’argent ?', 'Cinq missions du budget de l’État, de la plus grosse à la plus petite.', ['vert', 'jaune', 'vert', 'rouge', 'vert']],
-  ['simulateurs', 'Rouages · Simulateurs', 'Simulateurs', 'Un calcul sur les données publiques, à partir de ce que vous saisissez — avec sa précision mesurée.', []],
-  ['estimation', 'Rouages · Simulateurs', 'Estimer un bien ou un terrain', 'L’habitable, le terrain, les terres, les bois : chaque part au prix des ventes réelles autour de chez vous.', []],
-  ['frais-achat', 'Rouages · Simulateurs', 'Frais d’achat : qui touche quoi', 'Les « frais de notaire », poste par poste : le département, les communes, l’État, le notaire.', []],
-  ['locatif', 'Rouages · Simulateurs', 'Louer : ce que ça rapporte', 'Le rendement d’un logement mis en location, d’après les ventes et les loyers de votre commune.', []],
-  ['renovation', 'Rouages · Simulateurs', 'Rénover : ce que ça coûte, ce que ça rapporte', 'MaPrimeRénov’, le reste à charge, et le gain de valeur mesuré sur les ventes de votre région.', []],
+  ['rouages', 'Rouages.fr', 'Qui décide quoi, près de chez vous ?', 'L’école, l’eau, les routes, le permis de construire : quelle collectivité décide et paie, commune par commune.', []],
+  ['jeux', 'Rouages.fr · Jeux', 'Jouer avec les données publiques', 'Un défi par jour, le même pour tout le monde, sur les données de votre territoire.', ['vert', 'jaune', 'vert', 'orange', 'vert']],
+  ['qui-decide', 'Rouages.fr · Jeux', 'Qui décide ?', 'L’eau, les déchets, la mobilité : dans votre commune, qui s’en occupe ?', ['vert', 'vert', 'rouge', 'vert', 'vert']],
+  ['commune-mystere', 'Rouages.fr · Jeux', 'La commune mystère', 'Une commune se cache près de chez vous : six essais, la distance et la direction.', ['rouge', 'orange', 'jaune', 'vert']],
+  ['plus-ou-moins', 'Rouages.fr · Jeux', 'Plus ou moins', 'Deux communes face à face : laquelle a le plus d’habitants, la maison la plus chère ?', ['vert', 'rouge', 'vert', 'vert', 'vert', 'rouge', 'vert', 'vert']],
+  ['prix', 'Rouages.fr · Jeux', 'À combien s’est-elle vendue ?', 'Cinq vraies ventes de maisons et d’appartements : devinez le prix.', ['jaune', 'vert', 'orange', 'vert', 'rouge']],
+  ['ordre', 'Rouages.fr · Jeux', 'Le bon ordre', 'Les étapes d’une démarche publique, mélangées : remettez-les dans l’ordre.', ['vert', 'vert', 'jaune', 'jaune', 'orange']],
+  ['argent', 'Rouages.fr · Jeux', 'Où va l’argent ?', 'Cinq missions du budget de l’État, de la plus grosse à la plus petite.', ['vert', 'jaune', 'vert', 'rouge', 'vert']],
+  ['simulateurs', 'Rouages.fr · Simulateurs', 'Simulateurs', 'Un calcul sur les données publiques, à partir de ce que vous saisissez — avec sa précision mesurée.', []],
+  ['estimation', 'Rouages.fr · Simulateurs', 'Estimer un bien ou un terrain', 'L’habitable, le terrain, les terres, les bois : chaque part au prix des ventes réelles autour de chez vous.', []],
+  ['frais-achat', 'Rouages.fr · Simulateurs', 'Frais d’achat : qui touche quoi', 'Les « frais de notaire », poste par poste : le département, les communes, l’État, le notaire.', []],
+  ['locatif', 'Rouages.fr · Simulateurs', 'Louer : ce que ça rapporte', 'Le rendement d’un logement mis en location, d’après les ventes et les loyers de votre commune.', []],
+  ['renovation', 'Rouages.fr · Simulateurs', 'Rénover : ce que ça coûte, ce que ça rapporte', 'MaPrimeRénov’, le reste à charge, et le gain de valeur mesuré sur les ventes de votre région.', []],
 ];
 const COULEUR = { vert: '#2e9e5b', jaune: '#e6b422', orange: '#e8762c', rouge: '#cf3b2f' };
 

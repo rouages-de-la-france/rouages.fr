@@ -52,7 +52,7 @@ export const GET: APIRoute = ({ site, props }) => {
   return flux({
     self: `${base}/commune/${c.code}-flux.xml`,
     page,
-    titre: `Rouages — ${c.nom}`,
+    titre: `Rouages.fr — ${c.nom}`,
     resume:
       `Ce qui bouge ${aLieu(c.nom)} et dans les structures dont la commune dépend : ` +
       `marchés notifiés, délibérations publiées, associations créées.`,

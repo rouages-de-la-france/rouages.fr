@@ -1,5 +1,5 @@
 /**
- * Le modèle de données de Rouages, rendu exécutable.
+ * Le modèle de données de Rouages.fr, rendu exécutable.
  *
  * Le site n'a pas d'articles : il a un graphe. Une entité n'existe donc que si
  * elle est reliée à d'autres et si elle renvoie vers au moins une page de
@@ -338,7 +338,7 @@ export const Processus = z.object({
   etapes: z.array(Etape).min(1, 'un processus a au moins une étape'),
   leviers: z
     .array(Levier)
-    .min(1, "un processus sans levier d'action n'est pas une fiche Rouages"),
+    .min(1, "un processus sans levier d'action n'est pas une fiche Rouages.fr"),
   ...tracable,
 });
 
@@ -566,7 +566,7 @@ export const Editeur = z.object({
 });
 
 /**
- * Un jeu bâti sur des données ouvertes, tenu par d'autres que Rouages.
+ * Un jeu bâti sur des données ouvertes, tenu par d'autres que Rouages.fr.
  *
  * La section « Jeux » les recense plutôt que de les refaire : un jeu qui
  * existe déjà et marche bien a sa place à côté de ceux du site, avec un lien.
@@ -594,14 +594,14 @@ export const Jeu = z.object({
 
 /** Un fichier de contenu : toutes les entités d'un même rouage. */
 /**
- * Une localisation de projet européen corrigée par Rouages.
+ * Une localisation de projet européen corrigée par Rouages.fr.
  *
  * Kohesio place chaque projet où l'autorité de gestion l'a déclaré, et se
  * trompe parfois : un espace naturel des Monts de la Madeleine posé sur la
  * piscine d'un bourg voisin. La correction donne le bon point, la commune où
  * il tombe — la collecte le vérifie par les contours et refuse une correction
  * qui ne s'y accorde pas —, ce que Kohesio disait, et ses sources. La page
- * affiche « localisation corrigée par Rouages, d'après … ».
+ * affiche « localisation corrigée par Rouages.fr, d'après … ».
  */
 export const CorrectionKohesio = z.object({
   /** L'identifiant Kohesio du projet : « Q3675797 ». */

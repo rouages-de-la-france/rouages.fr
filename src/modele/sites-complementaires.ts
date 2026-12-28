@@ -1,5 +1,5 @@
 /**
- * Les sites qui présentent autrement ce que Rouages montre : un classement,
+ * Les sites qui présentent autrement ce que Rouages.fr montre : un classement,
  * un tableau de bord de la transition énergétique, un explorateur des marchés
  * publics, des outils pour qui achète ou répond.
  *
@@ -161,7 +161,7 @@ export const SITES_VERIFIER_ENTREPRISE: SiteComplementaire[] = [
  * Les responsables politiques vus par d'autres : des sites qui suivent leur
  * travail, leurs mandats ou leurs condamnations. Décision du 2 novembre 2026
  * (`docs/07-risques.md`, section 11) : un lien général, **le même pour toutes
- * les pages**, jamais posé sous un élu parce qu'il y figure. Rouages ne reprend
+ * les pages**, jamais posé sous un élu parce qu'il y figure. Rouages.fr ne reprend
  * rien de ces sites, ne croise rien avec eux et ne vérifie pas leur contenu ;
  * la description dit comment chacun est fait, pour qu'on sache quel crédit lui
  * donner. Éditeurs vérifiés le 2 novembre 2026 : la page « à propos » de

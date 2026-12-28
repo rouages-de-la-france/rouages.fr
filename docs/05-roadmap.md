@@ -290,7 +290,7 @@ intercommunalités ne déclarent pas les mêmes.
 
 Culture et sport sont un cas à part dans tout le site : l'article L1111-4 du
 CGCT les déclare **partagés** entre commune, département, région et État.
-Ailleurs, Rouages répond « qui exerce » ; ici la réponse honnête est
+Ailleurs, Rouages.fr répond « qui exerce » ; ici la réponse honnête est
 « plusieurs à la fois », et la réserve le dit plutôt que de laisser croire à un
 exerçant unique.
 
@@ -3568,7 +3568,7 @@ l'école Yves Duteil.
 
 Chaque projet dit d'où vient sa localisation — « localisé par Kohesio », avec
 le point sur cartes.gouv.fr et OpenStreetMap — ou qu'elle a été corrigée par
-Rouages, d'après quelles sources. Les corrections sont dans
+Rouages.fr, d'après quelles sources. Les corrections sont dans
 `contenu/corrections-kohesio.yaml`, appliquées à chaque ingestion, et la
 collecte échoue si le point corrigé ne tombe pas dans la commune déclarée. La
 première : le plan de gestion des hêtres tortueux de la Bletterie, que Kohesio
@@ -4355,9 +4355,9 @@ personne, sigles au glossaire). Écartés après vérification : le
 « cyber-budget » du ministère (2006), qui ne répond plus, et le jeu de table
 de Citéco sur l'équilibre budgétaire, qui ne part d'aucune donnée. Aucun jeu
 trouvé, à ce jour, sur les communes françaises, sur les ventes de DVF ou sur
-la répartition des compétences : c'est la place de ceux de Rouages.
+la répartition des compétences : c'est la place de ceux de Rouages.fr.
 
-**Ce que Rouages prépare** — rien n'en paraît sur le site : décision du
+**Ce que Rouages.fr prépare** — rien n'en paraît sur le site : décision du
 mainteneur, on n'annonce pas un jeu avant qu'il soit jouable. La page ne
 montre que les jeux tenus ailleurs.
 
@@ -5287,9 +5287,9 @@ Bourgogne-Franche-Comté et le Bassin minier (en Shapefile)~~ — fait, voir
 plus bas —, et les régions qui ne publient rien. Le registre des plans climat de l'ADEME, oublié des
 mentions le 13 octobre, y figure désormais.
 
-### Rouages passe à l'association Forge des communs (décision du 15 octobre 2026)
+### Rouages.fr passe à l'association Forge des communs (décision du 15 octobre 2026)
 
-Rouages sera porté par l'association **Forge des communs**, en cours de
+Rouages.fr sera porté par l'association **Forge des communs**, en cours de
 formation, au lieu de MayetCo SAS. Les services professionnels — Rouages Pro —
 restent à MayetCo SAS, par un partenariat avec l'association.
 

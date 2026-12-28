@@ -80,7 +80,7 @@ export async function montrerPage(ancre: HTMLElement, url: string, page: number,
   original.target = '_blank';
   original.rel = 'noopener';
   legende.append(
-    `La page telle que le document la publie, dessinée en image : Rouages n’en extrait pas le texte et n’en garde rien. Pour la lire avec un lecteur d’écran, ou lire le reste — dispositions générales, lexique, orientations d’aménagement auxquelles la page peut renvoyer —, ouvrez `,
+    `La page telle que le document la publie, dessinée en image : Rouages.fr n’en extrait pas le texte et n’en garde rien. Pour la lire avec un lecteur d’écran, ou lire le reste — dispositions générales, lexique, orientations d’aménagement auxquelles la page peut renvoyer —, ouvrez `,
     original,
     '.',
   );
