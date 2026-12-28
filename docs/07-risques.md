@@ -1691,7 +1691,9 @@ depuis Commons, au clic.
   même commune, et s'il n'est pas partagé, sauf à porter son nom.
 - **Une image sans auteur connu**, quand sa licence demande de le citer.
 - **Une origine ou une explication du blason** : aucune source ouverte et
-  structurée ne la donne (28 décembre 2026).
+  structurée ne la donne (28 décembre 2026). Le blasonnement, lui — la
+  description héraldique —, est repris de la page de Commons quand elle le
+  donne, tel quel, entre guillemets (texte sous CC BY-SA 4.0).
 
 **Ce qui peut mal tourner.** Un blason peut être inexact, ou ne pas être celui
 que la collectivité a adopté : la page dit « d'après Wikimedia Commons ». Un

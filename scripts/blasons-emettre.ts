@@ -14,8 +14,9 @@
  * jeu de l'ANCT quand il l'a, sinon de Wikimedia Commons.
  *
  * Une licence qui demande de citer l'auteur l'exige : quand le jeu ne le donne
- * pas, il est demandé à Commons, et un blason qui reste sans auteur n'est pas
- * publié. Une image déjà là et inchangée n'est pas téléchargée de nouveau.
+ * pas, il est lu sur la page de Commons, et un blason qui reste sans auteur n'est
+ * pas publié. La même page donne souvent le blasonnement, la description
+ * héraldique, repris tel quel. Une image déjà là et inchangée n'est pas téléchargée de nouveau.
  *
  * Lancé seul — `tsx scripts/blasons-emettre.ts` —, il réécrit
  * `public/territoires/blasons/`, `blasons.json` et `dep/XX-blasons.json`.
@@ -51,7 +52,7 @@ interface Ligne {
   fichier: string;
   restrictions: string;
 }
-export type Choix = Pick<Ligne, 'id' | 'url' | 'licence' | 'licenceUrl' | 'auteur' | 'fichier'>;
+export type Choix = Pick<Ligne, 'id' | 'url' | 'licence' | 'licenceUrl' | 'auteur' | 'fichier'> & { blasonnement?: string };
 export interface Blasons {
   maj: string;
   communes: Map<string, BlasonBrut>;
@@ -95,38 +96,137 @@ async function wikidata(requete: string): Promise<Map<string, Set<string>>> {
   return m;
 }
 
-type Commons = { licence: string; licenceUrl: string; auteur: string; vignette: string };
+/** Ce qu'une page de Commons dit d'un blason. */
+export interface Commons {
+  licence: string;
+  licenceUrl: string;
+  auteur: string;
+  vignette: string;
+  blasonnement: string;
+}
 
-/** La licence et l'auteur de fichiers de Commons. S'arrête quand Commons demande trop d'attente : le reste viendra à l'ingestion suivante. */
-async function lireCommons(noms: string[], dire: (m: string) => void): Promise<Map<string, Commons>> {
-  const lus = new Map<string, Commons>();
+/** Un champ d'un modèle de wikitexte (`|artist = …`), jusqu'au champ suivant ou à la fin du modèle. */
+function champ(wikitexte: string, nom: string): string {
+  const m = new RegExp(`\\|\\s*${nom}\\s*=`, 'i').exec(wikitexte);
+  if (!m) return '';
+  let profondeur = 0;
+  let i = m.index + m[0].length;
+  const debut = i;
+  for (; i < wikitexte.length; i++) {
+    const deux = wikitexte.slice(i, i + 2);
+    if (deux === '{{' || deux === '[[') (profondeur++, i++);
+    else if (deux === '}}' || deux === ']]') {
+      if (profondeur === 0) break;
+      (profondeur--, i++);
+    } else if (wikitexte[i] === '|' && profondeur === 0) break;
+  }
+  return wikitexte.slice(debut, i).trim();
+}
+
+/** Le texte d'un champ, sans liens, sans mise en forme ; vide s'il y reste un modèle qu'on ne sait pas lire. */
+function texteWiki(t: string): string {
+  const s = sansBalises(
+    t
+      .replace(/<!--[\s\S]*?-->|<ref[^>]*\/>|<ref[\s\S]*?<\/ref>/g, '')
+      .replace(/\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]/g, '$1')
+      .replace(/\[https?:\S+\s+([^\]]+)\]/g, '$1')
+      .replace(/'{2,}/g, '')
+      .replace(/&nbsp;/g, ' '),
+  );
+  return /[{}[\]|]|https?:/.test(s) ? '' : s;
+}
+
+/** Un nom, tiré de ce que Commons écrit à la place de l'auteur ; vide si on n'y reconnaît pas de nom. */
+export function nomDAuteur(t: string): string {
+  const s = t.replace(/[\u200e\u200f]/g, '').trim();
+  const dit = /^No machine-readable author provided\. (.+?) assumed/.exec(s) ?? /This illustration was made by (.+?) \. /.exec(s);
+  const a = (dit ? dit[1] : s).replace(/~commonswiki$/, '').trim();
+  return a.length <= 60 && !/^(unknown|inconnu|anonym|own work|self|travail personnel|this (vector|svg|image|file)|\?|-+$)|[{}[\]|]/i.test(a) ? a : '';
+}
+
+/** L'auteur du dessin, d'après `artist` ou `author` : `{{U|Nom}}`, `[[User:Nom|…]]` ou un texte. */
+export function auteurDe(wikitexte: string): string {
+  for (const nom of ['artist', 'author']) {
+    const brut = champ(wikitexte, nom);
+    const u = /\{\{\s*(?:u[a-z]{0,2}|user|utilisateur)\s*\|\s*(?:1=)?([^|}]+)/i.exec(brut) ?? /\[\[\s*:?(?:[a-z]{2,3}:)?(?:user|utilisateur|benutzer)\s*:\s*([^|\]/]+)/i.exec(brut);
+    const a = nomDAuteur(u ? u[1] : texteWiki(brut));
+    if (a) return a;
+  }
+  return '';
+}
+
+/** Le blasonnement en français : `|blazon = {{fr|1=''D'azur…''}}`. */
+export function blasonnementDe(wikitexte: string): string {
+  const brut = champ(wikitexte, 'blazon');
+  const fr = /\{\{\s*fr\s*\|/i.exec(brut);
+  let t = brut;
+  if (fr) {
+    // Le modèle de langue, jusqu'à sa propre fin.
+    let profondeur = 1;
+    let i = fr.index + fr[0].length;
+    const debut = i;
+    for (; i < brut.length && profondeur > 0; i++) {
+      if (brut.startsWith('{{', i)) (profondeur++, i++);
+      else if (brut.startsWith('}}', i)) (profondeur--, i++);
+    }
+    t = brut.slice(debut, i - 2).replace(/^\s*1\s*=/, '');
+  } else {
+    // Rangé par erreur sous une autre langue : gardé si le texte est bien du français.
+    const autre = /^\s*\{\{\s*[a-z]{2}\s*\|(?:\s*1\s*=)?([\s\S]*)\}\}\s*$/.exec(brut);
+    if (autre) t = /\b(gueules|azur|d['’]or)\b/i.test(autre[1]) ? autre[1] : '';
+  }
+  // Les ordinaux et les annotations du modèle : {{1er}}, {{2e}}, {{refnec}}.
+  t = t.replace(/\{\{\s*(\d+(?:er|re|e|d|de|nd))\s*\}\}/gi, '$1').replace(/\{\{\s*(refnec|référence nécessaire)[^{}]*\}\}/gi, '').replace(/\*/g, '');
+  const s = texteWiki(t).replace(/^[«"“\s]+|[»"”\s]+$/g, '').replace(/\s+([,.])/g, '$1');
+  // Sans un émail nommé en français, ce n'est pas un blasonnement.
+  if (/pas de blasonnement/i.test(s)) return '';
+  return s.length >= 8 && s.length <= 700 && /\b(or|argent|azur|gueules|sable|sinople|pourpre|hermines?|vair)\b/i.test(s) ? s[0].toUpperCase() + s.slice(1) : '';
+}
+
+/**
+ * Les pages de Commons, par cinquante. Ce qui est lu est gardé dans le cache.
+ * S'arrête quand Commons demande trop d'attente : le reste viendra à l'ingestion suivante.
+ */
+async function lireCommons(noms: string[], cache: string, dire: (m: string) => void): Promise<Map<string, Commons>> {
+  type Brut = { licence: string; licenceUrl: string; auteur: string; vignette: string; wikitexte: string };
+  const fichierCache = join(cache, 'blasons-commons.json');
+  const bruts = new Map<string, Brut>(existsSync(fichierCache) ? Object.entries(JSON.parse(readFileSync(fichierCache, 'utf8')) as Record<string, Brut>) : []);
+  const absents = noms.filter((n) => !bruts.has(n));
   let refus = 0;
-  for (let i = 0; i < noms.length; ) {
-    const lot = noms.slice(i, i + 50);
-    const params = new URLSearchParams({
-      action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|extmetadata', iiurlheight: '160', iiurlwidth: '320',
-      iiextmetadatafilter: 'Artist|LicenseShortName|LicenseUrl', titles: lot.map((n) => `File:${n}`).join('|'),
+  for (let i = 0; i < absents.length; ) {
+    const corps = new URLSearchParams({
+      action: 'query', format: 'json', prop: 'imageinfo|revisions', iiprop: 'url|extmetadata', iiurlheight: '160', iiurlwidth: '320',
+      rvprop: 'content', rvslots: 'main', iiextmetadatafilter: 'Artist|LicenseShortName|LicenseUrl',
+      titles: absents.slice(i, i + 50).map((n) => `File:${n}`).join('|'),
     });
-    const r = await fetch(`${COMMONS}?${params}`, { headers: { 'User-Agent': AGENT }, signal: AbortSignal.timeout(60_000) }).catch(() => null);
+    const r = await fetch(`${COMMONS}?${corps}`, { headers: { 'User-Agent': AGENT }, signal: AbortSignal.timeout(60_000) }).catch(() => null);
     if (!r?.ok) {
-      if (++refus > 8) {
-        dire(`Blasons : Wikimedia Commons limite les requêtes (${r?.status ?? 'sans réponse'}), ${noms.length - i} fichiers restent à lui demander.`);
+      if (++refus > 12) {
+        dire(`Blasons : Wikimedia Commons limite les requêtes (${r?.status ?? 'sans réponse'}), ${absents.length - i} fichiers restent à lui demander.`);
         break;
       }
-      await pause(1000 * Math.max(5, Math.min(60, Number(r?.headers.get('retry-after')) || 5)));
+      await pause(1000 * Math.max(3, Math.min(60, Number(r?.headers.get('retry-after')) || 5)));
       continue;
     }
     refus = 0;
-    type Page = { title: string; imageinfo?: { thumburl?: string; extmetadata?: Record<string, { value: string }> }[] };
+    type Page = { title: string; imageinfo?: { thumburl?: string; extmetadata?: Record<string, { value: string }> }[]; revisions?: { slots?: { main?: { '*'?: string } } }[] };
     for (const p of Object.values(((await r.json()) as { query?: { pages?: Record<string, Page> } }).query?.pages ?? {})) {
       const ii = p.imageinfo?.[0];
       const v = (k: string) => sansBalises(String(ii?.extmetadata?.[k]?.value ?? ''));
-      if (ii) lus.set(p.title.replace(/^File:/, ''), { licence: v('LicenseShortName'), licenceUrl: v('LicenseUrl'), auteur: v('Artist'), vignette: ii.thumburl ?? '' });
+      if (ii) bruts.set(p.title.replace(/^File:/, ''), { licence: v('LicenseShortName'), licenceUrl: v('LicenseUrl'), auteur: v('Artist'), vignette: ii.thumburl ?? '', wikitexte: (p.revisions?.[0]?.slots?.main?.['*'] ?? '').slice(0, 6000) });
     }
     i += 50;
+    if (i % 1000 === 0) {
+      dire(`Blasons : ${i.toLocaleString('fr-FR')} pages de Commons lues sur ${absents.length.toLocaleString('fr-FR')}…`);
+      writeFileSync(fichierCache, JSON.stringify(Object.fromEntries(bruts)));
+    }
     await pause(1000);
   }
-  return lus;
+  writeFileSync(fichierCache, JSON.stringify(Object.fromEntries(bruts)));
+  return new Map(noms.filter((n) => bruts.has(n)).map((n) => {
+    const { wikitexte, ...b } = bruts.get(n)!;
+    return [n, { ...b, auteur: nomDAuteur(b.auteur) || auteurDe(wikitexte), blasonnement: blasonnementDe(wikitexte) }];
+  }));
 }
 
 export async function collecterBlasons(
@@ -151,7 +251,7 @@ export async function collecterBlasons(
     const x = (n: string) => (v[col![n]] ?? '').trim();
     const fichier = fichierDe(x('urlSource'));
     if (x('field') !== 'blason' || !fichier) continue;
-    lignes.push({ id: x('file_id'), code: x('code_insee'), nom: x('commune_name'), url: x('url'), licence: x('licence'), licenceUrl: x('licence_url'), auteur: sansBalises(x('auteur')), fichier, restrictions: x('restrictions') });
+    lignes.push({ id: x('file_id'), code: x('code_insee'), nom: x('commune_name'), url: x('url'), licence: x('licence'), licenceUrl: x('licence_url'), auteur: nomDAuteur(sansBalises(x('auteur'))), fichier, restrictions: x('restrictions') });
   }
   if (lignes.length < 25000) return indisponible(dire, `Blasons : ${lignes.length} lignes seulement, on garde l’ingestion précédente.`);
 
@@ -164,7 +264,7 @@ export async function collecterBlasons(
   const choix = new Map<string, Choix>(choisir(lignes, parCommune, reportsDuDecoupage().actuelles));
   const duJeu = new Map(lignes.map((l) => [l.fichier, l] as const));
   const echelons = [...[...deps].map(([c, f]) => [`dep-${c}`, f] as const), ...[...regions].map(([c, f]) => [`reg-${c}`, f] as const)];
-  const voulus = new Map(echelons.map(([cle, f]) => [cle, [...f].sort()[0]] as const));
+  const voulus = new Map<string, string>(echelons.map(([cle, f]) => [cle, [...f].sort()[0]] as const));
   for (const [cle, f] of Object.entries(COMPLEMENTS)) if (!voulus.has(cle)) voulus.set(cle, f);
   for (const [cle, fichier] of voulus) choix.set(cle, duJeu.get(fichier) ?? { id: `commons:${fichier}`, url: '', licence: '', licenceUrl: '', auteur: '', fichier });
   for (const c of retraits().blasons) choix.delete(c);
@@ -178,19 +278,23 @@ export async function collecterBlasons(
   }
   for (const [c, l] of choix) {
     const b = avant.get(c);
-    if (b?.[5] !== l.fichier || (l.auteur && l.licence)) continue;
-    choix.set(c, { ...l, licence: l.licence || b[2], licenceUrl: l.licenceUrl || b[3], auteur: l.auteur || b[4] });
+    if (b?.[5] !== l.fichier) continue;
+    choix.set(c, { ...l, blasonnement: b[6], licence: l.licence || b[2], licenceUrl: l.licenceUrl || b[3], auteur: l.auteur || b[4] });
   }
 
   const incomplet = (cle: string, l: Choix) => !l.licence || (!l.auteur && !sansAttribution(l.licence)) || (!l.url && !existsSync(join(images, `${cle}.webp`)));
   // Les départements et les régions d'abord : ils sont peu, et chacun est vu par tous leurs habitants.
-  const aDemander = [...choix].filter(([c, l]) => incomplet(c, l)).sort(([a], [b]) => Number(b.includes('-')) - Number(a.includes('-'))).map(([, l]) => l.fichier);
+  // Le blasonnement se demande une fois par fichier : lu et vide, il est noté vide.
+  const aDemander = [...choix]
+    .filter(([c, l]) => incomplet(c, l) || l.blasonnement === undefined)
+    .sort(([a], [b]) => Number(b.includes('-')) - Number(a.includes('-')))
+    .map(([, l]) => l.fichier);
   if (aDemander.length) {
-    dire(`Blasons : ${aDemander.length.toLocaleString('fr-FR')} fichiers sans auteur ou sans licence, demandés à Wikimedia Commons…`);
-    const lus = await lireCommons([...new Set(aDemander)], dire);
+    dire(`Blasons : ${aDemander.length.toLocaleString('fr-FR')} pages à lire sur Wikimedia Commons, pour l’auteur et le blasonnement…`);
+    const lus = await lireCommons([...new Set(aDemander)], cache, dire);
     for (const [c, l] of choix) {
       const x = lus.get(l.fichier);
-      if (x && incomplet(c, l)) choix.set(c, { ...l, url: l.url || x.vignette, licence: l.licence || x.licence, licenceUrl: l.licenceUrl || x.licenceUrl, auteur: l.auteur || x.auteur });
+      if (x) choix.set(c, { ...l, url: l.url || x.vignette, licence: l.licence || x.licence, licenceUrl: l.licenceUrl || x.licenceUrl, auteur: l.auteur || x.auteur, blasonnement: x.blasonnement });
     }
   }
 
@@ -216,7 +320,11 @@ export async function collecterBlasons(
           await pause(1500 * (essai + 1));
         }
       }
-      if (largeur) retenus.set(cle, [l.id, largeur, l.licence, l.licenceUrl, l.auteur.slice(0, 120), l.fichier]);
+      if (largeur) {
+        const brut: BlasonBrut = [l.id, largeur, l.licence, l.licenceUrl, l.auteur, l.fichier];
+        if (l.blasonnement !== undefined) brut.push(l.blasonnement);
+        retenus.set(cle, brut);
+      }
       else rates++;
     }
   };

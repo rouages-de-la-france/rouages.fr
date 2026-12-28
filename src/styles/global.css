@@ -752,6 +752,7 @@ main section[id], .c-verdicts > div[id], #elus { scroll-margin-top: calc(var(--h
 .titre-blason { display: flex; align-items: center; gap: .7rem; }
 .titre-blason > img { flex: none; height: 44px; width: auto; }
 .credit-blason { margin: .3rem 0 .6rem; font-size: .78rem; color: var(--encre-tres-douce); }
+.blasonnement { display: block; color: var(--encre-douce); max-width: 70ch; }
 .c-titre-bloc > .pastille { align-self: flex-start; margin-block: -.25rem; width: 2rem; height: 2rem; }
 .c-titre-bloc > .pastille .icone { width: 1.2rem; height: 1.2rem; }
 .page--blocs > section:not(#apercu) :is(h3, .p-titre-echelon) { font-size: .97rem; }
