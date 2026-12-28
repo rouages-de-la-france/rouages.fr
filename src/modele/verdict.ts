@@ -70,6 +70,28 @@ export interface MobiliteDep {
   c: Record<string, number>;
 }
 
+/** `/qui-agit/XX.json` : qui rend le service, en rangs dans la table des textes `t`. */
+export interface QuiAgitDep {
+  t: string[];
+  c: Record<string, Record<string, [qui: number[], fait: number, mode: number, source: number]>>;
+}
+
+/** Qui rend le service dans la commune, d'après une source plus précise que le registre. */
+export interface ServiceRendu {
+  /** Prêt à lire : « la commune », ou le nom de la structure. */
+  acteurs: string[];
+  /** « distribue l’eau », « ramasse les ordures ménagères ». */
+  fait: string;
+  mode: string;
+  source: string;
+}
+
+export function serviceRendu(d: QuiAgitDep | null | undefined, commune: string, competence: string): ServiceRendu | null {
+  const x = d?.c[commune]?.[competence];
+  if (!d || !x) return null;
+  return { acteurs: x[0].map((i) => d.t[i]), fait: d.t[x[1]], mode: d.t[x[2]], source: d.t[x[3]] };
+}
+
 /** Ce qu'il faut savoir du territoire pour trancher, et rien de plus. */
 export interface ContexteVerdict {
   /** Le code INSEE de la commune et son département. */

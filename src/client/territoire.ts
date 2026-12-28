@@ -16,9 +16,12 @@
 import {
   origineVerdict,
   resumerVerdict,
+  serviceRendu,
   verdictDe,
   type StructureExercante,
   type MobiliteDep,
+  type QuiAgitDep,
+  type ServiceRendu,
   type TransfertPartiel,
   type Verdict,
 } from '../modele/verdict.ts';
@@ -48,6 +51,8 @@ export interface Territoire {
   parCompetence: Map<string, Structure[]>;
   /** compétence Rouages.fr -> ce qu'on peut honnêtement en dire ici. */
   verdict(competence: string): Verdict;
+  /** Qui rend le service ici, quand une source le dit commune par commune : il passe avant le registre. */
+  agit(competence: string): ServiceRendu | null;
   /** La réserve déclarée par la compétence, quand elle en porte une. */
   reserve(competence: string): string | null;
   /** Le service d'eau qui la dessert, et son prix. */
@@ -85,6 +90,7 @@ type DepStructure = {
 
 const departements = new Map<string, unknown>();
 const eauDep = new Map<string, EauDep | null>();
+const agitDep = new Map<string, QuiAgitDep | null>();
 const mobiliteDep = new Map<string, MobiliteDep | null>();
 
 async function json<T>(url: string): Promise<T> {
@@ -147,16 +153,18 @@ async function chargerNomsDep(): Promise<Record<string, string>> {
 export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
   meta ??= await json(`${BASE}/meta.json`);
   if (!eauDep.has(commune.dep)) {
-    // Les trois fichiers en parallèle : ils concernent le même département et
+    // Les quatre fichiers en parallèle : ils concernent le même département et
     // arrivent ensemble, plutôt que l'un après l'autre. La structure est
     // peut-être déjà là, si `trouverParCode` l'a chargée.
-    const [structure, eau, mobilite] = await Promise.all([
+    const [structure, eau, mobilite, agit] = await Promise.all([
       departements.get(commune.dep) ?? json(`${BASE}/dep/${commune.dep}.json`),
       json<EauDep>(`${BASE}/dep/${commune.dep}-eau.json`).catch(() => null),
       json<MobiliteDep>(`${BASE}/dep/${commune.dep}-mobilite.json`).catch(() => null),
+      json<QuiAgitDep>(`/qui-agit/${commune.dep}.json`).catch(() => null),
     ]);
     departements.set(commune.dep, structure);
     eauDep.set(commune.dep, eau);
+    agitDep.set(commune.dep, agit);
     mobiliteDep.set(commune.dep, mobilite);
   }
   const dep = departements.get(commune.dep) as DepStructure;
@@ -209,6 +217,7 @@ export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
     structures,
     parCompetence,
     verdict,
+    agit: (c: string) => serviceRendu(agitDep.get(commune.dep), commune.code, c),
     reserve: (c: string) => meta!.reserves?.[c] ?? null,
     eau: serviceEau(eauDep.get(commune.dep), commune.code),
     maj: dep.maj,

@@ -796,7 +796,27 @@ function demarrer(reseau: Reseau) {
     if (idCompetence) {
       const v = territoire.verdict(idCompetence);
       bloc.append(ligne('h3', 'p-titre-section', `Chez vous, ${aLieu(territoire.commune.nom)}`));
-      if (v.etat === 'secours') {
+      const agit = territoire.agit(idCompetence);
+      if (agit) {
+        // Une source dit qui rend le service dans la commune : elle passe avant
+        // le registre, qui nomme tous ceux qui ont déclaré la compétence.
+        const p = ligne('p', 'p-verdict p-verdict--defaut', '');
+        p.append(glose('strong', '', agit.acteurs.join(' · ').replace(/^l/, 'L')), agit.mode && `, ${agit.mode}`);
+        bloc.append(p);
+        const aussi = 'structures' in v ? v.structures.map((s) => s.nom).filter((n) => !agit.acteurs.includes(n)) : [];
+        bloc.append(
+          ligne(
+            'p',
+            'p-par-loi',
+            `Qui ${agit.fait} dans la commune : d’après ${agit.source}.` +
+              (aussi.length > 0
+                ? ` La compétence est aussi déclarée au registre par ${aussi.join(', ')}, qui ${aussi.length > 1 ? 'peuvent' : 'peut'} l’exercer pour une autre partie du service ou du territoire.`
+                : ''),
+          ),
+        );
+        const prix = blocPrixEau(idCompetence);
+        if (prix) bloc.append(prix);
+      } else if (v.etat === 'secours') {
         bloc.append(ligne('p', 'p-verdict p-verdict--defaut', `${v.qui.replace(/^l/, 'L')}. En urgence, appelez le 18 ou le 112.`));
         if (v.structures.length > 0) {
           bloc.append(ligne('p', 'p-reserve', `Le registre nomme aussi ${v.structures.map((s) => s.nom).join(', ')} : une intercommunalité peut payer la contribution des communes à ce service.`));
@@ -877,7 +897,7 @@ function demarrer(reseau: Reseau) {
         'p',
         'p-source-territoire',
         `D'après les transferts de compétences déclarés à BANATIC (${territoire.maj}). ` +
-          `Une compétence exercée sans transfert déclaré — par convention, par exemple — n'y figure pas.`,
+          `Une compétence exercée sans transfert déclaré — par convention, par exemple — n'y figure pas. Le service qui agit dans la commune, pour l’eau, l’assainissement, les déchets et l’aide sociale : SISPEA, SINOE et les comptes des centres d’action sociale.`,
       ),
     );
     return bloc;
@@ -899,6 +919,12 @@ function demarrer(reseau: Reseau) {
     bloc.append(ligne('h3', 'p-titre-section', 'Qui exerce quoi'));
     const dl = document.createElement('dl');
     dl.className = 'p-resolution';
+    const prixEnIncise = (id: string, dd: HTMLElement) => {
+      const e = t.eau;
+      if (e && e.competence === id && e.prix !== null) {
+        dd.append(ligne('span', 'p-prix-incise', `${e.prix.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} €/m³`));
+      }
+    };
     for (const n of resolvables.sort((a, b) => a.nom.localeCompare(b.nom, 'fr'))) {
       const v = t.verdict(n.id);
       const d = document.createElement('div');
@@ -909,16 +935,17 @@ function demarrer(reseau: Reseau) {
       b.addEventListener('click', () => ouvrir(n.id));
       dt.append(b);
       const dd = document.createElement('dd');
-      if (v.etat === 'secours') dd.append(ligne('span', '', v.qui));
+      const agit = t.agit(n.id);
+      if (agit) {
+        dd.append(fragmentGlose(agit.acteurs.join(' · ')));
+        prixEnIncise(n.id, dd);
+      } else if (v.etat === 'secours') dd.append(ligne('span', '', v.qui));
       else if (v.etat === 'transferee' || v.etat === 'transferee-par-loi' || v.etat === 'partagee' || v.etat === 'selon-source') {
         dd.append(fragmentGlose((v.etat === 'partagee' ? 'la commune ou ' : '') + v.structures.map((s) => s.nom).join(' · ')));
         if (v.etat === 'transferee-par-loi') {
           dd.append(ligne('span', 'p-incise-loi', 'transfert prévu par la loi'));
         }
-        const e = t.eau;
-        if (e && e.competence === n.id && e.prix !== null) {
-          dd.append(ligne('span', 'p-prix-incise', `${e.prix.toLocaleString('fr-FR', { minimumFractionDigits: 2 })} €/m³`));
-        }
+        prixEnIncise(n.id, dd);
       }
       else if (v.etat === 'a-defaut') {
         dd.append(fragmentGlose(v.qui));

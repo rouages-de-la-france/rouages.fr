@@ -1440,7 +1440,7 @@ function eau(c: CommuneFiche): EauRobinet | null {
   return { du: d.du, au: d.au, prelevements, bacterio, chimique, derogation, dernierNonConforme, maitreOuvrage, exploitant, maj: d.maj };
 }
 
-function assainissement(c: CommuneFiche): Assainissement | null {
+export function assainissement(c: CommuneFiche): Assainissement | null {
   const d = assainissementDep.get(c.dep);
   const x = d?.c[c.code];
   if (!d || !x || (x[0].length === 0 && x[1].length === 0)) return null;

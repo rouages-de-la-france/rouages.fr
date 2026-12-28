@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: carte-qui-agit
+  date: 2026-12-28
+  genre: correction
+  titre: Eau et déchets, la carte dit qui agit chez vous
+  texte: >-
+    Le panneau de la carte nommait toutes les structures inscrites au registre
+    pour l’eau, l’assainissement et les déchets. Il nomme maintenant celle qui
+    rend le service dans votre commune, comme le fait déjà sa page. Au
+    Mayet-de-Montagne, Vichy Communauté pour l’eau, le SICTOM Sud-Allier pour
+    la collecte.
+  lien: /fonctionnement?commune=03165
 - id: competences-qui-appeler
   date: 2026-12-28
   genre: correction

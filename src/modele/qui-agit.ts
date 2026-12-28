@@ -31,6 +31,9 @@ export interface Acteur {
   libelle?: string;
 }
 
+/** Le nom à écrire pour un acteur. */
+export const libelleActeur = (a: Acteur) => a.libelle ?? (a.commune ? 'la commune' : a.nom);
+
 export interface QuiAgit {
   acteurs: Acteur[];
   /** « distribue l'eau », « ramasse les ordures ménagères ». */
