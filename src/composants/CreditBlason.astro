@@ -1,0 +1,16 @@
+---
+/**
+ * Le blasonnement, quand Commons le donne, puis l'auteur, la licence et la page
+ * d'origine du blason : les licences Creative Commons les demandent.
+ */
+import type { Blason } from '../modele/blasons.ts';
+
+interface Props {
+  blason: Blason;
+}
+const { blason: b } = Astro.props;
+---
+<p class="credit-blason">
+  {b.blasonnement && <span class="blasonnement">Son blason, dans la langue des héraldistes&nbsp;: «&nbsp;{b.blasonnement}&nbsp;»</span>}
+  Blason{b.auteur && ` : ${b.auteur}`}, {b.licenceUrl ? <a href={b.licenceUrl} rel="noopener nofollow license" target="_blank">{b.licence}</a> : b.licence}, image réduite, d’après <a href={b.page} rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.
+</p>

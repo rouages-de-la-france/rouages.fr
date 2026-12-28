@@ -42,6 +42,9 @@
 #   sites       : le code d'un site des sols pollués (« SSP… ») ou d'une
 #                 installation classée (code AIOT, dix chiffres), pour un
 #                 exploitant sans SIRET qui demande à ne plus être nommé.
+#   blasons     : le code INSEE de la commune (ou « dep-03 », « reg-84 ») dont
+#                 le blason est retiré, à la demande de son dessinateur ou de
+#                 la collectivité.
 #   rapprochements: la page nominative de l'élu à la HATVP et le SIREN du
 #                 titulaire, pour un rapprochement par le nom signalé comme
 #                 faux (deux sociétés de même nom) — lu au build, pas à
@@ -75,5 +78,6 @@ declarations:
   # ou anonymisé. Sa ligne reste, sans son nom.
   - empreinte: "bbdcf52749a052040fc37e0942dc95718ab90c2a9d51d9844412c6a7c2d023c6"
 sites: []
+blasons: []
 rapprochements: []
 deliberations: []

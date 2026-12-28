@@ -1,4 +1,7 @@
 ---
+import TitreBlason from '../../composants/TitreBlason.astro';
+import CreditBlason from '../../composants/CreditBlason.astro';
+import { blasonCommune } from '../../modele/blasons.ts';
 import TitreBloc from '../../composants/TitreBloc.astro';
 import { aLieu, deLieu } from '../../modele/article-lieu.ts';
 /**
@@ -185,6 +188,7 @@ const siegesCc = siegesCommunautaires(fiche);
 const acheteurCommune = plus.marches.find((a) => a.natureLibelle === 'la commune');
 const epciFp = fiche?.structures.find((x) => intercommunalite(x.siren));
 // Du plus proche au plus large : autour de Paris, l'établissement public territorial avant la métropole.
+const blason = blasonCommune(commune.code, commune.dep);
 const epcis = (fiche?.structures ?? []).filter((x) => intercommunalite(x.siren)).sort((a, b) => Number(b.nature === 'EPT') - Number(a.nature === 'EPT'));
 const acheteurEpci = epciFp ? plus.marches.find((a) => a.siren === epciFp.siren) : undefined;
 const zfeIci = zfe(commune.code);
@@ -692,7 +696,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         </span>
       </p>
     )}
-    <h1>{commune.nom}</h1>
+    <TitreBlason titre={commune.nom} blason={blason} />
     <p class="resume">
       {commune.population.toLocaleString('fr-FR')} habitants · code postal {commune.cp} ·
       code INSEE {commune.code} ·{' '}
@@ -700,6 +704,7 @@ import Synonymes from '../../composants/Synonymes.astro';
       <a href={`/fiche-a-imprimer?c=${commune.code}`}>sa fiche d’une page, à imprimer</a>
       <button type="button" class="ma-commune" data-ma-commune data-code={commune.code} data-nom={commune.nom} data-cp={commune.cp} data-dep={commune.dep} data-dep-nom={commune.depNom} data-population={commune.population} hidden></button>
     </p>
+    {blason && <CreditBlason blason={blason} />}
     <div class="photo-village" data-photo-commune={commune.code} data-nom={commune.nom}></div>
     <script>
       import '../../client/photo-village.ts';

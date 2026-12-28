@@ -29,6 +29,8 @@ export interface Retraits {
   declarations: Set<string>;
   /** Le code d'un site pollué (SSP…) ou d'une installation classée (AIOT) dont l'exploitant n'est plus nommé. */
   sites: Set<string>;
+  /** Les blasons retirés : un code INSEE, « dep-03 » ou « reg-84 ». */
+  blasons: Set<string>;
 }
 
 /**
@@ -64,6 +66,7 @@ export function retraitsDe(texte: string): Retraits {
     elus?: { commune?: string; fonction?: string; empreinte?: string }[];
     declarations?: { page?: string; rubrique?: string }[];
     sites?: unknown[];
+    blasons?: unknown[];
   };
   // Une entrée est un SIREN seul (retrait complet), ou { siren, affichage } : la même lecture qu'au build.
   const { entreprises, affichages } = retraitsEntreprisesDe(texte);
@@ -74,6 +77,7 @@ export function retraitsDe(texte: string): Retraits {
     empreintes: new Set((brut.elus ?? []).filter((e) => e?.empreinte).map((e) => String(e.empreinte))),
     declarations: new Set((brut.declarations ?? []).filter((d) => d?.page && d?.rubrique).map((d) => `${d.page}|${d.rubrique}`)),
     sites: new Set((brut.sites ?? []).map((x) => String(x).trim()).filter(Boolean)),
+    blasons: new Set((brut.blasons ?? []).map((x) => String(x).trim()).filter(Boolean)),
   };
 }
 

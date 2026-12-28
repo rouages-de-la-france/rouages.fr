@@ -1225,6 +1225,14 @@ surveillances:
     url: "https://data.classement.atout-france.fr/static/exportHebergementsClasses/hebergements_classes.csv"
     lien: od-atout-france-hebergements
 
+  - id: blasons-communes
+    nom: "ANCT — logos et blasons des communes (images de Wikimedia Commons)"
+    alimente: "le blason de la commune, du département et de la région"
+    type: disponibilite
+    licence: licence-ouverte-2.0
+    url: "https://www.data.gouv.fr/api/1/datasets/logos-et-blasons-des-communes/"
+    lien: od-blasons-communes
+
   - id: baignade
     nom: "Ministère chargé de la santé — rapportage de la saison balnéaire"
     alimente: "les sites de baignade de la commune et leur classement"

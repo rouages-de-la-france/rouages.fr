@@ -39,6 +39,8 @@ const RACINE_GARDEE = new Set([
   'aides-locales.json',
   'jeux',
   'proximite',
+  // Les images des blasons ; l'auteur et la licence sont écrits dans la page.
+  'blasons',
   'simulateurs',
   // Le chemin des crédits de chaque programme, que « L'argent public » charge au choix.
   'budget-etat-programmes.json',

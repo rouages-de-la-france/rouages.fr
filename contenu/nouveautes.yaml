@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: blasons
+  date: 2026-12-28
+  genre: donnees
+  titre: Les blasons des communes, des départements et des régions
+  texte: >-
+    Quand on connaît le blason d’une commune, d’un département ou d’une région,
+    il est en tête de sa page, avec son auteur, sa licence et, souvent,
+    sa description héraldique. Il vient de Wikimedia Commons. Un blason emprunté à une autre collectivité, ou dont
+    l’auteur n’est pas connu, n’est pas montré.
+  lien: /commune/03165
 - id: icones-blocs
   date: 2026-12-28
   genre: page
