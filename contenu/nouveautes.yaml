@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: correction-mairie-centrale
+  date: 2026-12-28
+  genre: correction
+  titre: La mairie de Paris n’est pas celle du 10e
+  texte: >-
+    Dans les villes à plusieurs mairies, la page donnait parfois en tête une
+    mairie d’arrondissement, annexe ou déléguée : le 10e à Paris, le 1er à
+    Lyon. C’est maintenant la mairie centrale, les autres à la suite.
+  lien: /commune/75056
 - id: recherche-questions
   date: 2026-12-28
   genre: page

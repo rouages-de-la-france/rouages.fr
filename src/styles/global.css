@@ -2311,10 +2311,10 @@ a.p-sommaire-lien { text-decoration: none; }
 @media print {
   .bandeau, .haut-de-page { display: none !important; }
   .page--fiche > :not(.fiche) { display: none !important; }
-  .fiche { border: 0; border-radius: 0; padding: 0; font-size: 9.5pt; line-height: 1.36; }
+  .fiche { border: 0; border-radius: 0; padding: 0; font-size: 9pt; line-height: 1.3; }
   .fiche h2 { font-size: 19pt; }
-  .fiche h3 { font-size: 10.5pt; margin: 3.5mm 0 1.2mm; break-after: avoid; }
-  .fiche-chiffres { grid-template-columns: repeat(3, 1fr); gap: 1.6mm 5mm; }
+  .fiche h3 { font-size: 10.5pt; margin: 3mm 0 1mm; break-after: avoid; }
+  .fiche-chiffres { grid-template-columns: repeat(3, 1fr); gap: 1.4mm 5mm; }
   .fiche-chiffres dt, .fiche-chiffres dd span { font-size: 8pt; }
   .fiche-chiffres > div, .fiche-qui > div { break-inside: avoid; }
   .fiche-pied { font-size: 8pt; margin-top: 3mm; }
