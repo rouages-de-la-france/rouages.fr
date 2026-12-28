@@ -15,8 +15,9 @@
  */
 import { contactDuSiren } from '../src/modele/contacts.ts';
 import { complementsVie } from '../src/modele/fiche-vie.ts';
-import { parDepartement } from '../src/modele/fiche-commune.ts';
+import { complementsFiche, parDepartement } from '../src/modele/fiche-commune.ts';
 import { quiAgit } from '../src/modele/qui-agit.ts';
+import { resumerVerdict } from '../src/modele/verdict.ts';
 import { serviceEau, type EauDep } from '../src/modele/service-eau.ts';
 import { communes, ficheCommune } from '../src/modele/territoires.ts';
 
@@ -34,16 +35,25 @@ interface Temoin {
   mairie: RegExp;
   eau: RegExp;
   dechets: RegExp;
+  /** Qui organise les transports, d'après le Cerema. */
+  mobilite: RegExp;
+  /** Qui envoie les pompiers. */
+  pompiers: RegExp;
+  /** Qui s'occupe des écoles : la mairie d'abord, même là où une métropole a déclaré la compétence. */
+  ecoles: RegExp;
+  /** Qui aide sur place : jamais le centre intercommunal d'une autre partie de la métropole. */
+  aide: RegExp;
   /** Le nombre de mairies d’arrondissement ou de secteur, au moins. */
   arrondissements: number;
 }
 const TEMOINS: Temoin[] = [
-  { code: '03165', mairie: /Mayet-de-Montagne/, eau: /Vichy Communauté/, dechets: /SICTOM Sud-Allier/, arrondissements: 0 },
-  { code: '75056', mairie: /Rivoli|Hôtel.de.Ville/i, eau: /Paris/, dechets: /Paris/, arrondissements: 17 },
-  { code: '69123', mairie: /Comédie/i, eau: /Métropole de Lyon/, dechets: /Métropole de Lyon/, arrondissements: 9 },
-  { code: '13055', mairie: /Quai du Port|Villeneuve.Bargemon/i, eau: /Marseille/, dechets: /Marseille/, arrondissements: 8 },
+  { code: '03165', mairie: /Mayet-de-Montagne/, eau: /Vichy Communauté/, dechets: /SICTOM Sud-Allier/, mobilite: /^CA Vichy Communauté$/, pompiers: /service d’incendie/, ecoles: /^la commune/, aide: /^le centre communal/, arrondissements: 0 },
+  { code: '75056', mairie: /Rivoli|Hôtel.de.Ville/i, eau: /Paris/, dechets: /Paris/, mobilite: /^Île-de-France Mobilités$/, pompiers: /Brigade/, ecoles: /^la commune/, aide: /^(?!.*BAGNOLET).*commun/, arrondissements: 17 },
+  { code: '69123', mairie: /Comédie/i, eau: /Métropole de Lyon/, dechets: /Métropole de Lyon/, mobilite: /^SYTRAL Mobilités$/, pompiers: /service d’incendie/, ecoles: /^la commune/, aide: /^la commune/, arrondissements: 9 },
+  { code: '13055', mairie: /Quai du Port|Villeneuve.Bargemon/i, eau: /Marseille/, dechets: /Marseille/, mobilite: /^Métropole d'Aix-Marseille-Provence$/, pompiers: /marins-pompiers/, ecoles: /^la commune/, aide: /^(?!.*MARTIGUES).*commun/, arrondissements: 8 },
 ];
 
+const ids = ['organisation-mobilite', 'secours-incendie', 'ecoles-primaires', 'aide-sociale-communale'];
 const eau = parDepartement<EauDep>('eau');
 for (const t of TEMOINS) {
   const c = communes().find((x) => x.code === t.code)!;
@@ -55,12 +65,20 @@ for (const t of TEMOINS) {
   attendre(`${c.nom}, le nom de la première mairie`, premiere?.nom, /^(?!.*(arrondissement|annexe|déléguée|secteur)).+$/i);
   attendre(`${c.nom}, le nombre de mairies`, (vie.mairies?.liste.length ?? 0) >= t.arrondissements ? 'assez' : `${vie.mairies?.liste.length} seulement`, /assez/);
 
-  const fiche = ficheCommune(c, []);
+  const fiche = ficheCommune(c, ids.map((id) => ({ id, banatic: ['-'] })));
   const service = serviceEau(eau.get(c.dep), c.code);
-  const agit = quiAgit(c, fiche?.structures ?? [], service, vie.assainissement);
+  const agit = quiAgit(c, fiche?.structures ?? [], service, vie.assainissement, complementsFiche(c, c.population, fiche?.structures ?? []).centres);
   attendre(`${c.nom}, qui distribue l’eau`, agit.get('eau-potable')?.acteurs.map((a) => a.nom).join(' · '), t.eau);
   attendre(`${c.nom}, le prix de l’eau`, service?.prix, /^[1-9](\.\d+)?$/);
   attendre(`${c.nom}, qui ramasse les déchets`, agit.get('dechets-menagers')?.acteurs.map((a) => a.nom).join(' · '), t.dechets);
+  const dit = (id: string) => {
+    const v = fiche?.verdicts.get(id);
+    return v ? resumerVerdict(v).replace(/ \([^)]*\)/g, '') : undefined;
+  };
+  attendre(`${c.nom}, qui organise les transports`, dit('organisation-mobilite'), t.mobilite);
+  attendre(`${c.nom}, qui envoie les pompiers`, dit('secours-incendie'), t.pompiers);
+  attendre(`${c.nom}, qui s’occupe des écoles`, dit('ecoles-primaires'), t.ecoles);
+  attendre(`${c.nom}, qui aide sur place`, agit.get('aide-sociale-communale')?.acteurs.map((a) => a.libelle ?? a.nom).join(' · ') ?? dit('aide-sociale-communale'), t.aide);
   // Pour l'eau et les déchets, chaque structure nommée est reconnue, et on sait comment la joindre.
   for (const a of ['eau-potable', 'dechets-menagers'].flatMap((id) => agit.get(id)?.acteurs ?? [])) {
     attendre(`${c.nom}, joindre ${a.nom}`, a.commune ? 'la mairie' : contactDuSiren(a.siren)?.tel || contactDuSiren(a.siren)?.site, /./);

@@ -412,6 +412,7 @@ sources:
   - { id: vp-mobilite, type: page_officielle, titre: "L'organisation des transports — vie-publique.fr", url: "https://www.vie-publique.fr/fiches/20232-transports-quelle-repartition-des-competences", consulte_le: 2026-09-05 }
 
   - { id: od-transport, type: donnees_ouvertes, titre: "transport.data.gouv.fr — l'offre de transport, réseau par réseau", url: "https://transport.data.gouv.fr/", consulte_le: 2026-09-05 }
+  - { id: od-aom-cerema, type: donnees_ouvertes, titre: "Cerema — liste et composition des autorités organisatrices de la mobilité", url: "https://www.data.gouv.fr/datasets/5b90e9338b4c413448c4b22a", consulte_le: 2026-12-28 }
   - { id: od-enedis, type: donnees_ouvertes, titre: "Open data Enedis — consommation et réseau, commune par commune", url: "https://data.enedis.fr/", consulte_le: 2026-09-05 }
   - { id: od-reseaux-energies, type: donnees_ouvertes, titre: "Open Data Réseaux Énergies", url: "https://opendata.reseaux-energies.fr/", consulte_le: 2026-09-05 }
   - { id: od-ofgl-flux, type: donnees_ouvertes, titre: "OFGL — recettes et dépenses détaillées, par collectivité et par nature", url: "https://data.ofgl.fr/explore/", consulte_le: 2026-09-05 }

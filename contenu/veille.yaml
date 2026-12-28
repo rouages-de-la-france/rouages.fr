@@ -1110,6 +1110,15 @@ surveillances:
     url: "https://www.data.gouv.fr/datasets/base-de-donnees-nationale-des-batiments"
     lien: od-bdnb
 
+  - id: aom-cerema
+    nom: "Cerema — autorités organisatrices de la mobilité"
+    alimente: "qui organise les transports dans la commune"
+    type: disponibilite
+    licence: odbl
+    fichiers: ["dep/XX-mobilite.json"]
+    url: "https://www.data.gouv.fr/datasets/5b90e9338b4c413448c4b22a"
+    lien: od-aom-cerema
+
   - id: sinoe-decheteries
     nom: "SINOE — annuaire des déchèteries"
     alimente: "les déchèteries de la commune et leur mode de gestion"

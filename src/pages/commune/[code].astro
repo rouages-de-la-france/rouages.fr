@@ -237,6 +237,20 @@ function direVerdict(v: Verdict): { qui: string; incise: string | null; etat: st
         incise: 'transfert prévu de plein droit par la loi',
         etat: v.etat,
       };
+    case 'partagee':
+      return { qui: `la commune ou ${v.structures.map((s) => s.nom).join(' · ')}`, incise: v.texte, etat: v.etat };
+    case 'selon-source':
+      return { qui: v.structures.map((s) => s.nom).join(' · '), incise: `D’après la ${v.source}.`, etat: v.etat };
+    case 'secours':
+      return {
+        qui: v.qui,
+        incise:
+          'En urgence, appelez le 18 ou le 112.' +
+          (v.structures.length > 0
+            ? ` Le registre nomme aussi ${v.structures.map((s) => s.nom).join(', ')} : une intercommunalité peut payer la contribution des communes à ce service.`
+            : ''),
+        etat: v.etat,
+      };
     case 'a-defaut':
       return { qui: v.qui, incise: "à défaut d'intercommunalité, par la loi", etat: v.etat };
     case 'communale':
@@ -264,8 +278,14 @@ const majContacts = [...contactsStructures.values()].find(Boolean)?.maj ?? null;
 const contactsBanatic = [...contactsStructures.values()].some((c) => c?.source === 'banatic');
 const sansContact = (fiche?.structures ?? []).filter((s) => !contactsStructures.get(s.siren));
 /** Qui rend le service ici, quand une source le dit commune par commune. */
-const services = quiAgit(commune, fiche?.structures ?? [], plus.eau, vie.assainissement);
+const services = quiAgit(commune, fiche?.structures ?? [], plus.eau, vie.assainissement, plus.centres);
 const telMairie = vie.mairies?.liste[0]?.telephone ?? '';
+/** Trois autorités de la mobilité ne sont ni dans l'annuaire ni à BANATIC : leur site. */
+const SITES_MOBILITE: Record<string, string> = {
+  '287500078': 'https://www.iledefrance-mobilites.fr/',
+  '200096386': 'https://www.sytral.fr/',
+  '200075356': 'https://www.martiniquetransport.mq/',
+};
 type AQui = { avant: string; tel: string; lien: string; texte: string };
 /** Le numéro à appeler pour une compétence, et où sont les autres coordonnées. */
 function aQuiSAdresser(v: Verdict, agit?: QuiAgit): AQui[] {
@@ -279,6 +299,8 @@ function aQuiSAdresser(v: Verdict, agit?: QuiAgit): AQui[] {
     return connus.length ? connus : mairie('Coordonnées non trouvées ; la mairie saura vous orienter');
   }
   switch (v.etat) {
+    case 'secours':
+      return [];
     case 'communale':
       return mairie('La mairie');
     case 'non-renseigne':
@@ -292,8 +314,9 @@ function aQuiSAdresser(v: Verdict, agit?: QuiAgit): AQui[] {
     default: {
       const connues = v.structures.flatMap((s) => {
         const c = contactsStructures.get(s.siren);
-        return c ? [{ avant: s.nom, tel: c.tel, lien: `#joindre-${s.siren}`, texte: 'ses coordonnées' }] : [];
+        return c ? [{ avant: s.nom, tel: c.tel, lien: `#joindre-${s.siren}`, texte: 'ses coordonnées' }] : SITES_MOBILITE[s.siren] ? [{ avant: s.nom, tel: '', lien: SITES_MOBILITE[s.siren], texte: 'son site' }] : [];
       });
+      if (v.etat === 'partagee') return [...mairie('La mairie d’abord'), ...connues];
       return connues.length ? connues : mairie('Coordonnées non trouvées ; la mairie saura vous orienter');
     }
   }
@@ -308,7 +331,7 @@ const lignes = fiche
         agit: services.get(id) ?? null,
         // Les structures que le registre nomme et qui ne rendent pas ce service ici.
         aussi:
-          v.etat === 'transferee' || v.etat === 'transferee-par-loi'
+          v.etat === 'transferee' || v.etat === 'transferee-par-loi' || (v.etat === 'partagee' && services.has(id))
             ? v.structures.filter((s) => !services.get(id)?.acteurs.some((a) => a.siren === s.siren)).map((s) => s.nom)
             : [],
         demarches: (DEMARCHES_DES_COMPETENCES[id] ?? []).flatMap((d) => {
@@ -925,7 +948,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                 {l.agit ? (
                   <>
                     <span class="c-verdict">
-                      <strong><Glose texte={l.agit.acteurs.map((a) => (a.commune ? 'la commune' : a.nom)).join(' · ')} /></strong>
+                      <strong><Glose texte={l.agit.acteurs.map((a) => (a.libelle ?? (a.commune ? 'la commune' : a.nom))).join(' · ')} /></strong>
                       {l.agit.mode && `, ${l.agit.mode}`}
                     </span>
                     <span class="c-incise">
@@ -1002,7 +1025,8 @@ import Synonymes from '../../composants/Synonymes.astro';
           ))}
         </dl>
         <p class="p-source-territoire">
-          {services.size > 0 && 'Le service qui agit dans la commune : SISPEA (Office français de la biodiversité) pour l’eau et l’assainissement, SINOE (ADEME) pour les déchets. '}
+          {services.size > 0 && 'Le service qui agit dans la commune : SISPEA (Office français de la biodiversité) pour l’eau et l’assainissement, SINOE (ADEME) pour les déchets, les comptes publiés pour l’action sociale. '}
+          {[...(fiche?.verdicts.values() ?? [])].some((v) => v.etat === 'selon-source') && 'Les transports : la liste des autorités organisatrices de la mobilité du Cerema, sous licence ODbL. '}
           D’après les transferts de compétences déclarés à BANATIC ({fiche!.maj}). Une compétence
           exercée sans transfert déclaré — par convention, par exemple — n’y figure pas.
         </p>

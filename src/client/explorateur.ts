@@ -796,7 +796,13 @@ function demarrer(reseau: Reseau) {
     if (idCompetence) {
       const v = territoire.verdict(idCompetence);
       bloc.append(ligne('h3', 'p-titre-section', `Chez vous, ${aLieu(territoire.commune.nom)}`));
-      if (v.etat === 'transferee' || v.etat === 'transferee-par-loi') {
+      if (v.etat === 'secours') {
+        bloc.append(ligne('p', 'p-verdict p-verdict--defaut', `${v.qui.replace(/^l/, 'L')}. En urgence, appelez le 18 ou le 112.`));
+        if (v.structures.length > 0) {
+          bloc.append(ligne('p', 'p-reserve', `Le registre nomme aussi ${v.structures.map((s) => s.nom).join(', ')} : une intercommunalité peut payer la contribution des communes à ce service.`));
+        }
+      } else if (v.etat === 'transferee' || v.etat === 'transferee-par-loi' || v.etat === 'partagee' || v.etat === 'selon-source') {
+        if (v.etat === 'partagee') bloc.append(ligne('p', 'p-verdict p-verdict--defaut', 'La commune, ou :'));
         const ul = document.createElement('ul');
         ul.className = 'p-structures';
         for (const s of v.structures) {
@@ -805,6 +811,8 @@ function demarrer(reseau: Reseau) {
           ul.append(li);
         }
         bloc.append(ul);
+        if (v.etat === 'partagee') bloc.append(ligne('p', 'p-reserve', v.texte));
+        if (v.etat === 'selon-source') bloc.append(ligne('p', 'p-par-loi', `D’après la ${v.source}.`));
         // Dire d'où vient la réponse : ici ce n'est pas le registre des
         // transferts déclarés, c'est la loi elle-même.
         if (v.etat === 'transferee-par-loi') {
@@ -901,8 +909,9 @@ function demarrer(reseau: Reseau) {
       b.addEventListener('click', () => ouvrir(n.id));
       dt.append(b);
       const dd = document.createElement('dd');
-      if (v.etat === 'transferee' || v.etat === 'transferee-par-loi') {
-        dd.append(fragmentGlose(v.structures.map((s) => s.nom).join(' · ')));
+      if (v.etat === 'secours') dd.append(ligne('span', '', v.qui));
+      else if (v.etat === 'transferee' || v.etat === 'transferee-par-loi' || v.etat === 'partagee' || v.etat === 'selon-source') {
+        dd.append(fragmentGlose((v.etat === 'partagee' ? 'la commune ou ' : '') + v.structures.map((s) => s.nom).join(' · ')));
         if (v.etat === 'transferee-par-loi') {
           dd.append(ligne('span', 'p-incise-loi', 'transfert prévu par la loi'));
         }

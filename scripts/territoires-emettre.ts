@@ -591,6 +591,10 @@ export function emettre(o: {
     reserves: Object.fromEntries(
       [...o.graphe.competences.values()].filter((c) => c.reserve).map((c) => [c.id, c.reserve]),
     ),
+    // Ce que le registre déclare transféré sans dire pour quelle part.
+    partiels: Object.fromEntries(
+      [...o.graphe.competences.values()].filter((c) => c.transfert_partiel).map((c) => [c.id, c.transfert_partiel]),
+    ),
     // Qui répond quand personne ne s'est saisi de la compétence. Une réponse,
     // pas une incertitude : la loi désigne un échelon, et le site le nomme.
     aDefaut: Object.fromEntries(

@@ -207,6 +207,19 @@ export async function collecterCcas(
 const FISCALITE_PROPRE = new Set(['CC', 'CA', 'CU', 'METRO', 'MET69', 'SAN', 'EPT']);
 
 /**
+ * Un CIAS dont le siège est dans une métropole ou une communauté urbaine n'est
+ * pas pour autant le sien : ceux du Pays de Martigues ou de Bagnolet-Romainville
+ * servent quelques communes, et se retrouvaient sur les pages de Marseille et de
+ * Paris. Là, on ne garde que celui qui porte le nom de l'intercommunalité.
+ */
+export function ciasDeLEpci(nature: string, epci: string, cias: string): boolean {
+  if (!['CU', 'METRO', 'MET69'].includes(nature)) return true;
+  const mots = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[^a-z]+/).filter((m) => m.length > 3 && !/^(metropole|eurometropole|communaute|urbaine|grand|paris|pays)$/.test(m));
+  const siens = mots(cias);
+  return mots(epci).some((m) => siens.includes(m));
+}
+
+/**
  * Un fichier par département : pour chaque commune, son CCAS et le CIAS de son
  * intercommunalité, quand ils publient des comptes. L'appartenance à
  * l'intercommunalité vient du fichier de structure du département, déjà écrit.
@@ -241,8 +254,8 @@ export function ecrireCcas(sortie: string, c: Comptes): number {
     const centres: Record<string, unknown> = {};
     const communes: Record<string, string[]> = {};
     for (const [code, , , groupes] of dep.c) {
-      const epcis = groupes.map((i) => dep.g[i]).filter((g) => g && FISCALITE_PROPRE.has(g[2])).map((g) => g[0]);
-      const sirens = [...(parCommune.get(code) ?? []), ...epcis.flatMap((e) => parEpci.get(e) ?? [])];
+      const epcis = groupes.map((i) => dep.g[i]).filter((g) => g && FISCALITE_PROPRE.has(g[2]));
+      const sirens = [...(parCommune.get(code) ?? []), ...epcis.flatMap((g) => (parEpci.get(g[0]) ?? []).filter((s) => ciasDeLEpci(g[2], g[1], c.parSiren.get(s)!.nom)))];
       if (sirens.length === 0) continue;
       communes[code] = sirens;
       for (const s of sirens) {

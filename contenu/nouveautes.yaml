@@ -15,6 +15,29 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: competences-qui-appeler
+  date: 2026-12-28
+  genre: correction
+  titre: Écoles, voirie, aide sociale, la mairie d’abord
+  texte: >-
+    Quand une intercommunalité a déclaré les écoles, la voirie ou l’action
+    sociale, la page d’une commune la présentait comme seule responsable. Le
+    registre ne dit pas quelle part lui a été confiée : la page nomme maintenant
+    la commune et elle, et envoie d’abord à la mairie. Pour l’aide sociale, elle
+    indique le centre d’action sociale. Pour les pompiers, elle donne le 18 et
+    le 112. La carte et la page de signalement répondent de la même façon.
+  lien: /commune/03165#competences
+- id: qui-organise-les-transports
+  date: 2026-12-28
+  genre: donnees
+  titre: Qui organise les transports dans chaque commune
+  texte: >-
+    La page d’une commune dit qui organise les bus, les trams et le transport
+    à la demande, d’après la liste nationale du Cerema : Île-de-France
+    Mobilités en Île-de-France, SYTRAL Mobilités à Lyon, Vichy Communauté au
+    Mayet-de-Montagne, et la région là où personne ne l’a pris en charge
+    localement.
+  lien: /commune/69123#exerce-organisation-mobilite
 - id: qui-appeler-eau-dechets
   date: 2026-12-28
   genre: page

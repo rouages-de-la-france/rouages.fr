@@ -8,9 +8,14 @@
  * les moteurs dirait autre chose que le panneau. Une même question doit
  * recevoir une même réponse, quel que soit le chemin par lequel on arrive.
  *
- * Cinq états, dans un ordre qui n'est pas négociable :
+ * Sept états, dans un ordre qui n'est pas négociable. Deux passent avant le
+ * registre, parce qu'une source ou la loi répond mieux que lui : les secours,
+ * que rend un service d'incendie et de secours même quand une communauté en
+ * déclare le financement, et la mobilité, dont le Cerema publie l'autorité
+ * organisatrice commune par commune. Ensuite :
  *
- * 1. le registre nomme une structure ;
+ * 1. le registre nomme une structure — et si la compétence peut n'avoir été
+ *    transférée qu'en partie, la réponse est « la commune ou cette structure » ;
  * 2. sinon, la loi transfère la compétence de plein droit à une catégorie
  *    d'intercommunalité — 54 % seulement des intercommunalités à fiscalité
  *    propre déclarent le développement économique que la loi leur impose
@@ -34,6 +39,12 @@ export interface StructureExercante {
 
 export type Verdict =
   | { etat: 'transferee'; structures: StructureExercante[] }
+  /** Déclarée au registre, qui ne dit pas quelle part : la commune ou la structure. */
+  | { etat: 'partagee'; structures: StructureExercante[]; texte: string }
+  /** L'autorité organisatrice de la mobilité, commune par commune, d'après le Cerema. */
+  | { etat: 'selon-source'; structures: StructureExercante[]; source: string }
+  /** Le service d'incendie et de secours ; les structures en déclarent le plus souvent le financement. */
+  | { etat: 'secours'; qui: string; structures: StructureExercante[] }
   /** La loi opère le transfert, que le registre l'ait enregistré ou non. */
   | { etat: 'transferee-par-loi'; structures: StructureExercante[] }
   /** Personne ne s'en est saisi localement : la loi nomme qui prend le relais. */
@@ -41,8 +52,34 @@ export type Verdict =
   | { etat: 'communale' }
   | { etat: 'non-renseigne'; couvertureDep: number; couvertureNationale: number };
 
+/** Une compétence que le registre déclare transférée sans dire pour quelle part. */
+export interface TransfertPartiel {
+  texte: string;
+  /** Les natures d'intercommunalité auxquelles la loi la donne entière. */
+  sauf: string[];
+}
+
+/** `dep/XX-mobilite.json` : l'autorité organisatrice de la mobilité de chaque commune. */
+export interface MobiliteDep {
+  maj: string;
+  /** L'année de la liste du Cerema. */
+  annee: number;
+  /** SIREN, nom, forme juridique. */
+  a: [string, string, string][];
+  /** Commune -> rang dans `a`. */
+  c: Record<string, number>;
+}
+
 /** Ce qu'il faut savoir du territoire pour trancher, et rien de plus. */
 export interface ContexteVerdict {
+  /** Le code INSEE de la commune et son département. */
+  commune: string;
+  dep: string;
+  competence: string;
+  /** Quand la compétence peut n'avoir été transférée qu'en partie. */
+  partiel?: TransfertPartiel;
+  /** Les autorités de la mobilité du département, quand on les a. */
+  mobilite?: MobiliteDep | null;
   /** Les structures qui exercent cette compétence d'après le registre. */
   exercants: StructureExercante[];
   /** Toutes les structures dont la commune dépend, pour la règle de la loi. */
@@ -74,8 +111,50 @@ export interface ContexteVerdict {
 const COUVERTURE_SIGNIFICATIVE = 0.5;
 const DECROCHAGE = 0.5;
 
+/**
+ * La Métropole du Grand Paris n'a pas les compétences des autres métropoles
+ * (article L. 5219-1 du CGCT) : la voirie n'y est pas.
+ */
+const GRAND_PARIS = '200054781';
+
+/**
+ * Qui envoie les pompiers : la brigade de Paris dans la capitale et la petite
+ * couronne (article R. 1321-19 du code de la défense), le bataillon de
+ * marins-pompiers à Marseille (article L. 2513-3 du CGCT), le service
+ * d'incendie et de secours du territoire partout ailleurs.
+ */
+export function pompiers(commune: string, dep: string): string {
+  if (['75', '92', '93', '94'].includes(dep)) return 'la Brigade de sapeurs-pompiers de Paris';
+  if (commune === '13055') return 'le Bataillon de marins-pompiers de Marseille';
+  return 'le service d’incendie et de secours du département';
+}
+
 export function verdictDe(c: ContexteVerdict): Verdict {
-  if (c.exercants.length > 0) return { etat: 'transferee', structures: c.exercants };
+  if (c.competence === 'secours-incendie') {
+    return { etat: 'secours', qui: pompiers(c.commune, c.dep), structures: c.exercants };
+  }
+
+  if (c.competence === 'organisation-mobilite' && c.mobilite) {
+    const a = c.mobilite.a[c.mobilite.c[c.commune]];
+    // La région répond à défaut d'autorité locale : c'est l'état suivant, qui la nomme.
+    if (a && a[2] === 'Région' && c.aDefaut === 'region') return { etat: 'a-defaut', echelon: 'region', qui: c.region ?? a[1] };
+    if (a) {
+      const [siren, nom, nature] = a;
+      const connue = c.structures.find((s) => s.siren === siren);
+      return {
+        etat: 'selon-source',
+        structures: [connue ?? { siren, nom, nature, natureLibelle: nature }],
+        source: `liste des autorités organisatrices de la mobilité du Cerema, ${c.mobilite.annee}`,
+      };
+    }
+  }
+
+  if (c.exercants.length > 0) {
+    const entiere = c.exercants.some((s) => c.partiel?.sauf.includes(s.nature) && s.siren !== GRAND_PARIS);
+    return c.partiel && !entiere
+      ? { etat: 'partagee', structures: c.exercants, texte: c.partiel.texte }
+      : { etat: 'transferee', structures: c.exercants };
+  }
 
   if (c.obligatoirePour.length > 0) {
     const tenues = c.structures.filter((s) => c.obligatoirePour.includes(s.nature));
@@ -122,6 +201,12 @@ export function resumerVerdict(v: Verdict): string {
         v.structures.map((s) => `${s.nom} (${s.natureLibelle})`).join(' · ') +
         ' — transfert prévu de plein droit par la loi'
       );
+    case 'partagee':
+      return `la commune ou ${v.structures.map((s) => `${s.nom} (${s.natureLibelle})`).join(' · ')} — le registre ne dit pas pour quelle part`;
+    case 'selon-source':
+      return v.structures.map((s) => `${s.nom} (${s.natureLibelle})`).join(' · ');
+    case 'secours':
+      return v.qui;
     case 'a-defaut':
       return `${v.qui} — la loi l'y oblige à défaut`;
     case 'communale':
@@ -146,6 +231,12 @@ export function origineVerdict(v: Verdict, maj: string): string {
   switch (v.etat) {
     case 'transferee':
       return `transferts déclarés à BANATIC, mise à jour ${maj}`;
+    case 'partagee':
+      return `transferts déclarés à BANATIC, mise à jour ${maj}, qui ne disent pas quelle part a été transférée`;
+    case 'selon-source':
+      return v.source;
+    case 'secours':
+      return 'la loi (articles L. 1424-1 et L. 2513-3 du CGCT, R. 1321-19 du code de la défense)';
     case 'transferee-par-loi':
       return `la loi, qui opère le transfert de plein droit ; BANATIC (${maj}) ne l'enregistre pas`;
     case 'a-defaut':

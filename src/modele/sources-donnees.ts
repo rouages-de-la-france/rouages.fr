@@ -361,6 +361,13 @@ const ENTREES: Entree[] = [
 
   // --- Les réseaux ----------------------------------------------------------
   {
+    motif: /autorités organisatrices de la mobilité/,
+    liens: [
+      { titre: 'Autorités organisatrices de la mobilité (Cerema)', url: dg('5b90e9338b4c413448c4b22a') },
+      { titre: 'La licence ODbL', url: 'https://opendatacommons.org/licenses/odbl/1-0/' },
+    ],
+  },
+  {
     motif: /SINOE/,
     liens: [
       { titre: 'SINOE, les communes desservies par la collecte des déchets (ADEME)', url: 'https://data.ademe.fr/datasets/communes-desservies-par-annee-donnees-publiques' },
