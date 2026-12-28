@@ -89,7 +89,11 @@ if (mode === 'ecrire') {
   if (!Number.isInteger(taille) || taille <= 0) throw new Error(`taille de lot invalide : ${tailleS}`);
   const courant = lire(ancienF);
   const nouveau = lire(nouveauF);
-  const fichiers = lister(envoi).sort();
+  // Les pages de commune en dernier : elles sont trente-cinq mille, l'envoi dure des
+  // heures, et elles renvoient à des pages que l'ordre alphabétique faisait partir après
+  // elles — un lien de chaque commune a mené ainsi à « page introuvable ».
+  const enDernier = (f: string) => Number(f.startsWith('commune/'));
+  const fichiers = lister(envoi).sort((a, b) => enDernier(a) - enDernier(b) || (a < b ? -1 : a > b ? 1 : 0));
   let k = 0;
   for (; k * taille < fichiers.length; k++) {
     const nom = `lot-${String(k).padStart(3, '0')}`;

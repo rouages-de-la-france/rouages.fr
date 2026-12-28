@@ -15,6 +15,27 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: menu-commune-stable
+  date: 2026-12-28
+  genre: correction
+  titre: Le menu de la page de commune n’apparaît plus pour rien
+  texte: >-
+    À l’ouverture d’une page de commune, le menu de gauche s’affichait quelques
+    secondes puis disparaissait. Il ne se montre plus que dans les onglets où
+    il sert, à partir du deuxième.
+  lien: /commune/03165
+- id: intercommunalite-en-tete
+  date: 2026-12-28
+  genre: page
+  titre: L’intercommunalité en tête de la page de commune
+  texte: >-
+    Le haut de la page nomme maintenant l’intercommunalité, entre la commune et
+    son département, avec un lien vers sa page. Et il dit à quoi servent le
+    canton et la circonscription : à élire des représentants, pas à rendre des
+    services.
+    À Paris, dans la Métropole de Lyon et en Corse, elle ne parle plus de
+    canton : il n’y a pas de conseil départemental.
+  lien: /commune/03165
 - id: carte-qui-agit
   date: 2026-12-28
   genre: correction
