@@ -25,7 +25,9 @@
  * fonctions bénévoles, activité du conjoint, collaborateurs, commentaires,
  * observations, montants —, et rien de ce qu'elle masque : la mention
  * « [Données non publiées] », qui couvre le nom du conjoint, est retirée. Une
- * ligne peut être retirée par `retraits.yaml` (page nominative et rubrique). Les
+ * rubrique peut être retirée par `retraits.yaml` (page nominative et rubrique),
+ * et un collaborateur qui le demande n'est plus nommé : sa ligne reste, sans
+ * son nom (`src/modele/retraits-declarations.ts`). Les
  * déclarations publiées sont librement réutilisables (délibération HATVP
  * n° 2017-111, article 7), sans altération et avec leur source et leur date.
  *
@@ -39,6 +41,7 @@ import { normaliser } from '../src/client/recherche-commune.ts';
 import { lignesCsvOuvert } from './donnees-ouvertes.ts';
 import { telechargerSiAbsent } from './par-departement.ts';
 import { retraits } from './retraits.ts';
+import { lignesSansOpposes } from '../src/modele/retraits-declarations.ts';
 import { indisponible } from './echecs.ts';
 
 const LISTE = 'https://www.hatvp.fr/livraison/opendata/liste.csv';
@@ -233,10 +236,14 @@ export function dernieresDeclarations(xml: string): Map<string, { depot: string;
   return derniere;
 }
 
-/** Le contenu repris d'une déclaration, sans les rubriques retirées à la demande de qui elles concernent. */
+/**
+ * Le contenu repris d'une déclaration, sans les rubriques retirées à la
+ * demande de qui elles concernent, ni le nom d'un collaborateur qui s'y est
+ * opposé : sa ligne reste, l'intitulé vide.
+ */
 export function contenuDe(page: string, d: { depot: string; qualite: string; decl: string }): Contenu {
   const retirees = retraits().declarations;
-  return [d.depot, d.qualite, lignesDe(d.decl).filter((l) => !retirees.has(`${page}|${l[0]}`))];
+  return [d.depot, d.qualite, lignesSansOpposes(page, lignesDe(d.decl).filter((l) => !retirees.has(`${page}|${l[0]}`)))];
 }
 
 function decouper(ligne: string): string[] {

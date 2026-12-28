@@ -13,6 +13,7 @@
  */
 import { lienWeb } from './lien-web.ts';
 import { dernierChangement } from './fiche-commune.ts';
+import { lignesSansOpposes } from './retraits-declarations.ts';
 import { deliberationRetiree } from './retraits-deliberations.ts';
 import { annonceRetenue, type AnnonceFichier } from './retraits-entreprises.ts';
 import { readFileSync, existsSync } from 'node:fs';
@@ -682,7 +683,7 @@ export function ficheCommune(c: CommuneIndex, competences: { id: string; banatic
         ? {
             depot: contenu[0],
             qualite: contenu[1],
-            lignes: contenu[2].map(([rubrique, intitule, precision, periode, montant, commentaire]) => ({
+            lignes: lignesSansOpposes(page, contenu[2]).map(([rubrique, intitule, precision, periode, montant, commentaire]) => ({
               rubrique,
               intitule,
               precision,

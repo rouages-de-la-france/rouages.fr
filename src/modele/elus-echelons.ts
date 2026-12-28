@@ -3,6 +3,7 @@
  * collectivité. Voir `scripts/elus-echelons-emettre.ts`.
  */
 import { parDepartement } from './fiche-commune.ts';
+import { lignesSansOpposes } from './retraits-declarations.ts';
 
 type DeclarationBrute = [string, [string, string, string, string][], [string, string, [string, string, string, string, string, string?][]]?];
 type EluBrut = [string, string, string, string, string, DeclarationBrute?];
@@ -54,7 +55,8 @@ const lire = (e: EluBrut): EluEchelon => ({
           ? {
               depot: e[5][2][0],
               qualite: e[5][2][1],
-              lignes: e[5][2][2].map(([rubrique, intitule, precision, periode, montant, commentaire]) => ({
+              // Une opposition inscrite après la collecte vaut dès ce build.
+              lignes: lignesSansOpposes(e[5][0], e[5][2][2]).map(([rubrique, intitule, precision, periode, montant, commentaire]) => ({
                 rubrique,
                 intitule,
                 precision,

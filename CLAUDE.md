@@ -328,7 +328,10 @@ Ce qui est autorisé à ce jour :
   fonctions bénévoles, activité du conjoint, collaborateurs, commentaires et
   observations, avec les montants publiés — tout ce que la HATVP publie, et
   seulement cela : ce qu'elle masque (« [Données non publiées] », dont le nom
-  du conjoint) reste masqué. Les déclarations publiées sont librement réutilisables
+  du conjoint) reste masqué. **Un collaborateur qui demande le retrait de son
+  nom n'est pas effacé de la déclaration** (décision du 28 décembre 2026) : sa
+  ligne reste, avec sa fonction et la mention « nom retiré à sa demande »,
+  par son empreinte dans `retraits.yaml`. Les déclarations publiées sont librement réutilisables
   (délibération HATVP n° 2017-111, article 7), sans altération ni
   dénaturation, avec leur source et leur date (article L. 322-1 du code des
   relations entre le public et l'administration). **Jamais une déclaration de
