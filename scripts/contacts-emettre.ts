@@ -15,6 +15,8 @@
  *   permet de le contrôler — les intercommunalités —, 893 numéros sur 1 021
  *   sont les mêmes (87 %) ;
  * - le site internet que BANATIC ou SINOE (ADEME, pour les déchets) donne ;
+ * - le téléphone que le syndicat donne dans un avis de marché récent, qui confirme
+ *   celui de BANATIC, ou s'affiche à côté (`boamp-telephones.ts`) ;
  * - `VERIFIES`, un numéro relevé à la main sur le site de la structure quand
  *   celui de BANATIC est faux.
  * L'export contient aussi le nom des présidents : on ne le lit pas.
@@ -32,6 +34,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COLLECTIVITES_SIRENS } from '../src/modele/collectivites-sirens.ts';
 import type { ContactStructure } from '../src/modele/contacts.ts';
+import { meilleurAvis, telephonesDesAvis, type AvisTelephone } from './boamp-telephones.ts';
 import { ANNUAIRE, nominative, prenomsConnus } from './acheteurs-contacts.ts';
 import { acteursSinoe } from './dechets-collecte-emettre.ts';
 import { indisponible } from './echecs.ts';
@@ -152,6 +155,7 @@ export async function collecterContactsStructures(
   sortie: string,
   cache: string,
   dire: (m: string) => void,
+  telecharger: (url: string, vers: string) => Promise<void>,
 ): Promise<Contacts | null> {
   const fiches = (await lireJson(URL_CONTACTS)) as Fiche[];
   const connus = groupements(sortie);
@@ -183,7 +187,7 @@ export async function collecterContactsStructures(
     ];
   }
   const n = Object.keys(c).length;
-  const syndicats = await contactsSyndicats(lireJson, connus, c, prenoms, cache, sortie, dire);
+  const syndicats = await contactsSyndicats(lireJson, connus, c, prenoms, cache, sortie, dire, telecharger);
   Object.assign(c, syndicats);
   if (n < 1000) return indisponible(dire, `Contacts : ${n} structures seulement, on garde l’ingestion précédente.`);
   dire(
@@ -205,15 +209,26 @@ async function contactsSyndicats(
   cache: string,
   sortie: string,
   dire: (m: string) => void,
+  telecharger: (url: string, vers: string) => Promise<void>,
 ): Promise<Record<string, ContactStructure>> {
   const r: Record<string, ContactStructure> = {};
+  const chemin = join(sortie, 'contacts.json');
+  const avant = existsSync(chemin) ? (JSON.parse(readFileSync(chemin, 'utf8')) as Contacts).c : {};
+  const syndicats = [...connus].filter((s) => !annuaire[s]).sort();
+  // Un second témoin, qui ne doit pas emporter le premier : sans le BOAMP, les avis de l'ingestion précédente restent.
+  let avis: Map<string, AvisTelephone[]>;
+  try {
+    avis = await telephonesDesAvis(new Set(syndicats), telecharger, cache);
+  } catch (e) {
+    dire(`  téléphones du BOAMP : ${(e as Error).message} ; ceux de l’ingestion précédente restent.`);
+    avis = new Map(syndicats.flatMap((s) => (avant[s]?.[7] ? [[s, [avant[s][7]!]] as [string, AvisTelephone[]]] : [])));
+  }
   try {
     const export_ = join(cache, 'banatic-france.xlsx');
     if (!existsSync(export_)) throw new Error('l’export national de BANATIC n’est pas dans le cache');
     const sieges = await siegesBanatic(export_);
     const sites = new Map((await acteursSinoe(lireJson)).filter((a) => a.siret && a.site_internet_acteur).map((a) => [a.siret!.slice(0, 9), a.site_internet_acteur!]));
-    for (const siren of [...connus].sort()) {
-      if (annuaire[siren]) continue;
+    for (const siren of syndicats) {
       const s = sieges.get(siren);
       if (!s) continue;
       const brut = VERIFIES[siren]?.tel ?? telephone(s.tel);
@@ -221,15 +236,16 @@ async function contactsSyndicats(
       const adresse = /[^\s<>;,]+@[^\s<>;,]+\.[a-z]{2,}/i.exec(s.courriel)?.[0].toLowerCase() ?? '';
       const courriel = INSTITUTION.test(adresse) && !nominative(adresse, s.nom, prenoms) ? adresse : '';
       const site = web(complete(s.site)) || web(complete(sites.get(siren) ?? ''));
-      if (tel || courriel || site) r[siren] = [tel, courriel, site, '', '', '', VERIFIES[siren] ? 'site' : 'banatic'];
+      const a = meilleurAvis(avis.get(siren) ?? [], tel);
+      const source = VERIFIES[siren] ? 'site' : !tel && a ? 'boamp' : 'banatic';
+      if (tel || courriel || site || a) r[siren] = [tel || (a?.[0] ?? ''), courriel, site, '', '', '', source, ...(a ? ([a] as const) : ([] as const))];
     }
   } catch (e) {
     dire(`  coordonnées des syndicats : ${(e as Error).message} ; celles de l’ingestion précédente restent.`);
-    const avant = join(sortie, 'contacts.json');
-    if (existsSync(avant)) for (const [siren, x] of Object.entries((JSON.parse(readFileSync(avant, 'utf8')) as Contacts).c)) if (x[6] && !annuaire[siren]) r[siren] = x;
+    for (const [siren, x] of Object.entries(avant)) if (x[6] && !annuaire[siren]) r[siren] = x;
   }
   const v = Object.values(r);
-  dire(`Contacts des syndicats : ${v.length.toLocaleString('fr-FR')} sur ${[...connus].filter((s) => !annuaire[s]).length.toLocaleString('fr-FR')}, dont ${v.filter((x) => x[0]).length} téléphones, ${v.filter((x) => x[1]).length} courriels, ${v.filter((x) => x[2]).length} sites.`);
+  dire(`Contacts des syndicats : ${v.length.toLocaleString('fr-FR')} sur ${syndicats.length.toLocaleString('fr-FR')}, dont ${v.filter((x) => x[0]).length} téléphones, ${v.filter((x) => x[1]).length} courriels, ${v.filter((x) => x[2]).length} sites. Avis de marché : ${v.filter((x) => x[7] && x[6] !== 'boamp' && x[7][0] === x[0]).length} numéros confirmés, ${v.filter((x) => x[7] && x[7][0] !== x[0]).length} différents, ${v.filter((x) => x[6] === 'boamp').length} ajoutés.`);
   return r;
 }
 
@@ -239,7 +255,7 @@ export function ecrireContactsStructures(sortie: string, contacts: Contacts): vo
 
 // Lancé seul.
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const { lireJson, sortie, cache } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
-  const r = await collecterContactsStructures(lireJson, sortie, cache, console.log);
+  const { lireJson, telecharger, sortie, cache } = telechargerSiAbsent(join(fileURLToPath(new URL('.', import.meta.url)), '..'));
+  const r = await collecterContactsStructures(lireJson, sortie, cache, console.log, telecharger);
   if (r) ecrireContactsStructures(sortie, r);
 }

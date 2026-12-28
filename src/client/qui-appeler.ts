@@ -1,0 +1,109 @@
+/**
+ * « J'ai un problème, qui appeler ? », pour une commune.
+ *
+ * Comme la fiche à imprimer, la page ne calcule rien : elle charge la page
+ * publiée de la commune et en reprend la mairie et les lignes de « Qui exerce
+ * quoi ». Le service et le numéro sont donc les mêmes, avec les mêmes réserves.
+ */
+import { aLieu } from '../modele/article-lieu.ts';
+import { brancherChampCommune } from './champ-commune.ts';
+import type { CommuneBreve } from './recherche-commune.ts';
+
+const etat = document.getElementById('qa-etat')!;
+const cartes = [...document.querySelectorAll<HTMLElement>('.qa-carte')];
+/** Ce que la carte disait avant qu'une commune soit choisie. */
+const dAbord = new Map(cartes.map((c) => [c, [...(c.querySelector('.qa-qui, .qa-numero')?.childNodes ?? [])].map((n) => n.cloneNode(true))]));
+
+const texte = (e: Element | null | undefined) => (e?.textContent ?? '').replace(/[ \n\t]+/g, ' ').trim();
+const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+function balise(nom: string, classe: string, ...contenu: (Node | string)[]): HTMLElement {
+  const e = document.createElement(nom);
+  if (classe) e.className = classe;
+  e.append(...contenu);
+  return e;
+}
+function lien(href: string, contenu: string): HTMLAnchorElement {
+  const a = document.createElement('a');
+  a.href = href;
+  a.textContent = contenu;
+  return a;
+}
+
+/** Une ligne de la page de la commune, dont les ancres mènent à cette page. */
+function reprise(source: Element, page: string): DocumentFragment {
+  const f = document.createDocumentFragment();
+  for (const n of source.childNodes) f.append(document.importNode(n, true));
+  for (const a of f.querySelectorAll('a')) if (a.getAttribute('href')?.startsWith('#')) a.setAttribute('href', page + a.getAttribute('href'));
+  f.querySelectorAll('[id]').forEach((x) => x.removeAttribute('id'));
+  return f;
+}
+
+function laMairie(doc: Document, page: string): (Node | string)[] {
+  const lignes = [...doc.querySelectorAll('#mairie .c-mairie-ligne')].slice(0, 3);
+  const tel = lignes.map((p) => p.querySelector<HTMLAnchorElement>('a[href^="tel:"]')).find(Boolean);
+  const horaires = lignes.map(texte).find((t) => /^Ouvert/.test(t));
+  if (!tel) return [balise('strong', '', 'La mairie'), ' : ', lien(page, 'la page de la commune')];
+  return [balise('strong', '', 'La mairie'), ' : ', lien(tel.getAttribute('href')!, texte(tel)), ...(horaires ? [balise('span', 'qa-horaires', horaires)] : [])];
+}
+
+function laCompetence(doc: Document, id: string, page: string): (Node | string)[] | null {
+  const l = doc.querySelector(`#exerce-${id}`);
+  const verdict = l?.querySelector('.c-verdict');
+  if (!l || !verdict) return null;
+  const contacts = [...l.querySelectorAll('.c-aqui')].find((x) => !/^Démarche/.test(texte(x)));
+  return [
+    balise('strong', '', majuscule(texte(verdict.querySelector('strong') ?? verdict))),
+    ...(contacts ? [balise('span', 'qa-contacts', reprise(contacts, page))] : []),
+    ...(l.querySelector('.c-reserve') ? [balise('span', 'qa-horaires', texte(l.querySelector('.c-reserve')))] : []),
+  ];
+}
+
+let demande = 0;
+async function montrer(c: CommuneBreve) {
+  const mienne = ++demande;
+  etat.textContent = 'Recherche des services de la commune…';
+  const page = `/commune/${c.code}`;
+  let doc: Document;
+  try {
+    const r = await fetch(page);
+    if (!r.ok) throw new Error(String(r.status));
+    doc = new DOMParser().parseFromString(await r.text(), 'text/html');
+  } catch {
+    if (mienne === demande) etat.textContent = 'Les services de la commune n’ont pas pu être lus. Réessayez dans un instant.';
+    return;
+  }
+  if (mienne !== demande) return;
+  // Le lien vers le département est celui de la page : la Corse, Paris et l'Alsace ont le leur.
+  const dep = doc.querySelector<HTMLAnchorElement>('a[href^="/departement/"]');
+  for (const carte of cartes) {
+    const qui = carte.dataset.qui!;
+    if (qui === 'numero') {
+      const p = carte.querySelector<HTMLElement>('.qa-numero')!;
+      p.replaceChildren(...dAbord.get(carte)!.map((n) => n.cloneNode(true)));
+      const modele = p.dataset.numero!;
+      if (!modele.includes('{dep}')) continue;
+      const code = c.code.startsWith('97') ? c.code.slice(0, 3) : c.code.slice(0, 2);
+      if (carte.dataset.sauf?.split(',').includes(code)) p.replaceChildren(balise('span', '', 'Enedis n’exploite pas le réseau ici : le numéro de dépannage est sur votre facture d’électricité.'));
+      else {
+        const n = modele.replace('{dep}', code);
+        p.querySelector('strong')?.replaceWith(lien(`tel:${n.replace(/\D/g, '')}`, n));
+      }
+      continue;
+    }
+    const p = carte.querySelector('.qa-qui')!;
+    const reponse = qui === 'mairie' ? laMairie(doc, page) : laCompetence(doc, qui, page);
+    p.replaceChildren(...(reponse ?? dAbord.get(carte)!.map((n) => n.cloneNode(true))));
+    p.classList.toggle('qa-qui--trouve', !!reponse);
+    const d = carte.querySelector<HTMLAnchorElement>('.qa-dep');
+    if (d) {
+      d.href = dep ? `${dep.getAttribute('href')!.split('#')[0]}#joindre` : '/chez-moi';
+      d.textContent = dep ? `Joindre le département : ${texte(dep)}` : 'Joindre le département';
+    }
+  }
+  etat.replaceChildren('Vos services : ', lien(page, c.nom), ` (${c.depNom}).`);
+  document.title = `Qui appeler ${aLieu(c.nom)} ? — Rouages.fr`;
+}
+
+brancherChampCommune('qa-champ', (c) => void montrer(c), (code) => {
+  etat.textContent = `Aucune commune actuelle n’a le code ${code}. Cherchez-la par son nom.`;
+});

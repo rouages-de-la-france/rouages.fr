@@ -17,6 +17,8 @@ name: Déploiement
 on:
   push:
     branches: [main]
+    # Ce que le site ne lit pas : inutile de le reconstruire pour cela.
+    paths-ignore: ['docs/**', 'veille/**', '*.md']
   workflow_dispatch:
     inputs:
       simulation:
@@ -194,6 +196,13 @@ jobs:
           # enregistrement TLS —, après deux déploiements qui avaient échoué
           # sur elles. Les nouvelles tentatives sont espacées : les trois
           # d'avant tombaient en huit secondes, contre le même incident.
+          #
+          # Ce qui coûte, c'est l'aller-retour avec la France, une dizaine de
+          # fois par fichier. `sync-mode off` envoie une commande sans attendre
+          # la réponse de la précédente ; la date n'est plus posée sur les
+          # fichiers, le manifeste compare des empreintes. Mesuré le 28 décembre
+          # 2026 sur un serveur Pure-FTPd local à 100 ms : 300 fichiers en
+          # 35 s au lieu de 41, identiques à l'arrivée.
           reglages="set ftp:ssl-force true;
                     set ftp:ssl-protect-data true;
                     set ssl:verify-certificate true;
@@ -202,7 +211,11 @@ jobs:
                     set net:max-retries 8;
                     set net:reconnect-interval-base 5;
                     set net:reconnect-interval-multiplier 2;
-                    set net:timeout 30;"
+                    set net:timeout 30;
+                    set ftp:sync-mode off;
+                    set ftp:use-mfmt no;
+                    set ftp:use-site-utime no;
+                    set ftp:use-site-utime2 no;"
 
           # `--delete` est ce qui garde le serveur propre : sans lui, une page
           # supprimée du réseau resterait en ligne indéfiniment. C'est aussi

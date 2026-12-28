@@ -764,6 +764,11 @@ mots:
     formes: ["adjoint au maire", "adjoints au maire"]
     definition: "Un membre du conseil municipal à qui le maire peut confier, par arrêté et sous sa responsabilité, une partie de ses fonctions."
     liens: [cgct-l2122-18]
+  - id: mot-arrete-municipal
+    mot: "Arrêté municipal"
+    formes: ["arrêté municipal", "arrêtés municipaux", "arrêté du maire", "arrêtés du maire"]
+    definition: "Une décision écrite que le maire prend seul, sans vote du conseil : interdire de stationner dans une rue, par exemple."
+    liens: [cgct-l2122-28]
   - id: mot-canton
     mot: "Canton"
     formes: ["canton", "cantons"]
@@ -849,11 +854,21 @@ mots:
     formes: ["délibération", "délibérations"]
     definition: "Une décision votée par une assemblée élue, comme le conseil municipal ou le conseil communautaire."
     liens: [cgct-l2121-29]
+  - id: mot-droit-de-preemption
+    mot: "Droit de préemption"
+    formes: ["droit de préemption", "droits de préemption"]
+    definition: "Le droit d'une commune ou d'une autre collectivité d'acheter un bien en vente à la place de l'acheteur prévu, dans certaines zones et pour un projet d'intérêt général."
+    liens: [curb-l210-1, sp-preemption]
   - id: mot-enquete-publique
     mot: "Enquête publique"
     formes: ["enquête publique", "enquêtes publiques"]
     definition: "La période où chacun peut s'informer sur un projet qui touche l'environnement et donner son avis, avant que la décision soit prise."
     liens: [env-l123-1, vp-enquete-publique]
+  - id: mot-fiscalite-propre
+    mot: "Fiscalité propre"
+    formes: ["fiscalité propre"]
+    definition: "Se dit d'une intercommunalité qui vote et perçoit ses propres impôts. Les communautés et les métropoles sont à fiscalité propre, pas les syndicats."
+    liens: [dgcl-guide-interco-principes]
   - id: mot-intercommunalite
     mot: "Intercommunalité"
     formes: ["intercommunalité", "intercommunalités"]
@@ -894,6 +909,16 @@ mots:
     formes: ["en régie", "régie", "régies"]
     definition: "La gestion directe d'un service public par la collectivité, sans le confier à une entreprise."
     liens: [cgct-l1412-1]
+  - id: mot-section-d-investissement
+    mot: "Section d'investissement"
+    formes: ["section d'investissement"]
+    definition: "La partie du budget d'une collectivité qui paie ce qui dure : construire, rénover, acheter un terrain, rembourser le capital des emprunts. Elle doit être votée en équilibre."
+    liens: [dgcl-documents-budgetaires]
+  - id: mot-section-de-fonctionnement
+    mot: "Section de fonctionnement"
+    formes: ["section de fonctionnement"]
+    definition: "La partie du budget d'une collectivité qui paie la vie courante, année après année : les salaires, le chauffage, les fournitures. Elle doit être votée en équilibre."
+    liens: [dgcl-documents-budgetaires]
   - id: mot-syndicat-de-communes
     mot: "Syndicat de communes"
     formes: ["syndicat de communes", "syndicats de communes", "syndicat intercommunal", "syndicats intercommunaux"]

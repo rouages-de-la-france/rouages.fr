@@ -1581,6 +1581,8 @@ a.p-sommaire-lien { text-decoration: none; }
 .comparer-grille { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(16rem, 1fr)); gap: 1.5rem; overflow-x: auto; scroll-snap-type: x proximity; }
 .comparer-colonne { scroll-snap-align: start; position: relative; overflow-x: auto; }
 .comparer-colonne { min-width: 0; }
+.comparer-blasons img { height: 72px; width: auto; }
+.comparer-nom { margin: .3rem 0 0; font-weight: 600; }
 .comparer-colonne h3 { font-size: 1rem; margin: 0 0 .5rem; }
 
 /* --- trouver des communes --- */
@@ -1721,6 +1723,9 @@ a.p-sommaire-lien { text-decoration: none; }
 .sm > summary:hover, .sm > summary:focus-visible { color: var(--accent); border-color: var(--accent); }
 .sm[open] > summary { color: var(--accent); border-color: var(--accent); }
 .sm-icone { flex: none; }
+/* Une donnée ancienne, ou pas relue : dit sans ouvrir l'encadré. */
+.sm-repere { padding-left: .45rem; border-left: 1px solid var(--trait-fort); color: var(--encre); font-weight: 600; }
+.sm-corps > .sm-phrase { font-weight: 600; }
 .sm-corps {
   margin-top: .5rem; padding: .7rem .9rem; border-left: 3px solid var(--accent);
   background: var(--fond-bande); border-radius: 0 var(--rayon) var(--rayon) 0;
@@ -2314,6 +2319,8 @@ a.p-sommaire-lien { text-decoration: none; }
 .fiche h2 { margin: 0; font-size: 1.6rem; line-height: 1.15; }
 .fiche h3 { margin: 1rem 0 .35rem; font-size: .95rem; border-bottom: 1px solid var(--trait); padding-bottom: .15rem; }
 .fiche p { margin: .15rem 0; }
+.fiche-tete { display: flex; align-items: center; gap: 1rem; }
+.fiche-tete img { flex: none; height: 64px; width: auto; }
 .fiche-tete p { color: var(--encre-douce); }
 .fiche-chiffres { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: .5rem 1.2rem; }
 .fiche-chiffres dt { font-size: .8rem; color: var(--encre-douce); }
@@ -2334,3 +2341,20 @@ a.p-sommaire-lien { text-decoration: none; }
   .fiche-chiffres > div, .fiche-qui > div { break-inside: avoid; }
   .fiche-pied { font-size: 8pt; margin-top: 3mm; }
 }
+
+/* « J'ai un problème, qui appeler ? » (src/pages/qui-appeler.astro). */
+.qa-urgence { margin: 1rem 0; padding: .8rem 1rem; border: 1px solid var(--trait-fort); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--fond-carte); }
+.qa-urgence a { font-weight: 700; padding: 0 .1rem; }
+.qa-sommaire ul { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.qa-sommaire a { display: inline-block; padding: .4rem .9rem; border: 1px solid var(--trait); border-radius: 999px; background: var(--fond-carte); font-size: .92rem; text-decoration: none; }
+.qa-carte { margin: 0 0 .9rem; padding: .9rem 1.1rem; border: 1px solid var(--trait); border-radius: 10px; background: var(--fond-carte); scroll-margin-top: 6rem; }
+.qa-carte:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.qa-carte h3 { margin: 0 0 .4rem; font-size: 1.08rem; }
+.qa-carte p { margin: .35rem 0 0; }
+.qa-qui--trouve > strong, .qa-numero > a, .qa-numero > strong { font-size: 1.08rem; }
+.qa-numero span, .qa-horaires, .qa-contacts { display: block; font-size: .92rem; }
+.qa-horaires, .qa-numero span { color: var(--encre-douce); }
+.qa-liens { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .92rem; }
+.qa-sources { font-size: .8rem; color: var(--encre-douce); }
+.cm-probleme { margin: 1rem 0; }
+.cm-probleme a { font-weight: 600; }

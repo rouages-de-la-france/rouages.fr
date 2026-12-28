@@ -72,6 +72,7 @@ const GENRE_SUJET: Record<GenreSujet, string> = {
   demarche: 'Démarche',
   simulateur: 'Simulateur',
   page: 'Page',
+  probleme: 'Qui appeler',
   officiel: 'Service-Public',
   institution: 'Institution',
   sigle: 'Sigle',

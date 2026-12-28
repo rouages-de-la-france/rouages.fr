@@ -17,12 +17,21 @@ import { chargerIndex, chercher, type CommuneBreve } from './recherche-commune.t
 /** Au-delà, une colonne ne laisse plus lire un tableau. */
 export const MAX_COMMUNES = 5;
 
+/** Le blason de chaque commune et son crédit, lus sur sa page ; rien quand elle n'en a pas. */
+const blasons = new Map<string, [HTMLImageElement, HTMLElement]>();
+
 async function sections(code: string): Promise<Map<string, HTMLElement>> {
   const r = await fetch(`/commune/${code}`);
   if (!r.ok) throw new Error(`${code} : ${r.status}`);
   const doc = new DOMParser().parseFromString(await r.text(), 'text/html');
   const m = new Map<string, HTMLElement>();
   for (const s of doc.querySelectorAll<HTMLElement>('.page > section[id]')) m.set(s.id, s);
+  const image = doc.querySelector<HTMLImageElement>('.titre-blason > img');
+  const credit = doc.querySelector<HTMLElement>('.credit-blason');
+  if (image && credit) {
+    credit.querySelector('.blasonnement')?.remove();
+    blasons.set(code, [document.importNode(image, true), document.importNode(credit, true)]);
+  }
   return m;
 }
 
@@ -121,6 +130,21 @@ export function brancherComparaison(): void {
       return;
     }
     etat.textContent = '';
+    // Leurs blasons d'abord, quand une au moins en a un.
+    if (communes.some((c) => blasons.has(c.code))) {
+      const grille = document.createElement('div');
+      grille.className = 'comparer-grille comparer-blasons';
+      for (const c of communes) {
+        const col = document.createElement('div');
+        col.className = 'comparer-colonne';
+        const nom = document.createElement('p');
+        nom.className = 'comparer-nom';
+        nom.textContent = c.nom;
+        col.append(...(blasons.has(c.code) ? [blasons.get(c.code)![0]] : []), nom, ...(blasons.has(c.code) ? [blasons.get(c.code)![1]] : []));
+        grille.append(col);
+      }
+      zone.append(grille);
+    }
     // L'ordre de la première page, puis ce que seules les suivantes ont.
     const ids: string[] = [];
     for (const p of pages) for (const id of p.keys()) if (!ids.includes(id)) ids.push(id);

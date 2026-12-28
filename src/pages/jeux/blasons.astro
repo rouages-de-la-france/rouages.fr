@@ -1,0 +1,91 @@
+---
+/**
+ * « À quelle commune est ce blason ? » : cinq blasons, quatre communes à chaque
+ * fois (`src/client/jeu-blasons.ts`, données dans `/jeux/blasons/XX.json`).
+ */
+import Base from '../../layouts/Base.astro';
+import ChampLieuJeu from '../../composants/jeux/ChampLieuJeu.astro';
+import PartageJeu from '../../composants/jeux/PartageJeu.astro';
+import '../../styles/jeux.css';
+
+const filtre = process.env.ROUAGES_DEPS?.split(',').map((d) => d.trim()).filter(Boolean);
+const mayet = !filtre?.length || filtre.includes('03');
+---
+<Base
+  titre="À quelle commune est ce blason ?"
+  description="Cinq blasons de communes proches de chez vous, quatre réponses à chaque fois, un nouveau défi chaque jour."
+  section="jeux"
+  image="/apercus/jeux.png"
+>
+  <div class="page page--etroite">
+    <p class="badge"><a href="/jeux">Jeux</a> · Comprendre · dès 10 ans</p>
+    <h1>À quelle commune est ce blason&nbsp;?</h1>
+    <p class="resume">Cinq blasons de chez vous. Pour chacun, quatre communes&nbsp;: laquelle le porte&nbsp;?</p>
+
+    <div id="jb" class="jeu">
+      <ChampLieuJeu
+        id="jb-lieu"
+        etiquette="Où jouer ? Un code postal, une intercommunalité, un département"
+        placeholder="Vichy Communauté, Allier, 03250…"
+        exemples={mayet ? [{ cle: 'e-200071363', nom: 'Vichy Communauté' }, { cle: 'd-03', nom: 'Allier' }] : []}
+      />
+      <p id="jb-message" class="jeu-message" hidden aria-live="polite"></p>
+
+      <div id="jb-choix" class="jeu-choix" hidden>
+        <p><strong id="jb-lieu-nom"></strong> <span id="jb-lieu-detail"></span> — les mêmes blasons pour tout le monde aujourd’hui.</p>
+        <button class="bouton jeu-bouton" type="button" id="jb-jouer">Jouer le défi du jour</button>
+      </div>
+
+      <section id="jb-manche" class="jeu-carte" hidden aria-live="polite">
+        <p class="jeu-compteur" id="jb-compteur"></p>
+        <p class="jeu-question">À quelle commune est ce blason&nbsp;?</p>
+        <div class="jb-image" id="jb-image"></div>
+        <p class="jb-credit" id="jb-credit"></p>
+        <details class="jb-description" id="jb-description">
+          <summary>Sa description</summary>
+          <p id="jb-blasonnement"></p>
+        </details>
+        <ul class="jeu-options" id="jb-options"></ul>
+        <div id="jb-reponse" hidden>
+          <p class="jeu-verdict" id="jb-verdict"></p>
+          <p class="jeu-contexte" id="jb-contexte"></p>
+          <button class="bouton jeu-bouton" type="button" id="jb-suivante">Blason suivant</button>
+        </div>
+      </section>
+
+      <section id="jb-fin" class="jeu-carte" hidden aria-live="polite">
+        <p class="jeu-score"><span id="jb-score"></span> <span id="jb-cases" class="jeu-cases"></span></p>
+        <ol class="jeu-recap" id="jb-recap"></ol>
+        <PartageJeu id="jb" />
+        <button class="plat" type="button" id="jb-libre">D’autres blasons</button>
+      </section>
+      <noscript><p class="mesure">Le jeu a besoin de JavaScript.</p></noscript>
+    </div>
+
+    <h2 class="badge">La règle</h2>
+    <ul class="accueil-themes">
+      <li>Chaque jour, pour chaque lieu, les mêmes cinq blasons pour tout le monde.</li>
+      <li>Les trois autres réponses sont des communes voisines de la bonne.</li>
+      <li>Toutes les communes n’ont pas de blason, et le site ne les connaît pas tous.</li>
+      <li>Votre résultat du jour reste dans votre navigateur&nbsp;; le partage ne dit pas les réponses.</li>
+    </ul>
+
+    <h2 class="badge">Sources</h2>
+    <p class="mesure">
+      Les blasons viennent de Wikimedia Commons, chacun avec son auteur et sa licence. Un dessin de contributeur peut
+      différer de celui que la commune emploie.
+    </p>
+  </div>
+</Base>
+
+<script>
+  import { brancherBlasons } from '../../client/jeu-blasons.ts';
+  brancherBlasons();
+</script>
+
+<style is:global>
+  .jb-image { text-align: center; margin: .6rem 0 .3rem; min-height: 160px; }
+  .jb-image img { height: 160px; width: auto; }
+  .jb-credit { text-align: center; font-size: .78rem; color: var(--encre-douce); margin: 0 0 .6rem; }
+  .jb-description { margin: 0 0 .8rem; font-size: .92rem; }
+</style>

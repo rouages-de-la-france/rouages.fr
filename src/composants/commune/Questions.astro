@@ -9,8 +9,10 @@
 interface Props {
   /** Les identifiants des blocs présents sur la page. */
   presents: Set<string>;
+  /** Le code de la commune, pour les pages qui la reprennent. */
+  code: string;
 }
-const { presents } = Astro.props;
+const { presents, code } = Astro.props;
 
 /** La question, puis les blocs qui y répondent, dans l'ordre de préférence. */
 const QUESTIONS: [string, string[]][] = [
@@ -35,6 +37,7 @@ const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b
   <nav class="c-questions" aria-labelledby="questions-titre">
     <h3 id="questions-titre" class="c-questions-titre">Vous cherchez…</h3>
     <ul>
+      <li><a href={`/qui-appeler?c=${code}`}>Un problème, qui appeler ?</a></li>
       {liens.map(([q, id]) => (
         <li><a href={`#${id}`}>{q}</a></li>
       ))}

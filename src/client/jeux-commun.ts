@@ -156,6 +156,7 @@ export const JEUX = {
   budget: { nom: 'Le budget de ma commune', adresse: '/jeux/budget' },
   courbe: { nom: 'Devine la courbe', adresse: '/jeux/devine-la-courbe' },
   silhouette: { nom: 'La silhouette', adresse: '/jeux/silhouette' },
+  blason: { nom: 'À quelle commune est ce blason ?', adresse: '/jeux/blasons' },
   chrono: { nom: 'Le chrono de l’interco', adresse: '/jeux/chrono' },
   trente: { nom: 'Ta commune en 30 secondes', adresse: '/jeux/en-30-secondes' },
   cartes: { nom: 'Les cartes des départements', adresse: '/jeux/cartes-departements' },

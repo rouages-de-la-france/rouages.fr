@@ -12,12 +12,16 @@
  * quand l'ingestion les a notées, la date où chacun a été récupéré et celle
  * de la version lue.
  *
+ * Une donnée ancienne, ou que la dernière réingestion n'a pas pu relire, se dit
+ * sur l'encadré fermé (`fraicheur.ts`).
+ *
  * Fait sur le HTML produit plutôt que dans chacun des cinquante composants :
  * ces paragraphes y sont le plus souvent conditionnels, et un oubli laisserait
  * un bloc déplié parmi des blocs repliés. Un composant qui en ajoute un
  * nouveau est replié sans rien faire.
  */
 import { national } from './fiche-commune.ts';
+import { reperes } from './fraicheur.ts';
 import { liensDesSources } from './sources-donnees.ts';
 
 /** Écrit par l'ingestion (`scripts/provenance.ts`) : récupéré le, version du. */
@@ -59,9 +63,10 @@ export function replierSources(html: string): string {
           .join('') +
         '</ul>'
       : '';
+    const notes = reperes(sources);
     return (
-      `<details class="sm"><summary>${ICONE}<span>Sources</span></summary>` +
-      `<div class="sm-corps">${suite.trim()}${liste}</div></details>`
+      `<details class="sm"><summary>${ICONE}<span>Sources</span>${notes.map((n) => `<span class="sm-repere">${echapper(n.court)}</span>`).join('')}</summary>` +
+      `<div class="sm-corps">${notes.map((n) => `<p class="sm-phrase">${echapper(n.phrase)}</p>`).join('')}${suite.trim()}${liste}</div></details>`
     );
   });
 }

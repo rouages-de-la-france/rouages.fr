@@ -282,7 +282,8 @@ const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '
 // des syndicats, qu'il ignore, d'après BANATIC (`scripts/contacts-emettre.ts`).
 const contactsStructures = new Map((fiche?.structures ?? []).map((s) => [s.siren, contactDuSiren(s.siren)]));
 const majContacts = [...contactsStructures.values()].find(Boolean)?.maj ?? null;
-const contactsBanatic = [...contactsStructures.values()].some((c) => c?.source === 'banatic');
+const contactsBanatic = [...contactsStructures.values()].some((c) => c?.source === 'banatic' || c?.source === 'boamp');
+const contactsAvis = [...contactsStructures.values()].some((c) => c?.avis);
 const sansContact = (fiche?.structures ?? []).filter((s) => !contactsStructures.get(s.siren));
 /** Qui rend le service ici, quand une source le dit commune par commune. */
 const services = quiAgit(commune, fiche?.structures ?? [], plus.eau, vie.assainissement, plus.centres);
@@ -769,7 +770,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     <section id="apercu">
       <h2 class="visuellement-cache">En bref</h2>
-    <Questions presents={new Set([...entrees.map(([id]) => id), ...(fiche?.maire ? ['elus'] : [])])} />
+    <Questions code={commune.code} presents={new Set([...entrees.map(([id]) => id), ...(fiche?.maire ? ['elus'] : [])])} />
 
     {carte && <CarteSituation carte={carte} nom={commune.nom} depNom={commune.depNom} />}
 
@@ -945,7 +946,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         {contactsBanatic && (
           <p class="mesure c-sans-fiche">
             Les syndicats n’ont pas de fiche dans l’annuaire de l’administration. Leur numéro est celui qu’ils ont déclaré au registre
-            national des intercommunalités, parfois ancien&nbsp;: s’il ne répond pas, {vie.mairies ? <a href="#mairie">la mairie</a> : 'la mairie'} vous orientera.
+            national des intercommunalités, parfois ancien, ou à défaut celui d’un de leurs avis de marché&nbsp;: s’il ne répond pas, {vie.mairies ? <a href="#mairie">la mairie</a> : 'la mairie'} vous orientera.
           </p>
         )}
         {sansContact.length > 0 && (
@@ -956,7 +957,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         )}
         {majContacts && (
           <p class="p-source-territoire">
-            {`Coordonnées : Annuaire de l’administration de service-public.fr${contactsBanatic ? ' et, pour les syndicats, BANATIC' : ''}, lus le ${majContacts.split('-').reverse().join('/')}.`}
+            {`Coordonnées : Annuaire de l’administration de service-public.fr${contactsBanatic ? ' et, pour les syndicats, BANATIC' : ''}${contactsAvis ? ' et le BOAMP' : ''}, lus le ${majContacts.split('-').reverse().join('/')}.`}
           </p>
         )}
       </section>
