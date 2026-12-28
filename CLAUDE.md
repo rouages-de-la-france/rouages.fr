@@ -79,6 +79,7 @@ npx tsx scripts/comptes-longs-emettre.ts  les comptes des communes depuis 2000 (
 npx tsx scripts/comptes-longs-echelons-emettre.ts  intercommunalités, départements, régions depuis 2007-2008 (DGFiP)
 npx tsx scripts/depense-fonction-emettre.ts  la dépense publique par fonction (INSEE) ; l'édition est à changer chaque année
 npx tsx scripts/budget-actions-emettre.ts  le dépensé de l'État par action depuis 2010 (lois de règlement)
+npx tsx scripts/blasons-emettre.ts  les blasons des communes, départements et régions (ANCT, Wikidata, Wikimedia Commons)
 npx tsx scripts/zonage-emettre.ts  la part de chaque commune par usage du PLU (Géoportail de l’urbanisme)
 docker compose up -d runner      le runner auto-hébergé, dans Docker (PC du mainteneur)
 docker compose run --rm ingestion  l'ingestion à la main dans Docker, puis le contrôle de la CI
@@ -389,6 +390,11 @@ Ce qui est autorisé à ce jour :
   SIRENE, sinon le SIREN seul), les domaines de travaux, les qualifications
   et leur échéance, le lien vers l'attestation et vers l'annuaire des
   entreprises. Ni adresse, ni téléphone, ni courriel ;
+- **les auteurs des blasons**, tels que Wikimedia Commons les publie, sous le
+  blason d'une commune, d'un département ou d'une région — décision du
+  28 décembre 2026, justifiée dans `docs/07-risques.md` : la licence demande de
+  les citer. Rien d'autre sur eux ; un retrait s'inscrit sous `blasons` dans
+  `retraits.yaml` et ôte l'image ;
 - **les établissements alimentaires contrôlés**, d'après Alim'confiance
   (articles D. 231-3-8 à D. 231-3-12 du code rural) — décision du 7 décembre
   2026, justifiée dans `docs/07-risques.md` : le libellé publié pour une

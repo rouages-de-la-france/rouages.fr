@@ -1317,6 +1317,11 @@ async function principal() {
   const hebergements = await tenter('Hébergements classés', () => collecterHebergements(enCache('Atout France — hébergements classés (4 Mo)'), CACHE, grise));
   if (hebergements) grise(`${ecrireHebergements(SORTIE, hebergements)} départements d’hébergements écrits.`);
 
+  // Les blasons des communes (ANCT), des départements et des régions (Wikidata), repris de Wikimedia Commons.
+  const { collecterBlasons, ecrireBlasons } = await import('./blasons-emettre.ts');
+  const blasons = await tenter('Blasons', () => collecterBlasons(SORTIE, enCache('ANCT — liste des blasons des communes (18 Mo)'), CACHE, grise));
+  if (blasons) grise(`${ecrireBlasons(SORTIE, blasons)} départements de blasons écrits.`);
+
   // L'agriculture biologique (Agence Bio) : opérateurs et surfaces par commune, des comptes sans nom.
   const { collecterBio, ecrireBio } = await import('./bio-emettre.ts');
   const bio = await tenter('Agriculture biologique (Agence Bio)', () => collecterBio(lireJson, enCache('Agence Bio — opérateurs et surfaces par commune (180 Mo)'), CACHE, grise));

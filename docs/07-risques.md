@@ -1662,3 +1662,42 @@ plus qu'un `robots.txt`.
   la délibération ou le procès-verbal soit une œuvre protégée, ce qui est
   lui-même à établir ; et la réutilisation des informations publiques
   (CRPA, L. 321-1 et L. 321-3) en est une base distincte.
+
+## 14. Les blasons des collectivités (décision du 28 décembre 2026)
+
+**Ce qui est publié.** En tête de la page d'une commune, d'un département ou
+d'une région, son blason en petite image servie par le site, avec l'auteur du
+dessin, la licence et le lien vers sa page de Wikimedia Commons.
+
+**La source.** Pour les communes, « Logos et blasons des communes » de l'ANCT
+(data.gouv.fr). La Licence Ouverte couvre la collection, pas les images : elles
+gardent leur licence d'origine, que le jeu donne une par une. Pour les
+départements et les régions, Wikidata et Wikimedia Commons.
+
+**Le nom d'un auteur.** C'est souvent un pseudonyme, parfois un nom. Il est
+publié par Commons parce que les licences Creative Commons demandent de le
+citer, et c'est la seule raison de le reprendre ici : l'auteur, tel que
+publié, et rien d'autre. La décision du 13 novembre 2026 sur les photos — ne
+rien conserver des auteurs — ne change pas pour elles : elles restent chargées
+depuis Commons, au clic.
+
+**Ce qui n'est pas repris.**
+
+- **Les logos** des collectivités : leur licence n'est pas donnée, et un logo
+  peut être protégé par le droit d'auteur et le droit des marques.
+- **Le blason d'une autre collectivité.** Le jeu de l'ANCT met celui du
+  département, de la région ou d'une ancienne province aux communes qui n'en
+  ont pas. Un blason n'est retenu que si Wikidata donne le même fichier à la
+  même commune, et s'il n'est pas partagé, sauf à porter son nom.
+- **Une image sans auteur connu**, quand sa licence demande de le citer.
+- **Une origine ou une explication du blason** : aucune source ouverte et
+  structurée ne la donne (28 décembre 2026).
+
+**Ce qui peut mal tourner.** Un blason peut être inexact, ou ne pas être celui
+que la collectivité a adopté : la page dit « d'après Wikimedia Commons ». Un
+dessinateur ou une collectivité peut demander le retrait : le code s'inscrit
+sous `blasons` dans `retraits.yaml`, et l'image disparaît à la collecte
+suivante.
+
+**À valider par un avocat.** Que l'affichage du blason d'une collectivité par
+un site qui n'en émane pas ne crée pas de confusion avec un service officiel.

@@ -1,0 +1,39 @@
+/**
+ * Les blasons, tels que `scripts/blasons-emettre.ts` les écrit : l'image est
+ * dans `/territoires/blasons/`, l'auteur et la licence dans `dep/XX-blasons.json`
+ * (communes) et `blasons.json` (départements et régions).
+ */
+import { national, parDepartement } from './fiche-commune.ts';
+
+/** Identifiant de l'image, largeur, licence, son adresse (ou vide), auteur (ou vide), fichier sur Commons. */
+export type BlasonBrut = [id: string, largeur: number, licence: string, licenceUrl: string, auteur: string, fichier: string];
+
+export interface Blason {
+  src: string;
+  largeur: number;
+  licence: string;
+  licenceUrl: string | null;
+  auteur: string;
+  page: string;
+}
+
+const communesDe = parDepartement<{ c: Record<string, BlasonBrut> }>('blasons');
+const echelons = national<{ c: Record<string, BlasonBrut> }>('blasons.json');
+
+const blason = (cle: string, b: BlasonBrut | undefined): Blason | null =>
+  b
+    ? {
+        src: `/territoires/blasons/${cle}.webp`,
+        largeur: b[1],
+        licence: b[2] === 'Public domain' ? 'domaine public' : b[2],
+        licenceUrl: /^https?:\/\//.test(b[3]) ? b[3].replace(/^http:/, 'https:') : null,
+        auteur: b[4],
+        page: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(b[5].replace(/ /g, '_'))}`,
+      }
+    : null;
+
+export const blasonCommune = (code: string, dep: string) => blason(code, communesDe.get(dep)?.c[code]);
+export const blasonEchelon = (echelon: 'departement' | 'region', code: string) => {
+  const cle = `${echelon === 'region' ? 'reg' : 'dep'}-${code}`;
+  return blason(cle, echelons()?.c[cle]);
+};

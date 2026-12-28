@@ -1,4 +1,7 @@
 ---
+import TitreBlason from './TitreBlason.astro';
+import CreditBlason from './CreditBlason.astro';
+import { blasonEchelon } from '../modele/blasons.ts';
 import TitreBloc from './TitreBloc.astro';
 import { deLieu } from '../modele/article-lieu.ts';
 /**
@@ -49,6 +52,7 @@ interface Props {
   c: Collectivite;
 }
 const { c } = Astro.props;
+const blason = blasonEchelon(c.echelon === 'region' ? 'region' : 'departement', c.code);
 const comptes = comptesCollectivite(c);
 const meta = metaTerritoires();
 const annee = comptes ? comptes.annees[comptes.annees.length - 1] : null;
@@ -178,10 +182,11 @@ const sommaire: [string, string, unknown][] = [
         <>{' · '}<a href={lienCollectivite({ echelon: 'region', code: codeRegion, nom: nomRegion })}>{nomRegion}</a></>
       )}
     </p>
-    <h1>{titre}</h1>
+    <TitreBlason titre={titre} blason={blason} />
     <p class="resume">
       {`Ce que la collectivité encaisse et dépense${annee ? ` en ${annee}` : ''}, poste par poste.`}
     </p>
+    {blason && <CreditBlason blason={blason} />}
     {c.code === '67A' && (
       <p class="p-strate">
         Depuis 2021, la Collectivité européenne d’Alsace exerce les compétences des départements du Bas-Rhin et du

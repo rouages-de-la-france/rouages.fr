@@ -1,0 +1,19 @@
+---
+/**
+ * Le nom d'une commune, d'un département ou d'une région, précédé de son
+ * blason quand on en a un. Le crédit est à côté, dans `CreditBlason`.
+ */
+import type { Blason } from '../modele/blasons.ts';
+
+interface Props {
+  titre: string;
+  blason: Blason | null;
+}
+const { titre, blason } = Astro.props;
+---
+{blason ? (
+  <div class="titre-blason">
+    <img src={blason.src} width={Math.round(blason.largeur * 0.55)} height="44" alt={`Blason : ${titre}`} decoding="async" />
+    <h1>{titre}</h1>
+  </div>
+) : <h1>{titre}</h1>}
