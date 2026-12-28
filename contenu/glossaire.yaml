@@ -749,3 +749,158 @@ sigles:
   - id: sigle-sictom
     sigle: SICTOM
     developpe: "Syndicat intercommunal de collecte et de traitement des ordures ménagères"
+
+# Les mots de l'administration, pour qui ne les connaît pas. Une phrase simple,
+# relue contre l'article cité ; `formes` dit comment le mot s'écrit dans le
+# texte, pour l'expliquer au survol (`Glose`, avec `mots`).
+mots:
+  - id: mot-acte-executoire
+    mot: "Acte exécutoire"
+    formes: ["exécutoire", "exécutoires"]
+    definition: "Une décision de la commune qui peut s'appliquer : elle a été publiée ou notifiée et, pour certaines décisions, transmise au préfet."
+    liens: [cgct-l2131-1]
+  - id: mot-adjoint-au-maire
+    mot: "Adjoint au maire"
+    formes: ["adjoint au maire", "adjoints au maire"]
+    definition: "Un membre du conseil municipal à qui le maire peut confier, par arrêté et sous sa responsabilité, une partie de ses fonctions."
+    liens: [cgct-l2122-18]
+  - id: mot-canton
+    mot: "Canton"
+    formes: ["canton", "cantons"]
+    definition: "Une partie du département qui sert à voter : ses électeurs élisent deux conseillers départementaux, une femme et un homme. Ce n'est pas une administration."
+    liens: [droit-canton]
+  - id: mot-circonscription-legislative
+    mot: "Circonscription législative"
+    formes: ["circonscription législative", "circonscriptions législatives"]
+    definition: "Le territoire dont les électeurs élisent un député. Elle ne sert qu'à voter."
+    liens: [droit-circonscription]
+  - id: mot-collectivite-territoriale
+    mot: "Collectivité territoriale"
+    formes: ["collectivité territoriale", "collectivités territoriales"]
+    definition: "Une commune, un département ou une région, qui s'administre par un conseil élu. Quelques-unes ont un statut à part, comme la Ville de Paris ou la Métropole de Lyon."
+    liens: [cgct-l1111-1]
+  - id: mot-commission-d-appel-d-offres
+    mot: "Commission d'appel d'offres"
+    formes: ["commission d'appel d'offres", "commissions d'appel d'offres"]
+    definition: "La commission qui choisit l'entreprise retenue pour les marchés publics d'une collectivité dont le montant dépasse les seuils européens."
+    liens: [cgct-l1414-2]
+  - id: mot-communaute-d-agglomeration
+    mot: "Communauté d'agglomération"
+    formes: ["communauté d'agglomération", "communautés d'agglomération"]
+    definition: "Une intercommunalité de plus de 50 000 habitants à sa création, autour d'une ville de plus de 15 000 habitants. La loi prévoit des exceptions à ces seuils."
+    liens: [cgct-l5216-1]
+  - id: mot-communaute-de-communes
+    mot: "Communauté de communes"
+    formes: ["communauté de communes", "communautés de communes"]
+    definition: "Une intercommunalité qui réunit des communes voisines autour d'un projet commun de développement et d'aménagement."
+    liens: [cgct-l5214-1]
+  - id: mot-communaute-urbaine
+    mot: "Communauté urbaine"
+    formes: ["communauté urbaine", "communautés urbaines"]
+    definition: "Une intercommunalité de plus de 250 000 habitants à sa création. La loi prévoit des exceptions à ce seuil."
+    liens: [cgct-l5215-1]
+  - id: mot-commune-deleguee
+    mot: "Commune déléguée"
+    formes: ["commune déléguée", "communes déléguées"]
+    definition: "Une ancienne commune qui garde son nom et ses limites dans la commune nouvelle qui l'a remplacée. Seule la commune nouvelle est une collectivité."
+    liens: [cgct-l2113-10]
+  - id: mot-commune-nouvelle
+    mot: "Commune nouvelle"
+    formes: ["commune nouvelle", "communes nouvelles"]
+    definition: "Une commune créée à la place de plusieurs communes voisines, qui se sont réunies."
+    liens: [cgct-l2113-2]
+  - id: mot-competence
+    mot: "Compétence"
+    formes: ["compétence", "compétences"]
+    definition: "Un domaine dont une collectivité a la charge : l'eau, les écoles, les déchets… Une commune peut transférer une compétence à son intercommunalité ou à un syndicat."
+    liens: [vp-competences, cgct-l5211-17]
+  - id: mot-conseil-communautaire
+    mot: "Conseil communautaire"
+    formes: ["conseil communautaire", "conseils communautaires"]
+    definition: "L'assemblée qui dirige une communauté de communes ou d'agglomération. Elle est faite de représentants des communes membres."
+    liens: [cgct-l5211-6]
+  - id: mot-conseil-departemental
+    mot: "Conseil départemental"
+    formes: ["conseil départemental", "conseils départementaux"]
+    definition: "L'assemblée élue du département. Chaque canton y envoie deux conseillers."
+    liens: [droit-canton]
+  - id: mot-conseil-municipal
+    mot: "Conseil municipal"
+    formes: ["conseil municipal", "conseils municipaux"]
+    definition: "L'assemblée élue de la commune. Elle règle les affaires de la commune par ses délibérations."
+    liens: [cgct-l2121-29]
+  - id: mot-controle-de-legalite
+    mot: "Contrôle de légalité"
+    formes: ["contrôle de légalité"]
+    definition: "La vérification par le préfet que les décisions d'une collectivité respectent la loi. S'il pense que non, il peut saisir le tribunal administratif, dans les deux mois."
+    liens: [cgct-l2131-6]
+  - id: mot-declaration-prealable
+    mot: "Déclaration préalable"
+    formes: ["déclaration préalable", "déclarations préalables"]
+    definition: "La formalité à remplir en mairie pour les travaux qui, par leur taille ou leur nature, ne demandent pas de permis de construire."
+    liens: [urba-l421-4]
+  - id: mot-delegation-de-service-public
+    mot: "Délégation de service public"
+    formes: ["délégation de service public", "délégations de service public"]
+    definition: "Un contrat par lequel une collectivité confie la gestion d'un service public, comme l'eau, à une entreprise. La collectivité en reste responsable."
+    liens: [cgct-l1411-1]
+  - id: mot-deliberation
+    mot: "Délibération"
+    formes: ["délibération", "délibérations"]
+    definition: "Une décision votée par une assemblée élue, comme le conseil municipal ou le conseil communautaire."
+    liens: [cgct-l2121-29]
+  - id: mot-enquete-publique
+    mot: "Enquête publique"
+    formes: ["enquête publique", "enquêtes publiques"]
+    definition: "La période où chacun peut s'informer sur un projet qui touche l'environnement et donner son avis, avant que la décision soit prise."
+    liens: [env-l123-1, vp-enquete-publique]
+  - id: mot-intercommunalite
+    mot: "Intercommunalité"
+    formes: ["intercommunalité", "intercommunalités"]
+    definition: "Un groupe de communes qui gèrent des services ensemble. Sur ce site, le mot désigne la communauté ou la métropole, et non les syndicats."
+    liens: [cgct-l5210-1-1-a]
+  - id: mot-interet-communautaire
+    mot: "Intérêt communautaire"
+    formes: ["intérêt communautaire"]
+    definition: "La limite, fixée par le vote de l'intercommunalité, entre ce qu'elle prend en charge dans une compétence et ce qui reste à la commune."
+    liens: [cgct-l5214-16-interet]
+  - id: mot-marche-public
+    mot: "Marché public"
+    formes: ["marché public", "marchés publics"]
+    definition: "Un contrat par lequel une administration achète des travaux, des fournitures ou des services à une entreprise."
+    liens: [ccp-l1111-1]
+  - id: mot-metropole
+    mot: "Métropole"
+    formes: ["métropole", "métropoles"]
+    definition: "L'intercommunalité des plus grandes agglomérations. La Métropole de Lyon est à part : elle tient aussi lieu de département."
+    liens: [cgct-l5217-1, cgct-l3611-1]
+  - id: mot-permis-de-construire
+    mot: "Permis de construire"
+    formes: ["permis de construire"]
+    definition: "L'autorisation à obtenir avant de construire un bâtiment, et avant certains travaux sur un bâtiment existant."
+    liens: [urba-l421-1]
+  - id: mot-proces-verbal
+    mot: "Procès-verbal"
+    formes: ["procès-verbal", "procès-verbaux"]
+    definition: "Le compte rendu officiel d'une séance du conseil municipal : les présents, les décisions, les votes et la teneur des discussions."
+    liens: [cgct-l2121-15]
+  - id: mot-quorum
+    mot: "Quorum"
+    formes: ["quorum"]
+    definition: "Le nombre de présents nécessaire pour voter. Au conseil municipal, plus de la moitié des membres ; s'il manque, le conseil est convoqué à nouveau et vote sans cette condition."
+    liens: [cgct-l2121-17]
+  - id: mot-regie
+    mot: "Régie"
+    formes: ["en régie", "régie", "régies"]
+    definition: "La gestion directe d'un service public par la collectivité, sans le confier à une entreprise."
+    liens: [cgct-l1412-1]
+  - id: mot-syndicat-de-communes
+    mot: "Syndicat de communes"
+    formes: ["syndicat de communes", "syndicats de communes", "syndicat intercommunal", "syndicats intercommunaux"]
+    definition: "Un groupement de communes créé pour gérer ensemble un ou plusieurs services précis, comme l'eau ou les ordures ménagères."
+    liens: [cgct-l5212-1]
+  - id: mot-syndicat-mixte
+    mot: "Syndicat mixte"
+    formes: ["syndicat mixte", "syndicats mixtes"]
+    definition: "Un groupement qui réunit des communes et des intercommunalités, parfois aussi le département, la région ou d'autres organismes publics, pour gérer un service."
+    liens: [cgct-l5711-1, cgct-l5721-2]

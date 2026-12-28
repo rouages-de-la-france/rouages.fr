@@ -9,7 +9,7 @@
  * référence cassée ne peut pas être mise en ligne.
  */
 import { chargerGraphe, estPerime, formaterDate } from '../src/modele/graphe.ts';
-import { construireGlossaire } from '../src/modele/glossaire.ts';
+import { ancreDuMot, construireGlossaire } from '../src/modele/glossaire.ts';
 import { construireReseau } from '../src/modele/reseau.ts';
 import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
@@ -64,6 +64,7 @@ for (const p of g.processus.values()) {
 // Le glossaire affiche ses liens comme n'importe quelle fiche : les oublier
 // ici signalait comme orpheline une source pourtant bien citée.
 for (const s of g.sigles.values()) recolter(s.liens);
+for (const m of g.mots.values()) recolter(m.liens);
 for (const r of g.reperes.values()) recolter(r.sens ? [...r.liens, r.sens.lien] : r.liens);
 // Les mentions légales citent chaque jeu surveillé par son lien : une source
 // qui n'apparaît que là est publiée, pas orpheline.
@@ -110,12 +111,25 @@ for (const d of g.documents.values()) noter(`document ${d.id}`, d.nom, d.resume,
 for (const f of g.flux.values()) noter(`flux ${f.id}`, f.nom, f.resume, f.ordre_de_grandeur);
 for (const s of g.sources.values()) noter(`source ${s.id}`, s.titre);
 for (const s of g.sigles.values()) noter(`sigle ${s.sigle}`, s.definition);
+for (const m of g.mots.values()) noter(`mot « ${m.mot} »`, m.definition);
 for (const r of g.reperes.values()) noter(`repère ${r.id}`, r.nom, r.explication);
 for (const j of g.jeux.values()) noter(`jeu ${j.id}`, j.nom, j.principe, j.donnees);
 for (const p of g.processus.values()) {
   noter(`processus ${p.id}`, p.nom, p.resume, p.declencheur, p.sortie);
   for (const e of p.etapes) noter(`processus ${p.id}, étape ${e.ordre}`, e.action, e.note);
   for (const l of p.leviers) noter(`levier ${l.id}`, l.quoi, l.quand, l.aupres_de, l.piege, l.recours_si_refus);
+}
+
+// Une forme n'appartient qu'à un mot, et l'ancre d'un mot dans la page n'est pas celle d'un sigle.
+const formesVues = new Map<string, string>();
+const ancresSigles = new Set([...g.sigles.values()].map((s) => s.sigle.toLowerCase()));
+for (const m of g.mots.values()) {
+  if (ancresSigles.has(ancreDuMot(m))) erreurs.push(`mot « ${m.mot} » : son ancre est déjà celle d'un sigle`);
+  for (const f of m.formes) {
+    if (f.includes('’')) erreurs.push(`mot « ${m.mot} » : la forme « ${f} » s'écrit avec l'apostrophe droite`);
+    if (formesVues.has(f)) erreurs.push(`la forme « ${f} » est déclarée deux fois au glossaire : ${formesVues.get(f)} et ${m.mot}`);
+    formesVues.set(f, m.mot);
+  }
 }
 
 const sigleManquant = new Map<string, string>();
@@ -583,12 +597,13 @@ const total =
   g.flux.size +
   g.sources.size +
   g.sigles.size +
+  g.mots.size +
   g.reperes.size +
   g.surveillances.size;
 console.log(
   `${GRIS}${total} entités : ${g.acteurs.size} acteurs, ${g.competences.size} compétences, ` +
     `${g.processus.size} processus, ${g.documents.size} documents, ${g.flux.size} flux, ` +
-    `${g.sources.size} sources, ${g.sigles.size} sigles, ${g.reperes.size} repères, ` +
+    `${g.sources.size} sources, ${g.sigles.size} sigles, ${g.mots.size} mots, ${g.reperes.size} repères, ` +
     `${g.surveillances.size} surveillances, ${aidesLocales().length} aides locales.${RAZ}`,
 );
 

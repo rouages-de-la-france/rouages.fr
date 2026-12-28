@@ -680,11 +680,14 @@ import Synonymes from '../../composants/Synonymes.astro';
         )}
         {/* Un canton n'administre rien (code électoral, art. L191) : sans le dire, on le prend pour l'intercommunalité. */}
         <span class="c-canton-role">
-          {canton && circos.length > 0
-            ? 'Le canton et la circonscription servent à élire ces représentants, pas à rendre des services.'
-            : canton
-              ? 'Le canton sert à élire les conseillers départementaux, pas à rendre des services.'
-              : 'La circonscription sert à élire le député, pas à rendre des services.'}
+          <Glose
+            mots
+            texte={canton && circos.length > 0
+              ? 'Le canton et la circonscription législative servent à élire ces représentants, pas à rendre des services.'
+              : canton
+                ? 'Le canton sert à élire les conseillers départementaux, pas à rendre des services.'
+                : 'La circonscription législative sert à élire le député, pas à rendre des services.'}
+          />
         </span>
       </p>
     )}
@@ -928,7 +931,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                   <Glose texte={s.nom} />
                 )}
               </strong>
-              <span class="v-nature">{s.natureLibelle}</span>
+              <span class="v-nature"><Glose texte={s.natureLibelle} mots /></span>
               {contactsStructures.get(s.siren) && <div id={`joindre-${s.siren}`} class="c-joindre"><Joindre c={contactsStructures.get(s.siren)!} bref /></div>}
             </li>
           ))}
@@ -965,7 +968,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                   <>
                     <span class="c-verdict">
                       <strong><Glose texte={l.agit.acteurs.map(libelleActeur).join(' · ')} /></strong>
-                      {l.agit.mode && `, ${l.agit.mode}`}
+                      {l.agit.mode && <Glose texte={`, ${l.agit.mode}`} mots />}
                     </span>
                     <span class="c-incise">
                       {`Qui ${l.agit.fait} dans la commune : d’après ${l.agit.source}.`}

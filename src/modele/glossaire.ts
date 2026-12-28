@@ -6,7 +6,7 @@
  * la même explication apparaisse partout, et par le validateur pour refuser un
  * sigle qui n'aurait pas d'entrée.
  */
-import type { Sigle } from './schemas.ts';
+import type { Mot, Sigle } from './schemas.ts';
 
 export type Segment = { texte: string; sigle?: Sigle };
 
@@ -65,6 +65,36 @@ export function construireGlossaire(sigles: Sigle[]): Glossaire {
       [...(texte.matchAll(CANDIDAT) ?? [])]
         .map((m) => m[0])
         .filter((m) => !parSigle.has(m)),
+  };
+}
+
+/** L'ancre d'un mot dans `/glossaire`. */
+export const ancreDuMot = (m: Mot) => m.id.replace(/^mot-/, '');
+
+/**
+ * Repère les mots du glossaire dans un texte, chacun à sa première occurrence
+ * seulement : souligner dix fois « commune » ou « délibération » dans un
+ * paragraphe gênerait la lecture sans rien apprendre de plus.
+ */
+export function chercheurDeMots(mots: Mot[]): (texte: string, vus?: Set<string>) => { texte: string; mot?: Mot }[] {
+  const parForme = new Map(mots.flatMap((m) => m.formes.map((f) => [f, m] as const)));
+  const formes = [...parForme.keys()].sort((a, b) => b.length - a.length);
+  if (formes.length === 0) return (texte) => [{ texte }];
+  // `\b` ignore les lettres accentuées ; et l'apostrophe est droite ou courbe selon les textes.
+  const motif = new RegExp(`(?<![\\p{L}\\p{N}-])(${formes.map((f) => echapper(f).replace(/'/g, "['’]")).join('|')})(?![\\p{L}\\p{N}-])`, 'giu');
+  return (texte, vus = new Set()) => {
+    const segments: { texte: string; mot?: Mot }[] = [];
+    let curseur = 0;
+    for (const trouve of texte.matchAll(motif)) {
+      const mot = parForme.get(trouve[0].toLowerCase().replace(/’/g, "'"))!;
+      if (vus.has(mot.id)) continue;
+      vus.add(mot.id);
+      if (trouve.index > curseur) segments.push({ texte: texte.slice(curseur, trouve.index) });
+      segments.push({ texte: trouve[0], mot });
+      curseur = trouve.index + trouve[0].length;
+    }
+    if (curseur < texte.length) segments.push({ texte: texte.slice(curseur) });
+    return segments;
   };
 }
 

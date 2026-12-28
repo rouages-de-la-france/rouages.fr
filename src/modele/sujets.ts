@@ -1,6 +1,6 @@
 /**
  * Les sujets que la recherche propose à côté des communes, assemblés au build :
- * ceux de `contenu/recherche.yaml`, puis les fiches du réseau et les sigles.
+ * ceux de `contenu/recherche.yaml`, puis les fiches du réseau, les sigles et les mots du glossaire.
  * `src/pages/recherche.json.ts` les publie, `src/client/recherche.ts` les lit.
  */
 import { existsSync, readFileSync } from 'node:fs';
@@ -8,6 +8,7 @@ import { join } from 'node:path';
 import { parse } from 'yaml';
 import type { Sujet } from '../client/recherche-sujets.ts';
 import { chargerGraphe } from './graphe.ts';
+import { ancreDuMot } from './glossaire.ts';
 import { construireReseau } from './reseau.ts';
 import { plierMot } from './synonymes.ts';
 
@@ -43,6 +44,9 @@ export function sujetsDuSite(racine = process.cwd()): Sujet[] {
   }
   for (const s of chargerGraphe().sigles.values()) {
     liste.push([`${s.sigle} — ${s.developpe}`, 'sigle', `/glossaire#${s.sigle.toLowerCase()}`, '', s.sigle]);
+  }
+  for (const m of chargerGraphe().mots.values()) {
+    liste.push([m.mot, 'mot', `/glossaire#${ancreDuMot(m)}`, '', m.formes.join('|')]);
   }
   return liste;
 }

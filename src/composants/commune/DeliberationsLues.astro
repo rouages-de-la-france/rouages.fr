@@ -1,4 +1,5 @@
 ---
+import Glose from '../Glose.astro';
 /**
  * Ce que le conseil municipal a voté, lu dans les PDF que la commune publie
  * sur son site (`scripts/deliberations-lues-emettre.ts`) : la séance, la
@@ -76,7 +77,7 @@ const apres = (de: string, a: string, quoi: string) => {
 ) : (
   <div class="p-delib-lues" data-delib-lues>
     <p class="mesure">
-      {`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}${apercu ? `. Les ${Math.min(apercu.n, d.liste.length)} plus récentes :` : ', de la plus récente à la plus ancienne.'}`}
+      <Glose texte={`${pluriel(d.liste.length, 'délibération')} de ${pluriel(seances, 'séance')} du conseil municipal, depuis ${annees.at(-1)}${apercu ? `. Les ${Math.min(apercu.n, d.liste.length)} plus récentes :` : ', de la plus récente à la plus ancienne.'}`} mots />
     </p>
     {manque.length > 0 && (apercu ? (
       <p class="mesure">
@@ -163,7 +164,7 @@ const apres = (de: string, a: string, quoi: string) => {
       <>
         <h2 id="seances">Les séances</h2>
         <p class="mesure">
-          {`${pluriel(d.seances.length, 'séance')}, avec les documents intégraux que la commune publie : le procès-verbal, qui rend compte des débats et des votes, et la liste des délibérations.`}
+          <Glose texte={`${pluriel(d.seances.length, 'séance')}, avec les documents intégraux que la commune publie : le procès-verbal, qui rend compte des débats et des votes, et la liste des délibérations.`} mots />
           {horodates && ' Pour chacun, le jour de sa mise en ligne et le délai qui la sépare de la séance.'}
         </p>
         {horodates && (

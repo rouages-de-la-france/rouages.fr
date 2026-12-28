@@ -1,25 +1,46 @@
 ---
 import Base from '../layouts/Base.astro';
 import { chargerGraphe } from '../modele/graphe.ts';
-import { construireGlossaire } from '../modele/glossaire.ts';
+import { ancreDuMot, construireGlossaire } from '../modele/glossaire.ts';
 
 const g = chargerGraphe();
+const mots = [...g.mots.values()].sort((a, b) => a.mot.localeCompare(b.mot, 'fr'));
 const glossaire = construireGlossaire([...g.sigles.values()]);
 ---
 
 <Base
   titre="Glossaire"
-  description="Les sigles employés sur Rouages.fr, développés et expliqués en une phrase."
+  description="Les mots et les sigles de l’administration employés sur Rouages.fr, expliqués en une phrase."
   section="fonctionnement"
   sousPage="glossaire"
 >
   <div class="page">
     <h1>Glossaire</h1>
     <p class="resume">
-      L’administration française parle par sigles. Ils sont expliqués au survol
-      partout sur le site&nbsp;; les voici tous, et rien n’est publié sans que
-      son sigle figure ici — la validation le refuse.
+      L’administration a ses mots et ses sigles. Les voici, expliqués en une
+      phrase&nbsp;: <a href="#mots">{mots.length} mots</a> et <a href="#sigles">{glossaire.entrees.length} sigles</a>.
+      Un mot souligné de pointillés, ailleurs sur le site, s’explique au survol ou au toucher.
     </p>
+
+    <h2 id="mots">Les mots</h2>
+    <dl class="glossaire">
+      {mots.map((m) => (
+        <div id={ancreDuMot(m)}>
+          <dt>{m.mot}</dt>
+          <dd>
+            {m.definition}
+            <p class="glossaire-liens">
+              {m.liens.map((id) => {
+                const l = g.sources.get(id);
+                return l ? <a href={l.url} rel="noopener nofollow" target="_blank" title={l.titre}>{l.titre.split(' — ')[0]}</a> : null;
+              })}
+            </p>
+          </dd>
+        </div>
+      ))}
+    </dl>
+
+    <h2 id="sigles">Les sigles</h2>
 
     <dl class="glossaire">
       {glossaire.entrees.map((s) => (
