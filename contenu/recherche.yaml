@@ -19,10 +19,10 @@
 
 # Des mots de plus pour les fiches du réseau, par identifiant.
 noeuds:
-  dechets-menagers: [poubelle, ordures, dechetterie, decheterie, tri, encombrants, collecte, ramassage]
+  dechets-menagers: [poubelle, ordures, dechetterie, decheterie, tri, encombrants, collecte, ramassage, ramasse]
   eau-potable: [eau, eau du robinet, prix de l eau, facture d eau, compteur d eau]
   assainissement: [egout, tout a l egout, fosse septique, eaux usees]
-  voirie-communale: [route, rue, trottoir, nid de poule, trou dans la route, deneigement]
+  voirie-communale: [route, rue, trottoir, trou dans la route, deneigement]
   delivrance-autorisation-urbanisme: [permis de construire, declaration de travaux]
   redaction-plu: [plu, plan local d urbanisme, terrain constructible, zone constructible]
   organisation-mobilite: [bus, car, transport en commun, mobilite]
@@ -50,6 +50,7 @@ noeuds:
   saisir-le-conciliateur: [conflit de voisinage, litige]
 
 sujets:
+  - { nom: "J’ai un problème, qui appeler ?", mots: [probleme, signaler un probleme, urgence, reclamation, plainte, qui appeler, numero utile], lien: /qui-appeler }
   # --- les rubriques de la page d'une commune ---
   - { nom: "La mairie : téléphone et horaires", mots: [mairie, hotel de ville, secretariat de mairie, telephone de la mairie, horaires de la mairie], bloc: mairie }
   - { nom: "Le maire et le conseil municipal", mots: [maire, adjoint, conseiller municipal, elu, conseil municipal], bloc: elus }

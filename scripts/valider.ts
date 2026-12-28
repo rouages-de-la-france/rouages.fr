@@ -15,6 +15,7 @@ import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
 import { aidesDeCommune, aidesLocales, controlerAidesLocales } from '../src/modele/aides-locales.ts';
 import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
+import { controlerProblemes } from '../src/modele/problemes.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
@@ -454,6 +455,8 @@ erreurs.push(...controlerNouveautes().erreurs);
 erreurs.push(...controlerSynonymes());
 // Les sujets de la recherche (`contenu/recherche.yaml`) : chacun mène à un bloc ou à une page qui existe.
 erreurs.push(...controlerSujets());
+// « J'ai un problème, qui appeler ? » (`contenu/problemes.yaml`).
+erreurs.push(...controlerProblemes());
 
 /* ------------------------------------------------------------------ *
  * Les aides locales à la rénovation (`contenu/aides-locales.yaml`) :

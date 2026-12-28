@@ -7,7 +7,7 @@
 import { aplatir } from './recherche-commune.ts';
 import { equivalents, type TableSynonymes } from '../modele/synonymes.ts';
 
-export type GenreSujet = 'commune' | 'fiche' | 'demarche' | 'simulateur' | 'page' | 'officiel' | 'institution' | 'sigle' | 'mot';
+export type GenreSujet = 'commune' | 'fiche' | 'demarche' | 'simulateur' | 'page' | 'probleme' | 'officiel' | 'institution' | 'sigle' | 'mot';
 
 /** Nom, genre, lien (ou vide), bloc de la page d'une commune (ou vide), mots séparés par « | ». */
 export type Sujet = [nom: string, genre: GenreSujet, lien: string, bloc: string, mots: string];
@@ -54,7 +54,7 @@ function formesDe(liste: Sujet[]): Forme[] {
 }
 
 /** À force égale, ce qui répond à un habitant passe avant ce qui décrit une institution. */
-const ORDRE: Record<GenreSujet, number> = { commune: 0, officiel: 0, demarche: 1, simulateur: 2, fiche: 2, page: 3, mot: 4, institution: 5, sigle: 6 };
+const ORDRE: Record<GenreSujet, number> = { commune: 0, officiel: 0, demarche: 1, simulateur: 2, fiche: 2, probleme: 2.5, page: 3, mot: 4, institution: 5, sigle: 6 };
 
 export function sujetsPour(liste: Sujet[], requete: string, synonymes: TableSynonymes = {}): SujetTrouve[] {
   const entiers = mots(requete);

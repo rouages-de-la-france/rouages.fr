@@ -34,6 +34,8 @@ const blason = (cle: string, b: BlasonBrut | undefined): Blason | null =>
       }
     : null;
 
+/** Les communes d'un département qui ont un blason, pour le jeu. */
+export const communesBlasonnees = (dep: string) => Object.keys(communesDe.get(dep)?.c ?? {});
 export const blasonCommune = (code: string, dep: string) => blason(code, communesDe.get(dep)?.c[code]);
 export const blasonEchelon = (echelon: 'departement' | 'region', code: string) => {
   const cle = `${echelon === 'region' ? 'reg' : 'dep'}-${code}`;

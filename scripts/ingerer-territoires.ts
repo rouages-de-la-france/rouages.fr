@@ -1204,7 +1204,7 @@ async function principal() {
   if (mairies) grise(`${ecrireMairies(SORTIE, mairies)} départements de mairies écrits.`);
   // Comment joindre les intercommunalités, les départements et les régions : le même annuaire.
   const { collecterContactsStructures, ecrireContactsStructures } = await import('./contacts-emettre.ts');
-  const contacts = await tenter('Contacts des structures', () => collecterContactsStructures(lireJson, SORTIE, CACHE, grise));
+  const contacts = await tenter('Contacts des structures', () => collecterContactsStructures(lireJson, SORTIE, CACHE, grise, telecharger));
   if (contacts) ecrireContactsStructures(SORTIE, contacts);
 
   const { collecterRadon, ecrireRadon } = await import('./radon-emettre.ts');

@@ -1,0 +1,163 @@
+# « J'ai un problème, qui appeler ? » — la page /qui-appeler.
+#
+# On part de la situation, pas de la compétence. Chaque problème a :
+# - `id` : son ancre dans la page ;
+# - `nom` : la situation, dans les mots de celui à qui elle arrive ;
+# - `groupe` : sous quel titre il se range (voir GROUPES dans src/modele/problemes.ts) ;
+# - `qui` : `mairie`, ou l'identifiant d'une compétence du réseau : la page de
+#   la commune dit alors qui l'exerce et à quel numéro ; ou `numero`, un
+#   service national ;
+# - `defaut` : la réponse tant que la commune n'est pas choisie ;
+# - `numero` : { tel, dit } ; « {dep} » y devient le numéro du département, et
+#   le numéro se tait pour les départements de `sauf` ;
+# - `aussi` : ce qu'il faut savoir, ou faire en attendant ;
+# - `departement: true` : ajoute le lien vers les coordonnées du département ;
+# - `mots` : ce que tape celui qui cherche (voir contenu/recherche.yaml) ;
+# - `liens` : une fiche du réseau ou une page, `{ texte, lien }` ;
+# - `sources` : déclarées dans contenu/sources.yaml ; au moins une, sauf quand
+#   `qui` est une compétence, dont la fiche a déjà les siennes.
+#
+# `npm run valider` contrôle tout cela. Aucun numéro écrit sans l'avoir lu chez
+# celui qui répond.
+problemes:
+  - id: gaz
+    nom: Une odeur de gaz
+    groupe: reseaux
+    qui: numero
+    numero: { tel: "0 800 47 33 33", dit: "Urgence sécurité gaz de GRDF, jour et nuit, appel gratuit" }
+    defaut: GRDF, qui exploite l'essentiel du réseau de gaz
+    aussi: Sortez d'abord, sans toucher à un interrupteur ni à un téléphone à l'intérieur, et appelez de dehors. En cas de danger, le 18 ou le 112.
+    mots: [odeur de gaz, fuite de gaz, coupure de gaz, grdf]
+    sources: [grdf-urgence, sp-numeros-urgence]
+  - id: electricite
+    nom: Une panne de courant dans la rue ou le quartier
+    groupe: reseaux
+    qui: numero
+    numero: { tel: "09 72 67 50 {dep}", dit: "Dépannage d'Enedis, jour et nuit, appel non surtaxé", sauf: ["2A", "2B", "971", "972", "973", "974", "976"] }
+    defaut: Enedis, au 09 72 67 50 suivi du numéro du département
+    aussi: Quelques communes ont une régie d'électricité à la place d'Enedis, et la Corse et l'outre-mer un autre gestionnaire. Le numéro de dépannage est sur votre facture.
+    mots: [panne de courant, panne d electricite, coupure de courant, coupure d electricite, enedis, compteur electrique]
+    sources: [enedis-depannage]
+  - id: cable
+    nom: Un câble tombé, un poteau cassé
+    groupe: reseaux
+    qui: numero
+    numero: { tel: "09 72 67 50 {dep}", dit: "Dépannage d'Enedis, si le câble peut être électrique", sauf: ["2A", "2B", "971", "972", "973", "974", "976"] }
+    defaut: Enedis si le câble peut être électrique, Orange s'il est téléphonique
+    aussi: "N'approchez pas et ne touchez à rien : le câble peut être sous tension. S'il barre la route ou menace quelqu'un, le 18 ou le 112."
+    liens: [{ texte: "Signaler à Orange un poteau ou un câble téléphonique", lien: "https://dommages-reseaux.orange.fr/" }]
+    mots: [cable, cable tombe, poteau, poteau telephonique, ligne electrique]
+    sources: [enedis-depannage, orange-dommages, sp-numeros-urgence]
+  - id: eau
+    nom: Une fuite d'eau dans la rue, plus d'eau au robinet, une eau trouble
+    groupe: eau
+    qui: eau-potable
+    defaut: Le service de l'eau, tenu par la commune, l'intercommunalité ou un syndicat
+    aussi: Le numéro du service est aussi sur votre facture. Une fuite sur votre propre installation, c'est à vous de la faire réparer.
+    liens: [{ texte: "Contester une facture d'eau", lien: /n/contester-facture-eau }]
+    mots: [fuite d eau, coupure d eau, eau trouble, plus d eau, canalisation]
+    sources: [sp-facture-eau]
+  - id: egout
+    nom: Un égout bouché ou qui déborde
+    groupe: eau
+    qui: assainissement
+    defaut: Le service d'assainissement, tenu par la commune, l'intercommunalité ou un syndicat
+    mots: [egout bouche, egout qui deborde, odeur d egout]
+  - id: route
+    nom: Un trou dans la chaussée, un panneau abîmé
+    groupe: rue
+    qui: voirie-communale
+    departement: true
+    defaut: La mairie pour une rue ou un chemin communal
+    aussi: Une route numérotée « D » est entretenue par le département, une route « N » par l'État.
+    mots: [trou, chaussee, panneau casse, route abimee, nid de poule]
+    sources: [cvr-l141-8, cvr-l131-2]
+  - id: lampadaire
+    nom: Un lampadaire en panne
+    groupe: rue
+    qui: mairie
+    defaut: La mairie
+    aussi: L'entretien est parfois confié à un syndicat d'énergie ou à une entreprise ; la mairie transmet.
+    mots: [lampadaire, eclairage public, lumiere de rue, reverbere]
+    sources: [cgct-l2212-2]
+  - id: poubelles
+    nom: Une poubelle pas ramassée, un bac cassé
+    groupe: rue
+    qui: dechets-menagers
+    defaut: Le service des déchets, tenu par l'intercommunalité ou un syndicat
+    mots: [poubelle pas ramassee, bac casse, ramassage des ordures, calendrier de collecte]
+  - id: depot-sauvage
+    nom: Un dépôt sauvage de déchets
+    groupe: rue
+    qui: mairie
+    defaut: La mairie
+    aussi: C'est le maire qui peut contraindre l'auteur à nettoyer, ou le président de l'intercommunalité s'il lui a transmis ce pouvoir.
+    mots: [depot sauvage, decharge sauvage, gravats, dechets abandonnes]
+    sources: [ecologie-depots-illegaux]
+  - id: vehicule-abandonne
+    nom: Une voiture abandonnée
+    groupe: rue
+    qui: mairie
+    defaut: La mairie
+    aussi: Le maire et la police peuvent la faire enlever par la fourrière. Notez la plaque et l'emplacement exact.
+    mots: [voiture abandonnee, voiture ventouse, epave, vehicule abandonne]
+    sources: [sp-fourriere]
+  - id: animal
+    nom: Un animal errant, blessé ou mort
+    groupe: rue
+    qui: mairie
+    defaut: La mairie, qui a la charge des animaux errants sur la commune
+    departement: true
+    aussi: Si la mairie ne répond pas pour un animal errant, appelez le commissariat ou la gendarmerie. Un animal mort au bord d'une route départementale relève du département.
+    mots: [chien errant, chat errant, animal errant, animal mort, fourriere, animal perdu]
+    sources: [sp-animal-errant, sp-animal-mort]
+  - id: bruit
+    nom: Un voisin bruyant
+    groupe: voisins
+    qui: mairie
+    defaut: La mairie, si en parler avec le voisin n'a rien changé
+    aussi: Pendant le bruit, la police ou la gendarmerie peuvent venir le constater et mettre une amende.
+    liens: [{ texte: "Saisir le conciliateur de justice, gratuitement", lien: /n/saisir-le-conciliateur }]
+    mots: [bruit, tapage, tapage nocturne, voisin bruyant, conflit de voisinage]
+    sources: [sp-bruits-voisinage]
+  - id: travaux-voisin
+    nom: Des travaux chez un voisin, sans panneau d'autorisation
+    groupe: voisins
+    qui: delivrance-autorisation-urbanisme
+    defaut: La mairie, qui dit si une autorisation a été donnée
+    liens: [{ texte: "Quels travaux demandent une autorisation", lien: /simulateurs/autorisation }]
+    mots: [travaux du voisin, construction illegale, permis du voisin]
+  - id: logement-indigne
+    nom: Un logement insalubre ou dangereux
+    groupe: logement
+    qui: numero
+    numero: { tel: "0 806 706 806", dit: "Info logement indigne, prix d'un appel local" }
+    defaut: Le numéro national Info logement indigne
+    aussi: Un conseiller vous dit quoi faire et qui saisir. Prévenez aussi la mairie si quelqu'un est en danger.
+    mots: [logement insalubre, logement indigne, moisissure, marchand de sommeil, immeuble dangereux]
+    sources: [sp-logement-indigne]
+  - id: difficultes
+    nom: Une facture ou un loyer impossible à payer
+    groupe: logement
+    qui: aide-sociale-communale
+    defaut: Le centre communal d'action sociale, ou la mairie
+    liens: [{ texte: "Demander de l'aide au CCAS", lien: /n/demander-aide-ccas }]
+    mots: [impaye, facture impayee, loyer impaye, dette, aide d urgence]
+    sources: [casf-l123-5]
+  - id: ecole
+    nom: Un problème de bâtiment, de cantine ou de garderie à l'école
+    groupe: ecole
+    qui: ecoles-primaires
+    defaut: La mairie pour l'école maternelle et élémentaire
+    departement: true
+    aussi: Le collège relève du département, le lycée de la région. Les cours et les enseignants relèvent de l'Éducation nationale.
+    mots: [chauffage de l ecole, toiture de l ecole, garderie]
+  - id: car-scolaire
+    nom: Un car scolaire en retard ou qui ne passe pas
+    groupe: ecole
+    qui: organisation-mobilite
+    defaut: La région ou l'intercommunalité, selon le trajet
+    aussi: Un trajet qui sort du territoire de l'intercommunalité relève en général de la région. Le numéro à appeler est le plus souvent sur la carte de transport.
+    liens: [{ texte: "Inscrire un enfant au transport scolaire", lien: /n/inscrire-au-transport-scolaire }]
+    mots: [car scolaire en retard, bus scolaire, car absent]
+    sources: [ct-l3111-7]

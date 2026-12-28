@@ -9,6 +9,7 @@ import { parse } from 'yaml';
 import type { Sujet } from '../client/recherche-sujets.ts';
 import { chargerGraphe } from './graphe.ts';
 import { ancreDuMot } from './glossaire.ts';
+import { problemes } from './problemes.ts';
 import { construireReseau } from './reseau.ts';
 import { plierMot } from './synonymes.ts';
 
@@ -42,6 +43,7 @@ export function sujetsDuSite(racine = process.cwd()): Sujet[] {
     const mots = [...(n.court !== n.nom ? [n.court] : []), ...(f.noeuds[n.id] ?? [])];
     liste.push([n.nom, GENRE_NOEUD[n.type], `/n/${n.id}`, n.banatic?.length ? `exerce-${n.id}` : '', mots.join('|')]);
   }
+  for (const p of problemes(racine)) liste.push([p.nom, 'probleme', `/qui-appeler#${p.id}`, '', p.mots.join('|')]);
   for (const s of chargerGraphe().sigles.values()) {
     liste.push([`${s.sigle} — ${s.developpe}`, 'sigle', `/glossaire#${s.sigle.toLowerCase()}`, '', s.sigle]);
   }

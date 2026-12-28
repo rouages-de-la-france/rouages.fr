@@ -106,6 +106,8 @@ function attendreAbsent(requete: string, code: string, pourquoi: string) {
 
 attendreLien('poubelle', '/commune/03165#exerce-dechets-menagers', LE_MAYET, 'la commune est connue : droit à la réponse locale');
 attendreLien('qui ramasse mes poubelles ?', '/commune/03165#exerce-dechets-menagers', LE_MAYET, 'une question entière se comprend');
+attendreLien('lampadaire en panne', '/qui-appeler#lampadaire', LE_MAYET, 'un problème mène à qui appeler');
+attendreLien('nid de poule', '/qui-appeler#route', null, 'même sans commune choisie');
 attendreLien('poubelles', '/n/dechets-menagers', null, 'sans commune choisie : la fiche, qui la demande');
 attendreLien('cantine', '/chez-moi?sujet=cantines', null, 'une rubrique sans fiche : choisir sa commune d’abord');
 attendreLien('Permis de construire', '/n/permis-de-construire', null, 'la démarche avant la compétence');

@@ -15,6 +15,48 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: qui-appeler
+  date: 2026-12-28
+  genre: page
+  titre: J’ai un problème, qui appeler ?
+  texte: >-
+    Un lampadaire en panne, une fuite d’eau dans la rue, une poubelle pas ramassée : une
+    page part de la situation et donne, pour votre commune, le service qui s’en occupe et
+    son numéro.
+  lien: /qui-appeler
+- id: age-des-donnees
+  date: 2026-12-28
+  genre: page
+  titre: L’âge des chiffres se voit
+  texte: >-
+    Quand un chiffre a quatre ans ou plus, ou quand sa source n’a pas pu être relue à la
+    dernière mise à jour, le bouton « Sources » du bloc le dit sans qu’on l’ouvre.
+  lien: /commune/03165#agriculture
+- id: jeu-blasons
+  date: 2026-12-28
+  genre: page
+  titre: À quelle commune est ce blason ?
+  texte: >-
+    Un nouveau jeu : cinq blasons de chez vous, quatre communes à chaque fois. Les blasons
+    sont aussi sur la fiche à imprimer et en tête de la comparaison de communes.
+  lien: /jeux/blasons
+- id: telephones-syndicats
+  date: 2026-12-28
+  genre: donnees
+  titre: Le téléphone des syndicats, confronté à leurs avis de marché
+  texte: >-
+    Le numéro qu’un syndicat a déclaré au registre national peut être ancien. Le site le
+    compare maintenant à celui que le syndicat donne dans ses avis de marché : il dit si
+    c’est le même, montre l’autre s’il diffère, avec sa date, et en ajoute 110 qui manquaient.
+  lien: /commune/03165#qui-exerce
+- id: glossaire-budget
+  date: 2026-12-28
+  genre: page
+  titre: Cinq mots de plus au glossaire
+  texte: >-
+    Section de fonctionnement, section d’investissement, fiscalité propre, arrêté municipal
+    et droit de préemption sont expliqués, dans les pages où ils apparaissent et au glossaire.
+  lien: /glossaire
 - id: blasons
   date: 2026-12-28
   genre: donnees

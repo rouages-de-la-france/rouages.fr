@@ -2,10 +2,44 @@
  * Pourquoi une source a refusé, contre un petit serveur local qui rejoue les
  * réponses du 26 décembre 2026 ; et l'édition de Sitadel à demander.
  */
+import { readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { direErreur, lireJsonDe, lireObstinement, raisonDuRefus } from './refus.ts';
 import { editionLisible } from './logements-emettre.ts';
+import { meilleurAvis, numeroFixe, telephonesDeLAvis } from './boamp-telephones.ts';
+import { collecteReliee, reperes } from '../src/modele/fraicheur.ts';
+import type { Ingestion } from '../src/modele/versions.ts';
+
+/** Les collectes dont l'échec ne se dit que sur /methode et /sources : pas de paragraphe de source à elles. */
+const SANS_BLOC: string[] = [
+  'Délibérations',
+  'Subventions',
+  'Déclarations des élus (HATVP)',
+  'Cantons des communes (COG de l’INSEE)',
+  'Autorités de la mobilité',
+  'Indices de l’INSEE (IRL, prix des logements anciens)',
+  'Déflateurs de l’INSEE (IPC, prix du PIB)',
+  'DPE des maisons',
+  'Banc d’essai de l’estimation',
+  'Circonscriptions législatives',
+  'Budget de l’État',
+  'Budget voté et exécuté',
+  'Budget voté et exécuté, par programme',
+  'Budget exécuté, par action, depuis 2010',
+  'Dépense publique par fonction',
+  'Performance des programmes',
+  'Voirie de la DGF',
+  'Blasons',
+  'Trajets de covoiturage',
+  'Contours des communes',
+  'Groupes d’action locale LEADER',
+  'Zones à faibles émissions',
+  'Patrimoine mondial',
+  'Délibérations lues dans les PDF des communes',
+  'Habitants à distance',
+  'Proximité',
+];
 
 const VERT = '\x1b[32m', ROUGE = '\x1b[31m', RAZ = '\x1b[0m';
 let echecs = 0;
@@ -77,6 +111,37 @@ attendre('avant la diffusion, l’édition précédente', editionLisible(FICHE, 
 attendre('après la diffusion, la nouvelle', editionLisible(FICHE, new Date('2026-12-30T08:00:00Z')), '2026-12');
 attendre('sans édition précédente connue, aucun choix', editionLisible({ ...FICHE, next_millesime_href: undefined }, new Date('2026-12-26T12:00:00Z')), null);
 attendre('une fiche qui a changé de forme, aucun choix', editionLisible({}), null);
+
+// Ce que le lecteur en voit : le repère de l'encadré « Sources » (src/modele/fraicheur.ts).
+const LUE = (...e: string[]): Ingestion => ({ nature: 'complete', fin: new Date('2026-12-27T01:20:00Z'), debut: null, echecs: e });
+const RISQUES = 'D’après GASPAR , la base du ministère de la Transition écologique (2026-11-02).';
+attendre('un bloc dont la source n’a pas été relue le dit', reperes(RISQUES, LUE('GASPAR indisponible : les risques restent ceux de l’ingestion précédente.')).map((r) => r.court), ['Pas relu à la dernière mise à jour']);
+attendre('un autre bloc ne le dit pas', reperes('D’après la base Mérimée du ministère de la Culture', LUE('GASPAR indisponible')).length, 0);
+attendre('un chiffre de 2020 est signalé', reperes('D’après le recensement agricole 2020 du service statistique', LUE()).map((r) => r.court), ['Chiffres de 2020']);
+attendre('un chiffre de 2023 ne l’est pas', reperes('D’après le recensement de l’INSEE, table « logements ». Le millésime 2023 combine', LUE()).length, 0);
+{
+  // Une collecte que l'ingestion lance sans bloc relié resterait muette pour le lecteur.
+  const lancees = [...readFileSync('scripts/ingerer-territoires.ts', 'utf8').matchAll(/tenter(?:<[^>]*>)?\(\s*'([^']+)'/g)].map((m) => m[1]);
+  attendre('chaque collecte est reliée à un bloc, ou dite sans bloc', lancees.filter((n) => !collecteReliee(n) && !SANS_BLOC.includes(n)), []);
+}
+
+// Le téléphone d'un syndicat dans ses avis de marché (boamp-telephones.ts).
+attendre('un numéro international', numeroFixe('+33 (0)4 70 45 51 67'), '04 70 45 51 67');
+attendre('un mobile n’est pas repris', numeroFixe('06 12 34 56 78'), '');
+attendre('un numéro incomplet non plus', numeroFixe('04 70 45'), '');
+const organisation = (id: string, siret: string, tel: string) => ({
+  'efac:Company': { 'cac:PartyIdentification': { 'cbc:ID': { '#text': id } }, 'cac:PartyLegalEntity': { 'cbc:CompanyID': siret }, 'cac:Contact': { 'cbc:Telephone': tel } },
+});
+const AVIS = JSON.stringify({ EFORMS: { ContractNotice: {
+  'cac:ContractingParty': { 'cac:Party': { 'cac:PartyIdentification': { 'cbc:ID': 'ORG-0001' } } },
+  'ext:UBLExtensions': { 'ext:UBLExtension': { 'ext:ExtensionContent': { 'efext:EformsExtension': { 'efac:Organizations': { 'efac:Organization': [
+    organisation('ORG-0001', '250300000 00010', '+33470455167'), organisation('ORG-0002', '17630000000011', '0473146100'),
+  ] } } } } },
+} } });
+attendre('l’acheteur seul, pas le tribunal', telephonesDeLAvis(AVIS), [['250300000', '04 70 45 51 67']]);
+attendre('un avis illisible', telephonesDeLAvis('{'), []);
+attendre('l’avis qui confirme passe devant un plus récent', meilleurAvis([['04 70 00 00 00', '2026-10-01', 'b'], ['04 70 45 51 67', '2025-10-01', 'a']], '04 70 45 51 67')?.[2], 'a');
+attendre('à défaut, le plus récent', meilleurAvis([['04 70 00 00 01', '2025-10-01', 'a'], ['04 70 00 00 00', '2026-10-01', 'b']], '')?.[2], 'b');
 
 console.log(echecs === 0 ? `\n${VERT}Refus conformes.${RAZ}` : `\n${ROUGE}${echecs} règle(s) ne tiennent plus.${RAZ}`);
 process.exit(echecs === 0 ? 0 : 1);

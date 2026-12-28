@@ -19,6 +19,19 @@ function balise<K extends keyof HTMLElementTagNameMap>(nom: K, classe: string, .
   e.append(...contenu);
   return e;
 }
+/** Le blason, et sous la fiche son crédit : la licence demande l'auteur. */
+function leBlason(doc: Document): { image: HTMLImageElement; credit: HTMLElement } | null {
+  const i = doc.querySelector<HTMLImageElement>('.titre-blason > img');
+  const c = doc.querySelector('.credit-blason');
+  if (!i || !c) return null;
+  const image = document.createElement('img');
+  image.src = i.getAttribute('src')!;
+  image.alt = i.alt;
+  image.height = 64;
+  const credit = c.cloneNode(true) as HTMLElement;
+  credit.querySelector('.blasonnement')?.remove();
+  return { image, credit: balise('p', '', ...[...credit.childNodes].map((n) => document.importNode(n, true))) };
+}
 /** Le texte d'un élément, sans les liens « la situer sur… » ni les blancs du HTML. */
 const texte = (e: Element | null | undefined) => (e?.textContent ?? '').replace(/[ \n\t]+/g, ' ').trim();
 const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -90,14 +103,19 @@ async function montrer(c: CommuneBreve) {
   }
   if (mienne !== demande) return;
   etat.textContent = '';
+  const blason = leBlason(doc);
   const jour = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
   fiche.replaceChildren(
-    balise('header', 'fiche-tete', balise('h2', '', c.nom), balise('p', '', `${c.depNom} · code postal ${c.cp} · ${c.population.toLocaleString('fr-FR')} habitants`)),
+    balise('header', 'fiche-tete',
+      ...(blason ? [blason.image] : []),
+      balise('div', '', balise('h2', '', c.nom), balise('p', '', `${c.depNom} · code postal ${c.cp} · ${c.population.toLocaleString('fr-FR')} habitants`)),
+    ),
     ...[laMairie(doc), lEssentiel(doc), quiExerce(doc)].filter((x): x is HTMLElement => !!x),
     // Pas un `footer` : l'impression retire celui du site.
     balise('div', 'fiche-pied',
       balise('p', '', `Le détail, les sources et les dates de chaque chiffre : `, balise('strong', '', `rouages.fr/commune/${c.code}`)),
       balise('p', '', `Rouages.fr rassemble des données publiques ; ce n’est pas un site de l’administration. Fiche éditée le ${jour}. Une erreur ? rouages.fr/signaler`),
+      ...(blason ? [blason.credit] : []),
     ),
   );
   fiche.hidden = false;
