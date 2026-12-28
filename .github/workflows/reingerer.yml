@@ -134,6 +134,16 @@ jobs:
           fi
           # Ce qui a bougé, jeu par jeu, contre l'état d'avant (`HEAD`) : à comparer avant le commit.
           npx tsx scripts/comparer-reingestion.ts HEAD > comparaison.md || echo "La comparaison a échoué : voir le journal." > comparaison.md
+          # Ce que l'inventaire connaît et qui n'est plus là, et les réponses connues des communes témoins. Ils
+          # n'arrêtent pas ce job : la PR s'ouvre en le disant, et c'est sa CI qui échoue et empêche la fusion.
+          npx tsx scripts/verifier-presence.ts --markdown > presence.md || echo "::warning::Des données ont disparu, ou l'inventaire n'a pas pu être lu : voir la PR."
+          [ -s presence.md ] || echo "Le contrôle de présence a échoué : voir le journal." > presence.md
+          npx tsx scripts/verifier-communes-temoins.ts > temoins.log || {
+            printf '\n**Une réponse connue a changé dans une commune témoin :**\n\n'
+            sed 's/\x1b\[[0-9;]*m//g' temoins.log > temoins-brut.log
+            grep '^ÉCHEC' temoins-brut.log | sed 's/^ÉCHEC */- /'
+            grep -q '^ÉCHEC' temoins-brut.log || echo "- le contrôle n'a pas abouti : voir le journal."
+          } >> presence.md
           jour=$(date -u +%Y-%m-%d)
           branche="reingestion/$jour-${GITHUB_RUN_ID}"
           git config user.name  "github-actions[bot]"
@@ -159,6 +169,10 @@ jobs:
             else
               echo "Aucune collecte en échec."
             fi
+            echo
+            echo "## Ce qui manque"
+            echo
+            cat presence.md
             echo
             echo "## Ce qui a bougé"
             echo
@@ -201,5 +215,6 @@ jobs:
             ingestion.log
             echecs.txt
             comparaison.md
+            presence.md
           if-no-files-found: ignore
           retention-days: 14

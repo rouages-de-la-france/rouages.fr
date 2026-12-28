@@ -963,6 +963,13 @@ async function principal() {
   const collecteDechets = await tenter('Collecte des déchets', () => collecterCollecteDechets(lireJson, grise));
   if (collecteDechets) grise(`${ecrireCollecteDechets(SORTIE, collecteDechets)} départements de collecte des déchets écrits.`);
 
+  // Qui organise les transports de chaque commune (liste des AOM, Cerema).
+  const { collecterMobilite, ecrireMobilite } = await import('./mobilite-emettre.ts');
+  const mobilite = await tenter('Autorités de la mobilité', () =>
+    collecterMobilite(enCache('Cerema — autorités organisatrices de la mobilité (6 Mo)'), lireJson, CACHE, grise),
+  );
+  if (mobilite) grise(`${ecrireMobilite(SORTIE, mobilite)} départements d’autorités de la mobilité écrits.`);
+
   // Les déchèteries, et qui les exploite (SINOE, ADEME).
   const { collecterDecheteries, ecrireDecheteries } = await import('./decheteries-emettre.ts');
   const decheteries = await tenter('Déchèteries', () =>

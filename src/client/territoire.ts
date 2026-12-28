@@ -18,6 +18,8 @@ import {
   resumerVerdict,
   verdictDe,
   type StructureExercante,
+  type MobiliteDep,
+  type TransfertPartiel,
   type Verdict,
 } from '../modele/verdict.ts';
 
@@ -65,6 +67,8 @@ let meta: {
   reserves?: Record<string, string>;
   /** Compétence -> échelon qui répond quand personne ne s'en est saisi. */
   aDefaut?: Record<string, 'region' | 'departement' | 'etat'>;
+  /** Compétence -> ce que le registre ne dit pas de la part transférée. */
+  partiels?: Record<string, TransfertPartiel>;
   /** Département -> nom de sa région. */
   regions?: Record<string, string>;
   maj: string;
@@ -81,6 +85,7 @@ type DepStructure = {
 
 const departements = new Map<string, unknown>();
 const eauDep = new Map<string, EauDep | null>();
+const mobiliteDep = new Map<string, MobiliteDep | null>();
 
 async function json<T>(url: string): Promise<T> {
   const r = await fetch(url);
@@ -142,15 +147,17 @@ async function chargerNomsDep(): Promise<Record<string, string>> {
 export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
   meta ??= await json(`${BASE}/meta.json`);
   if (!eauDep.has(commune.dep)) {
-    // Les deux fichiers en parallèle : ils concernent le même département et
+    // Les trois fichiers en parallèle : ils concernent le même département et
     // arrivent ensemble, plutôt que l'un après l'autre. La structure est
     // peut-être déjà là, si `trouverParCode` l'a chargée.
-    const [structure, eau] = await Promise.all([
+    const [structure, eau, mobilite] = await Promise.all([
       departements.get(commune.dep) ?? json(`${BASE}/dep/${commune.dep}.json`),
       json<EauDep>(`${BASE}/dep/${commune.dep}-eau.json`).catch(() => null),
+      json<MobiliteDep>(`${BASE}/dep/${commune.dep}-mobilite.json`).catch(() => null),
     ]);
     departements.set(commune.dep, structure);
     eauDep.set(commune.dep, eau);
+    mobiliteDep.set(commune.dep, mobilite);
   }
   const dep = departements.get(commune.dep) as DepStructure;
   const ligne = dep.c.find((c) => c[0] === commune.code);
@@ -183,6 +190,11 @@ export async function resoudre(commune: CommuneBreve): Promise<Territoire> {
     verdictDe({
       exercants: parCompetence.get(competence) ?? [],
       structures,
+      commune: commune.code,
+      dep: commune.dep,
+      competence,
+      partiel: meta!.partiels?.[competence],
+      mobilite: mobiliteDep.get(commune.dep),
       obligatoirePour: meta!.obligatoires?.[competence] ?? [],
       aDefaut: meta!.aDefaut?.[competence],
       region: meta!.regions?.[commune.dep],

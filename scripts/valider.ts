@@ -377,7 +377,7 @@ for (const [id, p] of g.processus) controlerFraicheur('processus', id, p);
  * contenu est juste, la validation passe, et le panneau affiche l'ancien
  * texte. On l'a vécu en écrivant la réserve du cimetière.
  *
- * Trois champs seulement sont recopiés dans meta.json, et ce sont eux qu'on
+ * Quatre champs seulement sont recopiés dans meta.json, et ce sont eux qu'on
  * compare. Les autres — couverture, natures, découpage — sont des mesures
  * faites sur la donnée, pas du contenu : elles ne peuvent pas diverger d'une
  * source qu'on tiendrait à jour ici.
@@ -388,6 +388,7 @@ if (existsSync(META)) {
     obligatoires?: Record<string, string[]>;
     reserves?: Record<string, string>;
     aDefaut?: Record<string, string>;
+    partiels?: Record<string, unknown>;
   };
   const comp = [...g.competences.values()];
   const attendu = {
@@ -396,8 +397,9 @@ if (existsSync(META)) {
     ),
     reserves: Object.fromEntries(comp.filter((c) => c.reserve).map((c) => [c.id, c.reserve])),
     aDefaut: Object.fromEntries(comp.filter((c) => c.a_defaut).map((c) => [c.id, c.a_defaut])),
+    partiels: Object.fromEntries(comp.filter((c) => c.transfert_partiel).map((c) => [c.id, c.transfert_partiel])),
   };
-  for (const champ of ['obligatoires', 'reserves', 'aDefaut'] as const) {
+  for (const champ of ['obligatoires', 'reserves', 'aDefaut', 'partiels'] as const) {
     const ici = JSON.stringify(attendu[champ]);
     const la = JSON.stringify(meta[champ] ?? {});
     if (ici !== la) {

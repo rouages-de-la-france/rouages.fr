@@ -248,6 +248,20 @@ export const Competence = z.object({
    */
   reserve: z.string().min(20).max(400).optional(),
   /**
+   * Ce que le registre laisse dans l'ombre quand il déclare la compétence
+   * transférée : quelle part l'a été.
+   *
+   * Une communauté n'exerce la voirie, les équipements, les écoles ou l'action
+   * sociale que pour ce que son conseil a déclaré « d'intérêt communautaire »
+   * (articles L. 5214-16, L. 5215-20 et L. 5217-2 du CGCT). BANATIC dit la
+   * déclaration, pas son contenu : la réponse nomme donc la commune et la
+   * structure, et envoie d'abord à la mairie. `sauf` liste les natures
+   * d'intercommunalité auxquelles la loi donne la compétence entière.
+   */
+  transfert_partiel: z
+    .object({ texte: z.string().min(20).max(300), sauf: z.array(z.enum(NATURES_FISCALITE_PROPRE)).default([]) })
+    .optional(),
+  /**
    * L'échelon auquel la loi confie cette compétence quand personne d'autre ne
    * s'en est saisi.
    *

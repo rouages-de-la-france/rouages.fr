@@ -24,7 +24,7 @@ export const getStaticPaths: GetStaticPaths = () => {
   return deps.map((dep) => ({ params: { dep } }));
 };
 
-type Reponse = [number, 'T' | 'L' | 'C' | 'R' | 'D' | 'E', ...number[]];
+type Reponse = [number, 'T' | 'M' | 'L' | 'C' | 'R' | 'D' | 'E', ...number[]];
 
 export const GET: APIRoute = ({ params }) => {
   const dep = params.dep!;
@@ -60,7 +60,9 @@ export const GET: APIRoute = ({ params }) => {
       if (i === undefined) continue;
       if (v.etat === 'transferee' || v.etat === 'transferee-par-loi') {
         reponses.push([i, v.etat === 'transferee' ? 'T' : 'L', ...v.structures.map(groupement)]);
-      } else if (v.etat === 'a-defaut') reponses.push([i, v.echelon === 'region' ? 'R' : v.echelon === 'departement' ? 'D' : 'E']);
+      } else if (v.etat === 'selon-source') reponses.push([i, 'M', ...v.structures.map(groupement)]);
+      // Une compétence partagée n'a pas une seule bonne réponse, et les pompiers ne sont dans aucun des choix : pas de question.
+      else if (v.etat === 'a-defaut') reponses.push([i, v.echelon === 'region' ? 'R' : v.echelon === 'departement' ? 'D' : 'E']);
       else if (v.etat === 'communale') reponses.push([i, 'C']);
     }
     if (reponses.length >= 5) c[commune.code] = [commune.nom, fp ? groupement(fp) : -1, autres, reponses];

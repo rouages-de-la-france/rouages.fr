@@ -22,6 +22,8 @@ competences:
     # cette rubrique (19 dans le Cher en décembre 2026). Sans elle, ils
     # disparaissent des pages de leurs communes alors qu'ils existent toujours.
     banatic: ["5010", "7584"]
+    transfert_partiel:
+      texte: "Une intercommunalité ou un syndicat peut n'avoir reçu que certaines écoles ; le registre ne dit pas lesquelles. L'inscription se demande à la mairie."
     liens: [code-education, vp-competences, od-annuaire-education]
     verifie_le: 2026-09-05
     confiance: etabli
@@ -61,6 +63,9 @@ competences:
     resume: "Rues et chemins communaux. Les routes départementales et nationales relèvent d'autres gestionnaires, même en traversée de bourg."
     partagee_avec: [departement]
     banatic: ["6040"]
+    transfert_partiel:
+      texte: "Une intercommunalité n'entretient que les voies que son conseil a déclarées d'intérêt communautaire ; le registre ne dit pas lesquelles. Pour un trou dans la chaussée, la mairie vous dira qui intervient."
+      sauf: [CU, METRO, MET69]
     liens: [cgct, cl-gouv]
     verifie_le: 2026-09-05
     confiance: etabli
@@ -99,6 +104,8 @@ competences:
     resume: "Le maire signe, au nom de la commune si elle a un document d'urbanisme, au nom de l'État sinon."
     partagee_avec: [abf, prefet]
     banatic: ["5530"]
+    transfert_partiel:
+      texte: "Quel que soit celui qui décide, la demande de permis se dépose à la mairie de la commune des travaux."
     # Seuls 2 à 4 % des intercommunalités déclarent ce transfert, parce que le
     # mécanisme réel n'en est pas un : l'instruction se mutualise par
     # convention de service commun, et une convention n'entre pas au registre.
@@ -527,6 +534,8 @@ competences:
     resume: "Secours d'urgence, domiciliation, accompagnement : l'échelon communal de l'action sociale."
     partagee_avec: [commune, departement]
     banatic: ["3025"]
+    transfert_partiel:
+      texte: "Une intercommunalité n'exerce que l'action sociale que son conseil a déclarée d'intérêt communautaire ; le registre ne dit pas laquelle. Pour demander une aide, commencez par la mairie."
     liens: [wp-ccas, code-action-sociale, unccas, casf-l123-4]
     verifie_le: 2026-09-22
     confiance: etabli
@@ -561,6 +570,7 @@ competences:
     resume: "Le réseau appartient aux collectivités, qui en concèdent l'exploitation. La commune n'est donc pas seule maîtresse de ses poteaux."
     partagee_avec: [enedis, commune, etat]
     banatic: ["1005"]
+    reserve: "Pour une panne, ce n'est pas cette structure qu'il faut appeler, mais le gestionnaire du réseau : Enedis dans la plupart des communes, une entreprise locale ailleurs. Son numéro de dépannage figure sur votre facture d'électricité."
     liens: [code-energie, wp-concession-electricite, fnccr, od-reseaux-energies, cen-l322-4]
     verifie_le: 2026-09-22
     confiance: etabli
@@ -583,7 +593,7 @@ competences:
     # La commune n'est jamais la réponse : c'est ce que le site répondait.
     obligatoire_pour: [CA, CU, METRO, MET69]
     a_defaut: region
-    liens: [code-transports, wp-aom, vp-mobilite, od-transport]
+    liens: [od-aom-cerema, code-transports, wp-aom, vp-mobilite, od-transport]
     verifie_le: 2026-09-11
     confiance: etabli
 
@@ -975,6 +985,8 @@ competences:
     resume: "Bibliothèque, école de musique, salle de spectacle : rien de tout cela n'est obligatoire, et c'est pourtant le service culturel le plus proche de chez soi."
     partagee_avec: [epci, departement, region, etat]
     banatic: ["5035"]
+    transfert_partiel:
+      texte: "Le registre ne dit pas quelles activités ont été confiées à l'intercommunalité ou au syndicat."
     reserve: "La culture est une compétence partagée : commune, département, région et État peuvent intervenir sur le même équipement. La réponse ci-dessus dit qui l'exerce localement, pas qui le finance."
     liens: [wp-bibliotheque-municipale, culture-gouv, cgct-l1111-4, code-patrimoine]
     verifie_le: 2026-09-12
@@ -987,6 +999,8 @@ competences:
     resume: "Subventions aux clubs, créneaux dans les salles, écoles municipales de sport : la commune décide de ce qu'elle soutient, sans y être tenue."
     partagee_avec: [epci, departement, region, etat]
     banatic: ["5040"]
+    transfert_partiel:
+      texte: "Le registre ne dit pas quelles activités ont été confiées à l'intercommunalité ou au syndicat."
     reserve: "Le sport est une compétence partagée : les quatre échelons peuvent subventionner le même club. La réponse ci-dessus dit qui exerce la compétence, pas d'où vient l'argent d'une association donnée."
     liens: [wp-equipement-sportif, sports-gouv, cgct-l1111-4, code-sport]
     verifie_le: 2026-09-12
@@ -999,6 +1013,8 @@ competences:
     resume: "Gymnase, piscine, médiathèque, salle polyvalente : les bâtir est une décision, les faire fonctionner est une dépense annuelle — et c'est la seconde qui pèse."
     partagee_avec: [epci, departement, region]
     banatic: ["5000"]
+    transfert_partiel:
+      texte: "Une intercommunalité ne gère que les équipements que son conseil a déclarés d'intérêt communautaire ou métropolitain ; le registre ne dit pas lesquels."
     liens: [wp-equipement-sportif, od-equipements-sportifs, cgct-l1111-4, od-bpe]
     verifie_le: 2026-09-12
     confiance: etabli
@@ -1017,6 +1033,8 @@ competences:
     resume: "Chaque commune doit disposer d'un cimetière, et à partir de 2 000 habitants d'un site cinéraire. Le conseil municipal en fixe le règlement et le prix des concessions."
     partagee_avec: [maire, epci]
     banatic: ["2500"]
+    transfert_partiel:
+      texte: "Pour une concession, la mairie vous dira de qui dépend le cimetière."
     # La Métropole du Grand Paris déclare bien ce code à BANATIC, et le site la
     # nomme donc pour Paris. En conclure qu'elle gère le Père-Lachaise serait
     # faux : déclarer la compétence n'est pas gérer chaque cimetière. C'est le
@@ -1036,6 +1054,7 @@ competences:
     resume: "Là où aucun opérateur privé ne déploie, une collectivité peut construire le réseau elle-même puis le confier à un exploitant : c'est ainsi qu'une grande partie de la fibre rurale existe."
     partagee_avec: [epci, departement, region, etat]
     banatic: ["7530"]
+    reserve: "Pour une ligne internet ou un raccordement à la fibre, c'est votre opérateur qu'il faut appeler. Le registre range aussi ici des syndicats qui s'occupent de l'informatique des mairies."
     liens: [wp-reseau-initiative-publique, arcep-connexion, od-arcep-cartes, cgct-l1425-1]
     verifie_le: 2026-09-12
     confiance: etabli

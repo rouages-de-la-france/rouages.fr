@@ -18,7 +18,7 @@ import { deliberationRetiree } from './retraits-deliberations.ts';
 import { annonceRetenue, type AnnonceFichier } from './retraits-entreprises.ts';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { verdictDe, type StructureExercante, type Verdict } from './verdict.ts';
+import { verdictDe, type MobiliteDep, type StructureExercante, type TransfertPartiel, type Verdict } from './verdict.ts';
 
 const BASE = join(process.cwd(), 'public', 'territoires');
 
@@ -37,6 +37,8 @@ interface Meta {
   obligatoires?: Record<string, string[]>;
   reserves?: Record<string, string>;
   aDefaut?: Record<string, 'region' | 'departement' | 'etat'>;
+  /** Compétence -> ce que le registre ne dit pas de la part transférée. */
+  partiels?: Record<string, TransfertPartiel>;
   regions?: Record<string, string>;
   /** Le code de la région de chaque département, tel que l'OFGL le publie : c'est lui qui nomme la page `/region/XX`. */
   codesRegion?: Record<string, string>;
@@ -198,6 +200,7 @@ export function communes(): CommuneIndex[] {
 }
 
 const cacheDep = new Map<string, DepStructure | null>();
+const cacheMobilite = new Map<string, MobiliteDep | null>();
 const cacheServices = new Map<string, ServicesDep | null>();
 const cacheElus = new Map<string, ElusDep | null>();
 const cacheEcoles = new Map<string, EcolesDep | null>();
@@ -596,6 +599,11 @@ export function verdictsCommune(
       verdictDe({
         exercants: structures.filter((s) => s.competences.includes(comp.id)),
         structures,
+        commune: c.code,
+        dep: c.dep,
+        competence: comp.id,
+        partiel: m.partiels?.[comp.id],
+        mobilite: enCache(cacheMobilite, c.dep, `dep/${c.dep}-mobilite.json`),
         obligatoirePour: m.obligatoires?.[comp.id] ?? [],
         aDefaut: m.aDefaut?.[comp.id],
         region: m.regions?.[c.dep],

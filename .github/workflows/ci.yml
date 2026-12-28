@@ -54,6 +54,8 @@ jobs:
         run: npm run verifier-marches
       - name: Les réponses connues du Mayet-de-Montagne, de Paris, de Lyon et de Marseille
         run: npm run verifier-communes-temoins
+      - name: Aucune donnée n'a disparu depuis l'inventaire
+        run: npm run verifier-presence
       - name: Liens venus des registres, en http(s) seulement
         run: npm run verifier-liens
       - name: Ressources data.gouv.fr choisies par leur titre, puis leur adresse

@@ -10,7 +10,7 @@ import { aLieu } from '../modele/signalement.ts';
 import { brancherChampLieu, quandLieu, resoudre, retenirLieu, type Lieu, type OptionsLieu } from './jeux-lieu.ts';
 import { brancherPartage, EMOJI, hasard, jourDuJeu, melanger, memoire, progression, type Resultat } from './jeux-commun.ts';
 
-type Genre = 'T' | 'L' | 'C' | 'R' | 'D' | 'E';
+type Genre = 'T' | 'M' | 'L' | 'C' | 'R' | 'D' | 'E';
 type Reponse = [number, Genre, ...number[]];
 type Fichier = {
   maj: string | null;
@@ -63,10 +63,11 @@ export function brancherJeuQui(): void {
       R: `La région${f.region ? ` — ${f.region}` : ''}`,
       E: 'L’État',
       T: '',
+      M: '',
       L: '',
     }[o];
   };
-  const justes = (r: Reponse): Option[] => (r[1] === 'T' || r[1] === 'L' ? (r.slice(2) as number[]) : [r[1]]);
+  const justes = (r: Reponse): Option[] => (r[1] === 'T' || r[1] === 'L' || r[1] === 'M' ? (r.slice(2) as number[]) : [r[1]]);
   const estJuste = (q: Question) => q.choix !== undefined && justes(q.reponse).includes(q.choix);
 
   const message = (texte: string) => {
@@ -136,6 +137,8 @@ export function brancherJeuQui(): void {
         return `${qui} : la commune le ${lui} a transféré, d’après le registre national BANATIC.`;
       case 'L':
         return `${qui} : la loi le ${lui} transfère de plein droit, que le registre l’enregistre ou non.`;
+      case 'M':
+        return `${qui} : d’après la liste nationale des autorités organisatrices de la mobilité, tenue par le Cerema.`;
       case 'C':
         return `${qui} : aucun transfert n’est déclaré au registre, la commune le garde.`;
       default:

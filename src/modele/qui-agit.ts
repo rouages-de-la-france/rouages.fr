@@ -10,7 +10,7 @@
  * Communauté et les déchets au SICTOM Sud-Allier, là où le registre nomme
  * cinq structures pour l'un et deux pour l'autre.
  */
-import { parDepartement } from './fiche-commune.ts';
+import { parDepartement, type CentresSociaux } from './fiche-commune.ts';
 import type { ServiceEau } from './service-eau.ts';
 
 interface StructureConnue {
@@ -25,8 +25,10 @@ export interface Acteur {
   nom: string;
   /** Le SIREN de la structure que la page connaît, vide si on ne l'a pas reconnue. */
   siren: string;
-  /** La commune rend le service elle-même. */
+  /** La commune rend le service elle-même, ou c'est la mairie qui y conduit. */
   commune: boolean;
+  /** Le nom à écrire quand « la commune » ne suffit pas : son centre d'action sociale. */
+  libelle?: string;
 }
 
 export interface QuiAgit {
@@ -86,6 +88,7 @@ export function quiAgit(
   structures: StructureConnue[],
   eau: ServiceEau | null,
   assainissement: { collectif: { collectivite: string; siren: string; mode: string; operateur: string }[]; exercices: Record<string, number> } | null,
+  centres: CentresSociaux | null = null,
 ): Map<string, QuiAgit> {
   const r = new Map<string, QuiAgit>();
   const acteur = (siren: string, nom: string, codes: readonly string[]) => reconnaitre(siren, nom, structures, c.nom, codes);
@@ -106,6 +109,21 @@ export function quiAgit(
       fait: 'gère les égouts et l’épuration',
       mode: assainissement.collectif.length === 1 ? enMode(s.mode, s.operateur) : '',
       source: `SISPEA, exercice ${assainissement.exercices.AC}`,
+    });
+  }
+  // Le centre communal d'action sociale d'abord, puis celui de l'intercommunalité :
+  // les comptes publiés disent qu'ils existent, le registre seulement qu'elle a déclaré la compétence.
+  if (centres) {
+    const ccas = centres.centres.some((x) => x.type === 'CCAS');
+    const cias = centres.centres.filter((x) => x.type === 'CIAS').map((x) => x.nom);
+    r.set('aide-sociale-communale', {
+      acteurs: [
+        { nom: c.nom, siren: '', commune: true, libelle: ccas ? 'le centre communal d’action sociale (CCAS)' : 'la commune' },
+        ...cias.map((nom) => ({ nom: `le centre intercommunal d’action sociale (${nom})`, siren: '', commune: false })),
+      ],
+      fait: 'accueille et aide les habitants en difficulté',
+      mode: '',
+      source: `les comptes publiés par ces centres, exercice ${Math.max(...centres.centres.map((x) => x.dernier))}`,
     });
   }
   const d = dechetsDep.get(c.dep)?.c[c.code];
