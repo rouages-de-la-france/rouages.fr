@@ -45,6 +45,10 @@ for (const l of d.contenu?.lignes ?? []) {
   if (der && der.nom === l.rubrique) der.lignes.push(l);
   else rubriques.push({ nom: l.rubrique, lignes: [l] });
 }
+// Un collaborateur qui a demandé à ne plus être nommé : sa ligne reste, sans
+// son nom (`src/modele/retraits-declarations.ts`).
+const RETRAIT = 'Nom retiré à sa demande';
+const intituleDe = (l: { rubrique: string; intitule: string }) => (l.rubrique === 'collaborateur' && !l.intitule ? RETRAIT : l.intitule);
 ---
 <span class="p-adjoint-naissance">
   {d.page ? <a href={d.page} target="_blank" rel="noopener">HATVP</a> : 'HATVP'}
@@ -69,7 +73,7 @@ for (const l of d.contenu?.lignes ?? []) {
         <ul>
           {r.lignes.map((l) => (
             <li>
-              <span>{[l.intitule, l.precision].filter(Boolean).join(' — ')}</span>
+              <span>{[intituleDe(l), l.precision].filter(Boolean).join(' — ')}</span>
               <span class="p-adjoint-naissance">{[l.periode, l.montant].filter(Boolean).join(' · ')}</span>
               {l.commentaire && <span class="p-adjoint-naissance p-declaration-commentaire">{`« ${l.commentaire} »`}</span>}
             </li>

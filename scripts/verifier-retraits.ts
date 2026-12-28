@@ -9,6 +9,7 @@
 import { nomAffiche, nommables, type PersonneAnnonce } from './entreprises-emettre.ts';
 import { retraitsDe } from './retraits.ts';
 import { annonceRetenue, titulairesMontres, titulairesRetenus, type AnnonceFichier } from '../src/modele/retraits-entreprises.ts';
+import { empreinteCollaborateur, empreintesCollaborateursDe, lignesSansOpposes } from '../src/modele/retraits-declarations.ts';
 
 const ROUGE = '\x1b[31m', VERT = '\x1b[32m', GRIS = '\x1b[90m', RAZ = '\x1b[0m';
 let echecs = 0;
@@ -134,5 +135,34 @@ attendre(titulairesRetenus([['999999999', 'TRAVAUX FICTIFS SARL']], ['111111111'
 attendre(titulairesRetenus([['111111111', 'Jeanne DURAND-FICTIF']], ['111111111'], r).ts, ['111111111'], 'build : un SIREN n’est pas montré deux fois');
 attendre(titulairesRetenus(undefined, undefined, r), { t: [], ts: [] }, 'build : un marché sans titulaire');
 
-console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises conformes.${RAZ}`);
+// Un collaborateur d'élu qui demande à ne plus être nommé : sa ligne reste,
+// sans son nom, et les autres collaborateurs ne changent pas. Noms inventés.
+const PAGE = 'https://www.hatvp.fr/pages_nominatives/exemple-fictif';
+const opposes = empreintesCollaborateursDe(`
+declarations:
+  - page: "${PAGE}"
+    rubrique: observation
+  - empreinte: "${empreinteCollaborateur(PAGE, 'Camille MARTIN-FICTIF')}"
+  - empreinte: "${empreinteCollaborateur(PAGE, 'Dominique Lefictif')}"
+`);
+type L = [string, string, string, string, string, string];
+const declaration: L[] = [
+  ['activité professionnelle', 'Camille MARTIN-FICTIF', 'cabinet inventé', '', '', ''],
+  ['collaborateur', 'Claude AUTRE-FICTIF', 'secrétariat', '', '', ''],
+  ['collaborateur', 'Martin-Fictif Camille', 'travail législatif', 'depuis 07/2024', '', ''],
+  ['collaborateur', 'Dominique LEFICTIF', 'assistante de M. Lefictif', '', '', 'fille de Mme LEFICTIF'],
+];
+attendre(opposes.size, 2, 'une rubrique retirée en entier n’est pas une empreinte');
+attendre(empreinteCollaborateur(PAGE + '/', 'MARTIN FICTIF, Camille'), empreinteCollaborateur(PAGE, 'Camille Martin-Fictif'), 'l’empreinte ne dépend ni de l’ordre, ni de la casse, ni des accents, ni de la ponctuation');
+const masquees = lignesSansOpposes(PAGE, declaration, opposes);
+attendre(masquees[2], ['collaborateur', '', 'travail législatif', 'depuis 07/2024', '', ''], 'collaborateur opposé : la ligne reste, avec la fonction et la période, sans le nom');
+attendre(masquees[1], declaration[1], 'un autre collaborateur du même élu reste nommé');
+attendre(masquees[0], declaration[0], 'le même nom dans une autre rubrique n’est pas un collaborateur : inchangé');
+attendre(masquees[3], ['collaborateur', '', '', '', '', ''], 'une précision ou un commentaire qui reprend le nom tombe aussi');
+attendre(masquees.length, declaration.length, 'aucune ligne ne disparaît');
+attendre(lignesSansOpposes('https://www.hatvp.fr/pages_nominatives/autre-fictif', declaration, opposes), declaration, 'l’opposition vaut pour la déclaration d’un élu, pas pour un homonyme chez un autre');
+attendre(lignesSansOpposes(PAGE, masquees, opposes), masquees, 'build après la collecte : rien à refaire');
+attendre(JSON.stringify(masquees.slice(2)).toUpperCase().includes('FICTIF'), false, 'le nom d’un opposé ne s’écrit dans aucun champ');
+
+console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises et des collaborateurs conformes.${RAZ}`);
 process.exit(echecs ? 1 : 0);

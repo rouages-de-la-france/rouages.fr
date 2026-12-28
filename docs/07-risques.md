@@ -278,7 +278,8 @@ porte cette mention est retiré. Les collaborateurs ne figurent que dans les
 déclarations des parlementaires : ils apparaissent pour un député ou un
 sénateur qui siège aussi au conseil municipal. Un collaborateur ou un
 conjoint qui demande le retrait de la ligne qui le concerne l'obtient par
-`retraits.yaml`, sans y être nommé. Le contenu est rapproché du
+`retraits.yaml`, sans y être nommé — pour un collaborateur, voir le
+paragraphe suivant. Le contenu est rapproché du
 répertoire des élus sur le nom, le prénom **et la date de naissance
 complète**, que la déclaration et le répertoire portent tous deux.
 
@@ -286,6 +287,39 @@ Le statut des déclarations, lui, vient de la liste, qui ne porte pas la date
 de naissance : il est rapproché sur le nom, le prénom et le département, et
 seulement quand un seul conseiller municipal du département porte ce nom et
 ce prénom ; quand la qualité nomme la commune, elle doit concorder.
+
+**Le collaborateur qui demande le retrait de son nom (28 décembre 2026).**
+La première demande est arrivée ce jour-là, d'un collaborateur de député :
+supprimer son nom ou l'anonymiser, à défaut empêcher son indexation. Le
+mainteneur a tranché comme pour le titulaire d'un marché : **la ligne reste,
+le nom seul est retiré**, avec la mention « nom retiré à sa demande ».
+
+- *Pourquoi la ligne reste.* La déclaration est celle de l'élu : qu'il
+  emploie un collaborateur, pour quelle fonction, c'est un fait qui le
+  concerne, lui, et que la HATVP publie pour cela. L'effacer ferait croire
+  qu'il en déclare un de moins.
+- *Pourquoi le nom part.* Le collaborateur n'exerce aucun mandat et n'a pas
+  choisi cette publicité ; son nom sous celui d'un élu dit pour qui il
+  travaille, ce qu'on peut lire comme une opinion. Il n'a pas à motiver sa
+  demande, et le site n'a rien à lui opposer : la HATVP reste la source, et
+  qui veut le nom l'y trouve.
+- *Ce qui change dans le code.* Jusque-là, le retrait se faisait par la
+  rubrique entière : un collaborateur qui écrivait effaçait aussi les autres,
+  qui n'avaient rien demandé. Il se fait maintenant par l'empreinte SHA-256
+  de la page nominative de l'élu et du nom
+  (`npx tsx scripts/retraits.ts --collaborateur`), appliquée à l'ingestion et
+  dès le build (`src/modele/retraits-declarations.ts`). La précision et le
+  commentaire de la ligne tombent aussi s'ils reprennent un mot du nom.
+- *Ce que l'empreinte ne fait pas.* Elle évite d'écrire le nom dans un
+  fichier public ; elle ne cache pas de qui il s'agit à qui compare la page
+  avec la déclaration de la HATVP. C'est dit à qui demande.
+- *Ce que la demande ne touche pas.* Une personne qui est par ailleurs élue
+  ou candidate reste nommée à ce titre, sous les règles des élus et des
+  candidats : l'opposition porte sur la ligne de collaborateur, pas sur le
+  mandat.
+
+Le retrait de la rubrique entière reste possible pour un conjoint, dont la
+HATVP masque déjà le nom, et pour une observation.
 
 ### Les élus des départements, des régions et du Parlement (2 octobre 2026)
 
