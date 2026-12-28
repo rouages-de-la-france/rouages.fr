@@ -65,7 +65,7 @@ import Financeurs from '../../composants/commune/Financeurs.astro';
 import DeclarationElu from '../../composants/DeclarationElu.astro';
 import Joindre from '../../composants/Joindre.astro';
 import { contactCollectivite, contactDuSiren } from '../../modele/contacts.ts';
-import { quiAgit, type QuiAgit } from '../../modele/qui-agit.ts';
+import { libelleActeur, quiAgit, type QuiAgit } from '../../modele/qui-agit.ts';
 import { DEMARCHES_DES_COMPETENCES } from '../../modele/demarches-des-blocs.ts';
 import Demarches from '../../composants/commune/Demarches.astro';
 import Fiscalite from '../../composants/commune/Fiscalite.astro';
@@ -948,7 +948,7 @@ import Synonymes from '../../composants/Synonymes.astro';
                 {l.agit ? (
                   <>
                     <span class="c-verdict">
-                      <strong><Glose texte={l.agit.acteurs.map((a) => (a.libelle ?? (a.commune ? 'la commune' : a.nom))).join(' · ')} /></strong>
+                      <strong><Glose texte={l.agit.acteurs.map(libelleActeur).join(' · ')} /></strong>
                       {l.agit.mode && `, ${l.agit.mode}`}
                     </span>
                     <span class="c-incise">

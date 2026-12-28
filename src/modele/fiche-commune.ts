@@ -900,7 +900,7 @@ export function assemblerFinances(commune: CommuneFiche, population: number): Fi
   };
 }
 
-const assemblerEau = (commune: CommuneFiche): ServiceEau | null => serviceEau(eauDep.get(commune.dep), commune.code);
+export const assemblerEau = (commune: CommuneFiche): ServiceEau | null => serviceEau(eauDep.get(commune.dep), commune.code);
 
 function assemblerPopulation(commune: CommuneFiche): Population | null {
   const d = popDep.get(commune.dep);
@@ -990,7 +990,7 @@ function assemblerEtatCivil(commune: CommuneFiche): EtatCivil | null {
   return { annees: d.annees, naissances, deces, maj: d.maj };
 }
 
-function assemblerCentres(commune: CommuneFiche): CentresSociaux | null {
+export function assemblerCentres(commune: CommuneFiche): CentresSociaux | null {
   const d = ccasDep.get(commune.dep);
   const sirens = d?.c[commune.code];
   if (!d || !sirens) return null;

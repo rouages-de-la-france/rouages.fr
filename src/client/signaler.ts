@@ -96,12 +96,13 @@ async function resoudreReponse(code: string, fiche: Fiche): Promise<Contexte['re
     if (!commune) return undefined;
     const t = await resoudre(commune);
     const v = t.verdict(fiche.id);
+    const agit = t.agit(fiche.id);
     return {
       commune: commune.nom,
       code: commune.code,
       competence: fiche.nom,
-      dit: resumerVerdict(v),
-      source: origineVerdict(v, t.maj),
+      dit: agit ? `${agit.acteurs.join(' · ')}${agit.mode && `, ${agit.mode}`}` : resumerVerdict(v),
+      source: agit ? agit.source : origineVerdict(v, t.maj),
     };
   } catch {
     // Le relevé vaut sans elle : mieux vaut un signalement partiel qu'aucun.
