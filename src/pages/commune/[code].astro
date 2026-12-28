@@ -561,7 +561,7 @@ import Synonymes from '../../composants/Synonymes.astro';
   flux={journal.length > 0 ? `/commune/${commune.code}-flux.xml` : undefined}
   section="chez-moi"
 >
-  <div class="page page--etroite">
+  <div class="page page--etroite page--commune">
     {/* Un fil vers les échelons au-dessus, comme sur la page de l'intercommunalité. */}
     <p class="badge">
       Commune · <a href={pageDep}>{commune.depNom}</a>
@@ -608,7 +608,11 @@ import Synonymes from '../../composants/Synonymes.astro';
     )}
 
     {famillesPresentes.length > 1 && (
+      <div data-debut-onglets></div>
+    )}
+    {famillesPresentes.length > 1 && (
       <div class="c-onglets" data-onglets hidden>
+        <div class="c-onglets-ligne">
         <div class="c-onglets-barre" role="tablist" aria-label="Les familles d’informations sur la commune">
           {famillesPresentes.map((f) => (
             <button type="button" role="tab" class="c-onglet" id={`onglet-${f.id}`} data-famille={f.id} aria-selected="false" tabindex="-1">
@@ -619,7 +623,12 @@ import Synonymes from '../../composants/Synonymes.astro';
             </button>
           ))}
         </div>
-        <form class="c-chercher" role="search">
+          <button type="button" class="c-loupe" data-loupe aria-expanded="false" aria-controls="chercher-commune">
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" /><path d="M12.7 12.7 17 17" /></svg>
+            <span>Chercher</span>
+          </button>
+        </div>
+        <form class="c-chercher" id="chercher-commune" role="search" hidden>
           <label class="c-chercher-etiquette" for="chercher-page">Chercher dans la page</label>
           <input id="chercher-page" class="c-chercher-champ" type="search" autocomplete="off" placeholder="un mot : école, marché, inondation, adjoint…" />
           <div class="c-chercher-resultats" aria-live="polite"></div>
@@ -631,6 +640,16 @@ import Synonymes from '../../composants/Synonymes.astro';
       <nav class="p-sommaire c-sommaire" aria-label="Les blocs de cette commune">
         {entrees.map(([id, etiquette]) => <a class="p-sommaire-lien" href={`#${id}`} data-famille={familleDe.get(id)}>{etiquette}</a>)}
       </nav>
+    )}
+    {entrees.length > 1 && (
+      <div class="c-tout" data-tout hidden>
+        <span class="c-tout-nombre" data-tout-nombre></span>
+        <span class="c-tout-boutons">
+          <button type="button" data-tout-ouvrir="oui">Tout déplier</button>
+          <button type="button" data-tout-ouvrir="non">Tout replier</button>
+        </span>
+        <span class="visuellement-cache" role="status" data-tout-dit></span>
+      </div>
     )}
     <script is:inline type="application/json" id="familles-commune" set:html={JSON.stringify(Object.fromEntries(familleDe))} />
     <Synonymes />
@@ -1615,7 +1634,7 @@ import Synonymes from '../../composants/Synonymes.astro';
     <section id="ailleurs">
       <h2 class="badge">La commune vue d’ailleurs</h2>
       <p class="mesure">
-        D’autres sites montrent {ailleurs.length > 0 ? 'la commune' : 'la vie publique'} sous un autre angle. Rouages ne
+        D’autres sites montrent {ailleurs.length > 0 ? 'la commune' : 'la vie publique'} sous un autre angle. Rouages.fr ne
         reprend rien d’eux et ne vérifie pas leurs calculs : ce sont des renvois, avec leur éditeur.
       </p>
       <Ailleurs sites={ailleurs} />
@@ -1657,6 +1676,13 @@ import Synonymes from '../../composants/Synonymes.astro';
       // Sans effet quand la commune n'a pas de journal : le script cherche la liste et s'arrête.
       import '../../client/derniere-visite.ts';
     </script>
+
+    {famillesPresentes.length > 1 && (
+      <nav class="c-suivants" data-suivants aria-label="Les onglets voisins" hidden>
+        <button type="button" data-sens="avant" data-vers=""><span class="c-suivants-sens">← Avant</span><span data-nom></span></button>
+        <button type="button" data-sens="apres" data-vers=""><span class="c-suivants-sens">À la suite →</span><span data-nom></span></button>
+      </nav>
+    )}
 
     <h2 class="badge">Aller plus loin</h2>
     <ul>

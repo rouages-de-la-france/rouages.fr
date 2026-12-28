@@ -15,6 +15,19 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: commune-blocs-en-boites
+  date: 2026-12-28
+  genre: page
+  titre: Les pages de commune se parcourent mieux
+  texte: >-
+    Chaque rubrique est maintenant dans son cadre, avec un titre lisible et un
+    bouton qui dit ce qu’il ouvre, comme « Voir les 3 cantines ». « Tout
+    déplier » et « Tout replier » sont en tête de chaque onglet, et votre
+    choix est retenu d’une commune à l’autre. Sur ordinateur, le sommaire suit
+    la lecture dans la marge. La recherche dans la page se range derrière une
+    loupe, chaque onglet mène au suivant, et un tableau trop large pour l’écran
+    le signale.
+  lien: /commune/03165
 - id: marches-titulaire-siren-seul
   date: 2026-12-26
   genre: page
