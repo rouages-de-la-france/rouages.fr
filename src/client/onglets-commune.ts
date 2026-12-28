@@ -6,9 +6,12 @@
  * famille — `familles-commune` dit laquelle, et un bloc qui n'y figure pas
  * suit celle du bloc qui le précède — et un seul onglet est montré à la fois.
  *
- * Chaque bloc ne montre d'abord que son premier constat ; le reste se déplie
- * par « Tout le bloc », et s'ouvre seul quand une recherche ou un lien y mène.
- * Ce qui se déplie avec le bloc ne se replie pas une seconde fois.
+ * Chaque bloc est une boîte qui ne montre d'abord que son premier constat ; le
+ * reste se déplie par le bouton du pied de la boîte, qui dit ce qu'il cache
+ * (`modele/details-blocs.ts`), et s'ouvre seul quand une recherche ou un lien
+ * y mène. Ce qui se déplie avec le bloc ne se replie pas une seconde fois.
+ * « Tout déplier » et « Tout replier », en tête de chaque onglet, valent pour
+ * tous les onglets, et le choix est gardé d'une commune à l'autre.
  *
  * Un lien vers un bloc (`#risques`), depuis le sommaire, « L'essentiel » ou
  * une adresse partagée, ouvre l'onglet qui le contient avant d'y descendre.
@@ -18,6 +21,7 @@
  * majuscules : les visiteurs connaissent rarement Ctrl+F, et Ctrl+F ne voit
  * pas ce qu'un onglet cache.
  */
+import { libelleDuDetail } from '../modele/details-blocs.ts';
 import { equivalents } from '../modele/synonymes.ts';
 import { compter } from './mesure.ts';
 
@@ -63,7 +67,7 @@ if (conteneur && carte) {
   // recherche y lit toujours, et y conduire déplie.
   const NEUTRES = 'details.sm, script, style, h3, h4';
   const LIGNES = 3;
-  type Pli = { bouton: HTMLButtonElement; caches: HTMLElement[]; titre: string };
+  type Pli = { bouton: HTMLButtonElement; caches: HTMLElement[]; suite: HTMLElement; section: HTMLElement; titre: string; quoi: string };
   const pliDe = new Map<Element, Pli>();
   const longueur = (els: Element[]) =>
     els.filter((e) => !e.matches('details.sm, script')).reduce((n, e) => n + (e.textContent?.trim().length ?? 0), 0);
@@ -87,32 +91,86 @@ if (conteneur && carte) {
     bouton.className = 'c-bloc-deplier';
     bouton.setAttribute('aria-controls', suite.id);
     bouton.append(document.createElement('span'));
-    if (reste.length) {
-      reste[0].before(bouton);
-      suite.append(...reste);
-    } else tete.after(bouton);
-    bouton.after(suite);
-    // Un seul repli par bloc : qui a demandé « Tout le bloc » voit tout, sans
+    // Au pied de la boîte, après le détail : au même endroit pour replier que
+    // pour déplier, sans remonter.
+    tete.after(suite);
+    suite.append(...reste);
+    section.append(bouton);
+    // Un seul repli par bloc : qui a demandé le détail voit tout, sans
     // avoir à rouvrir une liste repliée dedans. Restent fermés les encadrés de
     // sources, les tableaux qui doublent un graphique, et ce qui le demande
     // (`data-replie`).
     for (const d of suite.querySelectorAll<HTMLDetailsElement>(':scope > details:not(.sm):not(.pyr-tableau):not([data-replie])')) d.open = true;
-    const pli: Pli = { bouton, caches: [suite, ...lignesCachees], titre: section.querySelector('h2')?.textContent?.trim() ?? '' };
+    // Les lignes de la première liste, ou du premier tableau, du détail.
+    const liste = reste.find((e) => e.matches('ul, ol') || e.querySelector('tbody'));
+    const listees = liste ? (liste.matches('ul, ol') ? liste.children.length : liste.querySelectorAll('tbody tr').length) : 0;
+    const pli: Pli = {
+      bouton, suite, section, caches: [suite, ...lignesCachees],
+      titre: section.querySelector('h2')?.textContent?.trim() ?? '',
+      quoi: libelleDuDetail(section.id, tete.textContent ?? '', listees, lignesCachees.length),
+    };
     for (const e of pli.caches) {
       pliDe.set(e, pli);
       e.classList.add('c-pli-cache');
     }
-    bouton.addEventListener('click', () => deplier(pli, bouton.getAttribute('aria-expanded') !== 'true'));
+    suite.tabIndex = -1;
+    bouton.addEventListener('click', () => {
+      const ouvrir = bouton.getAttribute('aria-expanded') !== 'true';
+      if (ouvrir) {
+        deplier(pli, true);
+        // Le détail s'ouvre au-dessus du bouton : le clavier et le lecteur d'écran y reprennent.
+        if (reste.length) suite.focus({ preventScroll: true });
+      } else enPlace(bouton, () => deplier(pli, false));
+    });
     deplier(pli, false);
   }
 
   function deplier(pli: Pli, ouvrir: boolean) {
     for (const e of pli.caches) e.hidden = !ouvrir;
-    const libelle = ouvrir ? 'Replier le bloc' : 'Tout le bloc';
+    const libelle = ouvrir ? 'Replier' : pli.quoi;
     pli.bouton.setAttribute('aria-expanded', String(ouvrir));
     pli.bouton.firstElementChild!.textContent = libelle;
-    if (pli.titre) pli.bouton.setAttribute('aria-label', `${libelle} « ${pli.titre} »`);
+    if (pli.titre) pli.bouton.setAttribute('aria-label', `${libelle} — ${pli.titre}`);
+    pli.section.classList.toggle('c-bloc-ouvert', ouvrir);
   }
+
+  /**
+   * Fait un changement qui raccourcit ou allonge la page en gardant un élément
+   * à la même hauteur de l'écran : replier un long bloc ne perd pas le lecteur.
+   */
+  function enPlace(repere: Element, faire: () => void) {
+    const avant = repere.getBoundingClientRect().top;
+    document.documentElement.style.overflowAnchor = 'none';
+    faire();
+    scrollBy({ top: repere.getBoundingClientRect().top - avant, behavior: 'instant' });
+    requestAnimationFrame(() => document.documentElement.style.removeProperty('overflow-anchor'));
+  }
+
+  // « Tout déplier », « Tout replier » : pour tous les onglets, et retenu dans
+  // ce navigateur. Replier est l'état ordinaire : le demander efface le choix.
+  const CLE_BLOCS = 'rouages:blocs';
+  const plis = [...new Set(pliDe.values())];
+  const tout = document.querySelector<HTMLElement>('[data-tout]');
+  tout?.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('button[data-tout-ouvrir]');
+    if (!b) return;
+    const ouvrir = b.dataset.toutOuvrir === 'oui';
+    enPlace(b, () => plis.forEach((p) => deplier(p, ouvrir)));
+    try {
+      if (ouvrir) localStorage.setItem(CLE_BLOCS, 'deplies');
+      else localStorage.removeItem(CLE_BLOCS);
+    } catch {
+      // Sans stockage, le choix vaut pour cette page.
+    }
+    tout.querySelector('[data-tout-dit]')!.textContent = ouvrir ? 'Tous les blocs sont dépliés.' : 'Tous les blocs sont repliés.';
+  });
+  try {
+    if (localStorage.getItem(CLE_BLOCS) === 'deplies') plis.forEach((p) => deplier(p, true));
+  } catch {
+    // Pas de stockage : tout reste replié.
+  }
+
+  const suivants = document.querySelector<HTMLElement>('[data-suivants]');
 
   function activer(famille: string, focaliser = false) {
     for (const b of boutons) {
@@ -130,6 +188,49 @@ if (conteneur && carte) {
     for (const l of liens) l.hidden = l.dataset.famille !== famille;
     // « En bref » n'a pas de sommaire : on ne laisse pas un cadre vide.
     if (sommaire) sommaire.hidden = !liens.some((l) => !l.hidden);
+    const montres = blocs.filter((b) => b.famille === famille);
+    if (tout) {
+      tout.hidden = !plis.some((p) => montres.some((b) => b.section === p.section));
+      tout.querySelector('[data-tout-nombre]')!.textContent = `${montres.length} rubrique${montres.length > 1 ? 's' : ''}`;
+    }
+    // Au pied de l'onglet, celui d'avant et celui d'après.
+    if (suivants) {
+      const i = boutons.findIndex((b) => b.dataset.famille === famille);
+      for (const [sens, voisin] of [['avant', boutons[i - 1]], ['apres', boutons[i + 1]]] as const) {
+        const b = suivants.querySelector<HTMLButtonElement>(`[data-sens="${sens}"]`)!;
+        b.hidden = !voisin;
+        b.dataset.vers = voisin?.dataset.famille ?? '';
+        b.querySelector('[data-nom]')!.textContent = voisin ? nomDe.get(voisin.dataset.famille!)! : '';
+      }
+      suivants.hidden = false;
+    }
+    situer();
+  }
+
+  /** La rubrique en cours de lecture, marquée dans le sommaire. */
+  function situer() {
+    if (!sommaire || sommaire.hidden) return;
+    const seuil = conteneur!.getBoundingClientRect().bottom + innerHeight * 0.2;
+    let lu = '';
+    for (const { section } of blocs) if (!section.hidden && section.id && section.getBoundingClientRect().top <= seuil) lu = section.id;
+    for (const l of liens) {
+      const ici = !!lu && l.getAttribute('href') === `#${lu}`;
+      if (ici === l.hasAttribute('aria-current')) continue;
+      if (!ici) {
+        l.removeAttribute('aria-current');
+        continue;
+      }
+      l.setAttribute('aria-current', 'true');
+      // Dans la marge, un sommaire plus haut que l'écran suit la lecture.
+      if (sommaire.scrollHeight > sommaire.clientHeight) sommaire.scrollTop = l.offsetTop - sommaire.clientHeight / 2;
+    }
+  }
+
+  /** Un onglet s'ouvre par son début, pas au milieu : on revient à la barre si on l'avait dépassée. */
+  const seuilOnglets = document.querySelector<HTMLElement>('[data-debut-onglets]');
+  function auDebut() {
+    const haut = seuilOnglets?.getBoundingClientRect().top ?? 0;
+    if (haut < 0) scrollBy({ top: haut, behavior: 'instant' });
   }
 
   /** Ouvre l'onglet d'un élément, déplie ce qui le cache, et y descend. */
@@ -143,8 +244,8 @@ if (conteneur && carte) {
     }
     // Un lien vers le bloc entier (« Vous cherchez… », le sommaire, une
     // adresse partagée) le montre entier : arriver sur un bloc replié, c'était
-    // laisser la réponse derrière « Tout le bloc ».
-    for (const pli of new Set(pliDe.values())) if (el.contains(pli.bouton)) deplier(pli, true);
+    // laisser la réponse derrière son bouton.
+    for (const pli of plis) if (el.contains(pli.bouton)) deplier(pli, true);
     // Une ligne visée (`#exerce-dechets-menagers`) se repère d'un coup d'œil.
     const ligne: HTMLElement | null = el.tagName !== 'SECTION' && el.id ? el : null;
     if (ligne) {
@@ -176,6 +277,7 @@ if (conteneur && carte) {
   for (const b of boutons) {
     b.addEventListener('click', () => {
       activer(b.dataset.famille!);
+      auDebut();
       history.replaceState(null, '', location.pathname + location.search);
     });
     // Les flèches passent d'un onglet à l'autre, comme le veut le motif ARIA.
@@ -188,6 +290,22 @@ if (conteneur && carte) {
       activer(suivant.dataset.famille!, true);
     });
   }
+
+  suivants?.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('button[data-vers]');
+    if (!b) return;
+    activer(b.dataset.vers!, true);
+    auDebut();
+    history.replaceState(null, '', location.pathname + location.search);
+  });
+
+  let trame = 0;
+  addEventListener('scroll', () => {
+    trame ||= requestAnimationFrame(() => {
+      trame = 0;
+      situer();
+    });
+  }, { passive: true });
 
   // Tout lien interne vers un bloc : sommaire, « L'essentiel », liens dans le texte.
   document.addEventListener('click', (e) => {
@@ -329,6 +447,21 @@ if (conteneur && carte) {
     }
   }
 
+  // La recherche se range derrière une loupe : la barre collée en haut ne
+  // garde que les onglets. Fermée, elle ne laisse ni résultats ni compte.
+  const loupe = conteneur.querySelector<HTMLButtonElement>('[data-loupe]')!;
+  const formulaire = conteneur.querySelector<HTMLFormElement>('.c-chercher')!;
+  function ouvrirRecherche(ouvrir: boolean) {
+    formulaire.hidden = !ouvrir;
+    loupe.setAttribute('aria-expanded', String(ouvrir));
+    if (ouvrir) champ.focus({ preventScroll: true });
+    else {
+      champ.value = '';
+      chercher('');
+    }
+  }
+  loupe.addEventListener('click', () => ouvrirRecherche(!!formulaire.hidden));
+
   let delai = 0;
   champ.addEventListener('focus', () => {
     resultats.hidden = false;
@@ -340,13 +473,14 @@ if (conteneur && carte) {
   });
   champ.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      champ.value = '';
-      chercher('');
+      clearTimeout(delai);
+      ouvrirRecherche(false);
+      loupe.focus({ preventScroll: true });
     }
     if (e.key === 'Enter') {
       e.preventDefault();
       resultats.querySelector<HTMLButtonElement>('.c-chercher-resultat')?.click();
     }
   });
-  conteneur.querySelector('form')?.addEventListener('submit', (e) => e.preventDefault());
+  formulaire.addEventListener('submit', (e) => e.preventDefault());
 }

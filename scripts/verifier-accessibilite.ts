@@ -119,7 +119,9 @@ try {
       if (theme === 'light' && largeur === VUES[0].largeur) auditees++;
       await p.waitForTimeout(500);
       // Toutes les sections : la page de commune masque celles des onglets fermés.
+      // Et leurs blocs dépliés, la recherche ouverte : ce qu'on ne montre pas, axe ne le lit pas.
       await p.evaluate(() => {
+        for (const b of document.querySelectorAll<HTMLElement>('[data-tout-ouvrir="oui"], [data-loupe]')) b.click();
         for (const s of document.querySelectorAll<HTMLElement>('section[hidden]')) s.hidden = false;
         for (const d of document.querySelectorAll('details')) d.open = true;
       });

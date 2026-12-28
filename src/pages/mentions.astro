@@ -55,7 +55,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
 
 <Base
   titre="Mentions légales"
-  description="Qui édite Rouages, ce que le site collecte — presque rien — et sous quelles licences il republie des données publiques."
+  description="Qui édite Rouages.fr, ce que le site collecte — presque rien — et sous quelles licences il republie des données publiques."
 >
   <div class="page">
     <h1>Mentions légales</h1>
@@ -91,7 +91,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
     {audience ? (
       <>
         <p class="mesure">
-          <strong>Aucun cookie, aucun compte.</strong> Rouages est un site
+          <strong>Aucun cookie, aucun compte.</strong> Rouages.fr est un site
           statique&nbsp;: il n’a pas de base de données, pas de compte, pas de
           formulaire, et ne dépose aucun cookie.
         </p>
@@ -129,7 +129,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       </>
     ) : (
     <p class="mesure">
-      <strong>Rien qui parte d’ici.</strong> Rouages est un site statique&nbsp;:
+      <strong>Rien qui parte d’ici.</strong> Rouages.fr est un site statique&nbsp;:
       il n’a pas de serveur applicatif, pas de base de données, pas de compte,
       pas de formulaire, et <strong>aucune mesure d’audience</strong> — ni
       Google Analytics, ni Matomo, ni aucun équivalent. Aucun cookie n’est
@@ -137,11 +137,13 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
     </p>
     )}
     <p class="mesure">
-      Une seule chose est conservée, dans votre navigateur et nulle part
-      ailleurs&nbsp;: <strong>la commune que vous avez choisie</strong>, pour ne
-      pas avoir à la ressaisir à chaque visite. Elle est rangée dans le stockage
-      local de votre navigateur, ne nous est jamais transmise, et disparaît si
-      vous effacez les données du site.
+      Votre navigateur garde, et nulle part ailleurs, <strong>la commune que
+      vous avez choisie</strong>, pour ne pas avoir à la ressaisir à chaque
+      visite, la date du dernier fait affiché au journal de chaque commune, pour
+      signaler les nouveaux, et votre choix de <strong>tout déplier</strong> sur les pages de
+      commune, si vous l’avez demandé. Rangés dans son stockage local, ils ne
+      nous sont jamais transmis, et disparaissent si vous effacez les données du
+      site&nbsp;; «&nbsp;Tout replier&nbsp;» efface ce dernier choix.
     </p>
     <p class="mesure">
       <strong>Les photos ne se chargent que si vous les demandez.</strong>
@@ -156,7 +158,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       que Wikidata associe à la commune, au monument (par son identifiant
       Mérimée) ou à l’objet (par son identifiant Palissy) ; chacune garde
       l’auteur et la licence que Commons indique, lus au moment de l’affichage
-      et que Rouages ne conserve pas.
+      et que Rouages.fr ne conserve pas.
     </p>
     <p class="mesure">
       <strong>Le rapport d’un simulateur se fabrique sur votre appareil.</strong>
@@ -176,7 +178,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       la permission. Accordée, la position est arrondie à une dizaine de mètres
       et envoyée une fois à l’API Découpage administratif de l’État
       (geo.api.gouv.fr), qui répond par la commune où tombe le point&nbsp;; la
-      page de cette commune s’ouvre. Ni Rouages ni votre navigateur ne gardent
+      page de cette commune s’ouvre. Ni Rouages.fr ni votre navigateur ne gardent
       la position.
     </p>
     <p class="mesure">
@@ -184,7 +186,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       Sur la page d’une commune, le bouton « Afficher le zonage du document d’urbanisme »
       demande à la Géoplateforme de l’IGN (data.geopf.fr) les zones publiées au Géoportail de
       l’urbanisme dans le cadre de la commune. Ce service voit alors votre adresse IP, comme
-      pour toute carte qu’il sert. Sans ce clic, rien ne lui est demandé, et Rouages ne garde
+      pour toute carte qu’il sert. Sans ce clic, rien ne lui est demandé, et Rouages.fr ne garde
       rien de la réponse.
     </p>
     <p class="mesure">
@@ -194,11 +196,11 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       cartographique de la même Géoplateforme, qui rend le cadastre et le document d’urbanisme
       autour d’elle&nbsp;; l’identifiant de chaque document trouvé part au Géoportail de
       l’urbanisme (geoportail-urbanisme.gouv.fr), qui en donne l’état. Ces services voient votre
-      adresse IP. Rien ne part sans un clic, et Rouages ne garde ni l’adresse, ni la parcelle, ni
+      adresse IP. Rien ne part sans un clic, et Rouages.fr ne garde ni l’adresse, ni la parcelle, ni
       la réponse&nbsp;: la référence de la parcelle ne reste que dans l’adresse de la page, pour
       qu’un lien mène à la même lecture. Le bouton «&nbsp;Voir la page ici&nbsp;» télécharge le
       règlement entier depuis la même Géoplateforme et en dessine une page dans votre
-      navigateur&nbsp;; rien n’en est envoyé à Rouages ni gardé.
+      navigateur&nbsp;; rien n’en est envoyé à Rouages.fr ni gardé.
     </p>
     <p class="mesure">
       <strong>«&nbsp;Le plus proche&nbsp;» envoie le centre d’une commune, pas le vôtre.</strong>
@@ -365,7 +367,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
       pas lu, sauf des documents désignés un à un, que la loi oblige la commune à
       publier en ligne&nbsp;: la page le dit alors, et la commune peut nous
       demander d’arrêter. Un refus qui vise nommément les assistants lisant
-      pour le compte d’une personne, ou Rouages, est toujours respecté. Aucune barrière technique n’est franchie
+      pour le compte d’une personne, ou Rouages.fr, est toujours respecté. Aucune barrière technique n’est franchie
       automatiquement&nbsp;; un document qu’elle protège est récupéré par une
       personne, comme le ferait n’importe quel lecteur.
     </p>
@@ -499,7 +501,7 @@ const ouvertes = nb('licence-ouverte-2.0') + nb('licence-ouverte-1.0') + nb('lic
 
     <h2 class="badge">Responsabilité</h2>
     <p class="mesure">
-      Rouages n’est <strong>ni une source de droit, ni un conseil
+      Rouages.fr n’est <strong>ni une source de droit, ni un conseil
       juridique</strong>. Il relie des sources qui font autorité et dit d’où
       vient chaque réponse&nbsp;; c’est à ces sources qu’il faut se reporter
       pour agir. Les référentiels nationaux ont des trous, la loi change, et une

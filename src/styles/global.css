@@ -650,6 +650,17 @@ span.reglette i {
 }
 .c-onglet-nombre:empty { display: none; }
 .c-chercher { margin: .5rem 0 0; position: relative; }
+.c-chercher[hidden] { display: none; }
+/* La loupe tient au bout de la ligne d'onglets : la recherche ne prend sa ligne que demandée. */
+.c-onglets-ligne { display: flex; align-items: flex-end; gap: .4rem; }
+.c-onglets-ligne .c-onglets-barre { flex: 1 1 auto; min-width: 0; }
+.c-loupe {
+  flex: none; display: inline-flex; align-items: center; gap: .35rem; font: inherit; font-size: .84rem; color: var(--accent);
+  background: var(--fond-carte); border: 1px solid var(--trait-fort); border-radius: 8px; padding: .3rem .6rem; cursor: pointer;
+}
+.c-loupe svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.c-loupe:hover, .c-loupe[aria-expanded="true"] { background: var(--accent-doux); }
+.c-loupe:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .c-chercher-etiquette {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
 }
@@ -696,6 +707,8 @@ main section[id], .c-verdicts > div[id], #elus { scroll-margin-top: calc(var(--h
   .c-onglets-barre.au-bout { mask-image: none; }
   .c-onglet { padding: .45rem .5rem .35rem; gap: .3rem; font-size: .84rem; }
   .c-chercher { margin-top: .4rem; }
+  .c-loupe { padding: .4rem .55rem; }
+  .c-loupe span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   .c-chercher-champ { padding: .3rem .6rem; }
   .c-onglet:has(.c-onglet-court) .c-onglet-nom {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
@@ -704,6 +717,9 @@ main section[id], .c-verdicts > div[id], #elus { scroll-margin-top: calc(var(--h
 }
 @media (min-width: 700px) {
   .c-onglets-barre { flex-wrap: wrap; overflow-x: visible; }
+  /* Sur ordinateur, les huit onglets passent sur deux lignes : la loupe se loge au bout de la seconde. */
+  .c-onglets-ligne { position: relative; }
+  .c-loupe { position: absolute; right: 0; bottom: .3rem; }
 }
 
 /* --- les questions, en tête de « En bref » --- */
@@ -715,17 +731,97 @@ main section[id], .c-verdicts > div[id], #elus { scroll-margin-top: calc(var(--h
 @media (min-width: 640px) { .c-questions ul { grid-template-columns: 1fr 1fr; } }
 .c-questions a { font-size: .92rem; }
 
-/* --- un constat par bloc, le reste sur demande (client/onglets-commune.ts) --- */
+/* --- une boîte par bloc, un constat d'abord, le reste sur demande (client/onglets-commune.ts) ---
+   Sans cadre, on ne voyait ni où un bloc commençait ni où il finissait, et son
+   titre se lisait moins que les intertitres qu'il contient (décision du
+   28 décembre 2026). Le titre domine ; le bouton ferme la boîte, sur toute sa
+   largeur, au même endroit pour déplier et pour replier. */
+.page--commune { --bloc-marge: 1.15rem; }
+.page--commune > section:not(#apercu) {
+  background: var(--fond-carte); border: 1px solid var(--trait); border-radius: 12px;
+  padding: 1rem var(--bloc-marge); margin: 0 0 .9rem;
+}
+.page--commune > section:not(#apercu) > h2.badge {
+  margin: 0 0 .6rem; font-size: 1.14rem; line-height: 1.3; font-weight: 650;
+  text-transform: none; letter-spacing: -0.01em; color: var(--encre);
+}
+.page--commune > section:not(#apercu) :is(h3, .p-titre-echelon) { font-size: .97rem; }
+.page--commune > section > h2 + p { margin-top: 0; }
+.page--commune > section:not(#apercu) > :last-child:not(.c-bloc-deplier) { margin-bottom: 0; }
+.page--commune > section.c-bloc-ouvert { border-color: var(--trait-fort); }
+.c-bloc-suite:focus { outline: none; }
 .c-bloc-deplier {
-  display: inline-flex; align-items: center; gap: .35rem; margin: .5rem 0 .2rem;
-  font: inherit; font-size: .88rem; color: var(--accent); background: var(--accent-doux);
-  border: 1px solid var(--trait); border-radius: 999px; padding: .3rem .85rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: .4rem;
+  width: calc(100% + 2 * var(--bloc-marge)); margin: .9rem calc(-1 * var(--bloc-marge)) -1rem;
+  font: inherit; font-size: .9rem; color: var(--accent); background: var(--accent-doux);
+  border: 0; border-top: 1px solid var(--trait); border-radius: 0 0 11px 11px;
+  padding: .55rem var(--bloc-marge); min-height: 2.75rem; cursor: pointer;
 }
 .c-pli-cache[hidden] { display: none !important; }
 .c-bloc-deplier::after { content: '▾'; font-size: .8em; }
 .c-bloc-deplier[aria-expanded='true']::after { content: '▴'; }
-.c-bloc-deplier:hover { border-color: var(--accent); }
-.c-bloc-deplier:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.c-bloc-deplier:hover { text-decoration: underline; }
+.c-bloc-deplier:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+
+/* « Tout déplier », « Tout replier », en tête de chaque onglet. */
+.c-tout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 .8rem; }
+.c-tout[hidden] { display: none; }
+.c-tout-nombre { font-size: .85rem; color: var(--encre-douce); }
+.c-tout-boutons { display: inline-flex; }
+.c-tout-boutons button {
+  font: inherit; font-size: .85rem; color: var(--accent); background: var(--fond-carte);
+  border: 1px solid var(--trait-fort); padding: .35rem .8rem; cursor: pointer;
+}
+.c-tout-boutons button:first-child { border-radius: 8px 0 0 8px; }
+.c-tout-boutons button:last-child { border-radius: 0 8px 8px 0; border-left: 0; }
+.c-tout-boutons button:hover { background: var(--accent-doux); }
+.c-tout-boutons button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* L'onglet d'avant et celui d'après, au pied de l'onglet lu. */
+.c-suivants { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 1.4rem 0 0; }
+.c-suivants[hidden] { display: none; }
+.c-suivants button {
+  display: grid; gap: .1rem; font: inherit; font-weight: 600; text-align: left; color: var(--accent);
+  background: var(--fond-carte); border: 1px solid var(--trait-fort); border-radius: 12px; padding: .7rem 1rem; cursor: pointer;
+}
+.c-suivants button[hidden] { display: none; }
+.c-suivants button[data-sens="apres"] { grid-column: 2; text-align: right; }
+.c-suivants button:hover { background: var(--accent-doux); }
+.c-suivants button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.c-suivants-sens { font-size: .78rem; font-weight: 400; color: var(--encre-douce); }
+
+/* Le sommaire de l'onglet, dans la marge gauche quand elle est assez large :
+   il reste sous les yeux et marque la rubrique lue. Un flottant dont la marge
+   négative annule la largeur : il ne prend rien au texte, et `sticky` joue sur
+   toute la hauteur de la page. */
+.c-sommaire a[aria-current] { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+@media screen and (min-width: 1200px) {
+  .page--commune .c-sommaire {
+    float: left; width: 13rem; margin: 0 1.2rem 0 -14.2rem;
+    position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow-y: auto; scrollbar-width: thin;
+    flex-direction: column; flex-wrap: nowrap; gap: 0; border-left: 1px solid var(--trait);
+  }
+  .page--commune .c-sommaire a {
+    flex: none; background: none; border: 0; border-left: 3px solid transparent; border-radius: 0;
+    padding: .28rem .6rem; font-size: .82rem;
+  }
+  .page--commune .c-sommaire a:hover { text-decoration: underline; }
+  .page--commune .c-sommaire a[aria-current] { border-left-color: var(--accent); }
+  .page--commune .c-sommaire a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+}
+@media (max-width: 699px) {
+  /* La boîte prend sur la marge de la page, pour laisser sa largeur au texte. */
+  .page--commune { --bloc-marge: .85rem; }
+  .page--commune > section:not(#apercu) { margin-inline: -.6rem; }
+  /* La barre collée couvre toute la largeur, sans quoi les boîtes dépassent de chaque côté. */
+  .page--commune > .c-onglets { margin-inline: -1.1rem; padding-inline: 1.1rem; }
+}
+
+/* Un tableau plus large que son cadre : le bord s'estompe là où il continue (client/tableaux-larges.ts). */
+.deborde { mask-image: linear-gradient(to right, #000 calc(100% - 2.2rem), transparent); }
+.deborde-au-bout { mask-image: none; }
+.defile-indice { margin: .5rem 0 0; font-size: .76rem; color: var(--encre-douce); }
+@media print { .deborde { mask-image: none; } .defile-indice, .c-bloc-deplier, .c-tout, .c-suivants { display: none !important; } }
 
 /* --- revenir en haut --- */
 .haut-de-page {
