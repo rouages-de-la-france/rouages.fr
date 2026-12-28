@@ -6,7 +6,7 @@
  * (une dizaine de mètres), à l'API Découpage administratif de l'État
  * (geo.api.gouv.fr), qui dit dans quel contour communal tombe le point — un
  * calcul exact aux limites, que le site ne saurait pas faire sans charger les
- * contours de toute la France. Rien n'est gardé : ni par Rouages, qui n'a
+ * contours de toute la France. Rien n'est gardé : ni par Rouages.fr, qui n'a
  * pas de serveur applicatif, ni dans le navigateur.
  */
 const API = 'https://geo.api.gouv.fr/communes';

@@ -49,7 +49,7 @@ export interface Graphe {
   sigles: Map<string, Sigle>;
   reperes: Map<string, Repere>;
   surveillances: Map<string, Surveillance>;
-  /** Les localisations de projets européens corrigées par Rouages, par identifiant Kohesio. */
+  /** Les localisations de projets européens corrigées par Rouages.fr, par identifiant Kohesio. */
   correctionsKohesio: Map<string, CorrectionKohesio>;
   /** Les jeux sur données ouvertes tenus ailleurs, que la section « Jeux » recense. */
   jeux: Map<string, Jeu>;

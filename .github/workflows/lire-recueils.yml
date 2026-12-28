@@ -36,7 +36,7 @@ on:
         options: ["", claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
         default: ""
       machine:
-        description: "github, ou auto-hebergee : le runner de Rouages, quand une préfecture refuse les machines de GitHub"
+        description: "github, ou auto-hebergee : le runner de Rouages.fr, quand une préfecture refuse les machines de GitHub"
         type: choice
         options: [github, auto-hebergee]
         default: github

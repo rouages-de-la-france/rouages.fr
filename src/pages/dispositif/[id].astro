@@ -179,7 +179,7 @@ const situer = (annee: number) => (annee < d.lancement ? 'avant' : annee === d.l
               <tr><th scope="row">En partie en zone agricole de montagne</th><td>{nf(x.deuxMontagnes.agricultureEnPartie)}</td></tr>
             </tbody>
           </table>
-          <p class="p-source-territoire">D’après l’Observatoire des territoires pour l’urbanisme, et la liste des communes classées en zones défavorisées du ministère de l’Agriculture (2017), reportée par Rouages sur les communes actuelles : une commune est « en partie » quand une partie seulement de son territoire est classée, ou certaines seulement de ses anciennes communes.</p>
+          <p class="p-source-territoire">D’après l’Observatoire des territoires pour l’urbanisme, et la liste des communes classées en zones défavorisées du ministère de l’Agriculture (2017), reportée par Rouages.fr sur les communes actuelles : une commune est « en partie » quand une partie seulement de son territoire est classée, ou certaines seulement de ses anciennes communes.</p>
         </>
       )}
     </section>
@@ -200,7 +200,7 @@ const situer = (annee: number) => (annee < d.lancement ? 'avant' : annee === d.l
       ) : (
         <p class="mesure">{d.sans_evaluation}</p>
       )}
-      <p class="p-strate">Ce sont les conclusions de ceux qui ont évalué le programme, citées telles qu’ils les écrivent. Rouages n’en tire pas d’autre jugement.</p>
+      <p class="p-strate">Ce sont les conclusions de ceux qui ont évalué le programme, citées telles qu’ils les écrivent. Rouages.fr n’en tire pas d’autre jugement.</p>
     </section>
 
     {d.nature === 'programme' && d.series !== false && (x.logements || x.population_recensements) && (
@@ -228,7 +228,7 @@ const situer = (annee: number) => (annee < d.lancement ? 'avant' : annee === d.l
                 ))}
               </tbody>
             </table>
-            <p class="p-source-territoire">{`D’après Sitadel (ministère chargé du logement), séries communales arrêtées à ${x.logements.arrete}, additionnées par Rouages.`}</p>
+            <p class="p-source-territoire">{`D’après Sitadel (ministère chargé du logement), séries communales arrêtées à ${x.logements.arrete}, additionnées par Rouages.fr.`}</p>
           </>
         )}
         {x.population_recensements && (
@@ -247,7 +247,7 @@ const situer = (annee: number) => (annee < d.lancement ? 'avant' : annee === d.l
                 ))}
               </tbody>
             </table>
-            <p class="p-source-territoire">D’après les séries historiques de population de l’INSEE, additionnées par Rouages.</p>
+            <p class="p-source-territoire">D’après les séries historiques de population de l’INSEE, additionnées par Rouages.fr.</p>
           </>
         )}
       </section>

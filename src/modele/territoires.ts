@@ -350,9 +350,9 @@ export interface Fiche {
   commune: CommuneIndex;
   /** Les groupements dont la commune dépend, dans l'ordre du fichier. */
   /** `codes` : les codes BANATIC bruts, pour distinguer ce qu'une compétence
-   * Rouages regroupe (la collecte, 2080, et le traitement, 2085, des déchets). */
+   * Rouages.fr regroupe (la collecte, 2080, et le traitement, 2085, des déchets). */
   structures: (StructureExercante & { competences: string[]; codes: string[] })[];
-  /** Compétence de Rouages -> ce qu'on peut en dire ici. */
+  /** Compétence de Rouages.fr -> ce qu'on peut en dire ici. */
   verdicts: Map<string, Verdict>;
   reserve: (competence: string) => string | null;
   /** `naissance` : l'année seule, jamais le jour. */
@@ -904,7 +904,7 @@ export interface Intercommunalite {
   /** Les départements de ses communes : une intercommunalité sur douze environ en couvre plusieurs. */
   deps: string[];
   /**
-   * Les compétences de Rouages que ses communes lui ont transférées, d'après
+   * Les compétences de Rouages.fr que ses communes lui ont transférées, d'après
    * BANATIC — et, pour chacune, si la loi l'impose à sa nature juridique.
    */
   competences: { id: string; parLoi: boolean }[];

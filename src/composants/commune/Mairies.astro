@@ -14,7 +14,7 @@ interface Props {
   population: number;
   /** La commune verse-t-elle ses délibérations en données ouvertes ? Le bloc y renvoie. */
   delibs?: boolean;
-  /** Rouages lit-il celles qu'elle publie en PDF (`scripts/deliberations-lues-emettre.ts`) ? */
+  /** Rouages.fr lit-il celles qu'elle publie en PDF (`scripts/deliberations-lues-emettre.ts`) ? */
   lues?: boolean;
 }
 const { m, population, delibs = false, lues = false } = Astro.props;
@@ -87,12 +87,12 @@ const applis = [...new Set(mairie.applis.map((a) => a.nom))].map((n) => ({ nom: 
         </>
       ) : lues ? (
         <>
-          {' Elle les publie en PDF, souvent scannés : Rouages les lit, et '}
+          {' Elle les publie en PDF, souvent scannés : Rouages.fr les lit, et '}
           <a href="#conseil-vote">ce que le conseil a voté</a>
           {' est plus bas, dans l’onglet « Qui décide ».'}
         </>
       ) : (
-        ' Elle ne les verse pas en données ouvertes, ou pas dans un fichier que Rouages sait lire : le site ne peut donc pas encore les montrer.'
+        ' Elle ne les verse pas en données ouvertes, ou pas dans un fichier que Rouages.fr sait lire : le site ne peut donc pas encore les montrer.'
       )}
     </p>
   )}

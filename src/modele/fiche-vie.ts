@@ -877,7 +877,7 @@ export interface EuropePeriode {
     communes: number;
     /** Le point retenu, celui de Kohesio ou celui de la correction. */
     point: Point;
-    /** Rouages a corrigé la localisation : d'après quoi, pourquoi, et où Kohesio le plaçait. */
+    /** Rouages.fr a corrigé la localisation : d'après quoi, pourquoi, et où Kohesio le plaçait. */
     correction: { sources: { titre: string; url: string }[]; constat: string; kohesio: Point | null; signale: string | null } | null;
   }[];
   maj: string;
@@ -1145,7 +1145,7 @@ export interface DeliberationsLues {
   sources: { url: string; quoi: string }[];
   /** Pourquoi le site n'est pas lu : son robots.txt refuse les robots, ou ceux d'intelligence artificielle. */
   bloque: '' | 'robots' | 'robots-ia' | 'robots-agent';
-  /** Le refus du robots.txt que Rouages a passé outre, pour ces seuls documents (décision du 17 décembre 2026). */
+  /** Le refus du robots.txt que Rouages.fr a passé outre, pour ces seuls documents (décision du 17 décembre 2026). */
   malgre: '' | 'robots' | 'robots-ia';
   liste: DeliberationLue[];
   /** Les séances, de la plus récente à la plus ancienne. */

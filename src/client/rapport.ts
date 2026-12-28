@@ -208,7 +208,7 @@ export function brancherRapport(form: HTMLFormElement, resultats: HTMLElement, l
     const sel = new Uint8Array(16);
     crypto.getRandomValues(sel);
     const contenu = {
-      fichier: 'Rouages — fichier de calcul',
+      fichier: 'Rouages.fr — fichier de calcul',
       version: 1,
       simulateur: location.pathname.split('/').pop() ?? '',
       titre: titre(),
@@ -241,7 +241,7 @@ export function brancherRapport(form: HTMLFormElement, resultats: HTMLElement, l
     const ref = reference(`${url}|${maintenant.toISOString().slice(0, 10)}`);
     entete.innerHTML = '';
     entete.append(
-      Object.assign(document.createElement('p'), { className: 'rapport-marque', textContent: 'Rouages · rapport de simulation' }),
+      Object.assign(document.createElement('p'), { className: 'rapport-marque', textContent: 'Rouages.fr · rapport de simulation' }),
       Object.assign(document.createElement('h2'), { className: 'rapport-titre', textContent: titre() }),
       Object.assign(document.createElement('p'), { className: 'rapport-meta', textContent: `Établi le ${quand} · référence ${ref}` }),
     );

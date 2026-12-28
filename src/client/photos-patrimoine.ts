@@ -8,7 +8,7 @@
  * Wikimedia sans un clic, et le bouton le dit. La liste des monuments et des
  * objets est lue au clic dans les fichiers du site, pour ne pas alourdir la
  * page. L'auteur n'est lu qu'à l'affichage, sur Commons : il n'entre dans
- * aucun fichier de Rouages.
+ * aucun fichier de Rouages.fr.
  */
 import { boutonGalerie, credits, fichierDe, json, morceaux, SPARQL, type Credit } from './commons.ts';
 import { deLieu } from '../modele/article-lieu.ts';

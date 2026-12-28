@@ -2,7 +2,7 @@
 
 **Qui fait quoi, et avec qui.**
 
-Rouages est une carte navigable des acteurs publics, de leurs compétences et de
+Rouages.fr est une carte navigable des acteurs publics, de leurs compétences et de
 ce qui circule entre eux. Le site ne rédige rien : chaque nœud tient en une
 phrase et renvoie vers les pages qui font autorité — Wikipédia pour la
 définition, Légifrance pour la règle, l'open data pour les chiffres.
@@ -85,7 +85,7 @@ le build échoue.
 
 ## Licence
 
-**Qui porte Rouages.** MayetCo SAS l'édite aujourd'hui. Il sera porté par
+**Qui porte Rouages.fr.** MayetCo SAS l'édite aujourd'hui. Il sera porté par
 l'association **Forge des communs**, en cours de formation, à qui MayetCo SAS
 transmettra le site et les droits une fois l'association déclarée ; les
 services professionnels (Rouages Pro) resteront assurés par MayetCo SAS, en

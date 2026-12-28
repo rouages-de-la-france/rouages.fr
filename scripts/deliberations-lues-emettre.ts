@@ -118,7 +118,7 @@ export const COMMUNES: Record<string, Declaration> = {
     pages: ['/index.php?option=com_content&view=article&id=85:compte-rendus-conseil-municipal&catid=57:le-conseil-municipal&Itemid=83'],
     quoi: ['les comptes rendus et procès-verbaux du conseil'],
     malgreRobots:
-      'Décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 18 décembre 2026 : les procès-verbaux que la commune doit publier sur son site (article L. 2121-15 du CGCT), désignés par la seule page des comptes rendus. Le refus est celui que Joomla écrit par défaut pour ses dossiers techniques, à tous les robots ; il ne nomme ni les assistants ni Rouages.',
+      'Décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 18 décembre 2026 : les procès-verbaux que la commune doit publier sur son site (article L. 2121-15 du CGCT), désignés par la seule page des comptes rendus. Le refus est celui que Joomla écrit par défaut pour ses dossiers techniques, à tous les robots ; il ne nomme ni les assistants ni Rouages.fr.',
   },
   // Ferrières-sur-Sichon, Saint-Clément, Abrest : sites IntraMuros, documents servis par files.appli-intramuros.com
   // et cloudfront.net, sans robots.txt.
@@ -481,8 +481,8 @@ const PRIX: Record<string, [number, number]> = {
 /** Les robots d'intelligence artificielle qu'un site peut refuser nommément : surtout l'entraînement des modèles. */
 const ROBOTS_IA = ['anthropic-ai', 'claudebot', 'claude-searchbot', 'gptbot', 'ccbot', 'google-extended'];
 /**
- * Les agents qui lisent pour le compte d'une personne, et Rouages lui-même (`rouages.fr`, le User-Agent de
- * `lireSite`). Un site qui les refuse refuse exactement l'usage de Rouages : `malgreRobots` ne lève pas ce refus
+ * Les agents qui lisent pour le compte d'une personne, et Rouages.fr lui-même (`rouages.fr`, le User-Agent de
+ * `lireSite`). Un site qui les refuse refuse exactement l'usage de Rouages.fr : `malgreRobots` ne lève pas ce refus
  * (décision du 17 décembre 2026), et la lecture le signale.
  */
 const AGENTS = ['claude-user', 'chatgpt-user', 'perplexity-user', 'rouages', 'rouages.fr'];
@@ -493,12 +493,12 @@ export type Acces = 'ouvert' | 'robots' | 'robots-ia' | 'robots-agent';
 export const REFUS: Record<Exclude<Acces, 'ouvert'>, string> = {
   robots: 'les robots',
   'robots-ia': 'les robots d’intelligence artificielle',
-  'robots-agent': 'les assistants qui lisent pour le compte d’une personne (Claude-User, ChatGPT-User…) ou Rouages nommément',
+  'robots-agent': 'les assistants qui lisent pour le compte d’une personne (Claude-User, ChatGPT-User…) ou Rouages.fr nommément',
 };
 
 /**
  * Ce que le `robots.txt` permet sur un chemin : refusé nommément aux agents qui
- * lisent pour une personne ou à Rouages (`robots-agent`, le plus fort, cherché
+ * lisent pour une personne ou à Rouages.fr (`robots-agent`, le plus fort, cherché
  * d'abord), refusé à tous (`robots`), refusé aux robots d'intelligence
  * artificielle (`robots-ia`), ou ouvert.
  * Lecture simple des groupes `User-agent`, `Disallow` et `Allow` : la règle la
@@ -1325,7 +1325,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
       continue;
     }
     const pire = relevés.find((a) => a === 'robots-agent') ?? relevés.find((a) => a !== 'ouvert') ?? 'ouvert';
-    // Un refus des agents qui lisent pour une personne, ou de Rouages, n'est jamais levé : il se signale.
+    // Un refus des agents qui lisent pour une personne, ou de Rouages.fr, n'est jamais levé : il se signale.
     const malgre = pire !== 'ouvert' && pire !== 'robots-agent' && !!c.malgreRobots;
     if (pire === 'robots-agent') {
       dire(`${process.env.GITHUB_ACTIONS ? '::warning title=Refus des assistants::' : '⚠ '}${code} : le robots.txt de ${c.site} refuse ${REFUS[pire]}. Pages non lues${c.malgreRobots ? ', malgré la déclaration malgreRobots, qui ne lève pas ce refus' : ''} ; un document récupéré par une personne peut être versé dans a-lire/.`);

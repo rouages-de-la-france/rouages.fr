@@ -387,7 +387,7 @@ export async function imageRecit(d: DonneesRecit, resultat?: { cases: Case[]; sc
     g.fillStyle = couleur;
     g.fillText(s, 80, y);
   };
-  texte('Rouages', 130, 40, '#cfe3ea', 600);
+  texte('Rouages.fr', 130, 40, '#cfe3ea', 600);
   texte(resultat ? 'En 30 secondes · le jeu' : 'En 30 secondes', 190, 40, '#cfe3ea');
   texte(d.nom, 320, 92, '#ffffff', 700, titre);
   // La silhouette, en blanc.

@@ -401,9 +401,9 @@ for (const lieu of ['Bail au 60 avenue Jean Jaurès', 'Travaux au musée Charles
 for (const qui of ['Vente à Durand', 'Salle louée à Martin', 'Mise à disposition de la salle des fêtes à Durand', 'Propriété Durand, rue Neuve', 'École Jean Moulin et Martin', 'Terrain de Durand, rue Jean Jaurès'])
   ok(nomme(qui), `un particulier ne reste pas nommé : ${qui}`);
 
-// Un refus nommé des agents qui lisent pour une personne, ou de Rouages, ne se lève pas (décision du 17 décembre 2026).
+// Un refus nommé des agents qui lisent pour une personne, ou de Rouages.fr, ne se lève pas (décision du 17 décembre 2026).
 ok(acces('User-agent: Claude-User\nDisallow: /\n\nUser-agent: *\nDisallow: /', '/deliberations') === 'robots-agent', 'un refus de Claude-User passe avant le refus générique');
-ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent', 'un refus qui nomme Rouages est un refus des agents');
+ok(acces('User-agent: rouages.fr\nDisallow: /pv', '/pv/2026') === 'robots-agent', 'un refus qui nomme Rouages.fr est un refus des agents');
 ok(acces('User-agent: GPTBot\nDisallow: /', '/deliberations') === 'robots-ia', 'un refus des robots d’entraînement reste un refus des robots d’IA');
 const agent = reunir({ code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'robots-agent', malgre: true, verifie: '' }, [doc('liste', 'liste', numeros(['46/2025'], 1))]);
 ok(agent.bloque === 'robots-agent' && agent.malgre === '', 'malgreRobots ne lève pas un refus des agents, même inscrit dans commune.json');

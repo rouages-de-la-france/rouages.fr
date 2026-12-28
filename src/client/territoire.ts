@@ -54,9 +54,9 @@ export interface Territoire {
   commune: CommuneBreve;
   population: number;
   structures: Structure[];
-  /** compétence Rouages -> structures qui l'exercent sur ce territoire. */
+  /** compétence Rouages.fr -> structures qui l'exercent sur ce territoire. */
   parCompetence: Map<string, Structure[]>;
-  /** compétence Rouages -> ce qu'on peut honnêtement en dire ici. */
+  /** compétence Rouages.fr -> ce qu'on peut honnêtement en dire ici. */
   verdict(competence: string): Verdict;
   /** La réserve déclarée par la compétence, quand elle en porte une. */
   reserve(competence: string): string | null;

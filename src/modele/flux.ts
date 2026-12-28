@@ -93,7 +93,7 @@ export function flux(o: {
       `  <updated>${horodatage(majeure)}</updated>\n` +
       `  <link rel="self" href="${echapper(o.self)}"/>\n` +
       `  <link rel="alternate" type="text/html" href="${echapper(o.page)}"/>\n` +
-      `  <author><name>Rouages</name></author>\n` +
+      `  <author><name>Rouages.fr</name></author>\n` +
       `${corps}\n</feed>\n`,
     { headers: { 'Content-Type': 'application/atom+xml; charset=utf-8' } },
   );

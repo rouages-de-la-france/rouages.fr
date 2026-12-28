@@ -1,10 +1,10 @@
-# Contribuer à Rouages
+# Contribuer à Rouages.fr
 
-Rouages est édité et exploité par **MayetCo SAS** (marque MayetSoft). Le code
+Rouages.fr est édité et exploité par **MayetCo SAS** (marque MayetSoft). Le code
 est publié sous [GNU AGPL 3.0 ou ultérieure](LICENSE), le contenu éditorial
 sous [CC BY-SA 4.0](LICENSE-CONTENU.md).
 
-**Ce qui va changer.** Rouages sera porté par l'association **Forge des
+**Ce qui va changer.** Rouages.fr sera porté par l'association **Forge des
 communs**, en cours de formation. Une fois l'association déclarée, MayetCo SAS
 lui transmettra le site et les droits qu'elle tient sur le dépôt, y compris
 ceux que cette charte lui fait céder ; la charte sera alors réécrite à son nom.
@@ -38,7 +38,7 @@ patrimoniaux d'auteur attachés à votre contribution, à savoir :
 - **le droit de concéder des licences** sur tout ou partie de ces droits, sous
   la licence de son choix, libre ou non ;
 - **le droit de les céder à son tour**, en tout ou partie, et en particulier à
-  l'association Forge des communs quand elle portera Rouages : votre cession
+  l'association Forge des communs quand elle portera Rouages.fr : votre cession
   la suit, aux mêmes conditions, avec ce que la section 2 vous garantit.
 
 Le domaine de la cession est le suivant :

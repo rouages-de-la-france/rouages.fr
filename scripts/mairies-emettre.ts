@@ -4,7 +4,7 @@
  * publie sur service-public.fr : adresse et coordonnées, téléphone, courriel,
  * site internet, horaires, et le lien vers la fiche de l'annuaire.
  *
- * Le site de la commune est aussi là où elle publie ce que Rouages ne collecte
+ * Le site de la commune est aussi là où elle publie ce que Rouages.fr ne collecte
  * pas encore partout : la liste des délibérations examinées en séance, mise
  * en ligne dans la semaine quand la commune a un site (article L2121-25 du
  * code général des collectivités territoriales), et ses actes, sauf pour une

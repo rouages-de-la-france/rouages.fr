@@ -597,7 +597,7 @@ export function emettre(o: {
     maj: dateExport,
     source: 'BANATIC — export national des groupements de communes',
     decoupage: '@etalab/decoupage-administratif',
-    // code BANATIC -> compétences de Rouages qu'il permet de résoudre
+    // code BANATIC -> compétences de Rouages.fr qu'il permet de résoudre
     codes: Object.fromEntries(codesSuivis),
     // Compétence -> catégories d'intercommunalité auxquelles la loi la
     // transfère de plein droit. BANATIC n'enregistre que les transferts

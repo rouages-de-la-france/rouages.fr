@@ -19,7 +19,7 @@ https://rouages.fr/signaler
 <!-- Délibération, arrêté préfectoral, page officielle : c'est elle qui
      permettra la correction. -->
 
-### Ce que Rouages affichait
+### Ce que Rouages.fr affichait
 
 <!-- L'adresse de la page, la commune choisie s'il y en avait une, et la
      réponse telle qu'elle s'affichait. -->

@@ -476,7 +476,7 @@ async function principal() {
   // 1. Les codes à suivre viennent du contenu : c'est chaque compétence qui
   //    déclare comment elle se résout.
   const graphe = chargerGraphe();
-  const codesSuivis = new Map<string, string[]>(); // code BANATIC -> compétences Rouages
+  const codesSuivis = new Map<string, string[]>(); // code BANATIC -> compétences Rouages.fr
   for (const c of graphe.competences.values()) {
     for (const code of c.banatic) {
       if (!codesSuivis.has(code)) codesSuivis.set(code, []);

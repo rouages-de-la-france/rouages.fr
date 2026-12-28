@@ -1,11 +1,11 @@
-# Les localisations de projets européens corrigées par Rouages.
+# Les localisations de projets européens corrigées par Rouages.fr.
 #
 # Kohesio place chaque projet au point que déclare l'autorité de gestion, et
 # ce point est parfois faux. Une correction n'entre ici qu'une fois le bon
 # point vérifié : la collecte (`scripts/europe-emettre.ts`) recalcule la
 # commune où il tombe par les contours de l'IGN et refuse la correction si
 # elle ne s'accorde pas avec `commune`. La page du projet affiche
-# « localisation corrigée par Rouages, d'après … ».
+# « localisation corrigée par Rouages.fr, d'après … ».
 #
 # Chaque correction se signale aussi à Kohesio, depuis la fiche du projet ;
 # `signale_le` dit quand. Une correction devenue inutile — Kohesio a corrigé

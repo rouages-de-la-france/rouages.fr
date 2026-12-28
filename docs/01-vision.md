@@ -13,9 +13,9 @@ la fois : une institution, un texte, une démarche. Aucune ne montre le réseau 
 qui décide avec qui, qui paie qui, quelle compétence est partagée entre trois
 échelons dont personne ne connaît la frontière.
 
-## Ce que Rouages fait
+## Ce que Rouages.fr fait
 
-**Rouages est une carte, pas une encyclopédie.**
+**Rouages.fr est une carte, pas une encyclopédie.**
 
 Le site est un graphe navigable d'acteurs, de compétences, de flux et de
 processus. On y entre par un nœud, on suit ses relations, et à chaque nœud on
@@ -29,9 +29,9 @@ Deux règles en découlent, et elles sont structurantes :
 2. **Le contenu, c'est la relation.** Un nœud n'a d'intérêt que par ce à quoi il
    est relié. Un nœud isolé ne mérite pas d'exister.
 
-## Ce que Rouages n'est pas
+## Ce que Rouages.fr n'est pas
 
-| Rouages | Pas Rouages |
+| Rouages.fr | Pas Rouages.fr |
 |---|---|
 | Une carte des acteurs et de leurs relations | Une encyclopédie (→ Wikipédia) |
 | Un point d'entrée vers les sources | Une source de droit (→ Légifrance) |

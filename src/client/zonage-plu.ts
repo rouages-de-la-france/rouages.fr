@@ -5,7 +5,7 @@
  * défaut les secteurs d'une carte communale (`wfs_du:secteur_cc`).
  *
  * Rien ne part sans un clic : le service voit alors l'adresse IP du
- * visiteur, comme pour toute carte qu'il sert, et Rouages n'en garde rien.
+ * visiteur, comme pour toute carte qu'il sert, et Rouages.fr n'en garde rien.
  * Le zonage n'est pas stocké par le site — il pèserait des dizaines de
  * gigaoctets pour la France — et il est donc toujours celui que le
  * Géoportail publie au moment où on le demande.
