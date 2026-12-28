@@ -1,7 +1,7 @@
 ---
 /**
  * Le grand champ de recherche des « Données de chez moi » : une commune, un
- * code postal, une intercommunalité, un département ou une région. Sans
+ * code postal, une intercommunalité, un département, une région, ou un sujet. Sans
  * JavaScript, la liste des territoires de la page `/chez-moi` prend le relais.
  * « Là où je suis » mène à la commune où l'on se tient (`client/la-ou-je-suis.ts`).
  */
@@ -23,7 +23,8 @@ const { id, etiquette = 'Votre commune, son code postal, votre intercommunalité
     aria-expanded="false"
     aria-controls={`${id}-liste`}
   />
-  <ul id={`${id}-liste`} class="cm-liste" role="listbox" aria-label="Territoires trouvés"></ul>
+  <ul id={`${id}-liste`} class="cm-liste" role="listbox" aria-label="Résultats de la recherche"></ul>
+  <p class="cm-mienne" data-commune-choisie hidden></p>
   <p class="cm-ici">
     <button type="button" class="cm-ici-bouton" hidden>
       <span aria-hidden="true">⌖</span> Là où je suis
@@ -32,6 +33,7 @@ const { id, etiquette = 'Votre commune, son code postal, votre intercommunalité
   </p>
 </div>
 <script>
+  import '../client/commune-choisie.ts';
   import { brancherChezMoi } from '../client/chez-moi.ts';
   import { brancherLaOuJeSuis } from '../client/la-ou-je-suis.ts';
   for (const champ of document.querySelectorAll<HTMLInputElement>('.cm-champ input')) brancherChezMoi(champ.id);

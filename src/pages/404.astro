@@ -1,29 +1,41 @@
 ---
+/**
+ * La page d'une adresse qui n'existe pas. Le visiteur vient d'un lien périmé
+ * ou d'une adresse mal recopiée : on le lui dit avec ses mots, on lui donne le
+ * champ de recherche, et quand l'adresse laisse deviner ce qu'il cherchait —
+ * un code postal, un nom de commune, une fiche —, on le lui propose
+ * (`src/client/page-absente.ts`).
+ */
 import Base from '../layouts/Base.astro';
-import { construireReseau } from '../modele/reseau.ts';
-
-// Une page absente est presque toujours un nœud qui n'existe pas encore, ou
-// dont l'identifiant a changé. Plutôt qu'un cul-de-sac, on renvoie vers la
-// carte — c'est elle qui contient tout, et elle sait chercher.
-const reseau = construireReseau();
-const noeuds = reseau.noeuds.length;
+import ChampTerritoire from '../composants/ChampTerritoire.astro';
 ---
 
 <Base
   titre="Page introuvable"
-  description="Cette adresse ne correspond à aucun nœud du réseau."
+  description="Cette adresse ne correspond à aucune page de Rouages.fr."
 >
-  <div class="page">
-    <h1>Cette adresse ne mène nulle part</h1>
-    <p class="resume">
-      Le nœud que vous cherchez n’existe pas, ou plus sous ce nom. Le réseau des
-      acteurs publics en compte {noeuds} — c’est le meilleur endroit d’où repartir.
+  <div class="page page--etroite">
+    <h1>Cette page n’existe pas</h1>
+    <p class="resume" data-absente-texte>
+      L’adresse a pu être mal recopiée, ou la page a changé de nom depuis. Dites ce que vous cherchiez&nbsp;:
     </p>
+
+    <div data-absente-propositions aria-live="polite" hidden>
+      <h2 class="badge">Vous cherchiez peut-être</h2>
+      <ul></ul>
+    </div>
+
+    <ChampTerritoire id="absente-champ" etiquette="Une commune, un service, une démarche" />
+
+    <h2 class="badge">Ou repartir d’ici</h2>
     <ul>
-      <li><a href="/fonctionnement">Le réseau des acteurs publics</a></li>
-      <li><a href="/chez-moi">Les données de votre commune</a></li>
-      <li><a href="/glossaire">Le glossaire des sigles</a></li>
-      <li><a href="/methode">Comment le réseau est construit</a></li>
+      <li><a href="/">L’accueil</a>, et les questions qu’on se pose</li>
+      <li><a href="/chez-moi">Les données de votre commune</a>, par région et par département</li>
+      <li><a href="/fonctionnement">Qui décide quoi en France</a></li>
+      <li><a href="/signaler">Signaler un lien cassé</a>, si vous veniez d’une page de Rouages.fr</li>
     </ul>
   </div>
 </Base>
+<script>
+  import '../client/page-absente.ts';
+</script>

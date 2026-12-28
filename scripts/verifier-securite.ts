@@ -56,7 +56,7 @@ else {
   else {
     if (!connect.includes("'self'")) faute("CSP : connect-src sans 'self'");
     // Les adresses qu'un fichier qui appelle `fetch` ne cite que comme lien, jamais appelées.
-    const LIENS = new Set(['https://annuaire-entreprises.data.gouv.fr']);
+    const LIENS = new Set(['https://annuaire-entreprises.data.gouv.fr', 'https://vigieau.gouv.fr']);
     const fichiers = (dossier: string): string[] =>
       readdirSync(dossier).flatMap((n) => {
         const c = join(dossier, n);

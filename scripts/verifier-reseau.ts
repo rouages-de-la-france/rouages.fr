@@ -27,7 +27,7 @@
  * (`src/modele/reseau.ts`), donc il est de degré 1 par construction et non par
  * négligence.
  */
-import { DEMARCHES_DES_BLOCS } from '../src/modele/demarches-des-blocs.ts';
+import { DEMARCHES_DES_BLOCS, DEMARCHES_DES_COMPETENCES } from '../src/modele/demarches-des-blocs.ts';
 import { chargerGraphe } from '../src/modele/graphe.ts';
 import { construireReseau, type Reseau } from '../src/modele/reseau.ts';
 
@@ -142,7 +142,7 @@ mesurer(
 // exister, même celles des blocs qu'un build partiel n'affiche pas.
 {
   const processus = chargerGraphe().processus;
-  const inconnues = Object.entries(DEMARCHES_DES_BLOCS).flatMap(([bloc, ids]) =>
+  const inconnues = Object.entries({ ...DEMARCHES_DES_BLOCS, ...DEMARCHES_DES_COMPETENCES }).flatMap(([bloc, ids]) =>
     ids.filter((id) => !processus.has(id)).map((id) => `${bloc} → ${id}`),
   );
   attendre(

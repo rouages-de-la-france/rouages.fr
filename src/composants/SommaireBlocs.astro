@@ -1,0 +1,33 @@
+---
+/**
+ * En tête d'une page en boîtes (intercommunalité, département, région,
+ * syndicat) : le sommaire, « Tout déplier » et « Tout replier », et le script
+ * qui les anime (`src/client/blocs-echelon.ts`). Sans JavaScript, le sommaire
+ * reste et tout est déplié.
+ */
+interface Props {
+  /** L'identifiant et l'étiquette de chaque section, et si elle est présente. */
+  entrees: [string, string, unknown][];
+  de: string;
+}
+const { entrees, de } = Astro.props;
+const presentes = entrees.filter(([, , p]) => !!p);
+---
+{presentes.length > 1 && (
+  <nav class="p-sommaire c-sommaire" aria-label={`Les rubriques ${de}`}>
+    {presentes.map(([id, etiquette]) => <a class="p-sommaire-lien" href={`#${id}`}>{etiquette}</a>)}
+  </nav>
+)}
+{presentes.length > 1 && (
+  <div class="c-tout" data-tout hidden>
+    <span class="c-tout-nombre" data-tout-nombre></span>
+    <span class="c-tout-boutons">
+      <button type="button" data-tout-ouvrir="oui">Tout déplier</button>
+      <button type="button" data-tout-ouvrir="non">Tout replier</button>
+    </span>
+    <span class="visuellement-cache" role="status" data-tout-dit></span>
+  </div>
+)}
+<script>
+  import '../client/blocs-echelon.ts';
+</script>

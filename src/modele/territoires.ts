@@ -238,6 +238,8 @@ export interface EvenementCommune {
    * groupement. C'est souvent lui qui agit, et c'est pour cela qu'on le nomme.
    */
   par: string | null;
+  /** Le SIREN de ce groupement, quand c'est lui. */
+  siren: string | null;
   /** Une identité stable, pour l'`id` d'une entrée de flux. */
   cle: string;
 }
@@ -278,7 +280,10 @@ function annoncesModifiees(c: CommuneIndex): Map<string, string | null> {
   return m;
 }
 
-function rassemblerJournal(c: CommuneIndex): EvenementCommune[] {
+/** Tout le journal de la fenêtre, sans plafond : pour « Près de chez moi », qui le trie et le filtre. */
+export const journalEntier = (c: CommuneIndex): EvenementCommune[] => rassemblerJournal(c, Infinity);
+
+function rassemblerJournal(c: CommuneIndex, plafond = JOURNAL_MAX): EvenementCommune[] {
   const j = enCache(cacheJournal, c.dep, `dep/${c.dep}-journal.json`);
   const dep = enCache(cacheDep, c.dep, `dep/${c.dep}.json`);
   if (!j || !dep) return [];
@@ -311,7 +316,7 @@ function rassemblerJournal(c: CommuneIndex): EvenementCommune[] {
     });
   return retenus
     .sort((a, b) => b.d.localeCompare(a.d) || a.q.localeCompare(b.q, 'fr'))
-    .slice(0, JOURNAL_MAX)
+    .slice(0, plafond)
     .map((e) => ({
       genre: j.genres[e.g] ?? '',
       date: e.d,
@@ -319,6 +324,7 @@ function rassemblerJournal(c: CommuneIndex): EvenementCommune[] {
       detail: e.p ?? null,
       url: lienWeb(e.u),
       par: e.s ? (nomDe.get(e.s) ?? null) : null,
+      siren: e.s && nomDe.has(e.s) ? e.s : null,
       // Le genre, la date, l'acteur et l'intitulé : ce qui distingue un
       // événement de tout autre, et qui ne bouge pas d'une ingestion à la
       // suivante. Un agrégateur s'en sert pour savoir ce qu'il a déjà montré.

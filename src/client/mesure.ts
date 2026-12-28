@@ -12,6 +12,7 @@ export type Evenement =
   | 'question-suivie'
   | 'chez-vous-commune'
   | 'recherche-page'
+  | 'recherche-sujet'
   | 'carte-recherche'
   | 'signalement-issue'
   | 'signalement-courriel'

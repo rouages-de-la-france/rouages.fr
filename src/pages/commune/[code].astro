@@ -63,6 +63,9 @@ import Mairies from '../../composants/commune/Mairies.astro';
 import Europe from '../../composants/commune/Europe.astro';
 import Financeurs from '../../composants/commune/Financeurs.astro';
 import DeclarationElu from '../../composants/DeclarationElu.astro';
+import Joindre from '../../composants/Joindre.astro';
+import { contactCollectivite, contactDuSiren } from '../../modele/contacts.ts';
+import { DEMARCHES_DES_COMPETENCES } from '../../modele/demarches-des-blocs.ts';
 import Demarches from '../../composants/commune/Demarches.astro';
 import Fiscalite from '../../composants/commune/Fiscalite.astro';
 import Logements from '../../composants/commune/Logements.astro';
@@ -248,11 +251,51 @@ function direVerdict(v: Verdict): { qui: string; incise: string | null; etat: st
   }
 }
 
+const region = meta?.regions?.[commune.dep];
+const codeRegion = meta?.codesRegion?.[commune.dep];
+const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`;
+
+// À qui s'adresser : l'accueil de la mairie, et celui de chaque structure que
+// l'annuaire de service-public.fr recense — toutes les intercommunalités, les
+// départements et les régions, aucun syndicat (`scripts/contacts-emettre.ts`).
+const contactsStructures = new Map((fiche?.structures ?? []).map((s) => [s.siren, contactDuSiren(s.siren)]));
+const majContacts = [...contactsStructures.values()].find(Boolean)?.maj ?? null;
+const telMairie = vie.mairies?.liste[0]?.telephone ?? '';
+type AQui = { avant: string; tel: string; lien: string; texte: string };
+/** Le numéro à appeler pour une compétence, et où sont les autres coordonnées. */
+function aQuiSAdresser(v: Verdict): AQui[] {
+  const mairie = (avant: string): AQui[] => (vie.mairies ? [{ avant, tel: telMairie, lien: '#mairie', texte: 'ses horaires' }] : []);
+  switch (v.etat) {
+    case 'communale':
+      return mairie('La mairie');
+    case 'non-renseigne':
+      return mairie('La mairie saura vous orienter');
+    case 'a-defaut': {
+      const echelon = v.echelon === 'region' || v.echelon === 'departement' ? v.echelon : null;
+      const code = echelon === 'region' ? codeRegion : pageDep.split('/').pop();
+      const c = echelon && code ? contactCollectivite(echelon, code) : null;
+      return c ? [{ avant: v.qui.replace(/^l/, 'L'), tel: c.tel, lien: `/${echelon}/${code}#joindre`, texte: 'ses coordonnées' }] : [];
+    }
+    default: {
+      const connues = v.structures.flatMap((s) => {
+        const c = contactsStructures.get(s.siren);
+        return c ? [{ avant: s.nom, tel: c.tel, lien: `#joindre-${s.siren}`, texte: 'ses coordonnées' }] : [];
+      });
+      return connues.length ? connues : mairie('Structure absente de l’annuaire de l’administration ; la mairie saura vous orienter');
+    }
+  }
+}
+
 const lignes = fiche
   ? [...fiche.verdicts.entries()]
       .map(([id, v]) => ({
         noeud: nomDe.get(id)!,
         dit: direVerdict(v),
+        contacts: aQuiSAdresser(v),
+        demarches: (DEMARCHES_DES_COMPETENCES[id] ?? []).flatMap((d) => {
+          const n = nomDe.get(d);
+          return n ? [n] : [];
+        }),
         reserve: fiche.reserve(id),
       }))
       .filter((l) => l.noeud)
@@ -339,8 +382,6 @@ const journal = journalCommune(commune, 6);
 const PLAFOND_JOURNAL = 40;
 const faits = journalCommune(commune, PLAFOND_JOURNAL).length;
 
-const region = meta?.regions?.[commune.dep];
-const codeRegion = meta?.codesRegion?.[commune.dep];
 // Le canton (COG de l'INSEE), recoupé avec le répertoire des élus : `scripts/cantons-emettre.ts`.
 const canton = cantonsDep.get(commune.dep)?.c[commune.code] ?? null;
 // La circonscription (législatives 2024, recoupée avec le répertoire des élus) : `scripts/circonscriptions-emettre.ts`.
@@ -353,7 +394,6 @@ const nCirco = (code: string) => {
   const n = Number(code.slice(-2));
   return n === 1 ? '1re' : `${n}e`;
 };
-const pageDep = `/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}`;
 // « 1er adjoint au Maire » → « 1er adjoint » ; « Maire délégué » reste tel quel.
 /** « 13eme Vice-président du conseil communautaire » → « 13e vice-président du conseil communautaire ». */
 const siegeCc = (f: string) => {
@@ -561,7 +601,7 @@ import Synonymes from '../../composants/Synonymes.astro';
   flux={journal.length > 0 ? `/commune/${commune.code}-flux.xml` : undefined}
   section="chez-moi"
 >
-  <div class="page page--etroite page--commune">
+  <div class="page page--etroite page--blocs page--commune" data-commune-page={commune.nom}>
     {/* Un fil vers les échelons au-dessus, comme sur la page de l'intercommunalité. */}
     <p class="badge">
       Commune · <a href={pageDep}>{commune.depNom}</a>
@@ -594,11 +634,14 @@ import Synonymes from '../../composants/Synonymes.astro';
     <p class="resume">
       {commune.population.toLocaleString('fr-FR')} habitants · code postal {commune.cp} ·
       code INSEE {commune.code} ·{' '}
-      <a href={`/comparer?c=${commune.code}`}>la comparer à d’autres</a>
+      <a href={`/comparer?c=${commune.code}`}>la comparer à d’autres</a> ·{' '}
+      <a href={`/fiche-a-imprimer?c=${commune.code}`}>sa fiche d’une page, à imprimer</a>
+      <button type="button" class="ma-commune" data-ma-commune data-code={commune.code} data-nom={commune.nom} data-cp={commune.cp} data-dep={commune.dep} data-dep-nom={commune.depNom} data-population={commune.population} hidden></button>
     </p>
     <div class="photo-village" data-photo-commune={commune.code} data-nom={commune.nom}></div>
     <script>
       import '../../client/photo-village.ts';
+      import '../../client/ma-commune.ts';
     </script>
     {!fiche && (
       <p class="c-vide">
@@ -828,15 +871,26 @@ import Synonymes from '../../composants/Synonymes.astro';
                 )}
               </strong>
               <span class="v-nature">{s.natureLibelle}</span>
+              {contactsStructures.get(s.siren) && <div id={`joindre-${s.siren}`} class="c-joindre"><Joindre c={contactsStructures.get(s.siren)!} bref /></div>}
             </li>
           ))}
         </ul>
+        {fiche.structures.some((s) => !contactsStructures.get(s.siren)) && (
+          <p class="mesure c-sans-fiche">
+            Les syndicats n’ont pas de fiche dans l’annuaire de l’administration&nbsp;: {vie.mairies ? <a href="#mairie">la mairie</a> : 'la mairie'} vous dira comment les joindre.
+          </p>
+        )}
+        {majContacts && (
+          <p class="p-source-territoire">
+            {`Coordonnées : Annuaire de l’administration de service-public.fr, lu le ${majContacts}.`}
+          </p>
+        )}
       </section>
     )}
 
     {lignes.length > 0 && (
       <section id="competences">
-        <h2 class="badge">Qui exerce quoi, ici</h2>
+        <h2 class="badge">Qui exerce quoi, et à qui s’adresser</h2>
         <dl class="c-verdicts">
           {lignes.map((l) => (
             <div id={`exerce-${l.noeud.id}`}>
@@ -845,6 +899,19 @@ import Synonymes from '../../composants/Synonymes.astro';
                 <span class={`c-verdict c-verdict--${l.dit.etat}`}><Glose texte={l.dit.qui} /></span>
                 {l.dit.incise && <span class="c-incise">{l.dit.incise}</span>}
                 {l.reserve && <span class="c-reserve">{l.reserve}</span>}
+                {l.contacts.length > 0 && (
+                  <span class="c-aqui">
+                    {l.contacts.map((a, i) => (
+                      <>{i > 0 && ' · '}{a.avant}{' : '}{a.tel && <><a href={`tel:${a.tel.replace(/[^\d+]/g, '')}`}>{a.tel}</a>{', '}</>}<a href={a.lien}>{a.texte}</a></>
+                    ))}
+                  </span>
+                )}
+                {l.demarches.length > 0 && (
+                  <span class="c-aqui">
+                    {l.demarches.length > 1 ? 'Démarches : ' : 'Démarche : '}
+                    {l.demarches.map((d, i) => <>{i > 0 && ' · '}<a href={`/n/${d.id}`}>{d.nom}</a></>)}
+                  </span>
+                )}
                 {l.noeud.id === 'dechets-menagers' && fiche && (() => {
                   // BANATIC distingue la collecte (2080) et le traitement (2085),
                   // souvent confiés à deux structures différentes (décision du
@@ -1646,7 +1713,8 @@ import Synonymes from '../../composants/Synonymes.astro';
         <h2 class="badge">Ce qui a bougé récemment</h2>
         <p class="mesure">
           Les six derniers faits datés — ici et dans les structures dont la commune dépend,
-          qui agissent le plus souvent pour elle.
+          qui agissent le plus souvent pour elle. <a href={`/pres-de-chez-moi?c=${commune.code}`}>Tous ceux des six derniers mois</a>,
+          avec les votes du conseil et les arrêtés de la préfecture.
           {' '}<a href={`/commune/${commune.code}-flux.xml`}>S’abonner au flux</a>, pour le
           recevoir dans un agrégateur. Le site ne demande aucune adresse et n’en conserve aucune.
         </p>

@@ -18,6 +18,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
+import { controlerSujets } from '../src/modele/sujets.ts';
 import { controlerDispositifs } from '../src/modele/dispositifs.ts';
 import { controlerJeuxClasse } from '../src/modele/jeux-classe.ts';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -435,6 +436,8 @@ erreurs.push(...controlerNouveautes().erreurs);
 // Les synonymes de recherche (`contenu/synonymes.yaml`) : écrits comme la
 // recherche les compare, sans équivalent vide ni en double.
 erreurs.push(...controlerSynonymes());
+// Les sujets de la recherche (`contenu/recherche.yaml`) : chacun mène à un bloc ou à une page qui existe.
+erreurs.push(...controlerSujets());
 
 /* ------------------------------------------------------------------ *
  * Les aides locales à la rénovation (`contenu/aides-locales.yaml`) :

@@ -2608,6 +2608,9 @@ function secheresse(c: CommuneFiche): Secheresse | null {
   };
 }
 
+/** Ce que « Près de chez moi » ajoute au journal, sans assembler toute la page de la commune. */
+export const vieLocale = (c: CommuneFiche) => ({ raa: raa(c), deliberationsLues: deliberationsLues(c), secheresse: secheresse(c) });
+
 export function complementsVie(c: CommuneFiche): ComplementsVie {
   return {
     sante: sante(c),

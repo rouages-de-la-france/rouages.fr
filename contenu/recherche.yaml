@@ -1,0 +1,134 @@
+# Les sujets que la recherche propose, en plus des communes — voir src/client/recherche.ts.
+#
+# Le champ de l'en-tête ne connaissait que les communes : « poubelle »,
+# « cantine » ou « passeport » n'y trouvaient rien. Les fiches du réseau
+# (compétences, démarches, institutions) et les sigles du glossaire y entrent
+# d'eux-mêmes ; on n'écrit ici que ce qu'ils ne disent pas : les rubriques de
+# la page d'une commune, les pages du site, et ce que Rouages.fr ne traite pas
+# mais que service-public.fr explique.
+#
+# Un sujet a :
+# - `nom` : ce qui s'affiche ;
+# - `mots` : ce que le visiteur tape, sans accents ni majuscules ; le pluriel
+#   simple n'a pas besoin d'entrée, ni les mots déjà dans le nom ;
+# - `bloc` : la rubrique de la page d'une commune qui répond. Le visiteur qui a
+#   choisi sa commune y va droit ; les autres la choisissent d'abord ;
+# - `lien` : une page du site, ou une fiche de service-public.fr.
+#
+# `npm run valider` contrôle que chaque bloc et chaque page existent.
+
+# Des mots de plus pour les fiches du réseau, par identifiant.
+noeuds:
+  dechets-menagers: [poubelle, ordures, dechetterie, decheterie, tri, encombrants, collecte, ramassage]
+  eau-potable: [eau, eau du robinet, prix de l eau, facture d eau, compteur d eau]
+  assainissement: [egout, tout a l egout, fosse septique, eaux usees]
+  voirie-communale: [route, rue, trottoir, nid de poule, trou dans la route, deneigement]
+  delivrance-autorisation-urbanisme: [permis de construire, declaration de travaux]
+  redaction-plu: [plu, plan local d urbanisme, terrain constructible, zone constructible]
+  organisation-mobilite: [bus, car, transport en commun, mobilite]
+  carte-scolaire: [carte scolaire, ouverture de classe, fermeture de classe]
+  colleges: [college]
+  lycees: [lycee]
+  ecoles-primaires: [ecole, ecole maternelle, ecole primaire]
+  routes-departementales: [route departementale]
+  aide-sociale-communale: [aide sociale, ccas, secours]
+  action-sociale: [rsa, aide sociale]
+  cimetiere: [concession, tombe, enterrement]
+  police-tranquillite: [bruit, voisin, nuisance, police municipale]
+  inscription-ecole: [inscrire a l ecole, inscription scolaire]
+  inscription-electorale: [voter, carte electorale, liste electorale]
+  permis-de-construire: [construire, extension, veranda, abri de jardin]
+  demande-rsa: [rsa, revenu minimum]
+  demande-logement-social: [hlm, logement social]
+  demander-aide-ccas: [aide alimentaire, impaye, ccas]
+  demander-apa: [apa, personne agee, maintien a domicile, maison de retraite]
+  saisir-la-mdph: [handicap, mdph, aah, carte mobilite inclusion]
+  inscrire-au-transport-scolaire: [bus scolaire, car scolaire, ramassage scolaire]
+  contester-taxe-fonciere: [taxe fonciere, impots locaux]
+  devenir-assistant-maternel: [nounou, assistante maternelle]
+  creer-une-entreprise: [auto entrepreneur, micro entreprise]
+  saisir-le-conciliateur: [conflit de voisinage, litige]
+
+sujets:
+  # --- les rubriques de la page d'une commune ---
+  - { nom: "La mairie : téléphone et horaires", mots: [mairie, hotel de ville, secretariat de mairie, telephone de la mairie, horaires de la mairie], bloc: mairie }
+  - { nom: "Le maire et le conseil municipal", mots: [maire, adjoint, conseiller municipal, elu, conseil municipal], bloc: elus }
+  - { nom: "Ce que le conseil municipal a voté", mots: [deliberation, conseil municipal, compte rendu, proces verbal, vote du conseil], bloc: conseil-vote, lien: /deliberations }
+  - { nom: "Qui exerce quoi dans la commune", mots: [competence, qui decide, qui s occupe, interlocuteur], bloc: competences }
+  - { nom: "Les cantines", mots: [cantine, restaurant scolaire, repas scolaire], bloc: cantines }
+  - { nom: "Les écoles et les collèges", mots: [ecole, maternelle, college, lycee, classe], bloc: ecoles }
+  - { nom: "L’accueil des tout-petits", mots: [creche, nounou, garde d enfant, assistante maternelle, petite enfance, bebe], bloc: petite-enfance }
+  - { nom: "Le médecin et l’accès aux soins", mots: [medecin, docteur, generaliste, sante, soins, desert medical], bloc: sante }
+  - { nom: "Les services du quotidien", mots: [pharmacie, la poste, banque, commerce, boulangerie, supermarche, coiffeur, dentiste, infirmier], bloc: equipements }
+  - { nom: "Les hôpitaux, gendarmeries et services publics", mots: [hopital, urgences, gendarmerie, police, tresorerie, france services, maison de sante], bloc: services }
+  - { nom: "Trouver le plus proche", mots: [le plus proche, a proximite, autour de moi, piscine, distributeur, borne], lien: /le-plus-proche }
+  - { nom: "Les transports en commun", mots: [bus, car, tram, metro, horaire de bus, arret], bloc: transports }
+  - { nom: "Le train et les gares", mots: [train, gare, sncf, ter], bloc: gares }
+  - { nom: "La recharge électrique et le covoiturage", mots: [borne de recharge, voiture electrique, covoiturage], bloc: recharge }
+  - { nom: "Les prix des stations-service", mots: [essence, carburant, gazole, diesel, station service], bloc: carburants }
+  - { nom: "La fibre, l’eau et l’énergie", mots: [fibre, internet, wifi, adsl, electricite, gaz, qualite de l eau], bloc: reseaux }
+  - { nom: "Le mobile : antennes et couverture", mots: [antenne, "4g", "5g", telephone mobile, reseau mobile, portable], bloc: mobile }
+  - { nom: "Les restrictions d’eau", mots: [secheresse, restriction d eau, arrosage, arroser], bloc: secheresse }
+  - { nom: "Les risques", mots: [risque, inondation, crue, seisme, radon, argile, catastrophe naturelle, tempete], bloc: risques }
+  - { nom: "Ce qui peut s’y construire", mots: [plu, terrain constructible, urbanisme, zone, zonage, terrain], bloc: urbanisme }
+  - { nom: "Le prix des maisons et des terrains", mots: [prix, immobilier, maison, appartement, vente, acheter], bloc: marche }
+  - { nom: "Les loyers", mots: [loyer, location, louer], bloc: loyers }
+  - { nom: "Les aides à la rénovation", mots: [renovation, isolation, maprimerenov, travaux, pompe a chaleur, chauffage, fenetre], bloc: aides-locales, lien: /simulateurs/renovation }
+  - { nom: "Le logement social", mots: [hlm, logement social], bloc: logement-social }
+  - { nom: "Les comptes de la commune", mots: [budget, compte, dette, depense, finances], bloc: comptes }
+  - { nom: "Ce qui est prélevé ici", mots: [impot, taxe fonciere, taxe d habitation, taxe des ordures menageres, impots locaux], bloc: preleve }
+  - { nom: "Les marchés publics", mots: [marche public, appel d offres], bloc: marches }
+  - { nom: "Les associations", mots: [association, club], bloc: associations }
+  - { nom: "Les subventions", mots: [subvention], bloc: subventions }
+  - { nom: "Ce que la préfecture a publié", mots: [arrete, prefecture, prefet, recueil des actes], bloc: prefecture }
+  - { nom: "Les résultats des élections", mots: [election, resultat des elections, vote, presidentielle, legislatives], bloc: votes }
+  - { nom: "L’élection municipale", mots: [municipales, election municipale, liste], bloc: election }
+  - { nom: "Les habitants et leur âge", mots: [population, nombre d habitants, age, naissance, demographie], bloc: habitants }
+  - { nom: "Revenus, emploi, diplômes", mots: [revenu, niveau de vie, chomage, emploi, diplome, pauvrete, salaire], bloc: niveaux }
+  - { nom: "Les entreprises", mots: [entreprise, artisan, commerce], bloc: entreprises }
+  - { nom: "La sécurité", mots: [delinquance, cambriolage, vol, police, gendarmerie, securite], bloc: securite }
+  - { nom: "Les équipements sportifs", mots: [sport, stade, gymnase, piscine, terrain de foot, tennis, city stade], bloc: sport }
+  - { nom: "Les lieux culturels", mots: [bibliotheque, mediatheque, cinema, musee, theatre, culture], bloc: culture }
+  - { nom: "Les monuments historiques", mots: [patrimoine, eglise, chateau, monument], bloc: monuments }
+  - { nom: "À voir, à faire", mots: [randonnee, tourisme, balade, visiter, sentier], bloc: a-voir }
+  - { nom: "Les hébergements classés", mots: [hotel, camping, gite, chambre d hotes, vacances], bloc: hebergements }
+  - { nom: "La qualité de l’eau de baignade", mots: [baignade, plage, lac, plan d eau], bloc: baignade }
+  - { nom: "Les toilettes publiques", mots: [toilettes, wc], bloc: toilettes }
+  - { nom: "Les défibrillateurs", mots: [defibrillateur, dae, arret cardiaque], bloc: defibrillateurs }
+  - { nom: "Les contrôles sanitaires des commerces", mots: [hygiene, restaurant, controle sanitaire, alim confiance], bloc: alimentation }
+  - { nom: "Les installations classées", mots: [usine, eolienne, icpe, elevage, seveso, carriere], bloc: installations }
+  - { nom: "Les sols pollués", mots: [pollution, site pollue, basol, casias], bloc: sols-pollues }
+
+  # --- les pages du site ---
+  - { nom: "Que se passe-t-il près de chez moi ?", mots: [actualite, nouvelles, evenement, recent, quoi de neuf, journal], lien: /pres-de-chez-moi }
+  - { nom: "Une fiche d’une page sur ma commune, à imprimer", mots: [imprimer, fiche, pdf, resume, expose], lien: /fiche-a-imprimer }
+  - { nom: "Comparer des communes", mots: [comparer, comparaison, difference], lien: /comparer }
+  - { nom: "Trouver des communes selon des critères", mots: [ou habiter, demenager, choisir une commune, classement, critere], lien: /trouver-des-communes }
+  - { nom: "Chercher dans les délibérations", mots: [deliberation, chercher une deliberation], lien: /deliberations }
+  - { nom: "Combien vaut ma maison ?", mots: [estimation, estimer, prix de ma maison, valeur, vendre], lien: /simulateurs/estimation, genre: simulateur }
+  - { nom: "Quelle autorisation pour mes travaux ?", mots: [permis de construire, declaration prealable, declaration de travaux, travaux, cloture, piscine, veranda, abri de jardin, garage, extension], lien: /simulateurs/autorisation, genre: simulateur }
+  - { nom: "Rénover : ce que ça coûte, ce que ça rapporte", mots: [renovation, isolation, maprimerenov, pompe a chaleur], lien: /simulateurs/renovation, genre: simulateur }
+  - { nom: "Frais d’achat : qui touche quoi", mots: [frais de notaire, notaire, droits de mutation], lien: /simulateurs/frais-achat, genre: simulateur }
+  - { nom: "Louer : ce que ça rapporte", mots: [investissement locatif, rendement, bailleur, louer], lien: /simulateurs/locatif, genre: simulateur }
+  - { nom: "Ce qui touche ma parcelle", mots: [parcelle, cadastre, terrain, zone du plu, servitude], lien: /simulateurs/ma-parcelle, genre: simulateur }
+  - { nom: "L’argent public", mots: [budget de l etat, depense publique, impot, dette publique], lien: /argent-public }
+  - { nom: "Les aides et dispositifs de l’État", mots: [dispositif, aide de l etat, dotation], lien: /dispositif }
+  - { nom: "Les jeux", mots: [jeu, quiz, jouer], lien: /jeux }
+  - { nom: "Pour la classe", mots: [enseignant, professeur, eleve, emc, education civique, cours], lien: /jeux/classe }
+  - { nom: "Signaler une erreur, demander un retrait", mots: [erreur, contact, signaler, retrait, opposition, rgpd, supprimer mon nom], lien: /signaler }
+  - { nom: "Glossaire des sigles", mots: [sigle, glossaire, definition, lexique], lien: /glossaire }
+
+  # --- ce que Rouages.fr ne traite pas : la fiche officielle ---
+  - { nom: "Passeport", mots: [passeport], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N360" }
+  - { nom: "Carte d’identité", mots: [carte d identite, cni, piece d identite, titre d identite], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N358" }
+  - { nom: "Carte grise", mots: [carte grise, immatriculation, certificat d immatriculation, voiture], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N367" }
+  - { nom: "Permis de conduire", mots: [permis de conduire, permis b, points de permis], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N530" }
+  - { nom: "Acte de naissance", mots: [acte de naissance, extrait de naissance, etat civil], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427" }
+  - { nom: "Acte de mariage", mots: [acte de mariage, etat civil], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1432" }
+  - { nom: "Se marier", mots: [mariage, se marier], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F930" }
+  - { nom: "Pacs", mots: [pacs, pacser], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N144" }
+  - { nom: "Recensement citoyen, à 16 ans", mots: [recensement citoyen, jdc, journee defense, 16 ans], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F870" }
+  - { nom: "Changement d’adresse", mots: [changement d adresse, demenagement, demenager], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R11193" }
+  - { nom: "Un proche est décédé", mots: [deces, mort, obseques, acte de deces], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" }
+  - { nom: "Prime d’activité", mots: [prime d activite], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N31477" }
+  - { nom: "Allocation chômage", mots: [chomage, allocation chomage, are], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N178" }

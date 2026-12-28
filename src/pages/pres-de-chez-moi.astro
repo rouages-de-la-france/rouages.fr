@@ -1,0 +1,44 @@
+---
+/**
+ * Que se passe-t-il près de chez moi ? Ce que le conseil a voté, les actes de
+ * la préfecture, les marchés de la commune et de ses groupements, les
+ * restrictions d'eau, sur une seule page et par date. Les données viennent de
+ * `/pres-de-chez-moi/XX.json`, un fichier par département.
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import { FENETRE_MOIS } from '../modele/journal.ts';
+---
+<Base
+  titre="Que se passe-t-il près de chez moi ?"
+  description="Ce que le conseil municipal a voté, les arrêtés de la préfecture, les marchés de la commune et de son intercommunalité, les restrictions d’eau : les faits des derniers mois, par date."
+  section="chez-moi"
+>
+  <div class="page page--etroite">
+    <p class="badge">Données de chez moi</p>
+    <h1>Que se passe-t-il près de chez moi&nbsp;?</h1>
+    <p class="resume">
+      {`Votes du conseil, arrêtés de la préfecture, marchés, restrictions d’eau : les faits des ${FENETRE_MOIS} derniers mois dans une commune et dans les structures dont elle dépend, du plus récent au plus ancien.`}
+    </p>
+    <ChampCommune id="pres-champ" etiquette="Votre commune, ou son code postal" />
+
+    <p class="pres-etat" id="pres-etat" role="status"></p>
+    <div id="pres" hidden>
+      <h2 id="pres-titre"></h2>
+      <p class="pres-liens" id="pres-liens"></p>
+      <div class="pres-eau" id="pres-eau"></div>
+      <fieldset class="pres-filtres" id="pres-filtres"><legend>Montrer</legend></fieldset>
+      <div id="pres-liste"></div>
+      <p><button type="button" class="pres-plus" id="pres-plus" hidden></button></p>
+      <p class="pres-etat" id="pres-manque"></p>
+      <p class="p-source-territoire">
+        D’après les données essentielles de la commande publique, les délibérations publiées par les collectivités, le recueil
+        des actes de la préfecture, le BODACC, le répertoire national des associations et VigiEau. Chaque fait renvoie à sa
+        source quand elle a une adresse&nbsp;; la page de la commune les détaille. Un acte publié tardivement est rangé à sa date.
+      </p>
+    </div>
+  </div>
+</Base>
+<script>
+  import '../client/pres-de-chez-moi.ts';
+</script>

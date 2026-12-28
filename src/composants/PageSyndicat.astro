@@ -11,6 +11,9 @@
  * syndicat.
  */
 import Base from '../layouts/Base.astro';
+import SommaireBlocs from './SommaireBlocs.astro';
+import Joindre from './Joindre.astro';
+import { contactDuSiren } from '../modele/contacts.ts';
 import Glose from './Glose.astro';
 import Marches from './commune/Marches.astro';
 import { collectivites, lienCollectivite, type marchesGroupement } from '../modele/fiche-commune.ts';
@@ -42,13 +45,14 @@ const departements = [
   ).values(),
 ];
 const total = marches.liste[0]?.total ?? 0;
+const contact = contactDuSiren(s.siren);
 ---
 <Base
   titre={s.nom}
   description={`${s.natureLibelle} de ${nf(n)} commune${n > 1 ? 's' : ''} : ce que ses communes lui ont transféré, et ses ${nf(total)} marchés publics.`}
   section="chez-moi"
 >
-  <div class="page page--etroite">
+  <div class="page page--etroite page--blocs page--echelon">
     <p class="badge">
       {s.natureLibelle}
       {departements.map((c) => (
@@ -61,6 +65,26 @@ const total = marches.liste[0]?.total ?? 0;
         'Ce que ses communes lui ont transféré, ce qu’il commande, et ses communes.'}
     </p>
 
+    <SommaireBlocs
+      de="du syndicat"
+      entrees={[
+        ['joindre', 'Le joindre', true],
+        ['competences', 'Ce qu’il exerce', competences.length > 0],
+        ['marches', 'Ses marchés', true],
+        ['communes', 'Ses communes', true],
+      ]}
+    />
+    <section id="joindre">
+      <h2 class="badge">Le joindre</h2>
+      {contact ? (
+        <Joindre c={contact} />
+      ) : (
+        <p class="mesure">
+          L’annuaire de service-public.fr ne donne pas ses coordonnées&nbsp;: il ne recense pas les syndicats.
+          La mairie d’une de ses communes sait à qui vous adresser. {n > 0 && n <= 12 && <>Elles sont <a href="#communes">plus bas</a>.</>}
+        </p>
+      )}
+    </section>
     {competences.length > 0 && (
       <section id="competences">
         <h2 class="badge">Ce que ses communes lui ont transféré</h2>
