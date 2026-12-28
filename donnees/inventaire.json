@@ -3,6 +3,8 @@
   "associations",
   "attributions.json",
   "avis.json",
+  "blasons",
+  "blasons.json",
   "budget-etat-actions.json",
   "budget-etat-execution.json",
   "budget-etat-programmes.json",
@@ -109,6 +111,10 @@
   "bio": [
    101,
    25349
+  ],
+  "blasons": [
+   101,
+   19177
   ],
   "caf": [
    100,

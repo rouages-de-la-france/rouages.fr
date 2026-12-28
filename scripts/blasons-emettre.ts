@@ -140,7 +140,13 @@ function texteWiki(t: string): string {
 export function nomDAuteur(t: string): string {
   const s = t.replace(/[\u200e\u200f]/g, '').trim();
   const dit = /^No machine-readable author provided\. (.+?) assumed/.exec(s) ?? /This illustration was made by (.+?) \. /.exec(s);
-  const a = (dit ? dit[1] : s).replace(/~commonswiki$/, '').trim();
+  const a = (dit ? dit[1] : s)
+    .replace(/~commonswiki$/, '')
+    .replace(/^(?:The )?original uploader was /i, '')
+    .replace(/ at (?:\w+ Wikipedia|\w+\.wikipedia) ?\.?$/i, '')
+    .replace(/(?:\b[a-z]{2}:)?\bUser:/gi, '')
+    .replace(/\s+,/g, ',')
+    .trim();
   return a.length <= 60 && !/^(unknown|inconnu|anonym|own work|self|travail personnel|this (vector|svg|image|file)|\?|-+$)|[{}[\]|]/i.test(a) ? a : '';
 }
 
@@ -177,7 +183,7 @@ export function blasonnementDe(wikitexte: string): string {
   }
   // Les ordinaux et les annotations du modèle : {{1er}}, {{2e}}, {{refnec}}.
   t = t.replace(/\{\{\s*(\d+(?:er|re|e|d|de|nd))\s*\}\}/gi, '$1').replace(/\{\{\s*(refnec|référence nécessaire)[^{}]*\}\}/gi, '').replace(/\*/g, '');
-  const s = texteWiki(t).replace(/^[«"“\s]+|[»"”\s]+$/g, '').replace(/\s+([,.])/g, '$1');
+  const s = texteWiki(t).replace(/^[«"“:\s]+|[»"”\s]+$/g, '').replace(/\s+([,.])/g, '$1');
   // Sans un émail nommé en français, ce n'est pas un blasonnement.
   if (/pas de blasonnement/i.test(s)) return '';
   return s.length >= 8 && s.length <= 700 && /\b(or|argent|azur|gueules|sable|sinople|pourpre|hermines?|vair)\b/i.test(s) ? s[0].toUpperCase() + s.slice(1) : '';
@@ -259,6 +265,8 @@ export async function collecterBlasons(
   if (parCommune.size < 15000) return indisponible(dire, `Blasons : ${parCommune.size} communes seulement dans Wikidata, on garde l’ingestion précédente.`);
   const enVigueur = (p: string) => `SELECT ?c ?b WHERE { ?i wdt:${p} ?c ; wdt:P94 ?b . FILTER NOT EXISTS { ?i wdt:P576 ?f } }`;
   const deps = await wikidata(enVigueur('P2586'));
+  // Wikidata range la commune de Monaco sous le code 99.
+  deps.delete('99');
   const regions = await wikidata(enVigueur('P2585'));
 
   const choix = new Map<string, Choix>(choisir(lignes, parCommune, reportsDuDecoupage().actuelles));
