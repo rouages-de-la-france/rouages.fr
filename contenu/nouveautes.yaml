@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: icones-blocs
+  date: 2026-12-28
+  genre: page
+  titre: Une icône devant chaque rubrique
+  texte: >-
+    Sur la page d’une commune, d’un syndicat, d’une intercommunalité, d’un
+    département ou d’une région, chaque rubrique porte une icône à la couleur
+    de son thème, pour la retrouver plus vite.
+  lien: /commune/03165
 - id: glossaire-mots
   date: 2026-12-28
   genre: page

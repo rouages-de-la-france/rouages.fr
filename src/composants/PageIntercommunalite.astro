@@ -1,4 +1,5 @@
 ---
+import TitreBloc from './TitreBloc.astro';
 import { deLieu } from '../modele/article-lieu.ts';
 /**
  * La page d'une intercommunalité à fiscalité propre : ce que ses communes lui
@@ -144,13 +145,13 @@ const sommaire: [string, string, unknown][] = [
     )}
     {contact && (
       <section id="joindre">
-        <h2 class="badge">La joindre</h2>
+        <TitreBloc bloc="joindre">La joindre</TitreBloc>
         <Joindre c={contact} />
       </section>
     )}
     {competences.length > 0 && (
       <section id="competences">
-        <h2 class="badge">Ce que ses communes lui ont transféré</h2>
+        <TitreBloc bloc="competences">Ce que ses communes lui ont transféré</TitreBloc>
         <ul class="c-structures">
           {competences.map((c) => (
             <li>
@@ -168,7 +169,7 @@ const sommaire: [string, string, unknown][] = [
 
     {comptes ? (
       <section id="comptes" class="p-finances p-echelons">
-        <h2 class="badge">{`Ses comptes, en ${annee}`}</h2>
+        <TitreBloc bloc="comptes">{`Ses comptes, en ${annee}`}</TitreBloc>
         <ComptesCollectivite c={comptes} echelon="intercommunalités" maj={null} noteTva={false}>
           {negatifs && (
             <p class="p-strate">
@@ -195,41 +196,41 @@ const sommaire: [string, string, unknown][] = [
 
     {flux.length > 0 && (
       <section id="percu" class="p-finances p-flux-percus">
-        <h2 class="badge">Ce qu’elle perçoit à la place des communes</h2>
+        <TitreBloc bloc="percu">Ce qu’elle perçoit à la place des communes</TitreBloc>
         <FluxPercus liste={flux} annees={anneesFlux()} />
       </section>
     )}
 
     {marches && (
       <section id="marches" class="p-marches">
-        <h2 class="badge">Ses marchés publics</h2>
+        <TitreBloc bloc="marches">Ses marchés publics</TitreBloc>
         <Marches liste={marches.liste} depuis={marches.depuis} fenetre={marches.fenetre} procedures={marches.procedures} rapprochements={rapprochementsMarches} departement={e.deps.length === 1 ? e.deps[0] : undefined} />
       </section>
     )}
 
     {investissement && (
       <section id="investissement">
-        <h2 class="badge">Les projets que l’État a subventionnés</h2>
+        <TitreBloc bloc="investissement">Les projets que l’État a subventionnés</TitreBloc>
         <Investissement i={investissement} echelon="intercommunalite" />
       </section>
     )}
 
     {zonages && (
       <section id="zonages">
-        <h2 class="badge">Les programmes de l’État et les zonages de ses communes</h2>
+        <TitreBloc bloc="zonages">Les programmes de l’État et les zonages de ses communes</TitreBloc>
         <ZonagesGroupe z={zonages} nommer />
       </section>
     )}
 
     {petiteEnfance && (
       <section id="petite-enfance">
-        <h2 class="badge">L’accueil des tout-petits</h2>
+        <TitreBloc bloc="petite-enfance">L’accueil des tout-petits</TitreBloc>
         <PetiteEnfance p={petiteEnfance} />
       </section>
     )}
 
     <section id="communes" class="p-echelons">
-      <h2 class="badge">{`Ses ${nf(n)} communes`}</h2>
+      <TitreBloc bloc="communes">{`Ses ${nf(n)} communes`}</TitreBloc>
       <ul class="c-communes">
         {e.communes.map((c) => (
           <li>

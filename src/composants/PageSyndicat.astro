@@ -1,4 +1,5 @@
 ---
+import TitreBloc from './TitreBloc.astro';
 /**
  * La page d'un syndicat : ce que ses communes lui ont transféré, ses marchés,
  * et ses communes membres. Les membres qui ne sont pas des communes — un
@@ -75,7 +76,7 @@ const contact = contactDuSiren(s.siren);
       ]}
     />
     <section id="joindre">
-      <h2 class="badge">Le joindre</h2>
+      <TitreBloc bloc="joindre">Le joindre</TitreBloc>
       {contact ? (
         <Joindre c={contact} />
       ) : (
@@ -87,7 +88,7 @@ const contact = contactDuSiren(s.siren);
     </section>
     {competences.length > 0 && (
       <section id="competences">
-        <h2 class="badge">Ce que ses communes lui ont transféré</h2>
+        <TitreBloc bloc="competences">Ce que ses communes lui ont transféré</TitreBloc>
         <ul class="c-structures">
           {competences.map((c) => (
             <li>
@@ -102,12 +103,12 @@ const contact = contactDuSiren(s.siren);
     )}
 
     <section id="marches" class="p-marches">
-      <h2 class="badge">Ses marchés publics</h2>
+      <TitreBloc bloc="marches">Ses marchés publics</TitreBloc>
       <Marches liste={marches.liste} depuis={marches.depuis} fenetre={marches.fenetre} procedures={marches.procedures} departement={s.deps.length === 1 ? s.deps[0] : undefined} />
     </section>
 
     <section id="communes" class="p-echelons">
-      <h2 class="badge">{n > 1 ? `Ses ${nf(n)} communes membres` : 'Sa commune membre'}</h2>
+      <TitreBloc bloc="communes">{n > 1 ? `Ses ${nf(n)} communes membres` : 'Sa commune membre'}</TitreBloc>
       <ul class="c-communes">
         {s.communes.map((c) => (
           <li>

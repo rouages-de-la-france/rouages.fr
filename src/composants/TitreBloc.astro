@@ -1,0 +1,12 @@
+---
+/** Le titre d'une boîte, précédé de son icône aux couleurs de l'onglet. */
+import Icone from './Icone.astro';
+import { iconeDuBloc } from '../modele/icones.ts';
+
+interface Props {
+  /** L'identifiant de la section. */
+  bloc: string;
+}
+const { nom, theme } = iconeDuBloc(Astro.props.bloc);
+---
+<h2 class="badge c-titre-bloc"><span class="pastille pastille--petite" data-theme-couleur={theme}><Icone nom={nom} /></span><span><slot /></span></h2>
