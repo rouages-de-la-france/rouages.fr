@@ -31,9 +31,14 @@
 #                 `npx tsx scripts/retraits.ts <commune> <NOM> <Prénom> <naissance>`
 #                 avec ROUAGES_RETRAITS_SECRET défini dans l'environnement.
 #   declarations: la page nominative de l'élu à la HATVP et la rubrique
-#                 retirée (« activité du conjoint », « collaborateur »,
-#                 « observation »…) — pour un conjoint ou un collaborateur qui
-#                 demande à ne plus figurer, sans être nommé ici.
+#                 retirée (« activité du conjoint », « observation »…) — pour
+#                 un conjoint qui demande à ne plus figurer, sans être nommé
+#                 ici. Pour un collaborateur, l'empreinte que calcule
+#                 `npx tsx scripts/retraits.ts --collaborateur <page de l'élu> "<nom publié>"` :
+#                   - empreinte: "…"
+#                 sa ligne reste, avec sa fonction et la mention « nom retiré
+#                 à sa demande », et les autres collaborateurs ne changent
+#                 pas. Appliqué à l'ingestion et dès le build.
 #   sites       : le code d'un site des sols pollués (« SSP… ») ou d'une
 #                 installation classée (code AIOT, dix chiffres), pour un
 #                 exploitant sans SIRET qui demande à ne plus être nommé.
@@ -65,7 +70,10 @@ entreprises:
   # 2026) : aucune annonce reprise à ce jour, le retrait vaut pour les suivantes.
   - "908949613"
 elus: []
-declarations: []
+declarations:
+  # Reçue le 28 décembre 2026 : un collaborateur demande que son nom soit supprimé
+  # ou anonymisé. Sa ligne reste, sans son nom.
+  - empreinte: "bbdcf52749a052040fc37e0942dc95718ab90c2a9d51d9844412c6a7c2d023c6"
 sites: []
 rapprochements: []
 deliberations: []

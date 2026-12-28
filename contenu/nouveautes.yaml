@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: declarations-collaborateur-sans-nom
+  date: 2026-12-28
+  genre: page
+  titre: Un collaborateur d’élu peut retirer son nom, pas la ligne
+  texte: >-
+    Le collaborateur d’un parlementaire, nommé dans la déclaration d’intérêts
+    que le site reprend de la HATVP, peut demander à ne plus l’être. Sa ligne
+    reste dans la déclaration de l’élu, avec sa fonction ; son nom est remplacé
+    par la mention « nom retiré à sa demande ». Les autres collaborateurs ne
+    changent pas.
+  lien: /signaler#retrait
 - id: correction-mairie-centrale
   date: 2026-12-28
   genre: correction
