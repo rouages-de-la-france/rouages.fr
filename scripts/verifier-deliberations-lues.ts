@@ -275,6 +275,7 @@ ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numér
 // Un résultat se dit avec d'autres mots que « adopté » et « rejeté » ; un décompte confirmé le dit aussi.
 const resultatDe = (x: Partial<z.infer<typeof Delib>>, page: string) => controler([lu({ numero: '', resume: '', pour: null, contre: null, abstention: null, ...x })], [page], new Set()).deliberations[0].resultat;
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité du loyer.') === 'rejetee', 'un refus se confirme par « refuse »');
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil vote donc contre à l’unanimité.') === 'rejetee', 'un refus se confirme par « le conseil vote contre »');
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');

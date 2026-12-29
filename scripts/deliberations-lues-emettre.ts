@@ -1030,7 +1030,7 @@ export function controler(
     const temoins: Record<DelibLue['resultat'], RegExp> = {
       unanimite: /unanim/,
       adoptee: /adopt|approuv|accept|valid|autoris|majorit|\bdecid|accord|(?<!de)favorable/,
-      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b/,
+      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b|\bconseil(?: municipal)? vote (?:donc )?contre/,
       retiree: /retir|retrait|report|ajourn|differe|\bsurs/,
       non_indique: /./,
     };

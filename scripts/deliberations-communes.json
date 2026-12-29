@@ -1118,7 +1118,17 @@
    "les comptes rendus du conseil et procès-verbaux"
   ],
   "garder": "/(Liste_deliberations_19_11_2026|(?![^/]*(liste_|notes?_?synth|99_DE|CCAS))[^/]*)\\.pdf$",
-  "note": "de juillet 2022 à novembre 2023, un recueil des délibérations par séance tient souvent lieu de procès-verbal ; la liste n'est gardée que pour le 19 novembre 2026"
+  "note": "de juillet 2022 à novembre 2023, un recueil des délibérations par séance tient souvent lieu de procès-verbal ; la liste n'est gardée que pour le 19 novembre 2026",
+  "sansLien": [
+   "PV_du_conseil_municipal_18_4_2024",
+   "PV_conseil_du_19_12_2023",
+   "proces_verbal_22_octobre_2026",
+   "PV_17_septembre_2026",
+   "Deliberations_10_2022",
+   "14_avril_2022_CMexterieur",
+   "CM_25_8_2022",
+   "Compte_rendu_du_conseil_municipal_du_26_aout_2021"
+  ]
  },
  "18025": {
   "site": "http://www.beffes.fr/",
@@ -1148,7 +1158,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "aucun compte rendu entre octobre 2021 et avril 2026"
+  "note": "aucun compte rendu entre octobre 2021 et avril 2026",
+  "sansLien": [
+   "5f08ad641cb8c_Procsverbaldu10.07.2020",
+   "5df89b4b55d3f_Compterendudu12.12.2019",
+   "6a3a819daeb96_CRCM27.04.2026"
+  ]
  },
  "18037": {
   "site": "https://www.ville-brinon.fr/",
@@ -1238,7 +1253,12 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!99_DE)[^/]*$",
-  "note": "plusieurs documents numérisés sans nom lisible ; trois délibérations isolées du 29 janvier 2024 écartées"
+  "note": "plusieurs documents numérisés sans nom lisible ; trois délibérations isolées du 29 janvier 2024 écartées",
+  "sansLien": [
+   "compte-rendu",
+   "compte-rendu-23-06-2025",
+   "compte-rendu-du-30102024"
+  ]
  },
  "18055": {
   "site": "https://charost.fr/",
@@ -1341,7 +1361,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(delib|convention))[^/]*$"
+  "garder": "/(?![^/]*(delib|convention))[^/]*$",
+  "sansLien": [
+   "1760340564-PV-CM-2025-10-09"
+  ]
  },
  "18067": {
   "site": "https://www.mairieclemont.fr/",
@@ -1382,7 +1405,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(CCAS|Mentions))[^/]*$",
-  "note": "plusieurs documents numérisés sans nom lisible ; deux fichiers pour le 24 octobre 2023"
+  "note": "plusieurs documents numérisés sans nom lisible ; deux fichiers pour le 24 octobre 2023",
+  "sansLien": [
+   "Compte-rendu-du-12-avril-2022-"
+  ]
  },
  "18082": {
   "site": "https://www.mairie-cuffy.fr/",
@@ -1496,6 +1522,9 @@
   ],
   "quoi": [
    "les délibérations"
+  ],
+  "sansLien": [
+   "CM-2024-12-13"
   ]
  },
  "18108": {
@@ -1593,7 +1622,11 @@
    "les délibérations, par séance en 2026 et réunies par année auparavant"
   ],
   "garder": "/Delib[^/]*$",
-  "note": "jusqu'en 2025, un seul document par année : documents longs réunissant plusieurs séances"
+  "note": "jusqu'en 2025, un seul document par année : documents longs réunissant plusieurs séances",
+  "sansLien": [
+   "Deliberations 2021",
+   "Deliberations 2022"
+  ]
  },
  "18126": {
   "site": "http://www.levet.org/",
@@ -2046,8 +2079,14 @@
    "les délibérations de 2024",
    "les comptes rendus de 2022"
   ],
-  "garder": "/(?![^/]*(app[a-z]*bation-(du-)?(pv|proces)|proclamation|tableau|pv-election))[^/]*$",
-  "note": "2025 et 2026 ne sont publiées que délibération par délibération : plusieurs fichiers par séance ; 2023 manque"
+  "garder": "/(?![^/]*(app[a-z]*bation-(du-)?(pv|proces)|proclamation|tableau|pv-election|2025-04-donation))[^/]*$",
+  "note": "2025 et 2026 ne sont publiées que délibération par délibération : plusieurs fichiers par séance ; 2023 manque ; la délibération 2025-04 est écartée : le nom de son fichier est celui d’une personne",
+  "sansLien": [
+   "202523-procedure-d-incorporation-de-parcelles-presumees-sans-maitre-sur-le-territoire-de-la-commune-de-saint-hilaire-en-lignieres",
+   "2025-29-decision-modificative-n-1-budget-2025",
+   "cr-17-juin-2022",
+   "99_de-018-211802160-20260605-del2026_38-de-1-1_1"
+  ]
  },
  "18218": {
   "site": "https://ville-stjust.fr/",
@@ -2412,6 +2451,9 @@
   "garder": "/(\\d+_(pv|cr)_cm|(261208|260707)_liste)[^/]*$",
   "note": "listes gardées pour les deux seules dates sans procès-verbal",
   "sansLien": [
+   "251209_pv_cm",
+   "250923_pv_cm",
+   "190315_cr_cm",
    "241217_pv_cm",
    "210518_cr_cm",
    "201104_cr_cm",
@@ -2427,7 +2469,10 @@
    "les délibérations, séance par séance, et les procès-verbaux"
   ],
   "garder": "/(?!RECUEIL-(6-11-2023|DES-ACTES-SEANCE-DU-11122023|DES-ACTES-ADMINISTRATIFS-DU-30-JANVIER))[^/]*$",
-  "note": "les « recueils des actes » de la page des arrêtés sont ceux des séances du conseil ; écartés pour les trois séances qui ont un procès-verbal ; deux fichiers pour le 12 avril 2023"
+  "note": "les « recueils des actes » de la page des arrêtés sont ceux des séances du conseil ; écartés pour les trois séances qui ont un procès-verbal ; deux fichiers pour le 12 avril 2023",
+  "sansLien": [
+   "RECUEIL-DES-ACTES-SEANCE-DU-19-JUIN-2023"
+  ]
  },
  "18288": {
   "site": "https://vorly.fr/",
@@ -2619,7 +2664,17 @@
    "les procès-verbaux de 2022"
   ],
   "garder": "/([^/]*(PV|proces.?verbal)[^/]*|LISTE[^/]*15-DECEMBRE-2026\\.pdf)$",
-  "note": "la séance du 15 décembre 2026 n'a encore que sa liste"
+  "note": "la séance du 15 décembre 2026 n'a encore que sa liste",
+  "sansLien": [
+   "PV_CM_2023_09_21",
+   "PV_CM_2023_12_14",
+   "2025-04-10-PROCES-VERBAL-CONSEIL-MUNICIPAL",
+   "2025_07_03_PROCES_VERBAL_CM_APPROUVE",
+   "2024-12-17-PV-CONSEIL-MUNICIPAL-SIGNE",
+   "20250925-PROCES-VERBAL-CONSEIL-MUNICIPAL",
+   "2026-10-27-CM-PROCES-VERBAL-SIGNE",
+   "2026-09-03-CONSEIL-MUNICIPAL-PROCES-VERBAL"
+  ]
  },
  "23029": {
   "site": "https://lebourgdhem.fr/",
@@ -2674,7 +2729,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture"
+  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture",
+  "sansLien": [
+   "x4ok69z6dol1u"
+  ]
  },
  "23039": {
   "site": "http://www.lacelledunoise.fr/",
@@ -2999,7 +3057,17 @@
    "le procès-verbal du 15 avril 2019"
   ],
   "garder": "/(?!PV-CM-27-06-22\\.pdf)(PV|Proc[^/]{1,9}s-verbal|listedesdeliberations)[^/]*$",
-  "note": "une page par séance, 33 séances d’avril 2019 à décembre 2022 ; rien trouvé après"
+  "note": "une page par séance, 33 séances d’avril 2019 à décembre 2022 ; rien trouvé après",
+  "sansLien": [
+   "PV_CM_25NOV2019",
+   "PVALCMAL28SEPT2020",
+   "Procès-verbal_conseil-municipal-25-06-2020",
+   "PV_CM_22-02-2021",
+   "PV-CM-27.09.21",
+   "PV_CM_21-03-22",
+   "PV_CM_11-04-22",
+   "PROCES-VERBAL-CM-30-05-22"
+  ]
  },
  "23100": {
   "site": "http://www.jarnages.fr/",
@@ -3091,7 +3159,13 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/[^/]*(liste-d|PV-|proces-verbal|-20260511_114321)[^/]*$",
-  "note": "la page mêle arrêtés, délibérations une par une, listes (depuis 2022) et procès-verbaux (depuis février 2025) ; le scan 20260511_114321, placé parmi les procès-verbaux, est gardé"
+  "note": "la page mêle arrêtés, délibérations une par une, listes (depuis 2022) et procès-verbaux (depuis février 2025) ; le scan 20260511_114321, placé parmi les procès-verbaux, est gardé",
+  "sansLien": [
+   "1766137993-PV-02-12-2025",
+   "1774941413-PV-du-20-mars-2026-2",
+   "1794211150-PV-DU-28-09-2026",
+   "1783669227-PV-du-5-juin-2026"
+  ]
  },
  "23169": {
   "site": "https://www.lasauniere.fr/",
@@ -3190,7 +3264,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(ODJ|liste|1716378876|1710864345|1705583073|1700581271|1681717250|1676563684|1672238762|1669647891))[^/]*$",
-  "note": "sept fichiers sans intitulé, rangés avec les listes des délibérations et en double d'un procès-verbal, sont écartés par leur numéro"
+  "note": "sept fichiers sans intitulé, rangés avec les listes des délibérations et en double d'un procès-verbal, sont écartés par leur numéro",
+  "sansLien": [
+   "1795082190-Seance-du-22-juin-2026",
+   "1760687078-PV-DU-04-JUIN-2025"
+  ]
  },
  "23192": {
   "site": "https://www.commune-fursac.fr/",
@@ -6692,6 +6770,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Compte+rendu+du+08+avril+2021",
+   "Compte+rendu+du+23+juin+2020",
+   "Compte+rendu+réunion+du+26+octobre+2022"
   ]
  },
  "58007": {
@@ -7018,6 +7101,11 @@
   "note": "listes gardées pour les quatre séances de 2026 sans procès-verbal : 16 juin, 29 septembre, 3 novembre, 8 décembre",
   "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
   "sansLien": [
+   "PV du 26-09-2019",
+   "proces verbal du 04072014",
+   "Garchizy - CM  24 Mai 2018",
+   "S28C-6e25111712590",
+   "PV CM 131218",
    "Garchizy - CM  29 Mars 2018 ok",
    "PV CM du 18042014",
    "PV 22012015",
@@ -7094,6 +7182,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1770992862-2025-04-03"
   ]
  },
  "58160": {
@@ -7320,7 +7411,15 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(administratif|annexe))[^/]*$"
+  "garder": "/(?![^/]*(administratif|annexe))[^/]*$",
+  "sansLien": [
+   "CR-2022-02-20230218101435",
+   "CR-2021-12-20230215113600",
+   "CR-2020-10-20230208112759",
+   "P-V-seance-CM-09-06-2023",
+   "P-V-Cons-Munic-07-02-2025-20-03-2025-26-06-2025",
+   "Delib-14-04-26"
+  ]
  },
  "58227": {
   "site": "https://www.saint-amand-en-puisaye.fr/",
@@ -11717,7 +11816,10 @@
    "les procès-verbaux"
   ],
   "garder": "/([^/]*proces_verbal[^/]*|deliberation-2026-04-30\\.pdf)$",
-  "note": "les délibérations ne sont gardées que pour la séance du 30 avril 2026, sans procès-verbal"
+  "note": "les délibérations ne sont gardées que pour la séance du 30 avril 2026, sans procès-verbal",
+  "sansLien": [
+   "07_Proces_Verbal_17_09_2026"
+  ]
  },
  "71058": {
   "site": "https://www.commune-bressesurgrosne.fr/",
@@ -11786,6 +11888,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "proces-verbal-du-01-Decembre-2023_20241024103710",
+   "proces-verbal-du-17-juillet_20261005093956",
+   "proces-verbal-du-30-janvier_20260206103152"
   ]
  },
  "71093": {
@@ -12388,6 +12495,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-seance-du-30-octobre-2026",
+   "PV-seance-du-03-mars-2026",
+   "PV-CM-17-07-26"
   ]
  },
  "71305": {
@@ -12619,6 +12731,12 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-CM-25-avril-2025",
+   "PV-CM-30-0CTOBRE",
+   "PV-CM-20-decembre",
+   "PV-CM-31-JUILLET"
   ]
  },
  "71394": {

@@ -1,0 +1,35 @@
+{
+  "id": "articles-147-93",
+  "url": "https://www.varennes-saint-sauveur.fr/fichiers/articles-147-93.pdf",
+  "sha256": "17a149ee7ef037b950c48a47d33b34443cd1f374a5ffb24193c27556e2d1cfa5",
+  "nature": "proces-verbal",
+  "seance": "2023-01-26",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Délibération pour convention RPI",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résumé trop éloigné de la lecture de Tesseract, retiré"
+  ]
+}
