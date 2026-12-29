@@ -1,0 +1,53 @@
+{
+  "id": "cm-2026-12-07-deliberations",
+  "url": "https://www.julienas.fr/wp-content/uploads/2026/12/CM-2026-12-07-deliberations.pdf",
+  "sha256": "5c64aad3d9d0221518676a8cbbf0652055d95bf415e1bdb3840f5c564d5737ca",
+  "nature": "proces-verbal",
+  "seance": "2026-12-07",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "2026/12/01",
+      "objet": "délibération modificative n°4 au budget communal 2026.",
+      "famille": 6,
+      "resume": "Le conseil vote des mouvements de crédits d'investissement : + 2 700 € pour les bâtiments scolaires, afin de financer la deuxième acquisition de brasseurs d'air, - 700 € sur les logiciels et - 2 000 € sur les autres matériels et mobiliers.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/12/02",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2026/12/03",
+      "objet": "révision des tarifs de location et d'utilisation des salles communales",
+      "famille": 6,
+      "resume": "Le conseil modifie les tarifs de la salle Paul AUDRAS : 240 € ou 480 € avec la cuisine pour les habitants de la commune, 1 500 € pour les personnes et sociétés extérieures ; il révise aussi les frais d'utilisation de la salle et les forfaits de la maison Véron.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2026/12/04",
+      "objet": "révision tarifs cimetière, droits de place et redevance d'occupation du domaine public",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "2026/12/02 : porte sur une personne, compté sans objet ni résumé",
+    "2026/12/04 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

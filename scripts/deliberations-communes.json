@@ -5858,7 +5858,12 @@
    "les procès-verbaux de 2026"
   ],
   "garder": "/([^/]*cm-pv|conseils-mun|comptes-rendus-conseil)[^/]*$",
-  "note": "2020, 2021 et les deux semestres de 2022 sont publiés en recueils réunissant plusieurs séances : documents longs"
+  "note": "2020, 2021 et les deux semestres de 2022 sont publiés en recueils réunissant plusieurs séances : documents longs",
+  "sansLien": [
+   "20230918-cm-pv",
+   "20230522-cm-pv",
+   "comptes-rendus-conseil-2022-janv-a-juin"
+  ]
  },
  "43013": {
   "site": "http://www.vissac-auteyrac.fr/",
@@ -6569,7 +6574,15 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*bulletin)[^/]*$"
+  "garder": "/(?![^/]*bulletin)[^/]*$",
+  "sansLien": [
+   "stpal-compte-rendu-2022-10-7",
+   "Compte-rendu-du-3-Avril-2026",
+   "Compte-rendu-du-8-Novembre-2024",
+   "compte-rendu-du-12-janvier-2024",
+   "Compte-rendu-du-29-Avril-2026",
+   "compte-rendu-du-11-Juin-2025"
+  ]
  },
  "43214": {
   "site": "https://www.mairie-saintpaldesenouire.fr/",
@@ -6729,6 +6742,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "18-septembre-2025",
+   "5-aout-2026",
+   "30-janvier-2025"
   ]
  },
  "43239": {
@@ -7733,7 +7751,11 @@
    "les procès-verbaux, et la liste des délibérations du 16 décembre 2026"
   ],
   "garder": "/(?![^/]*(Lettre|d.lib.rations(?!-CM-du-16-decembre-2026)))[^/]*$",
-  "note": "listes écartées, sauf celle de la dernière séance, sans procès-verbal"
+  "note": "listes écartées, sauf celle de la dernière séance, sans procès-verbal",
+  "sansLien": [
+   "1741246824-PV-DU-10-DECEMBRE-2024",
+   "1749549280-PV-CM-DU-8-AVRIL-2025.docx"
+  ]
  },
  "58295": {
   "site": "https://www.tracy-sur-loire.fr/",
@@ -9571,6 +9593,11 @@
   ],
   "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles",
   "sansLien": [
+   "27def7_0e0bdb421a6241d080e935b14eaeaaf2",
+   "27def7_647aaf5b81574d16b50ccfab584941c2",
+   "27def7_f8f7257cd2e041a0b1427f67aefafb35",
+   "27def7_942f521049f248eb9c08a04cf9adc9dc",
+   "27def7_1ccb5928b41b4153a5534af40ef66942",
    "27def7_218a5446be7b49d2aa29575839396164",
    "27def7_3f46cb4fce034d8282a5974c9075ca3e",
    "27def7_a0fcb51e56304381bff251b0e0b4881f",
@@ -9900,7 +9927,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms illisibles"
+  "note": "noms illisibles",
+  "sansLien": [
+   "mdb0zr1p7z9xx9",
+   "nahtrjiy4ssm4b",
+   "hapnqewkbx3fuo"
+  ]
  },
  "69054": {
   "site": "http://www.chenelette.fr/",
@@ -9927,7 +9959,12 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(PV|PROCES-VERBAL|COMPTE-RENDU|CR-CONSEIL|Deliberations-du-CM-du-15-12-2026)[^/]*$",
-  "note": "le recueil des délibérations du 15 décembre 2026 est gardé en attendant son procès-verbal ; le procès-verbal nommé « 15 décembre 2026 », déposé en mars 2026, est sans doute celui de 2025"
+  "note": "le recueil des délibérations du 15 décembre 2026 est gardé en attendant son procès-verbal ; le procès-verbal nommé « 15 décembre 2026 », déposé en mars 2026, est sans doute celui de 2025",
+  "sansLien": [
+   "PV-CM-DU-17-07-2023",
+   "COMPTE-RENDU-CM-du-31.03.2021",
+   "COMPTE-RENDU-CM-03.12.2020"
+  ]
  },
  "69056": {
   "site": "https://www.chessy69.fr/",
@@ -9938,6 +9975,8 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "CM_PV_20261103",
+   "CM_PV_20250407",
    "CM_PV_20260602",
    "CM_PV_20250519-1",
    "CM-Mai-2024",
@@ -9985,7 +10024,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles"
+  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles",
+  "sansLien": [
+   "0e4xag3xyvlek9t",
+   "hjhwe8szghaa7"
+  ]
  },
  "69069": {
   "site": "https://www.mairie-craponne.fr/",
@@ -10407,7 +10450,11 @@
    "les comptes rendus de 2021"
   ],
   "garder": "/(?![^/]*(liste.?de|listedel|delib-|note-?(de-)?(synth|present)|bulletin))[^/]*$",
-  "note": "beaucoup de fichiers portent un nom de scanner : ils mêlent procès-verbaux et listes des délibérations de la même séance"
+  "note": "beaucoup de fichiers portent un nom de scanner : ils mêlent procès-verbaux et listes des délibérations de la même séance",
+  "sansLien": [
+   "mairie@larajasse.fr_20240223_121340",
+   "2026-21mai"
+  ]
  },
  "69111": {
   "site": "http://www.legny.fr/",
@@ -10433,7 +10480,17 @@
    "les procès-verbaux et les relevés de décisions"
   ],
   "garder": "/(pv-|releve-de-decisions-cm26-10-14|releve-de-decisions-cm25-02-19|releve-decisions-cm24-(09-25|07-10|05-13|06-19)-1)[^/]*$",
-  "note": "six relevés de décisions gardés, pour les séances sans procès-verbal"
+  "note": "six relevés de décisions gardés, pour les séances sans procès-verbal",
+  "sansLien": [
+   "pv-cm24-11-20",
+   "pv-cm-23-12-13",
+   "releve-decisions-cm24-06-19-1",
+   "pv-cm-22-02-09",
+   "pv-cm22-11-09",
+   "pv-cm26-05-06",
+   "pv-cm25-11-26",
+   "pv-cm26-02-25"
+  ]
  },
  "69115": {
   "site": "http://www.limas.fr/",
@@ -10523,7 +10580,10 @@
    "les procès-verbaux et les comptes rendus du conseil"
   ],
   "garder": "/(PV-|\\d\\d-(PV|CR)-|CR-CM|Liste-des-deliberations-examinees-en-seance-(du-29\\.04\\.2026|05\\.06\\.2026|du-23\\.11\\.26)|Liste-deliberations-examinees-en-seance-du-24-nov)[^/]*$",
-  "note": "quatre listes gardées, pour les séances sans procès-verbal"
+  "note": "quatre listes gardées, pour les séances sans procès-verbal",
+  "sansLien": [
+   "PV-CM-DU-27.01.2025"
+  ]
  },
  "69126": {
   "site": "http://www.marcysuranse.fr/",
@@ -10532,6 +10592,19 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Marcy-Conseil-municipal-du-24-avril-2023",
+   "Marcy-Conseil-municipal-du-21-novembre-2022",
+   "Marcy-Conseil-municipal-du-23-janvier-2023",
+   "Marcy-Conseil-municipal-du-21-juillet-2025",
+   "Marcy-Conseil-municipal-du-25-mars-2024",
+   "Marcy-Conseil-municipal-du-19-décembre-2024",
+   "Marcy-Conseil-municipal-du-29-avril-2024",
+   "Marcy-Conseil-municipal-du-5-décembre-2023",
+   "Marcy-Conseil-municipal-du-12-janvier-2026",
+   "Marcy-–-Conseil-municipal-du-20-avril-2026",
+   "Marcy-–-Conseil-municipal-du-23-novembre-2026"
   ]
  },
  "69127": {
@@ -10543,7 +10616,11 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!PV-CM-270624)(PV|Proces-verbal)[^/]*$|/2025/11/PV-CM-270624\\.pdf$",
-  "note": "dates fautives probables dans deux noms (« 20290709 » pour 2026, « 05-12-25 » pour 2024)"
+  "note": "dates fautives probables dans deux noms (« 20290709 » pour 2026, « 05-12-25 » pour 2024)",
+  "sansLien": [
+   "PV-CM-05-06-2025",
+   "PV-CM-170425-SIGN"
+  ]
  },
  "69131": {
   "site": "http://www.messimy.fr/",
@@ -10553,7 +10630,13 @@
   "quoi": [
    "les documents des conseils municipaux"
   ],
-  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 89 fichiers, la page peut contenir aussi des convocations ou des annexes : à sonder"
+  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 89 fichiers, la page peut contenir aussi des convocations ou des annexes : à sonder",
+  "sansLien": [
+   "893e601d55a9a78c1d4b8b9d56559614f96b28f0",
+   "73a9862ca1db66521b103e110bd3693a8b902a1c",
+   "3d1c59359dc5374bc25bec98363f163768cb202b",
+   "5190a36d506cabec30e43222e829a7e2c90e14ce"
+  ]
  },
  "69133": {
   "site": "https://mairie-millery.fr/",
@@ -10579,6 +10662,7 @@
   ],
   "garder": "/(?!Annexe|[^/]*Tableau|20221212_PV-du-12122022\\.pdf)[^/]*$",
   "sansLien": [
+   "2022-03_CR-Conseil-Municipal-04-avril-2022",
    "20241021_proces_verbal",
    "20220919_Proces-verbal-Conseil-Municipal-du-19-septembre-2022",
    "20241216_proces_verbal",
@@ -10630,7 +10714,11 @@
    "les procès-verbaux"
   ],
   "garder": "/[^/]*PV[^/]*$|/[^/]*(3-decembre-2026|05-juin-2026|21-mars-2026|2023-et-2022-)\\.pdf$",
-  "note": "quatre listes gardées, pour les séances sans procès-verbal (21 mars, 5 juin et 3 décembre 2026) et pour les années 2022 et 2023 ; le procès-verbal nommé 27.07.2025 est sans doute celui du 27 mai"
+  "note": "quatre listes gardées, pour les séances sans procès-verbal (21 mars, 5 juin et 3 décembre 2026) et pour les années 2022 et 2023 ; le procès-verbal nommé 27.07.2025 est sans doute celui du 27 mai",
+  "sansLien": [
+   "2024_05_14_PV-du-CM-du-14.05.2024",
+   "PV-du-Conseil-Municipal-du-29.04.2025"
+  ]
  },
  "69141": {
   "site": "http://www.ville-mornant.fr/",
@@ -11033,7 +11121,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!Convocation)[^/]*$"
+  "garder": "/(?!Convocation)[^/]*$",
+  "sansLien": [
+   "Compte-rendu-du-conseil-municipal-du-7-juillet-2025",
+   "Compte-rendu-du-conseil-municipal-du-30-novembre-2026",
+   "Compte-rendu-du-conseil-municipal-du-8-septembre-2025"
+  ]
  },
  "69207": {
   "site": "https://www.saintgermainaumontdor.org/",
@@ -11153,7 +11246,15 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*convoc)[^/]*$"
+  "garder": "/(?![^/]*convoc)[^/]*$",
+  "sansLien": [
+   "cm_2021_10_07_compte_rendu",
+   "2024_05_02_pv",
+   "2025_11_06_pv",
+   "cm_2023_07_06_pv",
+   "2025_10_02-pv-du-cm",
+   "2026-02-12-pv"
+  ]
  },
  "69229": {
   "site": "https://www.stnizierdazergues.fr/fr/",
@@ -13182,7 +13283,10 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "documentation paginée : seuls les dix derniers procès-verbaux sont dans le lot ; l'autre page ne donne que des convocations"
+  "note": "documentation paginée : seuls les dix derniers procès-verbaux sont dans le lot ; l'autre page ne donne que des convocations",
+  "sansLien": [
+   "PV-CM-du-18092024"
+  ]
  },
  "71487": {
   "site": "http://www.saintverand.fr/",
