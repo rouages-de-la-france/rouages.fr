@@ -672,8 +672,24 @@ const sansEntites = (u: string) =>
     .replace(/&amp;/g, '&');
 
 /** Les liens vers des PDF d'une page HTML, en adresses absolues. */
+/**
+ * L'adresse complète des documents que leur page publie avec une signature à durée limitée (cdn.website-editor.net,
+ * Saint-Victor-en-Marche, 2026) : elle sert à les ouvrir, et l'adresse sans signature reste leur identité. Sans
+ * signature, le serveur refuse : la source affichée est alors la page de la commune (`sansLienDirect`).
+ */
+const SIGNEES = new Map<string, string>();
+const HOTES_SIGNES = ['cdn.website-editor.net'];
+export const adresseALire = (url: string): string => SIGNEES.get(url) ?? url;
+
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(\?[^"'#]*\bSignature=[^"'#]*)["']/gi)) {
+    try {
+      SIGNEES.set(new URL(sansEntites(m[1]), base).toString(), new URL(sansEntites(m[1] + m[2]), base).toString());
+    } catch {
+      /* adresse illisible */
+    }
+  }
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(?:[?#][^"']*)?["']/gi)) {
     try {
       vus.add(new URL(sansEntites(m[1]), base).toString());
@@ -1220,7 +1236,7 @@ const lecteurApi = (modele: string): Lecteur => ({
 
 export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array, lecteur: Lecteur = lecteurApi(modele)): Promise<DocumentLu | null> {
   let adresse = url;
-  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url).catch(async (e) => {
+  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(adresseALire(url)).catch(async (e) => {
     // Isserpent, 2026 : le lien écrit « é » en un caractère, le fichier s'appelle « e » suivi de son accent. Le
     // lien de la commune ne s'ouvre donc pas, mais le document est là : c'est son adresse vraie qui se publie.
     adresse = accentsDecomposes(url);
@@ -1518,6 +1534,7 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  */
 /** Un document affiché sans lien direct vers son PDF (`sansLien`). */
 export function sansLienDirect(url: string, debuts: string[] = []): boolean {
+  if (HOTES_SIGNES.includes(new URL(url).host)) return true;
   // Avec les paramètres : sur certains sites, seul un numéro distingue les fichiers (`imageProvider.aspx?resource=…`).
   const fin = decodeURIComponent(url.slice(url.lastIndexOf('/', url.includes('?') ? url.indexOf('?') : undefined) + 1)).toLowerCase();
   return debuts.some((e) => fin.startsWith(e.toLowerCase()));

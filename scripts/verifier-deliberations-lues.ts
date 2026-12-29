@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { accentsDecomposes, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -431,6 +431,9 @@ ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pd
 
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
+const signe = pdfsDe('<a href="https://cdn.website-editor.net/s/a/PV+1.pdf?Expires=1&amp;Signature=x~y__&amp;Key-Pair-Id=K">PV</a>', 'https://exemple.fr/');
+ok(signe.length === 1 && signe[0] === 'https://cdn.website-editor.net/s/a/PV+1.pdf' && adresseALire(signe[0]) === `${signe[0]}?Expires=1&Signature=x~y__&Key-Pair-Id=K`, 'une adresse signée s’ouvre avec sa signature, et garde son adresse nue pour identité');
+ok(sansLienDirect(signe[0]) && !sansLienDirect('https://exemple.fr/PV-1.pdf'), 'un document à adresse signée renvoie à la page de la commune');
 const page = (titre: string) => new TextEncoder().encode(`<!DOCTYPE html><html><head><title>${titre}</title></head></html>`);
 ok(controleAntiRobots(page('One moment, please...')) && !controleAntiRobots(page('Comptes rendus du conseil')), 'une page de contrôle anti-robots, servie en 200, n’est pas prise pour une page sans document');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
