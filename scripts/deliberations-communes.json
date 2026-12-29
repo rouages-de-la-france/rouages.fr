@@ -5860,6 +5860,10 @@
   "garder": "/([^/]*cm-pv|conseils-mun|comptes-rendus-conseil)[^/]*$",
   "note": "2020, 2021 et les deux semestres de 2022 sont publiés en recueils réunissant plusieurs séances : documents longs",
   "sansLien": [
+   "20260420-cm-pv",
+   "20250630-cm-pv",
+   "20240527-cm-pv",
+   "20260601-cm-pv",
    "20261012-cm-pv",
    "20230918-cm-pv",
    "20230522-cm-pv",
@@ -5940,7 +5944,13 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!CONVOC|ODJ)[^/]*$",
-  "note": "deux fichiers pour le 24 avril 2026"
+  "note": "deux fichiers pour le 24 avril 2026",
+  "sansLien": [
+   "1762241853-COMPTE-RENDU-OCTOBRE-2025",
+   "1778160538-COMPTE-RENDU-24-AVRIL-2026",
+   "1786432493-COMPTE-RENDU-DU-25-JUIN",
+   "1780557716-COMPTE-RENDU-24-AVRIL"
+  ]
  },
  "43039": {
   "site": "https://www.lebrignon.fr/",
@@ -6038,7 +6048,13 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "la page des délibérations, une par une, est écartée ; la séance du 8 décembre 2026 attend son procès-verbal"
+  "note": "la page des délibérations, une par une, est écartée ; la séance du 8 décembre 2026 attend son procès-verbal",
+  "sansLien": [
+   "1656659490-PV-CM-2022.04-du-18-Mai-2022",
+   "1650959841-PV-CM-2022.02-du-27-janvier-2022",
+   "1643627048-PV-cm-du-20-01-2022",
+   "1664547198-PV-CM-2022.05-du-30-Juin-2022"
+  ]
  },
  "43062": {
   "site": "https://www.chaspuzac.fr/",
@@ -6071,6 +6087,23 @@
   "garder": "/(?![^/]*ELECTION-DES-DELEGUES)[^/]*$",
   "note": "la page donne exactement 50 PDF : il peut y en avoir d'autres au-delà",
   "sansLien": [
+   "1757343252-PV-CM-18072025",
+   "1778590406-PV-CM-20032026",
+   "1773137957-PV-CM-19122025",
+   "1774366498-PV-CM-06032026",
+   "1779398115-PV-CM-24042026",
+   "1793624528-PV-CM-26062026-signee-annule-et-remplace",
+   "1742911053-PV-CM-14022025",
+   "1782510291-SKM_C36826062623120",
+   "1688475214-CONSEIL-MUNICIPAL-DU-9-JUIN",
+   "1604769279-CONSEIL-MUNICIPAL-du-16-10-2020",
+   "1744637981-PV-CM-21032025",
+   "1748952317-PV-CM-11042025",
+   "1637614470-CONSEIL-MUNICIPAL-du-11-08-2021",
+   "1767883102-PV-CM-14112025-signe",
+   "1688474759-CONSEIL-MUNICIPAL-DU-7-AVRIL",
+   "1753094852-PV-CM-30052025-signe",
+   "1680535486-PV-DU-3-FEVRIER-2023",
    "1716798293-PV-CM-11-04-2024",
    "1716798250-PV-CM-22-03-2024",
    "1734731760-PC-CM-21112024",
@@ -9826,7 +9859,11 @@
    "le procès-verbal du 17 décembre 2025"
   ],
   "garder": "/(Proces-verbal|CM\\d-PV)[^/]*$",
-  "note": "une page par séance : les séances suivantes auront leur propre adresse, à ajouter"
+  "note": "une page par séance : les séances suivantes auront leur propre adresse, à ajouter",
+  "sansLien": [
+   "Proces-verbal-du-conseil-municipal-du-25-06-2026",
+   "CM8-PV-du-CM-du-3-novembre-2026"
+  ]
  },
  "69042": {
   "site": "https://lachapellesurcoise.com/",
@@ -9864,6 +9901,17 @@
   ],
   "garder": "/(?!designation)[^/]*$",
   "sansLien": [
+   "compterendu16decembre",
+   "pv3fevrier",
+   "PV23juin2022",
+   "2023-05-04-PV-CM",
+   "PV10novembre2022",
+   "cm4juillet",
+   "PV30novembre2022",
+   "202328sept",
+   "pv18MAI",
+   "CM5DEC",
+   "cm3octobre",
    "cr5juin"
   ]
  },
@@ -10629,6 +10677,9 @@
   "garder": "/(?!PV-CM-270624)(PV|Proces-verbal)[^/]*$|/2025/11/PV-CM-270624\\.pdf$",
   "note": "dates fautives probables dans deux noms (« 20290709 » pour 2026, « 05-12-25 » pour 2024)",
   "sansLien": [
+   "PV-CM-020524",
+   "PV-CM-260924",
+   "Proces-verbal-du-15-fevrier-2024",
    "PV-CM-05-06-2025",
    "PV-CM-170425-SIGN"
   ]
@@ -10643,6 +10694,7 @@
   ],
   "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 89 fichiers, la page peut contenir aussi des convocations ou des annexes : à sonder",
   "sansLien": [
+   "30d589b6df662cf983c3768859922a97f73247cc",
    "893e601d55a9a78c1d4b8b9d56559614f96b28f0",
    "73a9862ca1db66521b103e110bd3693a8b902a1c",
    "3d1c59359dc5374bc25bec98363f163768cb202b",
@@ -10935,7 +10987,18 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/((signee-)?cr-|compte-rendu-|seance-du-|liste-des-deliberations-(2026-12-02|2025-12-09))[^/]*$",
-  "note": "deux listes gardées, pour les séances sans compte rendu (9 décembre 2025, 2 décembre 2026) ; le scan 20260612141206772, non identifié, est écarté"
+  "note": "deux listes gardées, pour les séances sans compte rendu (9 décembre 2025, 2 décembre 2026) ; le scan 20260612141206772, non identifié, est écarté",
+  "sansLien": [
+   "cr-seance-du-conseil-municipal-du-20-septembre-2023",
+   "cr-seance-du-conseil-municipal-du-13-decembre-2023",
+   "compte-rendu-seance-du-6-novembre-2024",
+   "cr-cm-2025-14-05-signe",
+   "cr-cm-2025-29-01",
+   "cr-cm-2025-09-24",
+   "cr-cm-2026-05-27-signee",
+   "cr-cm-2026-11-04",
+   "cr-cm-2026-09-16"
+  ]
  },
  "69178": {
   "site": "https://www.souzy.fr/",
@@ -12272,7 +12335,11 @@
    "les délibérations"
   ],
   "garder": "/(proces-verbal|PV-)[^/]*$|/deliberations-du-conseil-municipal-du-07-decembre-2026\\.pdf$",
-  "note": "la page des délibérations ne sert que pour la séance du 7 décembre 2026, encore sans procès-verbal"
+  "note": "la page des délibérations ne sert que pour la séance du 7 décembre 2026, encore sans procès-verbal",
+  "sansLien": [
+   "Proces-verbal-du-conseil-municipal-du-10-juillet-2023",
+   "Proces-verbal-du-conseil-municipal-du-14-octobre-2024"
+  ]
  },
  "71133": {
   "site": "https://www.mairie-laclayette.fr/",
@@ -12567,7 +12634,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture"
+  "note": "noms de fichiers sans signification : contenu à contrôler à la lecture",
+  "sansLien": [
+   "20260611161408"
+  ]
  },
  "71240": {
   "site": "https://www.jalogny.fr/",
