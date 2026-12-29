@@ -5838,7 +5838,10 @@
    "le compte rendu de juin 2026"
   ],
   "garder": "/(?!deliberation-\\d)[^/]*$",
-  "note": "une page par séance depuis 2026 : celles de 2024, de 2025 et du début de 2026 ne sont pas dans le lot"
+  "note": "une page par séance depuis 2026 : celles de 2024, de 2025 et du début de 2026 ne sont pas dans le lot",
+  "sansLien": [
+   "crcm-octobre2026pdf"
+  ]
  },
  "43130": {
   "site": "https://mazet-st-voy.com/",
@@ -6409,6 +6412,7 @@
   ],
   "note": "de 2014 à 2024, un seul fichier réunit les séances d'une année : documents longs, plusieurs séances par fichier",
   "sansLien": [
+   "181220261548108098-Skm-c300i26121110421",
    "250320260947566121-Deliberations-cm-du-20-mars-2026",
    "02102026102129859-Skm-c300i26100110050",
    "Délibérations 2024_compressed",
@@ -7118,7 +7122,11 @@
    "les procès-verbaux et comptes rendus du conseil, et la liste des délibérations quand elle est seule"
   ],
   "garder": "/(?![^/]*(note-|reglement|tableau|PV-Election|1790603468|1704188678|1681724328|liste(?!-des-deliberations-(CM-10\\.12\\.2026|18\\.11\\.2026|CM-03\\.12\\.2024))))[^/]*$",
-  "note": "listes gardées pour les séances sans procès-verbal : 3 décembre 2024, 18 novembre et 10 décembre 2026 ; quatre numérisations sans nom, départagées par leur place dans la page : SKM_C250i23041114280 est gardée comme procès-verbal de mars 2023"
+  "note": "listes gardées pour les séances sans procès-verbal : 3 décembre 2024, 18 novembre et 10 décembre 2026 ; quatre numérisations sans nom, départagées par leur place dans la page : SKM_C250i23041114280 est gardée comme procès-verbal de mars 2023",
+  "sansLien": [
+   "1784204309-PV-du-27.05.2026",
+   "1777965352-PV-CM-28.03.2026"
+  ]
  },
  "58280": {
   "site": "https://www.sougysurloire.com/",
@@ -9674,6 +9682,12 @@
   "garder": "/(PV|PB|Proc.{1,2}s)[^/]*$|/(260625_GIV|2024-02-08-CM|2022-06-23-PV|2022_03_24|2021-09-30-CM|2021-06-24-CM|2019-01-28-PV)[^/]*$|/Compte-rendu-Conseil-Municipal-(2014|2015|2016|2017|2018-05-02)[^/]*$|/2021/12/Compte_Rendu_Court2\\.pdf$|/2021/1[01]/Compte_Rendu_court1?\\.pdf$|/2026/12/Liste_deliberations\\.pdf$",
   "note": "comptes rendus écartés quand la séance a son procès-verbal ; trois comptes rendus courts de fin 2021 et la liste de décembre 2026 sont gardés, faute de procès-verbal repéré",
   "sansLien": [
+   "Compte-rendu-Conseil-Municipal-2014-13-10",
+   "PV-CM-27-JANVIER",
+   "ProcèsverbalCMdu17.02.2020",
+   "Compte-rendu-Conseil-Municipal-2015-28-09",
+   "Compte-rendu-Conseil-Municipal-2015-23-11",
+   "PV_CM_2024-12-05_SIGNE",
    "Procès-verbal-Conseil-Municipal-2018-26-03",
    "Procès-verbal-CM-26-novembre-2020",
    "PV-19-juin-2025_SIGNE",
@@ -11212,7 +11226,12 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*flash-info)[^/]*$",
-  "note": "comptes rendus depuis 2002"
+  "note": "comptes rendus depuis 2002",
+  "sansLien": [
+   "CRC-CM-2026-03-21",
+   "2025-10-14",
+   "Conseil-municipal-du-6-octobre-2026-1"
+  ]
  },
  "69297": {
   "site": "https://www.ternay.fr/",
@@ -12003,6 +12022,8 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "231127-CR-CM",
+   "231023-CR-CM",
    "PV-DU-26-08-24"
   ]
  },

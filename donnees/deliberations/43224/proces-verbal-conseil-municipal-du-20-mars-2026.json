@@ -1,0 +1,45 @@
+{
+  "id": "proces-verbal-conseil-municipal-du-20-mars-2026",
+  "url": "https://www.sainte-sigolene.fr/wp-content/uploads/2026/04/Proces-verbal-conseil-municipal-du-20-mars-2026.pdf",
+  "sha256": "86ba1327e88b986c06269e7ff5a7a176aaee6bab82668a4e1366d6b0bd4ecc8a",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 10,
+  "deliberations": [
+    {
+      "numero": "2026_03_01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2026_03_02",
+      "objet": "Fixation du nombre d’Adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à 8 le nombre d'adjoints.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 6
+    },
+    {
+      "numero": "2026_03_03",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 7
+    }
+  ],
+  "ecartes": [
+    "2026_03_01 : porte sur une personne, compté sans objet ni résumé",
+    "2026_03_02 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2026_03_03 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
