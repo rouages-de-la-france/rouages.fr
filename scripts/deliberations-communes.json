@@ -965,7 +965,15 @@
    "les procès-verbaux et listes des délibérations depuis 2025",
    "les procès-verbaux, comptes rendus et listes des délibérations de 2019 à 2025"
   ],
-  "note": "noms de fichiers de télétransmission : la date y est celle du dépôt, pas toujours celle de la séance"
+  "note": "noms de fichiers de télétransmission : la date y est celle du dépôt, pas toujours celle de la séance",
+  "sansLien": [
+   "5-Compte-rendu-du-conseil-municipal-du-29-06-2021",
+   "99_AU-018-211800040-20241125-0000001-AU-1-1_1",
+   "99_AR-018-211800040-20260120-PV18122025-AR-1-1_1",
+   "PV-DU-CM-DU-27.04.2026-DEPOSE",
+   "99_DE-018-211800040-20250326-DE_2025_02-DE-1-1_1",
+   "99_AU-018-211800040-20250414-0005-AU-1-1_1-PV-CM-du-26.03.2025"
+  ]
  },
  "18007": {
   "site": "https://www.mairieapremontsurallier.fr/",
@@ -1002,6 +1010,13 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-CM-25-Janvier-2021",
+   "CR-CM-15-Septembre-2021",
+   "CR-CM-21-Septembre-2023",
+   "CR-CM-du-20-Juin-2024B",
+   "CR-CM-du-16-Avril-2026"
   ]
  },
  "18012": {
@@ -1716,7 +1731,15 @@
    "les procès-verbaux, cinquième page",
    "les procès-verbaux, sixième page"
   ],
-  "garder": "/(?!cr_|pv_du_cm_du_28_05_2024_0)[^/]*$"
+  "garder": "/(?!cr_|pv_du_cm_du_28_05_2024_0)[^/]*$",
+  "sansLien": [
+   "pv-du-cm-du-28.09.2021",
+   "compte_rendu_du_23_novembre_2021",
+   "22_09_2020_0",
+   "16_02_2021_2",
+   "01-12-2020",
+   "pv_du_cm_du_03_03_2026_0"
+  ]
  },
  "18143": {
   "site": "https://mairie-menetoucouture.fr/",
@@ -2201,7 +2224,15 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/\\d+-Compte-rendu[^/]*$",
-  "note": "registres et délibérations une par une écartés ; les séances de septembre 2023 n'ont que des délibérations isolées"
+  "note": "registres et délibérations une par une écartés ; les séances de septembre 2023 n'ont que des délibérations isolées",
+  "sansLien": [
+   "1709721821-Compte-rendu-du-1er-decembre-2023-signe",
+   "1740068692-Compte-rendu-du-conseil-municipal-du-22-novembre-2024",
+   "1760166757-Compte-rendu-de-la-seance-du-2-juillet-2025",
+   "1681483947-compte-rendu-CM-du-5-juin-20202422",
+   "1766230195-Compte-rendu-du-3-octobre-2025",
+   "1751700124-Compte-rendu-du-4-avril-2025"
+  ]
  },
  "18228": {
   "site": "https://www.communesaintoutrille.fr/",
@@ -2211,7 +2242,10 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/(PV CM|DELIB CM DU 5 JUIN|LISTE DELIBERATIONS CM24112026)[^/]*$"
+  "garder": "/(PV CM|DELIB CM DU 5 JUIN|LISTE DELIBERATIONS CM24112026)[^/]*$",
+  "sansLien": [
+   "PV CM 13 AVRIL 2026"
+  ]
  },
  "18229": {
   "site": "https://saintpalais18.fr/",
@@ -3148,6 +3182,9 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "CR_RCM-2024_01_31",
+   "CR_RCM_2022_04_01",
+   "CR_RCM_2023_09_12",
    "CR_RCM_2021_06_02"
   ]
  },
@@ -6847,7 +6884,10 @@
    "les délibérations de 2026, une par une, et la liste du 18 décembre 2026"
   ],
   "garder": "/(?!DEL-2026-6[2-6])[^/]*$",
-  "note": "la commune n'a que des délibérations une par une ; la séance du 18 décembre 2026 est prise par sa liste"
+  "note": "la commune n'a que des délibérations une par une ; la séance du 18 décembre 2026 est prise par sa liste",
+  "sansLien": [
+   "DEB-031-2026-APPROBATION-DU-NUMERO-D-ADRESSAGE"
+  ]
  },
  "58012": {
   "site": "https://www.arquian.fr/",
@@ -6926,7 +6966,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "une numérisation de septembre 2023 sans titre, gardée"
+  "note": "une numérisation de septembre 2023 sans titre, gardée",
+  "sansLien": [
+   "1776937921-CR--du-conseil-municipal-du-14-avril-26"
+  ]
  },
  "58046": {
   "site": "https://www.cercylatour.fr/",
@@ -9522,7 +9565,14 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles"
+  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles",
+  "sansLien": [
+   "27def7_218a5446be7b49d2aa29575839396164",
+   "27def7_3f46cb4fce034d8282a5974c9075ca3e",
+   "27def7_a0fcb51e56304381bff251b0e0b4881f",
+   "27def7_33c1d15edc834249af864c536d2d2e27",
+   "27def7_85c1e28c09ef4cacb04d7fa27ace6634"
+  ]
  },
  "69020": {
   "site": "http://www.belmontdazergues.com/",
@@ -9565,7 +9615,14 @@
    "les procès-verbaux de 2025",
    "les procès-verbaux de 2024"
   ],
-  "note": "noms de fichiers illisibles : gardés sur la foi du titre des pages ; la page de 2026 n'est pas dans le lot"
+  "note": "noms de fichiers illisibles : gardés sur la foi du titre des pages ; la page de 2026 n'est pas dans le lot",
+  "sansLien": [
+   "20dbdfa9456a4be54b8adeb8baffc8e2ab363fd3",
+   "6c2cc6d9074dac81ba752298eeabadda85066ca8",
+   "154b1c9a8a72966f4751619d5fffe79c1b8dc40e",
+   "b01532b139411e6132ba61753f210c93c3d9c7ea",
+   "a9326341e8abe7c155e4a32a067478e2a3e37230"
+  ]
  },
  "69027": {
   "site": "https://brignais.com/",
@@ -9776,7 +9833,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles"
+  "note": "noms de fichiers opaques : tout est gardé, sans tri possible des convocations ou annexes éventuelles",
+  "sansLien": [
+   "rqqmqpm08dv5dmi"
+  ]
  },
  "69047": {
   "site": "https://charnay-en-beaujolais.fr/",
@@ -9967,7 +10027,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?!4-R)[^/]*$"
+  "garder": "/(?!4-R)[^/]*$",
+  "sansLien": [
+   "PV-DU-CONSEIL-MUNICIPAL-DU-27-10-2023"
+  ]
  },
  "69076": {
   "site": "https://www.mairiedommartin.fr/",
@@ -10501,7 +10564,14 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(?!Annexe|[^/]*Tableau|20221212_PV-du-12122022\\.pdf)[^/]*$"
+  "garder": "/(?!Annexe|[^/]*Tableau|20221212_PV-du-12122022\\.pdf)[^/]*$",
+  "sansLien": [
+   "20241021_proces_verbal",
+   "20220919_Proces-verbal-Conseil-Municipal-du-19-septembre-2022",
+   "20241216_proces_verbal",
+   "20260427_proces_verbalsigne",
+   "20260907_proces_verbal"
+  ]
  },
  "69136": {
   "site": "https://www.montagny69.fr/",
@@ -10655,7 +10725,12 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*ANNEXE)([^/]*(PV|proces-verbal|compte-rendu)|CR-CM)[^/]*$|/(01-Liste-des-deliberations-CM-du-15-12-2026|Liste-des-deliberations-CM-13-12-22)\\.pdf$",
-  "note": "deux listes gardées, pour les séances sans procès-verbal (13 décembre 2022, 15 décembre 2026)"
+  "note": "deux listes gardées, pour les séances sans procès-verbal (13 décembre 2022, 15 décembre 2026)",
+  "sansLien": [
+   "CR-CM-2021-05-18",
+   "02-Proces-verbal-du-09-05-23-signe",
+   "CR-CM-10052022"
+  ]
  },
  "69163": {
   "site": "https://www.quincieux.fr/",
@@ -10864,7 +10939,12 @@
   "quoi": [
    "les procès-verbaux et les comptes rendus du conseil"
   ],
-  "garder": "/Compte-Rendu/[^/]*$"
+  "garder": "/Compte-Rendu/[^/]*$",
+  "sansLien": [
+   "CR Conseil Municipal 6 juillet 2023",
+   "CR du 3 septembre 2020",
+   "CR du 10 juillet 2020"
+  ]
  },
  "69202": {
   "site": "https://www.saintefoyleslyon.fr/",
@@ -11373,6 +11453,13 @@
   ],
   "quoi": [
    "les comptes rendus et procès-verbaux"
+  ],
+  "sansLien": [
+   "05-juin-2022",
+   "CRCM-24-07-2020",
+   "CRCM-17-01-17",
+   "pv-du-7-mai-2026",
+   "pv-23-fev-2023"
   ]
  },
  "69267": {

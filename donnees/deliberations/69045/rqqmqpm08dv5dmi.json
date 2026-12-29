@@ -1,0 +1,39 @@
+{
+  "id": "rqqmqpm08dv5dmi",
+  "url": "http://cdn2_3.reseaudesvilles.fr/cities/239/documents/rqqmqpm08dv5dmi.pdf",
+  "sha256": "4cd4ded69ba752555945a5700a34d758700250a9ef09146f8c49d3e04b6535a0",
+  "nature": "proces-verbal",
+  "seance": "2025-12-09",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "47-2025",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "48-2025",
+      "objet": "Acceptation de la subvention relative au produit 2024 des amendes de police",
+      "famille": 6,
+      "resume": "Le conseil accepte une subvention de 14 100 € issue du produit 2024 des amendes de police pour la réalisation d'un parking de stationnement « route de belleville ».",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "47-2025 : porte sur une personne, compté sans objet ni résumé",
+    "48-2025 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

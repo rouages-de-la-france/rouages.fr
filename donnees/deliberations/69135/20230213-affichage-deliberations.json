@@ -1,0 +1,97 @@
+{
+  "id": "20230213-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2023/02/20230213_Affichage_Deliberations.pdf",
+  "sha256": "b43be52d6cf4ad8c5594286f1ad68202e4e53740ed3fade42933c829ef39d31b",
+  "nature": "liste",
+  "seance": "2023-02-13",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2023/001",
+      "objet": "Ouverture de crédits avant le vote du Budget",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/002",
+      "objet": "Amende de police 2022 : Acceptation de la subvention et engagement à réaliser les travaux",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/003",
+      "objet": "Tarifs de location des Salles au 01/01/2023 : complément à la délibération",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "OUROUX : Rénovation énergétique et aménagement de l'école et de l'ancienne salle des fêtes en cantine : Demande de subvention à la Région",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/005",
+      "objet": "Convention de mise à disposition de l'aire de loisirs de Trades à la CCSB pendant les travaux.",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/006",
+      "objet": "Acquisition de 2 parcelles de bois pour les dépôts « Chemin de la Theysonnière »",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/007",
+      "objet": "Association de Chasse de Saint-Christophe : location du garage situé au-dessous de la mairie.",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/008",
+      "objet": "Auberge du Razay : fixation des loyers (restaurant et logement)",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/009",
+      "objet": "Offre d'ingénierie publique du Département du Rhône, dans le cadre de l'agence technique départementale",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2023/004 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

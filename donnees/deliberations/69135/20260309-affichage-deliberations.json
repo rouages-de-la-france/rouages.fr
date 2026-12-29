@@ -1,0 +1,71 @@
+{
+  "id": "20260309-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2026/03/20260309_Affichage_Deliberations.pdf",
+  "sha256": "840fa52a60318fab363d8bb4dfbdb6ffcc4e19441e2cf295018ad87e1ebad28d",
+  "nature": "liste",
+  "seance": "2026-03-09",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026/004",
+      "objet": "Participation au financement de l'USEP en intervention dans les écoles de Deux-Grosnes",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/005",
+      "objet": "Fiscalisation des charges annuelles du SYDER 2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/006",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/007",
+      "objet": "Saint-Christophe - Fixation du loyer et des charges du bail commercial du restaurant La Charmette",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/008",
+      "objet": "Monsols - fixation du loyer et des charges de l'appartement du bâtiment de la Poste",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Ouroux - approbation de la convention avec Département, CCSB, et Deux-Grosnes pour travaux de réfection d'un trottoir sur la RD 32",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026/006 : porte sur une personne, compté sans objet ni résumé",
+    "2026/009 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

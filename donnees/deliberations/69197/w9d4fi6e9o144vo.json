@@ -1,0 +1,40 @@
+{
+  "id": "w9d4fi6e9o144vo",
+  "url": "http://cdn1_2.reseaudesvilles.fr/cities/42/documents/w9d4fi6e9o144vo.pdf",
+  "sha256": "1da8a514db42bee9dec7397d63015c043557ee61e1f9fc183897004fba660d3c",
+  "nature": "proces-verbal",
+  "seance": "2025-09-01",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2025-27",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        18,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2025-28",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2025-27 : porte sur une personne, compté sans objet ni résumé",
+    "2025-28 : porte sur une personne, compté sans objet ni résumé",
+    "2025-28 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
