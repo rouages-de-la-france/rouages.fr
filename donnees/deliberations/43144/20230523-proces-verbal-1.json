@@ -1,0 +1,63 @@
+{
+  "id": "20230523-proces-verbal-1",
+  "url": "https://www.moudeyres.fr/mod_turbolead/upload/file/conseils-municipaux/20230523%20Proces%20Verbal-1.pdf",
+  "sha256": "510ef437b195dcca720cb0012d804203a90089a999b72d6d5d9c64cc43f293f9",
+  "nature": "proces-verbal",
+  "seance": "2023-05-23",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "Déclassement du domaine public de l'ancienne école",
+      "famille": 2,
+      "resume": "Le déclassement de l'ancienne école est remis à l'ordre du jour d'une prochaine séance.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Subvention aux associations",
+      "famille": 6,
+      "resume": "Le conseil décide de verser une subvention de 700 € à l'association de portage des repas à domicile, basée à Laussonne.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Subvention aux associations",
+      "famille": 6,
+      "resume": "Le conseil décide d'attribuer une subvention de 2 500 € à l'association Les Amis de la Ferme Perrel.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "5",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : résultat « retiree » absent de la lecture de Tesseract, retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "5 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

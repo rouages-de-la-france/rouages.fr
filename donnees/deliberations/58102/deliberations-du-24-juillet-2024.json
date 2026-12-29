@@ -1,0 +1,48 @@
+{
+  "id": "deliberations-du-24-juillet-2024",
+  "url": "https://www.donzy.fr/medias/2026/01/Deliberations-du-24-juillet-2024.pdf",
+  "sha256": "bc1d6a6f0d91fbc4b797f2017de51efafa5f53f3538ba54055e394f96b7fbbee",
+  "nature": "proces-verbal",
+  "seance": "2024-07-24",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "2024-037",
+      "objet": "APPROBATION DU PROCES-VERBAL DE LA SEANCE PRECEDENTE",
+      "famille": 4,
+      "resume": "Le conseil adopte le procès-verbal de la séance du 27 juin 2024.",
+      "resultat": "unanimite",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2024-038",
+      "objet": "RAPPORT TRIENNAL SUR L'ARTIFICIALISATION DES SOLS",
+      "famille": 1,
+      "resume": "Le conseil émet un avis favorable au rapport triennal sur l'artificialisation des sols.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2024-039",
+      "objet": "TRAVAUX AMENAGEMENT SUR BORDS DE RIVIERE",
+      "famille": 7,
+      "resume": "Le conseil approuve des travaux de soutènement en bord du Nohain, sur la base d'un devis indicatif de 15857 € HT.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2024-038 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2024-039 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

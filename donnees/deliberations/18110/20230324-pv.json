@@ -1,0 +1,162 @@
+{
+  "id": "20230324-pv",
+  "url": "https://herry.fr/wp-content/uploads/2023/08/20230324-pv.pdf",
+  "sha256": "262241d39620ed510cf6bbc4df7c1881523f038b580995a0231ed6a6363c2568",
+  "nature": "proces-verbal",
+  "seance": "2023-03-24",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2023_03_13",
+      "objet": "CONVENTION ARCHITECTE POUR DIAGNOSTIC ANCIEN PRESBYTERE",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2023_03_14",
+      "objet": "CONVENTION CENTRE DE GESTION POUR MISSION TEMPORAIRE",
+      "famille": 3,
+      "resume": "Le conseil autorise le maire à signer une convention avec le centre de gestion pour l’aide ponctuelle d’une secrétaire, au coût journalier de 280€.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2023_03_15",
+      "objet": "DEVIS BROYEUSE D'ACCOTEMENT",
+      "famille": 0,
+      "resume": "Le conseil autorise le maire à commander une broyeuse d’accotement auprès d’une entreprise, au prix de 9 960€ TTC.",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        1
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_16",
+      "objet": "DESHERBAGE TALUS STADE",
+      "famille": 0,
+      "resume": "Le conseil autorise le maire à signer le devis de l’ESAT de Veaugues pour l’entretien du talus du stade, à 15€ HT par personne et par heure.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_17",
+      "objet": "DERATISATION SITE SILO",
+      "famille": 7,
+      "resume": "Le conseil décide de ne pas statuer ce jour sur le devis de dératisation aux abords du silo, d’un montant de 1 940€ HT.",
+      "resultat": "non_indique",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_18",
+      "objet": "ECLAIRAGE SALLE DES FETES",
+      "famille": 0,
+      "resume": "Le conseil autorise le maire à signer le devis d’une entreprise pour le passage en LED de la grande salle de la salle des fêtes, d’un montant de 2 756,02 TTC.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_19",
+      "objet": "CHARGES RESIDENCE DE L'ECLUSE",
+      "famille": 2,
+      "resume": "Le conseil fixe à 10€/an le m2 la redevance chauffage à la Résidence de l’Ecluse.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_20",
+      "objet": "PROJET DE CONSTRUCTION CENTRALE PHOTOVOLTAIQUE",
+      "famille": 7,
+      "resume": "Le conseil donne un avis favorable au titre de l’évaluation environnementale du projet de centrale photovoltaïque.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_21",
+      "objet": "TGV GRAND CENTRE AUVERGNE",
+      "famille": 8,
+      "resume": "Le conseil accepte de renouveler l’adhésion à l’Association TGV Grand Centre Auvergne pour 2023, pour une cotisation annuelle de 50 €.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_03_22",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "2023_03_23",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2023_03_13 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2023_03_17 : résultat « retiree » absent de la lecture de Tesseract, retiré",
+    "2023_03_22 : porte sur une personne, compté sans objet ni résumé",
+    "2023_03_23 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

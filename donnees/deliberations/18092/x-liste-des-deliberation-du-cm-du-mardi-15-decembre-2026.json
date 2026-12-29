@@ -1,0 +1,70 @@
+{
+  "id": "x-liste-des-deliberation-du-cm-du-mardi-15-decembre-2026",
+  "url": "http://www.farges-en-septaine.fr/medias/files/x-liste-des-deliberation-du-cm-du-mardi-15-decembre-2026.pdf",
+  "sha256": "9c0a9f165f092b6a3f23e813d5e7461845be7162f5c864b46c0f540ab0851ea4",
+  "nature": "liste",
+  "seance": "2026-12-15",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "60.2026",
+      "objet": "Service ADS du PETR Centre-Cher : Avenant n°1 à la convention du 9 mars 2026 _ Refacturation de l’instruction du droit du sol",
+      "famille": 1,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "61.2026",
+      "objet": "SDE18 _ Plan de financement pour la mise en conformité de l’alimentation des prises sur la façade de la nef de l’Église",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "62.2026",
+      "objet": "Pacte de Gouvernance de la CDC La Septaine",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "63.2026",
+      "objet": "Convention SBPA pour l’année 2027",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "64.2026",
+      "objet": "Autorisation d’engager, de liquider et de mandater le quart des dépenses d’investissement avant le vote du Budget primitif 2027 de la commune",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "65.2026",
+      "objet": "Loyers des logements communaux _ Non application de l’indice IRL pour l’année 2027",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "63.2026 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

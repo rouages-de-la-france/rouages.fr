@@ -1200,9 +1200,11 @@
    "les procès-verbaux et comptes rendus du conseil (page 6)",
    "les procès-verbaux et comptes rendus du conseil (page 7)"
   ],
-  "garder": "/(?!ELECTIONS|Delib-)[^/]*$",
-  "note": "la pagination glisse à chaque ajout",
+  "garder": "/(?!ELECTIONS|Delib-)(?![^/]*manifeste)[^/]*$",
+  "note": "la pagination glisse à chaque ajout ; les constats d’abandon manifeste, publiés sur la même page, ne sont pas des délibérations et ne sont pas lus",
   "sansLien": [
+   "COMPTE_RENDU_2018_11_CM_DU_29_NOVEMBRE_2018_",
+   "COMPTE-RENDU-REUNION-DU-26-SEPT-2019",
    "COMPTE-RENDU-2020-07-CM-DU-10-JUILLET-2020",
    "PROCES-VERBAL-CM-08-avril-2024",
    "PROCES-VERBAL-09022026"
@@ -1265,7 +1267,11 @@
    "les procès-verbaux de 2023",
    "les comptes rendus du conseil de 2017 à 2022"
   ],
-  "note": "la page de 2025 ne porte aucun PDF"
+  "note": "la page de 2025 ne porte aucun PDF",
+  "sansLien": [
+   "PV+24+septembre+2024+",
+   "cr+cm+24+06+20"
+  ]
  },
  "18059": {
   "site": "https://le-chatelet.fr/",
@@ -1401,6 +1407,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-2021-02-CM-16-FEVRIER-2021",
+   "CR-2020-09-CM-08-SEPTEMBRE-2020",
+   "CM-du-28-janvier-2019"
   ]
  },
  "18092": {
@@ -1412,7 +1423,15 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!(?![^/]*(15-decembre-2026|13-dec-2024))[^/]*liste-de|note-de)[^/]*$",
-  "note": "deux listes gardées, pour les séances sans procès-verbal ; plusieurs dates sont fausses dans les noms de fichiers"
+  "note": "deux listes gardées, pour les séances sans procès-verbal ; plusieurs dates sont fausses dans les noms de fichiers",
+  "sansLien": [
+   "cr-du-10-novembre-2020",
+   "cr-03-du-15-fev-2022",
+   "cr-3-juin-2020",
+   "pv-du-31-mai-2024",
+   "5-compte-rendu-du-03-fevrier-2023",
+   "cr-02-du-21-janv-2022-1--1"
+  ]
  },
  "18097": {
   "site": "https://www.fussy.fr/",
@@ -1507,7 +1526,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(20\\d\\d-?\\d\\d-?\\d\\d-(proces|pv|cr)|CM-PV|Delib-JUIN-2024)[^/]*$"
+  "garder": "/(20\\d\\d-?\\d\\d-?\\d\\d-(proces|pv|cr)|CM-PV|Delib-JUIN-2024)[^/]*$",
+  "sansLien": [
+   "20260925-proces-verbal",
+   "20230324-pv"
+  ]
  },
  "18115": {
   "site": "https://ivoy-le-pre.fr/",
@@ -1964,7 +1987,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(pv|compte-rendu|cr-cm)[^/]*$"
+  "garder": "/(pv|compte-rendu|cr-cm)[^/]*$",
+  "sansLien": [
+   "cr-cm-2022-05-17_17-mai",
+   "pv-cm-2023-07-07-juillet"
+  ]
  },
  "18214": {
   "site": "https://www.saint-hilaire-de-court.fr/",
@@ -2623,6 +2650,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1777038130-PV---26-NOVEMBRE-2025-v",
+   "1777038104-PV---24-SEPTEMBRE-2025",
+   "1693957472-PV---14-juin-2023"
   ]
  },
  "23061": {
@@ -2774,7 +2806,10 @@
   "quoi": [
    "les comptes rendus du conseil et les listes des délibérations"
   ],
-  "garder": "/(?![^/]*(-202[12]-1\\.pdf))[^/]*$"
+  "garder": "/(?![^/]*(-202[12]-1\\.pdf))[^/]*$",
+  "sansLien": [
+   "CR-CM-du-07-decembre-2022"
+  ]
  },
  "23090": {
   "site": "https://gentioux-pigerolles.fr/",
@@ -3134,7 +3169,10 @@
    "les procès-verbaux, comptes rendus et listes des délibérations"
   ],
   "garder": "/(?!ARR|AP-|P2022|Decision|2026-027)[^/]*$",
-  "note": "la page mêle des arrêtés, écartés ; de juin 2024 à décembre 2025, des listes seulement ; DOC017 est gardé sans que son nom dise ce que c'est"
+  "note": "la page mêle des arrêtés, écartés ; de juin 2024 à décembre 2025, des listes seulement ; DOC017 est gardé sans que son nom dise ce que c'est",
+  "sansLien": [
+   "COMPTE-RENDU-DU-27-JANVIER-2022"
+  ]
  },
  "23195": {
   "site": "https://www.saintfiel.fr/",
@@ -6609,7 +6647,10 @@
    "les comptes rendus du conseil de 2016",
    "les comptes rendus du conseil de 2015"
   ],
-  "note": "numérisations au nom daté du jour de numérisation"
+  "note": "numérisations au nom daté du jour de numérisation",
+  "sansLien": [
+   "Compte+rendu+17+01+2018"
+  ]
  },
  "58023": {
   "site": "https://mairiebazoches.com/",
@@ -6814,7 +6855,12 @@
    "les procès-verbaux et comptes rendus du conseil de 2020"
   ],
   "garder": "/(?![^/]*(note-|DESIGNATION|Del[a-z]*tions-du-(?!09-04-2025|08-janvier-2024|24-juillet-2024|28-novembre-2024|11-decembre-2026)|liste(?!-des-deliberations-du-11-decembre-2026|-recapitulative-seance-du-23-octobre-2026|-deliberations-16-decembre-2025|-recapitulative-25-02-2025)))[^/]*$",
-  "note": "listes ou délibérations gardées pour les seules séances sans procès-verbal ; 2019 absent"
+  "note": "listes ou délibérations gardées pour les seules séances sans procès-verbal ; 2019 absent",
+  "sansLien": [
+   "PV_conseil_municipal-2017-pv-23.06.2017",
+   "PV-du-conseil-municipal-du-08-octobre-2024",
+   "PV-du-conseil-municipal-du-27-juin-2024"
+  ]
  },
  "58106": {
   "site": "https://www.dun-les-places.fr/",
@@ -6964,7 +7010,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(brocante))[^/]*$",
-  "note": "rien après juin 2024"
+  "note": "rien après juin 2024",
+  "sansLien": [
+   "Compte-rendu-CM-2020-11-26",
+   "Compte-rendu-CM-2020-07-16"
+  ]
  },
  "58172": {
   "site": "https://www.montambert.fr/",
@@ -7317,7 +7367,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(note-))[^/]*$"
+  "garder": "/(?![^/]*(note-))[^/]*$",
+  "sansLien": [
+   "PROCES-VERBAL-CONSEIL-MUNICIPAL-du-02.12.2026",
+   "compte-rendu-conseil-du-29.06_.2022_"
+  ]
  },
  "58294": {
   "site": "https://www.toury-sur-jour.fr/",
@@ -11584,7 +11638,12 @@
    "les comptes rendus de 2015 à 2019"
   ],
   "garder": "/(?!bulletin|2019-automne)[^/]*$",
-  "note": "une vingtaine de scans nommés par leur horodatage, gardés d'après leur place parmi les procès-verbaux"
+  "note": "une vingtaine de scans nommés par leur horodatage, gardés d'après leur place parmi les procès-verbaux",
+  "sansLien": [
+   "cr-19052022",
+   "compte-rendu14102021",
+   "compte-rendu09092021"
+  ]
  },
  "71105": {
   "site": "https://www.charnay-les-macon.fr/",
@@ -11802,7 +11861,15 @@
    "les comptes rendus et procès-verbaux du conseil"
   ],
   "garder": "/([^/]*(10-decembre-2026|le-19-decembre-2025)[^/]*|(?!ta?bl?eau|deliberation|recapitulatif|reforme)[^/]*)$",
-  "note": "tableaux des délibérations gardés pour les deux séances sans procès-verbal ; 20160726_100907.pdf est un scan sans titre, placé à la séance de juillet 2016"
+  "note": "tableaux des délibérations gardés pour les deux séances sans procès-verbal ; 20160726_100907.pdf est un scan sans titre, placé à la séance de juillet 2016",
+  "sansLien": [
+   "Proces-Verbal-du-conseil-municipal-du-22-juillet-2022",
+   "CM-du-15-janvier-2016",
+   "compte-rendu-conseil-municipal-du-1er-mars",
+   "compte-rendu-du-conseil-municipal-du-11-mars-2022",
+   "Compte-rendu-du-conseil-municipal-du-20-septembre-2019",
+   "compte-rendu-conseil-du-06.04.18"
+  ]
  },
  "71178": {
   "site": "https://www.dompierrelesormes.fr/accueil",
@@ -11898,6 +11965,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV-SEANCE-DU-CM-25-11-2026-et-annexe"
   ]
  },
  "71231": {
@@ -12415,6 +12485,15 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "SEANCE-DU-16-AVRIL-2026",
+   "SEANCE-DU-20-MARS-2026",
+   "SEANCE-DU-26-SEPTEMBRE-2025",
+   "SEANCE-DU-04-AVRIL-2025-4",
+   "SEANCE-DU-4-juillet-2025-1",
+   "SEANCE-DU-23-JANVIER-2025",
+   "Seance-du-19-fevrier-2024"
   ]
  },
  "71414": {
@@ -12439,7 +12518,11 @@
    "la liste des délibérations du 5 juin 2026"
   ],
   "garder": "/(?!2025-09-00-Decisions|ANNEXE|DELIB|LISTE)[^/]*(pv|CR-|cm[-_]|proces-verbal|(20260324101856|20250125112015|20230721091650)\\.pdf)[^/]*$|/Liste-des-deliberations-Conseil-Municipal-du-05-06-2026[^/]*$",
-  "note": "trois scans sans titre gardés, pris pour des procès-verbaux d'après leur place ; les listes et délibérations de l'autre page redonnent les mêmes séances"
+  "note": "trois scans sans titre gardés, pris pour des procès-verbaux d'après leur place ; les listes et délibérations de l'autre page redonnent les mêmes séances",
+  "sansLien": [
+   "PV-CM-18-DECEMBRE-2025",
+   "PV-DU-15-OCTOBRE-2026"
+  ]
  },
  "71433": {
   "site": "https://www.st-julien-de-civry.fr/",
@@ -12588,6 +12671,8 @@
   ],
   "garder": "/(?!CR-24062025|[^/]*(BP|CA)-)[^/]*(PV-|CR-|compte-rendu)[^/]*$",
   "sansLien": [
+   "Compte-rendu-18-février-2015-1",
+   "Compte-rendu-1",
    "Compte-rendu-4-juin-2014-1",
    "Compte-rendu-27-mai-2015-1",
    "20161214-CM-CR-1",
