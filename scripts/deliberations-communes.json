@@ -1201,7 +1201,12 @@
    "les procès-verbaux et comptes rendus du conseil (page 7)"
   ],
   "garder": "/(?!ELECTIONS|Delib-)[^/]*$",
-  "note": "la pagination glisse à chaque ajout"
+  "note": "la pagination glisse à chaque ajout",
+  "sansLien": [
+   "COMPTE-RENDU-2020-07-CM-DU-10-JUILLET-2020",
+   "PROCES-VERBAL-CM-08-avril-2024",
+   "PROCES-VERBAL-09022026"
+  ]
  },
  "18050": {
   "site": "https://www.lachapelle-saint-ursin.fr/",
@@ -1522,6 +1527,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "1655470095-Cpte-rendu-CM-13.06.2022.doc",
+   "1690808110-PV-28.06.2023",
+   "1783603980-PV-du-05.06.2026",
+   "1759476563-CM.-30.06.2025",
+   "1780912931-PV-du-11.05.2026",
    "1725866791-Compte-Rendu-CM-03.06.2024"
   ]
  },
@@ -2957,7 +2967,13 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!BM-)[^/]*$",
-  "note": "une liste des délibérations sans date gardée"
+  "note": "une liste des délibérations sans date gardée",
+  "sansLien": [
+   "PV-du-24-06-2024",
+   "PV-du-08-09-2025",
+   "PV-du-21-avril-2026-signe",
+   "PV-du-05-juin-2026-signe"
+  ]
  },
  "23148": {
   "site": "https://www.nouziers.fr/",
@@ -5776,7 +5792,13 @@
   "quoi": [
    "les procès-verbaux, les comptes rendus et les listes des délibérations"
   ],
-  "garder": "/(?![^/]*(cfu|motion|doc\\d|deliberation-seance|cm-28-mai-et-4-juin-2020-1|novembre-201[79]-1\\.))[^/]*$"
+  "garder": "/(?![^/]*(cfu|motion|doc\\d|deliberation-seance|cm-28-mai-et-4-juin-2020-1|novembre-201[79]-1\\.))[^/]*$",
+  "sansLien": [
+   "8-Compte-rendu-du-conseil-municipal-26-08-2021",
+   "CM-27-08-2020",
+   "10-Compte-rendu-du-conseil-municipal-04-11-2021",
+   "PV-DU-22-03-2026"
+  ]
  },
  "43087": {
   "site": "https://www.dunieres43.fr/",
@@ -5975,6 +5997,11 @@
   ],
   "garder": "/(?![^/]*(odj|rapport|budget|\\bbp\\b|\\brob\\b|livret))[^/]*$",
   "sansLien": [
+   "CR V2 16062020",
+   "PV(2)",
+   "4-Octobre11",
+   "CRCM080422",
+   "PV CM Mairie du Puy-en-Velay 19_12_22(5)",
    "Procès-Verbal du CM du 11 juillet 2024",
    "PV CM 030323",
    "Liste _deliberations_CM 11 juillet 2024",
@@ -6039,6 +6066,7 @@
   "garder": "/(pv[^/]*|cr-[^/]*|compte-rendu-[^/]*|proces-verbal-[^/]*|\\d{1,2}-[a-z]+(-2022)?|actes-2026-12-18t[^/]*)\\.pdf$",
   "note": "séance du 15 décembre 2026 : seul le recueil des délibérations existe",
   "sansLien": [
+   "cr-20-mars",
    "proces-verbal-du-28-mars-2025"
   ]
  },
@@ -7087,6 +7115,8 @@
   ],
   "note": "la page des délibérations, une par une, est écartée",
   "sansLien": [
+   "1693906111-compte-rendu-7-JUILLET-2023",
+   "1745566102-COMPTE_RENDU_04042025",
    "1701688846-Compte-rendu-du-18.10.2023",
    "1742293471-Compte-rendu-du-24.01.2025",
    "1632831332-Seance_20210910",
@@ -11842,7 +11872,14 @@
    "les procès-verbaux"
   ],
   "garder": "/PROCES[^/]*$|/(LISTE|DELIB)[^/]*(11_03_2026|04 JUILLET 2025|24 MARS 2023|12 MAI 2023)[^/]*$",
-  "note": "quatre listes gardées, pour les séances sans procès-verbal ; procès-verbaux depuis 2013"
+  "note": "quatre listes gardées, pour les séances sans procès-verbal ; procès-verbaux depuis 2013",
+  "sansLien": [
+   "PROCES_VERBAL_Conseil_Municipal_du_29 AVRIL 2016",
+   "PROCES_VERBAL_Conseil_Municipal_du_12 DECEMBRE 2014",
+   "PROCES_VERBAL_Conseil_Municipal_du_29 MARS 2016",
+   "PROCES_VERBAL_Conseil_Municipal_du_07 DECEMBRE 2022",
+   "PROCES_VERBAL_Conseil_Municipal_du_28 02 2020"
+  ]
  },
  "71205": {
   "site": "https://www.frangy-en-bresse.fr/",
@@ -12246,6 +12283,8 @@
   ],
   "garder": "/\\d{4}-\\d{2}(-|-bis)?\\.pdf$",
   "sansLien": [
+   "2025-12",
+   "2024-03",
    "2023-11",
    "2026-09-bis"
   ]
@@ -12294,7 +12333,12 @@
    "les listes des délibérations publiées parmi les arrêtés"
   ],
   "garder": "/(liste-|compte-rendu)[^/]*$",
-  "note": "pages de catégorie paginées : les listes glissent de page en page"
+  "note": "pages de catégorie paginées : les listes glissent de page en page",
+  "sansLien": [
+   "Liste-des-deliberations-CM-du-21-juin-2023",
+   "Liste-deliberations-examinees-par-le-CM-du-20-septembre-2023",
+   "Liste-des-deliberations-examinees-par-le-CM-du-21-fevrier-2024"
+  ]
  },
  "71371": {
   "site": "https://www.larochevineuse-mairie.fr/",
@@ -12544,6 +12588,9 @@
   ],
   "garder": "/(?!CR-24062025|[^/]*(BP|CA)-)[^/]*(PV-|CR-|compte-rendu)[^/]*$",
   "sansLien": [
+   "Compte-rendu-4-juin-2014-1",
+   "Compte-rendu-27-mai-2015-1",
+   "20161214-CM-CR-1",
    "Compte-rendu-25-novembre-2019-1",
    "PV-12122023-1"
   ]

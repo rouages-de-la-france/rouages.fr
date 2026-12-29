@@ -1,0 +1,38 @@
+{
+  "id": "p-j-2-pv-15-avril-2023",
+  "url": "http://moutier-d-ahun.fr/wp-content/uploads/2023/11/P.J.2.-PV-15-avril-2023.pdf",
+  "sha256": "715a2f52a0e1d76d18aa70db48433cb91fb11acecdc5527d1cded055b54db1af",
+  "nature": "proces-verbal",
+  "seance": "2023-04-15",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Vote des taux des taxes locales",
+      "famille": 6,
+      "resume": "Le conseil ramène les taux à 39,23 % pour le foncier bâti, 61,90 % pour le foncier non bâti et 10,81 % pour la taxe d'habitation.",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Examen et vote du budget primitif principal 2023",
+      "famille": 6,
+      "resume": "Le budget primitif principal 2023 est débattu mais n'est pas mis au vote, la séance étant levée avant que le projet reformulé soit produit.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

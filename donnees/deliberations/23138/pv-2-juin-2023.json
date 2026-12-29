@@ -1,0 +1,26 @@
+{
+  "id": "pv-2-juin-2023",
+  "url": "http://moutier-d-ahun.fr/wp-content/uploads/2023/11/PV-2-JUIN-2023.pdf",
+  "sha256": "0485d5135f19323932f655bb622e2a8b006ec7b36ee70bdca14d05e9201490c5",
+  "nature": "proces-verbal",
+  "seance": "2023-06-02",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
