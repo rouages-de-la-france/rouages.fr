@@ -6407,7 +6407,13 @@
   "quoi": [
    "les délibérations et les procès-verbaux, réunis par année jusqu'en 2024"
   ],
-  "note": "de 2014 à 2024, un seul fichier réunit les séances d'une année : documents longs, plusieurs séances par fichier"
+  "note": "de 2014 à 2024, un seul fichier réunit les séances d'une année : documents longs, plusieurs séances par fichier",
+  "sansLien": [
+   "250320260947566121-Deliberations-cm-du-20-mars-2026",
+   "02102026102129859-Skm-c300i26100110050",
+   "Délibérations 2024_compressed",
+   "1 cm25-02-2020-fusionné"
+  ]
  },
  "43267": {
   "site": "https://www.vorey.fr/",
@@ -9668,6 +9674,24 @@
   "garder": "/(PV|PB|Proc.{1,2}s)[^/]*$|/(260625_GIV|2024-02-08-CM|2022-06-23-PV|2022_03_24|2021-09-30-CM|2021-06-24-CM|2019-01-28-PV)[^/]*$|/Compte-rendu-Conseil-Municipal-(2014|2015|2016|2017|2018-05-02)[^/]*$|/2021/12/Compte_Rendu_Court2\\.pdf$|/2021/1[01]/Compte_Rendu_court1?\\.pdf$|/2026/12/Liste_deliberations\\.pdf$",
   "note": "comptes rendus écartés quand la séance a son procès-verbal ; trois comptes rendus courts de fin 2021 et la liste de décembre 2026 sont gardés, faute de procès-verbal repéré",
   "sansLien": [
+   "Procès-verbal-Conseil-Municipal-2018-26-03",
+   "Procès-verbal-CM-26-novembre-2020",
+   "PV-19-juin-2025_SIGNE",
+   "Procès-verbal-du-conseil-municipal-du-lundi-3-décembre-2018",
+   "Procès-verbal-Conseil-Municipal-2018-20-09",
+   "PV_CM_20260924_SIGNE",
+   "Procès-verbal-Conseil-Municipal-2018-25-06",
+   "Procès-verbal-Conseil-Municipal-2018-11-06",
+   "Compte-rendu-Conseil-Municipal-2017-27-11",
+   "PV_CM_02_04_2026_SIGNE",
+   "PV-CM-1er-juillet-2019",
+   "Compte-rendu-Conseil-Municipal-2016-19-01",
+   "Compte-rendu-Conseil-Municipal-2016-11-04",
+   "Compte-rendu-Conseil-Municipal-2017-27-06",
+   "Compte-rendu-Conseil-Municipal-2017-17-10",
+   "Compte-rendu-Conseil-Municipal-2017-11-04",
+   "Compte-rendu-Conseil-Municipal-2017-07-02",
+   "Compte-rendu-Conseil-Municipal-2016-28-06",
    "2019-01-28-PV-CM-Givors"
   ]
  },
@@ -9963,6 +9987,7 @@
   ],
   "note": "les fichiers « Annexe n°1 PV du CM » sont les procès-verbaux, annexés à la délibération qui les approuve",
   "sansLien": [
+   "ANNEXE-N°1-PV-du-CM-du-05-12-2024",
    "ANNEXE-N°1-PV-du-CM-du-14-12-2023"
   ]
  },
@@ -11852,6 +11877,8 @@
   "garder": "/(?![^/]*(lettres))[^/]*$",
   "note": "la page des délibérations double les procès-verbaux ; seules les séances des 18 et 21 décembre 2026 n'ont pas encore le leur",
   "sansLien": [
+   "20-10-2021",
+   "17-11-2021",
    "22-09-2021",
    "16-06-2022",
    "PV-CM-21-12-2022",
@@ -11974,6 +12001,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV-DU-26-08-24"
   ]
  },
  "71316": {
