@@ -18,7 +18,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { controlerCorrections, correctionsCommunes } from '../src/modele/corrections-communes.ts';
 import { communes, verdictsCommune } from '../src/modele/territoires.ts';
 import { annuaireDeLaMairie } from '../src/modele/fiche-vie.ts';
-import { controlerProblemes, etapesEmmenager, problemes } from '../src/modele/problemes.ts';
+import { controlerProblemes, etapesActivite, etapesEmmenager, etapesVieillir, problemes } from '../src/modele/problemes.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
@@ -80,7 +80,7 @@ for (const s of g.surveillances.values()) {
     erreurs.push(`surveillance « ${s.id} » sous ${s.licence === 'odbl' ? 'ODbL' : 'CC BY-SA'} sans la liste des fichiers qui en dérivent (champ fichiers)`);
   }
 }
-for (const p of [...problemes(), ...etapesEmmenager()]) recolter(p.sources ?? []);
+for (const p of [...problemes(), ...etapesEmmenager(), ...etapesVieillir(), ...etapesActivite()]) recolter(p.sources ?? []);
 for (const id of g.sources.keys()) {
   if (!citees.has(id)) avertissements.push(`page de référence « ${id} » déclarée mais liée depuis aucun nœud`);
 }

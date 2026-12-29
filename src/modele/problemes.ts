@@ -1,7 +1,9 @@
 /**
- * Deux pages qui partent d'une situation : « J'ai un problème, qui appeler ? »
- * (`contenu/problemes.yaml`, `/qui-appeler`) et « J'emménage »
- * (`contenu/emmenager.yaml`, `/j-emmenage`). `src/client/qui-appeler.ts` y met
+ * Les pages qui partent d'une situation : « J'ai un problème, qui appeler ? »
+ * (`contenu/problemes.yaml`, `/qui-appeler`), « J'emménage »
+ * (`contenu/emmenager.yaml`, `/j-emmenage`), « Un proche vieillit »
+ * (`contenu/vieillir.yaml`, `/un-proche-vieillit`) et « Je monte mon activité »
+ * (`contenu/activite.yaml`, `/je-monte-mon-activite`). `src/client/qui-appeler.ts` y met
  * le service et le numéro de la commune choisie, lus sur sa page.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -27,6 +29,19 @@ export const GROUPES_EMMENAGER = {
   enfants: 'Les enfants',
   maison: 'La maison',
   sante: 'Le quotidien',
+} as const;
+
+export const GROUPES_VIEILLIR = {
+  commencer: 'Pour commencer',
+  maison: 'Rester chez soi',
+  etablissement: 'Vivre en établissement',
+  proche: 'Vous, qui l’aidez',
+} as const;
+
+export const GROUPES_ACTIVITE = {
+  preparer: 'Avant de se lancer',
+  local: 'Le local, la rue',
+  demarrer: 'Démarrer',
 } as const;
 
 export interface Probleme {
@@ -56,12 +71,16 @@ function lire(racine: string, fichier: string, cle: string): Probleme[] {
 }
 export const problemes = (racine = process.cwd()) => lire(racine, 'problemes.yaml', 'problemes');
 export const etapesEmmenager = (racine = process.cwd()) => lire(racine, 'emmenager.yaml', 'etapes');
+export const etapesVieillir = (racine = process.cwd()) => lire(racine, 'vieillir.yaml', 'etapes');
+export const etapesActivite = (racine = process.cwd()) => lire(racine, 'activite.yaml', 'etapes');
 
 /** Ce que `npm run valider` refuse. */
 export function controlerProblemes(racine = process.cwd()): string[] {
   return [
     ...controler(racine, 'problemes.yaml', problemes(racine), GROUPES),
     ...controler(racine, 'emmenager.yaml', etapesEmmenager(racine), GROUPES_EMMENAGER),
+    ...controler(racine, 'vieillir.yaml', etapesVieillir(racine), GROUPES_VIEILLIR),
+    ...controler(racine, 'activite.yaml', etapesActivite(racine), GROUPES_ACTIVITE),
   ];
 }
 
@@ -84,7 +103,7 @@ function controler(racine: string, fichier: string, liste: Probleme[], groupes: 
     // Seules les compétences suivies par BANATIC ont leur ligne sur la page d'une commune.
     if (competence && !construireReseau(g).noeuds.find((n) => n.id === p.qui)?.banatic?.length) err(`la page d'une commune ne dit pas qui exerce « ${p.qui} »`);
     if ((p.qui === 'numero') !== !!p.numero) err('« numero » va avec `qui: numero`, et seulement avec lui');
-    if (p.numero && !/^0[\d ]+( \{dep\})?$/.test(p.numero.tel)) err(`numéro « ${p.numero.tel} » illisible`);
+    if (p.numero && !/^(?:0[\d ]+|3\d{3})( \{dep\})?$/.test(p.numero.tel)) err(`numéro « ${p.numero.tel} » illisible`);
     if (!competence && !p.sources?.length) err('au moins une source');
     for (const s of p.sources ?? []) if (!g.sources.has(s)) err(`source « ${s} » inconnue`);
     for (const l of p.liens ?? []) {

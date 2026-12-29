@@ -10,7 +10,8 @@ import { direErreur, lireJsonDe, lireObstinement, raisonDuRefus } from './refus.
 import { editionLisible } from './logements-emettre.ts';
 import { meilleurAvis, numeroFixe, telephonesDeLAvis } from './boamp-telephones.ts';
 import { collecteReliee, reperes } from '../src/modele/fraicheur.ts';
-import { lireSecteurs } from './secondaire-emettre.ts';
+import { lireRues, lireSecteurs, lyceesProches, type College } from './secondaire-emettre.ts';
+import { chercherRues, collegesDe, decouper, ditRue } from '../src/modele/college-rues.ts';
 import { nomEtablissement } from '../src/vues/nom-ecole.ts';
 import type { Ingestion } from '../src/modele/versions.ts';
 
@@ -163,6 +164,39 @@ attendre('une commune qui relève en entier d’un collège', SECTEURS.get('0316
 attendre('une commune partagée : le plus de rues d’abord', SECTEURS.get('03310'), [0, ['0030050N', '0030049M']]);
 attendre('deux communes fusionnées, deux collèges : partagée', SECTEURS.get('01001'), [0, ['0010001A', '0010002B']]);
 attendre('un code inconnu n’entre pas', SECTEURS.has('99999'), false);
+// Les rues d'une commune partagée (boulevard Denière, à Vichy) et les lycées des environs.
+const COL = new Map<string, College>([['0030049M', ['A', '03310', 'Vichy', '']], ['0030050N', ['B', '03310', 'Vichy', '']]]);
+const voie = (type_et_libelle: string, n_de_voie_debut: number, n_de_voie_fin: number, parite: string, code_rne: string, code_insee = '03310') => ({ code_insee, type_et_libelle, n_de_voie_debut, n_de_voie_fin, parite, code_rne });
+const RUES = lireRues(
+  [
+    voie('RUE D AMIENS', 1, 999, 'PI', '0030049M'),
+    voie('BOULEVARD DENIERE', 1, 119, 'I', '0030049M'),
+    voie('BOULEVARD DENIERE', 2, 124, 'P', '0030049M'),
+    voie('BOULEVARD DENIERE', 121, 999, 'I', '0030050N'),
+    voie('BOULEVARD DENIERE', 126, 9999, 'P', '0030050N'),
+    voie('RUE HAUTE', 1, 999, 'PI', '0030049M', '03190'),
+    voie('RUE BASSE', 1, 999, 'PI', '0030099Z', '03190'),
+  ],
+  (c) => c,
+  COL,
+);
+const VICHY = RUES.get('03310')!;
+attendre('une rue entière : son collège', VICHY.r['RUE D AMIENS'], 0);
+attendre('un collège sans nom : la commune n’a pas de fichier de rues', RUES.has('03190'), false);
+attendre('un numéro impair, un pair, de part et d’autre', [119, 121, 124, 126].map((n) => collegesDe(VICHY, 'BOULEVARD DENIERE', n).reponses.map((r) => r.college).join()), ['0', '1', '0', '1']);
+attendre('sans numéro, les deux collèges et leurs numéros', collegesDe(VICHY, 'BOULEVARD DENIERE', null), {
+  exact: false,
+  reponses: [{ college: 0, numeros: 'jusqu’au 119, côté impair ; jusqu’au 124, côté pair' }, { college: 1, numeros: 'à partir du 121, côté impair ; à partir du 126, côté pair' }],
+});
+attendre('une rue saisie avec ses accents, ses articles et son numéro', chercherRues(VICHY, '12 bis, bd Denière'), ['BOULEVARD DENIERE']);
+attendre('le numéro et le nom de la rue', [decouper('12 bis rue de Paris'), decouper('8 mai 1945')], [{ numero: 12, rue: 'rue de Paris' }, { numero: null, rue: '8 mai 1945' }]);
+attendre('la rue réécrite', [ditRue('RUE D AMIENS'), ditRue('PLACE DE L HOTEL DE VILLE')], ['Rue d’Amiens', 'Place de l’Hotel de Ville']);
+const ly = (uai: string, x: number, voies: number, prive = false) => ({ uai, x, y: 46000, voies, prive });
+attendre(
+  'les lycées des environs : deux généraux, un professionnel, un privé, du plus près au plus loin',
+  lyceesProches([3000, 46000], [ly('a', 3100, 1), ly('b', 3200, 1), ly('c', 3300, 1), ly('d', 3400, 2), ly('e', 3150, 1, true), ly('f', 3500, 2)]).map(([u]) => u),
+  ['a', 'e', 'b', 'd'],
+);
 attendre('le nom bien écrit de l’annuaire', nomEtablissement('x', 'COLLEGE MADAME DE LA FAYETTE', 'Collège Madame de Lafayette'), { nom: 'Collège Madame de Lafayette', autre: '' });
 attendre('deux noms sans un mot commun : les deux', nomEtablissement('x', 'COLLEGE ROMAIN ROLLAND', 'Collège Sébastienne Guyot'), { nom: 'Collège Sébastienne Guyot', autre: 'Collège Romain Rolland' });
 attendre('au Mayet-de-Montagne, le nouveau nom d’abord', nomEtablissement('0030023J', 'COLLEGE ALICE ARTEIL', 'Collège Jules Verne').nom, 'Collège Alice Arteil');

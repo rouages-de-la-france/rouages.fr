@@ -1584,7 +1584,7 @@ import Synonymes from '../../composants/Synonymes.astro';
 
     {vie.secondaire && (
       <section id="college-lycee">
-        <TitreBloc bloc="college-lycee">{vie.secondaire.colleges.length === 0 ? 'Les lycées de la commune' : vie.secondaire.lycees.length > 0 ? 'Le collège de secteur et les lycées' : 'Le collège de secteur'}</TitreBloc>
+        <TitreBloc bloc="college-lycee">{vie.secondaire.colleges.length === 0 ? (vie.secondaire.lycees.length > 0 ? 'Les lycées de la commune' : 'Le collège et les lycées') : vie.secondaire.lycees.length + vie.secondaire.proches.length > 0 ? 'Le collège de secteur et les lycées' : 'Le collège de secteur'}</TitreBloc>
         <Secondaire s={vie.secondaire} code={commune.code} depNom={commune.depNom} />
       </section>
     )}
@@ -1819,8 +1819,12 @@ import Synonymes from '../../composants/Synonymes.astro';
           Les six derniers faits datés — ici et dans les structures dont la commune dépend,
           qui agissent le plus souvent pour elle. <a href={`/pres-de-chez-moi?c=${commune.code}`}>Tous ceux des six derniers mois</a>,
           avec les votes du conseil et les arrêtés de la préfecture.
-          {' '}<a href={`/commune/${commune.code}-flux.xml`}>S’abonner au flux</a>, pour le
-          recevoir dans un agrégateur. Le site ne demande aucune adresse et n’en conserve aucune.
+        </p>
+        <p class="mesure c-abonner">
+          <strong>Être prévenu sans revenir ici.</strong> Ajoutez <a href={`/commune/${commune.code}-flux.xml`}>l’adresse
+          du flux de la commune</a> à un lecteur de flux&nbsp;: Thunderbird, Feedly, NetNewsWire… Il vient voir s’il y a du
+          nouveau. Ni compte, ni courriel à donner.
+          {' '}<button type="button" class="plat c-copier-flux" hidden>Copier l’adresse du flux</button>
         </p>
         <ul class="journal" data-commune={commune.code}>
           {journal.map((e) => (
@@ -1847,6 +1851,7 @@ import Synonymes from '../../composants/Synonymes.astro';
     <script>
       // Sans effet quand la commune n'a pas de journal : le script cherche la liste et s'arrête.
       import '../../client/derniere-visite.ts';
+      import '../../client/copier-flux.ts';
     </script>
 
     {famillesPresentes.length > 1 && (

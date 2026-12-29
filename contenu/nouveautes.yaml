@@ -15,6 +15,40 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: college-de-votre-rue
+  date: 2026-12-29
+  genre: donnees
+  titre: Le collège de votre rue, et les lycées des environs
+  texte: >-
+    Quand plusieurs collèges se partagent une commune, comme à Vichy ou à Moulins, sa page demande
+    la rue et le numéro et donne le collège public de secteur. L’adresse ne quitte pas le
+    navigateur. Et une commune sans lycée public montre les plus proches, avec leur distance.
+  lien: /commune/03310#college-lycee
+- id: un-proche-vieillit
+  date: 2026-12-29
+  genre: page
+  titre: Un proche vieillit, que faire ?
+  texte: >-
+    L’aide à domicile, l’Apa, les repas livrés, l’Ehpad et qui peut aider à le payer, le congé de
+    proche aidant : une page dit à qui s’adresser, avec le service de la commune choisie et son
+    numéro. Elle s’imprime.
+  lien: /un-proche-vieillit
+- id: je-monte-mon-activite
+  date: 2026-12-29
+  genre: page
+  titre: Je monte mon activité, à qui s’adresser ?
+  texte: >-
+    Le local, l’enseigne, la terrasse, le marché, les aides, l’immatriculation : une page dit qui
+    s’occupe de chaque étape dans la commune choisie, et ce qui existe déjà autour.
+  lien: /je-monte-mon-activite
+- id: en-tete-sans-saut
+  date: 2026-12-29
+  genre: correction
+  titre: Les pages ne sautent plus au chargement sur un téléphone
+  texte: >-
+    Le menu s’affichait déplié, puis se repliait, et tout le contenu remontait d’un coup. Sa place
+    est désormais réservée dès l’ouverture de la page.
+  lien: /
 - id: college-de-secteur-lycees
   date: 2026-12-29
   genre: donnees

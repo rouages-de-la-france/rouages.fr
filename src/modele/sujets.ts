@@ -9,7 +9,7 @@ import { parse } from 'yaml';
 import type { Sujet } from '../client/recherche-sujets.ts';
 import { chargerGraphe } from './graphe.ts';
 import { ancreDuMot } from './glossaire.ts';
-import { etapesEmmenager, problemes } from './problemes.ts';
+import { etapesActivite, etapesEmmenager, etapesVieillir, problemes } from './problemes.ts';
 import { construireReseau } from './reseau.ts';
 import { plierMot } from './synonymes.ts';
 
@@ -44,7 +44,9 @@ export function sujetsDuSite(racine = process.cwd()): Sujet[] {
     liste.push([n.nom, GENRE_NOEUD[n.type], `/n/${n.id}`, n.banatic?.length ? `exerce-${n.id}` : '', mots.join('|')]);
   }
   for (const p of problemes(racine)) liste.push([p.nom, 'probleme', `/qui-appeler#${p.id}`, '', p.mots.join('|')]);
-  for (const p of etapesEmmenager(racine)) liste.push([p.nom, 'page', `/j-emmenage#${p.id}`, '', p.mots.join('|')]);
+  for (const [page, etapes] of [['/j-emmenage', etapesEmmenager], ['/un-proche-vieillit', etapesVieillir], ['/je-monte-mon-activite', etapesActivite]] as const) {
+    for (const p of etapes(racine)) liste.push([p.nom, 'page', `${page}#${p.id}`, '', p.mots.join('|')]);
+  }
   for (const s of chargerGraphe().sigles.values()) {
     liste.push([`${s.sigle} — ${s.developpe}`, 'sigle', `/glossaire#${s.sigle.toLowerCase()}`, '', s.sigle]);
   }
