@@ -73,6 +73,7 @@ npm run veille               l'état des sources surveillées
 npm run territoires -- --cache   réingère tout en réutilisant les gros fichiers
 npx tsx scripts/contacts-emettre.ts  téléphone, horaires et site des intercommunalités, départements et régions ; ceux des syndicats, déclarés à BANATIC et confrontés à leurs avis de marché (BOAMP)
 npx tsx scripts/eau-emettre.ts   le service d'eau de chaque commune et son prix (SISPEA)
+npx tsx scripts/secondaire-emettre.ts  le collège de secteur de chaque commune, l'IPS et les résultats au bac des lycées
 npx tsx scripts/dechets-collecte-emettre.ts  qui ramasse les ordures dans chaque commune (SINOE, ADEME)
 npx tsx scripts/mobilite-emettre.ts  qui organise les transports de chaque commune (liste des AOM, Cerema)
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)
@@ -88,7 +89,7 @@ docker compose run --rm sonde    ce que la connexion de la machine joint
 ```
 
 `npm run territoires` dure une quarantaine de minutes et touche plus de trente
-sources — dont quatre-vingt-quinze collectes facultatives, isolées : celle qui échoue laisse en
+sources — dont quatre-vingt-seize collectes facultatives, isolées : celle qui échoue laisse en
 place les fichiers de l'ingestion précédente plutôt que de tout emporter. Ce qui
 reste fatal, ce sont les référentiels dont dépend la structure du réseau,
 BANATIC et le découpage.

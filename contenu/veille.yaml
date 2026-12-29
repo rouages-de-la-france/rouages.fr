@@ -460,6 +460,42 @@ surveillances:
     attendu: 21061
     lien: od-ips-colleges
 
+  - id: carte-scolaire-colleges
+    nom: "Carte scolaire des collèges publics"
+    alimente: "le collège de secteur de la commune"
+    type: opendatasoft-total
+    licence: licence-ouverte-2.0
+    url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-carte-scolaire-colleges-publics"
+    attendu: 499680
+    lien: od-carte-scolaire-colleges
+
+  - id: ips-lycees
+    nom: "IPS des lycées"
+    alimente: "qui fréquente les lycées de la commune"
+    type: opendatasoft-total
+    licence: licence-ouverte-2.0
+    url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-ips-lycees-ap2023"
+    attendu: 10905
+    lien: od-ips-lycees
+
+  - id: ival-gt
+    nom: "Résultats des lycées, voie générale et technologique"
+    alimente: "les résultats au bac des lycées"
+    type: opendatasoft-total
+    licence: licence-ouverte-2.0
+    url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-indicateurs-de-resultat-des-lycees-gt_v2"
+    attendu: 32485
+    lien: od-ival-gt
+
+  - id: ival-pro
+    nom: "Résultats des lycées, voie professionnelle"
+    alimente: "les résultats au bac professionnel"
+    type: opendatasoft-total
+    licence: licence-ouverte-2.0
+    url: "https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets/fr-en-indicateurs-de-resultat-des-lycees-pro_v2"
+    attendu: 28258
+    lien: od-ival-pro
+
   - id: delinquance-communale
     nom: "Délinquance enregistrée, base communale"
     alimente: "la délinquance enregistrée dans la commune"

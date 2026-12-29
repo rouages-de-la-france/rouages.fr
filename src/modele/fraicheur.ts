@@ -86,6 +86,7 @@ const COLLECTES: [echec: RegExp, source: RegExp, nom: string][] = [
   [/^Électricité et gaz/, /Agence ORE/, 'les consommations d’électricité et de gaz'],
   [/^Production d.électricité/, /registre national des installations de production/, 'les installations électriques'],
   [/^Indices de position sociale/, /indices de position sociale/, 'les indices des écoles'],
+  [/^Collège de secteur/, /carte scolaire des collèges publics|indices de position sociale des lycées/, 'le collège de secteur et les lycées'],
   [/^Effectifs scolaires/, /effectifs et le nombre de classes/, 'les effectifs des écoles'],
   [/^Recensement agricole/, /recensement agricole/, 'le recensement agricole'],
   [/^Surfaces agricoles/, /registre parcellaire graphique/, 'les parcelles agricoles'],

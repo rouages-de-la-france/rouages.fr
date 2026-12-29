@@ -10,6 +10,7 @@
  * la main : des parts, des rapports, jamais un agrégat que la source ne
  * publie pas.
  */
+import type { College as CollegeLu, Secondaire as SecondaireLu, SecondaireCommune as SecondaireBrut } from '../../scripts/secondaire-emettre.ts';
 import { champsCorriges, correctionsCommunes, type ChampMairie, type DitDeLaMairie } from './corrections-communes.ts';
 import { national, parDepartement, type CommuneFiche } from './fiche-commune.ts';
 import { communes, intercommunalites } from './territoires.ts';
@@ -110,6 +111,7 @@ const parcDep = parDepartement<ParcDep>('parc');
 const emploiDep = parDepartement<EmploiDep>('emploi');
 const dvfDep = parDepartement<DvfDep>('dvf');
 const ipsDep = parDepartement<IpsDep>('ips');
+const secondaireDep = parDepartement<Omit<SecondaireLu, 'communes' | 'colleges'> & { u: Record<string, CollegeLu>; c: Record<string, SecondaireBrut> }>('secondaire');
 const delinquanceDep = parDepartement<DelinquanceDep>('delinquance');
 const agricultureDep = parDepartement<AgricultureDep>('agriculture');
 type RpgDep = { m: string; groupes: Record<string, string>; c: Record<string, [number, number, number, [number, number][]]> };
@@ -522,6 +524,30 @@ export interface Ecoles {
   /** La session du brevet, et ses collèges de la commune. */
   brevet: { session: string; colleges: BrevetCollege[] } | null;
   references: Record<'école' | 'collège', Reference> | null;
+  maj: string;
+}
+
+/** Le bac d'un lycée dans une voie, d'après les indicateurs de valeur ajoutée de la DEPP. Taux en %, valeurs ajoutées en points. */
+export interface BacVoie {
+  candidats: number | null;
+  reussite: number | null;
+  vaReussite: number | null;
+  /** De la seconde au bac. */
+  acces: number | null;
+  vaAcces: number | null;
+  mentions: number | null;
+  vaMentions: number | null;
+}
+
+export interface SecondaireCommune {
+  /** Les collèges publics de secteur ; vide quand la carte scolaire ne dit rien de la commune. */
+  colleges: { nom: string; commune: string; communeNom: string; telephone: string; autre?: string }[];
+  /** Vrai quand toute la commune relève du ou des mêmes collèges. */
+  entier: boolean;
+  lycees: { nom: string; /** Quand l'annuaire et les indices du ministère ne lui donnent pas le même nom. */ autre?: string; secteur: 'public' | 'privé'; ips: number | null; ipsDep: number | null; ipsFrance: number | null; gt: BacVoie | null; pro: BacVoie | null }[];
+  carte: string;
+  rentree: string;
+  session: string;
   maj: string;
 }
 
@@ -1393,6 +1419,7 @@ export interface ComplementsVie {
   solsPollues: SolsPollues | null;
   friches: Friches | null;
   zonesActivite: ZonesActivite | null;
+  secondaire: SecondaireCommune | null;
   alimconfiance: Alimconfiance | null;
   mairies: Mairies | null;
   europe: Europe | null;
@@ -1612,6 +1639,27 @@ function immobilier(c: CommuneFiche): Immobilier | null {
     departement: d.dep ? ventes(d.dep) : null,
     detail: detailVentes(d.x?.[c.code]),
     detailDepartement: detailVentes(d.xdep),
+    maj: d.maj,
+  };
+}
+
+const bacVoie = (b: (number | null)[] | null): BacVoie | null =>
+  b && { candidats: b[0], reussite: b[1], vaReussite: b[2], acces: b[3], vaAcces: b[4], mentions: b[5], vaMentions: b[6] };
+
+function collegeEtLycees(c: CommuneFiche): SecondaireCommune | null {
+  const d = secondaireDep.get(c.dep);
+  const x = d?.c[c.code];
+  if (!d || !x) return null;
+  return {
+    colleges: (x.s?.[1] ?? []).map((uai) => {
+      const [nom, commune, communeNom, telephone, autre] = d.u[uai];
+      return { nom, commune, communeNom, telephone, autre };
+    }),
+    entier: x.s?.[0] === 1,
+    lycees: (x.l ?? []).map(([, nom, secteur, , [ips, ipsDep, ipsFrance], gt, pro, autre]) => ({ nom, autre, secteur, ips, ipsDep, ipsFrance, gt: bacVoie(gt), pro: bacVoie(pro) })),
+    carte: d.carte,
+    rentree: d.rentree,
+    session: d.session,
     maj: d.maj,
   };
 }
@@ -2655,6 +2703,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     emploi: emploi(c),
     immobilier: immobilier(c),
     ecoles: ecoles(c),
+    secondaire: collegeEtLycees(c),
     delinquance: delinquance(c),
     police: police(c),
     cantines: cantines(c),

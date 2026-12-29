@@ -59,7 +59,8 @@ sujets:
   - { nom: "Ce que le conseil municipal a voté", mots: [deliberation, conseil municipal, compte rendu, proces verbal, vote du conseil], bloc: conseil-vote, lien: /deliberations }
   - { nom: "Qui exerce quoi dans la commune", mots: [competence, qui decide, qui s occupe, interlocuteur], bloc: competences }
   - { nom: "Les cantines", mots: [cantine, restaurant scolaire, repas scolaire], bloc: cantines }
-  - { nom: "Les écoles et les collèges", mots: [ecole, maternelle, college, lycee, classe], bloc: ecoles }
+  - { nom: "Les écoles et les collèges", mots: [ecole, maternelle, classe], bloc: ecoles }
+  - { nom: "Le collège de secteur et les lycées", mots: [college, lycee, carte scolaire, college de secteur, bac], bloc: college-lycee }
   - { nom: "L’accueil des tout-petits", mots: [creche, nounou, garde d enfant, assistante maternelle, petite enfance, bebe], bloc: petite-enfance }
   - { nom: "Le médecin et l’accès aux soins", mots: [medecin, docteur, generaliste, sante, soins, desert medical], bloc: sante }
   - { nom: "Les services du quotidien", mots: [pharmacie, la poste, banque, commerce, boulangerie, supermarche, coiffeur, dentiste, infirmier], bloc: equipements }

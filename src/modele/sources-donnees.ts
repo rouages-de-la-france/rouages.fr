@@ -258,7 +258,19 @@ const ENTREES: Entree[] = [
     liens: [{ titre: 'Effectifs et classes des écoles', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-ecoles-effectifs-nb_classes/' }],
   },
   {
-    motif: /position sociale/i,
+    motif: /carte scolaire des collèges publics/i,
+    liens: [{ titre: 'Carte scolaire des collèges publics', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-carte-scolaire-colleges-publics/' }],
+  },
+  {
+    motif: /indicateurs de valeur ajoutée des lycées/i,
+    liens: [
+      { titre: 'IPS des lycées', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-ips-lycees-ap2023/' },
+      { titre: 'Résultats des lycées, voie générale et technologique', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-indicateurs-de-resultat-des-lycees-gt_v2/' },
+      { titre: 'Résultats des lycées, voie professionnelle', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-indicateurs-de-resultat-des-lycees-pro_v2/' },
+    ],
+  },
+  {
+    motif: /position sociale(?! des lycées)/i,
     liens: [
       { titre: 'IPS des écoles', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-ips-ecoles-ap2022/' },
       { titre: 'IPS des collèges', url: 'https://data.education.gouv.fr/explore/dataset/fr-en-ips-colleges-ap2023/' },

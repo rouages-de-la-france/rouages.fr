@@ -10,6 +10,8 @@ import { direErreur, lireJsonDe, lireObstinement, raisonDuRefus } from './refus.
 import { editionLisible } from './logements-emettre.ts';
 import { meilleurAvis, numeroFixe, telephonesDeLAvis } from './boamp-telephones.ts';
 import { collecteReliee, reperes } from '../src/modele/fraicheur.ts';
+import { lireSecteurs } from './secondaire-emettre.ts';
+import { nomEtablissement } from '../src/vues/nom-ecole.ts';
 import type { Ingestion } from '../src/modele/versions.ts';
 
 /** Les collectes dont l'échec ne se dit que sur /methode et /sources : pas de paragraphe de source à elles. */
@@ -150,6 +152,20 @@ const [corrige] = lireCorrections("corrections:\n- { commune: '03165', le: 2026-
 attendre('la correction d’une mairie s’applique', champsCorriges(corrige, DIT), { telephone: '04 70 00 00 00' });
 attendre('elle cesse quand l’annuaire change', champsCorriges(corrige, { ...DIT, telephone: '04 70 11 11 11' }), {});
 attendre('et la validation demande de la retirer', controlerCorrections([corrige], () => ({ ...DIT, telephone: '04 70 11 11 11' }), new Set(), () => new Set()).avertissements.length, 1);
+
+// Le collège de secteur : une commune entière, partagée par rues, ou née d'une fusion.
+const rang = (code_insee: string, code_rne: string, secteur_unique: string, n = 1) => ({ code_insee, code_rne, secteur_unique, n });
+const SECTEURS = lireSecteurs(
+  [rang('03165', '0030023J', 'O'), rang('03310', '0030049M', 'N', 90), rang('03310', '0030050N', 'N', 282), rang('01001', '0010001A', 'O'), rang('01002', '0010002B', 'O'), rang('99999', '0030023J', 'O')],
+  (c) => (c === '01002' ? '01001' : c === '99999' ? null : c),
+);
+attendre('une commune qui relève en entier d’un collège', SECTEURS.get('03165'), [1, ['0030023J']]);
+attendre('une commune partagée : le plus de rues d’abord', SECTEURS.get('03310'), [0, ['0030050N', '0030049M']]);
+attendre('deux communes fusionnées, deux collèges : partagée', SECTEURS.get('01001'), [0, ['0010001A', '0010002B']]);
+attendre('un code inconnu n’entre pas', SECTEURS.has('99999'), false);
+attendre('le nom bien écrit de l’annuaire', nomEtablissement('x', 'COLLEGE MADAME DE LA FAYETTE', 'Collège Madame de Lafayette'), { nom: 'Collège Madame de Lafayette', autre: '' });
+attendre('deux noms sans un mot commun : les deux', nomEtablissement('x', 'COLLEGE ROMAIN ROLLAND', 'Collège Sébastienne Guyot'), { nom: 'Collège Sébastienne Guyot', autre: 'Collège Romain Rolland' });
+attendre('au Mayet-de-Montagne, le nouveau nom d’abord', nomEtablissement('0030023J', 'COLLEGE ALICE ARTEIL', 'Collège Jules Verne').nom, 'Collège Alice Arteil');
 
 console.log(echecs === 0 ? `\n${VERT}Refus conformes.${RAZ}` : `\n${ROUGE}${echecs} règle(s) ne tiennent plus.${RAZ}`);
 process.exit(echecs === 0 ? 0 : 1);

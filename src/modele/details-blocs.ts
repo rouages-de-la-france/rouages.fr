@@ -65,6 +65,7 @@ export const DETAILS_BLOCS: Record<string, DetailDeBloc> = {
   sante: { quoi: 'l’évolution et les distances' },
   'petite-enfance': { quoi: 'les modes d’accueil' },
   ecoles: { quoi: 'les résultats au brevet' },
+  'college-lycee': { quoi: 'les résultats au bac' },
   cantines: { quoi: 'la liste des cantines', compte: 'cantines' },
   alimentation: { quoi: 'la liste des contrôles', compte: 'contrôles' },
   reseaux: { quoi: 'les autres réseaux' },
