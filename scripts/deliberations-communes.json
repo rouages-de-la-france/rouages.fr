@@ -5860,6 +5860,7 @@
   "garder": "/([^/]*cm-pv|conseils-mun|comptes-rendus-conseil)[^/]*$",
   "note": "2020, 2021 et les deux semestres de 2022 sont publiés en recueils réunissant plusieurs séances : documents longs",
   "sansLien": [
+   "20261012-cm-pv",
    "20230918-cm-pv",
    "20230522-cm-pv",
    "comptes-rendus-conseil-2022-janv-a-juin"
@@ -6068,7 +6069,13 @@
    "les procès-verbaux"
   ],
   "garder": "/(?![^/]*ELECTION-DES-DELEGUES)[^/]*$",
-  "note": "la page donne exactement 50 PDF : il peut y en avoir d'autres au-delà"
+  "note": "la page donne exactement 50 PDF : il peut y en avoir d'autres au-delà",
+  "sansLien": [
+   "1716798293-PV-CM-11-04-2024",
+   "1716798250-PV-CM-22-03-2024",
+   "1734731760-PC-CM-21112024",
+   "1732613239-PV-CM-27092024"
+  ]
  },
  "43076": {
   "site": "https://www.connangles.fr/",
@@ -6744,6 +6751,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "23-avril-2026",
    "18-septembre-2025",
    "5-aout-2026",
    "30-janvier-2025"
@@ -9854,7 +9862,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?!designation)[^/]*$"
+  "garder": "/(?!designation)[^/]*$",
+  "sansLien": [
+   "cr5juin"
+  ]
  },
  "69045": {
   "site": "http://www.mairie-charentay.fr/",

@@ -1,0 +1,44 @@
+{
+  "id": "pv-cm-03-07-25",
+  "url": "https://www.marcyletoile.fr/wp-content/uploads/2025/11/PV-CM-03-07-25.pdf",
+  "sha256": "f3cba23d6adbe0696aaac3ea214f4f636f825dec31d2f427495dba7c30e1328b",
+  "nature": "proces-verbal",
+  "seance": "2025-07-03",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 13,
+  "deliberations": [
+    {
+      "numero": "20250703-001",
+      "objet": "",
+      "famille": 2,
+      "resume": "Le conseil municipal donne au square situé à l’angle de l’avenue Marcel Mérieux et de l’avenue Jean Colomb le nom d’un aviateur de l’Aéropostale né à Marcy l’Etoile, mort pour la France en 1943.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "20250703-002",
+      "objet": "Signature d’une convention relative au recensement de la population avec la Poste",
+      "famille": 4,
+      "resume": "Le conseil municipal autorise le maire à signer avec la Poste une convention pour le recensement de la population de 2026, au coût de 13 € HT par logement, soit 20 761 € hors taxe.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "20250703-003",
+      "objet": "demande de subvention au titre du dispositif de l’aide aux communes de la Métropole de Lyon.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 7
+    }
+  ],
+  "ecartes": [
+    "20250703-001 : l'intitulé nomme quelqu'un, retiré",
+    "20250703-003 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}
