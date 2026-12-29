@@ -1,0 +1,43 @@
+{
+  "id": "liste-des-deliberations-cm-du-11-septembre-2024",
+  "url": "https://www.remigny.fr/wp-content/uploads/2024/09/Liste-des-deliberations-CM-du-11-septembre-2024.pdf",
+  "sha256": "dd9ec225d7e891e6560b124bf22a38a7d89950a3ce4eacdf598712ae79eb4184",
+  "nature": "proces-verbal",
+  "seance": "2024-09-11",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "23-2024",
+      "objet": "Demandes de subventions émanant de diverses associations",
+      "famille": 6,
+      "resume": "Le conseil accorde une aide financière de 200 euros à l’association ADMR au Creusot.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "23-2024",
+      "objet": "Demandes de subventions émanant de diverses associations",
+      "famille": 6,
+      "resume": "Le conseil décide de n’attribuer aucune subvention à l’AFM Telethon.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "24-2024",
+      "objet": "Remplacement de l’épareuse",
+      "famille": 0,
+      "resume": "Le conseil approuve le devis de la société NOREMAT d’un montant de 34 500,00 euros HT et la reprise de l’ancienne épareuse estimée à 1500, 00 euros, et autorise le maire à solliciter les subventions.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "23-2024 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

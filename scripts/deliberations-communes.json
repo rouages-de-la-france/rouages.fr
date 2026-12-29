@@ -1382,6 +1382,7 @@
   ],
   "note": "plusieurs fichiers sont datés sans année",
   "sansLien": [
+   "CM-du-05-11-2020",
    "01-SEPTEMBRE-2022",
    "COMPTE-RENDU-03-JUILLET-2024-04092024120611",
    "28-AVRIL",
@@ -1519,6 +1520,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1725866791-Compte-Rendu-CM-03.06.2024"
   ]
  },
  "18119": {
@@ -1804,7 +1808,11 @@
    "les délibérations"
   ],
   "garder": "/(\\w+-PV|003750cbf49d|1771843896)[^/]*$",
-  "note": "les délibérations ne sont gardées que pour les deux séances sans procès-verbal"
+  "note": "les délibérations ne sont gardées que pour les deux séances sans procès-verbal",
+  "sansLien": [
+   "1763998656-PV-02102025",
+   "1759915749-PV-du-10-juillet-2025"
+  ]
  },
  "18173": {
   "site": "https://www.osmery.fr/",
@@ -5692,7 +5700,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "deux documents numérisés sans titre"
+  "note": "deux documents numérisés sans titre",
+  "sansLien": [
+   "1620857799-COMPTE-RENDU-CONSEIL-MUNICIPAL-DU-17-juillet--2020-2020_09_17-20_52_36-UTC",
+   "1680196536-PV-du-CM-mois-03-le-248674",
+   "1625144159-2021-04-16--Compte-rendu-du-conseil-municipal"
+  ]
  },
  "43058": {
   "site": "https://www.mairie-lachapelledaurec.fr/",
@@ -5917,6 +5930,14 @@
   ],
   "note": "« 20261119103952891 », numérisation sans titre, est gardé ; la page des délibérations affichées, qui fait double emploi pour 2026, est écartée : seule la séance du 13 novembre 2026 pourrait y manquer",
   "sansLien": [
+   "conseil-municipal-de-montregard-du-13-mars-2026-1",
+   "pv-du-19-06-2025",
+   "10-pv-conseil-municipal-04-septembre-2026-copie",
+   "cr-conseil-du-23-septembre-2022",
+   "20261119103952891",
+   "5-pv-conseil-municipal-08-avril-2026-apres-approbation",
+   "pv-conseil-municipal-17-fevrier-2026",
+   "7-pv-conseil-municipal-27-avril-2026",
    "8-pv-conseil-municipal-10-juin-2026",
    "11-pv-conseil-municipal-du-09-octobre-2026"
   ]
@@ -5952,7 +5973,17 @@
    "les procès-verbaux et les listes des délibérations des années passées",
    "les procès-verbaux et les listes des délibérations de l'année en cours"
   ],
-  "garder": "/(?![^/]*(odj|rapport|budget|\\bbp\\b|\\brob\\b|livret))[^/]*$"
+  "garder": "/(?![^/]*(odj|rapport|budget|\\bbp\\b|\\brob\\b|livret))[^/]*$",
+  "sansLien": [
+   "Procès-Verbal du CM du 11 juillet 2024",
+   "PV CM 030323",
+   "Liste _deliberations_CM 11 juillet 2024",
+   "PV_CM_Puy_en_Velay_24_12_17_signe",
+   "PV CM 110324",
+   "liste deliberations CM 110324",
+   "Liste_deliberations_CM_25_03_13",
+   "PV_CM_PuyenVelay_30_06_2025"
+  ]
  },
  "43158": {
   "site": "http://queyrieres.fr/",
@@ -6006,7 +6037,10 @@
    "les procès-verbaux et comptes rendus depuis août 2022, parmi les arrêtés et délibérations"
   ],
   "garder": "/(pv[^/]*|cr-[^/]*|compte-rendu-[^/]*|proces-verbal-[^/]*|\\d{1,2}-[a-z]+(-2022)?|actes-2026-12-18t[^/]*)\\.pdf$",
-  "note": "séance du 15 décembre 2026 : seul le recueil des délibérations existe"
+  "note": "séance du 15 décembre 2026 : seul le recueil des délibérations existe",
+  "sansLien": [
+   "proces-verbal-du-28-mars-2025"
+  ]
  },
  "43174": {
   "site": "https://www.saintchristophesurdolaizon.fr/",
@@ -6113,6 +6147,16 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "cm290422",
+   "CR0306",
+   "PV CM SGL 03 02 2025 signé",
+   "pv151223",
+   "pvcm05052023",
+   "PV Signé CM SGL 30 03 2026",
+   "PV SIGNé",
+   "PV SIGNé 20 03 2026"
   ]
  },
  "43194": {
@@ -6151,6 +6195,11 @@
   "garder": "/(?![^/]*(convoc|con-voc|plan-pro|conclusions|disposition|renseignements)|liste-|conseil-municipal-(09|18|23)-|cm(29nov|04oct|31juil|14juin)|cm-10032020|skm-c224e(23061917430|22062118340))[^/]*$",
   "note": "une quinzaine de scans sans titre, gardés quand leur place sur la page en fait un procès-verbal ; quelques-uns peuvent être des convocations",
   "sansLien": [
+   "compte-rendu-du-conseil-municipal-du-29-novembre-2019",
+   "compte-rendu-cm-28-juin-2021",
+   "2022-11-18-pv-cm-signe",
+   "cpte-rendu-compresse-22-10-2020",
+   "pv-cm-20-12-2024-approuve-signe",
    "compte-rendu-cm-du-28-janvier-2022"
   ]
  },
@@ -7036,7 +7085,13 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "la page des délibérations, une par une, est écartée"
+  "note": "la page des délibérations, une par une, est écartée",
+  "sansLien": [
+   "1701688846-Compte-rendu-du-18.10.2023",
+   "1742293471-Compte-rendu-du-24.01.2025",
+   "1632831332-Seance_20210910",
+   "1632831345-Seance-du-11-juin-2021"
+  ]
  },
  "58214": {
   "site": "https://www.ville-pouguesleseaux.fr/",
@@ -11110,6 +11165,7 @@
    "les procès-verbaux"
   ],
   "sansLien": [
+   "pv_de_seance_09.05.2022",
    "cr_cm_du_14_mai_2024",
    "bc8c231cf7cf4f2137d236e8ed1bb0d2",
    "49fb8b573f564e4396d884a8cda0a801"
@@ -11271,6 +11327,7 @@
   "garder": "/(?![^/]*flash-info)[^/]*$",
   "note": "comptes rendus depuis 2002",
   "sansLien": [
+   "cm_06_06_20",
    "Solaize-CRCM-24-11-09",
    "cm_21_05_03",
    "CRC-CM-2026-03-21",
@@ -12187,7 +12244,11 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/\\d{4}-\\d{2}(-|-bis)?\\.pdf$"
+  "garder": "/\\d{4}-\\d{2}(-|-bis)?\\.pdf$",
+  "sansLien": [
+   "2023-11",
+   "2026-09-bis"
+  ]
  },
  "71350": {
   "site": "https://www.pierreclos.fr/accueil",
@@ -12481,7 +12542,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "garder": "/(?!CR-24062025|[^/]*(BP|CA)-)[^/]*(PV-|CR-|compte-rendu)[^/]*$"
+  "garder": "/(?!CR-24062025|[^/]*(BP|CA)-)[^/]*(PV-|CR-|compte-rendu)[^/]*$",
+  "sansLien": [
+   "Compte-rendu-25-novembre-2019-1",
+   "PV-12122023-1"
+  ]
  },
  "71479": {
   "site": "https://www.mairiesaintsernindubois.fr/",

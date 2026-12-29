@@ -1,0 +1,38 @@
+{
+  "id": "2024-04",
+  "url": "https://www.parislhopital.fr/images/pdf/procesverbal/2024-04.pdf",
+  "sha256": "43204a02c5fbc9b94e2d36f08bf2b16ad52d8aa892bb47b22afdff83f17ee3e4",
+  "nature": "proces-verbal",
+  "seance": "2024-04-11",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "DE_2024_020",
+      "objet": "Vote du budget primitif - paris_hopital -2024",
+      "famille": 6,
+      "resume": "Le budget 2024 est adopté avec 655 844,03 € de recettes et 472 063,61 € de dépenses.",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "DE_2024_021",
+      "objet": "Délibération convention d'assistance à maitrise d'ouvrage avec ATD71",
+      "famille": 0,
+      "resume": "Le maire est autorisé à signer une convention d'assistance avec l'agence technique départementale de Saône-et-Loire pour l'aménagement de la traversée du centre-bourg.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "DE_2024_021 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
