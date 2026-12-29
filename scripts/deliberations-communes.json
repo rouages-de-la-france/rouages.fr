@@ -9631,7 +9631,10 @@
    "les procès-verbaux, et les délibérations des séances sans procès-verbal"
   ],
   "garder": "/[^/]*(PV|Proc[^/]{1,2}s.verbal|PROCES_VERBAL|CR_CM|CR-_CM|CR-27|Compte-rendu)[^/]*$|/2026/[^/]*/[^/]*Deliberations[^/]*$|/(Deliberations-du-23-05-2024|Deliberations-du-07-07-2022)\\.pdf$",
-  "note": "les recueils de délibérations ne sont gardés que pour les séances sans procès-verbal (mai 2024, juillet 2022, et depuis octobre 2025)"
+  "note": "les recueils de délibérations ne sont gardés que pour les séances sans procès-verbal (mai 2024, juillet 2022, et depuis octobre 2025)",
+  "sansLien": [
+   "004-PV_CM_180517"
+  ]
  },
  "69089": {
   "site": "http://www.mairie-francheville69.fr/",
@@ -11849,6 +11852,10 @@
   "garder": "/(?![^/]*(lettres))[^/]*$",
   "note": "la page des délibérations double les procès-verbaux ; seules les séances des 18 et 21 décembre 2026 n'ont pas encore le leur",
   "sansLien": [
+   "22-09-2021",
+   "16-06-2022",
+   "PV-CM-21-12-2022",
+   "PV-DU-09-04-2025",
    "PV-18-DECEMBRE-2025_20250325072852",
    "PV-DU-01-10-2025",
    "PV-DU-10-12-2025"
