@@ -56,6 +56,7 @@ npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui
 npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, accès à l'API d'Anthropic)
 npm run verifier-deliberations-lues  la lecture des délibérations en PDF : contrôle par Tesseract, aucun nom
 npx tsx scripts/deliberations-decouvrir.ts --dep 42 --sortie /tmp/42.jsonl  les communes qui publient leurs délibérations en PDF, à déclarer après relecture
+npx tsx scripts/deliberations-lues-emettre.ts --liens  reteste les liens morts des communes, sans rien lire ni payer
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr
@@ -63,7 +64,7 @@ npm run relecture-autorisations  réécrit la fiche de relecture du praticien (d
 npm run verifier-parcelle    le test d'appartenance de la lecture du PLU, sans réseau
 npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (docs/11-…), en lisant le Géoportail
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
-npm run verifier-accessibilite  axe-core sur trente-sept pages du build, en clair, en sombre et à 390 px
+npm run verifier-accessibilite  axe-core sur trente-neuf pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)
@@ -174,6 +175,14 @@ ici, le tunnel coupe parfois un gros téléchargement sans erreur : le
 téléchargeur autonome compare à la longueur annoncée, mais un fichier de
 l'INSEE servi compressé n'en annonce pas. En cas de doute, `curl -C -` dans
 `.cache/`, puis `unzip -t`.
+
+## Ce qu'une mairie fait corriger
+
+Une mairie écrit par `/corriger-ma-commune` : la page compose un courriel, rien
+n'est enregistré. La correction vérifiée — l'adresse officielle de l'expéditeur,
+le site de la commune, une délibération — entre dans
+`contenu/corrections-communes.yaml`, qui dit comment. Elle cesse de s'appliquer
+quand la source change, et `npm run valider` demande alors de la retirer.
 
 ## Les nouveautés
 

@@ -46,6 +46,8 @@ const PAGES = [
   '/pres-de-chez-moi?c=03165',
   '/fiche-a-imprimer?c=03165',
   '/qui-appeler?c=03165',
+  '/j-emmenage?c=03165',
+  '/corriger-ma-commune?c=03165',
   '/dispositif/villages-d-avenir',
   '/n/eau-potable',
   '/trouver-des-communes?dep=03&pmax=2000&c=ifb:min40',

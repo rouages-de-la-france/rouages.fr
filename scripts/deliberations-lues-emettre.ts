@@ -35,7 +35,7 @@
  * de Tesseract ; l'intitulé, que si ses mots s'y retrouvent.
  *
  * Lancé seul : `tsx scripts/deliberations-lues-emettre.ts [--lire]
- * [--communes 03165] [--plafond 2] [--limite 5] [--modele claude-sonnet-5-5]`.
+ * [--liens] [--communes 03165] [--plafond 2] [--limite 5] [--modele claude-sonnet-5-5]`.
  */
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -649,10 +649,10 @@ export interface CommuneLue {
   manque?: Echecs;
 }
 
-/** Un lien qui ne mène plus à un fichier, un fichier abîmé, un recueil trop long pour être lu. */
-export interface Echecs { morts: number; illisibles: number; longs: number }
+/** Un lien qui ne mène plus à un fichier, un fichier abîmé, un recueil trop long pour être lu, un document en ligne pas encore lu. */
+export interface Echecs { morts: number; illisibles: number; longs: number; aLire?: number }
 /** Dans quelle catégorie range-t-on un échec ? Une panne de réseau ou de lecture n'est pas un document manquant. */
-export const categorieEchec = (msg: string): keyof Echecs | null =>
+export const categorieEchec = (msg: string): 'morts' | 'illisibles' | 'longs' | null =>
   / : (?:403|404|410|500)$/.test(msg) ? 'morts' : /pages, au-delà de/.test(msg) ? 'longs' : /Command failed: pdf/.test(msg) ? 'illisibles' : null;
 
 /** Ce que `garder` examine : le chemin du document, ou le paramètre qui le porte (« conseil-municipal.html?file=…/PV.pdf », Vierzon). */
@@ -700,6 +700,19 @@ export function fichesDe(html: string, page: string, motif: RegExp): string[] {
   return [...vues];
 }
 
+/** La même adresse, chaque lettre accentuée écrite en deux caractères ; inchangée sans accent. */
+export function accentsDecomposes(url: string): string {
+  const u = new URL(url);
+  try {
+    const lu = decodeURIComponent(u.pathname);
+    if (lu.normalize('NFD') === lu) return url;
+    u.pathname = u.pathname.split('/').map((p) => encodeURIComponent(decodeURIComponent(p).normalize('NFD'))).join('/');
+  } catch {
+    return url;
+  }
+  return u.toString();
+}
+
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
   const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
@@ -725,7 +738,7 @@ export function departager(urls: string[], dossier: string) {
     if (membres.length < 2) continue;
     const fichier = join(dossier, `${id}.json`);
     const garde = existsSync(fichier) ? (JSON.parse(readFileSync(fichier, 'utf8')) as { url?: string }).url : undefined;
-    for (const u of membres) if (u !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
+    for (const u of membres) if (u !== garde && accentsDecomposes(u) !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
   }
 }
 
@@ -1206,7 +1219,16 @@ const lecteurApi = (modele: string): Lecteur => ({
 });
 
 export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array, lecteur: Lecteur = lecteurApi(modele)): Promise<DocumentLu | null> {
-  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url);
+  let adresse = url;
+  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url).catch(async (e) => {
+    // Isserpent, 2026 : le lien écrit « é » en un caractère, le fichier s'appelle « e » suivi de son accent. Le
+    // lien de la commune ne s'ouvre donc pas, mais le document est là : c'est son adresse vraie qui se publie.
+    adresse = accentsDecomposes(url);
+    if (adresse === url || !/: 404$/.test(e instanceof Error ? e.message : String(e))) throw e;
+    return lireSite(adresse, 1).catch(() => {
+      throw e;
+    });
+  });
   const pagesOcr = lecteur.ocr?.(code, url) ?? ocr(octets);
   const lu = await lecteur.lire({ octets, url, code, pagesOcr, dire });
   if (!lu) return null;
@@ -1218,7 +1240,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);
   return {
     id: idDe(url),
-    url,
+    url: adresse,
     sha256: createHash('sha256').update(octets).digest('hex'),
     nature: r.nature,
     seance,
@@ -1658,12 +1680,49 @@ export function emettreDeliberationsLues(sortie: string, dire: (m: string) => vo
   return ecrits;
 }
 
+/**
+ * Retester les liens morts (`--liens`), sans rien lire ni rien payer : pour les
+ * communes qui en comptent, chaque document non lu est rouvert. Le compteur
+ * baisse quand la commune a réparé ou retiré un lien ; un document qui s'ouvre
+ * à nouveau reste compté (`aLire`) tant que personne ne l'a lu.
+ */
+export async function retesterLiens(codes: string[], dire: (m: string) => void): Promise<void> {
+  for (const code of codes) {
+    const f = join(DONNEES, code, 'commune.json');
+    if (!COMMUNES[code] || !existsSync(f)) continue;
+    const avant = readFileSync(f, 'utf8');
+    const { manque: ancien } = JSON.parse(avant) as CommuneLue;
+    if (!ancien?.morts && !ancien?.aLire) continue;
+    let ouverts = 0;
+    const dits: string[] = [];
+    await lire([code], Infinity, Infinity, '', (m) => dits.push(m), new Set(), { ocr: () => [], lire: async () => (ouverts++, null) });
+    const fiche = JSON.parse(readFileSync(f, 'utf8')) as CommuneLue;
+    // Site en panne, ou refus : on n'a rien appris, la fiche d'avant reste.
+    // Un refus (401, 403) arrête la lecture en route : le compte serait partiel.
+    process.exitCode = 0;
+    if (!dits.some((m) => /\d+ documents, \d+ nouveaux\./.test(m)) || dits.some((m) => /\b(401|403)$/.test(m))) {
+      writeFileSync(f, avant);
+      dire(`${code} : non retesté — ${dits.join(' ')}`);
+      continue;
+    }
+    const aLire = Math.max(0, ouverts - ancien.illisibles - ancien.longs);
+    const manque: Echecs = { morts: fiche.manque?.morts ?? 0, illisibles: ancien.illisibles, longs: ancien.longs, ...(aLire ? { aLire } : {}) };
+    delete fiche.manque;
+    writeFileSync(f, JSON.stringify({ ...fiche, ...(manque.morts + manque.illisibles + manque.longs + aLire ? { manque } : {}) }, null, 2) + '\n');
+    dire(`${code} : ${ancien.morts} liens morts → ${manque.morts}${aLire ? `, ${aLire} s'ouvrent et restent à lire` : ''}.`);
+  }
+}
+
 // Lancé seul.
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const arg = (nom: string, d: string) => {
     const i = process.argv.indexOf(`--${nom}`);
     return i > 0 ? process.argv[i + 1] : d;
   };
+  if (process.argv.includes('--liens')) {
+    await retesterLiens(arg('communes', Object.keys(COMMUNES).join(',')).split(','), console.log);
+    if (process.argv.includes('--sans-emettre')) process.exit(0);
+  }
   if (process.argv.includes('--lire')) {
     const modele = arg('modele', '') || process.env.DELIB_MODELE || 'claude-sonnet-5-5';
     const fichierDeja = arg('deja', '');

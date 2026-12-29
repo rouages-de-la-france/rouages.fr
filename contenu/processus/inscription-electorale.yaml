@@ -110,7 +110,7 @@ processus:
         ancre_etape: 3
         recours_si_refus: "Tribunal judiciaire"
         piege: "Le recours devant la commission est un préalable obligatoire : saisir directement le juge fait rejeter la demande sans examen du fond."
-        liens: [code-electoral, wp-recours-administratif, justice-fr, cel-l19]
+        liens: [code-electoral, sp-recours-administratif, justice-fr, cel-l19]
         confiance: etabli
       - id: tenir-un-bureau-de-vote
         # Deux précisions vérifiées : la désignation se fait jusqu'au troisième jour

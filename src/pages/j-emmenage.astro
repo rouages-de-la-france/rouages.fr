@@ -1,0 +1,31 @@
+---
+/**
+ * « J'emménage » : ce qu'il y a à faire en arrivant dans une commune, et qui
+ * s'en occupe sur place. Même mécanique que « Qui appeler ? ».
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import Situations from '../composants/Situations.astro';
+import { GROUPES_EMMENAGER, etapesEmmenager } from '../modele/problemes.ts';
+---
+<Base
+  titre="J’emménage : que faire, et qui appeler"
+  description="L’eau, l’école, les poubelles, la liste électorale, la carte grise… Ce qu’il y a à faire en arrivant dans une commune, avec le service de votre commune et son numéro."
+  section="chez-moi"
+>
+  <div class="page page--etroite" id="qa-page" data-titre="S’installer">
+    <p class="badge">Données de chez moi</p>
+    <h1>J’emménage&nbsp;: que faire, et qui appeler&nbsp;?</h1>
+    <p class="resume">
+      Choisissez la commune où vous arrivez&nbsp;: chaque démarche donne le service qui s’en occupe là-bas, et son numéro.
+    </p>
+    <ChampCommune id="qa-champ" etiquette="La commune où vous arrivez, ou son code postal" />
+    <p class="pres-etat" id="qa-etat" role="status"></p>
+    <Situations groupes={GROUPES_EMMENAGER} situations={etapesEmmenager()} />
+    <p class="mesure">
+      Ce qui dépend du logement que vous quittez — préavis, état des lieux, assurance, courrier — est sur
+      <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F14128" target="_blank" rel="noopener">service-public.gouv.fr</a>.
+      Une fois installé&nbsp;: <a href="/qui-appeler">un problème, qui appeler&nbsp;?</a>
+    </p>
+  </div>
+</Base>

@@ -15,6 +15,42 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: liens-sources-repares
+  date: 2026-12-29
+  genre: correction
+  titre: Des liens de sources réparés
+  texte: >-
+    Huit pages citées comme sources avaient changé d’adresse ou disparu : le répertoire
+    des représentants d’intérêts, les permis de construire, les aides de la PAC, le recours
+    gracieux… Leurs liens mènent de nouveau à la bonne page. Dans les délibérations, les liens
+    que les communes ont réparés ne sont plus comptés comme morts.
+  lien: /sources
+- id: j-emmenage
+  date: 2026-12-29
+  genre: page
+  titre: J’emménage, que faire ?
+  texte: >-
+    L’eau, l’école, les poubelles, la liste électorale, la carte grise : une page rassemble
+    ce qu’il y a à faire en arrivant dans une commune, avec le service qui s’en occupe
+    sur place et son numéro.
+  lien: /j-emmenage
+- id: qui-appeler-imprimer
+  date: 2026-12-29
+  genre: page
+  titre: « Qui appeler ? » s’imprime sur une page
+  texte: >-
+    Les numéros d’urgence et les services de votre commune tiennent sur une feuille A4, à
+    afficher à la mairie ou sur le réfrigérateur.
+  lien: /qui-appeler
+- id: corriger-ma-commune
+  date: 2026-12-29
+  genre: page
+  titre: Les mairies peuvent corriger la page de leur commune
+  texte: >-
+    Un numéro, des horaires, un service mal attribué : un formulaire prépare le courriel.
+    Chaque correction est vérifiée avant d’être publiée, et la page dit qu’elle vient de la
+    mairie.
+  lien: /corriger-ma-commune
 - id: qui-appeler
   date: 2026-12-28
   genre: page

@@ -1,0 +1,156 @@
+# « J'emménage » — la page /j-emmenage : ce qu'il y a à faire en arrivant dans
+# une commune, et qui s'en occupe sur place.
+#
+# Les champs sont ceux de `problemes.yaml`, avec en plus :
+# - `qui: aucun` : la réponse est la même partout, `defaut` la dit ;
+# - `bloc` : { id, texte } un bloc de la page de la commune ;
+# - `jusqu_au` : { date, dit } une phrase qui disparaît après cette date.
+etapes:
+  - id: energie
+    nom: L'électricité et le gaz
+    groupe: avant
+    qui: aucun
+    defaut: Le fournisseur de votre choix, au moins quinze jours avant d'emménager
+    aussi: Relevez les compteurs le jour de l'entrée. Le contrat de l'ancien occupant ne vous couvre pas, l'énergie peut être coupée.
+    liens: [{ texte: "Comparer les offres, avec l'outil du médiateur de l'énergie", lien: "https://comparateur-offres.energie-info.fr/comparateur-offres-electricite-gaz-naturel/criteria.action?profil=particulier" }]
+    mots: [contrat d electricite, contrat de gaz, ouvrir un compteur, fournisseur d electricite]
+    sources: [energie-info-demenager]
+  - id: eau
+    nom: L'eau
+    groupe: avant
+    qui: eau-potable
+    defaut: Le service de l'eau, tenu par la commune, l'intercommunalité ou un syndicat
+    aussi: Prévenez-le de votre arrivée, avec le chiffre du compteur.
+    mots: [contrat d eau, abonnement d eau, compteur d eau]
+    sources: [sp-demenager]
+  - id: internet
+    nom: Internet et le téléphone
+    groupe: avant
+    qui: aucun
+    defaut: L'opérateur de votre choix, après avoir vérifié si le logement a la fibre
+    aussi: Si votre opérateur n'a pas d'offre à la nouvelle adresse, vous pouvez résilier sans frais, pour motif légitime.
+    bloc: { id: reseaux, texte: "La fibre dans la commune" }
+    mots: [box internet, changer d operateur, abonnement internet]
+    sources: [arcep-demenager]
+  - id: adresse
+    nom: Changer d'adresse auprès des administrations
+    groupe: arrivee
+    qui: aucun
+    defaut: Une seule déclaration en ligne prévient plusieurs organismes, dont les impôts, la Caf, l'Assurance maladie et France Travail
+    liens: [{ texte: "Déclarer son changement d'adresse", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R11193" }]
+    mots: [changement d adresse, changer d adresse, demenagement]
+    sources: [sp-demenager]
+  - id: carte-grise
+    nom: La carte grise
+    groupe: arrivee
+    qui: aucun
+    defaut: À mettre à jour dans le mois, en ligne ou chez un professionnel habilité
+    aussi: Passé ce délai, l'amende est de 135 €. La préfecture ne prend plus la demande au guichet, mais elle a un point numérique pour vous aider.
+    liens: [{ texte: "La démarche, étape par étape", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12118" }]
+    mots: [carte grise, certificat d immatriculation]
+    sources: [sp-carte-grise-adresse]
+  - id: liste-electorale
+    nom: La liste électorale
+    groupe: arrivee
+    qui: mairie
+    defaut: La mairie, ou la démarche en ligne
+    aussi: L'inscription ne suit pas le déménagement, elle se demande. C'est possible toute l'année, avec une date limite avant chaque élection.
+    jusqu_au: { date: "2027-03-12", dit: "En métropole, pour voter à l'élection présidentielle de 2027 dans votre nouvelle commune : au plus tard le 12 mars 2027, si vous avez déménagé d'ici là." }
+    liens: [{ texte: "Comment l'inscription se passe", lien: /n/inscription-electorale }]
+    mots: [s inscrire pour voter, bureau de vote, carte electorale]
+    sources: [sp-listes-electorales-demenager]
+  - id: poubelles
+    nom: Les poubelles
+    groupe: arrivee
+    qui: dechets-menagers
+    defaut: Le service des déchets, tenu par l'intercommunalité ou un syndicat
+    aussi: Demandez les jours de collecte, le bac ou la carte de déchèterie s'il en faut. Certains services facturent une redevance et doivent connaître votre arrivée.
+    mots: [demander un bac, carte de decheterie, jours de collecte]
+    sources: [sp-ordures-menageres]
+  - id: ecole
+    nom: L'école maternelle ou élémentaire
+    groupe: enfants
+    qui: ecoles-primaires
+    defaut: La mairie, qui inscrit l'enfant et dit dans quelle école
+    aussi: Dès trois ans, l'inscription se fait dans les huit jours qui suivent le déménagement. L'ancienne école remet un certificat de radiation.
+    bloc: { id: ecoles, texte: "Les écoles de la commune" }
+    liens: [{ texte: "Qui décide de quoi", lien: /n/inscription-ecole }]
+    mots: [inscrire a l ecole, inscription scolaire, certificat de radiation]
+    sources: [sp-ecole-demenager]
+  - id: college-lycee
+    nom: Le collège ou le lycée
+    groupe: enfants
+    qui: aucun
+    defaut: L'établissement de votre secteur, directement
+    aussi: S'il n'a plus de place, la direction des services départementaux de l'Éducation nationale affecte l'élève ailleurs.
+    liens: [{ texte: "Trouver l'établissement de votre secteur", lien: "https://data.education.gouv.fr/pages/recherche-etablissement/" }]
+    mots: [inscrire au college, inscrire au lycee, college de secteur, lycee de secteur]
+    sources: [sp-college-lycee-demenager]
+  - id: car-scolaire
+    nom: Le car scolaire
+    groupe: enfants
+    qui: organisation-mobilite
+    defaut: La région ou l'intercommunalité, selon le trajet
+    aussi: Un trajet qui sort du territoire de l'intercommunalité relève en général de la région.
+    liens: [{ texte: "Inscrire un enfant au transport scolaire", lien: /n/inscrire-au-transport-scolaire }]
+    mots: [carte de car scolaire]
+    sources: [ct-l3111-7]
+  - id: garde
+    nom: La crèche ou l'assistante maternelle
+    groupe: enfants
+    qui: mairie
+    defaut: La mairie, qui doit informer les familles d'un enfant de moins de trois ans
+    bloc: { id: petite-enfance, texte: "La garde d'enfants dans la commune" }
+    liens: [{ texte: "Chercher une place, sur le site des Caf", lien: "https://monenfant.fr/" }]
+    mots: [place en creche, trouver une nounou, mode de garde]
+    sources: [casf-l214-1-3]
+  - id: fosse
+    nom: Une maison sans tout-à-l'égout
+    groupe: maison
+    qui: assainissement
+    defaut: Le service public d'assainissement non collectif, tenu par la commune ou son groupement
+    aussi: À l'achat, le vendeur fournit un contrôle de l'installation de moins de trois ans. Si elle n'est pas conforme, les travaux se font au plus tard un an après la vente.
+    mots: [fosse septique, spanc, assainissement individuel, assainissement non collectif]
+    sources: [sp-assainissement]
+  - id: travaux
+    nom: Des travaux avant de s'installer
+    groupe: maison
+    qui: delivrance-autorisation-urbanisme
+    defaut: La mairie, où se dépose la demande d'autorisation
+    liens: [{ texte: "Quels travaux demandent une autorisation", lien: /simulateurs/autorisation }]
+    bloc: { id: aides-locales, texte: "Les aides à la rénovation dans la commune" }
+    mots: [renover avant d emmenager]
+  - id: risques
+    nom: Les risques du secteur
+    groupe: maison
+    qui: aucun
+    defaut: Inondation, argile, radon, installations proches, ce que les registres recensent dans la commune
+    bloc: { id: risques, texte: "Les risques dans la commune" }
+    liens: [{ texte: "S'informer sur les risques", lien: /n/s-informer-sur-les-risques }]
+    mots: [risques avant d acheter]
+    sources: [georisques]
+  - id: medecin
+    nom: Un médecin traitant
+    groupe: sante
+    qui: aucun
+    defaut: Le médecin de votre choix, s'il accepte
+    aussi: Si vous n'en trouvez pas, votre caisse d'assurance maladie peut vous aider.
+    bloc: { id: sante, texte: "Les soignants de la commune" }
+    liens: [{ texte: "Le plus proche, s'il n'y en a pas sur place", lien: /le-plus-proche }]
+    mots: [changer de medecin, medecin traitant]
+    sources: [sp-medecin-traitant]
+  - id: transports
+    nom: Se déplacer sans voiture
+    groupe: sante
+    qui: organisation-mobilite
+    defaut: La région ou l'intercommunalité
+    bloc: { id: transports, texte: "Les lignes et les horaires de la commune" }
+    mots: [transport en commun, abonnement de bus]
+  - id: associations
+    nom: Les associations, le sport
+    groupe: sante
+    qui: aucun
+    defaut: Le répertoire national des associations dit lesquelles sont déclarées dans la commune
+    bloc: { id: associations, texte: "Les associations de la commune" }
+    mots: [club de sport, s inscrire dans une association]
+    sources: [od-rna]

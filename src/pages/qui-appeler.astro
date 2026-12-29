@@ -7,21 +7,16 @@
  */
 import Base from '../layouts/Base.astro';
 import ChampCommune from '../composants/ChampCommune.astro';
-import { chargerGraphe } from '../modele/graphe.ts';
+import Situations from '../composants/Situations.astro';
 import { GROUPES, problemes } from '../modele/problemes.ts';
 
-const g = chargerGraphe();
-const typographier = (t: string) => t.replace(/'/g, '’');
-const tous = problemes();
-const groupes = (Object.keys(GROUPES) as (keyof typeof GROUPES)[]).map((id) => ({ id, nom: GROUPES[id], liste: tous.filter((p) => p.groupe === id) }));
-const appel = (t: string) => `tel:${t.replace(/\D/g, '')}`;
 ---
 <Base
   titre="J’ai un problème, qui appeler ?"
   description="Fuite d’eau, lampadaire en panne, poubelle pas ramassée, dépôt sauvage… Le bon service et son numéro, pour votre commune."
   section="chez-moi"
 >
-  <div class="page page--etroite">
+  <div class="page page--etroite" id="qa-page" data-titre="Qui appeler">
     <p class="badge">Données de chez moi</p>
     <h1>J’ai un problème, qui appeler&nbsp;?</h1>
     <p class="qa-urgence">
@@ -32,46 +27,10 @@ const appel = (t: string) => `tel:${t.replace(/\D/g, '')}`;
     <p class="resume">Choisissez votre commune&nbsp;: chaque situation donne le service qui s’en occupe chez vous, et son numéro.</p>
     <ChampCommune id="qa-champ" etiquette="Votre commune, ou son code postal" />
     <p class="pres-etat" id="qa-etat" role="status"></p>
-    <nav class="qa-sommaire" aria-label="Les situations">
-      <ul>{groupes.map((x) => <li><a href={`#qa-${x.id}`}>{x.nom}</a></li>)}</ul>
-    </nav>
-    {groupes.map((x) => (
-      <section id={`qa-${x.id}`} aria-labelledby={`qa-${x.id}-titre`}>
-        <h2 class="badge" id={`qa-${x.id}-titre`}>{x.nom}</h2>
-        {x.liste.map((p) => (
-          <article class="qa-carte" id={p.id} data-qui={p.qui} data-sauf={p.numero?.sauf?.join(',')}>
-            <h3>{typographier(p.nom)}</h3>
-            {p.numero && (
-              <p class="qa-numero" data-numero={p.numero.tel}>
-                {p.numero.tel.includes('{dep}') ? <strong>{p.numero.tel.replace('{dep}', 'suivi du numéro du département')}</strong> : <a href={appel(p.numero.tel)}>{p.numero.tel}</a>}
-                <span>{typographier(p.numero.dit)}</span>
-              </p>
-            )}
-            {p.qui !== 'numero' && <p class="qa-qui">{typographier(p.defaut)}.</p>}
-            {p.aussi && <p>{typographier(p.aussi)}</p>}
-            {(p.liens || p.departement || g.competences.has(p.qui)) && (
-              <p class="qa-liens">
-                {p.departement && <a class="qa-dep" href="/chez-moi">Joindre le département</a>}
-                {(p.liens ?? []).map((l) => <a href={l.lien} {...(l.lien.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{typographier(l.texte)}</a>)}
-                {g.competences.has(p.qui) && <a href={`/n/${p.qui}`}>{`Comprendre : ${g.competences.get(p.qui)!.nom}`}</a>}
-              </p>
-            )}
-            {p.sources && (
-              <p class="qa-sources">
-                {p.sources.length > 1 ? 'Sources : ' : 'Source : '}
-                {p.sources.map((s, i) => <>{i > 0 && ' ; '}<a href={g.sources.get(s)!.url} target="_blank" rel="noopener">{typographier(g.sources.get(s)!.titre)}</a></>)}.
-              </p>
-            )}
-          </article>
-        ))}
-      </section>
-    ))}
+    <Situations groupes={GROUPES} situations={problemes()} />
     <p class="mesure">
       Votre situation n’est pas ici&nbsp;? La mairie saura vous orienter. <a href="/signaler">Dites-le-nous aussi</a>, nous l’ajouterons.
       Les numéros des services viennent de la page de votre commune, qui en donne la source et la date.
     </p>
   </div>
 </Base>
-<script>
-  import '../client/qui-appeler.ts';
-</script>

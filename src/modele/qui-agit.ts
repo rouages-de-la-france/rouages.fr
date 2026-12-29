@@ -11,6 +11,7 @@
  * cinq structures pour l'un et deux pour l'autre.
  */
 import { parDepartement, type CentresSociaux } from './fiche-commune.ts';
+import { correctionsCommunes } from './corrections-communes.ts';
 import type { ServiceEau } from './service-eau.ts';
 
 interface StructureConnue {
@@ -136,6 +137,18 @@ export function quiAgit(
       fait: 'ramasse les ordures ménagères',
       mode: '',
       source: `SINOE, ADEME, enquête ${d[0]}`,
+    });
+  }
+  // Ce que la mairie a fait corriger l'emporte : elle sait qui rend le service chez elle.
+  const correction = correctionsCommunes().get(c.code);
+  for (const [id, { qui }] of Object.entries(correction?.services ?? {})) {
+    const s = structures.find((x) => x.siren === qui);
+    if (qui !== 'commune' && !s) continue;
+    r.set(id, {
+      acteurs: [s ? { nom: s.nom, siren: s.siren, commune: false } : { nom: c.nom, siren: '', commune: true }],
+      fait: r.get(id)?.fait ?? 'exerce cette compétence',
+      mode: '',
+      source: `la mairie, vérifié le ${correction!.le.split('-').reverse().join('/')}`,
     });
   }
   return r;

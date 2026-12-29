@@ -2,6 +2,7 @@
  * Pourquoi une source a refusé, contre un petit serveur local qui rejoue les
  * réponses du 26 décembre 2026 ; et l'édition de Sitadel à demander.
  */
+import { champsCorriges, controlerCorrections, lireCorrections } from '../src/modele/corrections-communes.ts';
 import { readFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
@@ -142,6 +143,13 @@ attendre('l’acheteur seul, pas le tribunal', telephonesDeLAvis(AVIS), [['25030
 attendre('un avis illisible', telephonesDeLAvis('{'), []);
 attendre('l’avis qui confirme passe devant un plus récent', meilleurAvis([['04 70 00 00 00', '2026-10-01', 'b'], ['04 70 45 51 67', '2025-10-01', 'a']], '04 70 45 51 67')?.[2], 'a');
 attendre('à défaut, le plus récent', meilleurAvis([['04 70 00 00 01', '2025-10-01', 'a'], ['04 70 00 00 00', '2026-10-01', 'b']], '')?.[2], 'b');
+
+// Ce qu'une mairie fait corriger (corrections-communes.ts) ne vaut que tant que l'annuaire n'a pas changé.
+const DIT = { telephone: '04 70 59 70 52', courriel: '', site: '', adresse: '', horaires: '' };
+const [corrige] = lireCorrections("corrections:\n- { commune: '03165', le: 2026-12-29, mairie: { telephone: { avant: '04 70 59 70 52', apres: '04 70 00 00 00' } } }");
+attendre('la correction d’une mairie s’applique', champsCorriges(corrige, DIT), { telephone: '04 70 00 00 00' });
+attendre('elle cesse quand l’annuaire change', champsCorriges(corrige, { ...DIT, telephone: '04 70 11 11 11' }), {});
+attendre('et la validation demande de la retirer', controlerCorrections([corrige], () => ({ ...DIT, telephone: '04 70 11 11 11' }), new Set(), () => new Set()).avertissements.length, 1);
 
 console.log(echecs === 0 ? `\n${VERT}Refus conformes.${RAZ}` : `\n${ROUGE}${echecs} règle(s) ne tiennent plus.${RAZ}`);
 process.exit(echecs === 0 ? 0 : 1);

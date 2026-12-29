@@ -10,6 +10,7 @@
 import type { Mairies } from '../../modele/fiche-vie.ts';
 
 interface Props {
+  code: string;
   m: Mairies;
   population: number;
   /** La commune verse-t-elle ses délibérations en données ouvertes ? Le bloc y renvoie. */
@@ -17,7 +18,8 @@ interface Props {
   /** Rouages.fr lit-il celles qu'elle publie en PDF (`scripts/deliberations-lues-emettre.ts`) ? */
   lues?: boolean;
 }
-const { m, population, delibs = false, lues = false } = Astro.props;
+const CHAMPS = { telephone: 'le téléphone', courriel: 'le courriel', site: 'le site', adresse: 'l’adresse', horaires: 'les horaires' } as const;
+const { code, m, population, delibs = false, lues = false } = Astro.props;
 const [mairie, ...autres] = m.liste;
 const deleguees = autres.length > 0 && autres.every((x) => /^Mairie déléguée/i.test(x.nom));
 const nomCourt = (nom: string) => nom.replace(/^Mairie( déléguée)?\s*-\s*/i, '');
@@ -115,5 +117,7 @@ const applis = [...new Set(mairie.applis.map((a) => a.nom))].map((n) => ({ nom: 
     {`D’après l’Annuaire de l’administration de service-public.fr, tenu par la Direction de l’information légale et administrative (lu le ${m.maj}). `}
     {mairie.fiche && <a href={mairie.fiche} target="_blank" rel="noopener">La fiche de la mairie dans l’annuaire</a>}
     {mairie.fiche && '.'}
+    {m.corrige && ` Corrigé d’après la mairie, vérifié le ${m.corrige.le.split('-').reverse().join('/')} : ${m.corrige.champs.map((x) => CHAMPS[x]).join(', ')}.`}
   </p>
+  <p class="c-mairie-precision"><a href={`/corriger-ma-commune?c=${code}`}>Vous êtes la mairie&nbsp;? Corrigez cette page</a></p>
 </div>

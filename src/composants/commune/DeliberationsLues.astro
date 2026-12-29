@@ -49,6 +49,7 @@ const manque = m
       m.morts && `${pluriel(m.morts, 'document')} : le lien donné sur le site de la commune ne s’ouvre pas`,
       m.illisibles && `${pluriel(m.illisibles, 'document')} : le fichier ne peut pas être lu`,
       m.longs && `${pluriel(m.longs, 'document')} : trop long pour être lu`,
+      m.aLire && `${pluriel(m.aLire, 'document')} : en ligne, pas encore lu${m.aLire > 1 ? 's' : ''} par Rouages.fr`,
       m.sansDate && `${pluriel(m.sansDate, 'document')} : la date de la séance n’est pas sûre, ses délibérations ne sont pas affichées, ou pas toutes`,
       ...m.notes,
     ].filter((x): x is string => !!x)

@@ -95,7 +95,7 @@ processus:
         ancre_etape: 4
         recours_si_refus: "Recours gracieux auprès du maire, puis tribunal administratif"
         piege: "Motiver par une situation objective — fratrie déjà scolarisée, obligations professionnelles sans garde sur place, raisons médicales — et non par une préférence : ce sont les trois cas où la commune de résidence doit participer aux frais même si elle n'a pas donné son accord, ce qui lui retire l'argument du coût."
-        liens: [code-education, sp-inscription-ecole, wp-recours-administratif, ce-l212-8]
+        liens: [code-education, sp-inscription-ecole, sp-recours-administratif, ce-l212-8]
         confiance: etabli
       - id: se-presenter-au-conseil-ecole
         quoi: "Se présenter comme représentant des parents au conseil d'école"

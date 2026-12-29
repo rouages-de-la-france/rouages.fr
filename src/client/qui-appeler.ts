@@ -1,20 +1,23 @@
 /**
- * « J'ai un problème, qui appeler ? », pour une commune.
+ * « J'ai un problème, qui appeler ? » et « J'emménage », pour une commune.
  *
  * Comme la fiche à imprimer, la page ne calcule rien : elle charge la page
  * publiée de la commune et en reprend la mairie et les lignes de « Qui exerce
- * quoi ». Le service et le numéro sont donc les mêmes, avec les mêmes réserves.
+ * quoi ». Le service et le numéro sont donc les mêmes, avec les mêmes réserves. Une fois remplies, les
+ * cartes donnent la feuille à imprimer, à afficher au mur de la mairie.
  */
 import { aLieu } from '../modele/article-lieu.ts';
 import { brancherChampCommune } from './champ-commune.ts';
 import type { CommuneBreve } from './recherche-commune.ts';
 
+const pageQa = document.getElementById('qa-page')!;
 const etat = document.getElementById('qa-etat')!;
 const cartes = [...document.querySelectorAll<HTMLElement>('.qa-carte')];
 /** Ce que la carte disait avant qu'une commune soit choisie. */
 const dAbord = new Map(cartes.map((c) => [c, [...(c.querySelector('.qa-qui, .qa-numero')?.childNodes ?? [])].map((n) => n.cloneNode(true))]));
 
 const texte = (e: Element | null | undefined) => (e?.textContent ?? '').replace(/[ \n\t]+/g, ' ').trim();
+const texteDe = (n: Node | string) => (typeof n === 'string' ? n : (n.textContent ?? '')).trim();
 const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 function balise(nom: string, classe: string, ...contenu: (Node | string)[]): HTMLElement {
   const e = document.createElement(nom);
@@ -58,6 +61,33 @@ function laCompetence(doc: Document, id: string, page: string): (Node | string)[
   ];
 }
 
+/** La feuille A4 : une ligne par situation, reprise des cartes. Seule l'impression la montre. */
+function laFeuille(c: CommuneBreve, mairie: string) {
+  // Les liens ne se cliquent pas sur le papier, et les horaires de la mairie sont dits une fois, en tête.
+  const reponse = (qui: Element): string => {
+    const nom = texte(qui.querySelector('strong'));
+    const contacts = texte(qui.querySelector('.qa-contacts')).replace(/, ses (coordonnées|horaires)/g, '');
+    if (contacts) return nom === 'La commune' || contacts.startsWith(nom) ? contacts : `${nom} — ${contacts}`;
+    const brut = qui.cloneNode(true) as Element;
+    brut.querySelectorAll('.qa-horaires').forEach((x) => x.remove());
+    return [...brut.childNodes].map((n) => (n.textContent ?? '').trim()).filter(Boolean).join(' ').replace(/ :\s+/g, ' : ');
+  };
+  const lignes = (s: Element) =>
+    [...s.querySelectorAll('.qa-carte')].map((carte) => balise('div', '', balise('dt', '', texte(carte.querySelector('h3'))), balise('dd', '', reponse(carte.querySelector('.qa-qui, .qa-numero')!))));
+  const jour = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+  const urgence = document.querySelector('.qa-urgence');
+  document.getElementById('qa-feuille')!.replaceChildren(
+    balise('h2', '', `${pageQa.dataset.titre} ${aLieu(c.nom)}`),
+    ...(urgence ? [balise('p', 'qa-feuille-urgence', texte(urgence))] : []),
+    balise('p', 'qa-feuille-mairie', mairie),
+    balise('div', 'qa-feuille-groupes', ...[...document.querySelectorAll('section[id^="qa-"]')].map((s) => balise('section', '', balise('h3', '', texte(s.querySelector('h2'))), balise('dl', 'fiche-qui', ...lignes(s))))),
+    balise('div', 'fiche-pied', balise('p', '', `Les sources et les dates : rouages.fr/commune/${c.code}. Rouages.fr rassemble des données publiques ; ce n’est pas un site de l’administration. Feuille éditée le ${jour}. Une erreur ? rouages.fr/signaler`)),
+  );
+  pageQa.classList.add('page--fiche');
+  document.getElementById('qa-actions')!.hidden = false;
+}
+document.getElementById('qa-imprimer')!.addEventListener('click', () => print());
+
 let demande = 0;
 async function montrer(c: CommuneBreve) {
   const mienne = ++demande;
@@ -77,6 +107,12 @@ async function montrer(c: CommuneBreve) {
   const dep = doc.querySelector<HTMLAnchorElement>('a[href^="/departement/"]');
   for (const carte of cartes) {
     const qui = carte.dataset.qui!;
+    const bloc = carte.querySelector<HTMLAnchorElement>('.qa-bloc');
+    if (bloc) {
+      bloc.href = `${page}#${carte.dataset.bloc}`;
+      bloc.hidden = !doc.getElementById(carte.dataset.bloc!);
+    }
+    if (qui === 'aucun') continue;
     if (qui === 'numero') {
       const p = carte.querySelector<HTMLElement>('.qa-numero')!;
       p.replaceChildren(...dAbord.get(carte)!.map((n) => n.cloneNode(true)));
@@ -101,7 +137,8 @@ async function montrer(c: CommuneBreve) {
     }
   }
   etat.replaceChildren('Vos services : ', lien(page, c.nom), ` (${c.depNom}).`);
-  document.title = `Qui appeler ${aLieu(c.nom)} ? — Rouages.fr`;
+  document.title = `${pageQa.dataset.titre} ${aLieu(c.nom)} — Rouages.fr`;
+  laFeuille(c, laMairie(doc, page).map(texteDe).join(' '));
 }
 
 brancherChampCommune('qa-champ', (c) => void montrer(c), (code) => {

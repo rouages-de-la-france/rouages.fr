@@ -2330,8 +2330,16 @@ a.p-sommaire-lien { text-decoration: none; }
 .fiche-qui dt { font-weight: 600; }
 .fiche-qui dd { margin: 0; }
 .fiche-pied { margin-top: 1rem; border-top: 1px solid var(--trait); padding-top: .5rem; font-size: .8rem; color: var(--encre-douce); }
+/* La feuille « qui appeler » ne se voit qu'à l'impression : à l'écran, les cartes disent la même chose. */
+.fiche--papier { display: none; }
+.fiche .fiche-qui dt, .fiche .fiche-qui dd { overflow-wrap: anywhere; }
 @media print {
   .bandeau, .haut-de-page { display: none !important; }
+  .page--fiche > .fiche--papier { display: block; font-size: 9.5pt; line-height: 1.25; }
+  .fiche--papier .fiche-qui { gap: 1mm; margin: 0; }
+  .fiche--papier .fiche-qui > div { display: grid; grid-template-columns: 30% 1fr; gap: 4mm; border-bottom: .2mm solid #bbb; padding-bottom: .8mm; }
+  .qa-feuille-urgence { border: .3mm solid currentColor; border-radius: 2mm; padding: 1.5mm 3mm; font-size: 10.5pt; }
+  .qa-feuille-mairie { font-size: 10.5pt; margin: 2mm 0; }
   .page--fiche > :not(.fiche) { display: none !important; }
   .fiche { border: 0; border-radius: 0; padding: 0; font-size: 9pt; line-height: 1.3; }
   .fiche h2 { font-size: 19pt; }
@@ -2341,6 +2349,16 @@ a.p-sommaire-lien { text-decoration: none; }
   .fiche-chiffres > div, .fiche-qui > div { break-inside: avoid; }
   .fiche-pied { font-size: 8pt; margin-top: 3mm; }
 }
+
+/* « Vous êtes la mairie ? » (src/pages/corriger-ma-commune.astro). */
+.mc[hidden] { display: none; }
+.mc fieldset { margin: 0 0 1.2rem; padding: .4rem 1.1rem 1rem; border: 1px solid var(--trait); border-radius: 10px; background: var(--fond-carte); min-width: 0; }
+.mc legend { font-weight: 700; padding: 0 .4rem; }
+.mc-champ { margin: .9rem 0 0; }
+.mc-champ label { font-weight: 600; }
+.mc-champ p { margin: .1rem 0 .3rem; overflow-wrap: anywhere; }
+.mc-champ input, .mc-champ select, .mc-champ textarea { width: 100%; box-sizing: border-box; font: inherit; color: inherit; background: var(--fond); border: 1px solid var(--trait-fort); border-radius: 8px; padding: .55rem .7rem; min-height: 2.75rem; }
+.mc-annuaire { font-size: .92rem; border-left: 3px solid var(--accent); padding-left: .8rem; }
 
 /* « J'ai un problème, qui appeler ? » (src/pages/qui-appeler.astro). */
 .qa-urgence { margin: 1rem 0; padding: .8rem 1rem; border: 1px solid var(--trait-fort); border-left: 4px solid var(--accent); border-radius: 8px; background: var(--fond-carte); }

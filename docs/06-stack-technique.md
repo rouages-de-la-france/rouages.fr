@@ -362,6 +362,25 @@ un job au bout de six heures : passé cinq heures dix, aucun lot n'est plus
 commencé, l'étape échoue en le disant, sans rien effacer ni déposer le
 manifeste final, et le déploiement suivant reprend où celui-ci s'est arrêté.
 
+### L'archive, au lieu d'un envoi par fichier
+
+En FTP, c'est le nombre de fichiers qui coûte, pas leur poids. L'option
+« archive » du workflow (ou la variable du dépôt `DEPLOI_ARCHIVE` à `oui`)
+envoie chaque lot en un seul fichier zip, que le serveur déballe lui-même
+(`scripts/livrer-archive.sh` et `scripts/deballer.php`).
+
+Le site refuse tout PHP, et cela reste vrai. L'exception vaut pour un seul
+fichier, dans un dossier au nom aléatoire qui n'existe que le temps du lot. Il
+exige le jeton de cette livraison, l'empreinte
+exacte de l'archive, une heure limite de trente minutes et le marqueur
+`.rouages`. Un chemin qui sort du site est refusé. Le dossier est effacé après
+chaque lot, même en échec.
+
+Au moindre doute — PHP ou `ZipArchive` absents, Cloudflare qui refuse, un
+fichier mal écrit —, le lot et les suivants partent par FTP, comme avant.
+Essayé le 28 décembre 2026 sur Apache, PHP 8.3 et Pure-FTPd en local, pas
+encore chez o2switch : d'où l'option, éteinte par défaut.
+
 ### Le garde-fou
 
 `mirror --delete` est ce qui garde le serveur propre : sans lui, une page
