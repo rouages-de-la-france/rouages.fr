@@ -2,7 +2,9 @@
  * Les pages qui partent d'une situation : « J'ai un problème, qui appeler ? »
  * (`contenu/problemes.yaml`, `/qui-appeler`), « J'emménage »
  * (`contenu/emmenager.yaml`, `/j-emmenage`), « Un proche vieillit »
- * (`contenu/vieillir.yaml`, `/un-proche-vieillit`) et « Je monte mon activité »
+ * (`contenu/vieillir.yaml`, `/un-proche-vieillit`), « Un handicap dans la famille »
+ * (`contenu/handicap.yaml`, `/un-handicap-dans-la-famille`), « Un proche est décédé »
+ * (`contenu/deces.yaml`, `/un-proche-est-decede`) et « Je monte mon activité »
  * (`contenu/activite.yaml`, `/je-monte-mon-activite`). `src/client/qui-appeler.ts` y met
  * le service et le numéro de la commune choisie, lus sur sa page.
  */
@@ -36,6 +38,21 @@ export const GROUPES_VIEILLIR = {
   maison: 'Rester chez soi',
   etablissement: 'Vivre en établissement',
   proche: 'Vous, qui l’aidez',
+} as const;
+
+export const GROUPES_HANDICAP = {
+  commencer: 'Pour commencer',
+  enfant: 'Un enfant',
+  adulte: 'Un adulte',
+  quotidien: 'Le logement, les trajets',
+  proche: 'Vous, qui l’aidez',
+} as const;
+
+export const GROUPES_DECES = {
+  jours: 'Les premiers jours',
+  obseques: 'Les obsèques',
+  demarches: 'Les organismes à prévenir',
+  aides: 'Les aides, la succession',
 } as const;
 
 export const GROUPES_ACTIVITE = {
@@ -72,6 +89,8 @@ function lire(racine: string, fichier: string, cle: string): Probleme[] {
 export const problemes = (racine = process.cwd()) => lire(racine, 'problemes.yaml', 'problemes');
 export const etapesEmmenager = (racine = process.cwd()) => lire(racine, 'emmenager.yaml', 'etapes');
 export const etapesVieillir = (racine = process.cwd()) => lire(racine, 'vieillir.yaml', 'etapes');
+export const etapesHandicap = (racine = process.cwd()) => lire(racine, 'handicap.yaml', 'etapes');
+export const etapesDeces = (racine = process.cwd()) => lire(racine, 'deces.yaml', 'etapes');
 export const etapesActivite = (racine = process.cwd()) => lire(racine, 'activite.yaml', 'etapes');
 
 /** Ce que `npm run valider` refuse. */
@@ -80,6 +99,8 @@ export function controlerProblemes(racine = process.cwd()): string[] {
     ...controler(racine, 'problemes.yaml', problemes(racine), GROUPES),
     ...controler(racine, 'emmenager.yaml', etapesEmmenager(racine), GROUPES_EMMENAGER),
     ...controler(racine, 'vieillir.yaml', etapesVieillir(racine), GROUPES_VIEILLIR),
+    ...controler(racine, 'handicap.yaml', etapesHandicap(racine), GROUPES_HANDICAP),
+    ...controler(racine, 'deces.yaml', etapesDeces(racine), GROUPES_DECES),
     ...controler(racine, 'activite.yaml', etapesActivite(racine), GROUPES_ACTIVITE),
   ];
 }

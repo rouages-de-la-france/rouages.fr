@@ -1247,6 +1247,7 @@ abbr[title][tabindex]:focus-visible { outline: 2px solid var(--accent); outline-
 .journal li {
   display: grid; grid-template-columns: 5.6rem 1fr; gap: .8rem; align-items: baseline;
 }
+.journal:where([data-commune]) li { grid-template-columns: 7.4rem 1fr; }
 .journal-date {
   font-size: .78rem; color: var(--encre-tres-douce); font-variant-numeric: tabular-nums;
 }
@@ -2392,5 +2393,22 @@ a.p-sommaire-lien { text-decoration: none; }
 .qa-horaires, .qa-numero span { color: var(--encre-douce); }
 .qa-liens { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .92rem; }
 .qa-sources { font-size: .8rem; color: var(--encre-douce); }
+.ec-agenda { margin: 1.5rem 0; padding: .9rem 1.1rem; border: 1px solid var(--trait); border-radius: 10px; background: var(--fond-carte); }
+.ec-agenda h2 { margin: 0 0 .4rem; font-size: 1.15rem; }
+.ec-agenda ul { list-style: none; margin: .6rem 0; padding: 0; }
+.ec-agenda li:not([hidden]) { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; padding: .4rem 0; border-top: 1px solid var(--trait); }
+.ec-agenda li strong { flex: 1 1 7rem; }
+.ec-mois > h2::first-letter { text-transform: uppercase; }
+.ec-filtre select { max-width: 100%; }
+.ec-dates { list-style: none; margin: 0; padding: 0; }
+.ec-dates li { margin: 0 0 .9rem; padding: .9rem 1.1rem; border: 1px solid var(--trait); border-radius: 10px; background: var(--fond-carte); scroll-margin-top: 6rem; }
+.ec-dates li:target { border-color: var(--accent); }
+.ec-dates h3 { margin: .15rem 0 .3rem; font-size: 1.08rem; }
+.ec-dates p { margin: .35rem 0 0; }
+.ec-dates .ec-quand { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .8rem; margin: 0; }
+.ec-quand time { font-weight: 700; }
+.ec-quand time::first-letter { text-transform: uppercase; }
+.ec-genre { font-size: .88rem; color: var(--encre-douce); }
+.ec-bientot { font-size: .88rem; font-weight: 600; color: var(--accent); }
 .cm-probleme { margin: 1rem 0; }
 .cm-probleme a { font-weight: 600; }

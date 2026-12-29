@@ -442,6 +442,60 @@ sigles:
     noeud: mdph
     liens: [wp-mdph, code-action-sociale]
 
+  - id: sigle-aah
+    sigle: AAH
+    developpe: "Allocation aux adultes handicapés"
+    definition: "Un revenu minimum pour un adulte que son handicap empêche de travailler, ou de travailler assez. Elle se demande à la MDPH."
+    liens: [sp-aah]
+
+  - id: sigle-aeeh
+    sigle: AEEH
+    developpe: "Allocation d'éducation de l'enfant handicapé"
+    definition: "Une aide mensuelle aux parents d'un enfant handicapé de moins de 20 ans. Elle se demande à la MDPH."
+    liens: [sp-aeeh]
+
+  - id: sigle-aesh
+    sigle: AESH
+    developpe: "Accompagnant d'élèves en situation de handicap"
+    definition: "La personne qui aide un élève handicapé en classe, quand la MDPH l'a décidé."
+    liens: [mph-aesh]
+
+  - id: sigle-ajpp
+    sigle: AJPP
+    developpe: "Allocation journalière de présence parentale"
+    definition: "Une aide versée à un parent qui s'arrête de travailler pour s'occuper d'un enfant gravement malade, accidenté ou handicapé."
+    liens: [sp-ajpp]
+
+  - id: sigle-camsp
+    sigle: CAMSP
+    developpe: "Centre d'action médico-sociale précoce"
+    definition: "Un centre qui dépiste et accompagne les enfants jusqu'à 6 ans dont le développement inquiète. L'Assurance maladie paie."
+    liens: [mph-camsp]
+
+  - id: sigle-cmi
+    sigle: CMI
+    developpe: "Carte mobilité inclusion"
+    definition: "La carte qui a remplacé les cartes d'invalidité, de priorité et de stationnement."
+    liens: [sp-cmi]
+
+  - id: sigle-pch
+    sigle: PCH
+    developpe: "Prestation de compensation du handicap"
+    definition: "L'aide du département qui paie une aide à domicile, du matériel ou des travaux rendus nécessaires par un handicap."
+    liens: [sp-pch]
+
+  - id: sigle-rqth
+    sigle: RQTH
+    developpe: "Reconnaissance de la qualité de travailleur handicapé"
+    definition: "La décision de la MDPH qui ouvre droit à une aide pour trouver ou garder un emploi."
+    liens: [sp-rqth]
+
+  - id: sigle-savs
+    sigle: SAVS
+    developpe: "Service d'accompagnement à la vie sociale"
+    definition: "Il aide un adulte handicapé qui vit chez lui dans ses démarches, son budget ou ses déplacements."
+    liens: [mph-savs]
+
   - id: sigle-apa
     sigle: APA
     developpe: "Allocation personnalisée d'autonomie"

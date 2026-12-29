@@ -40,7 +40,7 @@ import { ARTICLE_DOCUMENT, enFrancais, NOM_DOCUMENT } from '../../modele/urbanis
 import { complementsFiche, nomDepartement } from '../../modele/fiche-commune.ts';
 import { zonageCommune } from '../../modele/zonage.ts';
 import { deDepartement } from '../../modele/article-departement.ts';
-import { moisAnnee } from '../../vues/graphiques.ts';
+import { dateLongue, moisAnnee } from '../../vues/graphiques.ts';
 import Habitants from '../../composants/commune/Habitants.astro';
 import NiveauDeVie from '../../composants/commune/NiveauDeVie.astro';
 import Diplomes from '../../composants/commune/Diplomes.astro';
@@ -84,6 +84,7 @@ import Logement from '../../composants/commune/Logement.astro';
 import Sante from '../../composants/commune/Sante.astro';
 import Ecoles from '../../composants/commune/Ecoles.astro';
 import Secondaire from '../../composants/commune/Secondaire.astro';
+import Titres from '../../composants/commune/Titres.astro';
 import Reseaux from '../../composants/commune/Reseaux.astro';
 import Delinquance from '../../composants/commune/Delinquance.astro';
 import Police from '../../composants/commune/Police.astro';
@@ -550,6 +551,7 @@ const sommaire: [string, string, unknown][] = [
   ['france-travail', 'France Travail', franceTravailIci],
   ['equipements', 'Ce qu’on trouve sur place', fiche?.equipements || vie.acces?.services.length || vie.decheteries],
   ['services', 'Les services', (fiche?.services.length ?? 0) > 0],
+  ['titres', 'Carte d’identité et passeport', vie.titres],
   ['sante', 'Le médecin', vie.sante || vie.acces?.medecin],
   ['defibrillateurs', 'Les défibrillateurs', vie.defibrillateurs],
   ['petite-enfance', 'Les tout-petits', vie.petiteEnfance],
@@ -620,7 +622,7 @@ const FAMILLES: { id: string; nom: string; blocs: string[] }[] = [
   {
     id: 'quotidien',
     nom: 'Au quotidien',
-    blocs: ['equipements', 'services', 'sante', 'defibrillateurs', 'petite-enfance', 'ecoles', 'college-lycee', 'cantines', 'alimentation', 'sport', 'toilettes', 'reseaux', 'gares', 'transports', 'zfe', 'carburants', 'recharge', 'mobile', 'securite', 'route'],
+    blocs: ['equipements', 'services', 'titres', 'sante', 'defibrillateurs', 'petite-enfance', 'ecoles', 'college-lycee', 'cantines', 'alimentation', 'sport', 'toilettes', 'reseaux', 'gares', 'transports', 'zfe', 'carburants', 'recharge', 'mobile', 'securite', 'route'],
   },
   {
     id: 'environnement',
@@ -1552,6 +1554,13 @@ import Synonymes from '../../composants/Synonymes.astro';
       </section>
     )}
 
+    {vie.titres && (
+      <section id="titres">
+        <TitreBloc bloc="titres">Carte d’identité et passeport</TitreBloc>
+        <Titres t={vie.titres} nom={commune.nom} />
+      </section>
+    )}
+
     {(vie.sante || vie.acces?.medecin) && (
       <section id="sante">
         <TitreBloc bloc="sante">Voir un médecin généraliste</TitreBloc>
@@ -1829,7 +1838,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         <ul class="journal" data-commune={commune.code}>
           {journal.map((e) => (
             <li data-date={e.date}>
-              <span class="journal-date">{e.date}</span>
+              <time class="journal-date" datetime={e.date}>{dateLongue(e.date)}</time>
               <span class="journal-fait">
                 <span class="journal-genre">{e.genre}</span>
                 {e.url ? <a href={e.url}>{e.quoi}</a> : <span>{e.quoi}</span>}

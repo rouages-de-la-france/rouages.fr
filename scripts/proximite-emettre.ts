@@ -97,6 +97,21 @@ export function km(x1: number, y1: number, x2: number, y2: number): number {
   return 6371 * 2 * Math.asin(Math.sqrt(a));
 }
 
+/** Le centre de chaque commune, en millièmes de degré, écrit par `proximite-emettre.ts`. */
+export function centresDesCommunes(): Map<string, [number, number]> {
+  const territoires = fileURLToPath(new URL('../public/territoires', import.meta.url));
+  const index = JSON.parse(readFileSync(join(territoires, 'index.json'), 'utf8')) as { c: [string, ...unknown[]][] };
+  const { c } = JSON.parse(readFileSync(join(territoires, 'proximite', 'centres.json'), 'utf8')) as { c: (number | null)[] };
+  // Au changement de découpage, les centres datent encore de l'ancienne liste : ils la suivraient de travers.
+  if (c.length !== 2 * index.c.length) throw new Error('les centres des communes ne suivent plus leur liste ; `proximite-emettre.ts` les refait');
+  const m = new Map<string, [number, number]>();
+  index.c.forEach(([code], i) => {
+    const [x, y] = [c[2 * i], c[2 * i + 1]];
+    if (x != null && y != null) m.set(code, [x, y]);
+  });
+  return m;
+}
+
 /** Un dixième de degré par case : 11 km en latitude, au moins 7 km en longitude jusqu'au nord de la France. */
 const CASE = 100;
 const KM_PAR_CASE = 7;

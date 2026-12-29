@@ -18,7 +18,8 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { controlerCorrections, correctionsCommunes } from '../src/modele/corrections-communes.ts';
 import { communes, verdictsCommune } from '../src/modele/territoires.ts';
 import { annuaireDeLaMairie } from '../src/modele/fiche-vie.ts';
-import { controlerProblemes, etapesActivite, etapesEmmenager, etapesVieillir, problemes } from '../src/modele/problemes.ts';
+import { controlerEcheances, echeances } from '../src/modele/echeances.ts';
+import { controlerProblemes, etapesActivite, etapesDeces, etapesEmmenager, etapesHandicap, etapesVieillir, problemes } from '../src/modele/problemes.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
@@ -80,7 +81,8 @@ for (const s of g.surveillances.values()) {
     erreurs.push(`surveillance « ${s.id} » sous ${s.licence === 'odbl' ? 'ODbL' : 'CC BY-SA'} sans la liste des fichiers qui en dérivent (champ fichiers)`);
   }
 }
-for (const p of [...problemes(), ...etapesEmmenager(), ...etapesVieillir(), ...etapesActivite()]) recolter(p.sources ?? []);
+for (const p of [...problemes(), ...etapesEmmenager(), ...etapesVieillir(), ...etapesActivite(), ...etapesHandicap(), ...etapesDeces(), ...echeances().echeances, ...echeances().a_venir]) recolter(p.sources ?? []);
+recolter(echeances().sources_zones);
 for (const id of g.sources.keys()) {
   if (!citees.has(id)) avertissements.push(`page de référence « ${id} » déclarée mais liée depuis aucun nœud`);
 }
@@ -461,6 +463,8 @@ erreurs.push(...controlerSynonymes());
 erreurs.push(...controlerSujets());
 // « J'ai un problème, qui appeler ? » (`contenu/problemes.yaml`).
 erreurs.push(...controlerProblemes());
+// « Les dates à ne pas manquer » (`contenu/echeances.yaml`).
+erreurs.push(...controlerEcheances());
 // Ce que les mairies ont fait corriger (`contenu/corrections-communes.yaml`).
 {
   const parCode = new Map(communes().map((c) => [c.code, c]));

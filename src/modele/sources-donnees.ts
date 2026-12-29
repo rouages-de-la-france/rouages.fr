@@ -240,6 +240,10 @@ const ENTREES: Entree[] = [
     liens: [{ titre: 'Annuaire de l’administration', url: dg('service-public-gouv-fr-annuaire-de-ladministration-base-de-donnees-locales') }],
   },
   {
+    motif: /compte 7485 des balances comptables/i,
+    liens: [{ titre: 'Balances comptables des communes', url: 'https://data.economie.gouv.fr/explore/?q=balances+comptables+des+communes' }],
+  },
+  {
     motif: /FINESS/,
     liens: [{ titre: 'Référentiel FINESS', url: dg('referentiel-finess-t-finess') }],
   },

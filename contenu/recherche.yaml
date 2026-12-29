@@ -53,6 +53,9 @@ sujets:
   - { nom: "J’ai un problème, qui appeler ?", mots: [probleme, signaler un probleme, urgence, reclamation, plainte, qui appeler, numero utile], lien: /qui-appeler }
   - { nom: "J’emménage : que faire en arrivant dans une commune", mots: [emmenager, j emmenage, demenager, nouvel habitant, s installer], lien: /j-emmenage }
   - { nom: "Un proche vieillit : que faire, et qui appeler", mots: [vieillir, personne agee, senior, aidant, dependance, perte d autonomie], lien: /un-proche-vieillit }
+  - { nom: "Un handicap dans la famille : que faire, et qui appeler", mots: [handicap, handicape, enfant handicape, invalidite], lien: /un-handicap-dans-la-famille }
+  - { nom: "Un proche est décédé : que faire, et qui appeler", mots: [deces, mort, obseques, acte de deces, enterrement], lien: /un-proche-est-decede }
+  - { nom: "Les dates à ne pas manquer cette année", mots: [date, echeance, agenda, calendrier, vacances scolaires, jours feries], lien: /dates-a-ne-pas-manquer }
   - { nom: "Je monte mon activité : à qui s'adresser dans la commune", mots: [creer son entreprise, ouvrir un commerce, artisan, entreprendre, entrepreneur, s installer a son compte], lien: /je-monte-mon-activite }
   - { nom: "Vous êtes la mairie ? Corriger la page de votre commune", mots: [corriger, corriger ma commune, mairie], lien: /corriger-ma-commune }
   # --- les rubriques de la page d'une commune ---
@@ -64,6 +67,7 @@ sujets:
   - { nom: "Les écoles et les collèges", mots: [ecole, maternelle, classe], bloc: ecoles }
   - { nom: "Le collège de secteur et les lycées", mots: [college, lycee, carte scolaire, college de secteur, bac], bloc: college-lycee }
   - { nom: "L’accueil des tout-petits", mots: [creche, nounou, garde d enfant, assistante maternelle, petite enfance, bebe], bloc: petite-enfance }
+  - { nom: "Où demander une carte d’identité ou un passeport", mots: [passeport, carte d identite, cni, piece d identite, titre d identite, rendez vous passeport], bloc: titres }
   - { nom: "Le médecin et l’accès aux soins", mots: [medecin, docteur, generaliste, sante, soins, desert medical], bloc: sante }
   - { nom: "Les services du quotidien", mots: [pharmacie, la poste, banque, commerce, boulangerie, supermarche, coiffeur, dentiste, infirmier], bloc: equipements }
   - { nom: "Les hôpitaux, gendarmeries et services publics", mots: [hopital, urgences, gendarmerie, police, tresorerie, france services, maison de sante], bloc: services }
@@ -125,8 +129,8 @@ sujets:
   - { nom: "Glossaire des sigles", mots: [sigle, glossaire, definition, lexique], lien: /glossaire }
 
   # --- ce que Rouages.fr ne traite pas : la fiche officielle ---
-  - { nom: "Passeport", mots: [passeport], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N360" }
-  - { nom: "Carte d’identité", mots: [carte d identite, cni, piece d identite, titre d identite], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N358" }
+  - { nom: "Passeport : les pièces à fournir", mots: [passeport], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N360" }
+  - { nom: "Carte d’identité : les pièces à fournir", mots: [carte d identite, cni, piece d identite, titre d identite], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N358" }
   - { nom: "Carte grise", mots: [carte grise, immatriculation, certificat d immatriculation, voiture], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N367" }
   - { nom: "Permis de conduire", mots: [permis de conduire, permis b, points de permis], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N530" }
   - { nom: "Acte de naissance", mots: [acte de naissance, extrait de naissance, etat civil], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427" }
@@ -135,6 +139,5 @@ sujets:
   - { nom: "Pacs", mots: [pacs, pacser], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N144" }
   - { nom: "Recensement citoyen, à 16 ans", mots: [recensement citoyen, jdc, journee defense, 16 ans], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F870" }
   - { nom: "Changement d’adresse", mots: [changement d adresse, demenagement, demenager], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R11193" }
-  - { nom: "Un proche est décédé", mots: [deces, mort, obseques, acte de deces], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" }
   - { nom: "Prime d’activité", mots: [prime d activite], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N31477" }
   - { nom: "Allocation chômage", mots: [chomage, allocation chomage, are], lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N178" }

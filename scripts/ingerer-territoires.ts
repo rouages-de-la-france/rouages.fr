@@ -1107,6 +1107,10 @@ async function principal() {
   const secondaire = await tenter('Collège de secteur et lycées', () => collecterSecondaire(lireJson, grise));
   if (secondaire) grise(`${ecrireSecondaire(SORTIE, secondaire)} départements de collèges de secteur et de lycées écrits.`);
 
+  const { collecterTitres, ecrireTitres } = await import('./titres-emettre.ts');
+  const titres = await tenter('Cartes d’identité et passeports', () => collecterTitres(lireJson, grise));
+  if (titres) grise(`${ecrireTitres(SORTIE, titres)} départements de mairies équipées pour les titres d’identité écrits.`);
+
   const { collecterDelinquance, ecrireDelinquance } = await import('./delinquance-emettre.ts');
   const delinquance = await tenter('Délinquance enregistrée', () =>
     collecterDelinquance(lireJson, enCache('Base communale du SSMSI (40 Mo)'), CACHE, grise),

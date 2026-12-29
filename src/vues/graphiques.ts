@@ -95,6 +95,12 @@ export function montantCourt(v: number | null): string {
   return `${Math.round(v).toLocaleString('fr-FR')} €`;
 }
 
+/** « 10 décembre 2026 » ; un mois ou une année seuls restent ce qu'ils sont. */
+export function dateLongue(iso: string): string {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return moisAnnee(iso) ?? iso;
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/^1 /, '1er ');
+}
+
 /** « 2026-03-20 » devient « mars 2026 ». */
 export function moisAnnee(iso: string): string | null {
   const d = new Date(iso);

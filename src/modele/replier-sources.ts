@@ -49,6 +49,9 @@ const ICONE =
 const echapper = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const texte = (html: string) => html.replace(/<[^>]+>/g, ' ').replace(/&#x27;|&#39;/g, '’').replace(/\s+/g, ' ');
 
+/** Les dates des paragraphes, écrites par les composants telles que l'ingestion les donne (« lu le 2026-12-29 ») ; jamais dans une balise. */
+const datesEnClair = (html: string) => html.replace(/>[^<]*/g, (t) => t.replace(/(?<![\w/-])\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])(?![\w/-])/g, jour));
+
 export function replierSources(html: string): string {
   if (!html.includes('p-strate') && !html.includes('p-source-territoire')) return html;
   return html.replace(SUITE, (suite) => {
@@ -66,7 +69,7 @@ export function replierSources(html: string): string {
     const notes = reperes(sources);
     return (
       `<details class="sm"><summary>${ICONE}<span>Sources</span>${notes.map((n) => `<span class="sm-repere">${echapper(n.court)}</span>`).join('')}</summary>` +
-      `<div class="sm-corps">${notes.map((n) => `<p class="sm-phrase">${echapper(n.phrase)}</p>`).join('')}${suite.trim()}${liste}</div></details>`
+      `<div class="sm-corps">${notes.map((n) => `<p class="sm-phrase">${echapper(n.phrase)}</p>`).join('')}${datesEnClair(suite.trim())}${liste}</div></details>`
     );
   });
 }

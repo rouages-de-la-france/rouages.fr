@@ -1,0 +1,37 @@
+---
+/**
+ * Où demander une carte d'identité ou un passeport : la mairie de la commune
+ * si elle est équipée, et les plus proches (`scripts/titres-emettre.ts`).
+ */
+import type { TitresIdentite } from '../../modele/fiche-vie.ts';
+import { aLieu } from '../../modele/article-lieu.ts';
+
+interface Props {
+  t: TitresIdentite;
+  nom: string;
+}
+const { t, nom } = Astro.props;
+const ici = t.mairies.find((m) => m.km === 0);
+const autres = t.mairies.filter((m) => m !== ici);
+---
+<p>
+  {ici
+    ? <><strong>La mairie reçoit ces demandes.</strong>{ici.telephone && <> Pour un rendez-vous&nbsp;: <a href={`tel:${ici.telephone.replace(/\D/g, '')}`}>{ici.telephone}</a>.</>} Les autres les plus proches&nbsp;:</>
+    : <><strong>{`Pas ${aLieu(nom)}, d’après les comptes de ${t.annee}.`}</strong> Les mairies équipées les plus proches, à vol d’oiseau&nbsp;:</>}
+</p>
+<ul class="c-titres">
+  {autres.map((m) => (
+    <li>
+      <a href={`/commune/${m.code}#mairie`}>{m.nom}</a>{`, à ${m.km} km`}
+      {m.telephone && <>{' · '}<a href={`tel:${m.telephone.replace(/\D/g, '')}`}>{m.telephone}</a></>}
+    </li>
+  ))}
+</ul>
+<p class="mesure">
+  Vous pouvez aller dans n’importe quelle mairie équipée de France, presque toujours sur rendez-vous. Le titre se retire là où il a été demandé.
+  {' '}<a href="https://rendezvouspasseport.ants.gouv.fr/" target="_blank" rel="noopener" title="France Titres (ANTS), nouvelle fenêtre">Chercher un rendez-vous sur le site de France Titres (ANTS)</a>.
+  {' '}Les pièces à fournir&nbsp;: <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/N358" target="_blank" rel="noopener">carte d’identité</a>, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/N360" target="_blank" rel="noopener">passeport</a>.
+</p>
+<p class="p-source-territoire">
+  {`Aucune liste nationale de ces mairies n’est publiée en données ouvertes. Celles-ci ont reçu en ${t.annee} la dotation pour les titres sécurisés, que l’État verse aux communes équipées d’une station d’enregistrement : c’est le compte 7485 des balances comptables des communes, publiées par la DGFiP (lues le ${t.maj}). Une mairie équipée depuis n’y est pas encore ; une autre a pu cesser de l’être. Téléphonez avant de vous déplacer.`}
+</p>

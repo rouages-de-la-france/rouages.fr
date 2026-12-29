@@ -20,6 +20,7 @@ const QUESTIONS: [string, string[]][] = [
   ['Qu’a voté le conseil municipal ?', ['conseil-vote', 'deliberations']],
   ['Qui s’occupe de l’eau, des routes, des déchets ?', ['competences', 'qui-exerce']],
   ['D’où vient l’argent de la commune ?', ['financeurs', 'comptes']],
+  ['Où faire une carte d’identité, un passeport ?', ['titres']],
   ['Où trouver un médecin ?', ['sante']],
   ['Quelle école pour les enfants ?', ['ecoles', 'petite-enfance']],
   ['Quel collège pour les enfants ?', ['college-lycee']],
@@ -41,6 +42,8 @@ const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b
       <li><a href={`/qui-appeler?c=${code}`}>Un problème, qui appeler ?</a></li>
       <li><a href={`/j-emmenage?c=${code}`}>J’emménage, que faire ?</a></li>
       <li><a href={`/un-proche-vieillit?c=${code}`}>Un proche vieillit, que faire ?</a></li>
+      <li><a href={`/un-handicap-dans-la-famille?c=${code}`}>Un handicap dans la famille, que faire ?</a></li>
+      <li><a href={`/un-proche-est-decede?c=${code}`}>Un proche est décédé, que faire ?</a></li>
       <li><a href={`/je-monte-mon-activite?c=${code}`}>Je monte mon activité ici</a></li>
       {liens.map(([q, id]) => (
         <li><a href={`#${id}`}>{q}</a></li>
