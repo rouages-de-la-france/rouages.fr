@@ -100,7 +100,7 @@ processus:
         ancre_etape: 3
         recours_si_refus: "Tribunal administratif, après le recours préalable obligatoire"
         piege: "Écrire à la caisse fait perdre le délai : elle verse, mais elle ne décide pas. Le recours se dirige vers le département. Pour un indu, il a un effet suspensif : la récupération s'arrête tant qu'il est examiné."
-        liens: [code-action-sociale, wp-recours-administratif, code-justice-administrative, casf-l262-47]
+        liens: [code-action-sociale, sp-recours-administratif, code-justice-administrative, casf-l262-47]
         confiance: etabli
       - id: demander-le-diagnostic
         quoi: "Demander communication du diagnostic qui a fondé l'orientation"

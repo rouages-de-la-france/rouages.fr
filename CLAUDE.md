@@ -56,6 +56,7 @@ npm run verifier-recueils    la lecture des recueils d'actes ne garde que ce qui
 npm run lire-recueils -- --plafond 2   lit les recueils d'actes nouveaux (payant, accès à l'API d'Anthropic)
 npm run verifier-deliberations-lues  la lecture des délibérations en PDF : contrôle par Tesseract, aucun nom
 npx tsx scripts/deliberations-decouvrir.ts --dep 42 --sortie /tmp/42.jsonl  les communes qui publient leurs délibérations en PDF, à déclarer après relecture
+npx tsx scripts/deliberations-lues-emettre.ts --liens  reteste les liens morts des communes, sans rien lire ni payer
 npm run verifier-themes      les délibérations rangées sous la bonne compétence
 npm run verifier-horaires    la lecture des horaires GTFS et le choix de la semaine de classe
 npm run verifier-autorisations  l'orienteur des autorisations d'urbanisme, contre les fiches de service-public.fr

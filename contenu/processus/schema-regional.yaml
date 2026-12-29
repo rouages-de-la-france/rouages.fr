@@ -41,7 +41,7 @@ processus:
         acteur: commissaire-enqueteur
         action: "Enquête publique"
         note: "Le dossier soumis au public comprend notamment l'avis de l'autorité environnementale et ceux des organismes consultés. Le processus « participer à une enquête publique » en décrit le déroulement."
-        liens: [prefecture-enquete-sraddet, cgct-sraddet]
+        liens: [region-enquete-sraddet, cgct-sraddet]
         confiance: etabli
       - ordre: 4
         acteur: conseil-regional
@@ -65,7 +65,7 @@ processus:
         difficulte: moyenne
         ancre_etape: 3
         piege: "Le schéma ne se lit pas comme un règlement de parcelle, et c'est pour cela qu'on le laisse passer : ses règles générales s'imposeront pourtant au SCoT, puis au PLU de la commune. C'est ici, et non à la révision du PLU, qu'on peut encore les discuter."
-        liens: [cgct-l4251-3, prefecture-enquete-sraddet]
+        liens: [cgct-l4251-3, region-enquete-sraddet]
         confiance: etabli
       - id: lire-les-avis-du-dossier
         quoi: "Lire les avis joints au dossier d'enquête"

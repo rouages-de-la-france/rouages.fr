@@ -22,7 +22,7 @@ processus:
     sortie: "Délibération maintenue, retirée, ou annulée par le juge"
     decideur: tribunal-administratif
     competences: [vote-du-budget, controle-legalite, acces-documents]
-    liens: [cgct, wp-recours-administratif, code-justice-administrative, cgct-l2131-6, collectivites-proces-verbal]
+    liens: [cgct, sp-recours-administratif, code-justice-administrative, cgct-l2131-6, collectivites-proces-verbal]
     verifie_le: 2026-09-22
     perime_apres_mois: 12
     # Les cinq étapes et les quatre leviers sont vérifiés. La correction qui a
@@ -61,7 +61,7 @@ processus:
         action: "Recours gracieux auprès de l'auteur de l'acte"
         conditionnelle: true
         delai: { valeur: 2, unite: mois, nature: maximum_legal }
-        liens: [wp-recours-administratif, cgct-l2131-6]
+        liens: [sp-recours-administratif, cgct-l2131-6]
         confiance: etabli
       - ordre: 5
         acteur: tribunal-administratif
@@ -123,5 +123,5 @@ processus:
         difficulte: elevee
         ancre_etape: 4
         piege: "Il faut un intérêt à agir. Être contribuable de la commune en donne un dans certains cas, pas dans tous."
-        liens: [code-justice-administrative, wp-recours-administratif, cgct-l2131-6]
+        liens: [code-justice-administrative, sp-recours-administratif, cgct-l2131-6]
         confiance: etabli
