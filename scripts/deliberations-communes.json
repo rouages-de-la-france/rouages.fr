@@ -1380,7 +1380,13 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "plusieurs fichiers sont datés sans année"
+  "note": "plusieurs fichiers sont datés sans année",
+  "sansLien": [
+   "01-SEPTEMBRE-2022",
+   "COMPTE-RENDU-03-JUILLET-2024-04092024120611",
+   "28-AVRIL",
+   "31-AOUT-2023"
+  ]
  },
  "18091": {
   "site": "https://farges-allichamps.fr/",
@@ -3123,6 +3129,9 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-07-03-2025"
   ]
  },
  "23197": {
@@ -5892,7 +5901,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "deux séances de 2022 n'ont que leur liste ; cinq numérisations « doc… » sont gardées"
+  "note": "deux séances de 2022 n'ont que leur liste ; cinq numérisations « doc… » sont gardées",
+  "sansLien": [
+   "pv2112",
+   "proces-verbal-16-mai-2024"
+  ]
  },
  "43142": {
   "site": "https://montregard.fr/",
@@ -5902,7 +5915,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "« 20261119103952891 », numérisation sans titre, est gardé ; la page des délibérations affichées, qui fait double emploi pour 2026, est écartée : seule la séance du 13 novembre 2026 pourrait y manquer"
+  "note": "« 20261119103952891 », numérisation sans titre, est gardé ; la page des délibérations affichées, qui fait double emploi pour 2026, est écartée : seule la séance du 13 novembre 2026 pourrait y manquer",
+  "sansLien": [
+   "8-pv-conseil-municipal-10-juin-2026",
+   "11-pv-conseil-municipal-du-09-octobre-2026"
+  ]
  },
  "43144": {
   "site": "https://www.moudeyres.fr/",
@@ -6109,7 +6126,10 @@
    "les listes des délibérations"
   ],
   "garder": "/(?!Liste-)[^/]*$|/Liste-[^/]*(2026-06-|2024-07-30|2024-10-18|2023-02-17|2023-07-21|2023-11-30|30-10-22|25-11-22)[^/]*$",
-  "note": "listes gardées pour les séances sans procès-verbal daté ; six fichiers DOC… sont des scans sans date de séance, qui peuvent faire double emploi avec elles"
+  "note": "listes gardées pour les séances sans procès-verbal daté ; six fichiers DOC… sont des scans sans date de séance, qui peuvent faire double emploi avec elles",
+  "sansLien": [
+   "PV-CM-04042025"
+  ]
  },
  "43200": {
   "site": "https://saintjulienchapteuil.fr/",
@@ -6129,7 +6149,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(convoc|con-voc|plan-pro|conclusions|disposition|renseignements)|liste-|conseil-municipal-(09|18|23)-|cm(29nov|04oct|31juil|14juin)|cm-10032020|skm-c224e(23061917430|22062118340))[^/]*$",
-  "note": "une quinzaine de scans sans titre, gardés quand leur place sur la page en fait un procès-verbal ; quelques-uns peuvent être des convocations"
+  "note": "une quinzaine de scans sans titre, gardés quand leur place sur la page en fait un procès-verbal ; quelques-uns peuvent être des convocations",
+  "sansLien": [
+   "compte-rendu-cm-du-28-janvier-2022"
+  ]
  },
  "43205": {
   "site": "https://www.saintjustmalmont.fr/",
@@ -6667,7 +6690,15 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(DOB|CCAS|communicable|26032709550))[^/]*$",
-  "note": "trois numérisations sans titre (octobre 2025, mars et avril 2026) gardées, sans certitude ; celles rangées avec les actes du CCAS sont écartées"
+  "note": "trois numérisations sans titre (octobre 2025, mars et avril 2026) gardées, sans certitude ; celles rangées avec les actes du CCAS sont écartées",
+  "sansLien": [
+   "Compte_rendu_du_23.02.2021",
+   "2022-074-à-089",
+   "Compte-rendu-du-14.12.2021",
+   "CR-14112023",
+   "Proces-Verbal-CM-14.10.25-Signe-1",
+   "CR-CM-03102024-Signe"
+  ]
  },
  "58095": {
   "site": "https://www.ville-decize.fr/",
@@ -9682,6 +9713,8 @@
   "garder": "/(PV|PB|Proc.{1,2}s)[^/]*$|/(260625_GIV|2024-02-08-CM|2022-06-23-PV|2022_03_24|2021-09-30-CM|2021-06-24-CM|2019-01-28-PV)[^/]*$|/Compte-rendu-Conseil-Municipal-(2014|2015|2016|2017|2018-05-02)[^/]*$|/2021/12/Compte_Rendu_Court2\\.pdf$|/2021/1[01]/Compte_Rendu_court1?\\.pdf$|/2026/12/Liste_deliberations\\.pdf$",
   "note": "comptes rendus écartés quand la séance a son procès-verbal ; trois comptes rendus courts de fin 2021 et la liste de décembre 2026 sont gardés, faute de procès-verbal repéré",
   "sansLien": [
+   "PV-01_12_22-signe",
+   "PV-signe",
    "Compte-rendu-Conseil-Municipal-2014-13-10",
    "PV-CM-27-JANVIER",
    "ProcèsverbalCMdu17.02.2020",
@@ -11061,7 +11094,12 @@
    "les procès-verbaux et les listes des délibérations de 2023",
    "les procès-verbaux et les listes des délibérations de 2022"
   ],
-  "note": "le contenu des fichiers « n°… visé » (procès-verbaux, d'après la numérotation des séances) est à vérifier ; une vingtaine de fichiers de 2025 et 2026 aux noms illisibles"
+  "note": "le contenu des fichiers « n°… visé » (procès-verbaux, d'après la numérotation des séances) est à vérifier ; une vingtaine de fichiers de 2025 et 2026 aux noms illisibles",
+  "sansLien": [
+   "6db016c6a8f989e4eab25d2dc36bcaf7",
+   "991f483529fd96dc8864b770cc1da203",
+   "n°06-22-novembre-2024-vise-pour-publication"
+  ]
  },
  "69280": {
   "site": "https://www.mairie-jons.fr/",
@@ -11070,6 +11108,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "cr_cm_du_14_mai_2024",
+   "bc8c231cf7cf4f2137d236e8ed1bb0d2",
+   "49fb8b573f564e4396d884a8cda0a801"
   ]
  },
  "69281": {
@@ -11228,6 +11271,8 @@
   "garder": "/(?![^/]*flash-info)[^/]*$",
   "note": "comptes rendus depuis 2002",
   "sansLien": [
+   "Solaize-CRCM-24-11-09",
+   "cm_21_05_03",
    "CRC-CM-2026-03-21",
    "2025-10-14",
    "Conseil-municipal-du-6-octobre-2026-1"
@@ -12496,7 +12541,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "la seconde page redonne les mêmes documents"
+  "note": "la seconde page redonne les mêmes documents",
+  "sansLien": [
+   "PVCM-dec-21-4",
+   "PVCM-04_12_23-1"
+  ]
  },
  "71510": {
   "site": "https://semur-en-brionnais.fr/",

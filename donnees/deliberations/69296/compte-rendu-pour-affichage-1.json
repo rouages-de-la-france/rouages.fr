@@ -1,0 +1,26 @@
+{
+  "id": "compte-rendu-pour-affichage-1",
+  "url": "https://www.mairie-solaize.fr/app/uploads/2020/12/compte-rendu-pour-affichage-1.pdf",
+  "sha256": "b33a593cf6b2d75c002adc20f5d94f01d4f142f6245f3e6d18e555c13acc42ff",
+  "nature": "proces-verbal",
+  "seance": "2020-07-10",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

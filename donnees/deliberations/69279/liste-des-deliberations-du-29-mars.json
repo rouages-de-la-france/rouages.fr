@@ -1,0 +1,71 @@
+{
+  "id": "liste-des-deliberations-du-29-mars",
+  "url": "https://www.mairiedejonage.com/app/uploads/2025/02/Liste-des-deliberations-du-29-mars.pdf",
+  "sha256": "7fea910d2f44c51d3f31213c86583ccef929043c71009d3d4659a072699eb373",
+  "nature": "liste",
+  "seance": "2023-03-29",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "17-2023",
+      "objet": "Cession d’un terrain à bâtir situé 2 place du Général de Gaulle et transferts d'un permis de construire",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "18-2023",
+      "objet": "Compte administratif 2022",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "19-2023",
+      "objet": "Compte de gestion 2022",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "20-2023",
+      "objet": "Budget primitif pour 2023 – affectation du résultat 2022",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "21-2023",
+      "objet": "Budget primitif pour 2023 – vote des taux d’imposition",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "22-2023",
+      "objet": "Budget primitif pour 2023 – vote du budget",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "21-2023 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "22-2023 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
