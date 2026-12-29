@@ -33,7 +33,7 @@ export interface Probleme {
   id: string;
   nom: string;
   groupe: string;
-  /** `mairie`, `numero`, `aucun` (la réponse est la même partout), ou l'identifiant d'une compétence. */
+  /** `mairie`, `numero`, `college-de-secteur`, `aucun` (la réponse est la même partout), ou l'identifiant d'une compétence. */
   qui: string;
   defaut: string;
   numero?: { tel: string; dit: string; sauf?: string[] };
@@ -80,7 +80,7 @@ function controler(racine: string, fichier: string, liste: Probleme[], groupes: 
     if (!p.nom || !p.defaut) err('« nom » et « defaut » sont requis');
     if (!(p.groupe in groupes)) err(`groupe « ${p.groupe} » inconnu`);
     const competence = g.competences.has(p.qui);
-    if (!competence && !['mairie', 'numero', 'aucun'].includes(p.qui)) err(`« ${p.qui} » n'est ni « mairie », ni « numero », ni « aucun », ni une compétence du réseau`);
+    if (!competence && !['mairie', 'numero', 'aucun', 'college-de-secteur'].includes(p.qui)) err(`« ${p.qui} » n'est ni « mairie », ni « numero », ni « aucun », ni une compétence du réseau`);
     // Seules les compétences suivies par BANATIC ont leur ligne sur la page d'une commune.
     if (competence && !construireReseau(g).noeuds.find((n) => n.id === p.qui)?.banatic?.length) err(`la page d'une commune ne dit pas qui exerce « ${p.qui} »`);
     if ((p.qui === 'numero') !== !!p.numero) err('« numero » va avec `qui: numero`, et seulement avec lui');

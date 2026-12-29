@@ -61,10 +61,22 @@ function laCompetence(doc: Document, id: string, page: string): (Node | string)[
   ];
 }
 
+/** Le collège public de secteur, ou ceux que la commune se partage. */
+function leCollege(doc: Document, page: string): (Node | string)[] | null {
+  const liste = [...doc.querySelectorAll('#college-lycee .c-secteur li')];
+  if (liste.length === 0) return null;
+  const deLaRue = /dépend de la rue/.test(texte(doc.querySelector('#college-lycee')));
+  return [
+    ...(deLaRue ? [balise('span', 'qa-contacts', 'Selon votre rue, au collège :')] : []),
+    ...liste.map((li) => balise('span', 'qa-contacts', reprise(li, page))),
+  ];
+}
+
 /** La feuille A4 : une ligne par situation, reprise des cartes. Seule l'impression la montre. */
 function laFeuille(c: CommuneBreve, mairie: string) {
   // Les liens ne se cliquent pas sur le papier, et les horaires de la mairie sont dits une fois, en tête.
   const reponse = (qui: Element): string => {
+    if (qui.closest('.qa-carte')?.getAttribute('data-qui') === 'college-de-secteur') return [...qui.childNodes].map((n) => texteDe(n).replace(/\s+/g, ' ').replace(/ :$/, ' :')).join(' ; ').replace(' : ; ', ' : ');
     const nom = texte(qui.querySelector('strong'));
     const contacts = texte(qui.querySelector('.qa-contacts')).replace(/, ses (coordonnées|horaires)/g, '');
     if (contacts) return nom === 'La commune' || contacts.startsWith(nom) ? contacts : `${nom} — ${contacts}`;
@@ -127,7 +139,7 @@ async function montrer(c: CommuneBreve) {
       continue;
     }
     const p = carte.querySelector('.qa-qui')!;
-    const reponse = qui === 'mairie' ? laMairie(doc, page) : laCompetence(doc, qui, page);
+    const reponse = qui === 'mairie' ? laMairie(doc, page) : qui === 'college-de-secteur' ? leCollege(doc, page) : laCompetence(doc, qui, page);
     p.replaceChildren(...(reponse ?? dAbord.get(carte)!.map((n) => n.cloneNode(true))));
     p.classList.toggle('qa-qui--trouve', !!reponse);
     const d = carte.querySelector<HTMLAnchorElement>('.qa-dep');

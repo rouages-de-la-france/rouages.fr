@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: college-de-secteur-lycees
+  date: 2026-12-29
+  genre: donnees
+  titre: Le collège de secteur, et les résultats des lycées
+  texte: >-
+    La page de chaque commune dit de quel collège public elle relève, avec son numéro, là où la
+    carte scolaire est publiée ; quand le secteur dépend de la rue, elle donne les collèges
+    possibles. « J’emménage » le reprend. Pour les lycées sur place : l’indice de position
+    sociale, la réussite au bac et sa valeur ajoutée.
+  lien: /j-emmenage
 - id: liens-sources-repares
   date: 2026-12-29
   genre: correction

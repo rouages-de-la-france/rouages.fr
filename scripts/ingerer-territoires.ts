@@ -1103,6 +1103,10 @@ async function principal() {
   );
   if (ips) grise(`${ecrireIps(SORTIE, ips)} départements d’IPS écrits.`);
 
+  const { collecterSecondaire, ecrireSecondaire } = await import('./secondaire-emettre.ts');
+  const secondaire = await tenter('Collège de secteur et lycées', () => collecterSecondaire(lireJson, grise));
+  if (secondaire) grise(`${ecrireSecondaire(SORTIE, secondaire)} départements de collèges de secteur et de lycées écrits.`);
+
   const { collecterDelinquance, ecrireDelinquance } = await import('./delinquance-emettre.ts');
   const delinquance = await tenter('Délinquance enregistrée', () =>
     collecterDelinquance(lireJson, enCache('Base communale du SSMSI (40 Mo)'), CACHE, grise),

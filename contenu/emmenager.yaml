@@ -80,12 +80,13 @@ etapes:
   - id: college-lycee
     nom: Le collège ou le lycée
     groupe: enfants
-    qui: aucun
+    qui: college-de-secteur
     defaut: L'établissement de votre secteur, directement
     aussi: S'il n'a plus de place, la direction des services départementaux de l'Éducation nationale affecte l'élève ailleurs.
+    bloc: { id: college-lycee, texte: "Le secteur et les lycées de la commune" }
     liens: [{ texte: "Trouver l'établissement de votre secteur", lien: "https://data.education.gouv.fr/pages/recherche-etablissement/" }]
     mots: [inscrire au college, inscrire au lycee, college de secteur, lycee de secteur]
-    sources: [sp-college-lycee-demenager]
+    sources: [sp-college-lycee-demenager, od-carte-scolaire-colleges]
   - id: car-scolaire
     nom: Le car scolaire
     groupe: enfants

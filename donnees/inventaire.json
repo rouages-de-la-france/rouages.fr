@@ -74,7 +74,7 @@
   ],
   "alimconfiance": [
    101,
-   11967
+   12000
   ],
   "antennes": [
    101,
@@ -403,6 +403,10 @@
   "secheresse": [
    101,
    34875
+  ],
+  "secondaire": [
+   101,
+   31025
   ],
   "services": [
    101,
@@ -946,6 +950,13 @@
    "secheresse.jours",
    "secheresse.maj",
    "secheresse.parAnnee",
+   "secondaire",
+   "secondaire.carte",
+   "secondaire.colleges",
+   "secondaire.lycees",
+   "secondaire.maj",
+   "secondaire.rentree",
+   "secondaire.session",
    "services",
    "servicesMaj",
    "solsPollues",
@@ -1479,6 +1490,13 @@
    "secheresse.jours",
    "secheresse.maj",
    "secheresse.parAnnee",
+   "secondaire",
+   "secondaire.carte",
+   "secondaire.colleges",
+   "secondaire.lycees",
+   "secondaire.maj",
+   "secondaire.rentree",
+   "secondaire.session",
    "services",
    "servicesMaj",
    "solsPollues",
@@ -2006,6 +2024,13 @@
    "secheresse.jours",
    "secheresse.maj",
    "secheresse.parAnnee",
+   "secondaire",
+   "secondaire.carte",
+   "secondaire.colleges",
+   "secondaire.lycees",
+   "secondaire.maj",
+   "secondaire.rentree",
+   "secondaire.session",
    "services",
    "servicesMaj",
    "solsPollues",
@@ -2538,6 +2563,13 @@
    "secheresse.jours",
    "secheresse.maj",
    "secheresse.parAnnee",
+   "secondaire",
+   "secondaire.carte",
+   "secondaire.colleges",
+   "secondaire.entier",
+   "secondaire.maj",
+   "secondaire.rentree",
+   "secondaire.session",
    "services",
    "servicesMaj",
    "solsPollues",

@@ -1,0 +1,129 @@
+---
+/**
+ * Le collège public de secteur, et les lycées de la commune : leur indice de
+ * position sociale et leurs résultats au bac. `.c-secteur` est repris tel quel
+ * par « J'emménage » (`src/client/qui-appeler.ts`).
+ */
+import type { BacVoie, SecondaireCommune } from '../../modele/fiche-vie.ts';
+import { aLieu } from '../../modele/article-lieu.ts';
+
+interface Props {
+  s: SecondaireCommune;
+  code: string;
+  depNom: string;
+}
+const { s, code, depNom } = Astro.props;
+const n = (v: number | null) => (v == null ? '—' : v.toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
+/** Un taux, et sa valeur ajoutée entre parenthèses quand la DEPP l'a calculée. */
+const taux = (v: number | null, va: number | null) =>
+  v == null ? '—' : `${Math.round(v).toLocaleString('fr-FR')} %${va == null ? '' : ` (${va > 0 ? '+' : va < 0 ? '−' : ''}${Math.abs(va).toLocaleString('fr-FR')})`}`;
+const jour = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+const CARTE = 'https://data.education.gouv.fr/explore/dataset/fr-en-carte-scolaire-colleges-publics/';
+const colleges = s.colleges;
+// Au-delà, la liste ne dit plus rien à personne : Paris en compte plus de cent.
+const NOMMES = 8;
+const ditAutrement = (x: { autre?: string }) => (x.autre ? ` (ou ${x.autre.replace(/'/g, '’')})` : '');
+const typographier = (t: string) => t.replace(/'/g, '’');
+const libelle = (x: { nom: string; secteur: string; autre?: string }) => `${typographier(x.nom)}${/privé|public/i.test(x.nom) ? '' : ` (${x.secteur})`}${ditAutrement(x)}`;
+const LIMITE = 20;
+const avecIps = s.lycees.filter((x) => x.ips != null).sort((a, b) => a.ips! - b.ips!);
+const voies: { titre: string; lignes: { nom: string; secteur: string; autre?: string; b: BacVoie }[] }[] = [
+  { titre: 'général et technologique', lignes: s.lycees.flatMap((x) => (x.gt ? [{ ...x, b: x.gt }] : [])) },
+  { titre: 'professionnel', lignes: s.lycees.flatMap((x) => (x.pro ? [{ ...x, b: x.pro }] : [])) },
+].filter((v) => v.lignes.length > 0);
+---
+{colleges.length > 0 && colleges.length <= NOMMES && (
+  <>
+    <p class="mesure">
+      {s.entier
+        ? colleges.length === 1 ? 'Le collège public de secteur, pour toute la commune :' : 'Toute la commune relève des mêmes collèges publics :'
+        : colleges.length === 1 ? 'Le collège public de secteur, pour les rues recensées :' : 'Le collège public de secteur dépend de la rue. Il est l’un de ceux-ci :'}
+    </p>
+    <ul class="c-secteur">
+      {colleges.map((x) => (
+        <li>
+          <strong>{typographier(x.nom)}</strong>{ditAutrement(x)}{x.commune !== code && `, ${aLieu(x.communeNom)}`}{x.telephone && <> : <a href={`tel:${x.telephone.replace(/\D/g, '')}`}>{x.telephone}</a></>}
+        </li>
+      ))}
+    </ul>
+  </>
+)}
+{colleges.length > NOMMES && (
+  <p class="mesure">{`Le collège public de secteur dépend de la rue : ${colleges.length} collèges se partagent la commune.`}</p>
+)}
+{colleges.length > 0 && !s.entier && (
+  <p class="mesure"><a href={CARTE} target="_blank" rel="noopener">Chercher votre rue dans la carte scolaire</a>, ou demandez au département, qui fixe les secteurs.</p>
+)}
+{colleges.length === 0 && (
+  <p class="mesure">La carte scolaire publiée par le ministère ne dit pas de quel collège relève la commune. Le département, qui fixe les secteurs, peut le dire.</p>
+)}
+{colleges.length > 1 && s.entier && <p class="mesure">Le département, qui fixe les secteurs, peut dire lequel vaut pour votre adresse.</p>}
+{s.lycees.length > LIMITE && avecIps.length > 0 && (
+  <p class="mesure">
+    {`${s.lycees.length} lycées, d’un indice de position sociale de ${n(avecIps[0].ips)} (${typographier(avecIps[0].nom)}) à ${n(avecIps.at(-1)!.ips)} (${typographier(avecIps.at(-1)!.nom)}), rentrée ${s.rentree}. `}
+    Leurs résultats au bac sont dans <a href="https://data.education.gouv.fr/explore/dataset/fr-en-indicateurs-de-resultat-des-lycees-gt_v2/" target="_blank" rel="noopener">le fichier du ministère</a>.
+  </p>
+)}
+{s.lycees.length > 0 && s.lycees.length <= LIMITE && (
+  <>
+    {avecIps.length > 0 && (
+      <div class="cpt-defile" tabindex="0" role="region" aria-label="Les lycées — le tableau défile sur les petits écrans">
+        <table class="cpt-tableau">
+          <caption>{`Indice de position sociale des lycées, rentrée ${s.rentree}`}</caption>
+          <thead><tr><th scope="col">Lycée</th><th scope="col">IPS</th><th scope="col">{depNom}</th><th scope="col">France</th></tr></thead>
+          <tbody>
+            {s.lycees.filter((x) => x.ips != null).map((x) => (
+              <tr><th scope="row">{libelle(x)}</th><td>{n(x.ips)}</td><td>{n(x.ipsDep)}</td><td>{n(x.ipsFrance)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+    {voies.map((v) => (
+      <div class="cpt-defile" tabindex="0" role="region" aria-label={`Le bac ${v.titre} — le tableau défile sur les petits écrans`}>
+        <table class="cpt-tableau">
+          <caption>{`Le bac ${v.titre}, session ${s.session}. Entre parenthèses, la valeur ajoutée du lycée, en points`}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Lycée</th><th scope="col">Candidats</th><th scope="col">Réussite</th>
+              <th scope="col">De la seconde au bac</th><th scope="col">Mentions</th>
+            </tr>
+          </thead>
+          <tbody>
+            {v.lignes.map(({ b, ...x }) => (
+              <tr>
+                <th scope="row">{libelle(x)}</th>
+                <td>{b.candidats ?? '—'}</td>
+                <td>{taux(b.reussite, b.vaReussite)}</td>
+                <td>{taux(b.acces, b.vaAcces)}</td>
+                <td>{taux(b.mentions, b.vaMentions)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    ))}
+    <p class="p-strate">
+      {'La valeur ajoutée est l’écart entre le résultat constaté et celui qu’on attendait des élèves accueillis — leur âge, leur sexe, leur niveau à l’entrée au lycée, leur profil social, et la composition du lycée —, d’après un modèle de la DEPP : positive, le lycée fait mieux que prévu ; négative, moins bien. ' +
+        'Sans parenthèses, elle n’a pas été publiée : la DEPP ne la calcule pas sous quarante candidats en voie générale et technologique, sous vingt en voie professionnelle. « De la seconde au bac » est le taux d’accès, calculé pour les seuls lycées qui ont les trois niveaux.'}
+    </p>
+    <p class="p-strate">
+      L’indice de position sociale résume les conditions sociales et culturelles des familles des élèves, d’après la profession de leurs parents : il décrit qui fréquente le lycée, pas ce qu’on y enseigne. Le département et la France sont ceux du même type de lycée et du même secteur, public ou privé.
+    </p>
+  </>
+)}
+{colleges.length > 0 && (
+  <p class="p-strate">
+    {'Le secteur d’un collège public est fixé par le '}<a href="/n/colleges">département</a>{'. Il dépend de l’adresse de l’élève, pas de son école. Un collège privé n’a pas de secteur. '}<a href="/n/choisir-son-college">Connaître son collège, en demander un autre</a>.
+  </p>
+)}
+{[...colleges, ...(s.lycees.length <= LIMITE ? s.lycees : [])].some((x) => x.autre) && (
+  <p class="p-strate">Un établissement porte deux noms ici quand les fichiers du ministère ne s’accordent pas, le plus souvent parce qu’il a été rebaptisé.</p>
+)}
+<p class="p-source-territoire">
+  {[
+    colleges.length > 0 && `D’après la carte scolaire des collèges publics, publiée le ${jour(s.carte)} par le ministère de l’Éducation nationale.`,
+    s.lycees.length > 0 && `Les lycées : indices de position sociale des lycées, rentrée ${s.rentree}, et indicateurs de valeur ajoutée des lycées de la DEPP, session ${s.session}.`,
+    `Données lues le ${jour(s.maj)}.`,
+  ].filter(Boolean).join(' ')}
+</p>

@@ -16,6 +16,10 @@ const ACCENTS: Record<string, string> = {
   ECOLE: 'école',
   ELEMENTAIRE: 'élémentaire',
   COLLEGE: 'collège',
+  LYCEE: 'lycée',
+  TECHNOLOGIQUE: 'technologique',
+  POLYVALENT: 'polyvalent',
+  PROFESSIONNEL: 'professionnel',
   PRIVEE: 'privée',
   PRIVE: 'privé',
   PUBLIQUE: 'publique',
@@ -63,4 +67,35 @@ export function nomEcole(brut: string): string {
       .replace(/\b([DL]) (?=[aeiouyhéèAEIOUYHÉÈ])/g, (_, l: string) => `${l.toLowerCase()}’`)
       .replace(/\b([dl])'/g, '$1’');
   return casse(s, true) + (adresse ? ` — ${casse(adresse, false)}` : '');
+}
+
+/** Un lycée : sans le label qui double son nom (« LYCEE X LYCEE DES METIERS DE L HOTELLERIE »). */
+export function nomLycee(brut: string): string {
+  return nomEcole(brut.replace(/^(LYCEE .+?) LYCEE DES METIERS.*$/, '$1')).replace(/^Lycée General(?= |$)/, 'Lycée général');
+}
+
+const MOTS_COURANTS = new Set('lycee college general et technologique polyvalent professionnel prive privee public metiers des de du la le les l d cite scolaire enseignement'.split(' '));
+/** Les mots qui distinguent un établissement, sans son type ni le label « des métiers ». */
+const motsPropres = (nom: string) =>
+  new Set(
+    nom.replace(/(?<=.) lyc[ée]e des m[ée]tiers.*$/i, '').replace(/œ/g, 'oe').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().split(/[^a-z0-9]+/).filter((m) => m && !MOTS_COURANTS.has(m)),
+  );
+
+/** Le Mayet-de-Montagne : Jules Verne est devenu Alice Arteil, l'annuaire ne le sait pas (28 décembre 2026). */
+const NOM_DES_INDICES = new Set(['0030023J']);
+
+/**
+ * Le nom d'un collège ou d'un lycée, d'après deux fichiers du même ministère :
+ * celui des indices (IPS, valeur ajoutée), en capitales sans accents, et
+ * l'annuaire, mieux écrit et le plus souvent plus à jour. Quand ils n'ont pas un
+ * mot en commun, l'un des deux est resté à un ancien nom : on donne les deux,
+ * l'annuaire d'abord, sauf pour un établissement dont on a vérifié le nom.
+ */
+export function nomEtablissement(uai: string, indices: string, annuaire: string): { nom: string; autre: string } {
+  annuaire = annuaire.replace(/c\?ur/g, 'cœur');
+  if (!annuaire) return { nom: nomLycee(indices), autre: '' };
+  const a = motsPropres(annuaire);
+  const i = motsPropres(indices);
+  if (!indices || a.size === 0 || i.size === 0 || [...i].some((m) => a.has(m)) || [...i].join('') === [...a].join('')) return { nom: annuaire, autre: '' };
+  return NOM_DES_INDICES.has(uai) ? { nom: nomLycee(indices), autre: annuaire } : { nom: annuaire, autre: nomLycee(indices) };
 }

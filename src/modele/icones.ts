@@ -182,6 +182,7 @@ const ICONES_BLOCS: Record<string, Record<string, NomIcone>> = {
     defibrillateurs: 'coeur',
     'petite-enfance': 'famille',
     ecoles: 'ecole',
+    'college-lycee': 'ecole',
     cantines: 'couverts',
     alimentation: 'controle',
     sport: 'sport',
