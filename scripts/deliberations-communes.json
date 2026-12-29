@@ -5946,6 +5946,12 @@
   "garder": "/(?!CONVOC|ODJ)[^/]*$",
   "note": "deux fichiers pour le 24 avril 2026",
   "sansLien": [
+   "1683641794-PV-REUNION-CONSEIL-MUNICIPAL-DU-25-NOVEMBRE-2022",
+   "1666075995-PV-REUNION-DU-29-JUILLET-2022",
+   "1683641852-PV-REUNION-DU-CM-DU-27-JANVIER-2023",
+   "1683641906-PV-REUNION-DU-CM-DU-24-FEVRIER-2023",
+   "1712297878-PV-MARS-2024",
+   "1741077490-compte-rendu-janvier-2025",
    "1762241853-COMPTE-RENDU-OCTOBRE-2025",
    "1778160538-COMPTE-RENDU-24-AVRIL-2026",
    "1786432493-COMPTE-RENDU-DU-25-JUIN",
@@ -6050,6 +6056,8 @@
   ],
   "note": "la page des délibérations, une par une, est écartée ; la séance du 8 décembre 2026 attend son procès-verbal",
   "sansLien": [
+   "1772729107-PV-du-CM-du-09-12-2025",
+   "1738246886-PV-seance-du-26112024",
    "1656659490-PV-CM-2022.04-du-18-Mai-2022",
    "1650959841-PV-CM-2022.02-du-27-janvier-2022",
    "1643627048-PV-cm-du-20-01-2022",
@@ -9861,6 +9869,8 @@
   "garder": "/(Proces-verbal|CM\\d-PV)[^/]*$",
   "note": "une page par séance : les séances suivantes auront leur propre adresse, à ajouter",
   "sansLien": [
+   "Proces-verbal-du-CM-du-04-02-2026",
+   "Proces-verbal-du-CM-du-02-04-2026",
    "Proces-verbal-du-conseil-municipal-du-25-06-2026",
    "CM8-PV-du-CM-du-3-novembre-2026"
   ]
@@ -9901,6 +9911,8 @@
   ],
   "garder": "/(?!designation)[^/]*$",
   "sansLien": [
+   "crfevrier",
+   "CRdu2septembre",
    "compterendu16decembre",
    "pv3fevrier",
    "PV23juin2022",
@@ -10989,6 +11001,10 @@
   "garder": "/((signee-)?cr-|compte-rendu-|seance-du-|liste-des-deliberations-(2026-12-02|2025-12-09))[^/]*$",
   "note": "deux listes gardées, pour les séances sans compte rendu (9 décembre 2025, 2 décembre 2026) ; le scan 20260612141206772, non identifié, est écarté",
   "sansLien": [
+   "cr-seance-du-conseil-municipal-du-27-septembre-2022",
+   "cr-seance-du-conseil-municipal-du-03-novembre-2022",
+   "cr-seance-du-conseil-municipal-du-28-mars-2023-1",
+   "cr-seance-du-conseil-municipal-du-28-juin-2023-2",
    "cr-seance-du-conseil-municipal-du-20-septembre-2023",
    "cr-seance-du-conseil-municipal-du-13-decembre-2023",
    "compte-rendu-seance-du-6-novembre-2024",
