@@ -857,7 +857,7 @@ import Synonymes from '../../composants/Synonymes.astro';
       </p>
     )}
 
-    {vie.mairies && <Mairies m={vie.mairies} population={commune.population} delibs={plus.deliberations.length > 0} lues={!!vie.deliberationsLues} />}
+    {vie.mairies && <Mairies code={commune.code} m={vie.mairies} population={commune.population} delibs={plus.deliberations.length > 0} lues={!!vie.deliberationsLues} />}
 
     </section>
 

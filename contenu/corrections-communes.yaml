@@ -1,0 +1,20 @@
+# Ce qu'une mairie a fait corriger sur la page de sa commune.
+#
+# La mairie écrit par /corriger-ma-commune ; rien n'entre ici sans avoir été
+# vérifié — un courriel de l'adresse officielle de la mairie, son site, une
+# délibération. Une entrée :
+#
+#   - commune: "03165"
+#     le: 2026-12-30                 # le jour de la vérification
+#     mairie:                        # ce que l'annuaire de l'administration a de faux
+#       telephone: { avant: "04 70 00 00 00", apres: "04 70 00 00 01" }
+#       horaires: { avant: "…", apres: "du lundi au vendredi de 9h à 12h" }
+#     services:                      # qui rend vraiment un service, par compétence
+#       eau-potable: { qui: commune }          # ou le SIREN d'une structure de la commune
+#
+# `avant` est ce que donnait la source. Quand elle change, la correction ne
+# s'applique plus et `npm run valider` demande de la retirer : la source a été
+# mise à jour, elle reprend la main. La page dit « corrigé d'après la mairie »,
+# avec la date. Champs de `mairie` : telephone, courriel, site, adresse, horaires.
+# Aucune personne nommée, ni de courriel nominatif.
+corrections: []

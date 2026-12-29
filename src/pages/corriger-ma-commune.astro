@@ -1,0 +1,87 @@
+---
+/**
+ * « Vous êtes la mairie ? » : corriger la page de sa commune. Le formulaire
+ * reprend ce que la page affiche (`src/client/corriger-ma-commune.ts`) et
+ * compose un courriel ; rien ne part d'ici. Ce qui est vérifié entre dans
+ * `contenu/corrections-communes.yaml`.
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import { chargerGraphe } from '../modele/graphe.ts';
+
+const contact = chargerGraphe().editeur?.contact ?? '';
+const CHAMPS = [
+  ['telephone', 'Le téléphone', 'tel'],
+  ['courriel', 'Le courriel', 'text'],
+  ['site', 'Le site internet', 'text'],
+  ['adresse', 'L’adresse', 'text'],
+  ['horaires', 'Les horaires d’ouverture', 'text'],
+] as const;
+---
+<Base
+  titre="Vous êtes la mairie ? Corrigez la page de votre commune"
+  description="Un numéro, des horaires, un service mal attribué : une mairie peut faire corriger la page de sa commune. Chaque correction est vérifiée avant d’être publiée."
+  section="chez-moi"
+>
+  <div class="page page--etroite">
+    <p class="badge">Données de chez moi</p>
+    <h1>Vous êtes la mairie&nbsp;? Corrigez la page de votre commune</h1>
+    <p class="resume">
+      Un numéro qui a changé, des horaires, un service que la commune n’exerce plus&nbsp;: dites ce qui est juste. Nous
+      vérifions chaque correction avant de la publier.
+    </p>
+    <ChampCommune id="mc-champ" etiquette="Votre commune, ou son code postal" />
+    <p class="pres-etat" id="mc-etat" role="status"></p>
+    <form id="mc-formulaire" class="mc" data-contact={contact} hidden>
+      <fieldset>
+        <legend>La mairie</legend>
+        <p class="v-nature">Remplissez seulement ce qui est faux.</p>
+        {CHAMPS.map(([id, nom, type]) => (
+          <div class="mc-champ">
+            <label for={`mc-${id}`}>{nom}</label>
+            <p class="v-nature" id={`mc-${id}-affiche`}></p>
+            <input id={`mc-${id}`} type={type} autocomplete="off" aria-describedby={`mc-${id}-affiche`} placeholder="Ce qui est juste" />
+          </div>
+        ))}
+        <p class="mc-annuaire" id="mc-annuaire" hidden>
+          Ces coordonnées viennent de l’annuaire de l’administration. En le mettant à jour, vous corrigez aussi
+          service-public.gouv.fr et les autres sites qui le reprennent&nbsp;:
+          <a id="mc-annuaire-lien" href="https://lannuaire.service-public.gouv.fr/" target="_blank" rel="noopener">la fiche de la mairie</a>,
+          tout en bas, «&nbsp;Mettre cette page à jour&nbsp;».
+        </p>
+      </fieldset>
+      <fieldset>
+        <legend>Un service</legend>
+        <div class="mc-champ">
+          <label for="mc-service">Lequel est mal attribué&nbsp;?</label>
+          <select id="mc-service" aria-describedby="mc-service-affiche"><option value="">Aucun</option></select>
+          <p class="v-nature" id="mc-service-affiche"></p>
+        </div>
+        <div class="mc-champ">
+          <label for="mc-qui">Qui s’en occupe vraiment</label>
+          <input id="mc-qui" type="text" autocomplete="off" placeholder="La commune, le syndicat…" />
+        </div>
+      </fieldset>
+      <div class="mc-champ">
+        <label for="mc-autre">Autre chose, ou un document qui le confirme</label>
+        <textarea id="mc-autre" rows="4" placeholder="La délibération du…, une page de votre site…"></textarea>
+      </div>
+      <p class="fiche-actions">
+        <a class="bouton" id="mc-envoyer" href={`mailto:${contact}`}>Préparer le courriel</a>
+        <button type="button" id="mc-copier">Copier le texte</button>
+        <span class="v-nature" id="mc-copie" role="status"></span>
+      </p>
+      <p class="mesure">
+        Votre messagerie s’ouvre avec le texte déjà écrit, à relire avant l’envoi. Envoyez-le <strong>depuis l’adresse
+        officielle de la mairie</strong>&nbsp;: c’est ce qui nous permet de vérifier. Sans messagerie sur ce poste, copiez
+        le texte et adressez-le à {contact}. Rien n’est enregistré sur ce site.
+      </p>
+    </form>
+    <p class="mesure">
+      Vous n’êtes pas la mairie&nbsp;? <a href="/signaler">Signalez une erreur ici</a>.
+    </p>
+  </div>
+</Base>
+<script>
+  import '../client/corriger-ma-commune.ts';
+</script>

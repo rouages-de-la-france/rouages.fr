@@ -1,0 +1,62 @@
+---
+/**
+ * Les situations de « Qui appeler ? » et de « J'emménage », rangées par groupe.
+ * `src/client/qui-appeler.ts` remplit chaque carte pour la commune choisie, et
+ * en tire la feuille à imprimer (`#qa-feuille`).
+ */
+import { chargerGraphe } from '../modele/graphe.ts';
+import type { Probleme } from '../modele/problemes.ts';
+
+interface Props {
+  groupes: Record<string, string>;
+  situations: Probleme[];
+}
+const g = chargerGraphe();
+const typographier = (t: string) => t.replace(/'/g, '’');
+const groupes = Object.entries(Astro.props.groupes).map(([id, nom]) => ({ id, nom, liste: Astro.props.situations.filter((p) => p.groupe === id) }));
+const appel = (t: string) => `tel:${t.replace(/\D/g, '')}`;
+const jour = new Date().toISOString().slice(0, 10);
+---
+<p class="fiche-actions" id="qa-actions" hidden>
+  <button type="button" id="qa-imprimer">Imprimer sur une page</button>
+</p>
+<nav class="qa-sommaire" aria-label="Les situations">
+  <ul>{groupes.map((x) => <li><a href={`#qa-${x.id}`}>{x.nom}</a></li>)}</ul>
+</nav>
+{groupes.map((x) => (
+  <section id={`qa-${x.id}`} aria-labelledby={`qa-${x.id}-titre`}>
+    <h2 class="badge" id={`qa-${x.id}-titre`}>{x.nom}</h2>
+    {x.liste.map((p) => (
+      <article class="qa-carte" id={p.id} data-qui={p.qui} data-sauf={p.numero?.sauf?.join(',')} data-bloc={p.bloc?.id}>
+        <h3>{typographier(p.nom)}</h3>
+        {p.numero && (
+          <p class="qa-numero" data-numero={p.numero.tel}>
+            {p.numero.tel.includes('{dep}') ? <strong>{p.numero.tel.replace('{dep}', 'suivi du numéro du département')}</strong> : <a href={appel(p.numero.tel)}>{p.numero.tel}</a>}
+            <span>{typographier(p.numero.dit)}</span>
+          </p>
+        )}
+        {p.qui !== 'numero' && <p class="qa-qui">{typographier(p.defaut)}.</p>}
+        {p.aussi && <p>{typographier(p.aussi)}</p>}
+        {p.jusqu_au && jour <= p.jusqu_au.date && <p><strong>{typographier(p.jusqu_au.dit)}</strong></p>}
+        {(p.liens || p.bloc || p.departement || g.competences.has(p.qui)) && (
+          <p class="qa-liens">
+            {p.departement && <a class="qa-dep" href="/chez-moi">Joindre le département</a>}
+            {p.bloc && <a class="qa-bloc" href="/communes" hidden>{typographier(p.bloc.texte)}</a>}
+            {(p.liens ?? []).map((l) => <a href={l.lien} {...(l.lien.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{typographier(l.texte)}</a>)}
+            {g.competences.has(p.qui) && <a href={`/n/${p.qui}`}>{`Comprendre : ${g.competences.get(p.qui)!.nom}`}</a>}
+          </p>
+        )}
+        {p.sources && (
+          <p class="qa-sources">
+            {p.sources.length > 1 ? 'Sources : ' : 'Source : '}
+            {p.sources.map((s, i) => <>{i > 0 && ' ; '}<a href={g.sources.get(s)!.url} target="_blank" rel="noopener">{typographier(g.sources.get(s)!.titre)}</a></>)}.
+          </p>
+        )}
+      </article>
+    ))}
+  </section>
+))}
+<article class="fiche fiche--papier" id="qa-feuille" aria-hidden="true"></article>
+<script>
+  import '../client/qui-appeler.ts';
+</script>

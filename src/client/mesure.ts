@@ -16,6 +16,7 @@ export type Evenement =
   | 'carte-recherche'
   | 'signalement-issue'
   | 'signalement-courriel'
+  | 'correction-mairie'
   | `resultat-${string}`;
 
 interface Umami {

@@ -15,7 +15,10 @@ import { ATTENTE_EDITEUR } from '../src/modele/schemas.ts';
 import { nommeUnePersonne } from '../src/modele/civilites.ts';
 import { aidesDeCommune, aidesLocales, controlerAidesLocales } from '../src/modele/aides-locales.ts';
 import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
-import { controlerProblemes } from '../src/modele/problemes.ts';
+import { controlerCorrections, correctionsCommunes } from '../src/modele/corrections-communes.ts';
+import { communes, verdictsCommune } from '../src/modele/territoires.ts';
+import { annuaireDeLaMairie } from '../src/modele/fiche-vie.ts';
+import { controlerProblemes, etapesEmmenager, problemes } from '../src/modele/problemes.ts';
 import { controlerNouveautes, idsRetires } from '../src/modele/nouveautes.ts';
 import { execFileSync } from 'node:child_process';
 import { controlerSynonymes } from '../src/modele/synonymes-du-site.ts';
@@ -77,6 +80,7 @@ for (const s of g.surveillances.values()) {
     erreurs.push(`surveillance « ${s.id} » sous ${s.licence === 'odbl' ? 'ODbL' : 'CC BY-SA'} sans la liste des fichiers qui en dérivent (champ fichiers)`);
   }
 }
+for (const p of [...problemes(), ...etapesEmmenager()]) recolter(p.sources ?? []);
 for (const id of g.sources.keys()) {
   if (!citees.has(id)) avertissements.push(`page de référence « ${id} » déclarée mais liée depuis aucun nœud`);
 }
@@ -457,6 +461,18 @@ erreurs.push(...controlerSynonymes());
 erreurs.push(...controlerSujets());
 // « J'ai un problème, qui appeler ? » (`contenu/problemes.yaml`).
 erreurs.push(...controlerProblemes());
+// Ce que les mairies ont fait corriger (`contenu/corrections-communes.yaml`).
+{
+  const parCode = new Map(communes().map((c) => [c.code, c]));
+  const r = controlerCorrections(
+    [...correctionsCommunes().values()],
+    (code) => (parCode.has(code) ? annuaireDeLaMairie(parCode.get(code)!) : undefined),
+    new Set(construireReseau().noeuds.filter((n) => n.banatic?.length).map((n) => n.id)),
+    (code) => new Set(verdictsCommune(parCode.get(code)!, [])?.structures.map((s) => s.siren)),
+  );
+  erreurs.push(...r.erreurs);
+  avertissements.push(...r.avertissements);
+}
 
 /* ------------------------------------------------------------------ *
  * Les aides locales à la rénovation (`contenu/aides-locales.yaml`) :

@@ -38,6 +38,7 @@ const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b
     <h3 id="questions-titre" class="c-questions-titre">Vous cherchez…</h3>
     <ul>
       <li><a href={`/qui-appeler?c=${code}`}>Un problème, qui appeler ?</a></li>
+      <li><a href={`/j-emmenage?c=${code}`}>J’emménage, que faire ?</a></li>
       {liens.map(([q, id]) => (
         <li><a href={`#${id}`}>{q}</a></li>
       ))}

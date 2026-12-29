@@ -10,6 +10,7 @@
  * la main : des parts, des rapports, jamais un agrégat que la source ne
  * publie pas.
  */
+import { champsCorriges, correctionsCommunes, type ChampMairie, type DitDeLaMairie } from './corrections-communes.ts';
 import { national, parDepartement, type CommuneFiche } from './fiche-commune.ts';
 import { communes, intercommunalites } from './territoires.ts';
 import { leaderDe, type LeaderCommune } from './leader.ts';
@@ -195,7 +196,8 @@ type ProjetEurope = [
 ];
 const europeDep = parDepartement<EuropeDep>('europe');
 const europe21Dep = parDepartement<EuropeDep>('europe21');
-type MairiesDep = { maj: string; c: Record<string, [string, string, string, string, string, number | null, number | null, string, string, string, ([string, string, 'page' | 'ios' | 'android' | 'site'][])?][]> };
+type LigneMairie = [string, string, string, string, string, number | null, number | null, string, string, string, ([string, string, 'page' | 'ios' | 'android' | 'site'][])?];
+type MairiesDep = { maj: string; c: Record<string, LigneMairie[]> };
 const mairiesDep = parDepartement<MairiesDep>('mairies');
 type SolsPolluesDep = {
   maj: string;
@@ -920,6 +922,8 @@ export interface Mairies {
     applis: { nom: string; url: string; nature: 'page' | 'ios' | 'android' | 'site' }[];
   }[];
   maj: string;
+  /** Ce que la mairie a fait corriger sur la première, et quand on l'a vérifié (`corrections-communes.ts`). */
+  corrige: { champs: ChampMairie[]; le: string } | null;
 }
 
 /** Les installations classées ; aucune est une réponse. */
@@ -1132,6 +1136,8 @@ export interface ManqueDeliberations {
   morts: number;
   illisibles: number;
   longs: number;
+  /** Documents en ligne que Rouages.fr n'a pas encore lus. */
+  aLire?: number;
   /** Documents lus, dont la date de séance n'est pas sûre : leurs délibérations ne sont pas affichées. */
   sansDate: number;
   /** Une phrase par document incomplet, écrite à la relecture. */
@@ -1954,12 +1960,29 @@ function periodeEurope(d: EuropeDep, code: string): EuropePeriode {
  */
 const secondaire = (nom: string) => Number(/arrondissement|d[ée]l[ée]guée|annexe/i.test(nom));
 
+const RANG_CHAMP = { site: 1, telephone: 2, courriel: 3, adresse: 4, horaires: 7 } as const satisfies Record<ChampMairie, number>;
+const ditDeLaMairie = (l: LigneMairie) => Object.fromEntries(Object.entries(RANG_CHAMP).map(([k, i]) => [k, l[i]])) as DitDeLaMairie;
+
+/** Ce que l'annuaire dit de la mairie principale, sans correction : pour `npm run valider`. */
+export function annuaireDeLaMairie(c: { code: string; dep: string }): DitDeLaMairie | null {
+  const l = mairiesDep.get(c.dep)?.c[c.code];
+  return l?.length ? ditDeLaMairie([...l].sort((a, b) => secondaire(a[0]) - secondaire(b[0]))[0]) : null;
+}
+
 function mairies(c: CommuneFiche): Mairies | null {
   const d = mairiesDep.get(c.dep);
   const l = d?.c[c.code];
   if (!d || !l || l.length === 0) return null;
+  const lues = [...l].sort((a, b) => secondaire(a[0]) - secondaire(b[0]));
+  // Ce que la mairie a fait corriger, tant que l'annuaire dit encore ce qui était faux.
+  const correction = correctionsCommunes().get(c.code);
+  const [premiere, ...autres] = lues;
+  const corriges = champsCorriges(correction, ditDeLaMairie(premiere));
+  const corrigee: LigneMairie = [...premiere];
+  for (const [k, i] of Object.entries(RANG_CHAMP) as [ChampMairie, 1 | 2 | 3 | 4 | 7][]) corrigee[i] = corriges[k] ?? corrigee[i];
   return {
-    liste: [...l].sort((a, b) => secondaire(a[0]) - secondaire(b[0])).map(([nom, site, telephone, courriel, adresse, lat, lon, horaires, precision, fiche, applis]) => ({
+    corrige: Object.keys(corriges).length > 0 ? { champs: Object.keys(corriges) as ChampMairie[], le: correction!.le } : null,
+    liste: [corrigee, ...autres].map(([nom, site, telephone, courriel, adresse, lat, lon, horaires, precision, fiche, applis]) => ({
       nom,
       site: site || null,
       telephone: telephone || null,

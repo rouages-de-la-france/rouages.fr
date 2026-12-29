@@ -29,6 +29,10 @@ on:
         description: "Tout renvoyer, sans se fier au manifeste du serveur"
         type: boolean
         default: false
+      archive:
+        description: "Envoyer chaque lot en une archive, déballée sur le serveur"
+        type: boolean
+        default: false
 
 concurrency:
   group: deploiement
@@ -98,6 +102,9 @@ jobs:
           RACINE: ${{ secrets.FTP_RACINE }}
           SIMULATION: ${{ inputs.simulation }}
           COMPLET: ${{ inputs.complet }}
+          # Pour l'adopter à chaque mise en ligne : la variable du dépôt
+          # DEPLOI_ARCHIVE à « oui ». Voir docs/06-stack-technique.md.
+          ARCHIVE: ${{ (inputs.archive || vars.DEPLOI_ARCHIVE == 'oui') && 'oui' || 'non' }}
         run: |
           set -euo pipefail
           debut=$(date +%s)
@@ -285,7 +292,18 @@ jobs:
                   break
                 fi
                 echo "Lot ${lot##*/} ($(find "$lot" -type f | wc -l) fichiers)."
-                if ! envoyer "--parallel=8" "$lot"; then
+                # Au premier refus de l'archive, tout le reste part par FTP.
+                if [ "$ARCHIVE" = "oui" ] && [ -z "$simuler" ] && [ -n "$effacer" ]; then
+                  if REGLAGES="$reglages" RACINE="$RACINE" bash scripts/livrer-archive.sh "$lot"; then
+                    livre=oui
+                  else
+                    livre=non
+                    ARCHIVE=non
+                  fi
+                else
+                  livre=non
+                fi
+                if [ "$livre" = "non" ] && ! envoyer "--parallel=8" "$lot"; then
                   echo "::warning::des fichiers de ${lot##*/} n'ont pas été reçus — seconde passe sur ceux-là."
                   envoyer "--parallel=2 --ignore-time" "$lot"
                 fi

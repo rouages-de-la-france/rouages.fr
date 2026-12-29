@@ -51,6 +51,8 @@ noeuds:
 
 sujets:
   - { nom: "J’ai un problème, qui appeler ?", mots: [probleme, signaler un probleme, urgence, reclamation, plainte, qui appeler, numero utile], lien: /qui-appeler }
+  - { nom: "J’emménage : que faire en arrivant dans une commune", mots: [emmenager, j emmenage, demenager, nouvel habitant, s installer], lien: /j-emmenage }
+  - { nom: "Vous êtes la mairie ? Corriger la page de votre commune", mots: [corriger, corriger ma commune, mairie], lien: /corriger-ma-commune }
   # --- les rubriques de la page d'une commune ---
   - { nom: "La mairie : téléphone et horaires", mots: [mairie, hotel de ville, secretariat de mairie, telephone de la mairie, horaires de la mairie], bloc: mairie }
   - { nom: "Le maire et le conseil municipal", mots: [maire, adjoint, conseiller municipal, elu, conseil municipal], bloc: elus }

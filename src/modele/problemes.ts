@@ -1,9 +1,10 @@
 /**
- * « J'ai un problème, qui appeler ? » : les situations de `contenu/problemes.yaml`.
- * La page `/qui-appeler` les range ; `src/client/qui-appeler.ts` y met le
- * service et le numéro de la commune choisie, lus sur sa page.
+ * Deux pages qui partent d'une situation : « J'ai un problème, qui appeler ? »
+ * (`contenu/problemes.yaml`, `/qui-appeler`) et « J'emménage »
+ * (`contenu/emmenager.yaml`, `/j-emmenage`). `src/client/qui-appeler.ts` y met
+ * le service et le numéro de la commune choisie, lus sur sa page.
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from 'yaml';
 import { nommeUnePersonne } from './civilites.ts';
@@ -20,41 +21,66 @@ export const GROUPES = {
   ecole: 'L’école',
 } as const;
 
+export const GROUPES_EMMENAGER = {
+  avant: 'Avant d’arriver',
+  arrivee: 'En arrivant',
+  enfants: 'Les enfants',
+  maison: 'La maison',
+  sante: 'Le quotidien',
+} as const;
+
 export interface Probleme {
   id: string;
   nom: string;
-  groupe: keyof typeof GROUPES;
-  /** `mairie`, `numero`, ou l'identifiant d'une compétence. */
+  groupe: string;
+  /** `mairie`, `numero`, `aucun` (la réponse est la même partout), ou l'identifiant d'une compétence. */
   qui: string;
   defaut: string;
   numero?: { tel: string; dit: string; sauf?: string[] };
   aussi?: string;
   departement?: boolean;
   liens?: { texte: string; lien: string }[];
+  /** Un bloc de la page de la commune, proposé une fois la commune choisie. */
+  bloc?: { id: string; texte: string };
+  /** Une phrase qui ne vaut que jusqu'à une date : elle disparaît ensuite. */
+  jusqu_au?: { date: string; dit: string };
   mots: string[];
   sources?: string[];
 }
 
-let cache: Probleme[] | undefined;
-export function problemes(racine = process.cwd()): Probleme[] {
-  return (cache ??= (parse(readFileSync(join(racine, 'contenu', 'problemes.yaml'), 'utf8')) as { problemes: Probleme[] }).problemes);
+const cache = new Map<string, Probleme[]>();
+function lire(racine: string, fichier: string, cle: string): Probleme[] {
+  const f = join(racine, 'contenu', fichier);
+  if (!cache.has(f)) cache.set(f, (parse(readFileSync(f, 'utf8')) as Record<string, Probleme[]>)[cle]);
+  return cache.get(f)!;
 }
+export const problemes = (racine = process.cwd()) => lire(racine, 'problemes.yaml', 'problemes');
+export const etapesEmmenager = (racine = process.cwd()) => lire(racine, 'emmenager.yaml', 'etapes');
 
 /** Ce que `npm run valider` refuse. */
 export function controlerProblemes(racine = process.cwd()): string[] {
+  return [
+    ...controler(racine, 'problemes.yaml', problemes(racine), GROUPES),
+    ...controler(racine, 'emmenager.yaml', etapesEmmenager(racine), GROUPES_EMMENAGER),
+  ];
+}
+
+function controler(racine: string, fichier: string, liste: Probleme[], groupes: Record<string, string>): string[] {
   const erreurs: string[] = [];
   const g = chargerGraphe();
   const fiches = new Set(construireReseau(g).noeuds.map((n) => n.id));
   const vus = new Set<string>();
-  for (const p of problemes(racine)) {
-    const err = (m: string) => erreurs.push(`contenu/problemes.yaml → ${p.id} : ${m}`);
+  const dossier = join(racine, 'src', 'composants', 'commune');
+  const blocs = [join(racine, 'src', 'pages', 'commune', '[code].astro'), ...readdirSync(dossier).map((f) => join(dossier, f))].map((f) => readFileSync(f, 'utf8')).join('\n');
+  for (const p of liste) {
+    const err = (m: string) => erreurs.push(`contenu/${fichier} → ${p.id} : ${m}`);
     if (!/^[a-z][a-z-]*$/.test(p.id ?? '')) err('identifiant invalide');
     if (vus.has(p.id)) err('identifiant en double');
     vus.add(p.id);
     if (!p.nom || !p.defaut) err('« nom » et « defaut » sont requis');
-    if (!(p.groupe in GROUPES)) err(`groupe « ${p.groupe} » inconnu`);
+    if (!(p.groupe in groupes)) err(`groupe « ${p.groupe} » inconnu`);
     const competence = g.competences.has(p.qui);
-    if (!competence && p.qui !== 'mairie' && p.qui !== 'numero') err(`« ${p.qui} » n'est ni « mairie », ni « numero », ni une compétence du réseau`);
+    if (!competence && !['mairie', 'numero', 'aucun'].includes(p.qui)) err(`« ${p.qui} » n'est ni « mairie », ni « numero », ni « aucun », ni une compétence du réseau`);
     // Seules les compétences suivies par BANATIC ont leur ligne sur la page d'une commune.
     if (competence && !construireReseau(g).noeuds.find((n) => n.id === p.qui)?.banatic?.length) err(`la page d'une commune ne dit pas qui exerce « ${p.qui} »`);
     if ((p.qui === 'numero') !== !!p.numero) err('« numero » va avec `qui: numero`, et seulement avec lui');
@@ -64,9 +90,11 @@ export function controlerProblemes(racine = process.cwd()): string[] {
     for (const l of p.liens ?? []) {
       if (l.lien.startsWith('/n/') ? !fiches.has(l.lien.slice(3)) : l.lien.startsWith('/') ? !existsSync(join(racine, 'src', 'pages', `${l.lien.slice(1)}.astro`)) : !l.lien.startsWith('https://')) err(`lien ${l.lien} sans page`);
     }
+    if (p.jusqu_au && !/^\d{4}-\d{2}-\d{2}$/.test(String(p.jusqu_au.date))) err('« jusqu_au.date » s’écrit entre guillemets, AAAA-MM-JJ');
+    if (p.bloc && !blocs.includes(`id="${p.bloc.id}"`) && !blocs.includes(`bloc="${p.bloc.id}"`)) err(`la page d'une commune n'a pas de bloc « ${p.bloc.id} »`);
     if (!p.mots?.length) err('au moins un mot de recherche');
     for (const m of p.mots ?? []) if (plierMot(m) !== m || /[^a-z0-9 ]/.test(m)) err(`« ${m} » s'écrit sans accents, majuscules, apostrophes ni traits d'union`);
-    if (nommeUnePersonne([p.nom, p.defaut, p.aussi ?? ''].join(' '))) err('nomme une personne');
+    if (nommeUnePersonne([p.nom, p.defaut, p.aussi ?? '', p.jusqu_au?.dit ?? ''].join(' '))) err('nomme une personne');
   }
   return erreurs;
 }
