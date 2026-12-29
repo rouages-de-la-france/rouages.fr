@@ -1733,6 +1733,7 @@
   ],
   "garder": "/(?!cr_|pv_du_cm_du_28_05_2024_0)[^/]*$",
   "sansLien": [
+   "pv_du_cm_du_03_decembre_2019_modifie",
    "pv-du-cm-du-28.09.2021",
    "compte_rendu_du_23_novembre_2021",
    "22_09_2020_0",
@@ -6444,7 +6445,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(convocation))[^/]*$"
+  "garder": "/(?![^/]*(convocation))[^/]*$",
+  "sansLien": [
+   "CM-COMPTE-RENDU-2026-09-19"
+  ]
  },
  "43186": {
   "site": "http://www.saintfront43.fr/",
@@ -9932,6 +9936,12 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "CM_PV_20260602",
+   "CM_PV_20250519-1",
+   "CM-Mai-2024",
+   "CM_PV_20250908-1"
   ]
  },
  "69057": {
@@ -10170,7 +10180,10 @@
   "quoi": [
    "les documents des conseils municipaux de 2026"
   ],
-  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 11 fichiers ; la page « délibérations 2026 » (62 fichiers, sans doute une par une) est écartée"
+  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, 11 fichiers ; la page « délibérations 2026 » (62 fichiers, sans doute une par une) est écartée",
+  "sansLien": [
+   "4ddbc3534d20601e0772ea64ca0a442aa25e9715"
+  ]
  },
  "69086": {
   "site": "https://fleurieuxsurlarbresle.fr/fr/",
