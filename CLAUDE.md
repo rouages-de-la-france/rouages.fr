@@ -64,7 +64,7 @@ npm run relecture-autorisations  réécrit la fiche de relecture du praticien (d
 npm run verifier-parcelle    le test d'appartenance de la lecture du PLU, sans réseau
 npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (docs/11-…), en lisant le Géoportail
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
-npm run verifier-accessibilite  axe-core sur trente-neuf pages du build, en clair, en sombre et à 390 px
+npm run verifier-accessibilite  axe-core sur quarante et une pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)
@@ -73,7 +73,7 @@ npm run veille               l'état des sources surveillées
 npm run territoires -- --cache   réingère tout en réutilisant les gros fichiers
 npx tsx scripts/contacts-emettre.ts  téléphone, horaires et site des intercommunalités, départements et régions ; ceux des syndicats, déclarés à BANATIC et confrontés à leurs avis de marché (BOAMP)
 npx tsx scripts/eau-emettre.ts   le service d'eau de chaque commune et son prix (SISPEA)
-npx tsx scripts/secondaire-emettre.ts  le collège de secteur de chaque commune, l'IPS et les résultats au bac des lycées
+npx tsx scripts/secondaire-emettre.ts  le collège de secteur de chaque commune, rue par rue quand elle est partagée, l’IPS et les résultats au bac des lycées, les plus proches
 npx tsx scripts/dechets-collecte-emettre.ts  qui ramasse les ordures dans chaque commune (SINOE, ADEME)
 npx tsx scripts/mobilite-emettre.ts  qui organise les transports de chaque commune (liste des AOM, Cerema)
 npx tsx scripts/comptes-emettre.ts  les comptes seuls (communes, départements, régions)

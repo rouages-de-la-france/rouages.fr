@@ -629,6 +629,11 @@ sigles:
     developpe: "Direction de l'animation de la recherche, des études et des statistiques"
     definition: "Le service statistique du ministère du Travail : il publie avec France Travail les chiffres des demandeurs d'emploi inscrits."
     liens: [od-dares-inscrits]
+  - id: sigle-cfe
+    sigle: CFE
+    developpe: "Cotisation foncière des entreprises"
+    definition: "L'impôt local que paie chaque entreprise sur les locaux qu'elle occupe, même quand elle travaille à domicile : son taux change d'une commune à l'autre."
+    liens: [esp-cfe]
   - id: sigle-depp
     sigle: DEPP
     developpe: "Direction de l'évaluation, de la prospective et de la performance"

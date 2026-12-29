@@ -52,12 +52,47 @@ const voies: { titre: string; lignes: { nom: string; secteur: string; autre?: st
   <p class="mesure">{`Le collège public de secteur dépend de la rue : ${colleges.length} collèges se partagent la commune.`}</p>
 )}
 {colleges.length > 0 && !s.entier && (
-  <p class="mesure"><a href={CARTE} target="_blank" rel="noopener">Chercher votre rue dans la carte scolaire</a>, ou demandez au département, qui fixe les secteurs.</p>
+  s.rues ? (
+    <>
+      <div class="cr-adresse" data-commune={code} hidden>
+        <div class="cm-champ cm-champ--page cr-rue">
+          <label for="cr-rue">Le collège de votre rue</label>
+          <input id="cr-rue" type="search" placeholder="Le nom de la rue" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cr-rue-liste" />
+          <ul id="cr-rue-liste" class="cm-liste" role="listbox" aria-label="Rues trouvées"></ul>
+        </div>
+        <div class="cm-champ cm-champ--page cr-numero">
+          <label for="cr-numero">Numéro</label>
+          <input id="cr-numero" type="text" inputmode="numeric" autocomplete="off" />
+        </div>
+        <div class="cr-reponse" role="status"></div>
+        <p class="mesure">Votre adresse reste dans votre navigateur&nbsp;: elle n’est ni envoyée, ni gardée. Le département, qui fixe les secteurs, a le dernier mot.</p>
+      </div>
+      <noscript><p class="mesure"><a href={CARTE} target="_blank" rel="noopener">Chercher votre rue dans la carte scolaire</a>, ou demandez au département, qui fixe les secteurs.</p></noscript>
+      <script>
+        import '../../client/college-rues.ts';
+      </script>
+    </>
+  ) : (
+    <p class="mesure"><a href={CARTE} target="_blank" rel="noopener">Chercher votre rue dans la carte scolaire</a>, ou demandez au département, qui fixe les secteurs.</p>
+  )
 )}
 {colleges.length === 0 && (
   <p class="mesure">La carte scolaire publiée par le ministère ne dit pas de quel collège relève la commune. Le département, qui fixe les secteurs, peut le dire.</p>
 )}
 {colleges.length > 1 && s.entier && <p class="mesure">Le département, qui fixe les secteurs, peut dire lequel vaut pour votre adresse.</p>}
+{s.proches.length > 0 && (
+  <>
+    <p class="mesure">{s.lycees.length > 0 ? 'Pas de lycée public dans la commune' : 'Pas de lycée dans la commune'}. Les plus proches, à vol d’oiseau depuis son centre&nbsp;:</p>
+    <ul>
+      {s.proches.map((x) => (
+        <li>
+          <a href={`/commune/${x.commune}#college-lycee`}>{typographier(x.nom)}</a>{ditAutrement(x)}, {aLieu(x.communeNom)}, {x.km < 1 ? 'à moins d’un kilomètre' : `à ${x.km} km`}{` — ${x.secteur}, ${x.voies}`}
+        </li>
+      ))}
+    </ul>
+    <p class="p-strate">Ce ne sont pas des lycées de secteur&nbsp;: l’académie fixe le vôtre. Deux lycées publics généraux ou technologiques, un professionnel et un privé au plus sont cités. Les lycées agricoles et maritimes n’y sont pas.</p>
+  </>
+)}
 {s.lycees.length > LIMITE && avecIps.length > 0 && (
   <p class="mesure">
     {`${s.lycees.length} lycées, d’un indice de position sociale de ${n(avecIps[0].ips)} (${typographier(avecIps[0].nom)}) à ${n(avecIps.at(-1)!.ips)} (${typographier(avecIps.at(-1)!.nom)}), rentrée ${s.rentree}. `}
@@ -123,6 +158,7 @@ const voies: { titre: string; lignes: { nom: string; secteur: string; autre?: st
 <p class="p-source-territoire">
   {[
     colleges.length > 0 && `D’après la carte scolaire des collèges publics, publiée le ${jour(s.carte)} par le ministère de l’Éducation nationale.`,
+    s.proches.length > 0 && `Les lycées des environs : annuaire de l’éducation, d’après leurs coordonnées.`,
     s.lycees.length > 0 && `Les lycées : indices de position sociale des lycées, rentrée ${s.rentree}, et indicateurs de valeur ajoutée des lycées de la DEPP, session ${s.session}.`,
     `Données lues le ${jour(s.maj)}.`,
   ].filter(Boolean).join(' ')}

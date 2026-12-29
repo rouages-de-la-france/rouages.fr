@@ -1,0 +1,142 @@
+# « Je monte mon activité » — la page /je-monte-mon-activite : ouvrir un
+# commerce, un atelier, un restaurant dans une commune, et à qui s'adresser.
+# Mêmes champs que `emmenager.yaml`. Les règles ont été lues sur
+# entreprendre.service-public.gouv.fr le 29 décembre 2026.
+etapes:
+  - id: deja-sur-place
+    nom: Ce qui existe déjà autour
+    groupe: preparer
+    qui: aucun
+    defaut: Les entreprises de la commune, d'après le répertoire Sirene, et les commerces des environs
+    bloc: { id: entreprises, texte: "Les entreprises de la commune" }
+    liens: [{ texte: "Le commerce ou l'artisan le plus proche", lien: /le-plus-proche }]
+    mots: [etude de marche, concurrence, monter mon activite, ouvrir un commerce]
+    sources: [od-sirene-ods]
+  - id: se-faire-aider
+    nom: Se faire accompagner
+    groupe: preparer
+    qui: aucun
+    defaut: La chambre de commerce et d'industrie (CCI), ou la chambre de métiers et de l'artisanat (CMA) pour un artisan
+    aussi: Des structures permettent aussi de tester le projet avant de créer l'entreprise.
+    liens: [{ texte: "Trouver un accompagnement", lien: "https://entreprendre.service-public.gouv.fr/vosdroits/F35939" }]
+    mots: [cci, cma, chambre de commerce, chambre de metiers, accompagnement creation d entreprise]
+    sources: [esp-ouvrir-commerce, esp-accompagnement]
+  - id: developpement
+    nom: Le service économique, les zones d'activité
+    groupe: preparer
+    qui: developpement-economique
+    defaut: L'intercommunalité, qui gère les zones d'activité
+    aussi: Dites-lui votre projet, la surface qu'il vous faut et votre calendrier.
+    bloc: { id: zones-activite, texte: "Les zones d'activité de la commune" }
+    mots: [terrain pour une entreprise, zone d activite, local d activite]
+    sources: [cgct-l5214-16]
+  - id: aides
+    nom: Les aides et les exonérations
+    groupe: preparer
+    qui: aucun
+    defaut: La région décide des aides aux entreprises, et le zonage de la commune ouvre droit, ou non, à des exonérations d'impôts
+    bloc: { id: zonages, texte: "Les zonages de la commune" }
+    mots: [aide a la creation d entreprise, exoneration, zone franche, france ruralites revitalisation]
+    sources: [cgct-l1511-2, od-frr]
+  - id: urbanisme
+    nom: Transformer un local, changer la vitrine
+    groupe: local
+    qui: delivrance-autorisation-urbanisme
+    defaut: La mairie, où se dépose la demande d'autorisation
+    aussi: Vérifiez avant de signer un bail que le plan local d'urbanisme admet votre activité à cette adresse.
+    bloc: { id: urbanisme, texte: "Les règles d'urbanisme de la commune" }
+    liens: [{ texte: "Quels travaux demandent une autorisation", lien: /simulateurs/autorisation }]
+    mots: [changement de destination, local commercial, devanture, vitrine]
+    sources: [esp-devanture]
+  - id: recevoir-du-public
+    nom: Recevoir du public
+    groupe: local
+    qui: mairie
+    defaut: La mairie, qui autorise l'ouverture après des travaux ou une fermeture de plus de dix mois
+    aussi: Le local doit être accessible aux personnes handicapées et respecter la sécurité incendie. Parlez-en avant les travaux.
+    mots: [erp, etablissement recevant du public, accessibilite d un commerce, securite incendie]
+    sources: [esp-erp-ouverture, esp-ouvrir-commerce]
+  - id: enseigne
+    nom: Poser une enseigne
+    groupe: local
+    qui: mairie
+    defaut: La mairie, avant de la commander
+    aussi: Une autorisation est obligatoire près d'un monument historique, ou quand la commune a un règlement local de publicité.
+    bloc: { id: monuments, texte: "Les monuments de la commune" }
+    mots: [enseigne de magasin, reglement local de publicite]
+    sources: [esp-devanture]
+  - id: terrasse
+    nom: Une terrasse, un étalage, un camion
+    groupe: local
+    qui: mairie
+    defaut: La mairie, ou la préfecture sur certains grands axes
+    aussi: L'autorisation se paie. Sans réponse au bout de deux mois, elle est refusée.
+    mots: [terrasse de cafe, food truck, etalage, occupation du domaine public]
+    sources: [esp-domaine-public]
+  - id: marche
+    nom: Vendre sur le marché
+    groupe: local
+    qui: mairie
+    defaut: La mairie, qui attribue les emplacements
+    aussi: Hors de votre commune, il faut en général la carte de commerçant ambulant, qui se demande à la CCI ou à la CMA.
+    mots: [place de marche, commercant ambulant, carte de commercant ambulant]
+    sources: [esp-marche, esp-ambulant]
+  - id: bar-restaurant
+    nom: Un bar, un restaurant
+    groupe: local
+    qui: mairie
+    defaut: La mairie, à qui le déclarer au moins quinze jours avant l'ouverture
+    aussi: Pour servir de l'alcool sur place, il faut une licence et un permis d'exploitation, donné après une formation. Si vous préparez de la viande, du poisson ou des produits laitiers, déclarez-vous aussi à la direction départementale chargée de la protection des populations.
+    mots: [ouvrir un restaurant, ouvrir un bar, licence iv, debit de boissons]
+    sources: [esp-restaurant, esp-debit-boissons]
+  - id: immatriculation
+    nom: Déclarer l'entreprise
+    groupe: demarrer
+    qui: aucun
+    defaut: Le guichet des formalités des entreprises, en ligne, pour toutes les formes d'entreprise
+    liens:
+      - { texte: "De l'idée au numéro SIREN, étape par étape", lien: /n/creer-une-entreprise }
+      - { texte: "Le guichet", lien: "https://formalites.entreprises.gouv.fr/" }
+    mots: [immatriculer une entreprise, guichet unique, micro entreprise, auto entrepreneur]
+    sources: [esp-ouvrir-commerce, esp-immatriculation-micro]
+  - id: cfe
+    nom: La cotisation foncière des entreprises (CFE)
+    groupe: demarrer
+    qui: aucun
+    defaut: Le service des impôts des entreprises, à qui envoyer la déclaration initiale avant le 31 décembre de l'année de création
+    aussi: Rien n'est dû la première année. Ensuite, le taux change d'une commune à l'autre.
+    mots: [cfe, cotisation fonciere, impot des entreprises]
+    sources: [esp-cfe, esp-cfe-declaration]
+  - id: dechets
+    nom: Les déchets de l'entreprise
+    groupe: demarrer
+    qui: dechets-menagers
+    defaut: Le service des déchets, tenu par l'intercommunalité ou un syndicat
+    aussi: Demandez s'il collecte ceux des professionnels, dans quelles limites et à quel prix.
+    mots: [dechets professionnels, decheterie pour les professionnels]
+  - id: fibre
+    nom: La fibre et le mobile
+    groupe: demarrer
+    qui: aucun
+    defaut: L'opérateur de votre choix, après avoir vérifié que l'adresse a la fibre
+    bloc: { id: reseaux, texte: "La fibre dans la commune" }
+    mots: [fibre pour une entreprise]
+    sources: [arcep-demenager]
+  - id: embaucher
+    nom: Embaucher
+    groupe: demarrer
+    qui: aucun
+    defaut: L'Urssaf, à qui déclarer le salarié avant son arrivée
+    liens: [{ texte: "Le premier salarié, étape par étape", lien: /n/embaucher-un-premier-salarie }]
+    bloc: { id: france-travail, texte: "L'emploi autour de la commune" }
+    mots: [premier salarie, declaration prealable a l embauche]
+    sources: [esp-formalites-embauche]
+  - id: vendre-a-la-commune
+    nom: Travailler pour la commune
+    groupe: demarrer
+    qui: mairie
+    defaut: La mairie, qui achète des travaux, des fournitures et des services
+    bloc: { id: marches, texte: "Les marchés publics de la commune" }
+    liens: [{ texte: "Comment une commune achète", lien: /n/comment-une-commune-achete }]
+    mots: [repondre a un marche public, vendre a la mairie]
+    sources: [od-decp]

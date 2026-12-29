@@ -1,5 +1,5 @@
 /**
- * « J'ai un problème, qui appeler ? » et « J'emménage », pour une commune.
+ * « J'ai un problème, qui appeler ? » et les autres pages de situation (`src/modele/problemes.ts`), pour une commune.
  *
  * Comme la fiche à imprimer, la page ne calcule rien : elle charge la page
  * publiée de la commune et en reprend la mairie et les lignes de « Qui exerce
@@ -67,7 +67,7 @@ function leCollege(doc: Document, page: string): (Node | string)[] | null {
   if (liste.length === 0) return null;
   const deLaRue = /dépend de la rue/.test(texte(doc.querySelector('#college-lycee')));
   return [
-    ...(deLaRue ? [balise('span', 'qa-contacts', 'Selon votre rue, au collège :')] : []),
+    ...(deLaRue ? [balise('span', 'qa-contacts', lien(`${page}#college-lycee`, 'Selon votre rue'), ', au collège :')] : []),
     ...liste.map((li) => balise('span', 'qa-contacts', reprise(li, page))),
   ];
 }
@@ -124,6 +124,11 @@ async function montrer(c: CommuneBreve) {
       bloc.href = `${page}#${carte.dataset.bloc}`;
       bloc.hidden = !doc.getElementById(carte.dataset.bloc!);
     }
+    const d = carte.querySelector<HTMLAnchorElement>('.qa-dep');
+    if (d) {
+      d.href = dep ? `${dep.getAttribute('href')!.split('#')[0]}#joindre` : '/chez-moi';
+      d.textContent = dep ? `Joindre le département : ${texte(dep)}` : 'Joindre le département';
+    }
     if (qui === 'aucun') continue;
     if (qui === 'numero') {
       const p = carte.querySelector<HTMLElement>('.qa-numero')!;
@@ -142,11 +147,6 @@ async function montrer(c: CommuneBreve) {
     const reponse = qui === 'mairie' ? laMairie(doc, page) : qui === 'college-de-secteur' ? leCollege(doc, page) : laCompetence(doc, qui, page);
     p.replaceChildren(...(reponse ?? dAbord.get(carte)!.map((n) => n.cloneNode(true))));
     p.classList.toggle('qa-qui--trouve', !!reponse);
-    const d = carte.querySelector<HTMLAnchorElement>('.qa-dep');
-    if (d) {
-      d.href = dep ? `${dep.getAttribute('href')!.split('#')[0]}#joindre` : '/chez-moi';
-      d.textContent = dep ? `Joindre le département : ${texte(dep)}` : 'Joindre le département';
-    }
   }
   etat.replaceChildren('Vos services : ', lien(page, c.nom), ` (${c.depNom}).`);
   document.title = `${pageQa.dataset.titre} ${aLieu(c.nom)} — Rouages.fr`;

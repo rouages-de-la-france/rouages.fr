@@ -1,0 +1,141 @@
+# « Un proche vieillit » — la page /un-proche-vieillit : les aides, les
+# services et les établissements, et qui appeler dans sa commune.
+# Mêmes champs que `emmenager.yaml`. Les règles ont été lues sur
+# service-public.gouv.fr, france-renov.gouv.fr et solidarites.gouv.fr le
+# 29 décembre 2026.
+etapes:
+  - id: point-information
+    nom: Savoir par où commencer
+    groupe: commencer
+    qui: aucun
+    defaut: Le point d'information local dédié aux personnes âgées, qui aide à trouver les services et à faire les démarches
+    departement: true
+    liens: [{ texte: "Le trouver dans l'annuaire officiel", lien: "https://www.pour-les-personnes-agees.gouv.fr/acces-annuaires?annuaire=POINTS_INFORMATION#je-recherche-par-annuaire" }]
+    mots: [un proche vieillit, personne agee, perte d autonomie, clic, vieillir chez soi]
+    sources: [sp-sad, sp-apa]
+  - id: aide-sociale
+    nom: Le centre communal d'action sociale
+    groupe: commencer
+    qui: aide-sociale-communale
+    defaut: Le CCAS de la commune, ou la mairie quand il n'y en a pas
+    aussi: C'est là que se retirent ou se déposent plusieurs demandes d'aide, dont l'aide-ménagère, le portage des repas et l'aide sociale à l'hébergement.
+    mots: [aide sociale personne agee, dossier d aide sociale]
+    sources: [sp-aide-menagere, sp-portage-repas, sp-ash]
+  - id: canicule
+    nom: Être appelé en cas de canicule
+    groupe: commencer
+    qui: mairie
+    defaut: La mairie, qui tient le registre des personnes à joindre
+    aussi: L'inscription est gratuite et confidentielle.
+    mots: [canicule, registre canicule, forte chaleur, personne isolee]
+    sources: [sp-canicule]
+  - id: apa
+    nom: L'allocation personnalisée d'autonomie (Apa)
+    groupe: maison
+    qui: aucun
+    defaut: Le département, qui l'attribue et la verse à partir de 60 ans, selon la perte d'autonomie
+    aussi: Elle paie une partie de l'aide à domicile, ou du tarif dépendance en établissement.
+    departement: true
+    liens: [{ texte: "Comment la demander, étape par étape", lien: /n/demander-apa }]
+    mots: [demander l apa, allocation autonomie]
+    sources: [sp-apa]
+  - id: aide-a-domicile
+    nom: Une aide à domicile
+    groupe: maison
+    qui: aucun
+    defaut: Le service autonomie à domicile de votre choix, à qui demander un devis
+    aussi: La moitié de la dépense revient en crédit d'impôt, dans la limite d'un plafond.
+    liens:
+      - { texte: "Les services présents autour de la commune", lien: /le-plus-proche }
+      - { texte: "Les règles du crédit d'impôt", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12" }
+    mots: [aide a domicile, auxiliaire de vie, soins a domicile, aide menagere]
+    sources: [sp-sad, sp-credit-impot-domicile]
+  - id: aide-menagere
+    nom: Une aide-ménagère, avec de petites ressources et sans l'Apa
+    groupe: maison
+    qui: mairie
+    defaut: La mairie ou le CCAS, qui transmet la demande au département
+    aussi: À partir de 65 ans, ou de 60 ans en cas d'inaptitude au travail. Si vous n'y avez pas droit, demandez à la caisse de retraite, qui a parfois sa propre aide.
+    mots: [aide menagere du departement, caisse de retraite]
+    sources: [sp-aide-menagere]
+  - id: repas
+    nom: Des repas livrés
+    groupe: maison
+    qui: mairie
+    defaut: La mairie ou le CCAS, qui dit s'il existe un portage de repas dans la commune
+    aussi: Selon le département, l'aide sociale en paie une partie quand les ressources sont modestes.
+    mots: [portage de repas, repas a domicile]
+    sources: [sp-portage-repas]
+  - id: adapter-logement
+    nom: Adapter la salle de bains, l'escalier
+    groupe: maison
+    qui: aucun
+    defaut: MaPrimeAdapt', qui paie la moitié ou 70 % des travaux quand les revenus sont modestes
+    aussi: À partir de 70 ans, ou de 60 ans selon la perte d'autonomie. Un professionnel vient d'abord faire le diagnostic du logement.
+    bloc: { id: aides-locales, texte: "Les aides locales aux travaux dans la commune" }
+    liens: [{ texte: "Les conditions, sur France Rénov'", lien: "https://france-renov.gouv.fr/aides/maprimeadapt" }]
+    mots: [maprimeadapt, douche de plain pied, monte escalier, adapter le logement]
+    sources: [fr-maprimeadapt]
+  - id: soignants
+    nom: Un médecin, une infirmière
+    groupe: maison
+    qui: aucun
+    defaut: Les soignants installés dans la commune, ou les plus proches
+    bloc: { id: sante, texte: "Les soignants de la commune" }
+    liens: [{ texte: "Le plus proche, s'il n'y en a pas sur place", lien: /le-plus-proche }]
+    mots: [infirmiere a domicile, medecin pour personne agee]
+    sources: [sp-medecin-traitant]
+  - id: transport
+    nom: Se déplacer sans conduire
+    groupe: maison
+    qui: organisation-mobilite
+    defaut: La région ou l'intercommunalité
+    aussi: Demandez s'il existe un transport à la demande.
+    bloc: { id: transports, texte: "Les lignes et les horaires de la commune" }
+    mots: [transport a la demande, ne plus conduire]
+  - id: ehpad
+    nom: Chercher une maison de retraite médicalisée (Ehpad)
+    groupe: etablissement
+    qui: aucun
+    defaut: Les établissements de votre choix, avec un seul dossier de demande pour tous
+    aussi: Mieux vaut faire plusieurs demandes. Le dossier se remplit une fois, en ligne ou sur papier.
+    liens:
+      - { texte: "Les établissements autour de la commune", lien: /le-plus-proche }
+      - { texte: "Faire la demande en ligne", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R46791" }
+    mots: [ehpad, maison de retraite, hebergement personne agee]
+    sources: [sp-ehpad]
+  - id: payer-ehpad
+    nom: Quand la retraite ne suffit pas à payer l'établissement
+    groupe: etablissement
+    qui: mairie
+    defaut: La mairie ou le CCAS, qui remet le dossier d'aide sociale à l'hébergement
+    aussi: À demander dans les deux mois qui suivent l'entrée, pour être aidé depuis le premier jour. Le département la verse, et peut la récupérer sur la succession.
+    mots: [aide sociale a l hebergement, payer l ehpad]
+    sources: [sp-ash]
+  - id: conge-aidant
+    nom: S'arrêter de travailler pour aider
+    groupe: proche
+    qui: aucun
+    defaut: Votre employeur, à prévenir au moins un mois avant, sauf urgence ou règle de votre convention
+    aussi: Le congé de proche aidant n'est en général pas payé par l'employeur, mais une allocation journalière (AJPA) peut compenser une partie du salaire, dans la limite de 66 jours par personne aidée.
+    liens: [{ texte: "Les règles et la demande", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16920" }]
+    mots: [conge de proche aidant, ajpa, aidant familial]
+    sources: [sp-proche-aidant]
+  - id: decider-pour-lui
+    nom: Décider à sa place quand il ne le peut plus
+    groupe: proche
+    qui: aucun
+    defaut: Le juge des tutelles, au tribunal, qui peut habiliter un membre de la famille
+    aussi: Il faut d'abord le certificat d'un médecin inscrit sur la liste du procureur, que donne le greffe.
+    liens: [{ texte: "L'habilitation familiale, étape par étape", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33367" }]
+    mots: [habilitation familiale, tutelle, curatelle]
+    sources: [sp-habilitation-familiale]
+  - id: maltraitance
+    nom: Une personne âgée est maltraitée
+    groupe: proche
+    qui: numero
+    numero: { tel: "3133", dit: "Gratuit, tous les jours de 9 h à 20 h, pour la victime comme pour un témoin. Il remplace le 3977 depuis le 1er mars 2026." }
+    defaut: Le numéro national contre les maltraitances
+    aussi: En cas de danger immédiat, appelez le 17 ou le 112.
+    mots: [maltraitance, personne agee maltraitee, "3133", "3977"]
+    sources: [solidarites-3133]

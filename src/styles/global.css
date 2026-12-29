@@ -236,6 +236,17 @@ h1, .titre-voix { font-family: var(--titre); font-weight: 640; letter-spacing: -
   .bandeau #menu-site { order: 3; flex: 1 0 100%; margin-left: 0; padding: .2rem 0 .3rem; }
   .bandeau.menu-replie #menu-site { display: none; }
 }
+/* Avant que le script du menu ait tourné, on montre déjà la place qu'il prendra :
+   le menu déplié, puis replié une seconde plus tard, faisait sauter toute la page.
+   Si le script ne vient pas, le menu reparaît de lui-même au bout de six secondes. */
+@media (scripting: enabled) and (max-width: 640px) {
+  .menu-site-bouton[hidden] {
+    display: inline-flex; align-items: center; gap: .35rem; margin-left: auto; order: 1; visibility: hidden;
+    font: inherit; font-size: .85rem; border: 1px solid; padding: .25rem .7rem;
+  }
+  .bandeau:not(.menu-pret) #menu-site { position: absolute; visibility: hidden; animation: menu-sans-script 0s 6s forwards; }
+}
+@keyframes menu-sans-script { to { position: static; visibility: visible; } }
 /* Le sous-menu du fonctionnement : une ligne fine sous l'en-tête. Sa hauteur
    est fixe, parce que la carte occupe ce que l'en-tête laisse de l'écran. */
 .bandeau .sous-nav {
@@ -254,7 +265,8 @@ h1, .titre-voix { font-family: var(--titre); font-weight: 640; letter-spacing: -
 .carte-liste-competences summary { cursor: pointer; color: var(--accent); }
 
 /* --- trouver une commune, depuis n'importe quelle page --- */
-.entete-commune { position: relative; font-size: .85rem; }
+/* La hauteur est celle du champ, que le script met à la place du lien : sans elle, la page descend d'autant. */
+.entete-commune { position: relative; font-size: .85rem; min-height: 2.1rem; }
 .entete-recherche input {
   font: inherit; padding: .3rem .8rem; width: 17rem; max-width: 100%;
   border: 1px solid var(--trait); border-radius: 999px;
@@ -2292,6 +2304,12 @@ a.p-sommaire-lien { text-decoration: none; }
 
 /* --- choisir une commune sans changer de page : « Près de chez moi », la fiche à imprimer --- */
 .cm-champ--page { max-width: 26rem; margin: 1.2rem 0; }
+.cr-adresse:not([hidden]) { display: flex; flex-wrap: wrap; gap: 0 .8rem; }
+.cr-adresse .cm-champ--page { margin: .8rem 0 .4rem; }
+.cr-rue { flex: 1 1 14rem; }
+.cr-numero { flex: 0 0 6rem; }
+.cr-reponse, .cr-adresse > p { flex: 1 0 100%; }
+.cr-reponse p, .cr-reponse ul { margin: .4rem 0; }
 .cm-champ--page label { display: block; font-weight: 600; font-size: .92rem; margin-bottom: .3rem; }
 .cm-champ--page input { width: 100%; font: inherit; color: var(--encre); background: var(--fond-carte); border: 1px solid var(--trait-fort); border-radius: 8px; padding: .55rem .75rem; min-height: 2.75rem; }
 .cm-champ--page input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }

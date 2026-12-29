@@ -232,6 +232,8 @@ export async function collecterTransports(sortie: string, lireJson: LireJson, di
   const index = JSON.parse(readFileSync(join(sortie, 'index.json'), 'utf8')) as { c: [string, string, string, string, number][] };
   const nomDe = new Map(index.c.map(([code, nom]) => [code, nom]));
   const centres = (JSON.parse(readFileSync(join(sortie, 'proximite', 'centres.json'), 'utf8')) as { c: (number | null)[] }).c;
+  // Au changement de découpage, les centres datent encore de l'ancienne liste : ils la suivraient de travers.
+  if (centres.length !== 2 * index.c.length) throw new Error('les centres des communes ne suivent plus leur liste ; `proximite-emettre.ts` les refait');
   // Une grille d'un dixième de degré sur les arrêts situés, pour chercher en cercles croissants.
   const g = new Map<string, Arret[]>();
   for (const a of situes) (g.get(`${Math.floor(a.x / CASE)},${Math.floor(a.y / CASE)}`) ?? g.set(`${Math.floor(a.x / CASE)},${Math.floor(a.y / CASE)}`, []).get(`${Math.floor(a.x / CASE)},${Math.floor(a.y / CASE)}`)!).push(a);

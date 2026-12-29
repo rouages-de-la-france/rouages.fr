@@ -28,7 +28,7 @@ const QUESTIONS: [string, string[]][] = [
   ['Quels risques naturels ?', ['risques']],
   ['Comment se déplacer sans voiture ?', ['transports', 'gares', 'recharge']],
   ['Qui travaille ici, et où ?', ['travail', 'entreprises']],
-  ['Qu’est-ce qui a changé récemment ?', ['journal']],
+  ['Qu’est-ce qui a changé, et comment être prévenu ?', ['journal']],
 ];
 const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b))] as const).filter(
   (x): x is readonly [string, string] => !!x[1],
@@ -40,6 +40,8 @@ const liens = QUESTIONS.map(([q, blocs]) => [q, blocs.find((b) => presents.has(b
     <ul>
       <li><a href={`/qui-appeler?c=${code}`}>Un problème, qui appeler ?</a></li>
       <li><a href={`/j-emmenage?c=${code}`}>J’emménage, que faire ?</a></li>
+      <li><a href={`/un-proche-vieillit?c=${code}`}>Un proche vieillit, que faire ?</a></li>
+      <li><a href={`/je-monte-mon-activite?c=${code}`}>Je monte mon activité ici</a></li>
       {liens.map(([q, id]) => (
         <li><a href={`#${id}`}>{q}</a></li>
       ))}

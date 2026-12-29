@@ -9,6 +9,7 @@
   "budget-etat-execution.json",
   "budget-etat-programmes.json",
   "budget-etat.json",
+  "college-rues",
   "comptes-longs-echelons.json",
   "contacts.json",
   "contours-departements.json",
@@ -406,7 +407,7 @@
   ],
   "secondaire": [
    101,
-   31025
+   34875
   ],
   "services": [
    101,
@@ -956,6 +957,7 @@
    "secondaire.lycees",
    "secondaire.maj",
    "secondaire.rentree",
+   "secondaire.rues",
    "secondaire.session",
    "services",
    "servicesMaj",
@@ -1496,6 +1498,7 @@
    "secondaire.lycees",
    "secondaire.maj",
    "secondaire.rentree",
+   "secondaire.rues",
    "secondaire.session",
    "services",
    "servicesMaj",
@@ -2030,6 +2033,7 @@
    "secondaire.lycees",
    "secondaire.maj",
    "secondaire.rentree",
+   "secondaire.rues",
    "secondaire.session",
    "services",
    "servicesMaj",
@@ -2568,6 +2572,7 @@
    "secondaire.colleges",
    "secondaire.entier",
    "secondaire.maj",
+   "secondaire.proches",
    "secondaire.rentree",
    "secondaire.session",
    "services",

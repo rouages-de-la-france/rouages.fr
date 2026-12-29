@@ -89,7 +89,7 @@ function ecarts(rangs: number[]): number[] {
 }
 
 /** Distance à vol d'oiseau entre deux centres, en kilomètres (millièmes de degré en entrée). */
-function km(x1: number, y1: number, x2: number, y2: number): number {
+export function km(x1: number, y1: number, x2: number, y2: number): number {
   const rad = Math.PI / 180000;
   const dlat = (y2 - y1) * rad;
   const dlon = (x2 - x1) * rad;

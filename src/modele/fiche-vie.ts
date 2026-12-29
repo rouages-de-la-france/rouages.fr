@@ -10,8 +10,10 @@
  * la main : des parts, des rapports, jamais un agrégat que la source ne
  * publie pas.
  */
-import type { College as CollegeLu, Secondaire as SecondaireLu, SecondaireCommune as SecondaireBrut } from '../../scripts/secondaire-emettre.ts';
+import type { College as CollegeLu, Secondaire as SecondaireLu, SecondaireCommune as SecondaireBrut, Voisin as VoisinLu } from '../../scripts/secondaire-emettre.ts';
 import { champsCorriges, correctionsCommunes, type ChampMairie, type DitDeLaMairie } from './corrections-communes.ts';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { national, parDepartement, type CommuneFiche } from './fiche-commune.ts';
 import { communes, intercommunalites } from './territoires.ts';
 import { leaderDe, type LeaderCommune } from './leader.ts';
@@ -111,7 +113,7 @@ const parcDep = parDepartement<ParcDep>('parc');
 const emploiDep = parDepartement<EmploiDep>('emploi');
 const dvfDep = parDepartement<DvfDep>('dvf');
 const ipsDep = parDepartement<IpsDep>('ips');
-const secondaireDep = parDepartement<Omit<SecondaireLu, 'communes' | 'colleges'> & { u: Record<string, CollegeLu>; c: Record<string, SecondaireBrut> }>('secondaire');
+const secondaireDep = parDepartement<Pick<SecondaireLu, 'maj' | 'carte' | 'rentree' | 'session'> & { u: Record<string, CollegeLu>; y: Record<string, VoisinLu>; c: Record<string, SecondaireBrut> }>('secondaire');
 const delinquanceDep = parDepartement<DelinquanceDep>('delinquance');
 const agricultureDep = parDepartement<AgricultureDep>('agriculture');
 type RpgDep = { m: string; groupes: Record<string, string>; c: Record<string, [number, number, number, [number, number][]]> };
@@ -544,6 +546,10 @@ export interface SecondaireCommune {
   colleges: { nom: string; commune: string; communeNom: string; telephone: string; autre?: string }[];
   /** Vrai quand toute la commune relève du ou des mêmes collèges. */
   entier: boolean;
+  /** Vrai quand la commune est partagée et que le fichier de ses rues est publié. */
+  rues: boolean;
+  /** Quand la commune n'a pas de lycée public : les plus proches, à vol d'oiseau de son centre. */
+  proches: { nom: string; autre?: string; commune: string; communeNom: string; secteur: 'public' | 'privé'; voies: string; km: number }[];
   lycees: { nom: string; /** Quand l'annuaire et les indices du ministère ne lui donnent pas le même nom. */ autre?: string; secteur: 'public' | 'privé'; ips: number | null; ipsDep: number | null; ipsFrance: number | null; gt: BacVoie | null; pro: BacVoie | null }[];
   carte: string;
   rentree: string;
@@ -1656,6 +1662,11 @@ function collegeEtLycees(c: CommuneFiche): SecondaireCommune | null {
       return { nom, commune, communeNom, telephone, autre };
     }),
     entier: x.s?.[0] === 1,
+    rues: x.s?.[0] === 0 && existsSync(join(process.cwd(), 'public', 'territoires', 'college-rues', `${c.code}.json`)),
+    proches: (x.p ?? []).map(([uai, km]) => {
+      const [nom, commune, communeNom, secteur, voies, autre] = d.y[uai];
+      return { nom, autre, commune, communeNom, secteur, voies: ['', 'général ou technologique', 'professionnel', 'général ou technologique, et professionnel'][voies], km };
+    }),
     lycees: (x.l ?? []).map(([, nom, secteur, , [ips, ipsDep, ipsFrance], gt, pro, autre]) => ({ nom, autre, secteur, ips, ipsDep, ipsFrance, gt: bacVoie(gt), pro: bacVoie(pro) })),
     carte: d.carte,
     rentree: d.rentree,

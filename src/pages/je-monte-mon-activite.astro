@@ -1,0 +1,30 @@
+---
+/**
+ * « Je monte mon activité » : ouvrir un commerce, un atelier, un restaurant dans
+ * une commune, et à qui s'adresser. Même mécanique que « Qui appeler ? ».
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import Situations from '../composants/Situations.astro';
+import { GROUPES_ACTIVITE, etapesActivite } from '../modele/problemes.ts';
+---
+<Base
+  titre="Je monte mon activité : à qui s’adresser"
+  description="Le local, l’urbanisme, l’enseigne, la terrasse, les aides, l’immatriculation, la CFE… Ouvrir un commerce ou un atelier dans une commune, et à qui s’adresser."
+  section="chez-moi"
+>
+  <div class="page page--etroite" id="qa-page" data-titre="Monter son activité">
+    <p class="badge">Données de chez moi</p>
+    <h1>Je monte mon activité&nbsp;: à qui s’adresser&nbsp;?</h1>
+    <p class="resume">
+      Choisissez la commune où vous voulez vous installer&nbsp;: chaque étape donne le service qui s’en occupe là-bas, et son numéro.
+    </p>
+    <ChampCommune id="qa-champ" etiquette="La commune où vous voulez vous installer, ou son code postal" />
+    <p class="pres-etat" id="qa-etat" role="status"></p>
+    <Situations groupes={GROUPES_ACTIVITE} situations={etapesActivite()} />
+    <p class="mesure">
+      Certaines professions sont réglementées&nbsp;: diplôme, carte ou agrément.
+      <a href="/n/creer-une-entreprise">Créer une entreprise, étape par étape</a>. Les règles sont celles d’entreprendre.service-public.gouv.fr, lues le 29 décembre 2026.
+    </p>
+  </div>
+</Base>

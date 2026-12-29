@@ -39,6 +39,8 @@ const RACINE_GARDEE = new Set([
   'aides-locales.json',
   'jeux',
   'proximite',
+  // Le collège de chaque rue, dans les communes partagées entre plusieurs secteurs.
+  'college-rues',
   // Les images des blasons ; l'auteur et la licence sont écrits dans la page.
   'blasons',
   'simulateurs',
