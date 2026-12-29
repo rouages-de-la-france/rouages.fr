@@ -1,0 +1,36 @@
+{
+  "id": "1762766254-doc101125-001",
+  "url": "https://www.mairie-champvoux.fr/userfile/fichier-telechargement/1762766254-DOC101125-001.pdf",
+  "sha256": "ebf0074856430598f7a69150e5f9442f619dbed9a9b0697d93150535c9ce22cc",
+  "nature": "proces-verbal",
+  "seance": "2025-06-24",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "2025-13",
+      "objet": "plan d'aménagement de la forêt Sectionale de Soury",
+      "famille": 2,
+      "resume": "Le conseil valide la proposition de plan d'aménagement (2025-2044) de la forêt sectionale de Soury présentée par l'office national des forêts.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025-12",
+      "objet": "cotisation médecine du au GIP santé et sécurité au travail",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2025-13 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2025-12 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2025-12 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -2410,7 +2410,13 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(\\d+_(pv|cr)_cm|(261208|260707)_liste)[^/]*$",
-  "note": "listes gardées pour les deux seules dates sans procès-verbal"
+  "note": "listes gardées pour les deux seules dates sans procès-verbal",
+  "sansLien": [
+   "241217_pv_cm",
+   "210518_cr_cm",
+   "201104_cr_cm",
+   "200915_cr_cm"
+  ]
  },
  "18287": {
   "site": "https://www.village-vinon.fr/",
@@ -3432,7 +3438,15 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!de%|d[^/]{1,2}lib)[^/]*$",
-  "note": "deux scans sans titre (doc0009…) déposés début 2021"
+  "note": "deux scans sans titre (doc0009…) déposés début 2021",
+  "sansLien": [
+   "CR+15-01-2026",
+   "CR%2026-01-2022",
+   "CR%2017-06-2022",
+   "CR%2016-02-2022",
+   "COMPTE%20RENDU%20CM%20DU%20%2025-09-23",
+   "CR_CM_25_11_24-1"
+  ]
  },
  "23257": {
   "site": "https://valliere.fr/",
@@ -3442,7 +3456,12 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "garder": "/(?!agenda)[^/]*$"
+  "garder": "/(?!agenda)[^/]*$",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
+  "sansLien": [
+   "PV-conseil-21-fevrier-2025",
+   "PV-conseil-13-decembre-2024"
+  ]
  },
  "23266": {
   "site": "http://www.lavilletelle.fr/",
@@ -4447,6 +4466,20 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
+  "sansLien": [
+   "PV-Proces-Verbal-du-4-fevrier-2024",
+   "PV-Proces-verbal-du-2-avril-2024",
+   "PV-du-3-juin-2025",
+   "PV-du-18-NOVEMBRE-2025",
+   "PV-Proces-verbal-du-3-septembre-2024",
+   "Proces-verbal-du-20-octobre-2026",
+   "PV-Proces-verbal-du-21-mai-2026",
+   "Compte-rendu-Octobre-2023",
+   "PV-Proces-verbal-du-23-avril-2026",
+   "PV-Proces-verbal-du-2-avril-2026",
+   "PV-Proces-verbal-du-24-fevrier-2026"
   ]
  },
  "42176": {
@@ -5863,7 +5896,18 @@
   "quoi": [
    "les procès-verbaux"
   ],
-  "note": "quatre scans de 2026 sans titre, gardés"
+  "note": "quatre scans de 2026 sans titre, gardés",
+  "sansLien": [
+   "7-11-25",
+   "PV+11+juin+2025",
+   "PV_du_2-11-24",
+   "Pv_16_sept_2024",
+   "PV17%3A06%3A2022",
+   "PV25%3A11%3A2022",
+   "PV5%3A10%3A2022",
+   "octobre2023",
+   "PV+21-01-2026"
+  ]
  },
  "43078": {
   "site": "http://www.coubon-mairie.fr/",
@@ -6112,6 +6156,9 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "221125_CM-CR",
+   "20230323_CM-CR",
+   "191203_CM-CR",
    "20241004_CM-CR"
   ]
  },
@@ -6759,7 +6806,11 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "remonte à 2016 ; des synthèses pour le 10 novembre 2021 et le 19 janvier 2022"
+  "note": "remonte à 2016 ; des synthèses pour le 10 novembre 2021 et le 19 janvier 2022",
+  "sansLien": [
+   "pv20251217",
+   "pv20251105"
+  ]
  },
  "58056": {
   "site": "https://www.mairie-champvoux.fr/",
@@ -6769,7 +6820,10 @@
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
   ],
-  "note": "la page des délibérations, une par une, est écartée ; beaucoup de numérisations sans date de séance dans leur nom"
+  "note": "la page des délibérations, une par une, est écartée ; beaucoup de numérisations sans date de séance dans leur nom",
+  "sansLien": [
+   "1728566590-DOC101024-002"
+  ]
  },
  "58060": {
   "site": "https://www.charrin.fr/",
@@ -6961,7 +7015,22 @@
    "les procès-verbaux, les extraits du registre et les listes des délibérations sans procès-verbal"
   ],
   "garder": "/(?![^/]*(D2023_035|Synthese|Maquette|Rapport|CM du 13\\.12\\.2022|liste delib(?! (08\\.12\\.2026|03\\.11\\.2026|29\\.09\\.2026|16 06 26))))[^/]*$",
-  "note": "listes gardées pour les quatre séances de 2026 sans procès-verbal : 16 juin, 29 septembre, 3 novembre, 8 décembre"
+  "note": "listes gardées pour les quatre séances de 2026 sans procès-verbal : 16 juin, 29 septembre, 3 novembre, 8 décembre",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
+  "sansLien": [
+   "Garchizy - CM  29 Mars 2018 ok",
+   "PV CM du 18042014",
+   "PV 22012015",
+   "Conseil Municipal du 13 fevrier 2014",
+   "PV des debats CM du 18 juin 2020",
+   "PV CM du 07.07.2023 approuve",
+   "PV CM du 04 11 2025 approuve le 16.12.2025",
+   "PV CM 16 12 2025 approuve le 23.02.2026",
+   "PV DU 17 JUIN 2025 Approuve",
+   "pv CM du 15.11.2023 approuve",
+   "PV CM du 07 10 2025 approuve le 16.12.2025",
+   "PV CM DU 12 01 2026 approuve le 23.02.2026"
+  ]
  },
  "58144": {
   "site": "https://livry.fr/",
@@ -7333,7 +7402,21 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!CR du CM  du 5 avril 2016\\.pdf)[^/]*$",
-  "note": "le compte rendu du 5 avril 2016 existe en deux versions : la version modifiée est gardée ; l'adresse de celui du 26 août 2024 contient un caractère abîmé"
+  "note": "le compte rendu du 5 avril 2016 existe en deux versions : la version modifiée est gardée ; l'adresse de celui du 26 août 2024 contient un caractère abîmé",
+  "sansLien": [
+   "CR du CM  du 20 mars 2015",
+   "CR du CM du 27 juin 2014",
+   "CR de CM 27 septembre 2024",
+   "CR du CM du 10 fevrier 2017",
+   "CR de CM 31 mars 2025",
+   "CR du CM  du 12 mai 2015",
+   "CR du CM 25 avril 2014",
+   "CR du  CM 23 octobre 2015",
+   "CR PV DU 21042026",
+   "CR du CM 08 juillet 2025",
+   "CR de CM 10 octobre 2023",
+   "CR de CM du 28-11-2023"
+  ]
  },
  "58273": {
   "site": "https://www.sauvigny-les-bois.fr/",
@@ -9263,7 +9346,8 @@
   "quoi": [
    "les délibérations du 23 octobre 2025"
   ],
-  "note": "une seule séance dans le lot, délibérations une par une, noms réduits à un numéro ; les autres séances ont sans doute chacune leur page, à découvrir"
+  "note": "une seule séance dans le lot, délibérations une par une, noms réduits à un numéro ; les autres séances ont sans doute chacune leur page, à découvrir",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026."
  },
  "69017": {
   "site": "http://www.bagnols.net/",
@@ -9598,7 +9682,12 @@
    "les procès-verbaux"
   ],
   "garder": "/(PV[^/]*|2026_03_21\\.pdf)$",
-  "note": "la liste du 21 mars 2026 est gardée, faute de procès-verbal"
+  "note": "la liste du 21 mars 2026 est gardée, faute de procès-verbal",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
+  "sansLien": [
+   "pv_2026_10_13",
+   "PV_CM__12_09_2025"
+  ]
  },
  "69055": {
   "site": "https://www.mairie-lescheres.fr/",
@@ -9739,7 +9828,8 @@
   "quoi": [
    "les documents des conseils municipaux"
   ],
-  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, la page peut contenir aussi des convocations ; la moitié des liens passe par api.neopse.com, sans extension .pdf"
+  "note": "noms de fichiers illisibles (empreintes) : aucun tri possible, la page peut contenir aussi des convocations ; la moitié des liens passe par api.neopse.com, sans extension .pdf",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026."
  },
  "69078": {
   "site": "http://www.duerne.fr/",
@@ -11529,7 +11619,10 @@
   "quoi": [
    "les comptes rendus du conseil et les listes des délibérations"
   ],
-  "note": "les listes ne sont pas datées dans leur nom ; elles servent surtout aux séances de 2022 et 2023"
+  "note": "les listes ne sont pas datées dans leur nom ; elles servent surtout aux séances de 2022 et 2023",
+  "sansLien": [
+   "compte-rendu%20du%201er%20mars%202022"
+  ]
  },
  "71023": {
   "site": "https://www.baudrieres.fr/",
@@ -11548,6 +11641,13 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026.",
+  "sansLien": [
+   "CR-CM-du-23.04.2026",
+   "CR-CM-du-12.04.2019",
+   "CR-CM-du-24.02.2023-1-1",
+   "CR-CM-du-08.12.2022"
   ]
  },
  "71047": {
@@ -11874,7 +11974,8 @@
    "le procès-verbal du 20 mars 2026"
   ],
   "garder": "/(2343426|2280132|2198863|2193428)$",
-  "note": "fichiers numérotés, sans nom : le premier de chaque page, déposé après la séance suivante, est pris pour le procès-verbal, à confirmer à la lecture ; octobre et décembre 2026 n'ont encore que des délibérations une par une ; une page par séance, à compléter"
+  "note": "fichiers numérotés, sans nom : le premier de chaque page, déposé après la séance suivante, est pris pour le procès-verbal, à confirmer à la lecture ; octobre et décembre 2026 n'ont encore que des délibérations une par une ; une page par séance, à compléter",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, dans un dossier que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 29 décembre 2026."
  },
  "71154": {
   "site": "https://mairie-crissey.fr/",
@@ -12545,6 +12646,9 @@
   "garder": "/(?![^/]*(calendrier|formulaire))[^/]*$",
   "note": "remonte à 2008",
   "sansLien": [
+   "RAPPORT DU CONSEIL MUNICIPAL DU JEUDI 01 OCTOBRE 2009",
+   "CONSEIL MUNICIPAL DU JEUDI 30 AVRIL 2009",
+   "Conseil Municipal du jeudi 27 juin 2013 4docx",
    "CR de conseil municipal mercredi 13 11 2013",
    "Compte rendu du 30 septembre 2021",
    "CpteRenduCM_1108",
@@ -12954,7 +13058,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers sans signification (articles-543-573.pdf) : impossible de trier d'avance, listes et convocations peuvent s'y mêler"
+  "note": "noms de fichiers sans signification (articles-543-573.pdf) : impossible de trier d'avance, listes et convocations peuvent s'y mêler",
+  "sansLien": [
+   "articles-147-137",
+   "articles-51-19"
+  ]
  },
  "71564": {
   "site": "https://www.vendenesse-les-charolles.fr/",

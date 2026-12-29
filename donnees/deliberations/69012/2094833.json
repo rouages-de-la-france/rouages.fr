@@ -1,0 +1,29 @@
+{
+  "id": "2094833",
+  "url": "https://api.neopse.com/rest/site/files/download/2094833",
+  "sha256": "7ae96d9f578f65ec51f0e3fc8b3e65117d1ceff0ee4348d7c11578e1348148c4",
+  "nature": "proces-verbal",
+  "seance": "2025-10-23",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "20251023_001",
+      "objet": "",
+      "famille": 6,
+      "resume": "Le conseil valide une aide communautaire de la CCSB à hauteur de 50.000 € pour les frais d’études et décide d’une participation communale à hauteur de 5.000 €, soit 10 % de cette aide.",
+      "resultat": "adoptee",
+      "voix": [
+        10,
+        1,
+        2
+      ],
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "20251023_001 : l'intitulé nomme quelqu'un, retiré"
+  ]
+}
