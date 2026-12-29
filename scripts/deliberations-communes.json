@@ -1102,6 +1102,11 @@
    "les procès-verbaux de 2024",
    "les procès-verbaux de 2023",
    "les procès-verbaux de 2021"
+  ],
+  "sansLien": [
+   "Proces-verbal-CM-du-23.11.2021-2",
+   "Proces-verbal-CM-du-17.09.2024-1",
+   "Proces-verbal-CM-du-06.09.2022-2"
   ]
  },
  "18023": {
@@ -1154,7 +1159,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(pv|compte-rendu|liste_deliberations_affichage|20260609)[^/]*$",
-  "note": "un scan sans nom du 9 juin 2026 est gardé ; la liste la plus récente aussi, faute de procès-verbal"
+  "note": "un scan sans nom du 9 juin 2026 est gardé ; la liste la plus récente aussi, faute de procès-verbal",
+  "sansLien": [
+   "PV-08-08-2022",
+   "Compte-rendu-03-06-2020"
+  ]
  },
  "18038": {
   "site": "https://www.bruere-allichamps.fr/",
@@ -1319,7 +1328,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/\\d+-(proces-verbal|compte-rendu|PV|CR-CM)[^/]*$",
-  "note": "délibérations une par une écartées"
+  "note": "délibérations une par une écartées",
+  "sansLien": [
+   "1781082304-proces-verbal"
+  ]
  },
  "18066": {
   "site": "https://www.civray-cher.fr/",
@@ -1425,6 +1437,7 @@
   "garder": "/(?!(?![^/]*(15-decembre-2026|13-dec-2024))[^/]*liste-de|note-de)[^/]*$",
   "note": "deux listes gardées, pour les séances sans procès-verbal ; plusieurs dates sont fausses dans les noms de fichiers",
   "sansLien": [
+   "cr-24-juillet-2020",
    "cr-du-10-novembre-2020",
    "cr-03-du-15-fev-2022",
    "cr-3-juin-2020",
@@ -1462,7 +1475,10 @@
    "les procès-verbaux (page 2)"
   ],
   "garder": "/(?![^/]*(convoc|ordre.du.jour|bulletin|arr.t|budget))[^/]*$",
-  "note": "les pages 1 et 3 à 7 des délibérations ne sont pas dans le lot : mi-2023 à 2025 manquent presque entièrement ; la pagination glisse ; les fichiers nommés d'une simple date semblent être les procès-verbaux"
+  "note": "les pages 1 et 3 à 7 des délibérations ne sont pas dans le lot : mi-2023 à 2025 manquent presque entièrement ; la pagination glisse ; les fichiers nommés d'une simple date semblent être les procès-verbaux",
+  "sansLien": [
+   "DELIBERATIONS-DU-16-novembre-2022"
+  ]
  },
  "18103": {
   "site": "https://www.gracay.info/",
@@ -1652,7 +1668,10 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!questions|convention|coupes|page)[^/]*$",
-  "note": "cinq fichiers « page 1 » à « page 5 », sans doute un même compte rendu de 2022 découpé, sont écartés"
+  "note": "cinq fichiers « page 1 » à « page 5 », sans doute un même compte rendu de 2022 découpé, sont écartés",
+  "sansLien": [
+   "CR du 10-10-25"
+  ]
  },
  "18144": {
   "site": "https://www.menetou-ratel.fr/",
@@ -1828,6 +1847,15 @@
   "quoi": [
    "les comptes rendus du conseil de 2025 et 2026",
    "les comptes rendus du conseil de 2023 et 2024"
+  ],
+  "sansLien": [
+   "2023-02-13_CM01",
+   "compte-rendu-du-conseil-du-27.10.205",
+   "COMPTE-RENDU-DU-CM-DU-21-07-2025",
+   "compte-rendu-du-2-juin-2025",
+   "compte-rendu-conseil-du-15.12.2025",
+   "compte-rendu-CM-DU-8.01.2025-",
+   "compte-rendu-CM-du-3.03.2025"
   ]
  },
  "18172": {
@@ -2112,7 +2140,11 @@
    "les procès-verbaux"
   ],
   "garder": "/((PV|P\\.V|Proces-verbal)(?!-election)[^/]*|Deliberations-du-(02\\.12\\.2026|20\\.03\\.2026)|SMAIRIE23012609430)\\.pdf$",
-  "note": "délibérations gardées pour les deux seules séances sans procès-verbal ; le fichier SMAIRIE23012609430 semble être le procès-verbal du 14 décembre 2022, d'après sa place"
+  "note": "délibérations gardées pour les deux seules séances sans procès-verbal ; le fichier SMAIRIE23012609430 semble être le procès-verbal du 14 décembre 2022, d'après sa place",
+  "sansLien": [
+   "PV-du-18.09.24-vise",
+   "PV-du-09.09.2026"
+  ]
  },
  "18230": {
   "site": "https://www.saintpierrelesbois.fr/",
@@ -2147,7 +2179,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/CM-[^/]*$"
+  "garder": "/CM-[^/]*$",
+  "sansLien": [
+   "CM-8-avril-2026"
+  ]
  },
  "18240": {
   "site": "https://www.sancergues.fr/",
@@ -2210,7 +2245,19 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/(?!liste(?!_seance_(28_novembre_2025|3_d3cembre))|2022_liste|[^/]*bulletin|erratum|reforme|EUS_)[^/]*$",
-  "note": "deux listes gardées, pour les séances sans procès-verbal"
+  "note": "deux listes gardées, pour les séances sans procès-verbal",
+  "sansLien": [
+   "seance_du_13_juin_2024",
+   "seance_du_11_septembre_2026",
+   "seance_du_24_avril_2026",
+   "seance5_juin_2026",
+   "pv_renuion_06_janvier_2023",
+   "seance_20_juin_2025",
+   "seance_du_6_decembre_2024",
+   "reunion_du_9_janvier_2026",
+   "reunion_23_fevrier_2024",
+   "seance_du_5_avril_24"
+  ]
  },
  "18258": {
   "site": "https://sury-en-vaux.fr/",
@@ -2349,7 +2396,10 @@
    "les comptes rendus analytiques du conseil"
   ],
   "garder": "(analytique|Deliberations CM 23022018)[^/]*$",
-  "note": "procès-verbaux intégraux et délibérations des mêmes séances écartés"
+  "note": "procès-verbaux intégraux et délibérations des mêmes séances écartés",
+  "sansLien": [
+   "conseil-municipal"
+  ]
  },
  "18286": {
   "site": "https://www.villequiers.fr/",
@@ -2808,6 +2858,9 @@
   ],
   "garder": "/(?![^/]*(-202[12]-1\\.pdf))[^/]*$",
   "sansLien": [
+   "PV-de-la-reunion-du-conseil-municipal-du-17aout-2026",
+   "PV-de-la-reunion-du-conseil-municipal-du-5-juin-2026",
+   "CR-CM-du-13-juillet-2015",
    "CR-CM-du-07-decembre-2022"
   ]
  },
@@ -6057,6 +6110,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "20241004_CM-CR"
   ]
  },
  "43159": {
@@ -9355,7 +9411,11 @@
    "les procès-verbaux et comptes rendus du conseil (page 11)"
   ],
   "garder": "/(PV|Proces-verbal|CR-CM|compte-rendu)[^/]*$",
-  "note": "liste paginée dont le contenu glisse à chaque ajout"
+  "note": "liste paginée dont le contenu glisse à chaque ajout",
+  "sansLien": [
+   "PV-du-07.05.26-signe",
+   "compte-rendu-seance-du-6-juillet-2020-2"
+  ]
  },
  "69035": {
   "site": "https://cenves.fr/",
@@ -11640,6 +11700,12 @@
   "garder": "/(?!bulletin|2019-automne)[^/]*$",
   "note": "une vingtaine de scans nommés par leur horodatage, gardés d'après leur place parmi les procès-verbaux",
   "sansLien": [
+   "CR15122015",
+   "PV-22-01-2026",
+   "Doc_22072025132953",
+   "pv04042023-2",
+   "CR06012015",
+   "20220915104100576",
    "cr-19052022",
    "compte-rendu14102021",
    "compte-rendu09092021"
@@ -12476,7 +12542,13 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?![^/]*(calendrier|formulaire))[^/]*$",
-  "note": "remonte à 2008"
+  "note": "remonte à 2008",
+  "sansLien": [
+   "CR de conseil municipal mercredi 13 11 2013",
+   "Compte rendu du 30 septembre 2021",
+   "CpteRenduCM_1108",
+   "3 Compte rendu du 25 mai 2016"
+  ]
  },
  "71405": {
   "site": "https://www.saintdidierenbresse.fr/",

@@ -1,0 +1,66 @@
+{
+  "id": "deliberations-9cb1bb6e",
+  "url": "https://www.fussy.fr/wp-content/uploads/2024/11/Deliberations.pdf",
+  "sha256": "f8e0c950fdaf6ef8f39873fcf3e13ad47a160a83a9a49c41503dabc76012de8a",
+  "nature": "proces-verbal",
+  "seance": "2024-11-19",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 12,
+  "deliberations": [
+    {
+      "numero": "2024-35",
+      "objet": "APPROBATION DE LA CONVENTION DE GROUPEMENT ENTRE LA COMMUNAUTE DE COMMUNES TERRES DU HAUT BERRY ET LES COMMUNES INTEGREES A L’APPEL A PROJET \"COLLECTE POUR RECYCLAGE DES DECHETS D'EMBALLAGES MENAGERS ISSUS DE LA CONSOMMATION HORS-FOYER\"",
+      "famille": 7,
+      "resume": "Le conseil approuve la convention de groupement entre la communauté de communes et les communes intégrées à l’appel à projets de CITEO, dans le cas où la communauté de communes serait lauréate.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2024-36",
+      "objet": "ATTRIBUTION DE CARTE CADEAU AUX AGENTS DE LA COMMUNE A L’OCCASION DE NOËL",
+      "famille": 3,
+      "resume": "Le conseil accepte d’allouer des cartes « CADO BIMPLI » d’un montant de 50 € aux 21 agents communaux.",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 5
+    },
+    {
+      "numero": "2024-37",
+      "objet": "DÉCISION MODIFICATIVE – INTÉGRATION DES AVANCES",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 7
+    },
+    {
+      "numero": "2024-38",
+      "objet": "",
+      "famille": 5,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 10
+    }
+  ],
+  "ecartes": [
+    "2024-37 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2024-38 : porte sur une personne, compté sans objet ni résumé",
+    "2024-38 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

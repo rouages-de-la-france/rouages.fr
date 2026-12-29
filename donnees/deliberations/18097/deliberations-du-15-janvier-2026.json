@@ -1,0 +1,43 @@
+{
+  "id": "deliberations-du-15-janvier-2026",
+  "url": "https://www.fussy.fr/wp-content/uploads/2026/01/Deliberations-du-15-janvier-2026.pdf",
+  "sha256": "68f3f48b84414f0a8a65454730d1fa16d697b485b4c09b33df1474a47b0f3ee3",
+  "nature": "proces-verbal",
+  "seance": "2026-01-15",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "2026-01",
+      "objet": "OUVERTURE DU QUART DES CREDITS D’INVESTISSEMENT AVANT LE VOTE DU BUDGET",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2026-02",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "2026-01 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2026-02 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
