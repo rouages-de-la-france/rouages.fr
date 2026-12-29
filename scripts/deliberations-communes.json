@@ -2761,6 +2761,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "Proces-verbal-du-Conseil-Municipal-28-septembre-2026",
    "Compte-rendu-Conseil-Municipal-010618",
    "Compte-rendu-Conseil-Municipal-260119",
    "Compte-rendu-Conseil-Municipal-011018",
@@ -11835,7 +11836,11 @@
    "les procès-verbaux"
   ],
   "garder": "/(?![^/]*(lettres))[^/]*$",
-  "note": "la page des délibérations double les procès-verbaux ; seules les séances des 18 et 21 décembre 2026 n'ont pas encore le leur"
+  "note": "la page des délibérations double les procès-verbaux ; seules les séances des 18 et 21 décembre 2026 n'ont pas encore le leur",
+  "sansLien": [
+   "PV-DU-01-10-2025",
+   "PV-DU-10-12-2025"
+  ]
  },
  "71268": {
   "site": "http://www.lugny-les-charolles.net/",
