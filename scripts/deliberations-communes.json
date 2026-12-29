@@ -2380,7 +2380,11 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/(?!Mentions|Donnees|Deliberation-CM-25-mai)[^/]*$",
-  "note": "l'adresse de la liste du 7 décembre 2026 contient des accents mal encodés : téléchargement à vérifier"
+  "note": "l'adresse de la liste du 7 décembre 2026 contient des accents mal encodés : téléchargement à vérifier",
+  "sansLien": [
+   "CM7decembre2018",
+   "CM28mars2014"
+  ]
  },
  "23008": {
   "site": "https://www.aubusson.fr/",
@@ -2776,6 +2780,7 @@
   ],
   "note": "remonte à 2008",
   "sansLien": [
+   "REUNION-C.M.08.05.2008",
    "COMPTE-RENDU-REUNION-CM-29.06.2017",
    "COMPTE-RENDU-REUNION-CM-30.12.2019",
    "Conseil-Municipal-du-15.12.2025-PDF-297-Ko",
@@ -10227,7 +10232,12 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "/[^/]*PV[^/]*$|/8-Liste-des-deliberations-(29012024|2032026|20032026|1412-2026)\\.pdf$|/5a6762fc18cd2\\.pdf$",
-  "note": "listes gardées pour les quatre séances sans procès-verbal ; un fichier sans nom, rangé avec les comptes rendus, est gardé"
+  "note": "listes gardées pour les quatre séances sans procès-verbal ; un fichier sans nom, rangé avec les comptes rendus, est gardé",
+  "sansLien": [
+   "07-07-2025-PV",
+   "16-06-2025-PV",
+   "4-PV-du-CM-29-juin-2026"
+  ]
  },
  "69182": {
   "site": "http://www.saintbonnetdesbruyeres.fr/",
