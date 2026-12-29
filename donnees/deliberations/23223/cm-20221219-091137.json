@@ -1,0 +1,43 @@
+{
+  "id": "cm-20221219-091137",
+  "url": "http://www.saint-moreil.fr/uploads/CM%2020221219_091137.pdf",
+  "sha256": "494a38281524e962f97435b387a681cc479cfa69cff7028cd65d213b98b32700",
+  "nature": "proces-verbal",
+  "seance": "2022-12-12",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "121220221",
+      "objet": "Devis CERIG",
+      "famille": 0,
+      "resume": "Le conseil décide de mettre en œuvre les solutions proposées par la société CERIG : acquisition d'un disque dur SSD et mise en place d'une nouvelle plateforme de télétransmission des actes auprès de la Trésorerie.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "121220222",
+      "objet": "Bâtiments communaux",
+      "famille": 2,
+      "resume": "Le conseil décide de demander pour le début de l'année des devis d'isolation et de renouvellement des systèmes de chauffage de deux logements, et mandate le maire pour solliciter des entreprises.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Aire de service pour camping-car",
+      "famille": 7,
+      "resume": "Le conseil estime qu'il n'y a pas d'utilité d'avoir une aire de service pour camping-car, des aires existant dans les communes environnantes et l'investissement étant assez élevé.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "4 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

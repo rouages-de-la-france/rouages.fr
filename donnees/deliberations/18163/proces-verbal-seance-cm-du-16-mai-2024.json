@@ -1,0 +1,59 @@
+{
+  "id": "proces-verbal-seance-cm-du-16-mai-2024",
+  "url": "https://www.neuvydeuxclochers.fr/files/blocs/pieces-jointes/PROCES_VERBAL_SEANCE_CM_DU_16_MAI_2024.pdf",
+  "sha256": "fb9b0240ed79551086352cd12e3c4572bd80c9564e97c42d033a144422bfe741",
+  "nature": "proces-verbal",
+  "seance": "2024-05-16",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Délibération pour le lancement du projet « Lieu de convivialité-Médiathèque »",
+      "famille": 7,
+      "resume": "Le conseil décide de recruter un bureau d'étude sur la faisabilité et le lieu d'implantation d'un espace regroupant médiathèque et lieu de convivialité.",
+      "resultat": "adoptee",
+      "voix": [
+        4,
+        1,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Délibération pour la vente des parcelles « Maison »",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : intitulé introuvable dans la lecture de Tesseract, retiré",
+    "page 2 : résumé trop éloigné de la lecture de Tesseract, retiré"
+  ]
+}

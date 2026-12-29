@@ -1202,7 +1202,20 @@
    "les comptes rendus et procès-verbaux du conseil"
   ],
   "garder": "/(?!Mentions)[^/]*$",
-  "note": "la plupart des fichiers sont des scans sans nom, souvent par paires : sans doute la liste et le procès-verbal d'une même séance"
+  "note": "la plupart des fichiers sont des scans sans nom, souvent par paires : sans doute la liste et le procès-verbal d'une même séance",
+  "sansLien": [
+   "doc20240228134050",
+   "doc20240209092611",
+   "doc20231213071421",
+   "doc20230503095913",
+   "doc20220726112514",
+   "doc20220408115426",
+   "doc20220510111014",
+   "doc20230330182734",
+   "CR-Seance-du-15-Juin-2021",
+   "CR-Seance-du-14-Decembre-2021-1",
+   "PV-28-06-2022"
+  ]
  },
  "18042": {
   "site": "https://www.la-celle.fr/",
@@ -1269,7 +1282,10 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "garder": "/((?!liste)[^/]*|liste-delib-30-08-23|Liste-des-deliberations-du-10\\.12\\.2026)\\.pdf$",
-  "note": "listes gardées pour les deux seules séances sans procès-verbal"
+  "note": "listes gardées pour les deux seules séances sans procès-verbal",
+  "sansLien": [
+   "proces-verbal-30.06.2025"
+  ]
  },
  "18056": {
   "site": "https://chassy.fr/",
@@ -1363,6 +1379,7 @@
   ],
   "garder": "/(?![^/]*(delib|convention))[^/]*$",
   "sansLien": [
+   "1677599013-PV-CM-2023-02-24",
    "1760340564-PV-CM-2025-10-09"
   ]
  },
@@ -1624,6 +1641,10 @@
   "garder": "/Delib[^/]*$",
   "note": "jusqu'en 2025, un seul document par année : documents longs réunissant plusieurs séances",
   "sansLien": [
+   "Deliberations 2011",
+   "Deliberations 2014",
+   "Deliberations 2015",
+   "Deliberations 2016",
    "Deliberations 2021",
    "Deliberations 2022"
   ]
@@ -1670,7 +1691,12 @@
    "les comptes rendus de 2021 et 2022"
   ],
   "garder": "/(PV-|liste-delibs-14-dec|cm_|cr_)[^/]*$",
-  "note": "la liste de la dernière séance est gardée, faute de procès-verbal"
+  "note": "la liste de la dernière séance est gardée, faute de procès-verbal",
+  "sansLien": [
+   "PV-CM-26-MAI-26-SIGNE",
+   "PV-CM-29-SEPT-26-SIGNE",
+   "cr_du_cm_du_4_mai_22_modifie"
+  ]
  },
  "18141": {
   "site": "https://www.ville-mehun-sur-yevre.fr/",
@@ -1713,6 +1739,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1791882610-CR-du-29-09-2026-2"
   ]
  },
  "18145": {
@@ -1724,7 +1753,11 @@
    "les comptes rendus du conseil"
   ],
   "garder": "/cr_[^/]*$",
-  "note": "les séances remontent à 2014"
+  "note": "les séances remontent à 2014",
+  "sansLien": [
+   "cr_conseil_municipal_2026_06_01",
+   "cr_conseil_municipal_2026_07_06"
+  ]
  },
  "18148": {
   "site": "https://www.ville-mereau.fr/",
@@ -1953,7 +1986,10 @@
   "quoi": [
    "les délibérations, séance par séance"
   ],
-  "garder": "/(?!\\d+-Deliberation-2025_4bis)[^/]*$"
+  "garder": "/(?!\\d+-Deliberation-2025_4bis)[^/]*$",
+  "sansLien": [
+   "1777285559-Deliberations-du-23-avril-2026"
+  ]
  },
  "18190": {
   "site": "https://www.quincy18.fr/",
@@ -2009,6 +2045,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CM-2024-04-04",
+   "CM-2023-06-07"
   ]
  },
  "18207": {
@@ -2038,7 +2078,10 @@
   "quoi": [
    "les listes des délibérations"
   ],
-  "note": "noms de fichiers opaques"
+  "note": "noms de fichiers opaques",
+  "sansLien": [
+   "z3uvhh9wtpinlma"
+  ]
  },
  "18212": {
   "site": "https://mairie-stgermaindesbois18.fr/",
@@ -2242,7 +2285,12 @@
    "les procès-verbaux"
   ],
   "garder": "/([^/]*PV-?[^/]*|Reunion-CM[^/]*|Liste-recapitulative-des-deliberations-1)\\.pdf$",
-  "note": "la première liste, sans date, semble être celle de décembre 2026, sans procès-verbal"
+  "note": "la première liste, sans date, semble être celle de décembre 2026, sans procès-verbal",
+  "sansLien": [
+   "PV-CM-06-06-2025",
+   "PV-CM-05-04-2024",
+   "PV-CM-21-11-2025"
+  ]
  },
  "18242": {
   "site": "https://www.sancoins.fr/",
@@ -2390,7 +2438,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?!(?!6929602c6e9e)[^/]*(deliberation|note-pres))[^/]*$",
-  "note": "la liste de décembre 2026 est gardée, faute de procès-verbal"
+  "note": "la liste de décembre 2026 est gardée, faute de procès-verbal",
+  "sansLien": [
+   "1778576652-PV-du-conseil-municipal-du-27-avril-2026"
+  ]
  },
  "18272": {
   "site": "https://www.veaugues.fr/",
@@ -2731,6 +2782,7 @@
   ],
   "note": "noms de fichiers sans signification : contenu à contrôler à la lecture",
   "sansLien": [
+   "wkweoozflthfbxm",
    "x4ok69z6dol1u"
   ]
  },
@@ -3094,6 +3146,9 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR_RCM_2021_06_02"
   ]
  },
  "23131": {
@@ -3266,6 +3321,9 @@
   "garder": "/(?![^/]*(ODJ|liste|1716378876|1710864345|1705583073|1700581271|1681717250|1676563684|1672238762|1669647891))[^/]*$",
   "note": "sept fichiers sans intitulé, rangés avec les listes des délibérations et en double d'un procès-verbal, sont écartés par leur numéro",
   "sansLien": [
+   "1760687109-PV-CM-DU-04-SEPT-2025",
+   "1729761526-PV-CM-DU-25-SEPTEMBRE-2024",
+   "1795082122-Seance-du-05-juin-2026",
    "1795082190-Seance-du-22-juin-2026",
    "1760687078-PV-DU-04-JUIN-2025"
   ]
@@ -3398,6 +3456,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV du CM 2 novembre - modifié et signé"
   ]
  },
  "23232": {
@@ -6957,6 +7018,10 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1766415109-CM-25-09-2025",
+   "1766415324-CM-19-02-2024"
   ]
  },
  "58079": {
@@ -12231,7 +12296,10 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "note": "noms sans date : les documents anciens ne se trient pas"
+  "note": "noms sans date : les documents anciens ne se trient pas",
+  "sansLien": [
+   "articles-7-50"
+  ]
  },
  "71209": {
   "site": "https://www.frontenaud.fr/",
