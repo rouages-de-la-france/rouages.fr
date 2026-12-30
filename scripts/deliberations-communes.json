@@ -984,6 +984,20 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1773388882-seance-du-16-janvier-2026",
+   "1710753111-1669906200-PV-reunion-du-CM-du-23.09.2022",
+   "1710753008-pv-01-juin-2023",
+   "1790760553-proces-verbal-reunion-28-septembre-2026",
+   "1714461661-PV-conseil-26012024",
+   "1752746928-compte-rendu-CM-20062025",
+   "1738666319-Compte-rendu-du-Conseil-du-13122024",
+   "1738666254-Compte-rendu-du-Conseil-du-15112024",
+   "1761908697-doc04821920251031113539",
+   "1738232171-doc04491920250130114217",
+   "1729086232-conseil-municipal-du-20092024",
+   "1720365723-doc04215520240707172913"
   ]
  },
  "15009": {
@@ -1003,7 +1017,10 @@
   "quoi": [
    "les comptes rendus et procès-verbaux du conseil"
   ],
-  "garder": "/fr/media/(?!reglement)"
+  "garder": "/fr/media/(?!reglement)",
+  "sansLien": [
+   ""
+  ]
  },
  "15014": {
   "site": "https://www.aurillac.fr/",
@@ -1023,7 +1040,10 @@
    "les procès-verbaux du conseil, page 5",
    "les procès-verbaux du conseil, page 6"
   ],
-  "note": "la page des délibérations redonne, en images, celles des procès-verbaux : non lue"
+  "note": "la page des délibérations redonne, en images, celles des procès-verbaux : non lue",
+  "sansLien": [
+   ""
+  ]
  },
  "15021": {
   "site": "https://commune-boisset-cantal.fr/",
@@ -1050,6 +1070,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1781102975-doc05185420260610164222-1"
   ]
  },
  "15094": {
@@ -1120,6 +1143,9 @@
   ],
   "quoi": [
    "les comptes rendus et délibérations du conseil"
+  ],
+  "sansLien": [
+   "1765214529-Compte-rendu-CM-du-24-avril-2025"
   ]
  },
  "15142": {
@@ -1148,6 +1174,12 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Conseil-Municipal-du-28.11.2025",
+   "Conseil-Municipal-du-18.09.2025",
+   "Conseil-Municipal-19.12.2026",
+   "2026.06.05_Proces-Verbal-1"
   ]
  },
  "15162": {
@@ -1168,7 +1200,12 @@
   "quoi": [
    "les comptes rendus et délibérations du conseil"
   ],
-  "garder": "/(?![^/]*([Nn]ote de synth))[^/]*$"
+  "garder": "/(?![^/]*([Nn]ote de synth))[^/]*$",
+  "sansLien": [
+   "1773563887-Archivees-complet_Juin2016",
+   "1781196729-2-SEANCE-DU-21-MARS-2026",
+   "1782492879-5-SEANCE-DU-05-JUIN-2026-21H00"
+  ]
  },
  "15166": {
   "site": "https://www.roumegoux.fr/",
@@ -14028,7 +14065,10 @@
    "les procès-verbaux, comptes rendus et listes du conseil, sur LegalView"
   ],
   "garder": "\\b(CR|PV|compte.?rendu|proc[eè]s.?verbal|liste|DEL\\d{4}-\\d+)\\b|^conseil municipal du ",
-  "note": "LegalView n'a pas de robots.txt ; `garder` se lit sur le titre du document ; ordres du jour, convocations et maquettes budgétaires laissés"
+  "note": "LegalView n'a pas de robots.txt ; `garder` se lit sur le titre du document ; ordres du jour, convocations et maquettes budgétaires laissés",
+  "sansLien": [
+   "file"
+  ]
  },
  "71316": {
   "site": "https://www.montmelard.fr/accueil",
