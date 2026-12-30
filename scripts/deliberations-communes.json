@@ -1028,7 +1028,12 @@
    "les procès-verbaux depuis 2024 et les délibérations de 2022 et 2023"
   ],
   "garder": "/((?![^/]*Approbation)[^/]*(PV s.ance|PV de la s.ance|Proc.{1,2}s-verbal s.ance|PV approuv|PV sign)[^/]*|(?![^/]*annexe)[^/]*-202[23]_\\d[^/]*)$",
-  "note": "les procès-verbaux ne commencent qu'en 2024 : les délibérations une par une sont gardées pour 2022 et 2023, qui n'ont rien d'autre, et écartées ensuite ; dernier procès-verbal en mai 2026"
+  "note": "les procès-verbaux ne commencent qu'en 2024 : les délibérations une par une sont gardées pour 2022 et 2023, qui n'ont rien d'autre, et écartées ensuite ; dernier procès-verbal en mai 2026",
+  "sansLien": [
+   "58C2CC34-1AA4-43ED-9E7C-59115BAD7831-2023_12 Contrat SGA Meyer",
+   "E3154E0B-529F-4D9A-BA77-9409D5F699FC-2023_56 Contrat Meyer",
+   "FF5A6489-32D7-498B-9FD9-546FABDB4BFF-2026 04 15 PV séance"
+  ]
  },
  "18015": {
   "site": "https://www.aubigny.net/",
@@ -2060,7 +2065,14 @@
    "les comptes rendus du conseil jusqu'en mars 2023, puis les délibérations"
   ],
   "garder": "/\\d+-(COMPTE-RENDU|(?![^/]*(ANNEXE|N2023-06-|N2024-3[69]-|N\\.?2022|N2023-0[123]-))DELIB)[^/]*$",
-  "note": "aucun compte rendu après mars 2023 : les délibérations une par une sont gardées ensuite, sauf trois dont le nom de fichier cite un particulier"
+  "note": "aucun compte rendu après mars 2023 : les délibérations une par une sont gardées ensuite, sauf trois dont le nom de fichier cite un particulier",
+  "sansLien": [
+   "1652694493-COMPTE-RENDU-DU-30-SEPTEMBRE-2021",
+   "1622478356-COMPTE-RENDU-DU-CONSEIL-MUNICIPAL",
+   "1677597504-COMPTE-RENDU-DU-13-DECEMBRE-2022",
+   "1677597457-COMPTE-RENDU-DU-10-OCTOBRE-2022",
+   "1677597402-COMPTE-RENDU-DU-30-JUIN-2022"
+  ]
  },
  "18191": {
   "site": "https://mairie-raymond.fr/",
@@ -2482,6 +2494,7 @@
   "garder": "/\\d+-(PV|Proces-verbal|CR|compte-rendu|Deliberations-du-2-juillet-2026)[^/]*$",
   "note": "délibérations gardées pour la seule séance sans procès-verbal (2 juillet 2026)",
   "sansLien": [
+   "1616430989-CR-du-25-mai-2020",
    "1616431001-CR-du-29-juin-2020",
    "1616430977-CR-DU-10juillet-2020",
    "1616430962-CR-du-7-septembre-2020",
@@ -7082,6 +7095,11 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "cr-cm-2025-10-28",
+   "pv-cm-du-19-nov",
+   "pv-conseil-municipal-du-1-avril-2026"
   ]
  },
  "43262": {
@@ -9890,7 +9908,19 @@
   "quoi": [
    "les délibérations"
   ],
-  "note": "408 fichiers aux noms illisibles (empreintes), sans doute des délibérations une par une ; la commune n'a que cela dans le lot : à sonder avant de tout lire"
+  "note": "408 fichiers aux noms illisibles (empreintes), sans doute des délibérations une par une ; la commune n'a que cela dans le lot : à sonder avant de tout lire",
+  "sansLien": [
+   "856e2d815d785923c625512888fd246d3412fb66",
+   "882393e4069481d7c14d27b5300aed293392d8f3",
+   "bba1e7cc579cb1537e526124318aff49042c6151",
+   "40a918ea9a92a4b4e2309809051e1d561b7cd0db",
+   "84156a58dff52f325ccd83cbd1a772e7b5e49b4c",
+   "1838374cf4d011bc002695f31b8cc9596bfd7e64",
+   "4ec23333397ebcec32e11e72354e87f648f15dcd",
+   "185be9ca3ac0285d63553e62c31f3f32eefb39b9",
+   "aca4f93ba4e71cd6d0643fb87438ec96f361cfeb",
+   "989648e1152e4e9c89e1e7ab379ea5b51ab45526"
+  ]
  },
  "69007": {
   "site": "https://www.ampuis.fr/",
@@ -10908,7 +10938,17 @@
   "quoi": [
    "les délibérations"
   ],
-  "note": "342 fichiers aux noms illisibles (identifiants), sans doute des délibérations une par une ; la commune n'a que cela : à sonder avant de tout lire"
+  "note": "342 fichiers aux noms illisibles (identifiants), sans doute des délibérations une par une ; la commune n'a que cela : à sonder avant de tout lire",
+  "sansLien": [
+   "85cb7866a4991b4d7c9fb4005e370bc68c6b87a5",
+   "54a94bb2302b0c5d8665a08f833bad2b5f055aa7",
+   "14ad524ceb1c5f4768d0ebaa903f6dc654063ace",
+   "0d94604dc0b9d2fcdef1ef6be0c18e4dc98f598a",
+   "32cc9454761b42f50d014b02c604d78a18e720ca",
+   "49e27ae03fec4d1380535786783dc606c9514b24",
+   "652271a6e93f893c7db7435f3fb6bee87a4ac26f",
+   "7758a42784069842a9e7f9b8d8309142eb6e7cf6"
+  ]
  },
  "69116": {
   "site": "https://www.limonest.fr/",
@@ -12029,7 +12069,16 @@
    "les délibérations"
   ],
   "garder": "/(DEL\\d\\d_\\d\\d_\\d\\d_\\d+B?(_CER\\d+_\\d+_SG)?|PV_du_[^/]*)\\.pdf$",
-  "note": "la commune ne publie que ses délibérations, une par une : 2 962 fichiers. Seules celles de juin 2024 à décembre 2026 sont gardées ; les quelque 2 390 plus anciennes (2011 à début 2024) attendent une décision. Annexes, vœux et amendements écartés"
+  "note": "la commune ne publie que ses délibérations, une par une : 2 962 fichiers. Seules celles de juin 2024 à décembre 2026 sont gardées ; les quelque 2 390 plus anciennes (2011 à début 2024) attendent une décision. Annexes, vœux et amendements écartés",
+  "sansLien": [
+   "DEL26_02_02_46",
+   "DEL26_04_04_21_CER26_021_SG",
+   "DEL26_06_15_38",
+   "DEL26_06_15_24",
+   "DEL26_06_15_10",
+   "DEL26_10_05_38",
+   "DEL26_10_05_33"
+  ]
  },
  "69260": {
   "site": "http://www.vernaison.fr/",
@@ -12922,6 +12971,12 @@
   ],
   "garder": "/(?![^/]*(decision-))[^/]*$",
   "sansLien": [
+   "Proces-Verbal-du-Conseil-Municipal-du-21-Novembre-2022",
+   "PROCES-VERBAL-DU-CONSEIL-MUNICIPAL-DU-05-JUIN-2023",
+   "proces-verbal-du-conseil-municipal-du-03-juin-2024",
+   "proces-verbal-du-31-mars-2025",
+   "Proces-verbal-de-la-seance-du-30-juin-2025",
+   "Proces-verbal-du-conseil-municipal-du-20-03-2026",
    "liste-des-deliberations-du-CM-du-09-11-2026"
   ]
  },
