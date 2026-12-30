@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-six-departements-voisins
+  date: 2026-12-30
+  genre: donnees
+  titre: Le tour des conseils municipaux des départements voisins est terminé
+  texte: >-
+    Saône-et-Loire, Haute-Loire, Creuse, Nièvre, Cher et Rhône : les pages de 535 communes disent ce
+    que leur conseil municipal a voté, soit près de 199 000 délibérations, d’après les documents
+    que ces communes publient sur leur site. Quand une page ou une séance manque, la page de la commune le dit.
+  lien: /nouveautes
 - id: papiers-mairies-equipees
   date: 2026-12-29
   genre: donnees
