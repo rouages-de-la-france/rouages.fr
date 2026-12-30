@@ -699,6 +699,8 @@ export function pdfsDe(html: string, base: string): string[] {
   }
   // Les sites de Neopse servent leurs pièces jointes sans « .pdf » dans l'adresse, et donnent leur type à côté.
   for (const m of html.matchAll(/<a\s[^>]*href="(https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*data-type="PDF"/gi)) vus.add(m[1]);
+  // Le site des Aix-d'Angillon (« document-315.html ») et une présentation plus récente de Neopse ne disent « (PDF … » que dans le texte du lien.
+  for (const m of html.matchAll(/<a\s[^>]*href="(document-\d+\.html|https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*>((?:(?!<\/a>)[\s\S]){0,600})<\/a>/gi)) if (/\(PDF\s/i.test(m[2])) vus.add(new URL(m[1], base).toString());
   return [...vus];
 }
 

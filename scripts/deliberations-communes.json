@@ -194,6 +194,20 @@
    "20221020pv-cm_22afe1010ff1bdef12194fd8259c2a4f"
   ]
  },
+ "03087": {
+  "site": "https://www.couleuvre-troncais.fr/",
+  "pages": [
+   "https://www.couleuvre-troncais.fr/proces-verbaux-deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "/PV-[^/]*$",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "PV-designation-des-delegues-du-conseil-municipal-et-de-leurs-suppleants-en-vue-de-lelection-des-senateurs"
+  ]
+ },
  "03099": {
   "site": "https://www.deux-chaises.fr/",
   "pages": [
@@ -954,6 +968,42 @@
   ],
   "garder": "/(PV|Pr[^/]{1,4}s[-_]verbal)[^/]*$",
   "note": "les séances de juin et décembre 2026 n'ont que des délibérations une par une, écartées en attendant leur procès-verbal"
+ },
+ "18003": {
+  "site": "https://www.lesaixdangillon.fr/",
+  "pages": [
+   "https://www.lesaixdangillon.fr/pages/2026/",
+   "https://www.lesaixdangillon.fr/pages/2025/",
+   "https://www.lesaixdangillon.fr/pages/2024/",
+   "https://www.lesaixdangillon.fr/pages/2023/",
+   "https://www.lesaixdangillon.fr/pages/2022/",
+   "https://www.lesaixdangillon.fr/pages/2021/",
+   "https://www.lesaixdangillon.fr/pages/2020-2/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil depuis 2020"
+  ],
+  "note": "le site numérote ses fichiers (« document-315.html » est un PDF) ; le compte rendu du 25 mai 2020 est un fichier Word, non lu ; celui du 1er juin 2026 est un document de travail (« PROJET » en filigrane), écarté jusqu'à la version définitive",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "garder": "/(?!document-310\\.html$)[^/]*$",
+  "sansLien": [
+   "document-309",
+   "document-303",
+   "document-301",
+   "document-299",
+   "document-186",
+   "document-297",
+   "document-287",
+   "document-206",
+   "document-214",
+   "document-265",
+   "document-224",
+   "document-221",
+   "document-219",
+   "document-227",
+   "document-233",
+   "document-243"
+  ]
  },
  "18004": {
   "site": "https://www.allogny.fr/",
@@ -5061,6 +5111,28 @@
    "CM230626_PV_Seance_270326-1"
   ]
  },
+ "42208": {
+  "site": "https://saint-christo-en-jarez.fr/fr/",
+  "pages": [
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux",
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux/2/",
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux/3/",
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux/4/",
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux/5/",
+   "https://saint-christo-en-jarez.fr/fr/rp/1685777/comptes-rendus-et-proces-verbaux-des-conseils-municipaux/6/"
+  ],
+  "quoi": [
+   "les comptes rendus et les procès-verbaux du conseil"
+  ],
+  "fiches": "^/fr/rp/1685777/\\d+/(?!ordre-du-jour)",
+  "note": "l'annuaire donne encore l'ancien site, www.st-christo.fr, qui renvoie ici ; les ordres du jour sont laissés",
+  "malgreRobots": "Des procès-verbaux du conseil que la loi oblige la commune à publier en ligne, sur un serveur dont le robots.txt refuse les téléchargements à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "849291",
+   "2136035",
+   "2306580"
+  ]
+ },
  "42209": {
   "site": "http://www.saintecolombesurgand.fr/",
   "pages": [
@@ -6234,6 +6306,22 @@
    "1650959841-PV-CM-2022.02-du-27-janvier-2022",
    "1643627048-PV-cm-du-20-01-2022",
    "1664547198-PV-CM-2022.05-du-30-Juin-2022"
+  ]
+ },
+ "43061": {
+  "site": "https://commune-chaspinhac.fr/",
+  "pages": [
+   "https://commune-chaspinhac.fr/index.php/compte-rendu/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "conseil-municipal-08-decembre-20-22",
+   "conseil-municipal-1-juillet-2024",
+   "conseil-municipal-16-juin-2022",
+   "Compte-rendu-du-31.03.2022"
   ]
  },
  "43062": {
@@ -7470,6 +7558,41 @@
    "Proces-verbal-CM-17-12-25"
   ]
  },
+ "58086": {
+  "site": "https://mairiecosnesurloire.fr/",
+  "pages": [
+   "https://mairiecosnesurloire.fr/vie-municipale/elus-et-institution/les-conseils-municipaux/",
+   "https://mairiecosnesurloire.fr/vie-municipale/elus-et-institution/les-deliberations/",
+   "https://mairiecosnesurloire.fr/vie-municipale/elus-et-institution/liste-des-deliberations-2026/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil et les délibérations"
+  ],
+  "garder": "/(?!CHARTE|RI-DU-CM|ODJ|99_BU)[^/]*$",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "99_DE-058-215800863-202209-11",
+   "Deliberation-n°-2022-12-115-Attri",
+   "Deliberation-n°-2022-12-117-Jugem",
+   "Liste-des-deliberations-examinees-en-seance-du-23-02",
+   "99_DE-058-215800863-20230303-DEL2023_02_004-DE-1-1_1",
+   "DEL-054-Concession",
+   "99_DE-058-215800863-20230921-DEL2023_09_075-DE-1-1_1",
+   "99_DE-058-215800863-20231214-DEL2023_12_101-DE-1-1_1",
+   "99_DE-058-215800863-20231214-DEL2023_12_093-DE-1-1_1",
+   "99_DE-058-215800863-20231214-DEL2023_12_092-DE-1-1_1",
+   "99_DE-058-215800863-20231214-DEL2023_12_096-DE-1-1_1",
+   "99_DE-058-215800863-20240404-DEL2024_04_017-DE-1-1_1-Partie-2",
+   "99_DE-058-215800863-20240627-DEL2024_06_047-DE-1-1_1-1",
+   "99_DE-058-215800863-20241212-DELIB2024_12_89-DE-1-1_1",
+   "99_DE-058-215800863-20241212-DELIB2024_12_75-DE-1-1_1",
+   "99_DE-058-215800863-20250212-DEL2025_02_019-DE-1-1_1",
+   "CR-CM-12-fevrier-2025",
+   "CR-CM-6-JANVIER-2025",
+   "CR-CM-25-02-1",
+   "CR-CM-24-06"
+  ]
+ },
  "58087": {
   "site": "https://www.cossaye.fr/",
   "pages": [
@@ -7639,6 +7762,48 @@
    "pv CM du 15.11.2023 approuve",
    "PV CM du 07 10 2025 approuve le 16.12.2025",
    "PV CM DU 12 01 2026 approuve le 23.02.2026"
+  ]
+ },
+ "58131": {
+  "site": "https://www.ville-guerigny.fr/",
+  "pages": [
+   "https://www.ville-guerigny.fr/vie-municipale/deliberation-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux et les délibérations du conseil"
+  ],
+  "garder": "^(?!.*2026/05/(pv|delib-signees)\\.pdf$).*/(?!NOTE-|Reglement-)[^/]*$",
+  "note": "deux liens de la page mènent au site d'une autre ville (Albert, Somme) : à écarter",
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "SKM_C251i26070814240",
+   "SKM_C251i26042409340",
+   "SKM_C251i25121916100",
+   "SKM_C251i25121916090",
+   "SKM_C251i25091614010",
+   "SKM_C251i25091613580",
+   "PV_21122022",
+   "PV_17062022",
+   "PV_21112022",
+   "Proces-Verbal_CM_18-12-2020",
+   "Proces-Verbal_CM_02-10-2020-",
+   "Proces-Verbal_CM_17-07-2020-",
+   "Octobre-2023",
+   "10_Proces-Verbal_CM_15-10-2021_02",
+   "07_Proces-Verbal_CM_26_03_2021-",
+   "13_Proces-Verbal_CM_23-03-2022",
+   "Proces-verbal-juillet-2023",
+   "Proces-verbal-Octobre-2023",
+   "SKM_C251i25070415090",
+   "S30C-0i24070212500",
+   "SKM_C251i24110412150",
+   "SKM_C251i24122413480",
+   "SKM_C251i24122413470",
+   "PV-",
+   "SKM_C251i25030413521",
+   "SKM_C251i25032714110",
+   "PV-6-7-26",
+   "PV"
   ]
  },
  "58144": {
@@ -8022,6 +8187,33 @@
   "note": "listes gardées pour les seules séances sans procès-verbal, 23 décembre 2024 et 11 décembre 2026 ; un second « compte rendu » du 17 décembre 2025, rangé parmi les listes, est écarté",
   "sansLien": [
    "1791196131-Proces-verbal-conseil-municipal-vendredi-19-juin-2026--APPROUVE"
+  ]
+ },
+ "58264": {
+  "site": "https://www.mairie-stpierrelemoutier.fr/",
+  "pages": [
+   "https://www.mairie-stpierrelemoutier.fr/comptes-rendus-2020",
+   "https://www.mairie-stpierrelemoutier.fr/comptes-rendus-2021",
+   "https://www.mairie-stpierrelemoutier.fr/comptes-rendus-2022",
+   "https://www.mairie-stpierrelemoutier.fr/2022-2",
+   "https://www.mairie-stpierrelemoutier.fr/2024-2",
+   "https://www.mairie-stpierrelemoutier.fr/2025-2",
+   "https://www.mairie-stpierrelemoutier.fr/2026-2"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil et les délibérations"
+  ],
+  "malgreRobots": "Des comptes rendus du conseil que la loi oblige la commune à publier en ligne, sur un site que le robots.txt refuse à tous les robots, sans nommer ni Rouages.fr ni Claude : décision du 17 décembre 2026 (docs/07-risques.md, section 13), déclarée le 30 décembre 2026.",
+  "sansLien": [
+   "DELIB-CM-20-03-2026",
+   "CRCM-27-04",
+   "CRCM-DU-30-09-2025",
+   "CRCM-26-03-24",
+   "CR-CM-du-20-03-26",
+   "CM-DU-20-MARS",
+   "20210416-1624-cm-du-8-fevrier-2021_compressed",
+   "20201103-1140-conseil-municipal-du-25-05-2020_compressed",
+   "20201103_1117-_-conseil_municipal_du_1er_juillet_2020_compressed"
   ]
  },
  "58266": {
