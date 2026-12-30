@@ -1,0 +1,62 @@
+{
+  "id": "20240222-pv-cm",
+  "url": "http://www.ste-colombe.fr/photos_site/GaleriePDF/DELIBERATIONS%20CM/20240222_PV_CM.pdf",
+  "sha256": "a7cb88483efdf12dd0996a3bf72bca3558e8a444bac843f046c1034e63e0eaa5",
+  "nature": "proces-verbal",
+  "seance": "2024-02-22",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 10,
+  "deliberations": [
+    {
+      "numero": "2024-003",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "retiree",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2024.003",
+      "objet": "Versement d'une prime de pouvoir d'achat exceptionnelle aux agents de la commune de Sainte-Colombe",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2024.004",
+      "objet": "Acquisition de caméras piétons : Demande de subvention de l'Etat au titre du FIPDR",
+      "famille": 6,
+      "resume": "Le conseil approuve l'acquisition de deux caméras piétons pour la police municipale, d'un montant de 1995 € HT, et sollicite une subvention de l'Etat au titre du FIPDR.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2024.005",
+      "objet": "Avenant n°4 aux conventions de mise à disposition partielle des services des communes membres concernant l'entretien des voiries d'intérêt communautaire",
+      "famille": 4,
+      "resume": "Le conseil approuve l'avenant n°4 à la convention avec Vienne Condrieu Agglomération, qui la prolonge d'une année, jusqu'au 31 décembre 2024.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2024.006",
+      "objet": "Actualisation et modification des statuts de Vienne Condrieu Agglomération",
+      "famille": 4,
+      "resume": "Le conseil approuve les statuts actualisés et modifiés de Vienne Condrieu Agglomération, qui renforcent notamment ses compétences en matière de transition énergétique et de mutualisation.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 8
+    }
+  ],
+  "ecartes": [
+    "2024-003 : porte sur une personne, compté sans objet ni résumé",
+    "2024.003 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "proces-verbal-du-21-mars",
+  "url": "https://www.aubusson.fr/wp-content/uploads/2026/04/PROCES-VERBAL-DU-21-MARS.pdf",
+  "sha256": "5bcb8afb5c7281a88c7b546c17eee9cc9b14001a15505d98ddc267d40d164e5b",
+  "nature": "proces-verbal",
+  "seance": "2026-03-21",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Fixation du nombre d’adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe à 6 le nombre des adjoints de la ville.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "5",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "3 : porte sur une personne, compté sans objet ni résumé",
+    "5 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
