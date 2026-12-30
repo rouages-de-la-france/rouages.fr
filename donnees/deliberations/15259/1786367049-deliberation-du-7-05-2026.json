@@ -1,0 +1,52 @@
+{
+  "id": "1786367049-deliberation-du-7-05-2026",
+  "url": "http://www.vieillespesse.fr/userfile/fichier-telechargement/1786367049-DELIBERATION-DU-7-05-2026.pdf",
+  "sha256": "e6644fefca030eccde3e3fbffddd4090dfe45964fda9539a62938527563e65d4",
+  "nature": "proces-verbal",
+  "seance": "2026-05-07",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "DE_027BIS_2026",
+      "objet": "Transfert d'un bien de section de la Fageole, parcelle AP 324, dans le domaine communal de Vieillespesse",
+      "famille": 2,
+      "resume": "Le maire reçoit pouvoir de signer les documents du transfert à la commune de la parcelle de section AP 324 ; la délibération DE_027_2026 est annulée et remplacée.",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "DE_028_2026",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        11,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "DE_029_2026",
+      "objet": "Rectificatif - Transfert d'un bien de section de la Fageole, parcelle AP 324, dans le domaine communal de Vieillespesse",
+      "famille": 2,
+      "resume": "Le conseil corrige le numéro de parcelle dans la délibération DE_040_2025 : il faut lire AP n° 324.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "DE_028_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DE_029_2026 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
