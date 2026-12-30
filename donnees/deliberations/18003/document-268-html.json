@@ -1,0 +1,46 @@
+{
+  "id": "document-268-html",
+  "url": "https://www.lesaixdangillon.fr/document-268.html",
+  "sha256": "7420154f55d4d05b6e10f571eb91126151ee327f9012ea40e25cdda4f1ad6fec",
+  "nature": "proces-verbal",
+  "seance": "2024-08-26",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "Mise en vente de l’ancien Trésor Public – mandat simplifié avec ImmoRevente",
+      "famille": 2,
+      "resume": "Le conseil décide la mise en vente du bâtiment de l'ancien Trésor Public pour 160 000 € et autorise la signature d'un mandat de vente simple sans exclusivité avec l'agence Immo Revente.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "4",
+      "objet": "Convention d’assistance à maitrise d’ouvrage avec le Cher Ingénierie Territoires pour l’opération de réhabilitation des anciennes Vallières",
+      "famille": 0,
+      "resume": "Le conseil accepte l'offre du CIT pour une mission d'assistance à maitrise d'ouvrage de la restructuration du site des anciennes Vallières, pour un montant de 6 240 € TTC.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "4 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-sept-communes-robots
+  date: 2026-12-30
+  genre: donnees
+  titre: Les conseils municipaux de sept communes de plus, dont Cosne-Cours-sur-Loire
+  texte: >-
+    Cosne-Cours-sur-Loire, Guérigny et Saint-Pierre-le-Moûtier dans la Nièvre, Les Aix-d’Angillon dans
+    le Cher, Saint-Christo-en-Jarez dans la Loire, Chaspinhac en Haute-Loire et Couleuvre dans l’Allier :
+    leurs pages disent ce que le conseil a voté, soit plus de 2 600 délibérations. Leur site, ou le
+    serveur qui garde leurs documents, demande à tous les robots de ne pas le lire : la page de chaque
+    commune dit que Rouages.fr l’a fait malgré tout, et une mairie qui le souhaite peut nous écrire.
+  lien: /nouveautes
 - id: deliberations-six-departements-voisins
   date: 2026-12-30
   genre: donnees

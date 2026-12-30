@@ -1,0 +1,32 @@
+{
+  "id": "1424718",
+  "url": "https://api.neopse.com/rest/site/files/download/1424718",
+  "sha256": "039e90c66937608459c4b5ac65a8ce212365094f4534dc4eb9f57e4cf6a7dd81",
+  "nature": "proces-verbal",
+  "seance": "2023-08-07",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "DEL2023-08-01",
+      "objet": "Demande de subvention dans le cadre d’un appel à projet du FEDER",
+      "famille": 6,
+      "resume": "Le conseil valide le dépôt d'une demande de subvention de 200 000 € HT au FEDER pour la réhabilitation du 1er étage de la méthanerie.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL2023-08-02",
+      "objet": "Renouvellement d’un poste non permanent- Contrat projet (catégorie C)",
+      "famille": 3,
+      "resume": "Le conseil valide le renouvellement d'un emploi non permanent de conseiller numérique à temps complet, pour une durée de trois ans, du 31 août 2023 au 31 août 2026.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": []
+}

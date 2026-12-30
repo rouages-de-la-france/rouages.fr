@@ -300,6 +300,14 @@ ok(
     pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/215" class="x" data-type="PDF">', 'https://www.exemple.fr').length === 1,
   "les fiches d'une liste se suivent sur le même hôte, et leurs pièces jointes se trouvent",
 );
+ok(
+  pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/216" class="x" title="Télécharger">PV.pdf (PDF - 0.85Mo)</a>', 'https://www.exemple.fr').length === 1,
+  "une pièce jointe de Neopse se reconnaît aussi au texte de son lien",
+);
+ok(
+  pdfsDe('<a href="document-315.html"><span>compte rendu</span> (PDF 399.19 Ko)</a> <a href="document-176.html">compte rendu (DOCX 24 Ko)</a>', 'https://www.exemple.fr/').join() === 'https://www.exemple.fr/document-315.html',
+  "un PDF servi sous « document-315.html » se reconnaît à ce qu'annonce son lien, un fichier Word n'est pas pris",
+);
 
 // Le décompte s'imprime dans les deux sens, en chiffres ou en lettres, mais ne se mélange pas.
 {
