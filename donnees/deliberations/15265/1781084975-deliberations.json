@@ -1,0 +1,36 @@
+{
+  "id": "1781084975-deliberations",
+  "url": "https://www.ydes.fr/userfile/fichier-telechargement/1781084975-Deliberations.pdf",
+  "sha256": "5218f59751563366d85289306cc351cf820d1467c04e5fcd686a319319e70045",
+  "nature": "proces-verbal",
+  "seance": "2026-06-05",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "DEL_050_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DEL_051_2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "DEL_050_2026 : porte sur une personne, compté sans objet ni résumé",
+    "DEL_050_2026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "DEL_051_2026 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

@@ -1350,6 +1350,51 @@
    "Adoption+du+PV+du+CM+du+25+09+2026"
   ]
  },
+ "15120": {
+  "site": "http://www.mauriac.fr/",
+  "pages": [
+   "http://www.mauriac.fr/compte-rendus-de-conseils"
+  ],
+  "quoi": [
+   "les procès-verbaux et délibérations"
+  ],
+  "garder": "^(?!.*(LISTE|DAFBCE76-|92024FC9-|actualisation-des-tarifs \\(1\\))).*(/[^/]*-(PV[ -][^/]*|CR-CM-[^/]*)$|/[^/]*D[eé]lib[a-zé]*[ -]*(2022-|2023-11-29|2024-02-02|2026-12-04)[^/]*$|D[eé]lib[a-zé]* 2026-04-09_[2-5]|2026-0(9-30|6-05)-1A)",
+  "sansLien": [
+   "199BE911-1A48-42D6-A97D-BE1BB55CCE21-PV du conseil municipal du 11 avril  2024",
+   "281C73CA-83C7-49AF-B262-D4503CD83149-PV du conseil municipal du 03 mars 2023",
+   "2f6e09c471e4-Deliberation-2026-12-04_1A-Piece-annexe-PV",
+   "32eb58c6a1c4-Deliberation-2026-12-04_8A-Piece-annexe-pret",
+   "40A28925-2002-4C42-9CAC-A2B228E315FC-PV 20 mars 2025",
+   "5642D9E0-D447-4870-85A9-00F4E45401A1-PV 05 juin 2026",
+   "607D0E53-1134-4ABB-9FD7-E8ECB9F1F1A3-CR-CM-15-octobre-2021",
+   "6168bc5808cd-Deliberation-2026-12-04_1.-Approbation-PV-seance-du-30-septembre",
+   "67524CA6-71B2-4BB8-9478-CF399374FCF0-PV 27 février 2026",
+   "68160D18-C4D8-46BD-BBF8-22039B7AF62C-PV 22 juillet 2026",
+   "6B57C19F-3D67-490C-9FB2-4D752303EFFB-1701937253-Deliberation2023-11-29-5-Acquisition-dune-parcelle-sise-6-rue-Gerbert",
+   "6CD3C647-58F0-4B7C-84DA-046FBCA6351E-PV du conseil municipal du 15 mars  2024",
+   "7A6CCDED-FC23-4578-909B-3493C701F99F-PV du conseil municipal du 13 avril 2023",
+   "7B5189A0-9960-4DC5-AD7B-0C5A4D8111A3-Delib 2022-04-14-3 Cession parcelle AD 382",
+   "7E05D6BC-A67C-4A69-A3F5-936C11190962-5-PV du conseil municipal du 20 septembre 2024",
+   "8773BC80-5404-4F7B-9D55-030714CBC86A-PV 10 mars 2026",
+   "8C2D46C1-11F8-401C-8200-7A51683A542E-PV 27 mars 2026",
+   "8F4F7E6A-009F-4CD6-B5E0-746702829C61-6-PV du conseil municipal du 06 décembre 2024",
+   "9C4D8F53-BAB6-4519-BCD4-38B081F87872-Délibération 2026-09-30-1A Pièce annexe PV",
+   "A9D9CC0E-160A-4A49-A764-A8ACFC96FC66-PV 11 avril 2025",
+   "AE188F6F-BB79-4872-BFE5-5C87F1A688FB-CR-CM-09 décembre 2021",
+   "AEE505DB-62D3-4FD8-A41A-06671CD355A3-PV du conseil municipal du 30 juin 2023",
+   "B0419285-BA3C-4879-B8CD-1FB29017288A-CR-CM-16-avril-2021",
+   "BFDE3174-2F91-4D45-B8BB-16B38F2F6F3E-CR-CM-9-juillet-2021",
+   "C5769B22-4340-4539-9753-371D7EC0F25A-Delib 2022-04-14-16 Mutualisation de Personnel, convnetion mise à dispsoition Pastourelle",
+   "CD10C358-A922-46F5-882F-AE2FAF065726-Délibération 2026-06-05-1A Pièce annexe Approbation du PV séance Conseil Municipal du 29 avril 2026",
+   "D2BF6C95-2F4B-4A38-A6D1-C870E8F39BA1-CR-CM-24-mars-2021",
+   "D8AC0A48-732A-4398-809D-0D719BE628D4-1707379559-PV-du-conseil-municipal-du-15-decembre-2023",
+   "D8F9348A-968C-41A9-9C0F-79F8B6D3D09B-PV 27 juin 2025",
+   "DC453503-FB47-4D4D-8061-DC36FFA02026-1703236419-PV-du-conseil-municipal-du-29-septembre--2023",
+   "DC5A56F9-675F-4291-90CD-F6C9A05F1376-PV du conseil municipal du 27 juin  2024",
+   "EAAF16F6-432F-42EF-B4C5-8C07D357E1AE-Delib2022-10-07-6 Mutualisat° de personnel conv de mise à disposit° de personnel avec ass La Pastourelle",
+   "FE776503-DFA5-4F90-8C11-F6016E5CC4F5-PV 15 octobre 2025"
+  ]
+ },
  "15123": {
   "site": "https://www.meallet.fr/",
   "pages": [
@@ -1597,6 +1642,22 @@
    "20260506"
   ]
  },
+ "15175": {
+  "site": "https://www.saint-cernin.fr/",
+  "pages": [
+   "https://www.saint-cernin.fr/la-mairie/deliberations-municipales"
+  ],
+  "quoi": [
+   "les procès-verbaux et délibérations"
+  ],
+  "garder": "/(pv ?\\d|proces?-verbal ?\\d)[^/]*$|/DELIBERATIONS/202[01]/|/DELIBERATION/(2023/)?seance (?!du 17 octobre)[^/]*/([^/]*/)?(?!lis?te |[^/]*2022_034)[^/]*$|/DELIBERATION/51\\.pdf$|/images/(1[4-9]|2[0-2])\\.pdf$|/DELIBERATION/2026/5[0-5]\\.pdf$",
+  "sansLien": [
+   "PV 9",
+   "Delib 001 seance 20-12 2021",
+   "41",
+   "66"
+  ]
+ },
  "15181": {
   "site": "https://www.saintconstant-fournoules.fr/",
   "pages": [
@@ -1613,6 +1674,38 @@
    "1702540957-PV_CM_24032023",
    "1702540914-PV_CM_21072023",
    "1757591567-CM_05_09_2025"
+  ]
+ },
+ "15188": {
+  "site": "https://www.saint-georges-cantal.fr/",
+  "pages": [
+   "https://www.saint-georges-cantal.fr/CONSEILS_MUNICIPAUX_2026.OB.htm",
+   "https://www.saint-georges-cantal.fr/CONSEILS_MUNICIPAUX_2025.NB.htm",
+   "https://www.saint-georges-cantal.fr/CONSEILS_MUNICIPAUX_2024.MB.htm",
+   "https://www.saint-georges-cantal.fr/CONSEILS_MUNICIPAUX_2023.LB.htm",
+   "https://www.saint-georges-cantal.fr/CONSEILS_MUNICIPAUX_2022.KB.htm",
+   "https://www.saint-georges-cantal.fr/COMPTES_RENDUS_CONSEILS_MUNICIPAUX_2018.u.htm",
+   "https://www.saint-georges-cantal.fr/COMPTES_RENDUS_CONSEIL_MUNICIPAL_2017.t.htm"
+  ],
+  "quoi": [
+   "les procès-verbaux et délibérations"
+  ],
+  "garder": "/[^/]*(_PV-|Proces-verbal-de-la-seance)[^/]*$|/[^/]*DEL-(?!25-|35-|36-)\\d+-2022[^/]*$|/[^/]*DEL-(6[4-9]|7[0-6])-2026[^/]*$|/[^/]*_CM_(du|mars)_[^/]*$|/[^/]*DEL-(45|49|50|51|53)-2025[^/]*$|/[^/]*DEL-(18|19|20|55)-2026[^/]*$",
+  "sansLien": [
+   "eha9n-3_CM_du_15_juin_2018",
+   "eha9f-2_CM_du_19_juin_2017",
+   "eha9e-3_CM_du_20_octobre_2017",
+   "fcjn7-DEL-53-2022_Attribution-aide-financiere",
+   "fcjmu-DEL-44-2022_Autorisation-recrutement-travailleur-handicape",
+   "fcjmn-DEL-37-2022_Attribution-biens-de-section-Palageat",
+   "fdvbq-DEL-23-2022_Remboursement-charges-d-electricite-logement-du-bourg",
+   "fdv7m-DEL-20-2022_Convocation-electeurs-Mons-pour-alienation-partie-ZE-22",
+   "fdv7l-DEL-19-2022_Convocation-electeurs-Mons-pour-alienation-partie-ZE-69",
+   "g09x9-DEL-46-2023_PV-seance-du-CM-du-21-06-23",
+   "fexa3-DEL-02-2023_PV-seance-du-CM-du-16-01-23",
+   "g9ehe-DEL-50-2024_PV-de-la-seance-du-conseil-municipal-du-25-10-2024",
+   "gpfw8-DEL-52-2026_Proces-verbal-de-la-seance-du-conseil-municipal-du-30-avril-2026",
+   "gmvyp-DEL-22-2026_PV-seance-CM-du-06-03-26"
   ]
  },
  "15191": {
@@ -1813,6 +1906,70 @@
    "seance-du-18-fevrier-20251",
    "23--juin-2026",
    "seance-du-12-mai-2026"
+  ]
+ },
+ "15265": {
+  "site": "https://www.ydes.fr/",
+  "pages": [
+   "https://www.ydes.fr/compte-rendus-br-conseils-municipaux_fr.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/\\d+-(pv|CR_)[^/]*$|/(1798106008|1781084975)-",
+  "sansLien": [
+   "1665560791-CR_010422",
+   "1665560808-CR_100622",
+   "1665560847-CR_250222",
+   "1665561114-CR_101221",
+   "1665561206-CR_240921",
+   "1665561245-CR_300721",
+   "1665561271-CR_040621",
+   "1665561301-CR_260321",
+   "1665561327-CR_260221",
+   "1665650452-CR_181220",
+   "1665650478-CR_061120",
+   "1665650502-CR_180920",
+   "1665650523-CR_240720",
+   "1665650559-CR_100720",
+   "1665650584-CR_120620",
+   "1665650617-CR_240520",
+   "1665650648-CR_210220",
+   "1665650670-CR_170120",
+   "1671209667-PV-seance-du-16.09.2022",
+   "1677492790-PV-seance-du-09.12.2022",
+   "1680857384-PV-seance-du-24.02.2023",
+   "1684310670-PV--Seance-du-31.03.2023",
+   "1690968194-PV--Seance-du-16.05.2023",
+   "1696952156-PV--Seance-du-28.07.2023",
+   "1701078677-PV--Seance-du-06.10.2023",
+   "1703003600-PV--Seance-du-24.11.2023",
+   "1708422142-PV--Seance-du-15.12.2023",
+   "1712242319-pv",
+   "1717415967-pv",
+   "1719820313-PV--Seance-du-31.05.2024",
+   "1721654365-PV--Seance-du-27.06.2024",
+   "1727879838-PV--Seance-du-19.07.2024",
+   "1729685815-pv",
+   "1733135271-PV--Seance-du-18.10",
+   "1733839251-PV--Seance-du-29.11",
+   "1734962722-PV--Seance-du-09.12.2024",
+   "1741013681-PV--Seance-du-20.12.2024",
+   "1743769122-PV-seance-du-28.02.2025",
+   "1746258040-PV-seance-du-28.03.2025",
+   "1750409248-PV--Seance-du-18-04-2025",
+   "1759130568-PV--Seance-du-19.06.2025",
+   "1764686911-PV--Seance-du-26.09.2025",
+   "1766153274-PV--Seance-du-28.11.2025",
+   "1771840277-PV--Seance-du-15.12.2025",
+   "1773398499-PV--Seance-du-20.02.2026",
+   "1774344613-PV-seance-du-12.03.2026",
+   "1775821029-PV-Seance-du-20.03.2026",
+   "1777297065-PV-Seance-du-03.04.2026",
+   "1785415310-PV-Public-seance-du-24.04.2026",
+   "1792134056-PV-seance-du-24.07.2026",
+   "1796315741-pv",
+   "1798106008-Deliberations"
   ]
  },
  "15268": {

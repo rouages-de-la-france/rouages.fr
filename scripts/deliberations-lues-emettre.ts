@@ -679,7 +679,15 @@ const sansEntites = (u: string) =>
  */
 const SIGNEES = new Map<string, string>();
 const HOTES_SIGNES = ['cdn.website-editor.net'];
-export const adresseALire = (url: string): string => SIGNEES.get(url) ?? url;
+/**
+ * Le dossier des fichiers de Saint-Georges (Cantal) renvoie vers celui de son hébergeur, mais l'un de ses serveurs
+ * oublie parfois la redirection et répond « Access Denied » (30 décembre 2026) : on demande l'adresse d'arrivée.
+ */
+const REDIRIGES: [string, string][] = [['https://www.saint-georges-cantal.fr/fs/', 'https://v-assets.cdnsw.com/fs/']];
+export function adresseALire(url: string): string {
+  const d = REDIRIGES.find(([de]) => url.startsWith(de));
+  return SIGNEES.get(url) ?? (d ? d[1] + url.slice(d[0].length) : url);
+}
 
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();

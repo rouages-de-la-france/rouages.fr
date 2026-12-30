@@ -1,0 +1,44 @@
+{
+  "id": "39a8d7a7-612d-41a0-9972-1b3cce686481-1701684895-deliberation2023-11-29-2-election-de-nouve",
+  "url": "http://www.mauriac.fr/userfile/telechargement-avance/39A8D7A7-612D-41A0-9972-1B3CCE686481-1701684895-Deliberation2023-11-29-2-Election-de-nouveaux-adjoints.pdf",
+  "sha256": "1ee34c5c6654c7b5497132dba91b245898dc475c69748220d872b1fcdfb34aec",
+  "nature": "liste",
+  "seance": "2023-11-29",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 10,
+  "deliberations": [
+    {
+      "numero": "2023-11-29/2",
+      "objet": "Election de nouveaux adjoints",
+      "famille": 4,
+      "resume": "Le conseil municipal décide de maintenir à huit le nombre d'adjoints au maire.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2023-11-29/2",
+      "objet": "Election de nouveaux adjoints",
+      "famille": 4,
+      "resume": "Le conseil municipal décide que les nouveaux adjoints occuperont le même rang que les précédents.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "2023-11-29/2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "2023-11-29/2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2023-11-29/2 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

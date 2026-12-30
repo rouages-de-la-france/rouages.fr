@@ -13,7 +13,7 @@
  * BOAMP, BODACC, acheteurs hors collectivités), qui échouent, sont isolées par
  * le script lui-même.
  */
-import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { collecterMarches, couper, ecrireSuitesMarches, nettoyer, ordreDesLots, ordreDesMarches, type Marche } from './marches-emettre.ts';
@@ -167,6 +167,29 @@ attendre(
   '« VRD PAYSAGE » et « MENUISERIES INTERIEURES » ne permutent plus',
   JSON.stringify(go?.x?.[9]),
 );
+
+// Une source rechargée à moitié ne remplace pas les fichiers en place
+// (28 décembre 2026 : 31 123 marchés lus au lieu de 720 000).
+{
+  const sortie = mkdtempSync(join(tmpdir(), 'rouages-marches-'));
+  const recentes = Array.from({ length: 4 }, (_, i) =>
+    ligne(`R-${i}`, `Marché récent ${i}`, 1000 + i, new Date(Date.now() - 86_400_000).toISOString().slice(0, 10)),
+  );
+  const avec = async (precedents: number) => {
+    writeFileSync(join(sortie, 'attributions.json'), JSON.stringify({ m: Array(precedents).fill({}) }));
+    const dits: string[] = [];
+    const m = await collecterMarches(exportSimule(recentes), new Set([ACHETEUR]), (x) => dits.push(x), undefined, sortie);
+    return { ecrit: m !== null, dit: dits.some((x) => x.includes('incomplète')) };
+  };
+  try {
+    const chute = await avec(100);
+    const baisse = await avec(6);
+    attendre('quatre marchés récents contre cent : rien n’est écrit, et la collecte le dit', !chute.ecrit && chute.dit, 'une source incomplète laisse les fichiers précédents', JSON.stringify(chute));
+    attendre('quatre contre six : la collecte s’écrit', baisse.ecrit && !baisse.dit, 'une baisse ordinaire passe', JSON.stringify(baisse));
+  } finally {
+    rmSync(sortie, { recursive: true, force: true });
+  }
+}
 
 // Les comparateurs eux-mêmes.
 attendre(
