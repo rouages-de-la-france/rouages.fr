@@ -1085,6 +1085,8 @@
   ],
   "garder": "/(?!(1667913261|1678813315|1683027462|1687933111|1698138577|1698308041|1698746876|1707154455|1713190445|1736925721|1742374618|1742374650|1744784502|1776418008|1776429084|1776429118|1776429187|1776429218|1776429254|1776429282|1776429311|1776429370|1776429601)-)[^/]*$",
   "sansLien": [
+   "1670853029-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1-2",
+   "1687933070-PV-14-AVRIL-2023",
    "1738845003-PV-du-Conseil-",
    "1721032338-Proces-verbal-13-Mai-2024",
    "1765396676-PV-DU04-11-2025",
@@ -1139,6 +1141,17 @@
   ],
   "garder": "/(?![^/]*SENATORIALES)[^/]*$",
   "sansLien": [
+   "1623767418-cr-12-04-2021",
+   "1638889194-Compte-rendu-seance-du-15.11.2021",
+   "1644491734-Compte-rendu-seance-du-24.01.2022",
+   "1631628633-Compte-rendu-seance-du-30.08.2021",
+   "1664867106-Compte-rendu",
+   "1674125377-PV-DU-12-DECEMBRE",
+   "1702645513-PROCES-VERBAL-DU-13-NOVEMBRE",
+   "1700233529-PROCES-VERBAL-DU-CONSEIL-MUNICIPAL",
+   "1594287896-DELIB-DU-29.06",
+   "1625210305-deliberations-du-25.01.2021",
+   "1625210703-12.04.2021",
    "1638889338-Deliberations-prises-le-15-novembre-2021",
    "1671196513-deliberation-seance-12-decembre",
    "1714732280-Delib-du-3-avril-2024",
@@ -1203,17 +1216,6 @@
    "les délibérations du conseil",
    "les délibérations de 2026"
   ]
- },
- "15119": {
-  "site": "https://www.massiac.fr/",
-  "pages": [
-   "https://massiac.fr/vie-municipale/comptes-rendus/"
-  ],
-  "quoi": [
-   "les procès-verbaux du conseil"
-  ],
-  "fiches": "^/(proces-verbal-|compte-rendu|cm-|\\d+-2/)",
-  "note": "une page par séance, avec son procès-verbal"
  },
  "15123": {
   "site": "https://www.meallet.fr/",

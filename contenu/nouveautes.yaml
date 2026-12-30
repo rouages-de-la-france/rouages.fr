@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-cantal-montceau
+  date: 2026-12-30
+  genre: donnees
+  titre: Les conseils municipaux du Cantal arrivent, Aurillac en tête
+  texte: >-
+    Aurillac, Arpajon-sur-Cère, Riom-ès-Montagnes et trente autres communes du Cantal, ainsi que
+    Montceau-les-Mines en Saône-et-Loire : leurs pages disent ce que le conseil municipal a voté,
+    soit plus de 11 000 délibérations, d’après les documents que ces communes publient sur leur site.
+    Quand une page ou une séance manque, la page de la commune le dit.
+  lien: /nouveautes
 - id: deliberations-sept-communes-robots
   date: 2026-12-30
   genre: donnees

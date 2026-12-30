@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -314,6 +314,10 @@ ok(
     'un PDF dont l’adresse finit par une barre (Aurillac, Arpajon-sur-Cère) garde son nom, sans le jeton de visite',
   );
 }
+ok(
+  pageDeControle('<html><head><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fcomptes-rendus%2F"></meta></head></html>') && !pageDeControle('<a href="/cr.pdf">CR</a>'),
+  'un captcha servi à la place de la page (Massiac) n’est pas pris pour une page sans document',
+);
 {
   const page = 'https://www.saas-legalview.fr/public/legalview/mairie-x/theme/638e117df8154713768d0ba5';
   const lu = themeLegalView('{"documents":[{"_id":"69dd","title":"CR CM","documentType":"pdf"},{"_id":"70aa","title":"Vidéo","documentType":"mp4"}],"subThemes":[{"_id":"6b11","documentCount":2},{"_id":"6b12","documentCount":0}]}', page);

@@ -727,6 +727,9 @@ export function themeLegalView(json: string, page: string): { pdfs: { url: strin
   };
 }
 
+/** Un captcha servi à la place de la page (SiteGround, Massiac, 2026), avec un code 200 : la commune est reportée, et cela se dit. */
+export const pageDeControle = (html: string): boolean => /\/\.well-known\/sgcaptcha\//.test(html);
+
 /** Les fiches liées depuis une page : mêmes hôte et motif, sans ancre. */
 export function fichesDe(html: string, page: string, motif: RegExp): string[] {
   const vues = new Set<string>();
@@ -1351,6 +1354,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
           }
           const legalview = apiLegalView(p);
           const html = new TextDecoder().decode(await lireSite(legalview || p));
+          if (pageDeControle(html)) throw new Error(`${p} : page de contrôle anti-robot, qui ne se franchit pas`);
           if (legalview) {
             const theme = themeLegalView(html, p);
             for (const s of theme.sousThemes) if (!aLire.includes(s)) aLire.push(s);
