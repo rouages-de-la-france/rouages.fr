@@ -1073,7 +1073,19 @@
   "quoi": [
    "les procès-verbaux, comptes rendus et délibérations"
   ],
-  "garder": "/(?![^/]*(liste|Tableau-deliberations))(?!(1686918812-|1686918869-|1688810786-|1695745374-|1698072206-|1704187674-|1704187799-|1710145580-|1712827836-|1714400772-|1722615499-|1728056478-|1734529162-|1770038957-|1770039341-|1770039511-|1770039879-|1770040880-|1775810744-|1779117736-|1779118083-|1788165937-))[^/]*$"
+  "garder": "/(?![^/]*(liste|Tableau-deliberations))(?!(1686918812-|1686918869-|1688810786-|1695745374-|1698072206-|1704187674-|1704187799-|1710145580-|1712827836-|1714400772-|1722615499-|1728056478-|1734529162-|1770039341-|1770039511-|1770039879-|1770040880-|1775810744-|1779117736-|1779118083-|1788165937-))[^/]*$",
+  "sansLien": [
+   "1556629514-09-avril-2019",
+   "1533050250-CR-CM-10-AVRIL-2018",
+   "1709656113-PV-du-CM-du-29-Novembre-2023-approuve-par-CM-du-28-Fevrier-2024",
+   "1704186695-PV-CM-06-Octobre-2023",
+   "1770039426-PV-du-CM-du-15-Avril-2025",
+   "1511948594-1471610761-COMPTE-RENDU-19-FEVRIER-2016",
+   "1630672983-CR-CM-26-Mai-2021",
+   "1670953414-Deliberations-30-novembre-2022",
+   "1698154012-PV-14-Septembre-2023",
+   "1728056595-Proces-Verbal-du-CM-du-1er-Aout-2024"
+  ]
  },
  "15045": {
   "site": "https://www.chaudes-aigues.fr/",
@@ -1157,7 +1169,10 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "^(?!.*/(12/Seance-du-10-octobre-2024\\.pdf|12/Seance-du-12-septembre-2024\\.pdf|07/Seance-du-26-mai-2025\\.pdf)$).*/(?![^/]*(listeacte))(?!(CR-CM-30\\.01\\.2024\\.pdf|CR-CM-29\\.02\\.2024-4\\.pdf|926a4193-33ed-4fb2-8003-19388f7b0e9a\\.pdf|CR-CM-05\\.04\\.2024\\.pdf|20240625_082838\\.pdf|44de3120-b19a-4b4b-8e10-50dabc7c802d\\.pdf|CR-CM-07\\.05\\.2024\\.pdf|CR-CM-19\\.06\\.2024\\.pdf|CR-CM-25\\.07\\.2024\\.pdf|Seance-du-25-juillet-2024\\.pdf|CR-CM-10\\.10\\.2024\\.pdf|CR-CM-12\\.09\\.2024\\.pdf|CR-CM-05\\.11\\.2024-1\\.pdf|Seance-du-5-novembre-2024-1\\.pdf|14\\.01\\.2025-1\\.pdf|20250116_122448\\.pdf|Liste-des-deliberations\\.pdf|24\\.02\\.2025\\.pdf|11\\.04\\.2025\\.pdf|24\\.03\\.2025\\.pdf|CR-CM-19\\.12\\.2024\\.pdf|03\\.07\\.2025\\.pdf|26\\.05\\.2025\\.pdf|Seance-du-3-juillet-2025\\.pdf|31\\.07\\.2025\\.pdf|CR-CM-2025\\.09\\.11\\.pdf|06\\.10\\.2025\\.pdf|18\\.12\\.2025\\.pdf|CR-17\\.11\\.2025\\.pdf|1\\.pdf|CR-CM-2026\\.01\\.13-1-2\\.pdf|CR-CM-12\\.03\\.2026\\.pdf|CR-CM-24\\.02\\.2026\\.pdf|1203\\.pdf|1301-1\\.pdf|2003\\.pdf|2402\\.pdf|Seance-du-27-juillet-2026\\.pdf|Seance-du-29-juin-2026\\.pdf|Seance-du-5-juin-2026\\.pdf|Liste-recap\\.pdf))[^/]*$"
+  "garder": "^(?!.*/(12/Seance-du-10-octobre-2024\\.pdf|12/Seance-du-12-septembre-2024\\.pdf|07/Seance-du-26-mai-2025\\.pdf)$).*/(?![^/]*(listeacte))(?!(CR-CM-30\\.01\\.2024\\.pdf|CR-CM-29\\.02\\.2024-4\\.pdf|926a4193-33ed-4fb2-8003-19388f7b0e9a\\.pdf|CR-CM-05\\.04\\.2024\\.pdf|20240625_082838\\.pdf|44de3120-b19a-4b4b-8e10-50dabc7c802d\\.pdf|CR-CM-07\\.05\\.2024\\.pdf|CR-CM-19\\.06\\.2024\\.pdf|CR-CM-25\\.07\\.2024\\.pdf|Seance-du-25-juillet-2024\\.pdf|CR-CM-10\\.10\\.2024\\.pdf|CR-CM-12\\.09\\.2024\\.pdf|CR-CM-05\\.11\\.2024-1\\.pdf|Seance-du-5-novembre-2024-1\\.pdf|14\\.01\\.2025-1\\.pdf|20250116_122448\\.pdf|Liste-des-deliberations\\.pdf|24\\.02\\.2025\\.pdf|11\\.04\\.2025\\.pdf|24\\.03\\.2025\\.pdf|CR-CM-19\\.12\\.2024\\.pdf|03\\.07\\.2025\\.pdf|26\\.05\\.2025\\.pdf|Seance-du-3-juillet-2025\\.pdf|31\\.07\\.2025\\.pdf|CR-CM-2025\\.09\\.11\\.pdf|06\\.10\\.2025\\.pdf|18\\.12\\.2025\\.pdf|CR-17\\.11\\.2025\\.pdf|1\\.pdf|CR-CM-2026\\.01\\.13-1-2\\.pdf|CR-CM-12\\.03\\.2026\\.pdf|CR-CM-24\\.02\\.2026\\.pdf|1203\\.pdf|1301-1\\.pdf|2003\\.pdf|2402\\.pdf|Seance-du-27-juillet-2026\\.pdf|Seance-du-29-juin-2026\\.pdf|Seance-du-5-juin-2026\\.pdf|Liste-recap\\.pdf))[^/]*$",
+  "sansLien": [
+   "PV-11.09.2025"
+  ]
  },
  "15090": {
   "site": "https://www.lafeuillade-en-vezie.fr/",
@@ -1166,6 +1181,17 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "10-23-2",
+   "09-17-1",
+   "06-16",
+   "12-17-2",
+   "10-09",
+   "09-12",
+   "02-25",
+   "01-21",
+   "09-03"
   ]
  },
  "15092": {
@@ -1275,7 +1301,21 @@
    "les procès-verbaux du conseil",
    "les comptes rendus et procès-verbaux"
   ],
-  "garder": "/(?![^/]*(liste|affichage|convoca|ordre\\+du|OduJ|delegation|invitation))(?!(reunion\\+conseil\\+municipal\\+18\\+11\\+2022\\.pdf|reunion\\+du\\+conseil\\+municipal\\+du\\+06\\+juin\\+2023\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+29\\+11\\+23\\.pdf|CONSEIL\\+MUNICIPAL\\+du\\+22\\+janvier\\+2025\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+le\\+25\\+03\\+25\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+23\\+05\\+25\\.pdf|CONSEIL\\+MUNICIPAL\\+10\\+sept\\+2025\\.pdf|reunion\\+du\\+CONSEIL\\+MUNICIPAL\\+du\\+9\\+mars\\+2026\\.pdf|ADOPTION\\+DU\\+PV\\+DU\\+CONSEIL\\+MUNICIPAL\\+DU\\+31\\+MARS\\+2026\\.pdf|compte\\+rendu\\+CONSEIL\\+MUNICIPAL\\+31\\+MARS\\+26\\.pdf|compte\\+rendu\\+de\\+la\\+seance\\+du\\+CM\\+du\\+23\\+avril\\+26-001\\.pdf|CONSEIL\\+MUNICIPAL\\+DU\\+05\\+JUIN\\+2026\\.pdf|COMPTE\\+RENDU\\+CM\\+05\\+06\\+AVEC\\+QUESTIONS\\+ET\\+INFOS\\+DIVERSES\\.pdf|compte\\+rendu\\+du\\+CONSEIL\\+MUNICIPAL\\+DU\\+07\\+JUILLET\\+2026\\.pdf|compte\\+rendu\\+de\\+la\\+reunion\\+du\\+Conseil\\+Municipal\\+du\\+25\\+septembre\\+2026\\.pdf))[^/]*$"
+  "garder": "/(?![^/]*(liste|affichage|convoca|ordre\\+du|OduJ|delegation|invitation))(?!(reunion\\+conseil\\+municipal\\+18\\+11\\+2022\\.pdf|reunion\\+du\\+conseil\\+municipal\\+du\\+06\\+juin\\+2023\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+29\\+11\\+23\\.pdf|CONSEIL\\+MUNICIPAL\\+du\\+22\\+janvier\\+2025\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+le\\+25\\+03\\+25\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+23\\+05\\+25\\.pdf|CONSEIL\\+MUNICIPAL\\+10\\+sept\\+2025\\.pdf|reunion\\+du\\+CONSEIL\\+MUNICIPAL\\+du\\+9\\+mars\\+2026\\.pdf|ADOPTION\\+DU\\+PV\\+DU\\+CONSEIL\\+MUNICIPAL\\+DU\\+31\\+MARS\\+2026\\.pdf|compte\\+rendu\\+CONSEIL\\+MUNICIPAL\\+31\\+MARS\\+26\\.pdf|compte\\+rendu\\+de\\+la\\+seance\\+du\\+CM\\+du\\+23\\+avril\\+26-001\\.pdf|CONSEIL\\+MUNICIPAL\\+DU\\+05\\+JUIN\\+2026\\.pdf|COMPTE\\+RENDU\\+CM\\+05\\+06\\+AVEC\\+QUESTIONS\\+ET\\+INFOS\\+DIVERSES\\.pdf|compte\\+rendu\\+du\\+CONSEIL\\+MUNICIPAL\\+DU\\+07\\+JUILLET\\+2026\\.pdf|compte\\+rendu\\+de\\+la\\+reunion\\+du\\+Conseil\\+Municipal\\+du\\+25\\+septembre\\+2026\\.pdf))[^/]*$",
+  "sansLien": [
+   "ADOPTION+DU+PV+DU+CM+DU+27+MAI+2025",
+   "COMPTE+RENDU+2+CM+23.03.21",
+   "COMPTE+RENDU+DU+25.11.21",
+   "CR+CONSEIL+DU+4+MARS+2022",
+   "Adoption+du+PV+DU+CONSEIL+MUNICIPAL+DU+18+novembre+2022",
+   "PV+Seance+du+19+janvier+2024",
+   "ADOPTION+DU+PROCES+VERBAL+DU+CONSEIL+MUNICIPAL+DU+29+11+23",
+   "PV+DU+CONSEIL+MUNICIPAL+DU+21+MARS+2024",
+   "ADOPTION+PV+DU+CONSEIL+MUNICIPAL+DU+11+09+2024",
+   "Adoption+du+PV+DU+CM+du+25+MARS+2025",
+   "ADOPTION+DU+PV+DU+CM+DU+23+AVRIL+26",
+   "Adoption+du+PV+du+CM+du+25+09+2026"
+  ]
  },
  "15123": {
   "site": "https://www.meallet.fr/",
@@ -1320,7 +1360,18 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/(?!(843429_1dad17669dc641018f7ff3c65c9a005f\\.pdf|843429_29e2fd8d48544cbfa290f9596eb21c4f\\.pdf|843429_40326bf7390548f5a0e9986423042b63\\.pdf|843429_53df58d751614c7a9fab4a95adb56316\\.pdf|843429_68d4750d421f48608ba6783c33275c8c\\.pdf|843429_7bce193e9c764e9abe2f0749a147f061\\.pdf|843429_92ed427ef9884bde8e46d9ed628cfd26\\.pdf|843429_a8a16e714c044388900dfdec038ea770\\.pdf|843429_d2e6082ed9234dcd90e5655f819aa384\\.pdf|843429_d64cc7f4d9f84163bbd3cccf9b1013a0\\.pdf|843429_f45b99b2dd864a58aec06fe81c719978\\.pdf|843429_f977563b3df7456fbda1d96209c5cd30\\.pdf))[^/]*$"
+  "garder": "/(?!(843429_1dad17669dc641018f7ff3c65c9a005f\\.pdf|843429_29e2fd8d48544cbfa290f9596eb21c4f\\.pdf|843429_40326bf7390548f5a0e9986423042b63\\.pdf|843429_53df58d751614c7a9fab4a95adb56316\\.pdf|843429_68d4750d421f48608ba6783c33275c8c\\.pdf|843429_7bce193e9c764e9abe2f0749a147f061\\.pdf|843429_92ed427ef9884bde8e46d9ed628cfd26\\.pdf|843429_a8a16e714c044388900dfdec038ea770\\.pdf|843429_d2e6082ed9234dcd90e5655f819aa384\\.pdf|843429_d64cc7f4d9f84163bbd3cccf9b1013a0\\.pdf|843429_f45b99b2dd864a58aec06fe81c719978\\.pdf|843429_f977563b3df7456fbda1d96209c5cd30\\.pdf))[^/]*$",
+  "sansLien": [
+   "843429_f947584b90ca44bfbb7b81d8d6e96270",
+   "843429_d15bd7dae30b4ce7bc579b3f261c6c8f",
+   "843429_d412b376aa8448dcbc93f7f296855650",
+   "843429_fc460191475e4993a2b712d18f1e4594",
+   "843429_e94d7916a8f1468a8d47c7f9aec5c3f6",
+   "843429_e4a73cd4830a4fada6ef0c291755c9d3",
+   "843429_57a793552d3645f2aa1250bbe417b0e8",
+   "843429_4abc80831ce54ec4a851595fd3dd70f4",
+   "843429_de20c94d3c6f4f03a4074830903ca5a1"
+  ]
  },
  "15134": {
   "site": "http://www.montsalvy.fr/",
@@ -1363,7 +1414,23 @@
   "quoi": [
    "les délibérations"
   ],
-  "garder": "/(?!(1780920352-))[^/]*$"
+  "garder": "/(?!(1780920352-))[^/]*$",
+  "sansLien": [
+   "1655217503-Deliberations-2-juin-2022",
+   "1640257036-Rapport20211110",
+   "1666348495-Delib20221013",
+   "1698476068-18-octobre-2023",
+   "1708680908-Deliberations-du-20-fevrier-2024",
+   "1719936341-PublicationDelibCM20240625",
+   "1734342188-Deliberations-du-10-decembre",
+   "1726825278-17-septembre-2",
+   "1764598879-Deliberations-du-25-novembre",
+   "1766139672-Deliberations-du-conseil-municipal-du-16-decembre",
+   "1775201292-Deliberations-du-30-mars-2026",
+   "1783600866-Deliberations-du-22-juin-2026",
+   "1785767267-Delib20260728",
+   "1798444047-Deliberations_CM20261210_DossDePublication"
+  ]
  },
  "15153": {
   "site": "https://www.pleaux.fr/",
@@ -1388,6 +1455,14 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "1740651336-01-20",
+   "1737454489-12-10",
+   "1691408092-1553852670-Reunion-CM-7-mars",
+   "1691407687-1641553053-11-23",
+   "1691407365-1669972560-10-18-sign",
+   "1691407393-1662629583-06-29"
   ]
  },
  "15157": {
@@ -1508,7 +1583,13 @@
   "quoi": [
    "les procès-verbaux et listes des délibérations"
   ],
-  "garder": "/(PV_|PROCES_|liste_)[^/]*$"
+  "garder": "/(PV_|PROCES_|liste_)[^/]*$",
+  "sansLien": [
+   "Liste_des_deliberations_copy_9",
+   "Liste_des_dlibrations_copy_1",
+   "Liste_des_dlibrations",
+   "Liste_des_deliberations_copy_6"
+  ]
  },
  "15200": {
   "site": "https://www.saint-martin-cantales.fr/",
@@ -1538,7 +1619,10 @@
   "quoi": [
    "les délibérations"
   ],
-  "garder": "/deliberations[^/]*$"
+  "garder": "/deliberations[^/]*$",
+  "sansLien": [
+   "deliberationsCM22-06-26"
+  ]
  },
  "15205": {
   "site": "https://www.saintpauldesalers.fr/",
@@ -1556,6 +1640,16 @@
   ],
   "quoi": [
    "les délibérations"
+  ],
+  "sansLien": [
+   "1786024400-DESIGNATION-DES-REPRESENTANTS-A-LA-CCID",
+   "1756389800-Seance-du-14-avril-2023",
+   "1756389815-Seance-du-15-juin-2023",
+   "1756389779-Seance-du-24-fevrier-2023",
+   "1756389829-Seance-du-22-septembre-2023",
+   "1756373426-Seance-du-5-avril-2024",
+   "1756373701-Seance-du-22-novembre-2024",
+   "1756373389-Seance-du-14-mars-2024"
   ]
  },
  "15233": {
@@ -1607,6 +1701,16 @@
   ],
   "quoi": [
    "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "6953f9b53b292185192968",
+   "676ab537b9f22233121668",
+   "615d5798255d4515366342",
+   "63c5733ae4d7c413522397",
+   "5fb7a97db1a10458228934",
+   "61cc48cf0cfcd794522626",
+   "5fb2bc6ccfca8630180130",
+   "60534e58c57dd051268941"
   ]
  },
  "15259": {
