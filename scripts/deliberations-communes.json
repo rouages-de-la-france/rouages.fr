@@ -2336,7 +2336,10 @@
    "les procès-verbaux"
   ],
   "garder": "/(?![^/]*election)[^/]*(-PV-|Liste-deliberations-CM-17-12-2026)[^/]*$",
-  "note": "la liste n'est gardée que pour la séance du 17 décembre 2026, sans procès-verbal"
+  "note": "la liste n'est gardée que pour la séance du 17 décembre 2026, sans procès-verbal",
+  "sansLien": [
+   "eb4f68c6d3a4-PV-CM-24-09-2026-signe"
+  ]
  },
  "18248": {
   "site": "https://www.sennecay18.fr/",
@@ -2842,6 +2845,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "1744382461-PV-Conseil-Municipal-du-27-Mars-2025-Signe",
+   "1760600113-PV-CM-2025-10-02-Signe",
+   "1777378860-PV-CM-2026-04-01-Signe"
   ]
  },
  "23057": {
@@ -5946,6 +5954,7 @@
   "garder": "/(?!CONVOC|ODJ)[^/]*$",
   "note": "deux fichiers pour le 24 avril 2026",
   "sansLien": [
+   "1641461638-COMPTE-RENDU-JANVIER-2018",
    "1683641794-PV-REUNION-CONSEIL-MUNICIPAL-DU-25-NOVEMBRE-2022",
    "1666075995-PV-REUNION-DU-29-JUILLET-2022",
    "1683641852-PV-REUNION-DU-CM-DU-27-JANVIER-2023",
@@ -6413,7 +6422,14 @@
    "les listes des délibérations"
   ],
   "garder": "/(?!1686650322)\\d+-(PV|CR)[^/]*$|/(1766392036|1669368857|1796302690)-Liste-[^/]*$",
-  "note": "les listes ne sont gardées que pour les trois séances sans procès-verbal ; plusieurs séances de 2023 manquent sur la page"
+  "note": "les listes ne sont gardées que pour les trois séances sans procès-verbal ; plusieurs séances de 2023 manquent sur la page",
+  "sansLien": [
+   "1739201594-PV-DU-4-12-2024",
+   "1751869384-PV-DU-CM-DU-9-04-2025",
+   "1760512561-PV-CM-du-7-07-2025-Signe",
+   "1781516925-PV-CM-21-04-2026",
+   "1794911249-PV-CM-28-10-2026"
+  ]
  },
  "43163": {
   "site": "https://www.riotord.fr/",
@@ -6462,6 +6478,12 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "pv-du-cm-du-12-12-2024",
+   "pv-du-cm-du-10-07-2025",
+   "pv-du-cm-du-23-04-2026",
+   "pv-du-cm-du-18-06-2026"
   ]
  },
  "43178": {
@@ -6612,6 +6634,11 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "pv-cm-18062026-approuve-et-signe",
+   "proces-verbal-cm-23042026-approuve-en-seance-18062026-signe",
+   "pv-cm-20032026-approuve-en-seance-du-23042026"
   ]
  },
  "43212": {
@@ -6761,7 +6788,10 @@
    "les procès-verbaux de 2025",
    "les procès-verbaux de 2024"
   ],
-  "garder": "/pv-[^/]*$"
+  "garder": "/pv-[^/]*$",
+  "sansLien": [
+   "pv-conseil-municipal-st-victor-malescours-30-octobre-2024"
+  ]
  },
  "43229": {
   "site": "https://www.saint-vidal.fr/",
@@ -7848,6 +7878,12 @@
   ],
   "quoi": [
    "les procès-verbaux"
+  ],
+  "sansLien": [
+   "PV-DU-09-06-2023-1",
+   "PV-DU-22-11-2023",
+   "PV-du-20-06-25",
+   "PV-DU-06-03-26"
   ]
  },
  "63001": {
@@ -9911,6 +9947,19 @@
   ],
   "garder": "/(?!designation)[^/]*$",
   "sansLien": [
+   "CR_CM_03_mai_2018",
+   "CR_CM_28_juin_2018",
+   "compterendu2fevrier",
+   "compterendu15decembre",
+   "compterendujanvier",
+   "COMPTERENDU",
+   "CR15novembre",
+   "CRdecembre",
+   "cmapublier",
+   "CR-CM-11-avril-2019",
+   "CRjuin",
+   "CRmai",
+   "compterendunovembre",
    "crfevrier",
    "CRdu2septembre",
    "compterendu16decembre",
@@ -10758,7 +10807,11 @@
    "les délibérations d'avril et de juin 2026"
   ],
   "garder": "/(compte.rendu|Liste-deliberations-15-juin-2023|Liste-deliberations-du-(27fevrier-2025|12-06-2025|10-07-2025)|Liste-deliberation-du-23-09-2025|Liste-des-deliberations-CM-17-02-2026|Deliberations-seance-publique-du-28-avril-2026|Deliberation-seance-publique-du-5-juin-2026)[^/]*$",
-  "note": "listes gardées pour six séances sans compte rendu, recueils des délibérations pour deux (28 avril et 5 juin 2026)"
+  "note": "listes gardées pour six séances sans compte rendu, recueils des délibérations pour deux (28 avril et 5 juin 2026)",
+  "sansLien": [
+   "Compte-rendu-du-cm-du-4-avril-2024",
+   "compte-rendu-du-cm-du-16-03-2023"
+  ]
  },
  "69139": {
   "site": "https://montrottier.fr/",
@@ -10819,7 +10872,32 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(PV_|S[^/]{1,2}ance[_-]|Liste_)[^/]*$"
+  "garder": "/(PV_|S[^/]{1,2}ance[_-]|Liste_)[^/]*$",
+  "sansLien": [
+   "Liste_délibérations_du_18_septembre_2024",
+   "Liste_délibérations_du_24_mai_2023",
+   "Liste_délibérations_du_19_juin_2024",
+   "Liste_délibérations_du_14_mai_2025",
+   "Liste_délibérations_du_9_décembre_2025",
+   "PV_de_la_réunion_du_18_septembre_2024",
+   "Liste_délibérations_du_20_mai_2026",
+   "seance-du-9-decembre-2020",
+   "seance-du-19-mai-2021",
+   "seance-du-28-avril-2021",
+   "Séance_19_octobre_2022",
+   "Séance_du_21_septembre_2022",
+   "Séance_du_18_mai_2022",
+   "Séance_du_22_juin_2022",
+   "PV_de_la_réunion_du_22_février_2023",
+   "PV_de_la_réunion_du_24_mai_2023",
+   "PV_de_la_réunion_du_18_octobre_2023",
+   "PV_de_la_réunion_du_6_décembre_2023",
+   "PV_de_la_réunion_du_19_juin_2024",
+   "PV_de_la_réunion_du_14_mai_2025",
+   "PV_de_la_réunion_du_15_octobre_2025",
+   "PV_de_la_réunion_du_9_décembre_2025",
+   "PV_de_la_runion_du_16_septembre_2026"
+  ]
  },
  "69149": {
   "site": "https://www.oullinspierrebenite.fr/",
@@ -11001,6 +11079,20 @@
   "garder": "/((signee-)?cr-|compte-rendu-|seance-du-|liste-des-deliberations-(2026-12-02|2025-12-09))[^/]*$",
   "note": "deux listes gardées, pour les séances sans compte rendu (9 décembre 2025, 2 décembre 2026) ; le scan 20260612141206772, non identifié, est écarté",
   "sansLien": [
+   "seance-du-5-fevrier-2018",
+   "seance-du-2-mai-2018",
+   "seance-du-09-juillet-2018",
+   "seance-du-9-decembre-2019",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-20-janvier-2020",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-29-septembre-2020-1",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-3-novembre-2020",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-17-decembre-2020",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-24-fevrier-2021",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-jeudi-24-juin-2021",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-mardi-27-juillet",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-mercredi-du-24-novembre-2021",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-jeudi-16-septembre-2021",
+   "compte-rendu-de-la-seance-du-conseil-municipal-du-03-mars-2022",
    "cr-seance-du-conseil-municipal-du-27-septembre-2022",
    "cr-seance-du-conseil-municipal-du-03-novembre-2022",
    "cr-seance-du-conseil-municipal-du-28-mars-2023-1",
@@ -11648,7 +11740,12 @@
    "les procès-verbaux et comptes rendus"
   ],
   "garder": "/(?!CR-30-mai|Compte-rendu-signe-1)[^/]*(proces-verbal|PV-|(?<![a-z])CR-|compt?r?e-rendu|CPTE-RENDU|Cpte-rendu)[^/]*$|/2026/12/liste-des-deliberations-signee\\.pdf$|/20-05-2025_liste[^/]*$",
-  "note": "listes gardées pour deux séances sans procès-verbal (mai 2025, décembre 2026) ; plusieurs séances de 2024 n'ont que leur ordre du jour"
+  "note": "listes gardées pour deux séances sans procès-verbal (mai 2025, décembre 2026) ; plusieurs séances de 2024 n'ont que leur ordre du jour",
+  "sansLien": [
+   "04-07-2023-proces-verbal-signe",
+   "PV-16-12-2025-signe",
+   "07-07-2026-proces-verbal-signe"
+  ]
  },
  "69263": {
   "site": "https://www.villecheneve.com/",
@@ -12198,7 +12295,15 @@
    "les procès-verbaux et les listes des délibérations"
   ],
   "garder": "^(?!.*/2023/10/compte-rendu).*/(PV|proces-verbal|compte-rendu|liste-des-delib|Document28042026)[^/]*$",
-  "note": "comptes rendus « CR » écartés, en double des procès-verbaux ; quatre séances n'ont qu'une liste"
+  "note": "comptes rendus « CR » écartés, en double des procès-verbaux ; quatre séances n'ont qu'une liste",
+  "sansLien": [
+   "liste-des-deliberations-affichee-en-mairie-et-sur-site-commune-14.10.24",
+   "liste-des-deliberations-affichee-en-mairie-et-sur-site-commune-08.04.24",
+   "PROCES-VERBAL-DU-CONSEIL-DU-01.03.2021",
+   "PV-CM-DU-8-AVRIL-2024-signe",
+   "PV-CM-DU-14-10-2024-signe",
+   "PV-16-12-25"
+  ]
  },
  "71061": {
   "site": "https://www.brienne71.fr/",
@@ -13370,7 +13475,18 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "note": "noms de fichiers illisibles, aucun tri possible"
+  "note": "noms de fichiers illisibles, aucun tri possible",
+  "sansLien": [
+   "53997fe76f42c472c71099017e53a365853f88dc",
+   "c47c808cacc8a7e4c6f45db92e0811c8b5b63cb3",
+   "a8478a1d3930f416c009ceb6afd4bc843bcada99",
+   "432ad558e4712e60f3ffce7ad8a956f7e1f3c1cf",
+   "fdb68cb761bdb28374e6854a9120478d3ec1a5e7",
+   "706ad89a551d08c2033bbf78cfbb2666d57389bd",
+   "67eeea2fa5402da906619b9308933099435025bf",
+   "6b72ed759d064320ee4d4dd6330aaebc752dafec",
+   "2bbd45e1d0db1344fe7e67339f475fed50116449"
+  ]
  },
  "71486": {
   "site": "https://www.mairie-saintvallier.fr/",
