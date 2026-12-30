@@ -1083,7 +1083,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*([Jj]ournal))[^/]*$"
+  "garder": "/(?![^/]*([Jj]ournal))[^/]*$",
+  "sansLien": [
+   "1688483706-Conseil-municipal-du-28-juin-2023"
+  ]
  },
  "15101": {
   "site": "https://www.laveissiere.fr/",
