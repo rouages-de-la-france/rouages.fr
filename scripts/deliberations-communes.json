@@ -1594,8 +1594,8 @@
    "les documents du conseil de 2023",
    "les comptes rendus de 2022"
   ],
-  "garder": "/[^/]*(PV|proces-verbal|CR-|Comp[rt]e-rendu)[^/]*$|/Conseil-mun[^/]*(20-mars-2026|06-novembre-2026|17-decembre-2026|9-fevrier-2024|12-avril-2024|4-octobre-2024|17-decembre-2024|2023|25-novembre-2022)[^/]*$",
-  "note": "les fichiers « Conseil-municipal-<date> », de nature incertaine, ne sont gardés que pour les séances sans procès-verbal",
+  "garder": "/(?![^/]*11-CM-du-03-decembre-2026\\.pdf$)[^/]*(PV|proces-verbal|CR-|Comp[rt]e-rendu)[^/]*$|/Conseil-mun[^/]*(20-mars-2026|06-novembre-2026|17-decembre-2026|9-fevrier-2024|12-avril-2024|4-octobre-2024|17-decembre-2024|2023|25-novembre-2022)[^/]*$",
+  "note": "les fichiers « Conseil-municipal-<date> », de nature incertaine, ne sont gardés que pour les séances sans procès-verbal. Le compte rendu du 3 décembre 2026 est un document de travail : écarté jusqu'à la version définitive (à relire si elle paraît sous la même adresse)",
   "sansLien": [
    "Compte-Rendu-du-CM-du-30-septembre-2022",
    "Conseil-municipal-1-decembre-2023",
@@ -1604,7 +1604,6 @@
    "Conseil-Municipal-14-avril-2023",
    "05-PV-du-CM-du-20-decembre-2024-signe",
    "Conseil-municipal-17-decembre-2024",
-   "CR-de-seance-n°11-CM-du-03-decembre-2026",
    "05-CR-de-seance-n°07-CM-du-mardi-05-juin-2026-valide-par-le-Conseil-Municipal-du-03072026",
    "Conseil-municipal-20-mars-2026",
    "PV-de-seance-CM-16-FEV-2026-valide-et-signe",
@@ -10651,6 +10650,15 @@
   "garder": "/(PV_CM|LISTE_DES_DELIBERATIONS_20251218|proces_verbal|CR_CM_20211215|CR_SEANCE_CM(_20200923|20200729|_20200715))[^/]*$",
   "note": "une page par séance depuis 2023",
   "sansLien": [
+   "PV_CM20250212_signé",
+   "PV_CM_20260422",
+   "PV_CM_20251112",
+   "PV_CM_20250923_signé",
+   "PV_CM_20241218_signé",
+   "PV_CM_20240627_signé",
+   "PV_CM_20230213",
+   "PV_CM_20210630",
+   "PV_CM_20210224",
    "proces_verbal_séance_15_decembre_2022",
    "PV_CM_20221116",
    "PV_CM_20220629"
@@ -10791,6 +10799,33 @@
   ],
   "garder": "/(?![^/]*(convoc|odj|ordre|rapport|rob\\d|dob))[^/]*$",
   "sansLien": [
+   "pvsept2017",
+   "pvcmsept2023",
+   "pvcm5juillet2021",
+   "pv-du-conseil-municipal",
+   "pv-conseil-municipal-01",
+   "pv-cmsept2020",
+   "pv-cmnov2020",
+   "pv-cmmars2018",
+   "pv-cmmai19",
+   "pv-cmjuillet2019",
+   "crcmjanv2016-2RqcYuDA",
+   "cr6nov2017",
+   "cm03-09-2018",
+   "pv-cm-mars22",
+   "20200113-pv-cm-v2",
+   "20210308-pv-cm",
+   "cm-octobre-v2-pv",
+   "pv-cm-avril2022",
+   "proces-verbal-du-cm-du-",
+   "pv-du-conseil-du-5-juin",
+   "proces-verbal-conseil-1",
+   "pv-du-conseil-du-5-dece",
+   "pv-cmnov22",
+   "pv-3-juillet-2023-",
+   "20230206-proces-verbal-",
+   "20230403-pv-du-conseil-",
+   "pv-cm-18-dec-2023-signe",
    "proces-verbal-signe",
    "pv-signe-du-cm-du-4-mar",
    "proces-verbal-du-consei",
@@ -10993,6 +11028,10 @@
   "garder": "/(?!Convocation|2026-0[46]-\\d\\d-CM-Delib)(?<!2023/10/)[^/]*$|/2023/10/(?!Convocation|CR-CM-0[1-69]-2023)[^/]*$",
   "note": "les comptes rendus de 2023 sont publiés deux fois, un seul exemplaire est gardé ; les délibérations du 15 octobre 2026 sont gardées faute de compte rendu ; la séance du 10 février 2022 n'a qu'une convocation",
   "sansLien": [
+   "CR-CM-2021-03-1",
+   "Compte-rendu-seance-du-29-avril-2021-v2",
+   "Compte-rendu-seance-du-28-mai-2020",
+   "Compte-rendu-seance-du-1er-juillet-2020",
    "CR-CM-13-02-2025",
    "CR-CM-10-07-2025",
    "CR-CM-04-2024-1",
@@ -11219,6 +11258,20 @@
   "garder": "/(PV |Liste des d[^E/]{1,2}lib[^/]*_8|[^/]*-Pv-|241120201642242329|0[67]\\d*-Releves?-de-decision|161020191031422567|300120200820477735|170320201348193068|270520201743573405|1206202009501791)[^/]*$",
   "note": "la seule liste gardée est la dernière (« Liste des délibérations_8 »), dont la séance n'a pas encore de procès-verbal ; relevés de décisions gardés en 2019 et 2020 quand il n'y a pas de procès-verbal ; délibérations et décisions du maire écartées",
   "sansLien": [
+   "PV signé CM du 18 décembre 2023",
+   "PV - CM 1er juillet 2024 signé",
+   "PV CM 15 décembre 2025",
+   "PV - CM 10 février 2025_Signé",
+   "PV - CM 03 juin 2024 signé",
+   "PV 30 juin 2025",
+   "PV 22 septembre 2025 signé",
+   "271220220956076668-Pv-cm-17-octobre-2022",
+   "PV 16 décembre 2024 signé",
+   "241120201642242329-Relevé-de-décisions",
+   "300120200820477735-Releve-de-decisions-cm-27-01-20",
+   "170320201348193068-Releve-de-decisions-cm-02-03-2020",
+   "161020191031422567-Releve-de-decisions-cm-07-10-19",
+   "060120201229014750-Releves-de-decision",
    "PV - CM 17 novembre 2026_signé_compressed (2)",
    "PV - CM 28 septembre 2026_signé_bn",
    "PV CM 20 avril 2026 signé"
@@ -11697,6 +11750,14 @@
   "garder": "/(Annexe-1-)?(PV|CR)[-_ ][^/]*$|/(\\d{4}-\\d\\d-\\d\\d-CR|20200618SgmoPV_CM-)\\.pdf$",
   "note": "les séances de septembre et novembre 2026 n'ont encore que des délibérations une par une, écartées",
   "sansLien": [
+   "PV-du-25-03-2024",
+   "PV-CM-30-01-2023-1",
+   "PV-05-06-2023",
+   "CR_CM200420",
+   "2022-03-28-CR",
+   "CR_CM-10-JUILLET-",
+   "Annexe-1-PV-CM-du-20-03-2026",
+   "2021-06-17-CR",
    "PV-du-27-05-2024",
    "PV-du-25-11-2024"
   ]
@@ -11780,6 +11841,11 @@
    "les procès-verbaux et comptes rendus du conseil"
   ],
   "sansLien": [
+   "cr-septembre-2020",
+   "cr-octobre",
+   "cr-octobre-2020",
+   "cr-novembre",
+   "cr-mai-21",
    "cr-juillet-fb",
    "cr-juin21",
    "cr-juin-2020",
@@ -11948,6 +12014,11 @@
   ],
   "note": "noms illisibles (empreintes) : contenu à sonder avant de tout lire",
   "sansLien": [
+   "144842d5914e2c69a5e9259d7c1c1116ec9cd36f",
+   "d6d8c4d728fd0441b7147bae9dda90b6deca3791",
+   "b50c999c7328d29cef232a452e10dd61c9970b67",
+   "c9165283c28da375e251b1ac6e846793e6ab42fe",
+   "412fb77f68d16e115981253855973d19d311046f",
    "df268b233ad0d2ec4a8490fd05dc414d3bda9459",
    "baf87393521ed0078b679e387ead0d9d1735299c",
    "56f9ef4988ee9994e8d540a9d55942eb62bf01dd",
@@ -12345,7 +12416,16 @@
   "quoi": [
    "les procès-verbaux et les listes des délibérations"
   ],
-  "garder": "/(PV[-_]|Proce|liste-d|cr-|cm-cr|cm0\\d|compte-rendu|conseil2409|7\\.12\\.23)[^/]*$"
+  "garder": "/(PV[-_]|Proce|liste-d|cr-|cm-cr|cm0\\d|compte-rendu|conseil2409|7\\.12\\.23)[^/]*$",
+  "sansLien": [
+   "PV-seance-26-fev26_99_DE-069-216902783-202-60226-PV_CM_26022026-DE-1-1_1",
+   "PV-CONSEIL-MUNICIPAL-DU-8-OCTOBRE-2026-signe",
+   "PROCES-VERBAL-SEANCE-DU-CM-19-12-2024",
+   "Proces-verbal-seance-du-28-septembre",
+   "PROCES-VERBAL-CONSEIL-MUNICIPAL-14-11-2024",
+   "proces-verbal-cm-08042021",
+   "cr-cm-0122"
+  ]
  },
  "69279": {
   "site": "https://www.mairiedejonage.com/",
