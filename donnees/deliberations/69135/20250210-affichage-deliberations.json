@@ -1,0 +1,89 @@
+{
+  "id": "20250210-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2025/02/20250210_Affichage_Deliberations.pdf",
+  "sha256": "c335d1997002f6f89abbc8f152605f7f375ee3faba1cac67f45ade6e3b83420b",
+  "nature": "liste",
+  "seance": "2025-02-10",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Budget principal 2025 – Autorisation au Maire d'engager, liquider et mandater les dépenses d'investissement avant le vote du budget",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/002",
+      "objet": "Dématérialisation des envois d'actes budgétaires à la préfecture",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/003",
+      "objet": "Personnel communal – Augmentation du temps de travail du poste de rédacteur",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/004",
+      "objet": "Protection sociale complémentaire : mandat au cdg69 pour mener la consultation pour le compte de la commune",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/005",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/006",
+      "objet": "Avis sur la vente de logements sociaux à Trades - résidence \"Les Hauts de Chambosse\"",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/007",
+      "objet": "Avis sur l'enfouissement des réseaux secs à Avenas par le SYDER",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025/008",
+      "objet": "Avis sur le Plan de Mobilité du SYTRAL",
+      "famille": 7,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2025/001 : numéro absent de la lecture de Tesseract, retiré",
+    "2025/005 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

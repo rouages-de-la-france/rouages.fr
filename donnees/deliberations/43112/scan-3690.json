@@ -1,0 +1,62 @@
+{
+  "id": "scan-3690",
+  "url": "https://www.langeac.fr/wp-content/uploads/2023/10/SCAN-3690.pdf",
+  "sha256": "9e71fdbf72070fec5bbb1a430b0f20636035d7fd13e5504848f42686841b51ec",
+  "nature": "proces-verbal",
+  "seance": "2023-06-09",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "2023_DE_053",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        27,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2023_DE_054",
+      "objet": "Approbation du procès-verbal de la séance précédente",
+      "famille": 4,
+      "resume": "Le conseil municipal approuve le procès-verbal de la séance du 11 avril 2023.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "2023_DE_055",
+      "objet": "Travaux de réfection de la toiture basse du flanc de la Collégiale Saint Gal - Demande de subvention",
+      "famille": 6,
+      "resume": "Le conseil municipal approuve le projet de réfection de la toiture de la Collégiale Saint Gal, d'un montant de 61 926.80 € HT, et sollicite des subventions à hauteur de 40% auprès de la Direction Régionale des Affaires Culturelles (24 770.72 €) et de 25% auprès du Conseil départemental de la Haute-Loire (15 481.70 €).",
+      "resultat": "adoptee",
+      "voix": [
+        27,
+        0,
+        0
+      ],
+      "page": 6
+    },
+    {
+      "numero": "2023_DE_056",
+      "objet": "Création d'un Espace Santé partagé intergénérationnel - Demane de subvention",
+      "famille": 6,
+      "resume": "Le conseil municipal approuve le projet de création d'un espace Santé Sportif partagé intergénérationnel à proximité du Pumptrack, d'un montant de 68 300.00 € HT, et sollicite des subventions à hauteur de 60% auprès de l'Agence Nationale du Sport (40 980.00 €) et de 20 % auprès du LEADER (13 660.00 €).",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 7
+    }
+  ],
+  "ecartes": [
+    "2023_DE_053 : porte sur une personne, compté sans objet ni résumé",
+    "2023_DE_054 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2023_DE_056 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

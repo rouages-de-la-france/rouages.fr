@@ -9,7 +9,8 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { accentsDecomposes, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
 let echecs = 0;
@@ -178,6 +179,9 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
   const vide = (numero: string, resultat: 'unanimite' | 'non_indique' = 'unanimite') => ({ numero, objet: '', famille: 4, resume: '', resultat, voix: null, page: 1 });
   const titre = (numero: string, objet: string) => ({ ...vide(numero), objet });
   const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  // Amplepuis : « 01 » dans l’extrait, « 1 » dans la liste, sans intitulé d’aucun côté. C’est la même délibération.
+  const zeros = reunir(fiche, [doc('proces-verbal', 'extrait', [vide('01')]), doc('liste', 'liste', [vide('1'), titre('2', 'Vote du budget')])]);
+  ok(zeros.d.length === 2, 'un zéro devant le numéro ne fait pas deux délibérations');
   const x = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026'), vide('3/2026')]), doc('proces-verbal', 'pv', [titre('', 'Vote du budget'), vide(''), vide('')])]);
   ok(x.d.length === 3 && x.d.every((l) => l[1]), 'des points sans intitulé, dans la liste et le procès-verbal, comptent une fois, avec leur numéro');
   const y = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026')]), doc('proces-verbal', 'pv', [titre('', 'Achat d’un camion'), titre('', 'Réfection du toit')])]);
@@ -274,6 +278,7 @@ ok(!deux.docs.some((x) => x[1] === 'l'), 'deux procès-verbaux aux mêmes numér
 // Un résultat se dit avec d'autres mots que « adopté » et « rejeté » ; un décompte confirmé le dit aussi.
 const resultatDe = (x: Partial<z.infer<typeof Delib>>, page: string) => controler([lu({ numero: '', resume: '', pour: null, contre: null, abstention: null, ...x })], [page], new Set()).deliberations[0].resultat;
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal refuse la gratuité du loyer.') === 'rejetee', 'un refus se confirme par « refuse »');
+ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil vote donc contre à l’unanimité.') === 'rejetee', 'un refus se confirme par « le conseil vote contre »');
 ok(resultatDe({ resultat: 'rejetee' }, 'Le conseil municipal émet un avis favorable.') === 'non_indique', 'un refus que rien ne dit est retiré');
 ok(resultatDe({ resultat: 'adoptee' }, 'Avis défavorable du conseil municipal.') === 'non_indique', '« défavorable » ne confirme pas une adoption');
 ok(resultatDe({ resultat: 'adoptee', pour: 10, contre: 0, abstention: 0 }, 'Vote : pour 10, contre 0, abstention 0') === 'adoptee', 'un décompte confirmé suffit à confirmer l’adoption');
@@ -430,6 +435,11 @@ ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pd
 
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
+const signe = pdfsDe('<a href="https://cdn.website-editor.net/s/a/PV+1.pdf?Expires=1&amp;Signature=x~y__&amp;Key-Pair-Id=K">PV</a>', 'https://exemple.fr/');
+ok(signe.length === 1 && signe[0] === 'https://cdn.website-editor.net/s/a/PV+1.pdf' && adresseALire(signe[0]) === `${signe[0]}?Expires=1&Signature=x~y__&Key-Pair-Id=K`, 'une adresse signée s’ouvre avec sa signature, et garde son adresse nue pour identité');
+ok(sansLienDirect(signe[0]) && !sansLienDirect('https://exemple.fr/PV-1.pdf'), 'un document à adresse signée renvoie à la page de la commune');
+const page = (titre: string) => new TextEncoder().encode(`<!DOCTYPE html><html><head><title>${titre}</title></head></html>`);
+ok(controleAntiRobots(page('One moment, please...')) && !controleAntiRobots(page('Comptes rendus du conseil')), 'une page de contrôle anti-robots, servie en 200, n’est pas prise pour une page sans document');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
 
 // Deux documents de même nom dans deux dossiers de téléversement : chacun son identifiant, et celui qui est déjà rangé garde le sien.

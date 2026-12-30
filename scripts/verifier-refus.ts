@@ -11,6 +11,8 @@ import { editionLisible } from './logements-emettre.ts';
 import { meilleurAvis, numeroFixe, telephonesDeLAvis } from './boamp-telephones.ts';
 import { collecteReliee, reperes } from '../src/modele/fraicheur.ts';
 import { lireRues, lireSecteurs, lyceesProches, type College } from './secondaire-emettre.ts';
+import { agenda, controlerEcheances, echeances, plier } from '../src/modele/echeances.ts';
+import { codeDeLaBalance, communesEquipees, mairiesProches } from './titres-emettre.ts';
 import { chercherRues, collegesDe, decouper, ditRue } from '../src/modele/college-rues.ts';
 import { nomEtablissement } from '../src/vues/nom-ecole.ts';
 import type { Ingestion } from '../src/modele/versions.ts';
@@ -197,6 +199,22 @@ attendre(
   lyceesProches([3000, 46000], [ly('a', 3100, 1), ly('b', 3200, 1), ly('c', 3300, 1), ly('d', 3400, 2), ly('e', 3150, 1, true), ly('f', 3500, 2)]).map(([u]) => u),
   ['a', 'e', 'b', 'd'],
 );
+attendre('le code d’une balance, en métropole et outre-mer', [codeDeLaBalance('003', '165'), codeDeLaBalance('02A', '348'), codeDeLaBalance('103', '213')], ['03165', '2A348', '97213']);
+attendre(
+  'une commune équipée a reçu au moins une part forfaitaire',
+  [...communesEquipees([{ ndept: '003', insee: '165', sd: 0, sc: 9500 }, { ndept: '064', insee: '233', sd: 0, sc: 1352 }, { ndept: '003', insee: '310', sd: 500, sc: 9000 }, { ndept: '003', insee: '999', sd: 0, sc: 9000 }], (c) => (c === '03999' ? null : c))],
+  ['03165'],
+);
+attendre(
+  'les mairies équipées : la sienne d’abord, puis les plus proches, même au loin',
+  [mairiesProches('a', [3000, 46000], [['b', [3100, 46000]], ['a', [3000, 46000]], ['c', [3050, 46000]]]), mairiesProches('z', [3000, 46000], [['loin', [9000, 46000]]]).map(([c]) => c)],
+  [[['a', 0], ['c', 4], ['b', 8]], ['loin']],
+);
+const dates = { ...echeances(), echeances: [{ id: 'x', nom: 'Vacances, zone A', debut: '2027-02-27', fin: '2027-02-28', genre: 'vacances' as const, zones: ['A' as const], texte: 'Fin ; un mot', sources: ['s'] }], a_venir: [], sources_zones: [] };
+attendre('un agenda : la fin d’une journée entière est le lendemain, les virgules sont échappées', agenda(dates, 'A', 'https://rouages.fr').split('\r\n').filter((l) => /^(DT(START|END)|SUMMARY)/.test(l)), ['DTSTART;VALUE=DATE:20270227', 'DTEND;VALUE=DATE:20270301', 'SUMMARY:Vacances\\, zone A']);
+attendre('les vacances d’une zone ne vont pas dans l’agenda d’une autre', agenda(dates, 'B', 'https://rouages.fr').includes('VEVENT'), false);
+attendre('une ligne d’agenda tient en 75 octets, accents compris', plier('é'.repeat(80)).split('\r\n').every((l) => Buffer.byteLength(l) <= 75), true);
+attendre('une date impossible ou une source inconnue est refusée', [controlerEcheances(dates, new Set(['s'])).length, controlerEcheances({ ...dates, echeances: [{ ...dates.echeances[0], debut: '2027-02-30' }] }, new Set()).length], [0, 2]);
 attendre('le nom bien écrit de l’annuaire', nomEtablissement('x', 'COLLEGE MADAME DE LA FAYETTE', 'Collège Madame de Lafayette'), { nom: 'Collège Madame de Lafayette', autre: '' });
 attendre('deux noms sans un mot commun : les deux', nomEtablissement('x', 'COLLEGE ROMAIN ROLLAND', 'Collège Sébastienne Guyot'), { nom: 'Collège Sébastienne Guyot', autre: 'Collège Romain Rolland' });
 attendre('au Mayet-de-Montagne, le nouveau nom d’abord', nomEtablissement('0030023J', 'COLLEGE ALICE ARTEIL', 'Collège Jules Verne').nom, 'Collège Alice Arteil');

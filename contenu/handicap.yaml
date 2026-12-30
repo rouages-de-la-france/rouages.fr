@@ -1,0 +1,174 @@
+# « Un handicap dans la famille » — les démarches, les aides, l'école,
+# l'emploi, et qui appeler dans sa commune.
+# Mêmes champs que `emmenager.yaml`. Les règles ont été lues sur
+# service-public.gouv.fr et monparcourshandicap.gouv.fr le 29 décembre 2026.
+# Groupes : commencer, enfant, adulte, quotidien, proche.
+etapes:
+  - id: mdph
+    nom: Faire reconnaître le handicap, demander une aide
+    groupe: commencer
+    qui: aucun
+    defaut: La maison départementale des personnes handicapées (MDPH), avec le même formulaire pour toutes les demandes
+    aussi: Joignez le certificat médical, une pièce d'identité et un justificatif de domicile. Sans réponse au bout de quatre mois, la demande est refusée.
+    departement: true
+    liens:
+      - { texte: "Faire la demande, et contester un refus", lien: /n/saisir-la-mdph }
+      - { texte: "Faire la demande en ligne", lien: "https://mdphenligne.cnsa.fr/" }
+      - { texte: "Trouver sa MDPH", lien: "https://www.monparcourshandicap.gouv.fr/annuaire" }
+    mots: [maison departementale des personnes handicapees, dossier mdph, faire reconnaitre un handicap, personne handicapee]
+    sources: [mph-dossier-mdph, mph-mdph]
+  - id: numero-appui
+    nom: Être conseillé, quand on ne sait pas à qui parler
+    groupe: commencer
+    qui: numero
+    numero: { tel: "0 800 360 360", dit: "Gratuit, pour les personnes handicapées et ceux qui les aident" }
+    defaut: Le numéro national d'appui
+    aussi: Des professionnels près de chez vous répondent sur les soins, les transports, l'école ou l'hébergement.
+    liens: [{ texte: "Les autres numéros utiles", lien: "https://www.monparcourshandicap.gouv.fr/information-et-orientation/vos-numeros-utiles" }]
+    mots: ["360", communaute 360, numero handicap, conseil handicap]
+    sources: [mph-numeros]
+  - id: reperage
+    nom: Un jeune enfant qui ne se développe pas comme les autres
+    groupe: enfant
+    qui: aucun
+    defaut: Le médecin de l'enfant, ou directement un centre d'action médico-sociale précoce (CAMSP) jusqu'à ses 6 ans
+    aussi: Le CAMSP est entièrement pris en charge par l'Assurance maladie. Pour un trouble du neurodéveloppement (autisme, troubles dys, TDAH), le médecin peut aussi prescrire, avant 12 ans, un an de bilans et de séances pris en charge.
+    bloc: { id: sante, texte: "Les soignants de la commune" }
+    liens:
+      - { texte: "Ce que fait un CAMSP", lien: "https://www.monparcourshandicap.gouv.fr/scolarite/de-quels-accompagnements-medico-sociaux-et-sanitaires-votre-enfant-peut-il-beneficier" }
+      - { texte: "Les bilans et les séances avant 12 ans", lien: "https://www.monparcourshandicap.gouv.fr/aides/troubles-du-neurodeveloppement-autisme-le-forfait-dintervention-precoce" }
+    mots: [autisme, camsp, trouble du neurodeveloppement, retard de developpement, tdah, dys]
+    sources: [mph-camsp, mph-intervention-precoce]
+  # Les pôles d'appui à la scolarité reposent sur une circulaire du 1er septembre
+  # 2025 : l'Assemblée a refusé le 11 mai 2026 de les généraliser par la loi, et
+  # tous les secteurs n'en ont pas. D'où « s'il en existe un ».
+  - id: ecole
+    nom: L'école, avec un projet adapté ou un accompagnant (AESH)
+    groupe: enfant
+    qui: ecoles-primaires
+    defaut: La mairie, qui inscrit l'enfant dans l'école de son secteur, comme les autres
+    aussi: Le projet personnalisé de scolarisation et l'AESH se demandent à la MDPH. Sans attendre sa décision, parlez-en au directeur, et au pôle d'appui à la scolarité (PAS) s'il en existe un dans le secteur. Pour toute question, le 0 805 805 110 est gratuit.
+    liens:
+      - { texte: "Le projet personnalisé de scolarisation", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33865" }
+      - { texte: "Préparer la rentrée", lien: "https://www.monparcourshandicap.gouv.fr/actualite/handicap-et-scolarite-anticiper-la-rentree-scolaire-dun-enfant-en-situation-de" }
+    mots: [aesh, avs, projet personnalise de scolarisation, pole d appui a la scolarite, ecole inclusive, ulis]
+    sources: [sp-pps, mph-inscrire-ecole, mph-aesh, mph-rentree, mph-numeros]
+  - id: aeeh
+    nom: L'allocation pour un enfant handicapé (AEEH)
+    groupe: enfant
+    qui: aucun
+    defaut: La MDPH, où se demande l'allocation d'éducation de l'enfant handicapé, avant ses 20 ans
+    aussi: Un complément s'ajoute si le handicap coûte cher, s'il faut embaucher quelqu'un ou si un parent travaille moins.
+    departement: true
+    liens: [{ texte: "Les conditions et les montants", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F14809" }]
+    mots: [aeeh, allocation enfant handicape, complement aeeh]
+    sources: [sp-aeeh]
+  - id: transport-ecole
+    nom: Aller à l'école sans pouvoir prendre le car
+    groupe: enfant
+    qui: aucun
+    defaut: Le département, qui rembourse le trajet en voiture, en taxi ou en minibus
+    aussi: Écrivez au directeur de l'établissement, qui transmet la demande, avec la décision de la MDPH. Dans un établissement médico-éducatif, c'est l'Assurance maladie qui paie.
+    departement: true
+    liens: [{ texte: "Les pièces à joindre", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1894" }]
+    mots: [taxi scolaire, transport scolaire adapte, transport eleve handicape]
+    sources: [sp-transport-eleve-handicape]
+  - id: aah
+    nom: Un revenu, quand on ne peut pas ou peu travailler (AAH)
+    groupe: adulte
+    qui: aucun
+    defaut: La MDPH, où se demande l'allocation aux adultes handicapés, en général à partir de 20 ans
+    aussi: Elle dépend du taux d'incapacité et des ressources, sans compter celles du conjoint. En décembre 2026, elle est de 1 041,59 € par mois au plus.
+    departement: true
+    liens: [{ texte: "Les conditions et les montants", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12242" }]
+    mots: [allocation aux adultes handicapes, taux d incapacite, demander l aah]
+    sources: [sp-aah]
+  - id: emploi
+    nom: Trouver un emploi, ou garder le sien
+    groupe: adulte
+    qui: aucun
+    defaut: Cap emploi ou France Travail, gratuitement, pour une recherche ou une formation
+    aussi: Cap emploi aide aussi à adapter un poste de travail. La reconnaissance de travailleur handicapé (RQTH) se demande à la MDPH. Rien n'oblige à en parler à son employeur.
+    liens:
+      - { texte: "Qui peut accompagner vers l'emploi", lien: "https://www.monparcourshandicap.gouv.fr/emploi/qui-peut-vous-accompagner-vers-lemploi" }
+      - { texte: "La reconnaissance de travailleur handicapé", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1650" }
+    mots: [rqth, travailleur handicape, cap emploi, esat]
+    sources: [mph-emploi, sp-rqth]
+  - id: etablissement
+    nom: Vivre en foyer, ou chez soi avec un accompagnement
+    groupe: adulte
+    qui: aucun
+    defaut: La MDPH, qui évalue les besoins et oriente vers un foyer, une maison d'accueil ou un service
+    aussi: Pour qui vit chez soi, un service d'accompagnement à la vie sociale (SAVS) aide dans les démarches, le budget ou les déplacements.
+    departement: true
+    liens:
+      - { texte: "Les types d'établissements", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/N332" }
+      - { texte: "Ce que fait un SAVS", lien: "https://www.monparcourshandicap.gouv.fr/logement/quest-ce-quun-service-daccompagnement-la-vie-sociale-savs" }
+    mots: [foyer de vie, foyer d hebergement, maison d accueil specialisee, savs, etablissement handicap]
+    sources: [sp-hebergement-handicap, mph-savs]
+  - id: pch
+    nom: Une aide chez soi, du matériel, des travaux
+    groupe: quotidien
+    qui: aucun
+    defaut: La prestation de compensation du handicap (PCH), à demander à la MDPH, quelles que soient les ressources
+    aussi: Elle se demande avant 60 ans, sauf exceptions. Avant 20 ans, il faut toucher l'AEEH et avoir droit à un complément. Pour adapter le logement, MaPrimeAdapt' peut s'y ajouter et paie la moitié ou 70 % des travaux quand les revenus sont modestes.
+    departement: true
+    bloc: { id: aides-locales, texte: "Les aides locales aux travaux dans la commune" }
+    liens:
+      - { texte: "Ce que paie la PCH", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F14202" }
+      - { texte: "MaPrimeAdapt', étape par étape", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F37501" }
+    mots: [pch, prestation de compensation, fauteuil roulant, logement adapte, rampe d acces, amenager une voiture]
+    sources: [sp-pch, sp-maprimeadapt]
+  - id: carte-mobilite
+    nom: Se garer, éviter la file d'attente
+    groupe: quotidien
+    qui: aucun
+    defaut: La carte mobilité inclusion (CMI), à demander à la MDPH, ou au département avec l'Apa
+    aussi: Il y a trois mentions, qui peuvent se cumuler, stationnement, priorité et invalidité. La première permet de se garer gratuitement sur les places ouvertes au public, hors certains parkings à barrière. L'ancienne carte de stationnement n'est plus valable après le 31 décembre 2026.
+    departement: true
+    liens: [{ texte: "Demander chaque mention", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34049" }]
+    mots: [cmi, carte handicape, carte de stationnement, place handicape, carte d invalidite, carte de priorite]
+    sources: [sp-cmi]
+  - id: transport
+    nom: Se déplacer quand le bus n'est pas accessible
+    groupe: quotidien
+    qui: organisation-mobilite
+    defaut: La région ou l'intercommunalité
+    aussi: Demandez s'il existe un transport réservé aux personnes à mobilité réduite. Le transport à la demande ne peut pas coûter plus cher à une personne handicapée qu'aux autres voyageurs.
+    bloc: { id: transports, texte: "Les lignes et les horaires de la commune" }
+    mots: [transport adapte, pmr, mobilite reduite, bus accessible]
+    sources: [ct-l1112-4-1, cerema-tad]
+  - id: lieu-public
+    nom: Un lieu public refusé, ou pas accessible
+    groupe: quotidien
+    qui: numero
+    numero: { tel: "3928", dit: "Prix d'un appel local, du lundi au vendredi de 9 h 30 à 19 h, pour la victime comme pour un témoin" }
+    defaut: Le Défenseur des droits, quand un commerce, un restaurant ou un service refuse l'accès à cause d'un handicap
+    aussi: Pour une rue, un arrêt ou un bâtiment mal aménagé, parlez-en à la mairie. À partir de 5 000 habitants, une commission de la commune fait le constat de ce qui n'est pas accessible.
+    liens: [{ texte: "Saisir le Défenseur des droits", lien: "https://www.monparcourshandicap.gouv.fr/principaux-interlocuteurs/le-defenseur-des-droits" }]
+    mots: ["3928", discrimination, acces refuse, lieu pas accessible, accessibilite, defenseur des droits]
+    sources: [mph-defenseur-droits, cgct-l2143-3]
+  - id: conge
+    nom: S'arrêter de travailler, ou souffler
+    groupe: proche
+    qui: aucun
+    defaut: Votre employeur, qui ne peut refuser ni le congé de proche aidant, ni les dix jours payés à l'annonce du handicap d'un enfant
+    aussi: Une allocation de la Caf ou de la MSA peut compenser une partie du salaire. Pour souffler, la MDPH peut accorder un accueil de jour ou un hébergement temporaire à la personne aidée.
+    liens:
+      - { texte: "L'allocation pour s'occuper d'un enfant (AJPP)", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F15132" }
+      - { texte: "Le congé de proche aidant et l'AJPA", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16920" }
+      - { texte: "Les solutions pour souffler", lien: "https://www.monparcourshandicap.gouv.fr/aidant/les-solutions-de-repit-pour-les-aidants" }
+    mots: [ajpp, presence parentale, repit, accueil de jour, conge enfant handicape]
+    sources: [sp-conge-annonce-handicap, sp-ajpp, sp-proche-aidant, mph-repit]
+  - id: proteger
+    nom: Protéger un adulte qui ne peut pas décider seul
+    groupe: proche
+    qui: aucun
+    defaut: Le juge des tutelles, au tribunal dont dépend le domicile de la personne
+    aussi: Il choisit entre plusieurs mesures, de l'aide ponctuelle à la tutelle. Il faut d'abord le certificat d'un médecin inscrit sur la liste du procureur. Des parents peuvent aussi désigner à l'avance qui protégera leur enfant après eux.
+    liens:
+      - { texte: "Comprendre chaque mesure", lien: "https://www.monparcourshandicap.gouv.fr/aidant/des-mesures-de-protection-pour-votre-proche" }
+      - { texte: "La tutelle, étape par étape", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2120" }
+      - { texte: "L'habilitation familiale", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33367" }
+    mots: [protection juridique, sauvegarde de justice, mandat de protection future, juge des tutelles]
+    sources: [mph-protection, sp-tutelle, sp-habilitation-familiale]

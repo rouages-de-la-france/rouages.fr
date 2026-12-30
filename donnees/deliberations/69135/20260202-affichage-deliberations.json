@@ -1,0 +1,43 @@
+{
+  "id": "20260202-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2026/02/20260202_Affichage_Deliberations.pdf",
+  "sha256": "64ee1fa13eae0cfeaab77f1843e13be76b8eb929948809ec6286733df5084a2c",
+  "nature": "liste",
+  "seance": "2026-02-02",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026/001",
+      "objet": "Budget communel 2026 - ouverture de crédits en investissement",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/002",
+      "objet": "Monsols - Pôle Enfance - Demande de subvention DETR et DSIL",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Ouroux - Vente de parcelles à la SCI Castel Plume et acquisition à la SCI Le Bois du Thym",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026/003 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

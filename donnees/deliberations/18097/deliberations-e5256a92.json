@@ -1,0 +1,63 @@
+{
+  "id": "deliberations-e5256a92",
+  "url": "https://www.fussy.fr/wp-content/uploads/2023/06/DELIBERATIONS.pdf",
+  "sha256": "c3b83e74a1afb270bbc42e5cc8056257f8cd6634de43237cc976c490527f5e78",
+  "nature": "proces-verbal",
+  "seance": "2023-05-11",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "2023-28",
+      "objet": "SUBVENTIONS VERSEES AUX ASSOCIATIONS",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        17,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2023-29",
+      "objet": "APPROBATION PLAN DE FINANCEMENT SDE 18 : Projet d’extinction éclairage public",
+      "famille": 6,
+      "resume": "Le conseil municipal approuve le plan de financement du Syndicat d'Energie du Cher pour l'extinction de l'éclairage public (hors RD 940), dont 3 608,54 € HT à la charge de la commune sur 7 217,08 € HT de travaux.",
+      "resultat": "unanimite",
+      "voix": [
+        17,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "2023-30",
+      "objet": "CONVENTION MUTUALISATION DES FRAIS DE TRANSPORT DES ECOLES VERS LE GYMNASE CATHY MELAIN",
+      "famille": 7,
+      "resume": "Le conseil municipal approuve le remboursement de 616,25 € des frais de transport des élèves vers le gymnase du 1er septembre au 31 décembre 2022 et autorise la signature de la convention avec la Communauté de Communes Terres du Haut Berry.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2023-31",
+      "objet": "",
+      "famille": 7,
+      "resume": "Le conseil municipal donne un avis favorable au projet d'arrêté préfectoral instituant des servitudes d'utilité publique sur le site de l'ancienne décharge d'ordures ménagères et de résidus urbains.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "2023-28 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2023-30 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2023-31 : l'intitulé nomme quelqu'un, retiré",
+    "2023-31 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

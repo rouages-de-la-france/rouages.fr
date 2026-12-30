@@ -203,6 +203,7 @@ const europe21Dep = parDepartement<EuropeDep>('europe21');
 type LigneMairie = [string, string, string, string, string, number | null, number | null, string, string, string, ([string, string, 'page' | 'ios' | 'android' | 'site'][])?];
 type MairiesDep = { maj: string; c: Record<string, LigneMairie[]> };
 const mairiesDep = parDepartement<MairiesDep>('mairies');
+const titresDep = parDepartement<{ maj: string; annee: string; c: Record<string, [string, number][]> }>('titres');
 type SolsPolluesDep = {
   maj: string;
   inventaires: string[];
@@ -539,6 +540,13 @@ export interface BacVoie {
   vaAcces: number | null;
   mentions: number | null;
   vaMentions: number | null;
+}
+
+/** Les mairies équipées pour les cartes d'identité et les passeports, la plus proche d'abord. */
+export interface TitresIdentite {
+  mairies: { code: string; nom: string; km: number; telephone: string | null }[];
+  annee: string;
+  maj: string;
 }
 
 export interface SecondaireCommune {
@@ -1426,6 +1434,7 @@ export interface ComplementsVie {
   friches: Friches | null;
   zonesActivite: ZonesActivite | null;
   secondaire: SecondaireCommune | null;
+  titres: TitresIdentite | null;
   alimconfiance: Alimconfiance | null;
   mairies: Mairies | null;
   europe: Europe | null;
@@ -1651,6 +1660,23 @@ function immobilier(c: CommuneFiche): Immobilier | null {
 
 const bacVoie = (b: (number | null)[] | null): BacVoie | null =>
   b && { candidats: b[0], reussite: b[1], vaReussite: b[2], acces: b[3], vaAcces: b[4], mentions: b[5], vaMentions: b[6] };
+
+let parCode: Map<string, CommuneFiche> | undefined;
+
+function titres(c: CommuneFiche): TitresIdentite | null {
+  const d = titresDep.get(c.dep);
+  const x = d?.c[c.code];
+  if (!d || !x?.length) return null;
+  parCode ??= new Map(communes().map((y) => [y.code, y]));
+  return {
+    mairies: x.flatMap(([code, km]) => {
+      const m = parCode!.get(code);
+      return m ? [{ code, nom: m.nom, km, telephone: mairies(m)?.liste[0]?.telephone ?? null }] : [];
+    }),
+    annee: d.annee,
+    maj: d.maj,
+  };
+}
 
 function collegeEtLycees(c: CommuneFiche): SecondaireCommune | null {
   const d = secondaireDep.get(c.dep);
@@ -2715,6 +2741,7 @@ export function complementsVie(c: CommuneFiche): ComplementsVie {
     immobilier: immobilier(c),
     ecoles: ecoles(c),
     secondaire: collegeEtLycees(c),
+    titres: titres(c),
     delinquance: delinquance(c),
     police: police(c),
     cantines: cantines(c),

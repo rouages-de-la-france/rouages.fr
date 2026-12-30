@@ -106,7 +106,7 @@
 # Les fichiers territoriaux sont du JSON très répétitif : c'est là que la
 # compression rapporte le plus.
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/plain
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/calendar
   AddOutputFilterByType DEFLATE application/javascript application/json
   AddOutputFilterByType DEFLATE application/atom+xml application/xml
   AddOutputFilterByType DEFLATE image/svg+xml
@@ -115,6 +115,8 @@
 <IfModule mod_mime.c>
   AddType application/json .json
   AddType image/svg+xml .svg
+  # Les agendas de /dates-a-ne-pas-manquer, auxquels un téléphone s'abonne.
+  AddType text/calendar .ics
 </IfModule>
 
 # Le flux d'une commune est un document Atom, pas un XML quelconque. La plupart

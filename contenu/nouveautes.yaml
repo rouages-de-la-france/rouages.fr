@@ -15,6 +15,57 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-six-departements-voisins
+  date: 2026-12-30
+  genre: donnees
+  titre: Le tour des conseils municipaux des départements voisins est terminé
+  texte: >-
+    Saône-et-Loire, Haute-Loire, Creuse, Nièvre, Cher et Rhône : les pages de 535 communes disent ce
+    que leur conseil municipal a voté, soit près de 199 000 délibérations, d’après les documents
+    que ces communes publient sur leur site. Quand une page ou une séance manque, la page de la commune le dit.
+  lien: /nouveautes
+- id: papiers-mairies-equipees
+  date: 2026-12-29
+  genre: donnees
+  titre: Carte d’identité, passeport, la mairie la plus proche qui les fait
+  texte: >-
+    Toutes les mairies ne font pas les papiers. Chaque page de commune dit si la sienne est équipée
+    et, sinon, donne les plus proches, avec leur distance. Au Mayet-de-Montagne, la mairie l’est. La liste est
+    déduite de la dotation que l’État verse aux communes équipées, telle qu’elle figure dans leurs comptes.
+  lien: /commune/03165#titres
+- id: un-proche-est-decede
+  date: 2026-12-29
+  genre: page
+  titre: Un proche est décédé, que faire ?
+  texte: >-
+    Déclarer le décès, organiser les obsèques, prévenir la banque et la caisse de retraite, demander
+    une aide, régler la succession : une page dit quoi faire dans l’ordre, et avec quel service.
+    Elle s’imprime.
+  lien: /un-proche-est-decede
+- id: un-handicap-dans-la-famille
+  date: 2026-12-29
+  genre: page
+  titre: Un handicap dans la famille, que faire ?
+  texte: >-
+    La MDPH, l’école et l’accompagnant, les allocations, l’emploi, le matériel, les trajets, le congé
+    des proches : une page dit à qui s’adresser, avec le service de la commune choisie.
+  lien: /un-handicap-dans-la-famille
+- id: dates-a-ne-pas-manquer
+  date: 2026-12-29
+  genre: page
+  titre: Les dates à ne pas manquer, dans votre agenda
+  texte: >-
+    Voter, déclarer ses revenus, s’inscrire, partir en vacances : les dates officielles de l’année sont
+    sur une page. On les ajoute à son agenda, avec les vacances de sa zone.
+  lien: /dates-a-ne-pas-manquer
+- id: dates-en-toutes-lettres
+  date: 2026-12-29
+  genre: correction
+  titre: Des dates qui se lisent
+  texte: >-
+    « Ce qui a bougé récemment », sur la page de chaque commune, écrivait « 2026-12-10 ». Il écrit
+    maintenant « 10 décembre 2026 ».
+  lien: /commune/03165
 - id: college-de-votre-rue
   date: 2026-12-29
   genre: donnees

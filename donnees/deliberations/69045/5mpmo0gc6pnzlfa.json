@@ -1,0 +1,68 @@
+{
+  "id": "5mpmo0gc6pnzlfa",
+  "url": "http://cdn2_3.reseaudesvilles.fr/cities/239/documents/5mpmo0gc6pnzlfa.pdf",
+  "sha256": "bc1b95fd6283b05cdee39996d60bb42f5045d82939b062308253cf849a4c880f",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "09-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "10-2026",
+      "objet": "Détermination du nombre d’adjoints au maire",
+      "famille": 4,
+      "resume": "Le conseil décide de fixer à 4 le nombre d’adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": [
+        15,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "11-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "12-2026",
+      "objet": "Délégation de certaines attributions du conseil municipal au maire",
+      "famille": 4,
+      "resume": "Le conseil délègue au maire, pour la durée de son mandat, certaines de ses attributions au titre de l’article L 2122-22 du CGCT, exercées par un adjoint en cas d’empêchement.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "13-2026",
+      "objet": "Indemnités de fonctions maire et adjoints",
+      "famille": 4,
+      "resume": "Le conseil fixe les indemnités de fonction à 40.42 % de l’indice brut terminal de la fonction publique pour le maire et à 25.2 % pour chacun des quatre adjoints, à compter du 21 mars 2026.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 6
+    }
+  ],
+  "ecartes": [
+    "09-2026 : porte sur une personne, compté sans objet ni résumé",
+    "11-2026 : porte sur une personne, compté sans objet ni résumé",
+    "12-2026 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "13-2026 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

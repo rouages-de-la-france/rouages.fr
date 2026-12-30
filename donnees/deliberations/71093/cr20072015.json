@@ -1,0 +1,35 @@
+{
+  "id": "cr20072015",
+  "url": "https://lachapellesaintsauveur.fr/wp-content/uploads/2017/05/CR20072015.pdf",
+  "sha256": "fd501beb9d36dbe30f3070e1003bf6655b895b54afb290aefef2e36c7387e8e9",
+  "nature": "proces-verbal",
+  "seance": "2015-07-20",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "3",
+      "objet": "EMPRUNT BANQUE POPULAIRE",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "4 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

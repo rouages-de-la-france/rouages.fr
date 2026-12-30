@@ -1,0 +1,30 @@
+---
+/**
+ * « Un handicap dans la famille » : les aides et les services, et qui s'en occupe
+ * dans sa commune. Même mécanique que « Qui appeler ? ».
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import Situations from '../composants/Situations.astro';
+import { GROUPES_HANDICAP, etapesHandicap } from '../modele/problemes.ts';
+---
+<Base
+  titre="Un handicap dans la famille : que faire, et qui appeler"
+  description="La MDPH, l’école, les aides, l’emploi, le logement, les trajets : que faire quand un enfant ou un adulte de la famille est handicapé, et qui appeler dans sa commune."
+  section="chez-moi"
+>
+  <div class="page page--etroite" id="qa-page" data-titre="Vivre avec un handicap">
+    <p class="badge">Données de chez moi</p>
+    <h1>Un handicap dans la famille&nbsp;: que faire, et qui appeler&nbsp;?</h1>
+    <p class="resume">
+      Choisissez la commune où habite la personne&nbsp;: chaque réponse donne le service qui s’en occupe là-bas, et son numéro.
+    </p>
+    <ChampCommune id="qa-champ" etiquette="La commune où habite la personne, ou son code postal" />
+    <p class="pres-etat" id="qa-etat" role="status"></p>
+    <Situations groupes={GROUPES_HANDICAP} situations={etapesHandicap()} />
+    <p class="mesure">
+      En cas d’urgence médicale, le <a href="tel:15">15</a>. Les règles sont celles de service-public.gouv.fr, lues le 29 décembre 2026&nbsp;:
+      les âges et les plafonds changent, la fiche citée fait foi.
+    </p>
+  </div>
+</Base>

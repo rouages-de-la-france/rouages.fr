@@ -381,6 +381,43 @@ fichier mal écrit —, le lot et les suivants partent par FTP, comme avant.
 Essayé le 28 décembre 2026 sur Apache, PHP 8.3 et Pure-FTPd en local, pas
 encore chez o2switch : d'où l'option, éteinte par défaut.
 
+#### L'essayer chez o2switch, pas à pas
+
+L'essai ne risque rien : au premier refus, tout part par FTP, comme d'habitude,
+en trois heures environ. Il se fait en même temps qu'une mise en ligne normale.
+
+1. **Dans cPanel, avant** (cinq minutes) :
+   - « TigerProtect » : voir s'il est actif pour rouages.fr. Il refusait tout
+     PHP aux machines de GitHub en septembre ; le couper le temps de l'essai ;
+   - « Sélectionner une version de PHP » : le domaine doit avoir une version 8
+     en service, avec l'extension `zip` cochée. En septembre, une fois
+     TigerProtect coupé, PHP répondait par une erreur 500 sans texte.
+2. **Sur GitHub** : Settings → Secrets and variables → Actions → onglet
+   « Variables » → « New repository variable », nom `DEPLOI_ARCHIVE`, valeur
+   `oui`.
+3. **Fusionner une PR** qui change le site : la fusion lance le déploiement,
+   qui lit cette variable. (À la main : Actions → Déploiement → « Run
+   workflow », en cochant « Envoyer chaque lot en une archive » ; mais s'il n'y
+   a rien de nouveau à publier, il n'y a rien à envoyer, donc rien à essayer.)
+4. **Lire le journal** de l'étape d'envoi, une dizaine de minutes après la fin de
+   la génération des pages :
+
+   | Le journal dit | Ce que cela veut dire | À faire |
+   |---|---|---|
+   | `archive de … pour 4000 fichiers.` puis `4000 fichiers déballés.` | c'est gagné | laisser la variable |
+   | `archive non déballée (HTTP 520)`, ou `403`, `453` sans autre texte | o2switch refuse PHP aux machines de GitHub | revoir TigerProtect, sinon demander au support |
+   | `archive non déballée (HTTP 500)` | PHP démarre mal | version de PHP du domaine |
+   | `archive non déballée (HTTP …: ` suivi d'une phrase | c'est notre script qui refuse, et il dit pourquoi | garder le journal, on corrige |
+   | `le dossier de livraison n'a pas pu être effacé` | un dossier `livraison-…` est resté à la racine | l'effacer dans le gestionnaire de fichiers ; passé trente minutes il n'accepte plus rien |
+
+5. **Vérifier une page** : <https://rouages.fr/commune/03165>.
+6. **Revenir en arrière** : supprimer la variable `DEPLOI_ARCHIVE`, et remettre
+   TigerProtect.
+
+Si o2switch refuse toujours, reste la voie qui ne demande aucun appel HTTP : une
+tâche cron de cPanel, sur le serveur, qui déballe l'archive déposée par FTP. Elle
+n'est pas écrite.
+
 ### Le garde-fou
 
 `mirror --delete` est ce qui garde le serveur propre : sans lui, une page

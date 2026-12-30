@@ -1,0 +1,30 @@
+---
+/**
+ * « Un proche est décédé » : les premiers jours, les obsèques, les organismes
+ * à prévenir, les aides et la succession. Même mécanique que « Qui appeler ? ».
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import Situations from '../composants/Situations.astro';
+import { GROUPES_DECES, etapesDeces } from '../modele/problemes.ts';
+---
+<Base
+  titre="Un proche est décédé : que faire, et qui appeler"
+  description="Déclarer le décès, organiser les obsèques, prévenir les organismes, demander les aides, régler la succession : que faire quand un proche est décédé, et qui appeler."
+  section="chez-moi"
+>
+  <div class="page page--etroite" id="qa-page" data-titre="Après un décès">
+    <p class="badge">Données de chez moi</p>
+    <h1>Un proche est décédé&nbsp;: que faire, et qui appeler&nbsp;?</h1>
+    <p class="resume">
+      Rien n’oblige à tout faire tout de suite&nbsp;: les cartes suivent l’ordre des démarches. Choisissez la commune où le décès a eu lieu pour avoir le numéro de sa mairie.
+    </p>
+    <ChampCommune id="qa-champ" etiquette="La commune où le décès a eu lieu, ou son code postal" />
+    <p class="pres-etat" id="qa-etat" role="status"></p>
+    <Situations groupes={GROUPES_DECES} situations={etapesDeces()} />
+    <p class="mesure">
+      Les règles sont celles de service-public.gouv.fr, lues le 29 décembre 2026&nbsp;:
+      les montants et les délais changent, la fiche citée fait foi.
+    </p>
+  </div>
+</Base>

@@ -1,0 +1,67 @@
+{
+  "id": "01-proces-verbal-04-02-2026",
+  "url": "https://bragny-sur-saone.fr/wp-content/uploads/2026/07/01_Proces_Verbal_04_02_2026.pdf",
+  "sha256": "23da1f7bdc9dd0af7f1b43edc2e57b0638b5af10a2d083ea7b2afdcab3433f5a",
+  "nature": "proces-verbal",
+  "seance": "2026-02-04",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "I",
+      "objet": "SIG/ATD",
+      "famille": 7,
+      "resume": "Le conseil autorise l'Agence Technique (ATD71) à intégrer dans son système d'information géographique les données dont la commune est propriétaire et à les partager dans le cadre de ses partenariats avec des acteurs publics ou privés de l'ingénierie locale.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Plan de Financement Maison FARION",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Non-Valeurs",
+      "famille": 6,
+      "resume": "Le conseil admet en non-valeur des créances communales que le trésorier n'a pu recouvrer, pour 406.80 € au budget assainissement et 161.93 € au budget communal.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "IV",
+      "objet": "Devis",
+      "famille": 0,
+      "resume": "Le conseil accepte le devis de l'entreprise 2C THERMIQUES, de 1712.88 € TTC, pour le remplacement des tubes cuivre d'eau froide et d'eau chaude dans la cave de la maison Ravenet.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "IV",
+      "objet": "Devis",
+      "famille": 0,
+      "resume": "Le conseil accepte le devis de l'entreprise 2C THERMIQUES, de 515 € HT par module anticalcaire.",
+      "resultat": "adoptee",
+      "voix": [
+        5,
+        4,
+        2
+      ],
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "II : numéro absent de la lecture de Tesseract, retiré",
+    "II : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "III : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

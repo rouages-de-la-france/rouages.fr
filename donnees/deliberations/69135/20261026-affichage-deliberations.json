@@ -1,0 +1,52 @@
+{
+  "id": "20261026-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2026/10/20261026_Affichage_Deliberations.pdf",
+  "sha256": "68c0b4c612984e7c0c902f9817a1f73211106b5e61c4f7bc01336208c3a00393",
+  "nature": "liste",
+  "seance": "2026-10-26",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026/067",
+      "objet": "Pôle enfance – Avenant n° 2 au lot n°13 « Terrassements, VRD, Espaces verts »",
+      "famille": 0,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Décision modificative n°2 – Ouverture de crédits – Pôle enfance - Intégration des frais d'études aux travaux",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/069",
+      "objet": "Ouroux - Mise en location longue durée d'un gîte communal - loyer et charges",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/070",
+      "objet": "Saint-Jacques-des-Arrêts - Mise en location longue durée d'un gîte communal - loyer et charges",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026/068 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

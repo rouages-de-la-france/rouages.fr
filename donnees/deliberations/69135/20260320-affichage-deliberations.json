@@ -1,0 +1,43 @@
+{
+  "id": "20260320-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2026/03/20260320_Affichage_Deliberations.pdf",
+  "sha256": "a48fbfce9e5fa8284426ae81a155916662bd403107b1815422389d8beac99de8",
+  "nature": "liste",
+  "seance": "2026-03-20",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026/010",
+      "objet": "Détermination du nombre d'adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/011",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/012",
+      "objet": "Délégations du conseil municipal au maire",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026/011 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

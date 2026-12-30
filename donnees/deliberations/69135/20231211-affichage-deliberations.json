@@ -1,0 +1,92 @@
+{
+  "id": "20231211-affichage-deliberations",
+  "url": "https://www.deux-grosnes.fr/wp-content/uploads/2023/12/20231211_Affichage_Deliberations.pdf",
+  "sha256": "e161c0deae56c64801f7e367491b584cd18ef2ce26ad734fc85a74f247d979e1",
+  "nature": "liste",
+  "seance": "2023-12-11",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2023/061",
+      "objet": "Budget principal : Décision Modificative n° 3",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/062",
+      "objet": "Subvention au centre social \"Vivre en Haut- Beaujolais\"",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "modification emploi adjoint technique et administratif : mise à jour tableau des effectifs",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/064",
+      "objet": "Agents Pompiers : convention signée avec le SDMIS fixant les conditions d'interventions",
+      "famille": 3,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Loi ELAN : convention de gestion en flux signée entre la CCSB, la commune et les bailleurs sociaux (ALLIADE et OPAC)",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Installation toiture photovoltaïque au Centre Technique municipal (Monsols) : convention avec SOLEIL BEAUJOLAIS",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/068",
+      "objet": "OUROUX : Convention avec le Département du Rhône pour le déplacement de l'abribus",
+      "famille": 7,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2023/063 : numéro absent de la lecture de Tesseract, retiré",
+    "2023/065 : numéro absent de la lecture de Tesseract, retiré",
+    "2023/066 : numéro absent de la lecture de Tesseract, retiré",
+    "2023/066 : porte sur une personne, compté sans objet ni résumé",
+    "2023/067 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

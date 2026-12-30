@@ -1,0 +1,135 @@
+# « Un proche est décédé » : les premiers jours, les obsèques, les organismes à
+# prévenir, les aides et la succession, et qui appeler.
+# Mêmes champs que `vieillir.yaml`. Les règles ont été lues sur
+# service-public.gouv.fr le 29 décembre 2026, et le délai d'inhumation ou de
+# crémation dans le code général des collectivités territoriales, version en
+# vigueur depuis le 26 novembre 2026.
+# Groupes : jours, obseques, demarches, aides.
+# À relire en janvier : le montant de 5 965 € (2026), dans `banque` et
+# `succession`, et celui du capital décès.
+etapes:
+  - id: constater
+    nom: Faire constater le décès
+    groupe: jours
+    qui: aucun
+    defaut: À domicile, le médecin traitant de votre proche ou SOS Médecins, qui établit le certificat de décès
+    aussi: À l'hôpital ou en maison de retraite, l'établissement s'en charge. Après un accident, un suicide ou une mort suspecte, appelez la police ou la gendarmerie, et non un médecin.
+    liens: [{ texte: "Toutes les démarches, étape par étape", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" }]
+    mots: [un proche est mort, constater un deces, certificat de deces, mort a domicile]
+    sources: [sp-proche-decede, sp-declaration-deces]
+  - id: declarer
+    nom: Déclarer le décès, obtenir l'acte de décès
+    groupe: jours
+    qui: mairie
+    defaut: La mairie de la commune où le décès a eu lieu
+    aussi: Seule compte la commune où le décès a eu lieu. À l'hôpital ou en maison de retraite, l'établissement le déclare dans les 24 heures. À domicile, un proche le fait dès que possible, ou les pompes funèbres en son nom, avec sa pièce d'identité, le certificat de décès et le livret de famille ou une pièce d'identité de votre proche. Demandez plusieurs copies de l'acte de décès, elles sont gratuites.
+    liens: [{ texte: "Demander une copie en ligne, si la commune le propose", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R42838" }]
+    mots: [declarer un deces, declaration de deces, copie d acte de deces]
+    sources: [sp-declaration-deces, sp-acte-deces, sp-proche-decede]
+  - id: conge
+    nom: S'absenter de son travail
+    groupe: jours
+    qui: aucun
+    defaut: Votre employeur, à qui remettre un justificatif du décès
+    aussi: Un salarié a droit à au moins 3 jours payés pour un conjoint, un parent, un beau-parent, un frère ou une sœur, et à au moins 12 jours ouvrables pour un enfant. Votre convention collective peut prévoir plus. Dans la fonction publique, demandez à votre service du personnel.
+    liens: [{ texte: "La durée du congé selon le lien de famille", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2278" }]
+    mots: [conge pour deces, conge de deuil, jours pour un enterrement]
+    sources: [sp-conge-deces, sp-proche-decede]
+  - id: pompes-funebres
+    nom: Choisir une entreprise de pompes funèbres
+    groupe: obseques
+    qui: aucun
+    defaut: L'entreprise de votre choix, après avoir comparé au moins trois devis si vous le pouvez
+    aussi: Vérifiez d'abord si votre proche avait un contrat obsèques, ou avait dit ce qu'il souhaitait. Le devis est obligatoire, gratuit et sans engagement. La liste des entreprises habilitées se trouve en mairie et à l'hôpital.
+    mots: [pompes funebres, devis obseques, contrat obseques, funerarium, chambre funeraire]
+    sources: [sp-proche-decede, sp-inhumation]
+  - id: delai
+    nom: Dans quel délai ont lieu les obsèques
+    groupe: obseques
+    qui: aucun
+    defaut: Entre 24 heures et 14 jours après le décès, dimanches et jours fériés compris, pour un enterrement comme pour une crémation
+    aussi: Les pompes funèbres s'occupent en général des autorisations. Dans des circonstances particulières, le préfet peut accorder un délai plus long. En cas d'enquête, les 14 jours partent de l'autorisation du procureur.
+    mots: [delai pour enterrer, delai d inhumation, delai de cremation, date des obseques]
+    sources: [cgct-r2213-33, cgct-r2213-35, sp-inhumation, sp-cremation]
+  - id: cimetiere
+    nom: Une place au cimetière
+    groupe: obseques
+    qui: mairie
+    defaut: La mairie de la commune du cimetière, qui accorde les concessions et autorise l'inhumation
+    aussi: Peut y être enterrée une personne qui habitait la commune, qui y est décédée ou qui y a une concession de famille. Ailleurs, le maire peut refuser. La concession est payante, au prix fixé par la commune. Sans concession, l'emplacement en terrain commun est gratuit, pour au moins 5 ans. Si le cimetière est dans une autre commune, c'est sa mairie qu'il faut appeler.
+    liens: [{ texte: "La concession, sa durée, son renouvellement", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F31001" }]
+    mots: [place au cimetiere, concession funeraire, caveau, terrain commun, inhumation]
+    sources: [sp-concession-funeraire, sp-inhumation]
+  - id: cendres
+    nom: La crémation et les cendres
+    groupe: obseques
+    qui: aucun
+    defaut: Les pompes funèbres, qui s'occupent en général de l'autorisation de crémation, délivrée par le maire
+    aussi: Les cendres ne peuvent pas être gardées chez soi. Elles vont au cimetière ou dans un site cinéraire, ou sont dispersées en pleine nature, avec une déclaration à la mairie du lieu de naissance de votre proche. Pour prendre le temps de choisir, l'urne peut rester un an au crématorium.
+    liens: [{ texte: "Ce qui est permis pour les cendres", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1558" }]
+    mots: [cremation, crematorium, incineration, disperser les cendres, urne funeraire, columbarium]
+    sources: [sp-cremation]
+  - id: sans-ressources
+    nom: Quand la famille ne peut pas payer les obsèques
+    groupe: obseques
+    qui: mairie
+    defaut: La mairie de la commune où le décès a eu lieu
+    aussi: Adressez-vous à la commune où le décès a eu lieu. Le maire apprécie les ressources de la famille. Si elles ne suffisent pas, la commune paie les obsèques et choisit l'entreprise de pompes funèbres.
+    mots: [obseques sans ressources, obseques payees par la commune, indigent]
+    sources: [sp-frais-obseques, sp-proche-decede]
+  - id: prevenir
+    nom: Prévenir les organismes
+    groupe: demarches
+    qui: aucun
+    defaut: Chaque organisme séparément, car aucun service en ligne ne prévient toutes les administrations en une fois
+    aussi: L'employeur, la caisse d'assurance maladie, à qui rendre la carte Vitale, la caisse de retraite, la Caf et France Travail s'il y a lieu. L'assureur du logement est à prévenir dans les 15 jours. Pour un couple marié ou pacsé, le centre des impôts l'est dans les 2 mois.
+    liens: [{ texte: "Qui prévenir, selon la situation", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507" }]
+    mots: [prevenir les organismes, qui prevenir apres un deces, carte vitale d un defunt, impots d un defunt]
+    sources: [sp-proche-decede]
+  - id: banque
+    nom: Prévenir la banque, payer les obsèques avec le compte de votre proche
+    groupe: demarches
+    qui: aucun
+    defaut: Sa banque, qui peut prélever les frais d'obsèques sur ses comptes, jusqu'à 5 965 € en 2026 et dans la limite de la somme disponible
+    aussi: Une fois prévenue, elle bloque ses comptes personnels, et les procurations prennent fin. Un compte joint n'est pas bloqué. Demandez aussi à sa mutuelle, à ses caisses de retraite et à son employeur s'ils prennent une partie des frais en charge.
+    liens: [{ texte: "Qui paie, et qui peut rembourser", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F17059" }]
+    mots: [payer les obseques, frais d obseques, compte bancaire d un defunt, compte bloque, compte joint apres un deces]
+    sources: [sp-frais-obseques, sp-proche-decede]
+  - id: logement
+    nom: Son logement, ses contrats
+    groupe: demarches
+    qui: aucun
+    defaut: Le propriétaire ou le bailleur social, à prévenir si votre proche était locataire
+    aussi: Le bail ne s'arrête pas toujours. L'époux, le partenaire de Pacs ou un proche qui vivait là peut souvent le reprendre, sous conditions. Laissez l'assurance du logement courir, et n'arrêtez pas l'eau, le gaz ou l'électricité sans l'accord des héritiers.
+    liens: [{ texte: "Un modèle de lettre au propriétaire", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R65176" }]
+    mots: [bail d un defunt, locataire decede, logement d un defunt, resilier apres un deces]
+    sources: [sp-proche-decede]
+  - id: capital-deces
+    nom: Le capital décès
+    groupe: aides
+    qui: aucun
+    defaut: La caisse d'assurance maladie de votre proche (CPAM ou MSA), qui verse 4 009 € s'il était salarié ou au chômage indemnisé, sous conditions
+    aussi: Si vous étiez à sa charge, demandez-le dans le mois pour garder votre priorité. Après, la demande reste possible pendant 2 ans. Pour un fonctionnaire en activité, adressez-vous à son administration.
+    liens: [{ texte: "Le formulaire de demande", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/R1442" }]
+    mots: [capital deces, aide apres un deces]
+    sources: [sp-capital-deces, sp-frais-obseques]
+  - id: reversion
+    nom: La pension de réversion
+    groupe: aides
+    qui: aucun
+    defaut: Les caisses de retraite de votre époux ou de votre épouse, par une seule demande en ligne
+    aussi: Il faut avoir été marié, même divorcé depuis. Le Pacs et le concubinage n'y donnent pas droit. Pour un salarié du privé, la retraite de base demande 55 ans et des ressources sous un plafond. Demandez-la dans l'année, pour qu'elle puisse partir du mois qui suit le décès.
+    liens:
+      - { texte: "Les conditions et la demande", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F13104" }
+      - { texte: "Estimer vos droits, sur Info Retraite", lien: "https://www.info-retraite.fr/portail-info/services/simulateur-reversion" }
+    mots: [pension de reversion, reversion, retraite du conjoint decede, veuve, veuf]
+    sources: [sp-reversion]
+  - id: succession
+    nom: La succession
+    groupe: aides
+    qui: aucun
+    defaut: Un notaire, obligatoire s'il y a un bien immobilier, un testament, une donation entre époux, ou à partir de 5 965 € en 2026
+    aussi: La déclaration de succession se dépose aux impôts dans les 6 mois qui suivent un décès en métropole. Les petites successions en sont parfois dispensées, selon le lien de famille et le montant.
+    liens: [{ texte: "La déclaration, et qui en est dispensé", lien: "https://www.service-public.gouv.fr/particuliers/vosdroits/F80" }]
+    mots: [succession, declaration de succession, heritage, heritier, testament, acte de notoriete]
+    sources: [sp-declaration-succession, sp-proche-decede]

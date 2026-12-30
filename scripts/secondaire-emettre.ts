@@ -20,13 +20,13 @@
  * Lancé seul — `tsx scripts/secondaire-emettre.ts` —, il réécrit les fichiers
  * `public/territoires/dep/XX-secondaire.json` et `public/territoires/college-rues/`.
  */
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { codeCommune, communeDe, departementDe, ecrireParDepartement, reportsDuDecoupage, telechargerSiAbsent } from './par-departement.ts';
 import { nomEtablissement } from '../src/vues/nom-ecole.ts';
 import { indisponible } from './echecs.ts';
-import { km } from './proximite-emettre.ts';
+import { centresDesCommunes, km } from './proximite-emettre.ts';
 
 const API = 'https://data.education.gouv.fr/api/explore/v2.1/catalog/datasets';
 export const JEU_CARTE = 'fr-en-carte-scolaire-colleges-publics';
@@ -185,21 +185,6 @@ export function lireLycees(ips: Ligne[], gt: Ligne[], pro: Ligne[], actuelle: (c
   return sortie;
 }
 
-/** Le centre de chaque commune, en millièmes de degré, écrit par `proximite-emettre.ts`. */
-function centres(): Map<string, [number, number]> {
-  const territoires = fileURLToPath(new URL('../public/territoires', import.meta.url));
-  const index = JSON.parse(readFileSync(join(territoires, 'index.json'), 'utf8')) as { c: [string, ...unknown[]][] };
-  const { c } = JSON.parse(readFileSync(join(territoires, 'proximite', 'centres.json'), 'utf8')) as { c: (number | null)[] };
-  // Au changement de découpage, les centres datent encore de l'ancienne liste : ils la suivraient de travers.
-  if (c.length !== 2 * index.c.length) throw new Error('les centres des communes ne suivent plus leur liste ; `proximite-emettre.ts` les refait');
-  const m = new Map<string, [number, number]>();
-  index.c.forEach(([code], i) => {
-    const [x, y] = [c[2 * i], c[2 * i + 1]];
-    if (x != null && y != null) m.set(code, [x, y]);
-  });
-  return m;
-}
-
 export async function collecterSecondaire(lireJson: (url: string) => Promise<unknown>, dire: (m: string) => void): Promise<Secondaire | null> {
   const exporter = async (jeu: string, params: Record<string, string>) => {
     const r = (await lireJson(`${API}/${jeu}/exports/json?${new URLSearchParams(params)}`)) as Ligne[];
@@ -281,7 +266,7 @@ export async function collecterSecondaire(lireJson: (url: string) => Promise<unk
         voisins.set(uai, autre ? [nom, code, communesNoms.get(uai) ?? '', secteur, voies, autre] : [nom, code, communesNoms.get(uai) ?? '', secteur, voies]);
       }
     }
-    for (const [code, centre] of centres()) {
+    for (const [code, centre] of centresDesCommunes()) {
       const sur = lycees.get(code) ?? [];
       if (sur.some((l) => l[2] === 'public')) continue;
       const place = new Set(sur.map((l) => l[0]));

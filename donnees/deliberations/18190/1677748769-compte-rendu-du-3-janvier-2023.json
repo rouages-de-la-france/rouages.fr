@@ -1,0 +1,50 @@
+{
+  "id": "1677748769-compte-rendu-du-3-janvier-2023",
+  "url": "https://www.quincy18.fr/userfile/fichier-telechargement/1677748769-COMPTE-RENDU-DU-3-JANVIER-2023.pdf",
+  "sha256": "599ab83edf9085f740a1e1a3193d99720c4a845409425f56fbacef05f366d9de",
+  "nature": "proces-verbal",
+  "seance": "2023-01-03",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Création d'un système d'assainissement collectif - dossier N°1",
+      "famille": 6,
+      "resume": "Demande de DETR et/ou de DSIL 2023 pour les travaux de la station d'épuration et des postes de refoulement du réseau d'assainissement de la zone Nord, sur un montant de dépenses de 1 611 000 € hors taxes, dont 400 000 € d'aide de l'État.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023 - 02",
+      "objet": "Création d'un système d'assainissement collectif - dossier N°2",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023 - 03",
+      "objet": "Implantation d'un distributeur de pizzas",
+      "famille": 2,
+      "resume": "Le conseil refuse l'implantation d'un distributeur de pizzas place de la mairie, proposée par la société JUST QUEEN.",
+      "resultat": "rejetee",
+      "voix": [
+        3,
+        8,
+        3
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2023 - 01 : numéro absent de la lecture de Tesseract, retiré",
+    "2023 - 02 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "2023 - 02 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2023 - 02 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

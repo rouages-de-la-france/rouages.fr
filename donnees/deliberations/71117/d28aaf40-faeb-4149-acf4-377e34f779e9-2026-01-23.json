@@ -1,0 +1,62 @@
+{
+  "id": "d28aaf40-faeb-4149-acf4-377e34f779e9-2026-01-23",
+  "url": "https://www.chatenoyenbresse.fr/userfile/telechargement-avance/D28AAF40-FAEB-4149-ACF4-377E34F779E9-2026-01-23.pdf",
+  "sha256": "ca97fc555ed49bce437f61d0a02c48c8a38b6730fccc7a668e723808812c3e7e",
+  "nature": "proces-verbal",
+  "seance": "2026-01-23",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "DE-001-2026",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE-002-2026",
+      "objet": "Approbation du PV de la séance du 17 décembre 2025",
+      "famille": 4,
+      "resume": "Le conseil adopte le procès-verbal de la séance précédente.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "DE-003-2026",
+      "objet": "Demande de subvention au titre du Fonds d’Agglomération aux Projets communaux 2026 ; travaux voirie Rue Vigne Renard",
+      "famille": 6,
+      "resume": "Le point est sans objet, le maire ayant reçu délégation pour demander des subventions dans la limite de 100 000 €.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "DE-004-2026",
+      "objet": "Convention avec ENEDIS : implantation d’ouvrages pour raccordement JACVA Netto",
+      "famille": 2,
+      "resume": "Le conseil autorise le maire à signer avec Enedis une convention de servitude pour implanter une canalisation souterraine sur la parcelle communale ZB 150.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "DE-005-2026",
+      "objet": "Gestion du bois",
+      "famille": 2,
+      "resume": "Le conseil décide que le bois issu de l'abattage des arbres situés Via Chalon est donné à l'association Histoire et Patrimoine.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "DE-001-2026 : porte sur une personne, compté sans objet ni résumé",
+    "DE-003-2026 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

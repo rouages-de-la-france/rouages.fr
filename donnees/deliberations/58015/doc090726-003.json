@@ -1,0 +1,57 @@
+{
+  "id": "doc090726-003",
+  "url": "https://www.asnan58.com/app/download/5821325332/DOC090726-003.pdf",
+  "sha256": "a1ca8fdf933fdeda8ffce6260940e713163d78dddba677ae8d1809bdbffa1599",
+  "nature": "proces-verbal",
+  "seance": "2026-06-25",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "ONF : Facturation électronique des ventes de bois",
+      "famille": 6,
+      "resume": "Le conseil vote pour la facturation électronique des ventes de bois de l’ONF.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Demande de subventions : Les petites rêveries",
+      "famille": 6,
+      "resume": "Le conseil n’attribue aucune subvention à l’association Les petites rêveries.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Questions diverses : étêter quelques arbres",
+      "famille": 7,
+      "resume": "Il est décidé d’étêter quelques arbres pour rendre une partie de la vierge visible en venant de Brinon.",
+      "resultat": "adoptee",
+      "voix": [
+        8,
+        1,
+        1
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

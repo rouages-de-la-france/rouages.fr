@@ -1,0 +1,45 @@
+{
+  "id": "pv-du-28-mars-seance-seance-4-avril",
+  "url": "https://venissieux.fr/wp-content/uploads/wpallimport/uploads/seance_pv/PV_du_28_mars_seance_seance_4-avril.pdf",
+  "sha256": "c0ae8aa45c95d7c6743d3685a90ec696068b96b9c73f7f73565e0c9fadf76c52",
+  "nature": "proces-verbal",
+  "seance": "2026-03-28",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 17,
+  "deliberations": [
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 7
+    },
+    {
+      "numero": "3",
+      "objet": "FIXATION DU NOMBRE D'ADJOINTES ET ADJOINTS AU MAIRE",
+      "famille": 4,
+      "resume": "Le conseil fixe à 18 le nombre des adjoints au maire, dont 4 chargés principalement d’un ou plusieurs quartiers.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 11
+    },
+    {
+      "numero": "4",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 13
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "3 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "4 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

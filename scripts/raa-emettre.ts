@@ -89,6 +89,13 @@ const PRIX: Record<string, [number, number, number]> = {
 };
 
 /**
+ * Une page d'attente anti-robots, servie avec un code 200 : sans ce contrôle, elle passait pour une page sans
+ * document (Henrichemont, le 29 décembre 2026). C'est une barrière technique : on ne la franchit pas, on la dit.
+ */
+export const controleAntiRobots = (octets: Uint8Array): boolean =>
+  octets.length < 60_000 && /<title>\s*(One moment, please|Just a moment)/i.test(new TextDecoder().decode(octets));
+
+/**
  * Lit une adresse du site de la préfecture, en HTTP/1.1, avec reprises
  * espacées. Le `fetch` de Node 26 parle HTTP/2, et le site de la préfecture de
  * l'Allier y a répondu depuis GitHub par `ENHANCE_YOUR_CALM` (29 novembre
@@ -103,7 +110,12 @@ export async function lireSite(url: string, essais = 5): Promise<Uint8Array> {
     try {
       await tourDuSite(url);
       const r = await lire(url, { dispatcher: agent, headers: { 'user-agent': 'rouages.fr (collecte de données ouvertes)' } });
-      if (r.ok) return new Uint8Array(await r.arrayBuffer());
+      if (r.ok) {
+        const octets = new Uint8Array(await r.arrayBuffer());
+        if (!controleAntiRobots(octets)) return octets;
+        derniere = new Error(`${url} : page de contrôle anti-robots, servie à la place du contenu`);
+        break;
+      }
       derniere = new Error(`${url} : ${r.status}`);
       if (r.status === 404) break;
       // Un serveur qui demande d'attendre est écouté, un quart d'heure au plus.

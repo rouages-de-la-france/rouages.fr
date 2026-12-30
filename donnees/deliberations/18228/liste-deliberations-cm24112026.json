@@ -1,0 +1,45 @@
+{
+  "id": "liste-deliberations-cm24112026",
+  "url": "https://www.communesaintoutrille.fr/Files/Other/LISTE%20DELIBERATIONS%20CM24112026.pdf",
+  "sha256": "92ef353e3595ea705bfc7d82c1c974211d90fae38e8d96546601a9def25de04c",
+  "nature": "liste",
+  "seance": "2026-11-24",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026-025",
+      "objet": "APPROBATION DU PV DU CM DU 01/09/2026 - TRAVAUX DE RESTAURATION DE LA COLLÉGIALE SIGNATURE MARCHÉ PUBLIC PLAN DE FINANCEMENT DEMANDES DE SUBVENTIONS",
+      "famille": 0,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-026",
+      "objet": "SOUTIEN FINANCIER EXCEPTIONNEL POUR ÉQUIPEMENT FOURGON D'AIDE À LA POPULATION SINISTRÉE POUR LE CHER",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-027",
+      "objet": "DEMANDES DE SUBVENTION ET CONTRIBUTION",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-025 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2026-026 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2026-027 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -672,8 +672,24 @@ const sansEntites = (u: string) =>
     .replace(/&amp;/g, '&');
 
 /** Les liens vers des PDF d'une page HTML, en adresses absolues. */
+/**
+ * L'adresse complète des documents que leur page publie avec une signature à durée limitée (cdn.website-editor.net,
+ * Saint-Victor-en-Marche, 2026) : elle sert à les ouvrir, et l'adresse sans signature reste leur identité. Sans
+ * signature, le serveur refuse : la source affichée est alors la page de la commune (`sansLienDirect`).
+ */
+const SIGNEES = new Map<string, string>();
+const HOTES_SIGNES = ['cdn.website-editor.net'];
+export const adresseALire = (url: string): string => SIGNEES.get(url) ?? url;
+
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
+  for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(\?[^"'#]*\bSignature=[^"'#]*)["']/gi)) {
+    try {
+      SIGNEES.set(new URL(sansEntites(m[1]), base).toString(), new URL(sansEntites(m[1] + m[2]), base).toString());
+    } catch {
+      /* adresse illisible */
+    }
+  }
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(?:[?#][^"']*)?["']/gi)) {
     try {
       vus.add(new URL(sansEntites(m[1]), base).toString());
@@ -1014,7 +1030,7 @@ export function controler(
     const temoins: Record<DelibLue['resultat'], RegExp> = {
       unanimite: /unanim/,
       adoptee: /adopt|approuv|accept|valid|autoris|majorit|\bdecid|accord|(?<!de)favorable/,
-      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b/,
+      rejetee: /rejet|refus|defavorable|\bs.oppose|\bne (?:souhaite|donne|desire|veut|retient|valide|approuve|se prononce) pas|\bn.(?:accepte|autorise|approuve|adhere|est) pas|pas (?:donner|de) suite|\bne pas\b|\bconseil(?: municipal)? vote (?:donc )?contre/,
       retiree: /retir|retrait|report|ajourn|differe|\bsurs/,
       non_indique: /./,
     };
@@ -1220,7 +1236,7 @@ const lecteurApi = (modele: string): Lecteur => ({
 
 export async function lireDocument(url: string, code: string, modele: string, dire: (m: string) => void, verse?: Uint8Array, lecteur: Lecteur = lecteurApi(modele)): Promise<DocumentLu | null> {
   let adresse = url;
-  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(url).catch(async (e) => {
+  const octets = verse ?? lecteur.octets?.(code, url) ?? await lireSite(adresseALire(url)).catch(async (e) => {
     // Isserpent, 2026 : le lien écrit « é » en un caractère, le fichier s'appelle « e » suivi de son accent. Le
     // lien de la commune ne s'ouvre donc pas, mais le document est là : c'est son adresse vraie qui se publie.
     adresse = accentsDecomposes(url);
@@ -1496,6 +1512,9 @@ export function ecartsDe(items: { numero: string; objet: string }[], connues: Li
   });
 }
 
+/** Un numéro tel qu'on le compare : « 01 » dans l'extrait et « 1 » dans la liste sont le même. */
+export const cleNumero = (n: string): string => n.replace(/\s/g, '').replace(/^0+(?=\d)/, '');
+
 /** Le numéro d'un point sans intitulé est-il sûr ? Oui si les intitulés reconnus les plus proches, avant et après, ne sont pas décalés. */
 const numeroSur = (ecarts: (number | null)[], k: number) => {
   const avant = ecarts.slice(0, k).reverse().find((e) => e !== null);
@@ -1518,6 +1537,7 @@ const numeroSur = (ecarts: (number | null)[], k: number) => {
  */
 /** Un document affiché sans lien direct vers son PDF (`sansLien`). */
 export function sansLienDirect(url: string, debuts: string[] = []): boolean {
+  if (HOTES_SIGNES.includes(new URL(url).host)) return true;
   // Avec les paramètres : sur certains sites, seul un numéro distingue les fichiers (`imageProvider.aspx?resource=…`).
   const fin = decodeURIComponent(url.slice(url.lastIndexOf('/', url.includes('?') ? url.indexOf('?') : undefined) + 1)).toLowerCase();
   return debuts.some((e) => fin.startsWith(e.toLowerCase()));
@@ -1602,8 +1622,8 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       // Un décompte ne s'émet qu'entier : une lecture gardée qui n'en porte qu'une partie (le Chambon-sur-Lignon,
       // séance du 17 octobre 2013, a fait tomber le build du 23 décembre 2026) est émise sans décompte.
       const x = voixEntieres(brute.voix) ? brute : { ...brute, voix: null };
-      const num = x.numero.replace(/\s/g, '');
-      const parNumero = num ? libres.find((l) => l[1].replace(/\s/g, '') === num) : undefined;
+      const num = cleNumero(x.numero);
+      const parNumero = num ? libres.find((l) => cleNumero(l[1]) === num) : undefined;
       // 1. Même numéro, et des intitulés qui s'accordent ou dont l'un manque.
       // 2. Sinon, l'intitulé le plus proche, s'il l'est assez : 0,6, ou 0,5 quand l'un des deux n'a pas de numéro.
       // 3. Sinon, une délibération à part, sans le numéro qu'un autre intitulé porte.
@@ -1616,7 +1636,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
             .filter((o) => o.r >= (!num || !o.l[1] ? 0.5 : 0.6))
             // Deux extraits d'une seule délibération, aux numéros différents, en font deux, si proches que soient leurs
             // intitulés : l'une annule et remplace l'autre (Sainte-Agathe-en-Donzy, 2023), ou vise un autre budget.
-            .filter((o) => !num || !o.l[1] || o.l[1].replace(/\s/g, '') === num || !extrait || !extraits.has(o.l))
+            .filter((o) => !num || !o.l[1] || cleNumero(o.l[1]) === num || !extrait || !extraits.has(o.l))
             .sort((a, b) => b.r - a.r)[0]?.l
         : undefined;
       // Un même numéro aux intitulés qui s'accordent l'emporte ; puis l'intitulé ; le numéro seul en dernier.

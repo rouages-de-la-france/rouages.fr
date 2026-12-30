@@ -1,0 +1,647 @@
+# « Les dates à ne pas manquer » (`/dates-a-ne-pas-manquer`) et ses agendas — voir
+# `src/modele/echeances.ts`. Une date n'entre ici que lue dans une source officielle, jamais
+# transposée d'une année sur l'autre ; celle qui n'est pas publiée va dans `a_venir`.
+# Un `id` ne change plus une fois en ligne : il évite les doublons dans les agendas.
+# À relire : le décret qui convoque les électeurs (fin janvier 2027), le calendrier de la déclaration de revenus
+# (avril 2027), et tout le fichier chaque hiver.
+# Relevé le 2026-12-29. « debut » et « fin » sont inclus. Pour les vacances, « debut » est le jour du départ
+# (après les cours) et « fin » la veille de la reprise.
+# « zones » absent : toute la France.
+lu_le: "2026-12-29"
+echeances:
+  - id: vacances-noel-2026-a-b-c-corse
+    nom: "Vacances de Noël 2026, zones A, B, C et Corse"
+    debut: "2026-12-19"
+    fin: "2027-01-03"
+    genre: vacances
+    zones: [A, B, C, corse]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 4 janvier 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: ferie-2027-01-01
+    nom: "Jour de l'an"
+    debut: "2027-01-01"
+    genre: feries
+    texte: "Jour férié, qui tombe un vendredi en 2027."
+    sources: [sp-jours-feries]
+  - id: cheque-energie-2027
+    nom: "Chèque énergie : début des envois"
+    debut: "2027-01-14"
+    genre: logement
+    texte: "Les foyers modestes repérés par l'administration le reçoivent sans rien demander. Si vous pensez y avoir droit et ne recevez rien, vous pourrez le réclamer sur le site du chèque énergie."
+    sources: [sp-cheque-energie-2027]
+  - id: parcoursup-2027-voeux
+    nom: "Parcoursup : s'inscrire et formuler ses vœux"
+    debut: "2027-01-18"
+    fin: "2027-03-11"
+    genre: ecole
+    texte: "Pour entrer en première année d'études supérieures. Le 11 mars, à 23 h 59, est la limite pour ajouter un vœu."
+    sources: [sp-parcoursup-2027, arrete-parcoursup-2027]
+  - id: recensement-2027-grandes-communes
+    nom: "Recensement, communes de 10 000 habitants ou plus"
+    debut: "2027-01-21"
+    fin: "2027-02-27"
+    genre: autre
+    texte: "Chaque année, seul un échantillon de 8 % des adresses est concerné ; une lettre du maire vous prévient. En métropole, aux Antilles, en Guyane et à Mayotte."
+    sources: [sp-recensement-2027]
+  - id: recensement-2027-petites-communes
+    nom: "Recensement, communes de moins de 10 000 habitants"
+    debut: "2027-01-21"
+    fin: "2027-02-20"
+    genre: autre
+    texte: "Dans les communes dont c'est le tour, une fois tous les cinq ans, tous les habitants répondent. En métropole, aux Antilles, en Guyane et à Mayotte."
+    sources: [sp-recensement-2027]
+  - id: recensement-2027-reunion-grandes-communes
+    nom: "Recensement à La Réunion, communes de 10 000 habitants ou plus"
+    debut: "2027-02-04"
+    fin: "2027-03-13"
+    genre: autre
+    zones: [autre]
+    texte: "Chaque année, seul un échantillon de 8 % des adresses est concerné ; une lettre du maire vous prévient. La réponse est obligatoire."
+    sources: [sp-recensement-2027]
+  - id: recensement-2027-reunion-petites-communes
+    nom: "Recensement à La Réunion, communes de moins de 10 000 habitants"
+    debut: "2027-02-04"
+    fin: "2027-03-06"
+    genre: autre
+    zones: [autre]
+    texte: "Dans les communes dont c'est le tour, tous les habitants répondent. La réponse est obligatoire."
+    sources: [sp-recensement-2027]
+  - id: vacances-hiver-2027-c
+    nom: "Vacances d'hiver 2027, zone C"
+    debut: "2027-02-06"
+    fin: "2027-02-21"
+    genre: vacances
+    zones: [C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 22 février 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: vacances-hiver-2027-a-corse
+    nom: "Vacances d'hiver 2027, zone A et Corse"
+    debut: "2027-02-13"
+    fin: "2027-02-28"
+    genre: vacances
+    zones: [A, corse]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 1er mars 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: vacances-hiver-2027-b
+    nom: "Vacances d'hiver 2027, zone B"
+    debut: "2027-02-20"
+    fin: "2027-03-07"
+    genre: vacances
+    zones: [B]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 8 mars 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: inscription-listes-electorales-2027
+    nom: "Dernier jour pour s'inscrire sur les listes électorales"
+    debut: "2027-03-05"
+    genre: voter
+    texte: "Pour voter à l'élection présidentielle, en ligne, en mairie ou par courrier reçu ce jour-là. Le délai va jusqu'au 1er avril dans quelques cas, par exemple pour un déménagement professionnel ou une naturalisation après le 5 mars."
+    sources: [sp-inscription-presidentielle-2027]
+  - id: ferie-2027-03-26-alsace-moselle
+    nom: "Vendredi saint, en Alsace-Moselle"
+    debut: "2027-03-26"
+    genre: feries
+    texte: "Jour férié propre à l'Alsace et à la Moselle, qui tombe un vendredi en 2027."
+    sources: [sp-jours-feries]
+  - id: heure-ete-2027
+    nom: "Passage à l'heure d'été"
+    debut: "2027-03-28"
+    genre: autre
+    zones: [A, B, C, corse]
+    texte: "À 2 heures du matin, il est 3 heures : on dort une heure de moins. C'est toujours le dernier dimanche de mars, en métropole."
+    sources: [arrete-heure-legale]
+  - id: ferie-2027-03-29
+    nom: "Lundi de Pâques"
+    debut: "2027-03-29"
+    genre: feries
+    texte: "Jour férié, qui tombe un lundi en 2027."
+    sources: [sp-jours-feries]
+  - id: cheque-energie-2026-validite
+    nom: "Chèque énergie 2026 : dernier jour pour l'utiliser"
+    debut: "2027-03-31"
+    genre: logement
+    texte: "Cette date vaut pour un chèque émis avant le 1er septembre 2026. Celle qui est écrite sur votre chèque fait foi."
+    sources: [sp-cheque-energie]
+  - id: treve-hivernale-fin-2027
+    nom: "Fin de la trêve hivernale"
+    debut: "2027-03-31"
+    genre: logement
+    texte: "Dernier jour où un locataire ne peut pas être expulsé, sauf exceptions. Dès le 1er avril, une expulsion décidée par un juge peut reprendre."
+    sources: [sp-treve-hivernale-2026-2027, cpce-l412-6]
+  - id: parcoursup-2027-confirmation
+    nom: "Parcoursup : dernier jour pour confirmer ses vœux"
+    debut: "2027-04-01"
+    genre: ecole
+    texte: "Il faut aussi avoir complété son dossier. La limite est à 23 h 59."
+    sources: [sp-parcoursup-2027, arrete-parcoursup-2027]
+  - id: vacances-printemps-2027-c
+    nom: "Vacances de printemps 2027, zone C"
+    debut: "2027-04-03"
+    fin: "2027-04-18"
+    genre: vacances
+    zones: [C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 19 avril 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: procuration-presidentielle-2027-tour-1
+    nom: "Dernier jour pour faire une procuration, premier tour"
+    debut: "2027-04-09"
+    genre: voter
+    texte: "Si vous êtes absent le 11 avril, un autre électeur peut voter à votre place. La demande se fait au plus tard ce vendredi, à minuit."
+    sources: [sp-procuration-date-limite]
+  - id: vacances-printemps-2027-a-corse
+    nom: "Vacances de printemps 2027, zone A et Corse"
+    debut: "2027-04-10"
+    fin: "2027-04-25"
+    genre: vacances
+    zones: [A, corse]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 26 avril 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: presidentielle-2027-tour-1-antilles-guyane
+    nom: "Élection présidentielle, premier tour, aux Antilles et en Guyane"
+    debut: "2027-04-10"
+    genre: voter
+    zones: [autre]
+    texte: "On vote le samedi en Guadeloupe, en Martinique, en Guyane, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon et en Polynésie française, le lendemain à La Réunion et à Mayotte."
+    sources: [elysee-presidentielle-2027, sp-presidentielle-2027]
+  - id: presidentielle-2027-tour-1
+    nom: "Élection présidentielle, premier tour"
+    debut: "2027-04-11"
+    genre: voter
+    texte: "Date annoncée par la présidence de la République le 23 décembre 2026 ; le décret qui convoque les électeurs est attendu fin janvier. En Guadeloupe, en Martinique, en Guyane, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon et en Polynésie française, on vote la veille, le samedi 10 avril."
+    sources: [elysee-presidentielle-2027, sp-presidentielle-2027, sp-dates-elections]
+  - id: vacances-printemps-2027-b
+    nom: "Vacances de printemps 2027, zone B"
+    debut: "2027-04-17"
+    fin: "2027-05-02"
+    genre: vacances
+    zones: [B]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 3 mai 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: procuration-presidentielle-2027-tour-2
+    nom: "Dernier jour pour faire une procuration, second tour"
+    debut: "2027-04-23"
+    genre: voter
+    texte: "Si vous êtes absent le 25 avril, un autre électeur peut voter à votre place. La demande se fait au plus tard ce vendredi, à minuit."
+    sources: [sp-procuration-date-limite]
+  - id: presidentielle-2027-tour-2-antilles-guyane
+    nom: "Élection présidentielle, second tour, aux Antilles et en Guyane"
+    debut: "2027-04-24"
+    genre: voter
+    zones: [autre]
+    texte: "On vote le samedi en Guadeloupe, en Martinique, en Guyane, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon et en Polynésie française, le lendemain à La Réunion et à Mayotte."
+    sources: [elysee-presidentielle-2027, sp-presidentielle-2027]
+  - id: presidentielle-2027-tour-2
+    nom: "Élection présidentielle, second tour"
+    debut: "2027-04-25"
+    genre: voter
+    texte: "Date annoncée par la présidence de la République le 23 décembre 2026 ; le décret qui convoque les électeurs est attendu fin janvier. En Guadeloupe, en Martinique, en Guyane, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon et en Polynésie française, on vote la veille, le samedi 24 avril."
+    sources: [elysee-presidentielle-2027, sp-presidentielle-2027, sp-dates-elections]
+  - id: ferie-2027-05-01
+    nom: "Fête du Travail"
+    debut: "2027-05-01"
+    genre: feries
+    texte: "Jour férié, qui tombe un samedi en 2027."
+    sources: [sp-jours-feries]
+  - id: ferie-2027-05-06
+    nom: "Ascension"
+    debut: "2027-05-06"
+    genre: feries
+    texte: "Jour férié, qui tombe un jeudi en 2027."
+    sources: [sp-jours-feries]
+  - id: vacances-ascension-2027-corse
+    nom: "Pont de l'Ascension 2027, en Corse"
+    debut: "2027-05-06"
+    fin: "2027-05-09"
+    genre: vacances
+    zones: [corse]
+    texte: "Pas de classe du mercredi 5 mai après les cours au lundi 10 mai au matin."
+    sources: [simulateur-vacances-scolaires, od-calendrier-scolaire]
+  - id: vacances-ascension-2027-a-b-c
+    nom: "Pont de l'Ascension 2027, zones A, B et C"
+    debut: "2027-05-07"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Pas de classe le vendredi 7 mai, lendemain de l'Ascension. Les cours reprennent au jour habituel suivant."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: ferie-2027-05-08
+    nom: "Victoire de 1945"
+    debut: "2027-05-08"
+    genre: feries
+    texte: "Jour férié, qui tombe un samedi en 2027."
+    sources: [sp-jours-feries]
+  - id: ferie-2027-05-17
+    nom: "Lundi de Pentecôte"
+    debut: "2027-05-17"
+    genre: feries
+    texte: "Jour férié, qui tombe un lundi en 2027."
+    sources: [sp-jours-feries]
+  - id: parcoursup-2027-reponses
+    nom: "Parcoursup : les réponses des formations"
+    debut: "2027-06-01"
+    fin: "2027-07-09"
+    genre: ecole
+    texte: "Chaque proposition se garde ou se refuse dans un délai court, affiché sur la plateforme. Du 4 au 7 juin, il faut classer ses vœux en attente."
+    sources: [sp-parcoursup-2027, arrete-parcoursup-2027]
+  - id: bac-pro-2027
+    nom: "Baccalauréat professionnel : les épreuves écrites"
+    debut: "2027-06-03"
+    fin: "2027-06-25"
+    genre: ecole
+    texte: "Les écrits ont lieu le matin, les 3 et 4 juin, du 7 au 9 juin et du 14 au 25 juin. Les dates de chaque élève dépendent de sa spécialité."
+    sources: [sp-examens-2027]
+  - id: parcoursup-2027-complementaire
+    nom: "Parcoursup : la phase complémentaire"
+    debut: "2027-06-10"
+    fin: "2027-09-09"
+    genre: ecole
+    texte: "Pour demander une place restée libre. Les nouveaux vœux se déposent jusqu'au 7 septembre à 23 h 59."
+    sources: [sp-parcoursup-2027, arrete-parcoursup-2027]
+  - id: bac-2027-philosophie
+    nom: "Baccalauréat : l'épreuve de philosophie"
+    debut: "2027-06-14"
+    genre: ecole
+    texte: "Pour les élèves de terminale générale et technologique, le matin."
+    sources: [sp-examens-2027]
+  - id: bac-2027-francais
+    nom: "Baccalauréat : l'écrit de français, en première"
+    debut: "2027-06-15"
+    genre: ecole
+    texte: "De 8 heures à midi. L'oral se passe entre le 21 juin et le 9 juillet, à la date que fixe l'académie."
+    sources: [sp-examens-2027]
+  - id: bac-2027-specialites
+    nom: "Baccalauréat : les épreuves de spécialité"
+    debut: "2027-06-16"
+    fin: "2027-06-18"
+    genre: ecole
+    texte: "Pour les élèves de terminale générale et technologique, le matin."
+    sources: [sp-examens-2027]
+  - id: bac-2027-grand-oral
+    nom: "Baccalauréat : le grand oral"
+    debut: "2027-06-21"
+    fin: "2027-07-02"
+    genre: ecole
+    texte: "Le jour de passage est fixé par l'académie et figure sur la convocation de l'élève."
+    sources: [sp-examens-2027]
+  - id: bac-2027-mathematiques
+    nom: "Baccalauréat : l'épreuve de mathématiques, en première"
+    debut: "2027-06-21"
+    genre: ecole
+    texte: "De 8 heures à 10 heures, pour les élèves de première générale et technologique."
+    sources: [sp-examens-2027]
+  - id: brevet-2027
+    nom: "Brevet : les épreuves écrites"
+    debut: "2027-06-24"
+    fin: "2027-06-28"
+    genre: ecole
+    texte: "Le jeudi 24, le vendredi 25 et le lundi 28 juin, pour les élèves de troisième."
+    sources: [sp-examens-2027]
+  - id: declaration-occupation-2027
+    nom: "Dernier jour pour la déclaration d'occupation d'un logement"
+    debut: "2027-06-30"
+    genre: impots
+    texte: "Le propriétaire d'un logement dit aux impôts qui l'occupe, avant le 1er juillet de chaque année. Si rien n'a changé depuis la dernière déclaration, il n'y a rien à faire."
+    sources: [cgi-1418, sp-taxe-habitation-secondaire]
+  - id: mensualisation-impots-2027
+    nom: "Dernier jour pour payer ses impôts par mois en 2027"
+    debut: "2027-06-30"
+    genre: impots
+    texte: "C'est la limite pour choisir le prélèvement mensuel avec effet en 2027, en ligne ou auprès du centre de contact des impôts."
+    sources: [impots-calendrier-2027-06]
+  - id: vacances-ete-2027-a-b-c
+    nom: "Vacances d'été 2027, zones A, B et C"
+    debut: "2027-07-03"
+    fin: "2027-09-01"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Rentrée des élèves le jeudi 2 septembre 2027."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2026-2027]
+  - id: vacances-ete-2027-corse
+    nom: "Début des vacances d'été 2027, en Corse"
+    debut: "2027-07-03"
+    genre: vacances
+    zones: [corse]
+    texte: "Départ après les cours ce jour-là. La date de la rentrée de septembre 2027 en Corse n'est pas encore publiée."
+    sources: [sp-vacances-scolaires]
+  - id: bac-2027-resultats
+    nom: "Baccalauréat : les premiers résultats"
+    debut: "2027-07-06"
+    genre: ecole
+    texte: "Les résultats sont donnés à partir de ce jour, pour les baccalauréats général, technologique et professionnel. Les épreuves de rattrapage ont lieu jusqu'au 9 juillet au plus tard."
+    sources: [sp-examens-2027]
+  - id: ferie-2027-07-14
+    nom: "Fête nationale"
+    debut: "2027-07-14"
+    genre: feries
+    texte: "Jour férié, qui tombe un mercredi en 2027."
+    sources: [sp-jours-feries]
+  - id: ferie-2027-08-15
+    nom: "Assomption"
+    debut: "2027-08-15"
+    genre: feries
+    texte: "Jour férié, qui tombe un dimanche en 2027."
+    sources: [sp-jours-feries]
+  - id: rentree-2027
+    nom: "Rentrée scolaire"
+    debut: "2027-09-02"
+    genre: ecole
+    zones: [A, B, C]
+    texte: "Le jour de la rentrée des élèves dans les zones A, B et C. Les calendriers de la Corse et de l'outre-mer sont fixés à part."
+    sources: [sp-vacances-scolaires, arrete-calendrier-scolaire-2027-2028]
+  - id: impot-revenu-paiement-2027
+    nom: "Impôt sur le revenu : dernier jour pour payer, sans prélèvement automatique"
+    debut: "2027-09-15"
+    genre: impots
+    texte: "Seulement si votre impôt n'est pas prélevé automatiquement. En payant en ligne, vous avez jusqu'au 20 septembre à minuit."
+    sources: [impots-calendrier-2027-09]
+  - id: impot-revenu-solde-2027
+    nom: "Impôt sur le revenu : prélèvement du solde"
+    debut: "2027-09-27"
+    genre: impots
+    texte: "S'il vous reste 300 € ou moins à payer, la somme est prélevée en une fois. Au-delà, elle est prélevée en quatre fois : 27 septembre, 25 octobre, 25 novembre et 27 décembre 2027."
+    sources: [impots-calendrier-2027-09, impots-calendrier-2027-10, impots-calendrier-2027-11, impots-calendrier-2027-12]
+  - id: taxe-fonciere-echeance-2027
+    nom: "Taxe foncière : dernier jour pour choisir le prélèvement à l'échéance"
+    debut: "2027-09-30"
+    genre: impots
+    texte: "La somme sera alors prélevée le 25 octobre. L'adhésion se fait en ligne ou auprès du centre de contact des impôts."
+    sources: [impots-calendrier-2027-09]
+  - id: taxe-fonciere-2027
+    nom: "Taxe foncière : dernier jour pour payer"
+    debut: "2027-10-15"
+    genre: impots
+    texte: "Pour qui ne paie ni en ligne ni par prélèvement. La date de votre avis d'imposition fait foi."
+    sources: [impots-calendrier-2027-10]
+  - id: taxe-fonciere-en-ligne-2027
+    nom: "Taxe foncière : dernier jour pour payer en ligne"
+    debut: "2027-10-20"
+    genre: impots
+    texte: "Le paiement en ligne est ouvert jusqu'à minuit. La somme est prélevée à partir du 25 octobre."
+    sources: [impots-calendrier-2027-10]
+  - id: vacances-toussaint-2027-a-b-c
+    nom: "Vacances de la Toussaint 2027, zones A, B et C"
+    debut: "2027-10-23"
+    fin: "2027-11-07"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 8 novembre 2027 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: heure-hiver-2027
+    nom: "Retour à l'heure d'hiver"
+    debut: "2027-10-31"
+    genre: autre
+    zones: [A, B, C, corse]
+    texte: "À 3 heures du matin, il est 2 heures : on dort une heure de plus. C'est toujours le dernier dimanche d'octobre, en métropole."
+    sources: [arrete-heure-legale]
+  - id: ferie-2027-11-01
+    nom: "Toussaint"
+    debut: "2027-11-01"
+    genre: feries
+    texte: "Jour férié, qui tombe un lundi en 2027."
+    sources: [sp-jours-feries]
+  - id: treve-hivernale-debut-2027
+    nom: "Début de la trêve hivernale"
+    debut: "2027-11-01"
+    genre: logement
+    texte: "Jusqu'au 31 mars 2028, un locataire ne peut pas être expulsé de son logement, sauf exceptions."
+    sources: [cpce-l412-6]
+  - id: ferie-2027-11-11
+    nom: "Armistice de 1918"
+    debut: "2027-11-11"
+    genre: feries
+    texte: "Jour férié, qui tombe un jeudi en 2027."
+    sources: [sp-jours-feries]
+  - id: taxe-habitation-2027
+    nom: "Taxe d'habitation : dernier jour pour payer"
+    debut: "2027-12-15"
+    genre: impots
+    texte: "Elle ne concerne plus la résidence principale, mais les résidences secondaires. Cette date vaut pour qui ne paie ni en ligne ni par prélèvement ; celle de votre avis fait foi."
+    sources: [impots-calendrier-2027-12, sp-taxe-habitation-secondaire]
+  - id: taxe-logements-vacants-2027
+    nom: "Taxe sur les logements vacants : dernier jour pour payer"
+    debut: "2027-12-15"
+    genre: impots
+    texte: "En 2027, une seule taxe remplace les deux qui existaient. En payant en ligne, le propriétaire a jusqu'au 20 décembre à minuit."
+    sources: [impots-calendrier-2027-12, sp-taxe-logements-vacants-2027]
+  - id: vacances-noel-2027-a-b-c
+    nom: "Vacances de Noël 2027, zones A, B et C"
+    debut: "2027-12-18"
+    fin: "2028-01-02"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 3 janvier 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: taxe-habitation-en-ligne-2027
+    nom: "Taxe d'habitation : dernier jour pour payer en ligne"
+    debut: "2027-12-20"
+    genre: impots
+    texte: "Pour une résidence secondaire. Le paiement en ligne est ouvert jusqu'à minuit, et la somme est prélevée à partir du 27 décembre."
+    sources: [impots-calendrier-2027-12]
+  - id: ferie-2027-12-25
+    nom: "Noël"
+    debut: "2027-12-25"
+    genre: feries
+    texte: "Jour férié, qui tombe un samedi en 2027."
+    sources: [sp-jours-feries]
+  - id: ferie-2027-12-26-alsace-moselle
+    nom: "Saint-Étienne, en Alsace-Moselle"
+    debut: "2027-12-26"
+    genre: feries
+    texte: "Jour férié propre à l'Alsace et à la Moselle, qui tombe un dimanche en 2027."
+    sources: [sp-jours-feries]
+  - id: vacances-hiver-2028-b
+    nom: "Vacances d'hiver 2028, zone B"
+    debut: "2028-02-05"
+    fin: "2028-02-20"
+    genre: vacances
+    zones: [B]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 21 février 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-hiver-2028-c
+    nom: "Vacances d'hiver 2028, zone C"
+    debut: "2028-02-12"
+    fin: "2028-02-27"
+    genre: vacances
+    zones: [C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 28 février 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-hiver-2028-a
+    nom: "Vacances d'hiver 2028, zone A"
+    debut: "2028-02-19"
+    fin: "2028-03-05"
+    genre: vacances
+    zones: [A]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 6 mars 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-printemps-2028-b
+    nom: "Vacances de printemps 2028, zone B"
+    debut: "2028-04-08"
+    fin: "2028-04-23"
+    genre: vacances
+    zones: [B]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le lundi 24 avril 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-printemps-2028-c
+    nom: "Vacances de printemps 2028, zone C"
+    debut: "2028-04-15"
+    fin: "2028-05-01"
+    genre: vacances
+    zones: [C]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le mardi 2 mai 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-printemps-2028-a
+    nom: "Vacances de printemps 2028, zone A"
+    debut: "2028-04-22"
+    fin: "2028-05-08"
+    genre: vacances
+    zones: [A]
+    texte: "Départ après les cours ce jour-là, ou la veille au soir sans cours le samedi. Reprise le mardi 9 mai 2028 au matin."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-ascension-2028-a-b-c
+    nom: "Pont de l'Ascension 2028, zones A, B et C"
+    debut: "2028-05-26"
+    fin: "2028-05-27"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Pas de classe le vendredi 26 et le samedi 27 mai, après le jeudi de l'Ascension."
+    sources: [sp-vacances-scolaires, od-calendrier-scolaire, arrete-calendrier-scolaire-2027-2028]
+  - id: vacances-ete-2028-a-b-c
+    nom: "Début des vacances d'été 2028, zones A, B et C"
+    debut: "2028-07-04"
+    genre: vacances
+    zones: [A, B, C]
+    texte: "Départ après les cours ce mardi. La date de la rentrée suivante n'est pas encore connue."
+    sources: [sp-vacances-scolaires, arrete-calendrier-scolaire-2027-2028]
+
+# La période habituelle est connue, la date de 2027 ne l'est pas encore.
+a_venir:
+  - id: declaration-revenus-2027
+    nom: "Déclaration de revenus"
+    genre: impots
+    texte: "Elle ouvrira en avril 2027, mais ni le jour d'ouverture ni les dates limites par département ne sont publiés. En 2026, elle allait du 9 avril au 21 mai, au 28 mai ou au 4 juin selon le département, et au 19 mai sur papier."
+    sources: [sp-declaration-revenus, sp-declaration-revenus-2026]
+  - id: avis-impot-2027
+    nom: "Avis d'impôt sur le revenu"
+    genre: impots
+    texte: "Il arrive d'habitude pendant l'été. Les dates de 2027 ne sont pas publiées."
+    sources: [sp-declaration-revenus-2026]
+  - id: bourse-college-2027-2028
+    nom: "Demande de bourse des collèges"
+    genre: ecole
+    texte: "Pour 2026-2027, elle se demandait du 1er septembre au 15 octobre 2026. Les dates de la rentrée 2027 ne sont pas publiées."
+    sources: [sp-bourse-college]
+  - id: bourse-lycee-2027-2028
+    nom: "Demande de bourse de lycée"
+    genre: ecole
+    texte: "Pour 2026-2027, elle se demandait du 1er septembre au 15 octobre 2026. Les dates de la rentrée 2027 ne sont pas publiées."
+    sources: [sp-bourse-lycee]
+  - id: calendrier-scolaire-corse-2027-2028
+    nom: "Rentrée 2027 et vacances 2027-2028, en Corse"
+    genre: vacances
+    texte: "En 2026, la rentrée y a eu lieu le 3 septembre. Le calendrier 2027-2028 de la Corse n'est pas encore publié."
+    sources: [sp-vacances-scolaires]
+
+# Les zones sont fixées par académie (arrêtés des 22 octobre 2025 et 21 juillet 2026, article 3) ;
+# l'académie de chaque département vient de l'annuaire de l'éducation (od-annuaire-education-academies).
+sources_zones: [od-annuaire-education-academies]
+zones:
+  "01": A
+  "02": B
+  "03": A
+  "04": B
+  "05": B
+  "06": B
+  "07": A
+  "08": B
+  "09": C
+  "10": B
+  "11": C
+  "12": C
+  "13": B
+  "14": B
+  "15": A
+  "16": A
+  "17": A
+  "18": B
+  "19": A
+  "21": A
+  "22": B
+  "23": A
+  "24": A
+  "25": A
+  "26": A
+  "27": B
+  "28": B
+  "29": B
+  "2A": corse
+  "2B": corse
+  "30": C
+  "31": C
+  "32": C
+  "33": A
+  "34": C
+  "35": B
+  "36": B
+  "37": B
+  "38": A
+  "39": A
+  "40": A
+  "41": B
+  "42": A
+  "43": A
+  "44": B
+  "45": B
+  "46": C
+  "47": A
+  "48": C
+  "49": B
+  "50": B
+  "51": B
+  "52": B
+  "53": B
+  "54": B
+  "55": B
+  "56": B
+  "57": B
+  "58": A
+  "59": B
+  "60": B
+  "61": B
+  "62": B
+  "63": A
+  "64": A
+  "65": C
+  "66": C
+  "67": B
+  "68": B
+  "69": A
+  "70": A
+  "71": A
+  "72": B
+  "73": A
+  "74": A
+  "75": C
+  "76": B
+  "77": C
+  "78": C
+  "79": A
+  "80": B
+  "81": C
+  "82": C
+  "83": B
+  "84": B
+  "85": B
+  "86": A
+  "87": A
+  "88": B
+  "89": A
+  "90": A
+  "91": C
+  "92": C
+  "93": C
+  "94": C
+  "95": C
+  "971": autre
+  "972": autre
+  "973": autre
+  "974": autre
+  "975": autre
+  "976": autre

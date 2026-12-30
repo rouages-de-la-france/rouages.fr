@@ -1,0 +1,72 @@
+{
+  "id": "2025-09",
+  "url": "https://www.parislhopital.fr/images/pdf/procesverbal/2025-09.pdf",
+  "sha256": "4919a041537365c72dd2377ccf0176578eebe22d58ccf05415bc9da6fab0918a",
+  "nature": "proces-verbal",
+  "seance": "2025-09-16",
+  "lu": "2026-12-29",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "DE_001_2025",
+      "objet": "Retrait de la délibération afférente à la DM1",
+      "famille": 6,
+      "resume": "Le conseil municipal retire la délibération du 10/06/2025 portant adoption de la décision modificative n°1 du budget 2025, en raison d'erreurs matérielles.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_002_2025",
+      "objet": "Délibération pour l'adhésion à l'agence régionale du Numérique et de l'intelligence artificielle et désignation du titulaire et du suppléant",
+      "famille": 4,
+      "resume": "La commune adhère au groupement d'intérêt public Agence Régionale du Numérique et de l'intelligence artificielle à partir du 16/09/2025 et désigne un représentant et un suppléant à son assemblée générale.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "DE_003_2025",
+      "objet": "Délibération pour les frais de scolarité",
+      "famille": 7,
+      "resume": "Le conseil municipal fixe la participation financière des communes de résidence aux frais de scolarité à 450 € par élève pour l'année scolaire 2025/2026.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "5",
+      "objet": "changement de l'horloge de l'église du village",
+      "famille": 2,
+      "resume": "Le conseil municipal décide de reporter à une date ultérieure la décision sur le changement de l'horloge de l'église.",
+      "resultat": "retiree",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "6",
+      "objet": "Examen du loyer de l'appartement au dessus de la mairie et déménagement du grenier de celui ci",
+      "famille": 2,
+      "resume": "Le conseil municipal décide de se renseigner sur les tarifs des loyers en vigueur afin d'adapter son offre compte tenu des travaux réalisés.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "",
+      "objet": "Sydesl : Proposition 2026/2027 : Travaux Cocelle et changement de l'éclairage public",
+      "famille": 7,
+      "resume": "Le conseil municipal décide de supprimer les spots de lumière installés devant la mairie, par souci d'économie d'énergie.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "DE_001_2025 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "DE_003_2025 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "7 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

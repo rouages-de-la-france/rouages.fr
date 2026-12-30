@@ -1,0 +1,107 @@
+---
+/**
+ * « Les dates à ne pas manquer » : les échéances de `contenu/echeances.yaml`, mois
+ * par mois. Sans JavaScript, tout est là, avec sa zone ; `src/client/echeances.ts`
+ * garde la zone de la commune choisie et range ce qui est passé.
+ */
+import Base from '../layouts/Base.astro';
+import ChampCommune from '../composants/ChampCommune.astro';
+import { chargerGraphe } from '../modele/graphe.ts';
+import { echeances, GENRES_ECHEANCE, ZONES, type Echeance, type Zone } from '../modele/echeances.ts';
+import { dateLongue } from '../vues/graphiques.ts';
+
+const g = chargerGraphe();
+const typo = (t: string) => t.replace(/'/g, '’');
+const { echeances: liste, a_venir, zones, sources_zones, lu_le } = echeances();
+const mois = [...new Set(liste.map((e) => e.debut.slice(0, 7)))].map((m) => ({
+  m,
+  nom: new Date(`${m}-01T12:00:00Z`).toLocaleDateString('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' }),
+  dates: liste.filter((e) => e.debut.startsWith(m)),
+}));
+const court = (j: string, annee: boolean) => (annee ? dateLongue(j) : dateLongue(j).replace(/ \d{4}$/, ''));
+const jours = (e: Echeance) => (e.fin ? `Du ${court(e.debut, e.fin.slice(0, 4) !== e.debut.slice(0, 4))} au ${court(e.fin, e.fin.slice(0, 4) !== e.debut.slice(0, 4))}` : court(e.debut, false));
+---
+<Base
+  titre="Les dates à ne pas manquer : voter, déclarer, s’inscrire"
+  description="Les élections, les impôts, l’école, les vacances de votre zone, la trêve hivernale : les dates officielles à venir, à ajouter à votre agenda."
+  section="chez-moi"
+>
+  <div class="page page--etroite" id="ec-page" data-zones={JSON.stringify(zones)}>
+    <p class="badge">Données de chez moi</p>
+    <h1>Les dates à ne pas manquer</h1>
+    <p class="resume">Voter, déclarer ses revenus, s’inscrire, partir en vacances&nbsp;: les dates officielles déjà publiées, à mettre dans votre agenda.</p>
+    <ChampCommune id="ec-champ" etiquette="Votre commune, pour les vacances de votre zone" />
+    <p class="pres-etat" id="ec-etat" role="status"></p>
+
+    <section class="ec-agenda" aria-labelledby="ec-agenda-titre">
+      <h2 id="ec-agenda-titre">Dans mon agenda</h2>
+      <p>«&nbsp;S’abonner&nbsp;» ajoute toutes les dates à l’agenda du téléphone ou de l’ordinateur, et les met à jour. «&nbsp;Télécharger&nbsp;» les ajoute une fois.</p>
+      <ul>
+        {(Object.entries(ZONES) as [Zone, (typeof ZONES)[Zone]][]).map(([cle, z]) => (
+          <li data-zone={cle}>
+            <strong>{z.nom}</strong>
+            <a href={`webcal://rouages.fr/agenda/${z.fichier}.ics`}>S’abonner<span class="visuellement-cache">{` à l’agenda, ${z.nom}`}</span></a>
+            <a href={`/agenda/${z.fichier}.ics`} download={`dates-${z.fichier}.ics`}>Télécharger<span class="visuellement-cache">{` l’agenda, ${z.nom}`}</span></a>
+          </li>
+        ))}
+      </ul>
+      <p class="mesure">Avec Google Agenda&nbsp;: sur un ordinateur, «&nbsp;Autres agendas&nbsp;», «&nbsp;+&nbsp;», «&nbsp;À partir de l’URL&nbsp;», puis collez l’adresse du lien «&nbsp;Télécharger&nbsp;».</p>
+    </section>
+
+    <p class="ec-filtre" id="ec-filtre" hidden>
+      <label for="ec-genre">Montrer</label>
+      <select id="ec-genre">
+        <option value="">toutes les dates</option>
+        {Object.entries(GENRES_ECHEANCE).filter(([k]) => liste.some((e) => e.genre === k)).map(([k, nom]) => <option value={k}>{nom}</option>)}
+      </select>
+    </p>
+
+    {mois.map(({ m, nom, dates }) => (
+      <section class="ec-mois" id={`mois-${m}`}>
+        <h2>{nom}</h2>
+        <ul class="ec-dates">
+          {dates.map((e) => (
+            <li id={e.id} data-fin={e.fin ?? e.debut} data-debut={e.debut} data-zone={e.zones?.join(' ')} data-genre={e.genre}>
+              <p class="ec-quand"><time datetime={e.debut}>{jours(e)}</time> <span class="ec-genre">{GENRES_ECHEANCE[e.genre]}</span></p>
+              <h3>{typo(e.nom)}</h3>
+              <p>{typo(e.texte)}</p>
+              <p class="qa-sources">
+                {e.sources.length > 1 ? 'Sources : ' : 'Source : '}
+                {e.sources.map((x, i) => <>{i > 0 && ' ; '}<a href={g.sources.get(x)!.url} target="_blank" rel="noopener">{typo(g.sources.get(x)!.titre)}</a></>)}.
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <details class="ec-passees" id="ec-passees" hidden>
+      <summary>Les dates passées</summary>
+      <ul class="ec-dates"></ul>
+    </details>
+
+    {a_venir.length > 0 && (
+      <section class="ec-mois" id="pas-encore-publiees">
+        <h2>Pas encore publiées</h2>
+        <p>Ces dates reviennent chaque année, mais celles de la prochaine fois ne sont pas encore officielles.</p>
+        <ul class="ec-dates">
+          {a_venir.map((e) => (
+            <li id={e.id} data-genre={e.genre}>
+              <p class="ec-quand"><span class="ec-genre">{GENRES_ECHEANCE[e.genre]}</span></p>
+              <h3>{typo(e.nom)}</h3>
+              <p>{typo(e.texte)}</p>
+              <p class="qa-sources">
+                {e.sources.length > 1 ? 'Sources : ' : 'Source : '}
+                {e.sources.map((x, i) => <>{i > 0 && ' ; '}<a href={g.sources.get(x)!.url} target="_blank" rel="noopener">{typo(g.sources.get(x)!.titre)}</a></>)}.
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+    <p class="mesure">Chaque date a été lue à sa source le {dateLongue(lu_le)}. Une date peut changer&nbsp;: la source citée fait foi. La zone d’un département vient de {sources_zones.map((x) => <a href={g.sources.get(x)!.url} target="_blank" rel="noopener">{typo(g.sources.get(x)!.titre)}</a>)}.</p>
+  </div>
+</Base>
+<script>
+  import '../client/echeances.ts';
+</script>

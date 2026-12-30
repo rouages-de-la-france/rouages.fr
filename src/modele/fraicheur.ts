@@ -80,6 +80,7 @@ const COLLECTES: [echec: RegExp, source: RegExp, nom: string][] = [
   [/^Accidents de la route/, /accidents corporels/, 'les accidents de la route'],
   [/^France Travail/, /API Référentiel des agences/, 'les données de France Travail'],
   [/^Salariés et inscrits/, /effectifs salariés du secteur privé/, 'les emplois salariés'],
+  [/^Cartes d.identité et passeports/, /balances comptables des communes, publiées par la DGFiP/, 'les mairies équipées pour les passeports'],
   [/^Cantines/, /registre national des cantines/, 'le registre des cantines'],
   [/^Open data des territoires/, /Observatoire open data des territoires/, 'l’observatoire de l’open data'],
   [/^Fibre optique/, /France Très Haut Débit/, 'le déploiement de la fibre'],
