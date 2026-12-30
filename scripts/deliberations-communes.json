@@ -958,6 +958,241 @@
    "1718791580-PV-CM-4-AVRIL-202404340720240619102654"
   ]
  },
+ "15001": {
+  "site": "https://allanche.fr/",
+  "pages": [
+   "https://allanche.fr/vie-municipale/"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ],
+  "garder": "/(?![^/]*(GAZETTE))[^/]*$"
+ },
+ "15004": {
+  "site": "https://www.andelat.fr/",
+  "pages": [
+   "https://www.andelat.fr/comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15008": {
+  "site": "https://www.mairie-antignac.fr/",
+  "pages": [
+   "https://www.mairie-antignac.fr/seances-conseil-pv-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15009": {
+  "site": "https://www.apchon.fr/",
+  "pages": [
+   "https://www.apchon.fr/comptes-rendus-des-conseils-municipaux-apchon"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15021": {
+  "site": "https://commune-boisset-cantal.fr/",
+  "pages": [
+   "https://commune-boisset-cantal.fr/ova_doc/comptes-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15069": {
+  "site": "https://www.ferrieres-st-mary.com/",
+  "pages": [
+   "https://www.ferrieres-st-mary.com/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15070": {
+  "site": "https://www.fontanges.fr/",
+  "pages": [
+   "https://www.fontanges.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15094": {
+  "site": "https://www.laroquebrou.fr/",
+  "pages": [
+   "https://www.laroquebrou.fr/le-petit-journal-et-les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Jj]ournal))[^/]*$"
+ },
+ "15101": {
+  "site": "https://www.laveissiere.fr/",
+  "pages": [
+   "https://www.laveissiere.fr/comptes-rendus-conseil-laveissiere-15"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Cc]onvocation|1612167335))[^/]*$"
+ },
+ "15108": {
+  "site": "https://www.valdarcomie.fr/",
+  "pages": [
+   "https://www.valdarcomie.fr/-deliberations-conseil-municipal",
+   "https://www.valdarcomie.fr/deliberation-2026"
+  ],
+  "quoi": [
+   "les délibérations du conseil",
+   "les délibérations de 2026"
+  ]
+ },
+ "15123": {
+  "site": "https://www.meallet.fr/",
+  "pages": [
+   "https://www.meallet.fr/les-comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(NOTE-SYNTHESE))[^/]*$"
+ },
+ "15134": {
+  "site": "http://www.montsalvy.fr/",
+  "pages": [
+   "http://www.montsalvy.fr/liste-des-deliberations"
+  ],
+  "quoi": [
+   "les listes des délibérations"
+  ]
+ },
+ "15141": {
+  "site": "https://www.neussarguesmoissac.fr/",
+  "pages": [
+   "https://www.neussarguesmoissac.fr/conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ]
+ },
+ "15142": {
+  "site": "https://www.neuveglisesurtruyere.fr/",
+  "pages": [
+   "https://www.neuveglisesurtruyere.fr/compte-rendus-du-conseil-neuveglisesurtruyere-nouvelle-commune"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15153": {
+  "site": "https://www.pleaux.fr/",
+  "pages": [
+   "https://www.pleaux.fr/deliberations-a-compter-du-3-juillet-2020/"
+  ],
+  "quoi": [
+   "les délibérations et comptes rendus depuis juillet 2020"
+  ],
+  "garder": "/(?![^/]*([Aa]nnexe))[^/]*$"
+ },
+ "15157": {
+  "site": "https://ecovillagequezac.fr/",
+  "pages": [
+   "https://ecovillagequezac.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15162": {
+  "site": "https://www.ville-riom-es-montagnes.fr/",
+  "pages": [
+   "https://www.ville-riom-es-montagnes.fr/les-comptes-rendus-riom-es-montagnes"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(budget|rapports-cm))[^/]*$"
+ },
+ "15163": {
+  "site": "https://www.roannes-saint-mary.fr/",
+  "pages": [
+   "https://www.roannes-saint-mary.fr/comptes-rendus-deliberations-mairie-roannes-st-mary"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ],
+  "garder": "/(?![^/]*([Nn]ote de synth))[^/]*$"
+ },
+ "15166": {
+  "site": "https://www.roumegoux.fr/",
+  "pages": [
+   "https://www.roumegoux.fr/compte-rendus-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15181": {
+  "site": "https://www.saintconstant-fournoules.fr/",
+  "pages": [
+   "https://www.saintconstant-fournoules.fr/seances-conseil-compte-rendu-mairie-15-cantal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15200": {
+  "site": "https://www.saint-martin-cantales.fr/",
+  "pages": [
+   "https://www.saint-martin-cantales.fr/compte-rendu-du-conseil-saint-martin-cantales-cantal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15205": {
+  "site": "https://www.saintpauldesalers.fr/",
+  "pages": [
+   "https://www.saintpauldesalers.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15233": {
+  "site": "https://www.teissieresdecornet.fr/",
+  "pages": [
+   "https://www.teissieresdecornet.fr/les-bulletins-municipaux-et-les-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Bb]ulletin))[^/]*$"
+ },
+ "15240": {
+  "site": "https://www.tremouille.fr/",
+  "pages": [
+   "https://www.tremouille.fr/compte-rendu-conseils-municipal-15-cantal-auvergne"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15259": {
+  "site": "http://www.vieillespesse.fr/",
+  "pages": [
+   "http://www.vieillespesse.fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
  "18001": {
   "site": "https://www.acheres18.fr/",
   "pages": [
@@ -13742,6 +13977,17 @@
    "231023-CR-CM",
    "PV-DU-26-08-24"
   ]
+ },
+ "71306": {
+  "site": "https://www.montceaulesmines.fr/",
+  "pages": [
+   "https://www.saas-legalview.fr/public/legalview/mairie-de-montceau-les-mines/theme/638e117df8154713768d0ba5"
+  ],
+  "quoi": [
+   "les procès-verbaux, comptes rendus et listes du conseil, sur LegalView"
+  ],
+  "garder": "\\b(CR|PV|compte.?rendu|proc[eè]s.?verbal|liste|DEL\\d{4}-\\d+)\\b|^conseil municipal du ",
+  "note": "LegalView n'a pas de robots.txt ; `garder` se lit sur le titre du document ; ordres du jour, convocations et maquettes budgétaires laissés"
  },
  "71316": {
   "site": "https://www.montmelard.fr/accueil",

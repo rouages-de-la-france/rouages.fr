@@ -704,6 +704,25 @@ export function pdfsDe(html: string, base: string): string[] {
   return [...vus];
 }
 
+/**
+ * Une page de LegalView (Montceau-les-Mines, 2026) ne contient aucun lien : elle demande ses documents, en JSON, à
+ * une adresse publique du même site. Rend cette adresse pour la page d'un thème, ou `''` pour toute autre page.
+ */
+export function apiLegalView(page: string): string {
+  const m = page.match(/^(https:\/\/www\.saas-legalview\.fr)\/public\/legalview\/([^/]+)\/theme\/([0-9a-f]{24})$/);
+  return m ? `${m[1]}/api/public/legalview/org/${m[2]}/theme/${m[3]}` : '';
+}
+
+/** Les PDF d'un thème de LegalView, avec leur titre, et les pages de ses sous-thèmes non vides. */
+export function themeLegalView(json: string, page: string): { pdfs: { url: string; titre: string }[]; sousThemes: string[] } {
+  const d = JSON.parse(json) as { documents?: { _id: string; title?: string; documentType?: string }[]; subThemes?: { _id: string; documentCount?: number }[]; pagination?: { hasMore?: boolean } };
+  if (d.pagination?.hasMore) throw new Error('LegalView : thème sur plusieurs pages, non prévu');
+  return {
+    pdfs: (d.documents ?? []).filter((x) => x.documentType === 'pdf').map((x) => ({ url: new URL(`/api/public/legalview/doc/${x._id}/file`, page).toString(), titre: x.title ?? '' })),
+    sousThemes: (d.subThemes ?? []).filter((x) => x.documentCount).map((x) => new URL(x._id, page).toString()),
+  };
+}
+
 /** Les fiches liées depuis une page : mêmes hôte et motif, sans ancre. */
 export function fichesDe(html: string, page: string, motif: RegExp): string[] {
   const vues = new Set<string>();
@@ -733,7 +752,8 @@ export function accentsDecomposes(url: string): string {
 
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
-  const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
+  // LegalView range tous ses PDF sous « …/doc/<identifiant>/file ».
+  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
   const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
   const suffixe = SUFFIXES.get(url);
   return suffixe ? `${base}-${suffixe}` : base;
@@ -1325,7 +1345,14 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
             (relevés as Acces[]).push(a);
             continue;
           }
-          const html = new TextDecoder().decode(await lireSite(p));
+          const legalview = apiLegalView(p);
+          const html = new TextDecoder().decode(await lireSite(legalview || p));
+          if (legalview) {
+            const theme = themeLegalView(html, p);
+            for (const s of theme.sousThemes) if (!aLire.includes(s)) aLire.push(s);
+            // L'adresse d'un document n'y dit rien : `garder` se lit sur son titre.
+            urls.push(...theme.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
+          }
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
           urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
