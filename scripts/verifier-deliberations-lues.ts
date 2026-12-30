@@ -179,6 +179,9 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
   const vide = (numero: string, resultat: 'unanimite' | 'non_indique' = 'unanimite') => ({ numero, objet: '', famille: 4, resume: '', resultat, voix: null, page: 1 });
   const titre = (numero: string, objet: string) => ({ ...vide(numero), objet });
   const fiche = { code: '03999', site: '', page: 'https://www.exemple.fr/deliberations', acces: 'ouvert' as const, verifie: '' };
+  // Amplepuis : « 01 » dans l’extrait, « 1 » dans la liste, sans intitulé d’aucun côté. C’est la même délibération.
+  const zeros = reunir(fiche, [doc('proces-verbal', 'extrait', [vide('01')]), doc('liste', 'liste', [vide('1'), titre('2', 'Vote du budget')])]);
+  ok(zeros.d.length === 2, 'un zéro devant le numéro ne fait pas deux délibérations');
   const x = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026'), vide('3/2026')]), doc('proces-verbal', 'pv', [titre('', 'Vote du budget'), vide(''), vide('')])]);
   ok(x.d.length === 3 && x.d.every((l) => l[1]), 'des points sans intitulé, dans la liste et le procès-verbal, comptent une fois, avec leur numéro');
   const y = reunir(fiche, [doc('liste', 'liste', [titre('1/2026', 'Vote du budget'), vide('2/2026')]), doc('proces-verbal', 'pv', [titre('', 'Achat d’un camion'), titre('', 'Réfection du toit')])]);

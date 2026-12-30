@@ -1512,6 +1512,9 @@ export function ecartsDe(items: { numero: string; objet: string }[], connues: Li
   });
 }
 
+/** Un numéro tel qu'on le compare : « 01 » dans l'extrait et « 1 » dans la liste sont le même. */
+export const cleNumero = (n: string): string => n.replace(/\s/g, '').replace(/^0+(?=\d)/, '');
+
 /** Le numéro d'un point sans intitulé est-il sûr ? Oui si les intitulés reconnus les plus proches, avant et après, ne sont pas décalés. */
 const numeroSur = (ecarts: (number | null)[], k: number) => {
   const avant = ecarts.slice(0, k).reverse().find((e) => e !== null);
@@ -1619,8 +1622,8 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       // Un décompte ne s'émet qu'entier : une lecture gardée qui n'en porte qu'une partie (le Chambon-sur-Lignon,
       // séance du 17 octobre 2013, a fait tomber le build du 23 décembre 2026) est émise sans décompte.
       const x = voixEntieres(brute.voix) ? brute : { ...brute, voix: null };
-      const num = x.numero.replace(/\s/g, '');
-      const parNumero = num ? libres.find((l) => l[1].replace(/\s/g, '') === num) : undefined;
+      const num = cleNumero(x.numero);
+      const parNumero = num ? libres.find((l) => cleNumero(l[1]) === num) : undefined;
       // 1. Même numéro, et des intitulés qui s'accordent ou dont l'un manque.
       // 2. Sinon, l'intitulé le plus proche, s'il l'est assez : 0,6, ou 0,5 quand l'un des deux n'a pas de numéro.
       // 3. Sinon, une délibération à part, sans le numéro qu'un autre intitulé porte.
@@ -1633,7 +1636,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
             .filter((o) => o.r >= (!num || !o.l[1] ? 0.5 : 0.6))
             // Deux extraits d'une seule délibération, aux numéros différents, en font deux, si proches que soient leurs
             // intitulés : l'une annule et remplace l'autre (Sainte-Agathe-en-Donzy, 2023), ou vise un autre budget.
-            .filter((o) => !num || !o.l[1] || o.l[1].replace(/\s/g, '') === num || !extrait || !extraits.has(o.l))
+            .filter((o) => !num || !o.l[1] || cleNumero(o.l[1]) === num || !extrait || !extraits.has(o.l))
             .sort((a, b) => b.r - a.r)[0]?.l
         : undefined;
       // Un même numéro aux intitulés qui s'accordent l'emporte ; puis l'intitulé ; le numéro seul en dernier.
