@@ -1,0 +1,46 @@
+{
+  "id": "1773148562-seance-du-5-decembre-2025",
+  "url": "https://www.lasegalassiere.fr/userfile/fichier-telechargement/1773148562-Seance-du-5-decembre-2025.pdf",
+  "sha256": "855b59adef155bd99226159e99bf576afb589417c72a5df02e5ce80e3b512dd0",
+  "nature": "proces-verbal",
+  "seance": "2025-12-05",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 6,
+  "deliberations": [
+    {
+      "numero": "DE_032_2025",
+      "objet": "Classement des voies communales",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_033_2025",
+      "objet": "Adressage de la commune",
+      "famille": 2,
+      "resume": "Le conseil municipal approuve le devis de La Poste, de 1 863,78 €, pour reprendre la dénomination et la numérotation des voies de la commune.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "DE_034_2025",
+      "objet": "Demande aide exceptionnelle voyage en Normandie des élèves de 3ème",
+      "famille": 6,
+      "resume": "Le conseil municipal approuve une participation de 50 € par enfant, soit 100 € au total, au voyage en Normandie organisé par le collège de Saint Mamet La Salvetat.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 5
+    }
+  ],
+  "ecartes": [
+    "DE_032_2025 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "DE_032_2025 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "DE_033_2025 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "DE_034_2025 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
