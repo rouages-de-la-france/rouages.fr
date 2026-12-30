@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: marches-de-retour
+  date: 2026-12-30
+  genre: correction
+  titre: Les marchés publics récents sont revenus
+  texte: >-
+    Depuis quelques jours, la plupart des marchés récents manquaient sur les pages : la source avait été
+    lue incomplète. Ils sont de nouveau là, plus de 27 000 pour toute la France, et une source incomplète ne
+    peut plus les effacer.
+  lien: /commune/03165
 - id: deliberations-cantal-mauriac
   date: 2026-12-30
   genre: donnees
