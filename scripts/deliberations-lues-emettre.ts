@@ -701,8 +701,34 @@ export function pdfsDe(html: string, base: string): string[] {
   for (const m of html.matchAll(/<a\s[^>]*href="(https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*data-type="PDF"/gi)) vus.add(m[1]);
   // Le site des Aix-d'Angillon (« document-315.html ») et une présentation plus récente de Neopse ne disent « (PDF … » que dans le texte du lien.
   for (const m of html.matchAll(/<a\s[^>]*href="(document-\d+\.html|https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*>((?:(?!<\/a>)[\s\S]){0,600})<\/a>/gi)) if (/\(PDF\s/i.test(m[2])) vus.add(new URL(m[1], base).toString());
+  // WordPress Download Manager (Aurillac) : le numéro suffit à l'adresse, `refresh` change à chaque visite.
+  for (const m of html.matchAll(/data-downloadurl="(https:\/\/[^"?]+\/download\/[^"?/]+\/)\?wpdmdl=(\d+)/gi)) vus.add(`${m[1]}?wpdmdl=${m[2]}`);
+  // Le site d'Arpajon-sur-Cère sert ses PDF sous « /fr/media/<nom>/ » ; `garder` y choisit les comptes rendus.
+  if (/cab-SlideshowItem/.test(html)) for (const m of html.matchAll(/href="(\/fr\/media\/[^"/?#]+\/)"/gi)) vus.add(new URL(m[1], base).toString());
   return [...vus];
 }
+
+/**
+ * Une page de LegalView (Montceau-les-Mines, 2026) ne contient aucun lien : elle demande ses documents, en JSON, à
+ * une adresse publique du même site. Rend cette adresse pour la page d'un thème, ou `''` pour toute autre page.
+ */
+export function apiLegalView(page: string): string {
+  const m = page.match(/^(https:\/\/www\.saas-legalview\.fr)\/public\/legalview\/([^/]+)\/theme\/([0-9a-f]{24})$/);
+  return m ? `${m[1]}/api/public/legalview/org/${m[2]}/theme/${m[3]}` : '';
+}
+
+/** Les PDF d'un thème de LegalView, avec leur titre, et les pages de ses sous-thèmes non vides. */
+export function themeLegalView(json: string, page: string): { pdfs: { url: string; titre: string }[]; sousThemes: string[] } {
+  const d = JSON.parse(json) as { documents?: { _id: string; title?: string; documentType?: string }[]; subThemes?: { _id: string; documentCount?: number }[]; pagination?: { hasMore?: boolean } };
+  if (d.pagination?.hasMore) throw new Error('LegalView : thème sur plusieurs pages, non prévu');
+  return {
+    pdfs: (d.documents ?? []).filter((x) => x.documentType === 'pdf').map((x) => ({ url: new URL(`/api/public/legalview/doc/${x._id}/file`, page).toString(), titre: x.title ?? '' })),
+    sousThemes: (d.subThemes ?? []).filter((x) => x.documentCount).map((x) => new URL(x._id, page).toString()),
+  };
+}
+
+/** Un captcha servi à la place de la page (SiteGround, Massiac, 2026), avec un code 200 : la commune est reportée, et cela se dit. */
+export const pageDeControle = (html: string): boolean => /\/\.well-known\/sgcaptcha\//.test(html);
 
 /** Les fiches liées depuis une page : mêmes hôte et motif, sans ancre. */
 export function fichesDe(html: string, page: string, motif: RegExp): string[] {
@@ -733,7 +759,8 @@ export function accentsDecomposes(url: string): string {
 
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
-  const nom = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '').replace(/\.pdf$/i, '');
+  // LegalView range tous ses PDF sous « …/doc/<identifiant>/file » ; Aurillac et Arpajon-sur-Cère finissent l'adresse par une barre.
+  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').replace(/^(\/download\/[^/]+|\/fr\/media\/[^/]+)\/$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
   const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
   const suffixe = SUFFIXES.get(url);
   return suffixe ? `${base}-${suffixe}` : base;
@@ -1325,7 +1352,15 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
             (relevés as Acces[]).push(a);
             continue;
           }
-          const html = new TextDecoder().decode(await lireSite(p));
+          const legalview = apiLegalView(p);
+          const html = new TextDecoder().decode(await lireSite(legalview || p));
+          if (pageDeControle(html)) throw new Error(`${p} : page de contrôle anti-robot, qui ne se franchit pas`);
+          if (legalview) {
+            const theme = themeLegalView(html, p);
+            for (const s of theme.sousThemes) if (!aLire.includes(s)) aLire.push(s);
+            // L'adresse d'un document n'y dit rien : `garder` se lit sur son titre.
+            urls.push(...theme.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
+          }
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
           urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {

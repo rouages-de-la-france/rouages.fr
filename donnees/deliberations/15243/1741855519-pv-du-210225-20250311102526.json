@@ -1,0 +1,26 @@
+{
+  "id": "1741855519-pv-du-210225-20250311102526",
+  "url": "https://www.trizac.fr/userfile/fichier-telechargement/1741855519-PV-du-210225_20250311102526.pdf",
+  "sha256": "8be55126808c372a7fc57d50cd3962633a901597349a93be4177ac548744305d",
+  "nature": "proces-verbal",
+  "seance": "2025-02-21",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

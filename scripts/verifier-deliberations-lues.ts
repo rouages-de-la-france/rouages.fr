@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -304,6 +304,30 @@ ok(
   pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/216" class="x" title="Télécharger">PV.pdf (PDF - 0.85Mo)</a>', 'https://www.exemple.fr').length === 1,
   "une pièce jointe de Neopse se reconnaît aussi au texte de son lien",
 );
+{
+  const [u] = pdfsDe('<a data-downloadurl="https://www.aurillac.fr/download/pvcm-19062025/?wpdmdl=138105&refresh=6b34fa835b77c">Télécharger</a>', 'https://www.aurillac.fr/');
+  const media = '<a class="cab-SlideshowItem-title" href="/fr/media/cr-cm-4-mars-2021/">CR</a>';
+  const [m] = pdfsDe(media, 'https://www.arpajonsurcere.com/');
+  ok(
+    u === 'https://www.aurillac.fr/download/pvcm-19062025/?wpdmdl=138105' && idDe(u) === 'pvcm-19062025' &&
+      idDe(m) === 'cr-cm-4-mars-2021' && pdfsDe(media.replace('cab-SlideshowItem', 'x'), 'https://www.exemple.fr/').length === 0,
+    'un PDF dont l’adresse finit par une barre (Aurillac, Arpajon-sur-Cère) garde son nom, sans le jeton de visite',
+  );
+}
+ok(
+  pageDeControle('<html><head><meta http-equiv="refresh" content="0;/.well-known/sgcaptcha/?r=%2Fcomptes-rendus%2F"></meta></head></html>') && !pageDeControle('<a href="/cr.pdf">CR</a>'),
+  'un captcha servi à la place de la page (Massiac) n’est pas pris pour une page sans document',
+);
+{
+  const page = 'https://www.saas-legalview.fr/public/legalview/mairie-x/theme/638e117df8154713768d0ba5';
+  const lu = themeLegalView('{"documents":[{"_id":"69dd","title":"CR CM","documentType":"pdf"},{"_id":"70aa","title":"Vidéo","documentType":"mp4"}],"subThemes":[{"_id":"6b11","documentCount":2},{"_id":"6b12","documentCount":0}]}', page);
+  ok(
+    apiLegalView(page) === 'https://www.saas-legalview.fr/api/public/legalview/org/mairie-x/theme/638e117df8154713768d0ba5' &&
+      apiLegalView('https://www.exemple.fr/public/legalview/mairie-x/theme/638e117df8154713768d0ba5') === '' &&
+      lu.pdfs.length === 1 && idDe(lu.pdfs[0].url) === '69dd' && lu.sousThemes.join() === 'https://www.saas-legalview.fr/public/legalview/mairie-x/theme/6b11',
+    'un thème de LegalView donne ses PDF, avec leur propre identifiant, et ses sous-thèmes non vides',
+  );
+}
 ok(
   pdfsDe('<a href="document-315.html"><span>compte rendu</span> (PDF 399.19 Ko)</a> <a href="document-176.html">compte rendu (DOCX 24 Ko)</a>', 'https://www.exemple.fr/').join() === 'https://www.exemple.fr/document-315.html',
   "un PDF servi sous « document-315.html » se reconnaît à ce qu'annonce son lien, un fichier Word n'est pas pris",

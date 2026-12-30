@@ -1,0 +1,65 @@
+{
+  "id": "1625047205-compte-rendu-seance-23-mai-2020",
+  "url": "https://www.molompize.fr/userfile/fichier-telechargement/1625047205-Compte-rendu-seance-23-mai-2020.pdf",
+  "sha256": "dad90856cba0f178d85d58335327ade25101e3ad97783773bc78151c0998cf7d",
+  "nature": "liste",
+  "seance": "2020-05-23",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2020/2-1",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020/2-2",
+      "objet": "Fixation du nombre d’Adjoints : 2 Adjoints",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020/2-3",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020/1-4",
+      "objet": "Indemnités des Élus Pour le Maire : 17% Pour les Adjoints : 6,6%",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2020/1-5",
+      "objet": "Délégation du conseil municipal au Maire",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2020/2-1 : porte sur une personne, compté sans objet ni résumé",
+    "2020/2-2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2020/2-3 : porte sur une personne, compté sans objet ni résumé",
+    "2020/1-4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2020/1-5 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

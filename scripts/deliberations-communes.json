@@ -958,6 +958,606 @@
    "1718791580-PV-CM-4-AVRIL-202404340720240619102654"
   ]
  },
+ "15001": {
+  "site": "https://allanche.fr/",
+  "pages": [
+   "https://allanche.fr/vie-municipale/"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ],
+  "garder": "/(?![^/]*(GAZETTE))[^/]*$",
+  "sansLien": [
+   "PV-et-deliberation-11-mars-2024",
+   "PV-et-deliberation-mars-2025"
+  ]
+ },
+ "15004": {
+  "site": "https://www.andelat.fr/",
+  "pages": [
+   "https://www.andelat.fr/comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1704400950-REUNIO-CONSEIL-MUNICIPAL-22-DECEMBRE-2023",
+   "1660985266-REUNION-CONSEIL-MUNICIPAL-31-MARS-2022"
+  ]
+ },
+ "15008": {
+  "site": "https://www.mairie-antignac.fr/",
+  "pages": [
+   "https://www.mairie-antignac.fr/seances-conseil-pv-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1773388882-seance-du-16-janvier-2026",
+   "1710753111-1669906200-PV-reunion-du-CM-du-23.09.2022",
+   "1710753008-pv-01-juin-2023",
+   "1790760553-proces-verbal-reunion-28-septembre-2026",
+   "1714461661-PV-conseil-26012024",
+   "1752746928-compte-rendu-CM-20062025",
+   "1738666319-Compte-rendu-du-Conseil-du-13122024",
+   "1738666254-Compte-rendu-du-Conseil-du-15112024",
+   "1761908697-doc04821920251031113539",
+   "1738232171-doc04491920250130114217",
+   "1729086232-conseil-municipal-du-20092024",
+   "1720365723-doc04215520240707172913"
+  ]
+ },
+ "15009": {
+  "site": "https://www.apchon.fr/",
+  "pages": [
+   "https://www.apchon.fr/comptes-rendus-des-conseils-municipaux-apchon"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15012": {
+  "site": "https://www.arpajonsurcere.com/fr/",
+  "pages": [
+   "https://www.arpajonsurcere.com/fr/comptes-rendus-des-conseil-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/fr/media/(?!reglement)",
+  "sansLien": [
+   ""
+  ]
+ },
+ "15014": {
+  "site": "https://www.aurillac.fr/",
+  "pages": [
+   "https://www.aurillac.fr/pv-cm/",
+   "https://www.aurillac.fr/pv-cm/?cp=2",
+   "https://www.aurillac.fr/pv-cm/?cp=3",
+   "https://www.aurillac.fr/pv-cm/?cp=4",
+   "https://www.aurillac.fr/pv-cm/?cp=5",
+   "https://www.aurillac.fr/pv-cm/?cp=6"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les procès-verbaux du conseil, page 2",
+   "les procès-verbaux du conseil, page 3",
+   "les procès-verbaux du conseil, page 4",
+   "les procès-verbaux du conseil, page 5",
+   "les procès-verbaux du conseil, page 6"
+  ],
+  "note": "la page des délibérations redonne, en images, celles des procès-verbaux : non lue",
+  "sansLien": [
+   ""
+  ]
+ },
+ "15021": {
+  "site": "https://commune-boisset-cantal.fr/",
+  "pages": [
+   "https://commune-boisset-cantal.fr/ova_doc/comptes-rendus-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "11-CONSEIL-MUNICIPAL-24-11-23"
+  ]
+ },
+ "15045": {
+  "site": "https://www.chaudes-aigues.fr/",
+  "pages": [
+   "https://www.chaudes-aigues.fr/compte-rendu-conseil-municipal-mairie",
+   "https://www.chaudes-aigues.fr/article_popup_625_1_comptes-rendus-2025_fr.html",
+   "https://www.chaudes-aigues.fr/article_popup_436_1_comptes-rendus-2024_fr.html",
+   "https://www.chaudes-aigues.fr/article_popup_840_1_comptes-rendus-2026_fr.html",
+   "https://www.chaudes-aigues.fr/article_popup_33_1_comptes-rendus-2023_fr.html",
+   "https://www.chaudes-aigues.fr/article_popup_34_1_comptes-rendus-2022_fr.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et listes affichés sur la page du conseil",
+   "les comptes rendus de 2025",
+   "les comptes rendus de 2024",
+   "les comptes rendus de 2026",
+   "les comptes rendus de 2023",
+   "les comptes rendus de 2022"
+  ],
+  "garder": "/(?!(1667913261|1678813315|1683027462|1687933111|1698138577|1698308041|1698746876|1707154455|1713190445|1736925721|1742374618|1742374650|1744784502|1776418008|1776429084|1776429118|1776429187|1776429218|1776429254|1776429282|1776429311|1776429370|1776429601)-)[^/]*$",
+  "sansLien": [
+   "1657722929-PV-08-AVRIL-2022",
+   "1670853029-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1-2",
+   "1687933070-PV-14-AVRIL-2023",
+   "1738845003-PV-du-Conseil-",
+   "1721032338-Proces-verbal-13-Mai-2024",
+   "1765396676-PV-DU04-11-2025",
+   "1765396760-PV-DU-25-11-2025",
+   "1762345671-PV-DU-13-10-2025-signe",
+   "1741766432-PV-du-7-janvier-2025",
+   "1713189134-PROCES-VERBAL-REUNION-du-01-FEVRIER-2024",
+   "1707154295-PV-DU-30112023",
+   "1683027345-PV-REUNION-24-MARS-2023_compressed",
+   "1670849527-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1",
+   "1674568395-PV-02-DECEMBRE-2022_compressed"
+  ]
+ },
+ "15069": {
+  "site": "https://www.ferrieres-st-mary.com/",
+  "pages": [
+   "https://www.ferrieres-st-mary.com/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Compte_rendu_du_CM_du_27_fevrier_2021",
+   "Compte-rendu-du-Conseil-municipal-du-20-janvier-2025",
+   "compte_rendu_CM_du_17_octobre_2022",
+   "Compte_rendu_CM_03_04_2023",
+   "Compte-rendu-Conseil-Muncipal-du-21-09-2026",
+   "CM_du_28_mars_2022"
+  ]
+ },
+ "15070": {
+  "site": "https://www.fontanges.fr/",
+  "pages": [
+   "https://www.fontanges.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1781102975-doc05185420260610164222-1"
+  ]
+ },
+ "15092": {
+  "site": "https://www.lanobre.fr/",
+  "pages": [
+   "https://www.lanobre.fr/deliberations",
+   "https://www.lanobre.fr/comptes"
+  ],
+  "quoi": [
+   "les délibérations et procès-verbaux",
+   "les comptes rendus et procès-verbaux"
+  ],
+  "garder": "/(?![^/]*SENATORIALES)[^/]*$",
+  "sansLien": [
+   "1623767418-cr-12-04-2021",
+   "1638889194-Compte-rendu-seance-du-15.11.2021",
+   "1644491734-Compte-rendu-seance-du-24.01.2022",
+   "1631628633-Compte-rendu-seance-du-30.08.2021",
+   "1664867106-Compte-rendu",
+   "1674125377-PV-DU-12-DECEMBRE",
+   "1702645513-PROCES-VERBAL-DU-13-NOVEMBRE",
+   "1700233529-PROCES-VERBAL-DU-CONSEIL-MUNICIPAL",
+   "1594287896-DELIB-DU-29.06",
+   "1625210305-deliberations-du-25.01.2021",
+   "1625210703-12.04.2021",
+   "1638889338-Deliberations-prises-le-15-novembre-2021",
+   "1671196513-deliberation-seance-12-decembre",
+   "1714732280-Delib-du-3-avril-2024",
+   "1726666629-DELIBERATIONS",
+   "1733819071-DELIBERATIONS-DU-02-DECEMBRE",
+   "1712306800-PROCES-VERBAL-DU-19-FEVRIER-2024",
+   "1726669441-PROCES-VERBAL",
+   "1744962883-DELIBERATIONS-DU-07-AVRIL",
+   "1758630236-DELIBERATIONS-DU-22-SEPTEMBRE-2025",
+   "1765892309-DELIBERATIONS-DU-15-DECEMBRE-2025",
+   "1760687966-PROCES-VERBAL-DU-22-SEPTEMBRE-2025",
+   "1795700905-DELIBERATIONS-DU-20-NOVEMBRE"
+  ]
+ },
+ "15094": {
+  "site": "https://www.laroquebrou.fr/",
+  "pages": [
+   "https://www.laroquebrou.fr/le-petit-journal-et-les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Jj]ournal))[^/]*$",
+  "sansLien": [
+   "1789550757-compte-rendu-du-CM-du-09-septembre-2026",
+   "1688483706-Conseil-municipal-du-28-juin-2023"
+  ]
+ },
+ "15101": {
+  "site": "https://www.laveissiere.fr/",
+  "pages": [
+   "https://www.laveissiere.fr/comptes-rendus-conseil-laveissiere-15"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Cc]onvocation|1612167335))[^/]*$",
+  "sansLien": [
+   "1653860027-2020-07-03-PV-Conseil-municipal",
+   "1653860074-1592580700-CR-Conseil-Municipal-8-juin",
+   "1653859925-2020-07-31-PV-Conseil-municipal",
+   "1653859896-2020-10-23-PV-Conseil-municipal",
+   "1653860108-1591090340-Compte-rendu-Laveissiere-25-05-2020",
+   "1679744720-1653859546-2021-11-26-PV-Conseil-municipal",
+   "1679742300-1667933599-2022-06-10-PV-Conseil-municipal",
+   "1703623692-2023-11-24-PV-Conseil-municipal",
+   "1700988370-2023-10-20-PV-Conseil-municipal",
+   "1732958453-2024-09-27-PV-Conseil-municipal",
+   "1727509966-2024-07-12-PV-Conseil-municipal",
+   "1795200320-Proces-verbal-seance-du-25-septembre",
+   "1784911422-Proces-verbal-seance-du-05-juin",
+   "1777616620-Proces-verbal-seance-du-21-mars"
+  ]
+ },
+ "15108": {
+  "site": "https://www.valdarcomie.fr/",
+  "pages": [
+   "https://www.valdarcomie.fr/-deliberations-conseil-municipal",
+   "https://www.valdarcomie.fr/deliberation-2026"
+  ],
+  "quoi": [
+   "les délibérations du conseil",
+   "les délibérations de 2026"
+  ]
+ },
+ "15123": {
+  "site": "https://www.meallet.fr/",
+  "pages": [
+   "https://www.meallet.fr/les-comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(NOTE-SYNTHESE))[^/]*$",
+  "sansLien": [
+   "COMPTE-RENDU-CM-DU-29-JUIN-2021",
+   "COMPTE-RENDU-CM-du-18-OCTOBRE-2024",
+   "COMPTE-RENDU-CM-du-09-AOUT-2023"
+  ]
+ },
+ "15127": {
+  "site": "https://www.molompize.fr/",
+  "pages": [
+   "https://www.molompize.fr/deliberations---proces-verbaux",
+   "https://www.molompize.fr/comptes-rendus-des-conseils-municipaux"
+  ],
+  "quoi": [
+   "les listes des délibérations et procès-verbaux",
+   "les comptes rendus jusqu’en 2022"
+  ],
+  "sansLien": [
+   "1701070911-PV-du-15-mai-2023-adopte",
+   "1773675600-PV-du-Lundi-8-decembre-2025-adopte",
+   "1734524745-PV-du-Vendredi-25-octobre-2024-adopte",
+   "1723032845-PV-du-Vendredi-1er-Mai-2024-adopte",
+   "1714380229-2024-1-PV-CM-du-Vendredi-23-Fevrier-2024-adopte",
+   "1765534952-PV-du-Lundi-3-Novembre-2025-adopte",
+   "1746620496-PV-du-vendredi-21-mars-2025-adopte"
+  ]
+ },
+ "15134": {
+  "site": "http://www.montsalvy.fr/",
+  "pages": [
+   "http://www.montsalvy.fr/liste-des-deliberations"
+  ],
+  "quoi": [
+   "les listes des délibérations"
+  ]
+ },
+ "15141": {
+  "site": "https://www.neussarguesmoissac.fr/",
+  "pages": [
+   "https://www.neussarguesmoissac.fr/conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ],
+  "sansLien": [
+   "1765214529-Compte-rendu-CM-du-24-avril-2025"
+  ]
+ },
+ "15142": {
+  "site": "https://www.neuveglisesurtruyere.fr/",
+  "pages": [
+   "https://www.neuveglisesurtruyere.fr/compte-rendus-du-conseil-neuveglisesurtruyere-nouvelle-commune"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1680857811-Compte-rendu-conseil-municipal-du-23-03-2023"
+  ]
+ },
+ "15153": {
+  "site": "https://www.pleaux.fr/",
+  "pages": [
+   "https://www.pleaux.fr/deliberations-a-compter-du-3-juillet-2020/"
+  ],
+  "quoi": [
+   "les délibérations et comptes rendus depuis juillet 2020"
+  ],
+  "garder": "/(?![^/]*([Aa]nnexe))[^/]*$",
+  "sansLien": [
+   "Deliberations-du-03-07-2020",
+   "17-Deliberations_du_29.09.2021-1",
+   "18-20211201_Deliberations-1",
+   "20220620-Deliberations"
+  ]
+ },
+ "15157": {
+  "site": "https://ecovillagequezac.fr/",
+  "pages": [
+   "https://ecovillagequezac.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Conseil-Municipal-du-28.11.2025",
+   "Conseil-Municipal-du-18.09.2025",
+   "Conseil-Municipal-19.12.2026",
+   "2026.06.05_Proces-Verbal-1"
+  ]
+ },
+ "15162": {
+  "site": "https://www.ville-riom-es-montagnes.fr/",
+  "pages": [
+   "https://www.ville-riom-es-montagnes.fr/les-comptes-rendus-riom-es-montagnes"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(budget|rapports-cm))[^/]*$",
+  "sansLien": [
+   "1774616925-pv-cm-du-5-mars-2026",
+   "1773135199-pv-cm-12-fev-2026",
+   "1793096750-pv-cm-du-30-juin-2026",
+   "1781850192-pv-cm-du-28-avril-26",
+   "1771505706-pv-cm-4-dec-2025",
+   "1761292706-pv-cm-du-3-juillet-25-1",
+   "1765969309-pv-cm-du-16-oct-25",
+   "1713362471-pv-cm-du-8-fevrier-2024",
+   "1744970589-pv-cm-du-20-FEV-2025"
+  ]
+ },
+ "15163": {
+  "site": "https://www.roannes-saint-mary.fr/",
+  "pages": [
+   "https://www.roannes-saint-mary.fr/comptes-rendus-deliberations-mairie-roannes-st-mary"
+  ],
+  "quoi": [
+   "les comptes rendus et délibérations du conseil"
+  ],
+  "garder": "/(?![^/]*([Nn]ote de synth))[^/]*$",
+  "sansLien": [
+   "1773563887-Archivees-complet_Juin2016",
+   "1781196729-2-SEANCE-DU-21-MARS-2026",
+   "1782492879-5-SEANCE-DU-05-JUIN-2026-21H00"
+  ]
+ },
+ "15166": {
+  "site": "https://www.roumegoux.fr/",
+  "pages": [
+   "https://www.roumegoux.fr/compte-rendus-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1695840315-seance-du-22-mars-2023",
+   "1695839723-seance-du-7-septembre-2022",
+   "1664191156-seance-du-27-mai-2020",
+   "1664191210-seance-du-14-octobre-2020",
+   "1664191123-seance-du-9-septembre-2020",
+   "1695840416-seance-du-2-aout-2023",
+   "1664191734-seance-du-3--juin-2021",
+   "1664191454-seance-du-14-juin-2022",
+   "1664192070-seance-du-28-avril-2021",
+   "1664191982-seance-du-13-septembre--2021",
+   "1664191236-seance-du-9-decembre--2020",
+   "1664191164-seance-du-27-fevrier-2020",
+   "1664191131-seance-du-10-juillet-2020"
+  ]
+ },
+ "15169": {
+  "site": "http://www.saignes15.fr/",
+  "pages": [
+   "https://saignes15.fr/document-category/comptes-rendus-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*Bulletin)[^/]*$",
+  "sansLien": [
+   "compte-rendu-24-05-22",
+   "CM-27-02-25",
+   "CR-25-06-19",
+   "20260323114105722",
+   "20260506"
+  ]
+ },
+ "15181": {
+  "site": "https://www.saintconstant-fournoules.fr/",
+  "pages": [
+   "https://www.saintconstant-fournoules.fr/seances-conseil-compte-rendu-mairie-15-cantal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1732525942-20241125_092538",
+   "1726825207-CM_06_09_2024",
+   "1764660603-CM_14_11_2025",
+   "1704881914-20231221_114521",
+   "1702540957-PV_CM_24032023",
+   "1702540914-PV_CM_21072023",
+   "1757591567-CM_05_09_2025"
+  ]
+ },
+ "15200": {
+  "site": "https://www.saint-martin-cantales.fr/",
+  "pages": [
+   "https://www.saint-martin-cantales.fr/compte-rendu-du-conseil-saint-martin-cantales-cantal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1677158653-PROCES-VERBAL-CM-13-NOV-22",
+   "1680876116-DELIBERATIONS-CM-02-AVRIL-23",
+   "1685434155-PV-CM-DU-O2-AVRIL-23",
+   "1719929198-PV-S-14-AV-24",
+   "1732894106-PV-SEANCE-DU-16-OCT-24",
+   "1780684218-St-Martin-Cantales_PV-designation-delegues-et-suppleants-en-vue-de-lelection-des-senateurs",
+   "1794228046-CM-du-4-novembre-2026",
+   "1751377300-CM-02-JUIN-2025",
+   "1754317957-PV-DU-CM-DU-02-JUIN-2025"
+  ]
+ },
+ "15205": {
+  "site": "https://www.saintpauldesalers.fr/",
+  "pages": [
+   "https://www.saintpauldesalers.fr/les-comptes-rendus-du-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15233": {
+  "site": "https://www.teissieresdecornet.fr/",
+  "pages": [
+   "https://www.teissieresdecornet.fr/les-bulletins-municipaux-et-les-comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*([Bb]ulletin))[^/]*$",
+  "sansLien": [
+   "1794993568-CR-Conseil-municipal-10-NOVEMBRE-2026.docx",
+   "1638198139-Compte-rendu-de-la-reunion-du-Conseil-Municipal-du-13-avril-2021",
+   "1638198117-CR-CONSEIL-MUNICIPAL",
+   "1638197939-COMPTE-RENDU",
+   "1638197907-PV-Senatoriales",
+   "1717755262-Compte-rendu-du-Conseil-Municipal-du-12.09.2023-20h",
+   "1630676545-3--Seance-du-14-mai-2019"
+  ]
+ },
+ "15240": {
+  "site": "https://www.tremouille.fr/",
+  "pages": [
+   "https://www.tremouille.fr/compte-rendu-conseils-municipal-15-cantal-auvergne"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15243": {
+  "site": "https://www.trizac.fr/",
+  "pages": [
+   "https://www.trizac.fr/comptes-rendus-des-conseils"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!(1754375984|1754376897|1774258763)-)(?![^/]*(annexe|intervention))[^/]*$",
+  "sansLien": [
+   "1741855519-PV-du-210225_20250311102526",
+   "1790242729-Pv-du-18-mai-2026"
+  ]
+ },
+ "15259": {
+  "site": "http://www.vieillespesse.fr/",
+  "pages": [
+   "http://www.vieillespesse.fr/comptes-rendus"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1778576507-cm-7-03-2025",
+   "1778576476-delib--7-03-2025",
+   "1778576177-delib-12-12-2025",
+   "1778576363-delib-18-07-2025"
+  ]
+ },
+ "15264": {
+  "site": "https://www.commune-vitrac-cantal.fr/",
+  "pages": [
+   "https://www.commune-vitrac-cantal.fr/documents/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!CCAS)(?=[^/]*([Ss]eance|[Cc][Mm]-|conseil-municipal|23--juin))[^/]*$",
+  "sansLien": [
+   "CM-Vitrac-23-et-30-juin-2020",
+   "CM-Vitrac-10-et-21-juillet-2020",
+   "cm-vitrac-12-septembre-2022",
+   "seance-du-23-fevrier-2021-1",
+   "seance-du-16-mars-2021",
+   "conseil-municipal-8-sept-2020",
+   "cm-vitrac-17-novembre-2020",
+   "cm-vitrac-12-janvier-2021",
+   "cm-vitrac-08-et-13-octobre-2020-1",
+   "seance-du-17-janvier-2023",
+   "seance-du-13-decembre-2022",
+   "cm-vitrac-20-fevrier-2023",
+   "cm-vitrac-14-novembre-2022",
+   "cm-vitrac-9-septembre-2021",
+   "seance-du-9-mars-2022",
+   "seance-du-3-mai-2022",
+   "seance-du-28-mars-2022",
+   "cm-vitrac-5-janvier-2022",
+   "cm-vitrac-23-novembre-2021",
+   "seance-du-9-octobre-2023",
+   "seance-du-11-septembre-2023",
+   "cm-vitrac-7-novembre-2023",
+   "cm-vitrac-6-juin-2023",
+   "seance-du-5-juin-2024",
+   "seance-du-19-decembre-2023",
+   "cm-vitrac-13-fevrier-2024",
+   "seance-du-15-octobre-2024",
+   "seance-du-10-septembre-20242",
+   "seance-du-14-octobre-2025-1",
+   "seance-du-26-novembre-2024",
+   "seance-du-25-novembre-2025",
+   "seance-du-7-janvier-2025-1",
+   "seance-du-18-fevrier-20251",
+   "23--juin-2026",
+   "seance-du-12-mai-2026"
+  ]
+ },
+ "15268": {
+  "site": "https://www.lerouget-pers.fr/",
+  "pages": [
+   "https://www.lerouget-pers.fr/comptes-rendus-conseil"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1750227229-2024-07-16",
+   "1779895640-PV_CM20260408"
+  ]
+ },
  "18001": {
   "site": "https://www.acheres18.fr/",
   "pages": [
@@ -13741,6 +14341,20 @@
    "231127-CR-CM",
    "231023-CR-CM",
    "PV-DU-26-08-24"
+  ]
+ },
+ "71306": {
+  "site": "https://www.montceaulesmines.fr/",
+  "pages": [
+   "https://www.saas-legalview.fr/public/legalview/mairie-de-montceau-les-mines/theme/638e117df8154713768d0ba5"
+  ],
+  "quoi": [
+   "les procès-verbaux, comptes rendus et listes du conseil, sur LegalView"
+  ],
+  "garder": "\\b(CR|PV|compte.?rendu|proc[eè]s.?verbal|liste|DEL\\d{4}-\\d+)\\b|^conseil municipal du ",
+  "note": "LegalView n'a pas de robots.txt ; `garder` se lit sur le titre du document ; ordres du jour, convocations et maquettes budgétaires laissés",
+  "sansLien": [
+   "file"
   ]
  },
  "71316": {

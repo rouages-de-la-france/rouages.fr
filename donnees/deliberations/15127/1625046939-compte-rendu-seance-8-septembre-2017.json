@@ -1,0 +1,79 @@
+{
+  "id": "1625046939-compte-rendu-seance-8-septembre-2017",
+  "url": "https://www.molompize.fr/userfile/fichier-telechargement/1625046939-Compte-rendu-seance-8-septembre-2017.pdf",
+  "sha256": "7cf43a18e117c8339e800716784e2d366aa3f12666de2e2df140ae1614bf3119",
+  "nature": "liste",
+  "seance": "2017-09-08",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2017/3-1",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2017/3-2",
+      "objet": "Budget COMMUNE – DM 1 Transfert 4500 € du 2115-ONA sur l’OP-61 Cour de la mairie",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        1,
+        1
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2017/3-3",
+      "objet": "Aurouze/Dde achat domaine public Pas de prise de décision sans visite sur site",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2017/3-4",
+      "objet": "Aurouze/Aménagement du village Dde de subvention DETR et Dde de subvention à la Région",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2017/3-5",
+      "objet": "Budget COMMUNE – DM 2 Transfert 6200 € du 2115-ONA sur l’OP-57 Chemin piétonnier",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2017/3-6",
+      "objet": "Remise gracieuse à ORANGE de 47,22 € somme en compte depuis 2014",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2017/3-1 : porte sur une personne, compté sans objet ni résumé",
+    "2017/3-1 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2017/3-3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2017/3-4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2017/3-5 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2017/3-6 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "1638197958-compte-rendu",
+  "url": "https://www.teissieresdecornet.fr/userfile/fichier-telechargement/1638197958-COMPTE-RENDU.pdf",
+  "sha256": "c37c4a5cdbad4649b10083b2e6efc66b5d377a8f94a99a689b70ab5e67ec7e33",
+  "nature": "proces-verbal",
+  "seance": "2020-11-03",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "I",
+      "objet": "TRAVAUX CORNET",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "II",
+      "objet": "INVESTISSEMENTS 2021 a) MENUISERIES",
+      "famille": 0,
+      "resume": "Le conseil porte son choix sur des menuiseries en bois/alu pour le bâtiment communal.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "II",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "III",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "I : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "II : porte sur une personne, compté sans objet ni résumé",
+    "III : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

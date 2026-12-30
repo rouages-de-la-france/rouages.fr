@@ -1,0 +1,64 @@
+{
+  "id": "69df53c8353d8ff8798d05ad",
+  "url": "https://www.saas-legalview.fr/api/public/legalview/doc/69df53c8353d8ff8798d05ad/file",
+  "sha256": "dc94b354bcedb42be5dbcd66eeae1b030a062bb7338b4419192c4ae9efbe6b16",
+  "nature": "proces-verbal",
+  "seance": "2026-03-27",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 13,
+  "deliberations": [
+    {
+      "numero": "5",
+      "objet": "Détermination du nombre des adjoints",
+      "famille": 4,
+      "resume": "Le conseil décide de créer neuf postes d'adjoints.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 7
+    },
+    {
+      "numero": "8",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 9
+    },
+    {
+      "numero": "9",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 10
+    },
+    {
+      "numero": "10",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 11
+    },
+    {
+      "numero": "11",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 12
+    }
+  ],
+  "ecartes": [
+    "8 : porte sur une personne, compté sans objet ni résumé",
+    "9 : porte sur une personne, compté sans objet ni résumé",
+    "10 : porte sur une personne, compté sans objet ni résumé",
+    "11 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
