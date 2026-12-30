@@ -305,6 +305,16 @@ ok(
   "une pièce jointe de Neopse se reconnaît aussi au texte de son lien",
 );
 {
+  const [u] = pdfsDe('<a data-downloadurl="https://www.aurillac.fr/download/pvcm-19062025/?wpdmdl=138105&refresh=6b34fa835b77c">Télécharger</a>', 'https://www.aurillac.fr/');
+  const media = '<a class="cab-SlideshowItem-title" href="/fr/media/cr-cm-4-mars-2021/">CR</a>';
+  const [m] = pdfsDe(media, 'https://www.arpajonsurcere.com/');
+  ok(
+    u === 'https://www.aurillac.fr/download/pvcm-19062025/?wpdmdl=138105' && idDe(u) === 'pvcm-19062025' &&
+      idDe(m) === 'cr-cm-4-mars-2021' && pdfsDe(media.replace('cab-SlideshowItem', 'x'), 'https://www.exemple.fr/').length === 0,
+    'un PDF dont l’adresse finit par une barre (Aurillac, Arpajon-sur-Cère) garde son nom, sans le jeton de visite',
+  );
+}
+{
   const page = 'https://www.saas-legalview.fr/public/legalview/mairie-x/theme/638e117df8154713768d0ba5';
   const lu = themeLegalView('{"documents":[{"_id":"69dd","title":"CR CM","documentType":"pdf"},{"_id":"70aa","title":"Vidéo","documentType":"mp4"}],"subThemes":[{"_id":"6b11","documentCount":2},{"_id":"6b12","documentCount":0}]}', page);
   ok(

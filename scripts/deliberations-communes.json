@@ -995,6 +995,36 @@
    "les comptes rendus du conseil"
   ]
  },
+ "15012": {
+  "site": "https://www.arpajonsurcere.com/fr/",
+  "pages": [
+   "https://www.arpajonsurcere.com/fr/comptes-rendus-des-conseil-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/fr/media/(?!reglement)"
+ },
+ "15014": {
+  "site": "https://www.aurillac.fr/",
+  "pages": [
+   "https://www.aurillac.fr/pv-cm/",
+   "https://www.aurillac.fr/pv-cm/?cp=2",
+   "https://www.aurillac.fr/pv-cm/?cp=3",
+   "https://www.aurillac.fr/pv-cm/?cp=4",
+   "https://www.aurillac.fr/pv-cm/?cp=5",
+   "https://www.aurillac.fr/pv-cm/?cp=6"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les procès-verbaux du conseil, page 2",
+   "les procès-verbaux du conseil, page 3",
+   "les procès-verbaux du conseil, page 4",
+   "les procès-verbaux du conseil, page 5",
+   "les procès-verbaux du conseil, page 6"
+  ],
+  "note": "la page des délibérations redonne, en images, celles des procès-verbaux : non lue"
+ },
  "15021": {
   "site": "https://commune-boisset-cantal.fr/",
   "pages": [
@@ -1052,6 +1082,17 @@
    "les délibérations du conseil",
    "les délibérations de 2026"
   ]
+ },
+ "15119": {
+  "site": "https://www.massiac.fr/",
+  "pages": [
+   "https://massiac.fr/vie-municipale/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "fiches": "^/(proces-verbal-|compte-rendu|cm-|\\d+-2/)",
+  "note": "une page par séance, avec son procès-verbal"
  },
  "15123": {
   "site": "https://www.meallet.fr/",

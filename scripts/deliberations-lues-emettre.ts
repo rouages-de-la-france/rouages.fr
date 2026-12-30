@@ -701,6 +701,10 @@ export function pdfsDe(html: string, base: string): string[] {
   for (const m of html.matchAll(/<a\s[^>]*href="(https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*data-type="PDF"/gi)) vus.add(m[1]);
   // Le site des Aix-d'Angillon (« document-315.html ») et une présentation plus récente de Neopse ne disent « (PDF … » que dans le texte du lien.
   for (const m of html.matchAll(/<a\s[^>]*href="(document-\d+\.html|https:\/\/api\.neopse\.com\/rest\/site\/files\/download\/\d+)"[^>]*>((?:(?!<\/a>)[\s\S]){0,600})<\/a>/gi)) if (/\(PDF\s/i.test(m[2])) vus.add(new URL(m[1], base).toString());
+  // WordPress Download Manager (Aurillac) : le numéro suffit à l'adresse, `refresh` change à chaque visite.
+  for (const m of html.matchAll(/data-downloadurl="(https:\/\/[^"?]+\/download\/[^"?/]+\/)\?wpdmdl=(\d+)/gi)) vus.add(`${m[1]}?wpdmdl=${m[2]}`);
+  // Le site d'Arpajon-sur-Cère sert ses PDF sous « /fr/media/<nom>/ » ; `garder` y choisit les comptes rendus.
+  if (/cab-SlideshowItem/.test(html)) for (const m of html.matchAll(/href="(\/fr\/media\/[^"/?#]+\/)"/gi)) vus.add(new URL(m[1], base).toString());
   return [...vus];
 }
 
@@ -752,8 +756,8 @@ export function accentsDecomposes(url: string): string {
 
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
-  // LegalView range tous ses PDF sous « …/doc/<identifiant>/file ».
-  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
+  // LegalView range tous ses PDF sous « …/doc/<identifiant>/file » ; Aurillac et Arpajon-sur-Cère finissent l'adresse par une barre.
+  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').replace(/^(\/download\/[^/]+|\/fr\/media\/[^/]+)\/$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
   const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
   const suffixe = SUFFIXES.get(url);
   return suffixe ? `${base}-${suffixe}` : base;
