@@ -505,6 +505,13 @@ export function historique(
   return [avant.map((y) => y.date).sort()[0], avant.length];
 }
 
+/** Le nombre de marchés récents qu'a écrits la collecte précédente, dans `attributions.json` ; zéro sans elle. */
+export function recentsPrecedents(sortie?: string): number {
+  const chemin = sortie && join(sortie, 'attributions.json');
+  if (!chemin || !existsSync(chemin)) return 0;
+  return (JSON.parse(readFileSync(chemin, 'utf8')) as { m?: unknown[] }).m?.length ?? 0;
+}
+
 export async function collecterMarches(
   json: <T>(url: string) => Promise<T>,
   sirensSuivis: Set<string>,
@@ -719,6 +726,19 @@ export async function collecterMarches(
       `${nEcheances.toLocaleString('fr-FR')} à échéance prévisible ` +
       `de ${fenetre[0]} à ${fenetre[1]} et ${nRecents.toLocaleString('fr-FR')} notifiés depuis le ${recentsDepuis}.`,
   );
+  // Le ministère recharge parfois le jeu, et l'export n'en rend alors qu'une
+  // partie sans erreur : le 28 décembre 2026, 31 123 marchés au lieu de
+  // 720 000, et presque tous avaient disparu du site. Deux collectes se
+  // suivent sur la même fenêtre de trois mois : si la nouvelle y compte moins
+  // de la moitié de la précédente, la source est incomplète.
+  const avant = recentsPrecedents(sortie);
+  if (nRecents < avant / 2) {
+    return indisponible(
+      dire,
+      `Marchés publics : la source est incomplète, ${nRecents.toLocaleString('fr-FR')} marchés récents contre ` +
+        `${avant.toLocaleString('fr-FR')} à la collecte précédente.`,
+    );
+  }
   const sirets = new Map<string, string>();
   for (const [siren, c] of parSiret) sirets.set(siren, [...c].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0]);
 
