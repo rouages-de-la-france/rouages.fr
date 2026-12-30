@@ -1065,6 +1065,16 @@
    "11-CONSEIL-MUNICIPAL-24-11-23"
   ]
  },
+ "15038": {
+  "site": "https://www.champs-marchal.org/",
+  "pages": [
+   "https://www.champs-marchal.org/conseil-municipal-commune-mairie-marchal-cantal-auvergne"
+  ],
+  "quoi": [
+   "les procès-verbaux, comptes rendus et délibérations"
+  ],
+  "garder": "/(?![^/]*(liste|Tableau-deliberations))(?!(1686918812-|1686918869-|1688810786-|1695745374-|1698072206-|1704187674-|1704187799-|1710145580-|1712827836-|1714400772-|1722615499-|1728056478-|1734529162-|1770038957-|1770039341-|1770039511-|1770039879-|1770040880-|1775810744-|1779117736-|1779118083-|1788165937-))[^/]*$"
+ },
  "15045": {
   "site": "https://www.chaudes-aigues.fr/",
   "pages": [
@@ -1128,6 +1138,34 @@
   ],
   "sansLien": [
    "1781102975-doc05185420260610164222-1"
+  ]
+ },
+ "15073": {
+  "site": "https://www.fridefont.fr/",
+  "pages": [
+   "https://www.fridefont.fr/comptes-rendus-budget-fridefont-cantal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "15089": {
+  "site": "http://www.ladinhac.fr/",
+  "pages": [
+   "http://www.ladinhac.fr/compte-rendus-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "^(?!.*/(12/Seance-du-10-octobre-2024\\.pdf|12/Seance-du-12-septembre-2024\\.pdf|07/Seance-du-26-mai-2025\\.pdf)$).*/(?![^/]*(listeacte))(?!(CR-CM-30\\.01\\.2024\\.pdf|CR-CM-29\\.02\\.2024-4\\.pdf|926a4193-33ed-4fb2-8003-19388f7b0e9a\\.pdf|CR-CM-05\\.04\\.2024\\.pdf|20240625_082838\\.pdf|44de3120-b19a-4b4b-8e10-50dabc7c802d\\.pdf|CR-CM-07\\.05\\.2024\\.pdf|CR-CM-19\\.06\\.2024\\.pdf|CR-CM-25\\.07\\.2024\\.pdf|Seance-du-25-juillet-2024\\.pdf|CR-CM-10\\.10\\.2024\\.pdf|CR-CM-12\\.09\\.2024\\.pdf|CR-CM-05\\.11\\.2024-1\\.pdf|Seance-du-5-novembre-2024-1\\.pdf|14\\.01\\.2025-1\\.pdf|20250116_122448\\.pdf|Liste-des-deliberations\\.pdf|24\\.02\\.2025\\.pdf|11\\.04\\.2025\\.pdf|24\\.03\\.2025\\.pdf|CR-CM-19\\.12\\.2024\\.pdf|03\\.07\\.2025\\.pdf|26\\.05\\.2025\\.pdf|Seance-du-3-juillet-2025\\.pdf|31\\.07\\.2025\\.pdf|CR-CM-2025\\.09\\.11\\.pdf|06\\.10\\.2025\\.pdf|18\\.12\\.2025\\.pdf|CR-17\\.11\\.2025\\.pdf|1\\.pdf|CR-CM-2026\\.01\\.13-1-2\\.pdf|CR-CM-12\\.03\\.2026\\.pdf|CR-CM-24\\.02\\.2026\\.pdf|1203\\.pdf|1301-1\\.pdf|2003\\.pdf|2402\\.pdf|Seance-du-27-juillet-2026\\.pdf|Seance-du-29-juin-2026\\.pdf|Seance-du-5-juin-2026\\.pdf|Liste-recap\\.pdf))[^/]*$"
+ },
+ "15090": {
+  "site": "https://www.lafeuillade-en-vezie.fr/",
+  "pages": [
+   "https://www.lafeuillade-en-vezie.fr/compte-rendu-des-reunions-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
   ]
  },
  "15092": {
@@ -1207,6 +1245,15 @@
    "1777616620-Proces-verbal-seance-du-21-mars"
   ]
  },
+ "15106": {
+  "site": "https://www.lieutades.fr/",
+  "pages": [
+   "https://www.lieutades.fr/deliberations-mairie-15-cantal"
+  ],
+  "quoi": [
+   "les délibérations"
+  ]
+ },
  "15108": {
   "site": "https://www.valdarcomie.fr/",
   "pages": [
@@ -1217,6 +1264,18 @@
    "les délibérations du conseil",
    "les délibérations de 2026"
   ]
+ },
+ "15114": {
+  "site": "http://www.marcenat15.fr/",
+  "pages": [
+   "https://www.marcenat15.fr/mairie-affichages/conseils-municipaux/",
+   "https://www.marcenat15.fr/mairie-affichages/archives-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus et procès-verbaux"
+  ],
+  "garder": "/(?![^/]*(liste|affichage|convoca|ordre\\+du|OduJ|delegation|invitation))(?!(reunion\\+conseil\\+municipal\\+18\\+11\\+2022\\.pdf|reunion\\+du\\+conseil\\+municipal\\+du\\+06\\+juin\\+2023\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+29\\+11\\+23\\.pdf|CONSEIL\\+MUNICIPAL\\+du\\+22\\+janvier\\+2025\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+le\\+25\\+03\\+25\\.pdf|REUNION\\+DU\\+CONSEIL\\+MUNICIPAL\\+23\\+05\\+25\\.pdf|CONSEIL\\+MUNICIPAL\\+10\\+sept\\+2025\\.pdf|reunion\\+du\\+CONSEIL\\+MUNICIPAL\\+du\\+9\\+mars\\+2026\\.pdf|ADOPTION\\+DU\\+PV\\+DU\\+CONSEIL\\+MUNICIPAL\\+DU\\+31\\+MARS\\+2026\\.pdf|compte\\+rendu\\+CONSEIL\\+MUNICIPAL\\+31\\+MARS\\+26\\.pdf|compte\\+rendu\\+de\\+la\\+seance\\+du\\+CM\\+du\\+23\\+avril\\+26-001\\.pdf|CONSEIL\\+MUNICIPAL\\+DU\\+05\\+JUIN\\+2026\\.pdf|COMPTE\\+RENDU\\+CM\\+05\\+06\\+AVEC\\+QUESTIONS\\+ET\\+INFOS\\+DIVERSES\\.pdf|compte\\+rendu\\+du\\+CONSEIL\\+MUNICIPAL\\+DU\\+07\\+JUILLET\\+2026\\.pdf|compte\\+rendu\\+de\\+la\\+reunion\\+du\\+Conseil\\+Municipal\\+du\\+25\\+septembre\\+2026\\.pdf))[^/]*$"
  },
  "15123": {
   "site": "https://www.meallet.fr/",
@@ -1253,6 +1312,16 @@
    "1746620496-PV-du-vendredi-21-mars-2025-adopte"
   ]
  },
+ "15133": {
+  "site": "http://mairiemontmurat.wixsite.com/montmurat",
+  "pages": [
+   "https://mairiemontmurat.wixsite.com/montmurat/le-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "/(?!(843429_1dad17669dc641018f7ff3c65c9a005f\\.pdf|843429_29e2fd8d48544cbfa290f9596eb21c4f\\.pdf|843429_40326bf7390548f5a0e9986423042b63\\.pdf|843429_53df58d751614c7a9fab4a95adb56316\\.pdf|843429_68d4750d421f48608ba6783c33275c8c\\.pdf|843429_7bce193e9c764e9abe2f0749a147f061\\.pdf|843429_92ed427ef9884bde8e46d9ed628cfd26\\.pdf|843429_a8a16e714c044388900dfdec038ea770\\.pdf|843429_d2e6082ed9234dcd90e5655f819aa384\\.pdf|843429_d64cc7f4d9f84163bbd3cccf9b1013a0\\.pdf|843429_f45b99b2dd864a58aec06fe81c719978\\.pdf|843429_f977563b3df7456fbda1d96209c5cd30\\.pdf))[^/]*$"
+ },
  "15134": {
   "site": "http://www.montsalvy.fr/",
   "pages": [
@@ -1286,6 +1355,16 @@
    "1680857811-Compte-rendu-conseil-municipal-du-23-03-2023"
   ]
  },
+ "15152": {
+  "site": "https://www.pierrefort.fr/",
+  "pages": [
+   "https://www.pierrefort.fr/les-deliberations-du-conseil-municipal"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "garder": "/(?!(1780920352-))[^/]*$"
+ },
  "15153": {
   "site": "https://www.pleaux.fr/",
   "pages": [
@@ -1300,6 +1379,15 @@
    "17-Deliberations_du_29.09.2021-1",
    "18-20211201_Deliberations-1",
    "20220620-Deliberations"
+  ]
+ },
+ "15156": {
+  "site": "https://www.communedeprunet15.fr/",
+  "pages": [
+   "https://www.communedeprunet15.fr/proces-verbaux-de-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
   ]
  },
  "15157": {
@@ -1412,6 +1500,16 @@
    "1757591567-CM_05_09_2025"
   ]
  },
+ "15191": {
+  "site": "https://www.saint-illide.fr/",
+  "pages": [
+   "https://www.saint-illide.fr/la-mairie/proces-verbaux"
+  ],
+  "quoi": [
+   "les procès-verbaux et listes des délibérations"
+  ],
+  "garder": "/(PV_|PROCES_|liste_)[^/]*$"
+ },
  "15200": {
   "site": "https://www.saint-martin-cantales.fr/",
   "pages": [
@@ -1432,6 +1530,16 @@
    "1754317957-PV-DU-CM-DU-02-JUIN-2025"
   ]
  },
+ "15202": {
+  "site": "https://www.saint-martin-valmeroux.fr/",
+  "pages": [
+   "https://www.saint-martin-valmeroux.fr/vos-demarches/publications-deliberations"
+  ],
+  "quoi": [
+   "les délibérations"
+  ],
+  "garder": "/deliberations[^/]*$"
+ },
  "15205": {
   "site": "https://www.saintpauldesalers.fr/",
   "pages": [
@@ -1439,6 +1547,15 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ]
+ },
+ "15224": {
+  "site": "https://www.lasegalassiere.fr/",
+  "pages": [
+   "https://www.lasegalassiere.fr/deliberations-conseil-municipal-mairie-15-cantal"
+  ],
+  "quoi": [
+   "les délibérations"
   ]
  },
  "15233": {
@@ -1481,6 +1598,15 @@
   "sansLien": [
    "1741855519-PV-du-210225_20250311102526",
    "1790242729-Pv-du-18-mai-2026"
+  ]
+ },
+ "15255": {
+  "site": "https://www.vezac.fr/fr/",
+  "pages": [
+   "https://www.vezac.fr/fr/les-deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
   ]
  },
  "15259": {
