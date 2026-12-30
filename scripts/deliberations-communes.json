@@ -1085,6 +1085,14 @@
   ],
   "garder": "/(?!(1667913261|1678813315|1683027462|1687933111|1698138577|1698308041|1698746876|1707154455|1713190445|1736925721|1742374618|1742374650|1744784502|1776418008|1776429084|1776429118|1776429187|1776429218|1776429254|1776429282|1776429311|1776429370|1776429601)-)[^/]*$",
   "sansLien": [
+   "1738845003-PV-du-Conseil-",
+   "1721032338-Proces-verbal-13-Mai-2024",
+   "1765396676-PV-DU04-11-2025",
+   "1765396760-PV-DU-25-11-2025",
+   "1762345671-PV-DU-13-10-2025-signe",
+   "1741766432-PV-du-7-janvier-2025",
+   "1713189134-PROCES-VERBAL-REUNION-du-01-FEVRIER-2024",
+   "1707154295-PV-DU-30112023",
    "1683027345-PV-REUNION-24-MARS-2023_compressed",
    "1670849527-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1",
    "1674568395-PV-02-DECEMBRE-2022_compressed"
@@ -1131,6 +1139,17 @@
   ],
   "garder": "/(?![^/]*SENATORIALES)[^/]*$",
   "sansLien": [
+   "1638889338-Deliberations-prises-le-15-novembre-2021",
+   "1671196513-deliberation-seance-12-decembre",
+   "1714732280-Delib-du-3-avril-2024",
+   "1726666629-DELIBERATIONS",
+   "1733819071-DELIBERATIONS-DU-02-DECEMBRE",
+   "1712306800-PROCES-VERBAL-DU-19-FEVRIER-2024",
+   "1726669441-PROCES-VERBAL",
+   "1744962883-DELIBERATIONS-DU-07-AVRIL",
+   "1758630236-DELIBERATIONS-DU-22-SEPTEMBRE-2025",
+   "1765892309-DELIBERATIONS-DU-15-DECEMBRE-2025",
+   "1760687966-PROCES-VERBAL-DU-22-SEPTEMBRE-2025",
    "1795700905-DELIBERATIONS-DU-20-NOVEMBRE"
   ]
  },
@@ -1220,6 +1239,15 @@
   "quoi": [
    "les listes des délibérations et procès-verbaux",
    "les comptes rendus jusqu’en 2022"
+  ],
+  "sansLien": [
+   "1701070911-PV-du-15-mai-2023-adopte",
+   "1773675600-PV-du-Lundi-8-decembre-2025-adopte",
+   "1734524745-PV-du-Vendredi-25-octobre-2024-adopte",
+   "1723032845-PV-du-Vendredi-1er-Mai-2024-adopte",
+   "1714380229-2024-1-PV-CM-du-Vendredi-23-Fevrier-2024-adopte",
+   "1765534952-PV-du-Lundi-3-Novembre-2025-adopte",
+   "1746620496-PV-du-vendredi-21-mars-2025-adopte"
   ]
  },
  "15134": {
@@ -1265,6 +1293,7 @@
   ],
   "garder": "/(?![^/]*([Aa]nnexe))[^/]*$",
   "sansLien": [
+   "Deliberations-du-03-07-2020",
    "17-Deliberations_du_29.09.2021-1",
    "18-20211201_Deliberations-1",
    "20220620-Deliberations"
