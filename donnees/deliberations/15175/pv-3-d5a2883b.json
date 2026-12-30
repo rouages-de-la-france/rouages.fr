@@ -1,0 +1,43 @@
+{
+  "id": "pv-3-d5a2883b",
+  "url": "https://www.saint-cernin.fr/images/PV/PV%203.pdf",
+  "sha256": "b64fcb41d8febab29a322364c2c3815803babaf8d55b2c756543ced8710276e0",
+  "nature": "proces-verbal",
+  "seance": "2025-03-28",
+  "lu": "2026-12-30",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "6",
+      "objet": "Délibération n°6 / Annuler",
+      "famille": -1,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_007_2025",
+      "objet": "FCS 2025/ TRANCHE DU BOURG RD 43",
+      "famille": 6,
+      "resume": "Le conseil adopte le projet d'aménagement de la tranche du bourg sur la RD43 et la voie communale (La Contie), estimé à 711 307.63 € HT, et autorise le maire à solliciter des subventions au titre de la DETR 2025 et du Fonds Cantal solidaire 2025.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "DE_008_2025",
+      "objet": "Convention CONSOCANTAL",
+      "famille": 7,
+      "resume": "Le conseil accepte de participer au projet CONSOCANTAL, en faveur des produits locaux dans la restauration collective, et autorise le maire à signer la convention avec le Conseil départemental et la Chambre d'agriculture.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "6 : résultat « retiree » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-cantal-mauriac
+  date: 2026-12-30
+  genre: donnees
+  titre: Mauriac, Ydes, Saint-Cernin et Saint-Georges, dans le Cantal
+  texte: >-
+    Leurs pages disent ce que le conseil municipal a voté, soit environ 1 700 délibérations de plus.
+    À Saint-Cernin, celles de 2020 et de 2021 manquent : leurs fichiers ne s’ouvrent plus sur le site de la
+    commune.
+  lien: /commune/15120
 - id: deliberations-cantal-suite
   date: 2026-12-30
   genre: donnees

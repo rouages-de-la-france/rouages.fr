@@ -470,6 +470,7 @@ ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')
 const signe = pdfsDe('<a href="https://cdn.website-editor.net/s/a/PV+1.pdf?Expires=1&amp;Signature=x~y__&amp;Key-Pair-Id=K">PV</a>', 'https://exemple.fr/');
 ok(signe.length === 1 && signe[0] === 'https://cdn.website-editor.net/s/a/PV+1.pdf' && adresseALire(signe[0]) === `${signe[0]}?Expires=1&Signature=x~y__&Key-Pair-Id=K`, 'une adresse signée s’ouvre avec sa signature, et garde son adresse nue pour identité');
 ok(sansLienDirect(signe[0]) && !sansLienDirect('https://exemple.fr/PV-1.pdf'), 'un document à adresse signée renvoie à la page de la commune');
+ok(adresseALire('https://www.saint-georges-cantal.fr/fs/Root/a-PV.pdf') === 'https://v-assets.cdnsw.com/fs/Root/a-PV.pdf' && !sansLienDirect('https://www.saint-georges-cantal.fr/fs/Root/a-PV.pdf'), 'un dossier redirigé se lit chez son hébergeur, et le lien affiché reste celui de la commune');
 const page = (titre: string) => new TextEncoder().encode(`<!DOCTYPE html><html><head><title>${titre}</title></head></html>`);
 ok(controleAntiRobots(page('One moment, please...')) && !controleAntiRobots(page('Comptes rendus du conseil')), 'une page de contrôle anti-robots, servie en 200, n’est pas prise pour une page sans document');
 ok(!robotsAbsent(new Error('https://www.molles.fr/robots.txt : 503')) && !robotsAbsent(new Error('fetch failed')), 'un robots.txt en 5xx ou injoignable n’est pas pris pour absent');
