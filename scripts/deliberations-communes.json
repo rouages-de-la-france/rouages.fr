@@ -1083,7 +1083,12 @@
    "les comptes rendus de 2023",
    "les comptes rendus de 2022"
   ],
-  "garder": "/(?!(1667913261|1678813315|1683027462|1687933111|1698138577|1698308041|1698746876|1707154455|1713190445|1736925721|1742374618|1742374650|1744784502|1776418008|1776429084|1776429118|1776429187|1776429218|1776429254|1776429282|1776429311|1776429370|1776429601)-)[^/]*$"
+  "garder": "/(?!(1667913261|1678813315|1683027462|1687933111|1698138577|1698308041|1698746876|1707154455|1713190445|1736925721|1742374618|1742374650|1744784502|1776418008|1776429084|1776429118|1776429187|1776429218|1776429254|1776429282|1776429311|1776429370|1776429601)-)[^/]*$",
+  "sansLien": [
+   "1683027345-PV-REUNION-24-MARS-2023_compressed",
+   "1670849527-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1",
+   "1674568395-PV-02-DECEMBRE-2022_compressed"
+  ]
  },
  "15069": {
   "site": "https://www.ferrieres-st-mary.com/",
@@ -1124,7 +1129,10 @@
    "les délibérations et procès-verbaux",
    "les comptes rendus et procès-verbaux"
   ],
-  "garder": "/(?![^/]*SENATORIALES)[^/]*$"
+  "garder": "/(?![^/]*SENATORIALES)[^/]*$",
+  "sansLien": [
+   "1795700905-DELIBERATIONS-DU-20-NOVEMBRE"
+  ]
  },
  "15094": {
   "site": "https://www.laroquebrou.fr/",
@@ -1148,7 +1156,23 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*([Cc]onvocation|1612167335))[^/]*$"
+  "garder": "/(?![^/]*([Cc]onvocation|1612167335))[^/]*$",
+  "sansLien": [
+   "1653860027-2020-07-03-PV-Conseil-municipal",
+   "1653860074-1592580700-CR-Conseil-Municipal-8-juin",
+   "1653859925-2020-07-31-PV-Conseil-municipal",
+   "1653859896-2020-10-23-PV-Conseil-municipal",
+   "1653860108-1591090340-Compte-rendu-Laveissiere-25-05-2020",
+   "1679744720-1653859546-2021-11-26-PV-Conseil-municipal",
+   "1679742300-1667933599-2022-06-10-PV-Conseil-municipal",
+   "1703623692-2023-11-24-PV-Conseil-municipal",
+   "1700988370-2023-10-20-PV-Conseil-municipal",
+   "1732958453-2024-09-27-PV-Conseil-municipal",
+   "1727509966-2024-07-12-PV-Conseil-municipal",
+   "1795200320-Proces-verbal-seance-du-25-septembre",
+   "1784911422-Proces-verbal-seance-du-05-juin",
+   "1777616620-Proces-verbal-seance-du-21-mars"
+  ]
  },
  "15108": {
   "site": "https://www.valdarcomie.fr/",
@@ -1239,7 +1263,12 @@
   "quoi": [
    "les délibérations et comptes rendus depuis juillet 2020"
   ],
-  "garder": "/(?![^/]*([Aa]nnexe))[^/]*$"
+  "garder": "/(?![^/]*([Aa]nnexe))[^/]*$",
+  "sansLien": [
+   "17-Deliberations_du_29.09.2021-1",
+   "18-20211201_Deliberations-1",
+   "20220620-Deliberations"
+  ]
  },
  "15157": {
   "site": "https://ecovillagequezac.fr/",
@@ -1324,7 +1353,14 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*Bulletin)[^/]*$"
+  "garder": "/(?![^/]*Bulletin)[^/]*$",
+  "sansLien": [
+   "compte-rendu-24-05-22",
+   "CM-27-02-25",
+   "CR-25-06-19",
+   "20260323114105722",
+   "20260506"
+  ]
  },
  "15181": {
   "site": "https://www.saintconstant-fournoules.fr/",
@@ -1353,6 +1389,9 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "1677158653-PROCES-VERBAL-CM-13-NOV-22",
+   "1680876116-DELIBERATIONS-CM-02-AVRIL-23",
+   "1685434155-PV-CM-DU-O2-AVRIL-23",
    "1719929198-PV-S-14-AV-24",
    "1732894106-PV-SEANCE-DU-16-OCT-24",
    "1780684218-St-Martin-Cantales_PV-designation-delegues-et-suppleants-en-vue-de-lelection-des-senateurs",
@@ -1406,7 +1445,11 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!(1754375984|1754376897|1774258763)-)(?![^/]*(annexe|intervention))[^/]*$"
+  "garder": "/(?!(1754375984|1754376897|1774258763)-)(?![^/]*(annexe|intervention))[^/]*$",
+  "sansLien": [
+   "1741855519-PV-du-210225_20250311102526",
+   "1790242729-Pv-du-18-mai-2026"
+  ]
  },
  "15259": {
   "site": "http://www.vieillespesse.fr/",
@@ -1431,7 +1474,44 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!CCAS)(?=[^/]*([Ss]eance|[Cc][Mm]-|conseil-municipal|23--juin))[^/]*$"
+  "garder": "/(?!CCAS)(?=[^/]*([Ss]eance|[Cc][Mm]-|conseil-municipal|23--juin))[^/]*$",
+  "sansLien": [
+   "CM-Vitrac-23-et-30-juin-2020",
+   "CM-Vitrac-10-et-21-juillet-2020",
+   "cm-vitrac-12-septembre-2022",
+   "seance-du-23-fevrier-2021-1",
+   "seance-du-16-mars-2021",
+   "conseil-municipal-8-sept-2020",
+   "cm-vitrac-17-novembre-2020",
+   "cm-vitrac-12-janvier-2021",
+   "cm-vitrac-08-et-13-octobre-2020-1",
+   "seance-du-17-janvier-2023",
+   "seance-du-13-decembre-2022",
+   "cm-vitrac-20-fevrier-2023",
+   "cm-vitrac-14-novembre-2022",
+   "cm-vitrac-9-septembre-2021",
+   "seance-du-9-mars-2022",
+   "seance-du-3-mai-2022",
+   "seance-du-28-mars-2022",
+   "cm-vitrac-5-janvier-2022",
+   "cm-vitrac-23-novembre-2021",
+   "seance-du-9-octobre-2023",
+   "seance-du-11-septembre-2023",
+   "cm-vitrac-7-novembre-2023",
+   "cm-vitrac-6-juin-2023",
+   "seance-du-5-juin-2024",
+   "seance-du-19-decembre-2023",
+   "cm-vitrac-13-fevrier-2024",
+   "seance-du-15-octobre-2024",
+   "seance-du-10-septembre-20242",
+   "seance-du-14-octobre-2025-1",
+   "seance-du-26-novembre-2024",
+   "seance-du-25-novembre-2025",
+   "seance-du-7-janvier-2025-1",
+   "seance-du-18-fevrier-20251",
+   "23--juin-2026",
+   "seance-du-12-mai-2026"
+  ]
  },
  "15268": {
   "site": "https://www.lerouget-pers.fr/",
@@ -1440,6 +1520,10 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1750227229-2024-07-16",
+   "1779895640-PV_CM20260408"
   ]
  },
  "18001": {
