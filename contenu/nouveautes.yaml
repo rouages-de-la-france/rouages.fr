@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-intitules-retrouves
+  date: 2026-12-31
+  genre: correction
+  titre: Plus de 3 600 délibérations retrouvent leur intitulé
+  texte: >-
+    Pour ne nommer aucun particulier, nous retirons les intitulés qui en citent un. Le contrôle se trompait souvent :
+    il prenait « nombre », « Nevers » ou « école Jean-Jaurès » pour des personnes. Il distingue mieux les deux, et
+    connaît maintenant le nom des élus de chaque commune.
+  lien: /commune/58194
 - id: deliberations-ardeche
   date: 2026-12-31
   genre: donnees

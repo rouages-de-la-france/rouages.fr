@@ -179,7 +179,7 @@
       "numero": "19",
       "objet": "",
       "famille": 1,
-      "resume": "",
+      "resume": "Le conseil émet un avis favorable au projet de plan de prévention des risques d’inondation du Gier, sous réserve de remarques sur la cote de crue et la zone commerciale.",
       "resultat": "adoptee",
       "voix": [
         29,
@@ -314,7 +314,6 @@
     "5 : porte sur une personne, compté sans objet ni résumé",
     "15 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
     "19 : l'intitulé nomme quelqu'un, retiré",
-    "19 : le résumé nomme quelqu'un, retiré",
     "31 : porte sur une personne, compté sans objet ni résumé",
     "33 : l'intitulé nomme quelqu'un, retiré"
   ]

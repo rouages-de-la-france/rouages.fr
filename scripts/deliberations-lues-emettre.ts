@@ -45,7 +45,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type Anthropic from '@anthropic-ai/sdk';
 import { z } from 'zod';
-import { nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
+import { estUnPrenomCourant, nommeUnePersonne, nommeUnParticulier } from '../src/modele/civilites.ts';
 import { appelerApi } from './client-anthropic.ts';
 import { ecrireParDepartement } from './par-departement.ts';
 import { FIN_LECTURE, lireSite, plier } from './raa-emettre.ts';
@@ -997,22 +997,52 @@ const aplatir = (s: string) =>
 /** Les chiffres d'un texte, groupes de milliers recollés : « 214 113,60 » → « 214113,60 ». */
 const chiffres = (s: string) => s.replace(/(\d)[\s  .](?=\d{3}\b)/g, '$1');
 
+/** Les mots de la langue courante, relevés en minuscules dans les délibérations lues (`mots-courants.json`). */
+const MOTS_COURANTS = new Set((JSON.parse(readFileSync(new URL('./mots-courants.json', import.meta.url), 'utf8')) as { m: string }).m.split(' '));
+/** Des prénoms que `estUnPrenomCourant` tient aussi pour des mots : à côté d'un nom, ce sont des prénoms. */
+const PRENOMS_MOTS = new Set('pierre claire rose noel olive marin marine florence mathieu cecile aime constant constance ange grace juste prosper victoire aurore fleur modeste fortune prudence blanche toussaint urbain paris'.split(' '));
+const prenom = (mot: string) => mot.split(/[\s-]+/).every((x) => estUnPrenomCourant(x) || PRENOMS_MOTS.has(plier(x)));
+
+/** Les communes du département, par leur premier mot : « Nevers » ou « Montceau », sur la ligne des présents, est la ville. */
+const lieuxDuDepartement = new Map<string, Set<string>>();
+export function lieuxDe(code: string): Set<string> {
+  const dep = code.slice(0, code.startsWith('97') ? 3 : 2);
+  if (!lieuxDuDepartement.has(dep)) {
+    const f = join(RACINE, 'public', 'territoires', 'index.json');
+    const { c: communes = [], deps = {} } = existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as { c?: [string, string, ...unknown[]][]; deps?: Record<string, string> }) : {};
+    lieuxDuDepartement.set(dep, new Set([...communes.filter(([c]) => c.startsWith(dep)).map(([, nom]) => nom), ...Object.values(deps)].map(plier).map((n) => (/^(?:l[ea]s?|saint|sainte)[ -]/.test(n) ? n : n.split(/[\s-]+/)[0])).filter((n) => !/\s/.test(n))));
+  }
+  return lieuxDuDepartement.get(dep)!;
+}
+
 /**
  * Les noms de personnes que le document porte, d'après la lecture de
- * Tesseract : les mots en capitales ou à majuscule qui suivent une civilité, et
- * ceux des lignes de présence. Plus les élus que le site connaît déjà. Un mot
- * du résumé qui en est un fait retirer le résumé.
+ * Tesseract, plus les élus que le site connaît déjà. Un mot de l'intitulé ou du
+ * résumé qui en est un les fait retirer.
+ *
+ * Deux degrés. **Sûr** : le mot suit une civilité, touche un prénom dans la
+ * liste des présents, ou est le nom d'un élu connu ; il reste, même s'il est
+ * aussi un mot de la langue (M. Petit). **Faible** : il est seulement sur une
+ * ligne de présence ou de pouvoir ; il tombe si c'est un mot courant, un
+ * prénom, ou une commune du département. « Nombre de présents : 12 » ou
+ * « Ville de Nevers » faisaient sans cela disparaître des intitulés sans nom.
  */
-export function nomsDu(texte: string, elus: string[]): Set<string> {
-  const noms = new Set<string>(elus.map(plier).filter((x) => x.length >= 3));
-  const mot = /[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]{2,}/g;
-  for (const m of texte.matchAll(/\b(?:M\.?|Mme|Mlle|Monsieur|Madame|Mademoiselle)\s+((?:[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]+[\s,]+){1,3})/g)) {
-    for (const n of m[1].match(mot) ?? []) for (const x of plier(n).split(' ')) noms.add(x);
-  }
+export function nomsDu(texte: string, elus: string[], lieux: Set<string> = new Set()): Set<string> {
+  const surs = new Set<string>();
+  const faibles = new Set<string>();
+  /** Range une suite de mots à majuscule de la même ligne : « Jean PETIT », « PETIT Jean », « Mme LE GOFF ». */
+  const ranger = (suite: string[], civilite: boolean) => {
+    suite.forEach((n, i) => {
+      const voisinPrenom = [suite[i - 1], suite[i + 1]].some((v) => v && prenom(v));
+      const estPrenom = prenom(n);
+      // « M. BERNARD », « BERNARD Paul » : le prénom est un nom de famille ; « M. Paul DURAND » : il ne l'est pas.
+      const sur = estPrenom ? (i === 0 && civilite && (!suite[1] || prenom(suite[1]))) || (voisinPrenom && n === n.toUpperCase()) : voisinPrenom || (i === 0 && civilite) || (civilite && i === 1 && suite[0].length <= 3);
+      for (const x of plier(n).split(/[\s-]+/)) if (x.length >= 3) (sur ? surs : faibles).add(x);
+    });
+  };
+  for (const m of texte.matchAll(/\b(?:M\.?|Mme|Mlle|Monsieur|Madame|Mademoiselle|MM\.?|MME|MLLE|MONSIEUR|MADAME)[ \t]*\n?[ \t]*((?:[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]+[ \t]*){1,3})/g)) ranger(m[1].trim().split(/[ \t]+/), true);
   // Une ligne de présence, et celles qui la suivent jusqu'à la ligne vide.
   let presence = false;
-  // Ce que ne porte qu'une ligne de pouvoir ou de secrétariat : moins sûr qu'une civilité ou une liste de présents.
-  const faibles = new Set<string>();
   // « Prime de pouvoir d'achat », « donne pouvoir au maire », « poste de secrétaire de mairie » ne nomment personne.
   const matiere = /pouvoirs?\s+(?:d.\s?achat|de police|(?:sp[ée]ciaux\s+)?(?:au|du|à|a)\s+(?:m\.?\s|monsieur\s|madame\s)?(?:le\s+|la\s+)?maire)|(?:donne|donnent|donner|d[ée]l[ée]gations?\s+de)\s+(?:tous?\s+)?pouvoirs?|secr[ée]taires?\s+(?:g[ée]n[ée]rale?s?\s+)?(?:de|des)\s+mairies?/i;
   for (const l of texte.split('\n')) {
@@ -1022,22 +1052,18 @@ export function nomsDu(texte: string, elus: string[]): Set<string> {
     if (/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = true;
     if (!presence && !seule) continue;
     if (seule && !/pr[ée]sents?\s*:|excus[ée]s?\s*:|absents?\s*:/i.test(l)) presence = false;
-    for (const n of l.match(mot) ?? [])
-      for (const x of plier(n).split(' ')) {
-        if (presence) faibles.delete(x);
-        else if (!noms.has(x)) faibles.add(x);
-        noms.add(x);
-      }
+    for (const s of l.match(/[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]+(?:[ \t]+[A-ZÀ-Ý][A-Za-zÀ-ÿ'-]+)*/g) ?? []) ranger(s.split(/[ \t]+/), false);
   }
-  // Un mot que le document écrit aussi en minuscules est un mot de la langue, si seule une ligne de pouvoir le porte.
+  // Un mot que le document écrit aussi en minuscules est un mot de la langue, si rien d'autre n'en fait un nom.
   const minuscules = new Set((texte.match(/(?<!\p{L})\p{Ll}[\p{L}-]{2,}/gu) ?? []).map(plier));
-  for (const x of faibles) if (minuscules.has(x)) noms.delete(x);
+  const connus = new Set(elus.map(plier).filter((x) => x.length >= 3));
+  const noms = new Set<string>([...connus, ...surs]);
+  for (const x of faibles) if (!MOTS_COURANTS.has(x) && !minuscules.has(x) && !prenom(x) && !lieux.has(x)) noms.add(x);
   // Les mots de la langue courante qu'une ligne de présence porte aussi.
   for (const commun of ['presents', 'present', 'excuse', 'excuses', 'absent', 'absents', 'secretaire', 'seance', 'pouvoir', 'monsieur', 'madame', 'maire', 'adjoint', 'adjointe', 'conseil', 'municipal', 'neant', 'votes', 'exprimes', 'procuration', 'donne', 'les', 'des']) noms.delete(commun);
-  // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
-  const connus = new Set(elus.map(plier));
   // Le vocabulaire des intitulés, qu'une colonne voisine de la liste des présents y fait entrer.
   for (const x of VOCABULAIRE) if (!connus.has(x)) noms.delete(x);
+  // Un mot que le document fait précéder d'un article n'est pas un nom de famille : « l'Allier », « la Prime », « au Centre ».
   for (const m of texte.matchAll(/(?<!\p{L})(?:l['’]|(?:la|les|au|aux) )(\p{Lu}[\p{L}-]{2,})/gu)) if (m[1] && !connus.has(plier(m[1]))) noms.delete(plier(m[1]));
   return noms;
 }
@@ -1049,21 +1075,54 @@ const VOCABULAIRE = (
   'decision delegation delegations deliberation deliberations demande demandes departement departemental depenses designation detr devis directeur division eau eclairage ecole ecoles effectifs elagage election emploi emplois energies entretien epci exceptionnelle exercice ' +
   'finances fixation fonds fonctionnement france general generale gestion groupement indemnites informations instauration investissement location mairie maintenance marche mise modification nomination ordre parcelle participation personnel plan pmr police poste pour prefet prefecture prime prise programme projet public ' +
   'questions rapport recettes recrutement redacteur regime reglement regional remplacement renouvellement restes resultat resultats revision rifseep rpqs sdis secretariat service services siel signature sivom social sps statuts subvention subventions syndicat tableau tarif tarifs taux taxe taxes terrain toutes transfert travaux ttc une urbanisme vente versement vidange virement voirie vote votes ' +
-  'allier auvergne bourbonnais forez loire montagne puy-de-dome rhone roannais'
+  'agedi alliade amo atsem axa axians batigere caf ccfe cdd cdc cee cfu cgct chu clect cnas cnp dexia dgd dgfip dsil edf enedis epf evolis fdaec feader fic fiphfp fsil grdf groupama hlm leader lfa lidl npnru opac opah payfip plu plui psmv qpv rdc rgpd rodp rpi sanofi scot sde siaep sieeen sieg sig sitiv smaf smeal spl sydel sydesl syder syme tdf vmc zac ' +
+  'allier alpes ardeche ardeches arnon arverne auvergne beaujolais berry boischaut bourbonnais bourgogne bresse cantal cher chatelguyon combraille combrailles creuse cotiere dombes forez gier jarez limagne livradois loire lyonnais montagne morge morvan nievre pilat puisaye forterre puy puy-de-dome rhone roannais sancerrois sancy saone sauldre semene sioule sologne velay vivarais volcans'
 ).split(' ');
 
 /**
  * Un lieu public garde le nom qu'on lui a donné en hommage : « avenue Jean Jaurès » ne nomme pas l'élu qui s'appelle
  * Jean. Ôte ces noms avant de chercher ceux des présents ; « la maison de », « la propriété de » n'y sont pas.
  */
+/** « Maison » n'y est pas : « préemption : maison Durand » nomme un particulier. */
+const MOTS_DE_LIEU = (() => {
+  const mots = "rue avenue boulevard place allée impasse chemin quai square pont parc stade gymnase école collège lycée musée médiathèque bibliothèque salle espace résidence centre foyer crèche piscine halle groupe site secteur quartier conservatoire usine association club mjc spl caf groupe\\ scolaire centre\\ social centre\\ sportif complexe\\ sportif".split(/(?<!\\) /).map((m) => m.replace('\\', ''));
+  const formes = mots.flatMap((m) => m.split(' ').length > 1 ? [m, m.replace(/(\p{L}+)/gu, '$1s')] : [m, `${m}s`]);
+  const sansAccent = (m: string) => m.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const casse = (m: string) => [m, m[0].toUpperCase() + m.slice(1), m.toUpperCase(), sansAccent(m).toUpperCase(), sansAccent(m[0]).toUpperCase() + m.slice(1)];
+  return [...new Set([...formes.flatMap(casse), 'Amis de', "Amis d'", 'amis de', "amis d'", 'AMIS DE'])].sort((a, b) => b.length - a.length).join('|');
+})();
+/** Jusqu'à trois mots de ce nom-là, sans enjamber un destinataire : « LOCATION SALLE A DURAND ». */
+const APRES_MOT_DE_LIEU = new RegExp(
+  `(?<!\\p{L})(${MOTS_DE_LIEU})(?: (?:maternelles?|élémentaires?|primaires?|publiques?|communale?s?|municipale?s?|polyvalente|MATERNELLES?|[ÉE]L[ÉE]MENTAIRES?|PRIMAIRES?|PUBLIQUES?|COMMUNALE?S?|MUNICIPALE?S?|POLYVALENTE))*(?: (?:du|de la|de|des|DU|DE LA|DE|DES))? ?[«"“]? ?(?!(?:A|À|AU|AUX|PAR|POUR|AVEC|ET|VENTE|CESSION)\\b)\\p{Lu}[\\p{L}'’-]*(?: (?!(?:A|À|AU|AUX|PAR|POUR|AVEC|ET|VENTE|CESSION)(?!\\p{L}))(?:(?:du|de|de la|DU|DE|DE LA) )?\\p{Lu}[\\p{L}'’-]*){0,2}`,
+  'gu',
+);
 const sansLieux = (t: string) =>
-  t.replace(
-    /(?<!\p{L})([Rr]ues?|[Aa]venues?|[Bb]oulevards?|[Pp]laces?|[Aa]llées?|[Ii]mpasses?|[Cc]hemins?|[Qq]uais?|[Ss]quares?|[Pp]onts?|[Pp]arcs?|[Ss]tades?|[Gg]ymnases?|[ÉéE]coles?|[Gg]roupes? scolaires?|[Cc]ollèges?|[Ll]ycées?|[Mm]usées?|[Mm]édiathèques?|[Bb]ibliothèques?|[Ss]alles?|[Ee]spaces?|[Rr]ésidences?|[Aa]mis d[eu])(?: (?:maternelle|élémentaire|primaire))?(?: (?:du|de la|de|des))? [«"]? ?\p{Lu}[\p{L}'’-]*(?: (?:(?:du|de|de la) )?\p{Lu}[\p{L}'’-]*){0,3}/gu,
-    '$1',
-  )
+  t.replace(APRES_MOT_DE_LIEU, '$1')
     // Une commune : « Saint Martin de Boisy », « la commune de Commentry », « communauté de communes du Pays d'Urfé ».
     .replace(/(?<!\p{L})(?:S(?:ain)?te?|SAINTE?|STE?)\.?[ -]\p{Lu}[\p{L}'’-]*(?: (?:de|des|du|d['’]) ?(?:la |l['’])?\p{Lu}[\p{L}'’-]*)?/gu, ' ')
     .replace(/(?<!\p{L})([Cc]ommunes?|[Cc]ommunauté de communes)(?: déléguée)?(?: du [Pp]ays)? (?:de |d['’]|du |des )(?:la |le |les |l['’])?\p{Lu}[\p{L}'’-]*(?: \p{Lu}[\p{L}'’-]*)?/gu, '$1');
+
+/** Devant un mot qui est aussi un mot de la langue, un prénom ou une commune, ce qui en fait le nom de quelqu'un : « vente PETIT », « consorts Roche ». */
+const DEVANT_NOM =
+  /(?<!\p{L})(?:m|mr|mme|consorts?|famille|[ée]poux|succession|indivision|h[ée]ritiers|propri[ée]t[ée]|propri[ée]taires?|vente|cession|[ée]change|acquisition|terrain|parcelles?|bail|locataire|affaire|contentieux|litige|dossier|demande|remboursement|mandat|d[ée]l[ée]gation|recrutement|indemnisation|contre|envers)\.? $/iu;
+
+/** Ce qui, dans un intitulé, nomme quelqu'un : une civilité, un particulier, ou les mots qui sont le nom d'un présent ou d'un élu. */
+export function pourquoiNomme(t: string, noms: Set<string>, lieux: Set<string> = new Set()): string[] {
+  if (nommeUnePersonne(t)) return ['civilité'];
+  if (nommeUnParticulier(t)) return ['particulier'];
+  const u = sansLieux(t);
+  return [...u.matchAll(/(?<![\p{L}])\p{Lu}[\p{L}-]{2,}/gu)]
+    .filter((m) => {
+      const x = aplatir(m[0]);
+      if (!noms.has(x)) return false;
+      const ambigu = MOTS_COURANTS.has(x) || lieux.has(x) || prenom(x);
+      if (!ambigu) return true;
+      const [avant, apres] = [u.slice(0, m.index), u.slice(m.index + m[0].length)];
+      // « loué à Martin » finit sur le nom ; « à Petit prix » continue, et « à Nevers » dit un lieu.
+      return DEVANT_NOM.test(avant) || (!lieux.has(x) && /(?<!\p{L})(?:à|a|et|par|pour|de) $/iu.test(avant) && !/^[ ’'-]?\p{L}/u.test(apres) && (prenom(x) || /(?<!\p{L})(?:à|par|pour) $/iu.test(avant)));
+    })
+    .map((m) => m[0]);
+}
 
 /**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
@@ -1073,6 +1132,7 @@ export function controler(
   lues: z.infer<typeof DelibDatee>[],
   pagesOcr: string[],
   noms: Set<string>,
+  lieux: Set<string> = new Set(),
 ): { deliberations: DelibLue[]; ecartes: string[] } {
   const texte = aplatir(chiffres(pagesOcr.join('\n')));
   const ecartes: string[] = [];
@@ -1086,8 +1146,7 @@ export function controler(
     restants.set(cle, n - 1);
     return true;
   };
-  const nommeQuelquun = (t: string) =>
-    nommeUnePersonne(t) || nommeUnParticulier(t) || (sansLieux(t).match(/(?<![\p{L}])\p{Lu}[\p{L}-]{2,}/gu) ?? []).some((m) => noms.has(aplatir(m)));
+  const nommeQuelquun = (t: string) => pourquoiNomme(t, noms, lieux).length > 0;
   const motsRetrouves = (t: string, seuil: number) => {
     const mots = aplatir(t).split(/[^a-z0-9]+/).filter((m) => m.length >= 4);
     return !mots.length || mots.filter((m) => texte.includes(m)).length / mots.length >= seuil;
@@ -1274,10 +1333,15 @@ export function anneeEnLettres(annee: number): string {
 }
 
 export function elusDe(code: string): string[] {
-  const f = join(RACINE, 'public', 'territoires', 'dep', `${code.slice(0, code.startsWith('97') ? 3 : 2)}-elus.json`);
-  if (!existsSync(f)) return [];
-  const d = JSON.parse(readFileSync(f, 'utf8')) as { c: Record<string, [string, string, ...unknown[]][]> };
-  return (d.c[code] ?? []).flatMap(([prenom, nom]) => [prenom, ...nom.split(/[\s-]+/)]);
+  const dep = code.slice(0, code.startsWith('97') ? 3 : 2);
+  const lire = (jeu: string) => {
+    const f = join(RACINE, 'public', 'territoires', 'dep', `${dep}-${jeu}.json`);
+    return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')) as { c?: Record<string, unknown> }).c?.[code] : undefined;
+  };
+  // `elus` : le maire, [prénom, nom, prise de fonction, année] ; `conseils` : les conseillers, [prénom, nom, année], et les adjoints, [fonction, prénom, nom, …]. Seuls les noms servent.
+  const maire = lire('elus') as string[] | undefined;
+  const conseil = lire('conseils') as { m?: string[][]; a?: string[][] } | undefined;
+  return [...new Set([maire?.[1], ...(conseil?.m ?? []).map((m) => m[1]), ...(conseil?.a ?? []).map((a) => a[2])].flatMap((nom) => (typeof nom === 'string' ? nom.split(/[\s-]+/) : [])).filter((x) => x.length >= 3))];
 }
 
 /**
@@ -1373,7 +1437,7 @@ export async function lireDocument(url: string, code: string, modele: string, di
   if (!lu) return null;
   const { r, cout } = lu;
   modele = lu.modele;
-  const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code)));
+  const { deliberations, ecartes } = controler(r.deliberations, pagesOcr, nomsDu(pagesOcr.join('\n'), elusDe(code), lieuxDe(code)), lieuxDe(code));
   const seance = seanceVerifiee(r.seance, pagesOcr) || (r.seance ? seanceVerifiee(r.seance, [entete(octets)]) : '') || (seanceDuNom(r.seance, url) ? r.seance : '');
   if (r.seance && !seance) ecartes.push(`date de séance ${r.seance} absente de la lecture de Tesseract, retirée`);
   dire(`  ${idDe(url)} : ${r.nature}, ${pagesOcr.length} pages, ${deliberations.length} délibérations, ${ecartes.length} retraits, ${cout.toFixed(3)} $.`);

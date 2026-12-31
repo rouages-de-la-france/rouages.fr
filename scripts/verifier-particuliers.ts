@@ -20,6 +20,10 @@ const NOMME: string[] = [
   'Vente d’un terrain via l’agent immobilier Sébastien INVENTÉ',
   'arrêté donnant délégation de signature à Pélagonie Fictivard',
   'Délégation du maire en matière d’état civil à Ombeline Supposée',
+  'Location de la salle à Jacques Fictivel',
+  'Rues et chemins : échange avec Odile Hypothèse',
+  'VENTE TERRAIN COMMUNAL – JACQUES FICTIVEL',
+  'Dossier au nom de Jacques Fictivel',
 ];
 const PAS_NOMME: string[] = [
   'Participation aux dépenses de fonctionnement de lécole publique Henri Matisse',
@@ -40,6 +44,16 @@ const PAS_NOMME: string[] = [
   'Extension de la délégation du Droit de Préemption Urbain au profit de Vitré Communauté',
   'Délégations du Conseil Municipal à Madame le Maire',
   'Délégation à Blavet Bellevue Océan Communauté',
+  'Rénovation des écoles Joliot-Curie et Jean Jaurès',
+  'Règlement intérieur du centre de loisirs « Jules Verne »',
+  'Avenant avec Léo Lagrange',
+  'Dénomination du stade « Jacques Fictivel »',
+  'Vente du tracteur John Deere',
+  'Subvention à l’Harmonie Municipale',
+  'ACQUISITION D’UN BIEN SANS MAITRE REVENANT A LA COMMUNE',
+  'RECRUTEMENT MAITRE NAGEUR SAUVETEUR',
+  'Budget général D.M. N° 2',
+  'Autorise Monsieur Le Maire à signer la convention',
 ];
 
 let erreurs = 0;

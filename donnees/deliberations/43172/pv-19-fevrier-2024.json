@@ -50,9 +50,9 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "REFACTURATION ACQUISITION DU CAMION A LA MAIRIE DE SAINT ANDRE EN VIVARAIS (convention)",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil approuve l'achat d'un camion à 21 157.79€ HT, avec une participation de la commune de Saint André en Vivarais.",
       "resultat": "unanimite",
       "voix": null,
       "page": 2
@@ -61,7 +61,7 @@
       "numero": "",
       "objet": "CONVENTION DE MISE A DISPOSITION DU CAMION COMMUNAL",
       "famille": 2,
-      "resume": "",
+      "resume": "Le conseil approuve la convention avec Saint André en Vivarais, qui paie 23.33% des frais d'achat et de fonctionnement du camion.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -95,7 +95,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "ELABORATION D’UN PLU SUR LA COMMUNE DE SAINT BONNET LE FROID",
       "famille": 1,
       "resume": "Le conseil prescrit l'élaboration d'un Plan Local d'Urbanisme sur l'ensemble du territoire communal.",
       "resultat": "unanimite",
@@ -122,10 +122,6 @@
     }
   ],
   "ecartes": [
-    "page 2 : l'intitulé nomme quelqu'un, retiré",
-    "page 2 : le résumé nomme quelqu'un, retiré",
-    "page 3 : le résumé nomme quelqu'un, retiré",
-    "page 5 : l'intitulé nomme quelqu'un, retiré",
     "page 6 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
   ]
 }

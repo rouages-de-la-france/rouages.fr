@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -367,6 +367,18 @@ ok(
   ok(!noms.has('exceptionnelle') && !noms.has('poste') && !noms.has('creation') && !noms.has('achat'), 'les mots d’un intitulé ne sont pas des noms');
   const garde = (objet: string) => controler([lu({ numero: '', objet, resume: '', pour: null, contre: null, abstention: null, resultat: 'non_indique' })], [`${texte}\n${objet}`], nomsDu(texte, ['Martin'])).deliberations[0].objet;
   ok(garde('Bâtiment de Saint Martin de Boisy') !== '' && garde('Terrain vendu à Martin') === '', 'une commune dont le nom est aussi celui d’un élu ne le nomme pas');
+}
+
+// Un nom sûr (civilité, prénom voisin, élu connu) reste un nom ; un mot courant, un prénom ou une commune ne l'est qu'avec un contexte de personne.
+{
+  const texte = 'Présents : Jean PETIT, ROCHETTE Anne, Mme Vasseur\nNombre de conseillers : 12, Ville de Nevers, Foncier\n\nLe nombre de voix.';
+  const lieux = new Set(['nevers']);
+  const noms = nomsDu(texte, ['Moulin'], lieux);
+  ok(['petit', 'rochette', 'vasseur', 'moulin'].every((n) => noms.has(n)) && !['nombre', 'nevers', 'foncier', 'jean', 'anne'].some((n) => noms.has(n)), 'une ligne de présence donne les noms, pas les mots qui les entourent');
+  const nomme = (t: string) => pourquoiNomme(t, noms, lieux).length > 0;
+  ok(['Vente PETIT, parcelle AB 12', 'Terrain vendu à Moulin', 'Préemption : maison Rochette', 'LOCATION SALLE A VASSEUR', 'Consorts Petit : échange'].every(nomme), 'un nom qui est aussi un mot reste retiré dans une vente ou devant un destinataire');
+  ok(!['Fixation du nombre d’adjoints', 'Achat de petit matériel : PETIT ÉQUIPEMENT', 'Théâtre municipal de Nevers', 'Rue du Moulin : éclairage', 'SUBVENTION AU COLLEGE JEAN MOULIN'].some(nomme), 'un intitulé sans personne est gardé, même si un élu porte un de ses mots');
+  ok(elusDe('03165').length > 3 && elusDe('03165').every((n) => n.length >= 3), 'les élus connus d’une commune sont lus par leur nom entier');
 }
 
 // Les numéros d'acte, sous toutes leurs formes.

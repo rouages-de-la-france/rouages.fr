@@ -164,9 +164,9 @@
     },
     {
       "numero": "7.4",
-      "objet": "",
+      "objet": "Révision allégée du PLU",
       "famille": 1,
-      "resume": "",
+      "resume": "Le conseil tire un bilan favorable de la concertation et arrête le projet de révision allégée du PLU, qui sera notifié pour avis aux personnes publiques associées.",
       "resultat": "adoptee",
       "voix": null,
       "page": 26
@@ -251,7 +251,7 @@
       "numero": "8.1",
       "objet": "Demandes de subventions– Rénovation des écoles Malraux",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil autorise le maire à demander à l'Etat des subventions au titre de la DETR/DSIL 2023 et du Fonds Vert, à hauteur de 700 000 €, pour la rénovation des écoles André Malraux, estimée à 2 800 000,00 € HT.",
       "resultat": "adoptee",
       "voix": null,
       "page": 31
@@ -278,9 +278,6 @@
   "ecartes": [
     "4.3 : porte sur une personne, compté sans objet ni résumé",
     "6.5 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "7.4 : l'intitulé nomme quelqu'un, retiré",
-    "7.4 : le résumé nomme quelqu'un, retiré",
-    "7.6 : porte sur une personne, compté sans objet ni résumé",
-    "8.1 : le résumé nomme quelqu'un, retiré"
+    "7.6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }
