@@ -1,0 +1,35 @@
+{
+  "id": "liste-delib-cm-du-08102026",
+  "url": "https://banne.fr/wp-content/uploads/2026/10/LISTE-DELIB-CM-DU-08102026.pdf",
+  "sha256": "3f9d835b6351b5a7ec1843becc7fc03d698198431b3d2d154aaf212578b64b9b",
+  "nature": "liste",
+  "seance": "2026-10-08",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Emprunt pour l'achat de la parcelle AB 188.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026_10_DB_02",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026_10_DB_01 : numéro absent de la lecture de Tesseract, retiré",
+    "2026_10_DB_02 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

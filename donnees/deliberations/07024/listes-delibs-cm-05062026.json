@@ -1,0 +1,55 @@
+{
+  "id": "listes-delibs-cm-05062026",
+  "url": "https://banne.fr/wp-content/uploads/2026/06/LISTES-DELIBS-CM-05062026.pdf",
+  "sha256": "511dfc8d960c16638069587144c08f8e02d198311e49806e45e62f8bf4fc5d6b",
+  "nature": "liste",
+  "seance": "2026-06-05",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026_06_DB_02",
+      "objet": "Fixation des durées d’amortissement des immobilisations de la Collectivité.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2026_06_DB_03",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "rejetee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "2026_06_DB_04",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2026_06_DB_01 : numéro absent de la lecture de Tesseract, retiré",
+    "2026_06_DB_01 : porte sur une personne, compté sans objet ni résumé",
+    "2026_06_DB_03 : porte sur une personne, compté sans objet ni résumé",
+    "2026_06_DB_04 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
