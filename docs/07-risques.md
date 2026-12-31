@@ -321,6 +321,27 @@ le nom seul est retiré**, avec la mention « nom retiré à sa demande ».
 Le retrait de la rubrique entière reste possible pour un conjoint, dont la
 HATVP masque déjà le nom, et pour une observation.
 
+**Le conseiller municipal qui demande le retrait de son nom (31 décembre
+2026).** La première demande d'un élu. Jusqu'ici, un conseiller sans fonction
+qui s'opposait disparaissait de la liste : la page annonçait un conseiller de
+moins. Son siège reste maintenant, sans son nom ni son année de naissance,
+avec la mention « nom retiré à sa demande ».
+
+- *Pourquoi le siège reste.* Le conseil compte ce conseiller, et la page le
+  compte aussi ; retirer la ligne donnerait un effectif faux.
+- *Pourquoi le nom part, alors que le mandat est public.* Le site s'y est
+  engagé auprès de tous ceux qu'il nomme, sans demander de motif
+  (`/signaler`, `CLAUDE.md`, condition 4). Le répertoire national des élus
+  reste la source, et la mairie dit qui siège.
+- *Ce qui change dans le code.* La ligne est vidée à l'ingestion
+  (`ligneConseiller`, `scripts/conseils-emettre.ts`) et passe en dernier : sa
+  place dans l'ordre alphabétique désignerait encore le nom. L'empreinte
+  reste celle des conseillers, un HMAC calculé avec la clé privée.
+- *Ce que la mention ne cache pas.* Qui compare la page au répertoire retrouve
+  le nom manquant.
+- *Ce qui ne change pas.* Un maire ou un adjoint se retire par sa fonction, et
+  sa ligne disparaît, comme avant.
+
 ### Les élus des départements, des régions et du Parlement (2 octobre 2026)
 
 Le répertoire national des élus publie aussi les conseillers départementaux,

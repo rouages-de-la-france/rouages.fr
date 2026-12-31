@@ -16,7 +16,7 @@ export function siegesCommunautaires(fiche: Fiche | null): Set<string> {
     [
       ...(fiche.maire && fiche.maireCc ? [`${fiche.maire.prenom} ${fiche.maire.nom}`] : []),
       ...fiche.adjoints.filter((x) => x.cc).map((x) => `${x.prenom} ${x.nom}`),
-      ...fiche.conseillers.filter((x) => x.cc).map((x) => `${x.prenom} ${x.nom}`),
+      ...fiche.conseillers.filter((x) => x.cc && x.nom).map((x) => `${x.prenom} ${x.nom}`),
     ].map(personne),
   );
 }
