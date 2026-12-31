@@ -718,30 +718,37 @@ export function pdfsDe(html: string, base: string): string[] {
 }
 
 const MOIS_ECRITS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
-/** « 2026-12-14 » pour « Délibérations du Conseil Municipal du 14 décembre 2026 » ; `''` sans date écrite en lettres. */
+/** « 2026-12-14 » pour « … du 14 décembre 2026 », « … du 14.12.2026 » ou « … du 14/12/2026 » ; `''` sans date complète. */
 function seanceEcrite(titre: string): string {
-  const m = titre.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().match(/\b(\d{1,2})(?:er)?\s+([a-z]+)\s+(20\d\d)\b/);
-  const mois = m ? MOIS_ECRITS.indexOf(m[2]) + 1 : 0;
-  return m && mois ? `${m[3]}-${String(mois).padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
+  const t = titre.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  const m = t.match(/\b(\d{1,2})(?:er)?\s+([a-z]+)\s+(20\d\d)\b/) ?? t.match(/\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b/);
+  if (!m) return '';
+  const mois = /^\d/.test(m[2]) ? Number(m[2]) : MOIS_ECRITS.indexOf(m[2]) + 1;
+  return mois >= 1 && mois <= 12 ? `${m[3]}-${String(mois).padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
 }
 
 /**
- * L'« affichage légal » d'IntraMuros (Maurs, 2026) porte ses documents dans les données de la page, sans lien. On en
- * garde les procès-verbaux du conseil, et les délibérations des seules séances sans procès-verbal : les autres
- * diraient deux fois la même chose. Ni ordre du jour, ni arrêté, ni constat.
+ * L'« affichage légal » d'IntraMuros (Maurs, Vic-le-Comte, 2026) porte ses documents dans les données de la page, sans
+ * lien. On en garde les procès-verbaux du conseil et, des seules séances sans procès-verbal, le compte rendu ou, à
+ * défaut, les délibérations : les autres diraient deux fois la même chose. Ni ordre du jour, ni arrêté, ni constat.
  */
 export function affichageIntraMuros(html: string): string[] {
   const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
   if (!m || !m[1].includes('"legalDisplayDocuments"')) return [];
   type Publication = { name?: string; category_name?: string; files?: { file?: string; name?: string }[] };
   const publies = (JSON.parse(m[1]) as { props?: { pageProps?: { legalDisplayDocuments?: Publication[] } } }).props?.pageProps?.legalDisplayDocuments ?? [];
-  const fichiers = (motif: RegExp, categorie: string) =>
+  const fichiers = (motif: RegExp) =>
     publies
-      .filter((d) => d.category_name === categorie && motif.test(d.name ?? ''))
+      .filter((d) => /^(Procès-verbal|Délibération|Conseil Municipal)$/.test(d.category_name ?? '') && motif.test((d.name ?? '').normalize('NFD').replace(/\p{M}/gu, '')))
       .flatMap((d) => (d.files ?? []).filter((f) => /^https:\/\/files\.appli-intramuros\.com\/.+\.pdf$/i.test(f.file ?? '')).map((f) => ({ url: f.file!, seance: seanceEcrite(f.name ?? '') || seanceEcrite(d.name ?? '') })));
-  const pv = fichiers(/conseils? municip/i, 'Procès-verbal');
-  const tenues = new Set(pv.map((f) => f.seance));
-  return [...pv, ...fichiers(/d[ée]lib[ée]rations du (conseil|cm)\b/i, 'Délibération').filter((f) => f.seance && !tenues.has(f.seance))].map((f) => f.url);
+  const pris = fichiers(/^(pv|proces[- ]verb(al|aux)) d.*conseils? municip/i);
+  const tenues = new Set(pris.map((f) => f.seance));
+  for (const f of fichiers(/^comptes?[- ]rendus? du conseil municip/i)) {
+    if (!f.seance || tenues.has(f.seance)) continue;
+    tenues.add(f.seance);
+    pris.push(f);
+  }
+  return [...pris, ...fichiers(/deliberations du (conseil|cm)\b/i).filter((f) => f.seance && !tenues.has(f.seance))].map((f) => f.url);
 }
 
 /**

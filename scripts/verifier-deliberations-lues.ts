@@ -307,12 +307,15 @@ ok(
     { name: "Constat d'abandon de concessions", category_name: 'Procès-verbal', files: [f('constat', 'Constat')] },
     { name: 'Délibérations du Conseil Municipal du 2 mars 2026', category_name: 'Délibération', files: [f('double', 'Tarifs')] },
     { name: 'Délibérations du Conseil Municipal du 14 décembre 2026', category_name: 'Délibération', files: [f('seule', 'Tarifs')] },
+    { name: 'Compte rendu du Conseil Municipal du  02.03.2026', category_name: 'Conseil Municipal', files: [f('cr-double', 'Compte rendu')] },
+    { name: 'Compte rendu du Conseil Municipal du 8.12.2025', category_name: 'Conseil Municipal', files: [f('cr', 'Compte rendu')] },
+    { name: 'Compte rendu du Conseil Municipal du 08.12.2025', category_name: 'Conseil Municipal', files: [f('cr-bis', 'Compte rendu')] },
     { name: 'Ordre du jour du Conseil Municipal du 14 décembre 2026', category_name: 'Ordre du jour', files: [f('ordre', 'Ordre du jour')] },
   ];
   const page = `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { legalDisplayDocuments: publies } } })}</script>`;
   ok(
-    pdfsDe(page, 'https://www.intramuros.org/embed/affichage-legal').map((u) => u.split('/').pop()).join() === 'pv.pdf,seule.pdf',
-    "l'affichage légal d'IntraMuros : les procès-verbaux, et les délibérations des seules séances sans procès-verbal",
+    pdfsDe(page, 'https://www.intramuros.org/embed/affichage-legal').map((u) => u.split('/').pop()).join() === 'pv.pdf,cr.pdf,seule.pdf',
+    "l'affichage légal d'IntraMuros : les procès-verbaux, puis le compte rendu ou les délibérations des seules séances sans procès-verbal",
   );
 }
 ok(

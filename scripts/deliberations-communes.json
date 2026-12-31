@@ -11271,13 +11271,16 @@
  "63457": {
   "site": "https://www.vic-le-comte.fr/",
   "pages": [
-   "https://www.vic-le-comte.fr/actes-conseil-municipal-vic-le-comte-63-puy-de-dome-auvergne-rhone-alpes"
+   "https://www.vic-le-comte.fr/actes-conseil-municipal-vic-le-comte-63-puy-de-dome-auvergne-rhone-alpes",
+   "https://www.intramuros.org/embed/affichage-legal?collectivite-id=8964&zoom=1"
   ],
   "quoi": [
-   "les procès-verbaux et comptes rendus du conseil"
+   "les procès-verbaux et comptes rendus du conseil",
+   "les procès-verbaux et comptes rendus depuis octobre 2025"
   ],
   "garder": "/(?!1700812219-|\\d+-(CR-|COMPTE-RENDU|publicite(?!-des-actes-version-VF)))[^/]*$",
   "sansLien": [
+   "e16b25ec18a97fe5392c02c4e6de2c6e",
    "1713777516-"
   ],
   "note": "dix-neuf fichiers aux noms aléatoires, versés en avril 2022 : gardés, sans doute les séances d’avant 2022 ; rien après l’automne 2024"
