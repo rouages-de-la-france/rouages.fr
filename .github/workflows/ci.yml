@@ -96,6 +96,9 @@ jobs:
       # Script du site seul, aucun script en ligne ni ressource d'un autre site (issue #257).
       - name: Sécurité (politique de contenu, ressources tierces)
         run: npm run verifier-securite
+      # Une source citée se suit : vingt blocs la nommaient sans lien le 31 décembre 2026.
+      - name: Sources (chaque source citée porte un lien)
+        run: npm run verifier-sources
       # axe-core sur quelques pages du build, en clair et en sombre : trois défauts
       # relevés à la main le 16 octobre 2026 avaient survécu à toutes les relectures.
       - name: Navigateur pour l'audit d'accessibilité

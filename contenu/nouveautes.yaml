@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: liens-des-sources
+  date: 2026-12-31
+  genre: correction
+  titre: Chaque source citée mène à ses données
+  texte: >-
+    Une vingtaine de blocs nommaient leur source sans donner le lien : les forêts, les terres cultivées, la police
+    municipale, l’emploi, les arrêts de bus, les comptes depuis 2000, les secours… Le lien y est. D’autres menaient à
+    côté : les actes des préfectures renvoyaient toujours à celle de l’Allier, même dans le Cher ou en Ardèche, et la
+    couverture 4G ne donnait pas le lien vers les cartes de l’Arcep. Chacun mène maintenant à sa source.
+  lien: /commune/03165#prefecture
 - id: source-elus-municipaux
   date: 2026-12-31
   genre: correction

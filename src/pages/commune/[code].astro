@@ -838,7 +838,7 @@ import Synonymes from '../../composants/Synonymes.astro';
             </li>
           ))}
         </ul>
-        <p class="p-strate">
+        <p class="p-source-territoire">
           {'D’après la liste des déclarations que la HATVP publie' + (fiche.declarationsMaj ? ` (lue le ${fiche.declarationsMaj})` : '') +
             ', rapprochée du répertoire des élus sur le nom, le prénom et le département, quand un seul élu du département ' +
             'les porte. Le contenu vient du fichier des déclarations publiées, rapproché sur le nom, le prénom et la date de ' +
@@ -1137,7 +1137,7 @@ import Synonymes from '../../composants/Synonymes.astro';
     {vie.raa && (
       <section id="prefecture">
         <TitreBloc bloc="prefecture">Ce que la préfecture a publié sur la commune</TitreBloc>
-        <ActesPrefecture a={vie.raa} />
+        <ActesPrefecture a={vie.raa} dep={commune.dep} />
       </section>
     )}
 
