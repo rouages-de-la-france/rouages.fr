@@ -1015,6 +1015,29 @@
   ],
   "garder": "/PV[^/]*\\.pdf$"
  },
+ "07019": {
+  "site": "https://www.ville-aubenas.fr/",
+  "pages": [
+   "https://www.ville-aubenas.fr/ma-mairie/conseil-municipal/seances-et-compte-rendus"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "proc[eè]s[ -]verbal|(14 mars 2024|17 décembre 2026) - liste"
+ },
+ "07022": {
+  "site": "https://baix.fr/",
+  "pages": [
+   "https://baix.fr/proces-verbaux/",
+   "https://baix.fr/listes-des-deliberations/",
+   "https://baix.fr/deliberations/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les délibérations et leurs listes, pour les séances sans procès-verbal"
+  ],
+  "garder": "/download/(.*proces-verbal.*|conseil-municipal-du-25-aout-2025-2|conseil-municipal-du-(18-aout|30-septembre)-2026.+|deliberation-du-30-septembre-2026.*|liste-.*(25-novembre|30-juin|26-janvier)-2026)/$"
+ },
  "07024": {
   "site": "https://banne.fr/",
   "pages": [
@@ -1259,6 +1282,18 @@
    "CM_18_07_26",
    "CR-du-CM_2022_01_18"
   ]
+ },
+ "07066": {
+  "site": "https://www.chomerac.fr/",
+  "pages": [
+   "https://www.chomerac.fr/mairie/conseil-municipal/les-seances/",
+   "https://www.saas-legalview.fr/public/legalview/mairie-de-chomerac/theme/65ca2e1c2bf407023ce40f40",
+   "https://www.saas-legalview.fr/public/legalview/mairie-de-chomerac/theme/69709390fa5951aceff1369f"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "^PV|07 décembre|/(pv|proces-verbal|recapitulatif|ilovepdf)[^/]*$"
  },
  "07068": {
   "site": "https://colombierlejeune.fr/",
@@ -1655,6 +1690,21 @@
    "PV-du-27-Janvier-2025"
   ]
  },
+ "07134": {
+  "site": "https://www.lauracenvivarais.fr/",
+  "pages": [
+   "https://www.lauracenvivarais.fr/mairie/comptes-rendus-du-conseil/2026/",
+   "https://www.lauracenvivarais.fr/mairie/comptes-rendus-du-conseil/2025-3/",
+   "https://www.lauracenvivarais.fr/mairie/comptes-rendus-du-conseil/2024/",
+   "https://www.lauracenvivarais.fr/mairie/comptes-rendus-du-conseil/2023/",
+   "https://www.lauracenvivarais.fr/mairie/comptes-rendus-du-conseil/2022/",
+   "https://www.lauracenvivarais.fr/actualites/pv-seance-du-10-septembre-2026/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(pv-|proces-verbal|compte-rendu)[^/]*$"
+ },
  "07139": {
   "site": "https://laviolle.wordpress.com/la-mairie/",
   "pages": [
@@ -1677,6 +1727,15 @@
    "pv-010722",
    "compte-rendu-cm-210322",
    "cr-1122"
+  ]
+ },
+ "07142": {
+  "site": "https://www.lesperon.com/",
+  "pages": [
+   "https://www.lesperon.com/conseil-municipal-du-20-mars-2026/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
   ]
  },
  "07145": {
@@ -1765,6 +1824,27 @@
    "COMPTE-RENDU-SEANCE-DU-30-SEPTEMBRE-2025",
    "COMPTE-RENDU-SEANCE-23-DECEMBRE-2024"
   ]
+ },
+ "07160": {
+  "site": "https://www.monestier07.fr/",
+  "pages": [
+   "https://www.monestier07.fr/category/compte-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "fiches": "^/(conseil-municipal-du-[^/]*|category/compte-rendus/page/\\d+)/$",
+  "garder": "/(?!annexe)[^/]*$"
+ },
+ "07170": {
+  "site": "https://pailhares.fr/",
+  "pages": [
+   "https://pailhares.fr/conseil-municipal-du-14-octobre-2022-compte-rendu/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/Untitled-1"
  },
  "07181": {
   "site": "https://www.lepouzin.fr/",
@@ -1943,6 +2023,16 @@
   ],
   "garder": "/(?!DICRIM|CR-conseil-municipal-9-septembre-1\\.)[^/]*$"
  },
+ "07216": {
+  "site": "https://www.saintbarthelemygrozon.fr/",
+  "pages": [
+   "https://www.saintbarthelemygrozon.fr/pages/vie-municipale/conseil-municipal/compte-rendus-des-reunions/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "fiches": "/compte-rendus-des-reunions/[^/]+\\.html$"
+ },
  "07229": {
   "site": "https://www.saint-didier-sous-aubenas.fr/",
   "pages": [
@@ -2055,6 +2145,43 @@
    "les listes de délibérations"
   ],
   "garder": "/(liste|pv|deliberation)[^/]*$"
+ },
+ "07265": {
+  "site": "https://www.saint-marcel-les-annonay.fr/",
+  "pages": [
+   "https://www.saint-marcel-les-annonay.fr/Proces-verbaux-du-Conseil-municipal.html",
+   "https://www.saint-marcel-les-annonay.fr/Deliberations-du-Conseil-municipal.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochain-Conseil-Municipal,490.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-29-mars-2012.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochaine-seance-du-Conseil.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-3-juillet.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-30-aout-2012.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-29-octobre.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-11-decembre.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-19-decembre.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochaine-seance-du-Conseil,626.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-19-septembre.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochaine-seance-du-Conseil,585.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochain-Conseil-Municipal,584.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-30-avril-2013.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-29-mars-2013.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-05-mars-2013.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-Municipal-du-15-janvier.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-8-novembre-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-20-septembre-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-5-juillet-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-17-mai-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Prochaine-seance-de-conseil-municipal.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-8-avril-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-22-mars-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-22-fevrier-2021.html",
+   "https://www.saint-marcel-les-annonay.fr/Conseil-municipal-du-4-janvier-2021.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "les délibérations d’octobre 2026, sans procès-verbal"
+  ],
+  "garder": "/(?!liste_)[^/]*$|2026\\.10\\.05"
  },
  "07267": {
   "site": "https://www.st-martial.com/",
@@ -2281,6 +2408,16 @@
    "SKM_C250i26111216070"
   ]
  },
+ "07319": {
+  "site": "https://www.mairie-le-teil.fr/",
+  "pages": [
+   "https://www.mairie-le-teil.fr/commune-vie-municipale/le-conseil-municipal/deliberations/comptes-rendus-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(proces-verbal|cm-)[^/]*$"
+ },
  "07323": {
   "site": "https://www.toulaud.fr/",
   "pages": [
@@ -2337,6 +2474,37 @@
    "PV-2du-conseil-du-05-06-26-correction-du-24-06-26"
   ]
  },
+ "07328": {
+  "site": "https://vagnas-ardeche.com/",
+  "pages": [
+   "https://vagnas-ardeche.com/?p=2540",
+   "https://vagnas-ardeche.com/?p=2398",
+   "https://vagnas-ardeche.com/?p=2278",
+   "https://vagnas-ardeche.com/?p=2189",
+   "https://vagnas-ardeche.com/?p=2178",
+   "https://vagnas-ardeche.com/?p=1519",
+   "https://vagnas-ardeche.com/?p=1053",
+   "https://vagnas-ardeche.com/?p=277",
+   "https://vagnas-ardeche.com/?p=273",
+   "https://vagnas-ardeche.com/?p=271",
+   "https://vagnas-ardeche.com/?p=269"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les délibérations de juin et de septembre 2026"
+  ],
+  "garder": "/(\\d{6}-(conseil_CM|mairie-PV-conseil)[^/]*(?<!delibs)|CM_[^/]*)\\.pdf$"
+ },
+ "07331": {
+  "site": "https://www.vals-les-bains.fr/",
+  "pages": [
+   "https://www.vals-les-bains.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "garder": "/(PV_|PROCES_VERBAL|proces_verbal|compte_rendu_\\d|COMPTE_rendu|\\d+_(avril|mars|decembre|sept|juillet)[^/]*)[^/]*\\.pdf$"
+ },
  "07333": {
   "site": "https://vanosc.fr/",
   "pages": [
@@ -2378,6 +2546,20 @@
    "proces-verbal-du-29-04-2026-FR-774",
    "proces-verbal-du-27-03-2026-FR-746"
   ]
+ },
+ "07337": {
+  "site": "https://www.vernosc.fr/",
+  "pages": [
+   "https://www.vernosc.fr/-Les-comptes-rendus-du-Conseil-.html",
+   "https://www.vernosc.fr/-Deliberations-votees-lors-de-la-seance-du-Conseil-Municipal-du-14-septembre-.html",
+   "https://www.vernosc.fr/Deliberations-votees-lors-du-conseil-municipal-du-9-mars-2026.html",
+   "https://www.vernosc.fr/Deliberation-prise-lors-du-conseil-municipal-de-septembre-2025.html"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil",
+   "les délibérations des séances sans compte rendu"
+  ],
+  "fiches": "^/(-Les-comptes-rendus-du-Conseil-\\.html|.*(compte-rendu|proces-verbal)[^/]*\\.html)$"
  },
  "07338": {
   "site": "http://www.vernoux-en-vivarais.fr/",
@@ -2450,6 +2632,17 @@
    "Deliberations-CM-17-10-2022",
    "Deliberations-CM-01-04-2025"
   ]
+ },
+ "07341": {
+  "site": "https://www.villeneuvedeberg.fr/",
+  "pages": [
+   "https://www.villeneuvedeberg.fr/vie-municipale/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux et comptes rendus du conseil"
+  ],
+  "fiches": "^/vie-municipale/les-conseils-municipaux/.",
+  "garder": "/((\\d+-)?pv-(?!d-election|designation)|proces-verbal|cr-conseil-municipal-(5-mars-2022|10-juin-2023|12-mai-2023|29-mars-2024))[^/]*$|/(9\\d|10\\d)-[^/]*-FR-18\\d\\d\\.pdf$"
  },
  "07346": {
   "site": "https://www.mairie-viviers.fr/",

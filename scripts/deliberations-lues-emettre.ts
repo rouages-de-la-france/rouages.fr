@@ -781,6 +781,25 @@ export function themeLegalView(json: string, page: string): { pdfs: { url: strin
   };
 }
 
+/**
+ * La page d'Aubenas (2026) charge ses documents dossier par dossier, en JSON, à une adresse publique du même site
+ * (« …/navigationTableau/6691?sujetID=… »). Rend l'adresse du tableau que cite la page, ou `''`.
+ */
+export const tableauDe = (html: string, page: string): string => {
+  const u = html.match(/"(https:\/\/[^"?]+\/navigationTableau\/\d+)"/)?.[1] ?? '';
+  return u && new URL(u).origin === new URL(page).origin ? u : '';
+};
+
+/** Une réponse de ce tableau : les PDF, avec leur titre, et les adresses des dossiers qu'il ouvre. */
+export function lignesDuTableau(json: string, page: string): { pdfs: { url: string; titre: string }[]; dossiers: string[] } {
+  const lignes = (JSON.parse(json) as { data?: (string | number)[][] }).data ?? [];
+  const seul = (t: string | number) => sansEntites(String(t).replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+  return {
+    pdfs: lignes.filter((l) => l[5] === 'acte' && /^https:\/\//.test(String(l[6]))).map((l) => ({ url: String(l[6]), titre: seul(l[0]) })),
+    dossiers: lignes.filter((l) => l[5] === 'dossier').map((l) => `${page.split('?')[0]}?sujetID=${Number(l[6])}`),
+  };
+}
+
 /** Un captcha servi à la place de la page (SiteGround, Massiac, 2026), avec un code 200 : la commune est reportée, et cela se dit. */
 export const pageDeControle = (html: string): boolean => /\/\.well-known\/sgcaptcha\//.test(html);
 
@@ -814,7 +833,7 @@ export function accentsDecomposes(url: string): string {
 /** L'identifiant d'un document : le nom de son fichier, plié, sans extension. */
 export function idDe(url: string): string {
   // LegalView range tous ses PDF sous « …/doc/<identifiant>/file » ; Aurillac et Arpajon-sur-Cère finissent l'adresse par une barre.
-  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').replace(/^(\/download\/[^/]+|\/fr\/media\/[^/]+)\/$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
+  const nom = decodeURIComponent(new URL(url).pathname.replace(/^(\/api\/public\/legalview\/doc\/[^/]+)\/file$/, '$1').replace(/^(\/download\/[^/]+|\/fr\/media\/[^/]+)\/$/, '$1').replace(/^(\/download_file\/[0-9a-f-]{36})\/\d+$/, '$1').split('/').pop() ?? '').replace(/\.pdf$/i, '');
   const base = plier(nom).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90) || createHash('sha256').update(url).digest('hex').slice(0, 16);
   const suffixe = SUFFIXES.get(url);
   return suffixe ? `${base}-${suffixe}` : base;
@@ -1519,7 +1538,15 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
             // L'adresse d'un document n'y dit rien : `garder` se lit sur son titre.
             urls.push(...theme.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
           }
-          if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
+          const tableau = tableauDe(html, p);
+          if (tableau && !aLire.includes(tableau)) aLire.push(tableau);
+          if (/\/navigationTableau\/\d+(\?|$)/.test(p)) {
+            const lu = lignesDuTableau(html, p);
+            for (const d of lu.dossiers) if (!aLire.includes(d)) aLire.push(d);
+            urls.push(...lu.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
+            continue;
+          }
+          if (c.fiches) for (const f of fichesDe(html, baseDe(html, p), c.fiches)) if (!aLire.includes(f)) aLire.push(f);
           urls.push(...pdfsDe(html, baseDe(html, p)).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);

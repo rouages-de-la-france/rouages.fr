@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, tableauDe, lignesDuTableau, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -367,6 +367,15 @@ ok(
   ok(!noms.has('exceptionnelle') && !noms.has('poste') && !noms.has('creation') && !noms.has('achat'), 'les mots d’un intitulé ne sont pas des noms');
   const garde = (objet: string) => controler([lu({ numero: '', objet, resume: '', pour: null, contre: null, abstention: null, resultat: 'non_indique' })], [`${texte}\n${objet}`], nomsDu(texte, ['Martin'])).deliberations[0].objet;
   ok(garde('Bâtiment de Saint Martin de Boisy') !== '' && garde('Terrain vendu à Martin') === '', 'une commune dont le nom est aussi celui d’un élu ne le nomme pas');
+}
+
+// Aubenas charge ses documents dossier par dossier, en JSON.
+{
+  const page = 'https://www.exemple.fr/seances', t = `${page}/navigationTableau/6691`;
+  ok(tableauDe(`"url": "${t}",`, page) === t && tableauDe('"url": "https://autre.fr/navigationTableau/1"', page) === '', 'le tableau des séances se trouve dans la page, sur le même site seulement');
+  const lu = lignesDuTableau(JSON.stringify({ data: [['Retour', '', '', '', '', 'parent', '12'], ['2026', '', '', '', 'Voir', 'dossier', 3361], ['16 mars &#39;23 - <b>procès verbal</b>', '', '', '', 'Télécharger', 'acte', 'https://www.exemple.fr/download_file/413cf138-4f9e-43e8-bd55-bd1250819b8d/308']] }), `${t}?sujetID=1`);
+  ok(lu.dossiers.join() === `${t}?sujetID=3361` && lu.pdfs.length === 1 && lu.pdfs[0].titre === "16 mars '23 - procès verbal", 'un dossier et un document du tableau se lisent');
+  ok(idDe(lu.pdfs[0].url) === '413cf138-4f9e-43e8-bd55-bd1250819b8d', 'un document du tableau a son propre identifiant');
 }
 
 // Un nom sûr (civilité, prénom voisin, élu connu) reste un nom ; un mot courant, un prénom ou une commune ne l'est qu'avec un contexte de personne.
