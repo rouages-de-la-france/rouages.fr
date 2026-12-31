@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, baseDe, memeAdresse, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -485,6 +485,11 @@ ok(['LISTE-DES-DELIBERATIONS-CM-20-MARS-2026.pdf', '05-JUIN-2026-PV-de-seance.pd
 
 // Un robots.txt absent ne refuse rien ; injoignable, il ne dit rien, et la commune est reportée (RFC 9309).
 ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')) && robotsAbsent(new Error('https://x.fr/robots.txt : 404')), 'un robots.txt en 4xx est absent : rien n’est refusé');
+{
+  const pgm = Buffer.from('P5\n3 2\n255\nabcdef', 'latin1');
+  const lu = (sens: 90 | 270) => Buffer.from(tournerPgm(pgm, sens)).toString('latin1');
+  ok(lu(90) === 'P5\n2 3\n255\ndaebfc' && lu(270) === 'P5\n2 3\n255\ncfbead', 'une page couchée se tourne d’un quart de tour, des deux côtés');
+}
 ok(
   memeAdresse('http://www.exemple.fr/a.pdf', 'https://www.exemple.fr/a.pdf\n') && !memeAdresse('https://www.exemple.fr/a.pdf', 'https://www.exemple.fr/b.pdf'),
   'une adresse passée de http à https reste le même document',

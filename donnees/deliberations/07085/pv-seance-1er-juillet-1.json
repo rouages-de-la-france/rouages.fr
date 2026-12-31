@@ -1,79 +1,79 @@
 {
-  "id": "pv-seance-1er-juillet-1",
-  "url": "https://www.empurany.fr/wp-content/uploads/2026/07/pv-seance-1er-juillet-1.pdf",
-  "sha256": "959dcd01d4bc24fbaee0809364eb9f0a71e89b56b8416c88637da464652967f1",
-  "nature": "proces-verbal",
-  "seance": "",
-  "lu": "2026-12-31",
-  "modele": "session",
-  "cout": 0,
-  "pages": 5,
-  "deliberations": [
-    {
-      "numero": "",
-      "objet": "Créances admises en non-valeur (Budget eau et budget principal)",
-      "famille": 6,
-      "resume": "Le conseil admet en non-valeur des impayés de 17 € au budget principal et de 1913.57 € au budget eau.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "",
-      "objet": "Reprise de concessions abandonnées et dans le champ commun",
-      "famille": 2,
-      "resume": "Le conseil approuve la reprise de 5 concessions à l’état d’abandon, dont un caveau.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "",
-      "objet": "Subventions aux associations",
-      "famille": 6,
-      "resume": "Il est proposé de maintenir les mêmes tarifs pour les subventions aux associations, de 60,00 € à 200,00 €.",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "",
-      "objet": "Subventions aux associations – demande de l’association Encour’âge",
-      "famille": 6,
-      "resume": "Le conseil vote sur la demande de subvention reçue de l’association Encour’âge.",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 3
-    },
-    {
-      "numero": "",
-      "objet": "Subventions aux associations – demande de la Chambre d’Agriculture",
-      "famille": 6,
-      "resume": "Le conseil approuve une subvention de 150 Euros à la Chambre d’Agriculture pour la formation à la régulation des espèces et souhaite recevoir un suivi.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 3
-    },
-    {
-      "numero": "",
-      "objet": "Tarif eau et assainissement",
-      "famille": 6,
-      "resume": "Le conseil fixe l’abonnement compteur à 80 €, le prix du m3 à 1,85 € jusqu’à 300 et à 1,59 € au-delà, l’assainissement à 27 € et sa consommation à 0,73 €.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 3
-    },
-    {
-      "numero": "",
-      "objet": "Tarif salle polyvalente",
-      "famille": 6,
-      "resume": "Le conseil approuve les tarifs de la salle polyvalente, dont 450.00 € pour un mariage de résidents, 590.00 € pour des non-résidents et une caution de 500.00 €.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 3
-    }
-  ],
-  "ecartes": [
-    "date de séance 2026-07-01 absente de la lecture de Tesseract, retirée"
-  ]
+ "id": "pv-seance-1er-juillet-1",
+ "url": "https://www.empurany.fr/wp-content/uploads/2026/07/pv-seance-1er-juillet-1.pdf",
+ "sha256": "959dcd01d4bc24fbaee0809364eb9f0a71e89b56b8416c88637da464652967f1",
+ "nature": "proces-verbal",
+ "seance": "2026-07-01",
+ "lu": "2026-12-31",
+ "modele": "session",
+ "cout": 0,
+ "pages": 5,
+ "deliberations": [
+  {
+   "numero": "",
+   "objet": "Créances admises en non-valeur (Budget eau et budget principal)",
+   "famille": 6,
+   "resume": "Le conseil admet en non-valeur des impayés de 17 € au budget principal et de 1913.57 € au budget eau.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 2
+  },
+  {
+   "numero": "",
+   "objet": "Reprise de concessions abandonnées et dans le champ commun",
+   "famille": 2,
+   "resume": "Le conseil approuve la reprise de 5 concessions à l’état d’abandon, dont un caveau.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 2
+  },
+  {
+   "numero": "",
+   "objet": "Subventions aux associations",
+   "famille": 6,
+   "resume": "Il est proposé de maintenir les mêmes tarifs pour les subventions aux associations, de 60,00 € à 200,00 €.",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 2
+  },
+  {
+   "numero": "",
+   "objet": "Subventions aux associations – demande de l’association Encour’âge",
+   "famille": 6,
+   "resume": "Le conseil vote sur la demande de subvention reçue de l’association Encour’âge.",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 3
+  },
+  {
+   "numero": "",
+   "objet": "Subventions aux associations – demande de la Chambre d’Agriculture",
+   "famille": 6,
+   "resume": "Le conseil approuve une subvention de 150 Euros à la Chambre d’Agriculture pour la formation à la régulation des espèces et souhaite recevoir un suivi.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 3
+  },
+  {
+   "numero": "",
+   "objet": "Tarif eau et assainissement",
+   "famille": 6,
+   "resume": "Le conseil fixe l’abonnement compteur à 80 €, le prix du m3 à 1,85 € jusqu’à 300 et à 1,59 € au-delà, l’assainissement à 27 € et sa consommation à 0,73 €.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 3
+  },
+  {
+   "numero": "",
+   "objet": "Tarif salle polyvalente",
+   "famille": 6,
+   "resume": "Le conseil approuve les tarifs de la salle polyvalente, dont 450.00 € pour un mariage de résidents, 590.00 € pour des non-résidents et une caution de 500.00 €.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 3
+  }
+ ],
+ "ecartes": [
+  "date de séance 2026-07-01 absente de la lecture de Tesseract, retirée"
+ ]
 }

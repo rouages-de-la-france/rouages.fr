@@ -1,39 +1,41 @@
 {
-  "id": "liste-deliberation-cm-du-23092025",
-  "url": "https://www.sampzon.fr/mairie-ardeche/uploads/2025/09/LISTE-DELIBERATION-CM-DU-23092025.pdf",
-  "sha256": "21ab086bc4fc83ca8c129fca0bf711c00d7d9314d932b0c49edad7e4316520da",
-  "nature": "liste",
-  "seance": "2025-09-23",
-  "lu": "2026-12-31",
-  "modele": "session",
-  "cout": 0,
-  "pages": 1,
-  "deliberations": [
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 6,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 7,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    }
-  ],
-  "ecartes": [
-    "1 : numéro absent de la lecture de Tesseract, retiré",
-    "1 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "1 : résultat « non_indique » absent de la lecture de Tesseract, retiré",
-    "3 : numéro absent de la lecture de Tesseract, retiré",
-    "3 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "3 : résultat « non_indique » absent de la lecture de Tesseract, retiré"
-  ]
+ "id": "liste-deliberation-cm-du-23092025",
+ "url": "https://www.sampzon.fr/mairie-ardeche/uploads/2025/09/LISTE-DELIBERATION-CM-DU-23092025.pdf",
+ "sha256": "21ab086bc4fc83ca8c129fca0bf711c00d7d9314d932b0c49edad7e4316520da",
+ "nature": "liste",
+ "seance": "2025-09-23",
+ "lu": "2026-12-31",
+ "modele": "session",
+ "cout": 0,
+ "pages": 1,
+ "deliberations": [
+  {
+   "numero": "1",
+   "objet": "Décision modificative n°3",
+   "famille": 6,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "2",
+   "objet": "Rézo Pouce",
+   "famille": 8,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "3",
+   "objet": "Box médicale",
+   "famille": 7,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  }
+ ],
+ "ecartes": []
 }

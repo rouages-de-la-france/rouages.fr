@@ -1074,6 +1074,9 @@
   ],
   "garder": "/(?!menu)[^/]*$",
   "sansLien": [
+   "pv-septembre-2025",
+   "pv-octobre-2025",
+   "pv-decembre-2025",
    "pv-avril-2026",
    "pv-septembre-2026",
    "pv-novembre-2026",
@@ -1149,6 +1152,15 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|cr|liste|compte|cm|\\d\\d\\.\\d\\d\\.\\d\\d)[^/]*$",
   "sansLien": [
+   "CR-CM-5-03-21",
+   "CM-11-12-2020",
+   "CR-CM-12-04-",
+   "COMPTE-RENDU-CM-02-07-2021",
+   "PV_3-2-2023",
+   "CR-CM-24.09.2021",
+   "CR11.12.2021",
+   "CR-18.06.2022",
+   "CR-05.03.2022-signe",
    "PV-du-CM-01.04.2023-04042023160023",
    "PV-du-CM-03.06.2023",
    "PV-signe-du-23.08.2025",
@@ -1215,6 +1227,11 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|liste|cr)[^/]*$",
   "sansLien": [
+   "PV%209%20du%2027%20septembre%202021",
+   "PV%20Conseil%20municipal%20du%2013.04.2022",
+   "PV%2015%20du%2021.12.2022",
+   "PV19 du 28.09.2023",
+   "PV 20 du 19.12.2023",
    "PV+du+30+juin+2025",
    "PV+du+15.12.2025",
    "PV+1+Instal+Conseil+municipal+22.03.26",
@@ -1319,7 +1336,7 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?=[^/]*(PV_CM|liste|CR_CM|PV_du))[^/]*$",
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|liste_delib_CA|arr[eê]t))(?=[^/]*(PV_CM|liste|CR_CM|PV_du))[^/]*$",
   "sansLien": [
    "20260302_PV_CM_08122025"
   ]
@@ -1568,6 +1585,38 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(liste|compte|proc|pv|cr-)[^/]*$",
   "sansLien": [
+   "compte-rendu-du-cm-du-24-02-2020",
+   "compte-rendu-du-cm-du-03-07-2020",
+   "compte-rendu-du-cm-du-16-06-2020",
+   "compte-rendu-du-cm-du-21-10-2020",
+   "compte-rendu-du-cm-du-27-07-2020",
+   "compte-rendu-du-cm-du-10-07-2020",
+   "compte-rendu-du-cm-du-09-12-2020",
+   "compte-rendu-du-cm-du-01-03-2021",
+   "compte-rendu-du-CM-du-31.01.2022",
+   "compte-rendu-du-cm-du-30-03-2021",
+   "compte-rendu-du-cm-du-19-05-2021",
+   "compte-rendu-du-cm-du-16-06-2021",
+   "compte-rendu-du-cm-du-09-08-2021",
+   "Compte-rendu-du-CM-du-27.02.23",
+   "Compte-rendu-du-CM-du-23.05.2022",
+   "compte-rendu-du-cm-du-19-10-2021",
+   "Compte-rendu-du-CM-du-17.10",
+   "Compte-rendu-du-CM-du-12.09.2022",
+   "PV-du-07.04.2026",
+   "PV-du-27.07.2026",
+   "PV-du-22.04.2026-V02",
+   "PV-du-23.02.2026",
+   "PV-du-18-Novembre-2024",
+   "PV-du-17-Decembre-2024",
+   "PV-du-10-Juin-2024",
+   "PV-du-19-Fevrier-2024",
+   "PV-Conseil-Municipal-du-22-Juillet-2024",
+   "PV-du-15.12.-2025",
+   "PV-du-17.11.-2025-v002",
+   "PV-du-06.10.-2025",
+   "PV-du-26-Mars-2024",
+   "PV-du-12-Avril-2024",
    "PV-du-23-Juin-2025",
    "PV-du-19.01.2026",
    "PV-du-14-Avril-2025",
@@ -1631,7 +1680,15 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|cr|compte|liste|proc)[^/]*$"
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|cr|compte|liste|proc)[^/]*$",
+  "sansLien": [
+   "PV-CM-du-13.11.2024",
+   "PV-du-21-mai-2025",
+   "PV-CM-DU-23.09.2025",
+   "PV-CM-DU-25.11.2025",
+   "PV-CM-du-10.03.2026",
+   "PV-CM-DU-8.09.26"
+  ]
  },
  "07156": {
   "site": "https://www.meyras.fr/",
@@ -1677,6 +1734,8 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?=[^/]*(pv|d[eé]lib|compte|liste|cr))[^/]*$",
   "sansLien": [
+   "deliberations-avril-2022_compressed",
+   "deliberations-novembre-2022",
    "pvnov2022",
    "27avrilpv2",
    "pv16novembre"
@@ -1821,6 +1880,8 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?!Cpte-rendu-de-la-Com|PROCLAM)(?=[^/]*(pv|cr|cm|compte|liste|avril))[^/]*$",
   "sansLien": [
+   "PV-du-CM-du-03-07-2025",
+   "PV-DU-CM-DU-29-01-2026-1",
    "PV-du-CM-du-17-07-2026"
   ]
  },

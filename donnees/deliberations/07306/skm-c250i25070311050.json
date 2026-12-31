@@ -1,64 +1,50 @@
 {
-  "id": "skm-c250i25070311050",
-  "url": "https://www.sampzon.fr/mairie-ardeche/uploads/2025/07/SKM_C250i25070311050.pdf",
-  "sha256": "b93fa8638a238a25277ff85da717e11f4bc95f437e8f01e356cb1b40670149ec",
-  "nature": "liste",
-  "seance": "",
-  "lu": "2026-12-31",
-  "modele": "session",
-  "cout": 0,
-  "pages": 1,
-  "deliberations": [
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 6,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 6,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 1
-    }
-  ],
-  "ecartes": [
-    "1 : numéro absent de la lecture de Tesseract, retiré",
-    "1 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "1 : résultat « non_indique » absent de la lecture de Tesseract, retiré",
-    "2 : numéro absent de la lecture de Tesseract, retiré",
-    "2 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "2 : résultat « non_indique » absent de la lecture de Tesseract, retiré",
-    "3 : numéro absent de la lecture de Tesseract, retiré",
-    "3 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "3 : résultat « non_indique » absent de la lecture de Tesseract, retiré",
-    "4 : numéro absent de la lecture de Tesseract, retiré",
-    "4 : intitulé introuvable dans la lecture de Tesseract, retiré",
-    "4 : résultat « non_indique » absent de la lecture de Tesseract, retiré",
-    "date de séance 2025-06-30 absente de la lecture de Tesseract, retirée"
-  ]
+ "id": "skm-c250i25070311050",
+ "url": "https://www.sampzon.fr/mairie-ardeche/uploads/2025/07/SKM_C250i25070311050.pdf",
+ "sha256": "b93fa8638a238a25277ff85da717e11f4bc95f437e8f01e356cb1b40670149ec",
+ "nature": "liste",
+ "seance": "2025-06-30",
+ "lu": "2026-12-31",
+ "modele": "session",
+ "cout": 0,
+ "pages": 1,
+ "deliberations": [
+  {
+   "numero": "1",
+   "objet": "Modification des statuts du SDE 07",
+   "famille": 4,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "2",
+   "objet": "Recomposition du conseil communautaire – accord local",
+   "famille": 4,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "3",
+   "objet": "DM N°1 - Budget Chaufferie",
+   "famille": 6,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "4",
+   "objet": "DM N°2 - Budget commune",
+   "famille": 6,
+   "resume": "",
+   "resultat": "non_indique",
+   "voix": null,
+   "page": 1
+  }
+ ],
+ "ecartes": []
 }

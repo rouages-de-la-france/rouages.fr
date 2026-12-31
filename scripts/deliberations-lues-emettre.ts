@@ -853,6 +853,30 @@ const tesseract = (image: string, mode: string, options: string[] = []) =>
     env: { ...process.env, OMP_THREAD_LIMIT: '1' },
   });
 
+/** La part des points sombres d'une image PGM (huit bits), sur un échantillon. */
+export function encre(pgm: Uint8Array): number {
+  let sombres = 0, vus = 0;
+  for (let i = 64; i < pgm.length; i += 7, vus++) if (pgm[i] < 128) sombres++;
+  return sombres / Math.max(1, vus);
+}
+
+/** Une image PGM (P5, huit bits) tournée d'un quart de tour, vers la droite (90) ou vers la gauche (270). */
+export function tournerPgm(pgm: Uint8Array, sens: 90 | 270): Uint8Array {
+  const tete = /^P5\s+(\d+)\s+(\d+)\s+255\s/.exec(Buffer.from(pgm.subarray(0, 64)).toString('latin1'));
+  if (!tete) throw new Error('image PGM inattendue.');
+  const [l, h] = [Number(tete[1]), Number(tete[2])];
+  const source = pgm.subarray(tete[0].length);
+  const debut = Buffer.from(`P5\n${h} ${l}\n255\n`, 'latin1');
+  const sortie = new Uint8Array(debut.length + l * h);
+  sortie.set(debut);
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < l; x++) {
+      const [nx, ny] = sens === 90 ? [h - 1 - y, x] : [y, l - 1 - x];
+      sortie[debut.length + ny * h + nx] = source[y * l + x];
+    }
+  return sortie;
+}
+
 /** La part des petits mots du français dans une page : un cinquième à un tiers d'un texte, presque rien d'une page
  * lue à l'envers. « à » ne compte pas : c'est aussi ce que Tesseract voit dans le bruit. */
 export function petitsMots(page: string): number {
@@ -928,10 +952,23 @@ export function ocr(octets: Uint8Array): string[] {
       const image = join(dossier, 'p.pgm');
       execFileSync('pdftoppm', ['-r', '300', '-gray', '-f', String(i + 1), '-l', String(i + 1), '-singlefile', join(dossier, 'd.pdf'), join(dossier, 'p')]);
       const page = tesseract(image, '4');
-      if (lisible(page)) return page;
+      const courte = (t: string) => t.replace(/\s/g, '').length < 100;
+      // Presque rien de lu : une page blanche ou de signatures, ou bien une page couchée. L'encre les départage.
+      if (lisible(page) && !(courte(page) && encre(readFileSync(image)) > 0.01)) return page;
       // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
       const redressee = tesseract(image, '1');
-      return petitsMots(redressee) > petitsMots(page) ? redressee : page;
+      if (lisible(redressee) && !courte(redressee)) return redressee;
+      // Une page couchée au texte rare : le mode 1 n'en trouve pas le sens. On la tourne nous-mêmes, d'un côté puis
+      // de l'autre (listes de Saint-Jean-de-Muzols et de Sampzon, 2025-2026).
+      const pgm = readFileSync(image);
+      const lectures = [page, redressee];
+      for (const sens of [90, 270] as const) {
+        writeFileSync(image, tournerPgm(pgm, sens));
+        lectures.push(tesseract(image, '4'));
+        if (lisible(lectures.at(-1)!) && !courte(lectures.at(-1)!)) return lectures.at(-1)!;
+      }
+      if (courte(page)) return page;
+      return lectures.reduce((a, b) => (petitsMots(b) > petitsMots(a) ? b : a));
     });
     PROPRES.set(textes, numerique.map((x) => x !== null));
     return textes;
