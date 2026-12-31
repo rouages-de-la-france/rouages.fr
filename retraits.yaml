@@ -74,7 +74,11 @@ entreprises:
   # Même demande, pour la société qui la préside (BODACC, relu le 26 décembre
   # 2026) : aucune annonce reprise à ce jour, le retrait vaut pour les suivantes.
   - "908949613"
-elus: []
+elus:
+  # Reçue le 31 décembre 2026 : un conseiller sans fonction demande l'effacement de
+  # son nom et de son année de naissance. Son siège reste dans la liste.
+  - commune: "15074"
+    empreinte: "57e80cf2c01ce332e3237b2bb18114c6f7be74f64536a386d79b34ec0e1cf1c1"
 declarations:
   # Reçue le 28 décembre 2026 : un collaborateur demande que son nom soit supprimé
   # ou anonymisé. Sa ligne reste, sans son nom.
