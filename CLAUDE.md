@@ -288,6 +288,9 @@ peut figurer dans `public/territoires/` **si toutes ces conditions tiennent** :
    qualificatif et sans rapprochement présenté comme un constat.
 4. **Le retrait est possible.** Une opposition reçue par `/signaler` est
    appliquée à l'ingestion suivante, et `/mentions` dit ce qui est collecté.
+   **L'historique public du dépôt n'est pas réécrit** (décision du 31 décembre
+   2026, `docs/07-risques.md`) : `/signaler` le dit, une réponse à une demande
+   aussi, et un refus se motive.
 
 Les empreintes de conseillers sans fonction reposent sur le secret privé
 `ROUAGES_RETRAITS_SECRET` (au moins 32 octets aléatoires), configuré dans GitHub
