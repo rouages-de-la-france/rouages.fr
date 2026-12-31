@@ -836,7 +836,7 @@ export function departager(urls: string[], dossier: string) {
     if (membres.length < 2) continue;
     const fichier = join(dossier, `${id}.json`);
     const garde = existsSync(fichier) ? (JSON.parse(readFileSync(fichier, 'utf8')) as { url?: string }).url : undefined;
-    for (const u of membres) if (u !== garde && accentsDecomposes(u) !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
+    for (const u of membres) if (!memeAdresse(u, garde ?? '') && accentsDecomposes(u) !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
   }
 }
 
@@ -1262,10 +1262,13 @@ export interface Lecteur {
 export const SESSION = join(RACINE, '.cache', 'lecture-session');
 const baseSession = (code: string, url: string) => join(SESSION, code, idDe(url));
 
+/** La même adresse, au protocole près : le site des Vans donne ses liens tantôt en https, tantôt en http. */
+export const memeAdresse = (a: string, b: string) => a.trim().replace(/^http:/i, 'https:') === b.trim().replace(/^http:/i, 'https:');
+
 /** Le dépôt de séance est-il bien celui de cette adresse ? */
 const deposeDe = (code: string, url: string) => {
   const base = baseSession(code, url);
-  return existsSync(`${base}.url`) && readFileSync(`${base}.url`, 'utf8').trim() === url;
+  return existsSync(`${base}.url`) && memeAdresse(readFileSync(`${base}.url`, 'utf8'), url);
 };
 
 export const lecteurSession: Lecteur = {
@@ -1358,7 +1361,7 @@ export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ?
 /** Ce document est-il déjà rangé à cette adresse exacte ? */
 function dejaRangee(dossier: string, url: string): boolean {
   const f = join(dossier, `${idDe(url)}.json`);
-  return existsSync(f) && (JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url === url;
+  return existsSync(f) && memeAdresse((JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url, url);
 }
 
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */

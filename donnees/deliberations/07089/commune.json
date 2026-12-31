@@ -3,5 +3,10 @@
   "site": "https://felines-ardeche.fr/",
   "page": "https://felines-ardeche.fr/conseil-municipal/",
   "acces": "ouvert",
-  "verifie": "2026-12-31"
+  "verifie": "2026-12-31",
+  "manque": {
+    "morts": 11,
+    "illisibles": 0,
+    "longs": 0
+  }
 }
