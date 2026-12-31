@@ -968,6 +968,7 @@
   ],
   "garder": "/(?![^/]*(convocation|reglement|proclamation))[^/]*$",
   "sansLien": [
+   "ey877-PV-conseil-du-16-09-2021",
    "es0yf-2021-02-21-PV-CM",
    "f9kni-2022-09-07-PROCES-VERBAL",
    "f7nxh-PV-CM-2022-06-09",
@@ -1029,6 +1030,28 @@
    "les comptes rendus du conseil"
   ]
  },
+ "07027": {
+  "site": "https://www.beauchastel.fr/",
+  "pages": [
+   "https://www.beauchastel.fr/pratique/documents-a-telecharger/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*(pv|cm|pc-|conseil)[^/]*$"
+ },
+ "07035": {
+  "site": "https://www.boffres.fr/",
+  "pages": [
+   "https://www.boffres.fr/ova_dep/compte-rendus-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!menu)[^/]*$"
+ },
  "07036": {
   "site": "https://www.mairiebogy.fr/",
   "pages": [
@@ -1053,7 +1076,10 @@
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!aff-|journal|note)[^/]*(cr-|compte-rendu|conseil|pv|proces)[^/]*$"
+  "garder": "/(?!aff-|journal|note)[^/]*(cr-|compte-rendu|conseil|pv|proces)[^/]*$",
+  "sansLien": [
+   "compte-rendu-cm-2020-12-24"
+  ]
  },
  "07040": {
   "site": "https://www.boucieuleroi.com/",
@@ -1085,6 +1111,27 @@
   "quoi": [
    "les comptes rendus du conseil"
   ]
+ },
+ "07068": {
+  "site": "https://colombierlejeune.fr/",
+  "pages": [
+   "https://colombierlejeune.fr/vie-municipale/comptes-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/[^/]*(compte-rendu|cr-)[^/]*$"
+ },
+ "07069": {
+  "site": "http://www.colombierlevieux.fr/",
+  "pages": [
+   "http://www.colombierlevieux.fr/index.php/la-mairie/comptes-rendus-de-conseil-municipal"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*convoc)[^/]*$"
  },
  "07073": {
   "site": "https://www.le-crestet.fr/",
@@ -1122,8 +1169,9 @@
    "les procès-verbaux du conseil",
    "les listes de délibérations"
   ],
-  "garder": "/(?![^/]*(convocation|report-|presentation|2024-11-27-proces-verbal|2023-12-19-proces-verbal))[^/]*$",
+  "garder": "/(?![^/]*(convocation|report-|presentation|2022-05-09-compte|2022-11-09-compte|2023-04-06-proces|2023-12-19-proces|2024-03-14-proces|2024-11-27-proces))[^/]*$",
   "sansLien": [
+   "2020-11-09-compte-rendu-cm",
    "2022-04-13-compte-rendu-cm",
    "2022-04-13-liste-deliberations-cm",
    "2023-03-13-proces-verbal-cm",
@@ -1153,6 +1201,7 @@
    "les listes de délibérations"
   ],
   "sansLien": [
+   "pv-31-mai",
    "pv-21-juillet-2023",
    "pv-seance-29-sept",
    "pv-seance-10nov",
@@ -1168,6 +1217,17 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ]
+ },
+ "07089": {
+  "site": "https://felines-ardeche.fr/",
+  "pages": [
+   "https://felines-ardeche.fr/conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!ODJ|Convocation|Liste-des-votes-du-(?!10.12.2026))[^/]*$"
  },
  "07090": {
   "site": "https://www.flaviac.fr/",
@@ -1231,6 +1291,28 @@
    "les listes de délibérations"
   ]
  },
+ "07131": {
+  "site": "http://www.lanas.fr/",
+  "pages": [
+   "https://lanas.fr/conseils-municipaux-2023/",
+   "https://lanas.fr/conseils-municipaux-2022/",
+   "https://lanas.fr/conseils-municipaux-2021/",
+   "https://lanas.fr/compte-rendu-cm-du-25-mai-2020-election-maire-et-adjoints/",
+   "https://lanas.fr/cr-conseil-municipal-12-10-2020/",
+   "https://lanas.fr/compte-rendu-13-septembre-2021/",
+   "https://lanas.fr/conseils-municipaux-2021/compte-rendu-19-juillet-2021/",
+   "https://lanas.fr/compte-rendu-22-juin-2021/",
+   "https://lanas.fr/compte-rendu-10-mai-2021/",
+   "https://lanas.fr/compte-rendu-12-avril-2021/",
+   "https://lanas.fr/compte-rendu-11-mars-2021/",
+   "https://lanas.fr/cpte-rendu-conseil-municipal-10-02-21/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!211217)[^/]*$"
+ },
  "07139": {
   "site": "https://laviolle.wordpress.com/la-mairie/",
   "pages": [
@@ -1248,6 +1330,11 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "pv-010722",
+   "compte-rendu-cm-210322",
+   "cr-1122"
   ]
  },
  "07145": {
@@ -1259,6 +1346,9 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "pv-seance-du-04-27-2026-FR-349"
   ]
  },
  "07156": {
@@ -1269,7 +1359,17 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/(?![^/]*feuille)[^/]*$"
+  "garder": "/(?![^/]*feuille)[^/]*$",
+  "sansLien": [
+   "2021-05-26-conseil-municipal-du-26-mai-2021-FR-69",
+   "2024-10-01-conseil-municipal-du-1er-octobre-2024-FR-455",
+   "2022-09-22-conseil-municipal-du-22-septembre-2022-FR-293",
+   "2022-06-30-conseil-municipal-du-30-juin-2022-FR-219",
+   "2024-12-18-conseil-municipal-du-18-decembre-2024-FR-457",
+   "2024-04-15-conseil-municipal-du-15-avril-2024-FR-409",
+   "2025-07-01-conseil-municipal-du-1er-juillet-2025-FR-499",
+   "2025-12-10-conseil-municipal-du-10-decembre-2025-FR-557"
+  ]
  },
  "07158": {
   "site": "https://www.mezilhac.fr/",
@@ -1278,7 +1378,44 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "COMPTE-RENDU-SEANCE-16-NOVEMBRE-2023",
+   "COMPTE-RENDU-SEANCE-DU-30-SEPTEMBRE-2025",
+   "COMPTE-RENDU-SEANCE-23-DECEMBRE-2024"
   ]
+ },
+ "07183": {
+  "site": "https://pradons.fr/",
+  "pages": [
+   "https://pradons.fr/compte-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les délibérations du conseil"
+  ]
+ },
+ "07193": {
+  "site": "http://www.mairie-rocher.fr/",
+  "pages": [
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2015/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2017/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2014/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2020/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/compte-rendus-ann%C3%A9e-2024/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2023/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2019/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2025/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2022/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2021/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2018/",
+   "http://www.mairie-rocher.fr/vie-de-la-commune/conseils-municipaux/comptes-rendus-ann%C3%A9e-2016/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(liste|cr|cm|pv|compte|\\d+[ +]+(sept|d[^/]{1,3}cem|f[^/]{1,3}v))[^/]*$"
  },
  "07199": {
   "site": "https://www.rosieres-ardeche.com/",
@@ -1288,7 +1425,14 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/(?!plan|bm-|bulletin)[^/]*$"
+  "garder": "/(?!plan|bm-|bulletin)[^/]*$",
+  "sansLien": [
+   "conseil-11-juin-2020",
+   "PV-DU-280923",
+   "Proces-verbal-du-181125",
+   "Proces-verbal-CM-du-17-decembre-2025",
+   "Proces-verbal-CM-du-300326"
+  ]
  },
  "07201": {
   "site": "http://www.ruoms.fr/",
@@ -1297,6 +1441,9 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "PV-CM2-8.4.2024"
   ]
  },
  "07202": {
@@ -1306,7 +1453,22 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "5-COMPTE-RENDU-DU-CONSEIL-MUNICIPAL-du-8-août-2020-à-16h",
+   "CRCM20-12-2021"
   ]
+ },
+ "07210": {
+  "site": "https://www.saint-andeol-de-vals.fr/",
+  "pages": [
+   "https://www.saint-andeol-de-vals.fr/vie-municipale/les-comptes-rendus/",
+   "https://www.saint-andeol-de-vals.fr/compte-rendu-du-conseil-municipal-du-19-fevrier-2021/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?!DICRIM)[^/]*$"
  },
  "07229": {
   "site": "https://www.saint-didier-sous-aubenas.fr/",
@@ -1318,15 +1480,6 @@
   ],
   "garder": "/[^/]*pv[^/]*$"
  },
- "07237": {
-  "site": "https://www.saint-fortunat-sur-eyrieux.fr/",
-  "pages": [
-   "https://www.saint-fortunat-sur-eyrieux.fr/vie-municipale/conseil-municipal/"
-  ],
-  "quoi": [
-   "les délibérations du conseil"
-  ]
- },
  "07240": {
   "site": "https://www.saint-georges-les-bains.fr/",
   "pages": [
@@ -1336,7 +1489,12 @@
    "les procès-verbaux du conseil",
    "les listes de délibérations"
   ],
-  "garder": "/(?!ordre-du-jour|convoc)[^/]*$"
+  "garder": "/(?!ordre-du-jour|convoc)[^/]*$",
+  "sansLien": [
+   "4.-PV-registre-24.06.2025-",
+   "99_AI-007-210702403-20260320-TABLEAUPROCLAM-AI-1-1_1",
+   "PV-05062026-2"
+  ]
  },
  "07245": {
   "site": "http://www.saint-jean-de-muzols.fr/",
@@ -1352,6 +1510,15 @@
    "les listes de délibérations"
   ]
  },
+ "07247": {
+  "site": "https://www.saint-jean-le-centenier.fr/",
+  "pages": [
+   "https://www.saint-jean-le-centenier.fr/vie-municipale/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ]
+ },
  "07255": {
   "site": "https://www.saint-julien-en-saint-alban.fr/",
   "pages": [
@@ -1361,6 +1528,18 @@
    "les procès-verbaux du conseil"
   ]
  },
+ "07264": {
+  "site": "https://www.stmarceldardeche.fr/",
+  "pages": [
+   "https://www.stmarceldardeche.fr/la-mairie/deliberations",
+   "https://www.stmarceldardeche.fr/la-mairie/conseils-municipaux"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les listes de délibérations"
+  ],
+  "garder": "/(liste|pv|deliberation)[^/]*$"
+ },
  "07267": {
   "site": "https://www.st-martial.com/",
   "pages": [
@@ -1368,6 +1547,9 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "proces-verbal-du-05-11-26-08122026153651"
   ]
  },
  "07269": {
@@ -1389,6 +1571,11 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "proces-verbal-du-conseil-municipal-du-2-mars-2026_FR",
+   "proces-verbal-du-conseil-municipal-du-25-juin-2024_2_FR",
+   "proces-verbal-du-conseil-municipal-du-10-avril-2024_FR"
   ]
  },
  "07280": {
@@ -1399,6 +1586,10 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "05-CR-CM-28-05-2021",
+   "2019-11-CR-CM-27-11-2019"
   ]
  },
  "07292": {
@@ -1408,6 +1599,11 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "Compte-rendu-du-Conseil-Municipal-du-18-12-2024-",
+   "CM-DU-27-03-2026-",
+   "CM-du-11-09-2026"
   ]
  },
  "07295": {
@@ -1437,7 +1633,35 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "PROCES-VERBAL-29.09.2026",
+   "PROCES-VERBAL-05.06.2026",
+   "PROCES-VERBAL-30.03.2026"
   ]
+ },
+ "07298": {
+  "site": "https://www.saint-symphorien-sous-chomerac.fr/",
+  "pages": [
+   "https://saint-symphorien-sous-chomerac.fr/conseils-municipaux/",
+   "https://www.saint-symphorien-sous-chomerac.fr/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les listes de délibérations"
+  ],
+  "garder": "/(?!note)[^/]*$"
+ },
+ "07299": {
+  "site": "https://www.saint-symphorien-de-mahun.fr/",
+  "pages": [
+   "https://www.saint-symphorien-de-mahun.fr/comptes-rendus/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les listes de délibérations"
+  ],
+  "garder": "/(?![^/]*ccas)[^/]*$"
  },
  "07301": {
   "site": "http://www.saint-victor-ardeche.fr/",
@@ -1456,7 +1680,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?!OJ)[^/]*$"
+  "garder": "/(?!OJ)[^/]*$",
+  "sansLien": [
+   "CRCM+20260605-e09976b8"
+  ]
  },
  "07306": {
   "site": "https://www.sampzon.fr/",
@@ -1467,6 +1694,12 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les listes de délibérations"
+  ],
+  "sansLien": [
+   "CR-CM-20.11.25",
+   "pv-saeance-29-AVRIL-2026",
+   "pv-seance-du-05-juin-2026",
+   "SKM_C250i26111216070"
   ]
  },
  "07323": {
@@ -1515,7 +1748,10 @@
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
   ],
-  "garder": "/(proces|compte)[^/]*$"
+  "garder": "/(proces|compte)[^/]*$",
+  "sansLien": [
+   "proces-verbal-du-27-03-2026-FR-746"
+  ]
  },
  "07338": {
   "site": "http://www.vernoux-en-vivarais.fr/",
@@ -1561,6 +1797,15 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "pv-15-04-2024-FR-174",
+   "pv-23-09-2024-FR-175",
+   "pv-cm-20-fevrier-2023-FR-113",
+   "pv-cm-14-09-2026-FR-262",
+   "pv-cm-15-mars-2023-FR-112",
+   "pv-cm-28-10-2020-FR-61",
+   "pv-cm-11-09-2020-FR-60"
   ]
  },
  "15001": {
