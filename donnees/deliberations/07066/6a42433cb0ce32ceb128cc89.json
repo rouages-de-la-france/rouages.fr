@@ -1,0 +1,63 @@
+{
+  "id": "6a42433cb0ce32ceb128cc89",
+  "url": "https://www.saas-legalview.fr/api/public/legalview/doc/6a42433cb0ce32ceb128cc89/file",
+  "sha256": "786031bc27bba772cb9fcd46ba53058ca2faa4ecb7ea8113f1d384048b18cb09",
+  "nature": "proces-verbal",
+  "seance": "2026-06-05",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 16,
+  "deliberations": [
+    {
+      "numero": "2026_06_05_01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "2026_06_05_02",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 6
+    },
+    {
+      "numero": "2026_06_05_03",
+      "objet": "Fixation du taux de majoration des indemnités de fonction des élus",
+      "famille": 4,
+      "resume": "Le conseil applique, à compter du 1er juin 2026, une majoration de 15 % des indemnités de fonction des élus, la commune ayant eu la qualité de chef-lieu de canton.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 9
+    },
+    {
+      "numero": "2026_06_05_04",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 11
+    },
+    {
+      "numero": "2026_06_05_05",
+      "objet": "Convention de mise à disposition de places de stationnement",
+      "famille": 2,
+      "resume": "Le conseil approuve la convention de mise à disposition de 15 places de stationnement situées le long de l'allée René Cassin, dans le cadre du projet des hébergements seniors.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 13
+    }
+  ],
+  "ecartes": [
+    "2026_06_05_01 : porte sur une personne, compté sans objet ni résumé",
+    "2026_06_05_02 : porte sur une personne, compté sans objet ni résumé",
+    "2026_06_05_04 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

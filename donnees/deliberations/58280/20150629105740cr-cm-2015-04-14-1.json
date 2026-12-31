@@ -13,7 +13,7 @@
       "numero": "2015/0034",
       "objet": "LECTURE LETTRE PREFET",
       "famille": 4,
-      "resume": "",
+      "resume": "Le maire donne partiellement lecture d'une lettre du préfet du 10 avril 2015 sur le projet ELODIE et le blocage du budget.",
       "resultat": "non_indique",
       "voix": null,
       "page": 1
@@ -173,9 +173,9 @@
     },
     {
       "numero": "2015/0052",
-      "objet": "",
+      "objet": "ELODIE",
       "famille": 7,
-      "resume": "",
+      "resume": "Point sur le chantier ELODIE, qui a un retard global de 3 mois.",
       "resultat": "non_indique",
       "voix": null,
       "page": 9
@@ -343,9 +343,5 @@
       "page": 15
     }
   ],
-  "ecartes": [
-    "2015/0034 : le résumé nomme quelqu'un, retiré",
-    "2015/0052 : l'intitulé nomme quelqu'un, retiré",
-    "2015/0052 : le résumé nomme quelqu'un, retiré"
-  ]
+  "ecartes": []
 }

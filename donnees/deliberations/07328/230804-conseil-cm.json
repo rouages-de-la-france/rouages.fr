@@ -1,0 +1,53 @@
+{
+  "id": "230804-conseil-cm",
+  "url": "https://vagnas-ardeche.com/wp-content/uploads/2024/01/230804-conseil_CM.pdf",
+  "sha256": "e9c8e6b857457eb140a353666b31eaf0c4f6351b43e103f23161194397520a3a",
+  "nature": "proces-verbal",
+  "seance": "2023-08-04",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Demande de prêt.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Révision des loyers",
+      "famille": 2,
+      "resume": "Le conseil approuve la révision des loyers des 5 biens communaux loués selon l'indice de référence du 4ème trimestre 2022, soit une hausse de près de 3,50 %.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Achat à la SCI d'une partie d'un terrain pour l'élargissement de la RD 579",
+      "famille": 2,
+      "resume": "Le conseil approuve l'achat à une SCI de 294 m2 de terrain, au prix de 5€ le m2, pour élargir la RD 579 et l'accès au Chemin des Vignes.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "3 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

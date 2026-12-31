@@ -101,7 +101,7 @@
     },
     {
       "numero": "11",
-      "objet": "",
+      "objet": "INTEGRATION DE BIENS PAR LE COMPTE 1021",
       "famille": 6,
       "resume": "Le conseil intègre à l'actif de la commune deux parcelles de terrain nu situées rue du midi, pour une valeur de 9 600 €.",
       "resultat": "unanimite",
@@ -119,7 +119,7 @@
     },
     {
       "numero": "13",
-      "objet": "",
+      "objet": "INSTAURATION DE LA REDEVANCE D'OCCUPATION DU DOMAINE PUBLIC (RODP) DUE PAR LES OPERATEURS DE COMMUNICATIONS ELECTRONIQUES",
       "famille": 2,
       "resume": "Le conseil instaure la redevance due par les opérateurs de communications électroniques et la fixe aux plafonds de 2026, dont 49,11 € par kilomètre d'artère en souterrain et 65,49 € en aérien pour le domaine routier.",
       "resultat": "unanimite",
@@ -152,8 +152,6 @@
     "6 : porte sur une personne, compté sans objet ni résumé",
     "7 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
-    "10 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "11 : l'intitulé nomme quelqu'un, retiré",
-    "13 : l'intitulé nomme quelqu'un, retiré"
+    "10 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -15,6 +15,25 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-ardeche-fin
+  date: 2026-12-31
+  genre: donnees
+  titre: Quatorze communes de plus en Ardèche, dont Aubenas et Le Teil
+  texte: >-
+    Aubenas, Le Teil, Villeneuve-de-Berg, Vals-les-Bains, Chomérac, Saint-Marcel-lès-Annonay, Vagnas, Laurac-en-Vivarais,
+    Saint-Barthélemy-Grozon, Vernosc-lès-Annonay, Monestier, Baix, Lespéron et Pailharès : leurs pages disent ce que le
+    conseil municipal a décidé. Plus de 6 700 délibérations, depuis 2009 au Teil. Cela fait 91 communes lues dans le
+    département.
+  lien: /commune/07019
+- id: deliberations-intitules-retrouves
+  date: 2026-12-31
+  genre: correction
+  titre: Plus de 3 600 délibérations retrouvent leur intitulé
+  texte: >-
+    Pour ne nommer aucun particulier, nous retirons les intitulés qui en citent un. Le contrôle se trompait souvent :
+    il prenait « nombre », « Nevers » ou « école Jean-Jaurès » pour des personnes. Il distingue mieux les deux, et
+    connaît maintenant le nom des élus de chaque commune.
+  lien: /commune/58194
 - id: deliberations-ardeche
   date: 2026-12-31
   genre: donnees

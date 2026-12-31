@@ -22,7 +22,7 @@
       "numero": "5",
       "objet": "Nominations de voies",
       "famille": 2,
-      "resume": "",
+      "resume": "Le conseil nomme plusieurs voies : impasses Germaine Tillion, Louise Michel, du Champ Fleuri, du Clos des Près, Camille Garnier et des Bouleaux.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -75,7 +75,6 @@
   ],
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "5 : le résumé nomme quelqu'un, retiré",
     "8 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

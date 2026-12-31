@@ -40,7 +40,7 @@
       "numero": "",
       "objet": "Points sur l’avancement des projets",
       "famille": 1,
-      "resume": "",
+      "resume": "Le conseil décide d’intenter un recours auprès du Président de la République et du Premier Ministre contre le refus d’isolation extérieure de l’ancienne gendarmerie par l’Architecte des Bâtiments de France.",
       "resultat": "non_indique",
       "voix": null,
       "page": 2
@@ -75,7 +75,6 @@
   ],
   "ecartes": [
     "page 1 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : le résumé nomme quelqu'un, retiré"
+    "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "id": "69cb6c76e9bcb578b89c323f",
+  "url": "https://www.saas-legalview.fr/api/public/legalview/doc/69cb6c76e9bcb578b89c323f/file",
+  "sha256": "9e674692daa9d852260cd40ab7866d5098a5376cb16e18cd78b8b1047830d453",
+  "nature": "proces-verbal",
+  "seance": "2026-03-20",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 13,
+  "deliberations": [
+    {
+      "numero": "2026_03_20_01",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "2026_03_20_02",
+      "objet": "FIXATION DU NOMBRE D’ADJOINTS",
+      "famille": 4,
+      "resume": "Le conseil fixe à cinq le nombre des adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 8
+    },
+    {
+      "numero": "2026_03_20_03",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 8
+    },
+    {
+      "numero": "2026_03_20_04",
+      "objet": "FIXATION DES INDEMNITES DE FONCTION DES ELUS",
+      "famille": 4,
+      "resume": "Le conseil fixe les indemnités de fonction à 20,70% de l'indice brut terminal pour chaque adjoint et à 6% pour chaque conseiller municipal délégué.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 10
+    },
+    {
+      "numero": "2026_03_20_05",
+      "objet": "LECTURE DE LA CHARTE DE L’ELU LOCAL",
+      "famille": 4,
+      "resume": "Le conseil prend acte de la charte de l'élu local.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 12
+    }
+  ],
+  "ecartes": [
+    "2026_03_20_01 : porte sur une personne, compté sans objet ni résumé",
+    "2026_03_20_03 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}
