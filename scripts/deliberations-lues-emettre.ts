@@ -724,7 +724,8 @@ export function pdfsDe(html: string, base: string): string[] {
   // Le site d'Arpajon-sur-Cère sert ses PDF sous « /fr/media/<nom>/ » ; `garder` y choisit les comptes rendus.
   if (/cab-SlideshowItem/.test(html)) for (const m of html.matchAll(/href="(\/fr\/media\/[^"/?#]+\/)"/gi)) vus.add(new URL(m[1], base).toString());
   for (const u of affichageIntraMuros(html)) vus.add(u);
-  return [...vus];
+  // La visionneuse pdf.js (« viewer.html?file=https://…/PV.pdf », Arlebosc) : le document est celui qu'elle montre.
+  return [...new Set([...vus].map((u) => (/\/viewer\.html$/i.test(new URL(u).pathname) && new URL(u).searchParams.get('file')?.match(/^https?:\/\/\S+$/)?.[0]) || u))];
 }
 
 const MOIS_ECRITS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];

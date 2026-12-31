@@ -491,6 +491,10 @@ ok(robotsAbsent(new Error('https://files.appli-intramuros.com/robots.txt : 403')
   ok(lu(90) === 'P5\n2 3\n255\ndaebfc' && lu(270) === 'P5\n2 3\n255\ncfbead', 'une page couchée se tourne d’un quart de tour, des deux côtés');
 }
 ok(
+  pdfsDe('<a href="https://ex.fr/pdfjs/web/viewer.html?file=https://ex.fr/PV-1.pdf">x</a><a href="https://ex.fr/PV-1.pdf">x</a>', 'https://ex.fr/').join() === 'https://ex.fr/PV-1.pdf',
+  'une visionneuse pdf.js ne compte pas pour un second document',
+);
+ok(
   memeAdresse('http://www.exemple.fr/a.pdf', 'https://www.exemple.fr/a.pdf\n') && !memeAdresse('https://www.exemple.fr/a.pdf', 'https://www.exemple.fr/b.pdf'),
   'une adresse passée de http à https reste le même document',
 );
