@@ -23,6 +23,15 @@ nouveautes:
     Sur la page de chaque commune, la liste du maire, des adjoints et des conseillers renvoie maintenant au répertoire
     national des élus, d’où viennent ces noms. Le lien manquait à cet endroit.
   lien: /commune/03165#elus
+- id: retrait-historique-public
+  date: 2026-12-31
+  genre: correction
+  titre: Ce qu’un retrait de nom n’efface pas
+  texte: >-
+    Les pages « Signaler » et « Mentions légales » laissaient croire qu’un nom retiré ne restait nulle part dans nos
+    fichiers. Il n’est plus sur le site, mais l’historique public du code garde les anciennes versions. Les deux pages
+    le disent, avec le fondement de cette publication.
+  lien: /signaler#historique
 - id: deliberations-ardeche-fin
   date: 2026-12-31
   genre: donnees
