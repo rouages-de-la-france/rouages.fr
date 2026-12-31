@@ -1,0 +1,36 @@
+{
+  "id": "pv-reunion-cm-du-15-octobre-2024",
+  "url": "http://www.mairie-rocher.fr/app/download/19932134125/PV+r%C3%A9union+CM+du+15+octobre+2024.pdf",
+  "sha256": "e750cd48bd7a627a3d2233764ad66ebafd3be01d41900b4dbd5c137d5bfee95c",
+  "nature": "proces-verbal",
+  "seance": "2024-10-15",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Création d'un EHPAD public autonome",
+      "famille": 7,
+      "resume": "Le conseil se prononce pour la création d'un EHPAD public autonome.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Délibération ajoutée",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "page 2 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "page 3 : résumé trop éloigné de la lecture de Tesseract, retiré",
+    "page 3 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

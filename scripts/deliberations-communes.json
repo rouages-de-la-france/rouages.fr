@@ -1074,6 +1074,9 @@
   ],
   "garder": "/(?!menu)[^/]*$",
   "sansLien": [
+   "pv-avril-2026",
+   "pv-septembre-2026",
+   "pv-novembre-2026",
    "cr-juillet-2020-3",
    "cr-novembre-2020",
    "cr-janvier-2021",
@@ -1144,7 +1147,20 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|cr|liste|compte|cm|\\d\\d\\.\\d\\d\\.\\d\\d)[^/]*$"
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|cr|liste|compte|cm|\\d\\d\\.\\d\\d\\.\\d\\d)[^/]*$",
+  "sansLien": [
+   "PV-du-CM-01.04.2023-04042023160023",
+   "PV-du-CM-03.06.2023",
+   "PV-signe-du-23.08.2025",
+   "PV-du-28.05.2025-signe",
+   "PV-du-28.03.2025-signe",
+   "10.01.25",
+   "PV-CM-07-09-2026",
+   "PV-28-SEPTEMBRE-signe",
+   "PV-2-JUILLET-2026",
+   "PV-19-05-2026",
+   "PV-27-04-2026"
+  ]
  },
  "07040": {
   "site": "https://www.boucieuleroi.com/",
@@ -1199,6 +1215,8 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(pv|liste|cr)[^/]*$",
   "sansLien": [
+   "PV+du+30+juin+2025",
+   "PV+du+15.12.2025",
    "PV+1+Instal+Conseil+municipal+22.03.26",
    "PV+du+25.06.2026"
   ]
@@ -1301,7 +1319,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?=[^/]*(PV_CM|liste|CR_CM|PV_du))[^/]*$"
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?=[^/]*(PV_CM|liste|CR_CM|PV_du))[^/]*$",
+  "sansLien": [
+   "20260302_PV_CM_08122025"
+  ]
  },
  "07073": {
   "site": "https://www.le-crestet.fr/",
@@ -1545,7 +1566,14 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(liste|compte|proc|pv|cr-)[^/]*$"
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(liste|compte|proc|pv|cr-)[^/]*$",
+  "sansLien": [
+   "PV-du-23-Juin-2025",
+   "PV-du-19.01.2026",
+   "PV-du-14-Avril-2025",
+   "PV-du-31-Mars-2025",
+   "PV-du-27-Janvier-2025"
+  ]
  },
  "07139": {
   "site": "https://laviolle.wordpress.com/la-mairie/",
@@ -1649,6 +1677,7 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?=[^/]*(pv|d[eé]lib|compte|liste|cr))[^/]*$",
   "sansLien": [
+   "pvnov2022",
    "27avrilpv2",
    "pv16novembre"
   ]
@@ -1680,6 +1709,8 @@
    "les délibérations du conseil"
   ],
   "sansLien": [
+   "Délib-du-19-09-2018",
+   "Délib-du-03-06-2020",
    "Deliberation-14042025",
    "Proces-verbal-Conseil-municipal-du-14-Avril-2025",
    "Proces-verbal-Conseil-municipal-du-25-septembre-2026",
@@ -1788,7 +1819,10 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?!Cpte-rendu-de-la-Com|PROCLAM)(?=[^/]*(pv|cr|cm|compte|liste|avril))[^/]*$"
+  "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(?!Cpte-rendu-de-la-Com|PROCLAM)(?=[^/]*(pv|cr|cm|compte|liste|avril))[^/]*$",
+  "sansLien": [
+   "PV-du-CM-du-17-07-2026"
+  ]
  },
  "07210": {
   "site": "https://www.saint-andeol-de-vals.fr/",
@@ -2169,6 +2203,12 @@
   ],
   "garder": "/(?![^/]*(brouillon|projet|provisoire|convoc|affichage\\.|ordre-du-jour|arr[eê]t))(\\d{4}-\\d\\d-\\d\\d|pv|liste|cr|compte)[^/]*$",
   "sansLien": [
+   "CR-conseil-du-26-01-23",
+   "PV-CONCEIL-DU-14-04-2025",
+   "2020-07-10",
+   "pv-Conseil-municipal-du-11.04.2024",
+   "pv-conseil-du-27-05-2025",
+   "pv-approuve-et-signe",
    "PV-DESIGNATION-DES-DELEGUES-ET-SUPPLEANTS-vise-SIGNE",
    "PV-2du-conseil-du-05-06-26-correction-du-24-06-26"
   ]
@@ -2255,6 +2295,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "CR-Conseil-municipal-du-13-décembre-2021",
    "conseil-municipal-du-18-fevrier-2015-fr-57",
    "conseil-municipal-du-27-aout-2014-fr-46",
    "conseil-municipal-du-25-janvier-2016-fr-74",
