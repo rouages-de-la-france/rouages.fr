@@ -1,0 +1,53 @@
+{
+  "id": "liste-des-deliberations-du-02-06-2026",
+  "url": "https://www.largentiere.fr/wp-content/uploads/2026/06/Liste-des-deliberations-du-02.06.2026.pdf",
+  "sha256": "329a8b8c1c0f8ad0a5c93ea8028c151efc8ea2adc9429a1b27a591c519c63d1f",
+  "nature": "liste",
+  "seance": "2026-06-02",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026-048",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-049",
+      "objet": "Avis sur l'élaboration du PLUi",
+      "famille": 1,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-050",
+      "objet": "Admission en non valeur de titres de recettes(2011, 201, 2013, 2019 et 2021)",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-051",
+      "objet": "Avancement de grade et modification du tableau des effectifs",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-048 : porte sur une personne, compté sans objet ni résumé",
+    "2026-049 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

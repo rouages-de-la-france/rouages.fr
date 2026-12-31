@@ -1,0 +1,81 @@
+{
+  "id": "pv-du-23-septembre",
+  "url": "http://www.mairie-rocher.fr/app/download/19908224725/pv+du+23+septembre.pdf",
+  "sha256": "7cea1803af0ae010584ceb3b9049386fefd58f259a15f34d7181c9ab53890e58",
+  "nature": "proces-verbal",
+  "seance": "2024-09-23",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 11,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "ACCOMPAGNEMENT NUMERIQUE SUR MESURE",
+      "famille": 7,
+      "resume": "Le conseil approuve la convention de partenariat entre la Communauté de communes du Val de Ligne et l'Incubateur des Territoires de l'ANCT, pour un accompagnement numérique des communes d'environ 8 000€ HT financé intégralement par l'ANCT.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "DELIBERATION RELATIVE A L'INSTAURATION DES HEURES SUPPLEMENTAIRES ET COMPLEMENTAIRES",
+      "famille": 3,
+      "resume": "Le conseil instaure les heures complémentaires, majorées de 10 % puis de 25 %, et les indemnités horaires pour travaux supplémentaires, compensées par un repos compensateur ou une indemnité.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "DECISIONS BUDGETAIRES MODIFICATIVES",
+      "famille": 6,
+      "resume": "Le conseil approuve les décisions modificatives du budget 2024 : 10 790,00 de moins pour l'entretien des bâtiments, 10 000,00 de plus pour les rémunérations et 790,00 de plus pour les provisions.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 6
+    },
+    {
+      "numero": "",
+      "objet": "SUBVENTIONS VOYAGES SCOLAIRES",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 7
+    },
+    {
+      "numero": "",
+      "objet": "CONVENTION MISE A DISPOSITION LOCAL A L'ACCA DE ROCHER",
+      "famille": 2,
+      "resume": "Le conseil approuve la mise à disposition gratuite de l'annexe du garage communal à l'ACCA de Rocher les week-ends du 1er septembre 2024 au 28 février 2025, avec une participation annuelle de 50 Euros pour l'eau et l'électricité.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 8
+    },
+    {
+      "numero": "",
+      "objet": "CDC VAL DE LIGNE = Modification Statuts",
+      "famille": 4,
+      "resume": "Le conseil approuve la modification des statuts de la CDC Val de Ligne, qui concerne l'enfance.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 9
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 10
+    }
+  ],
+  "ecartes": [
+    "page 7 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
+    "page 10 : porte sur une personne, compté sans objet ni résumé",
+    "page 10 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

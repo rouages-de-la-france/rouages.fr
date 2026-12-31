@@ -1,0 +1,44 @@
+{
+  "id": "cm-18-01-10",
+  "url": "https://chirols.fr/images/documents/CM/CM_18_01_10.pdf",
+  "sha256": "e608bfd144d4b3b479deba86f810c443f201ec48de7f197d716bc78df1b177a4",
+  "nature": "proces-verbal",
+  "seance": "2018-01-10",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "SPANC",
+      "famille": 7,
+      "resume": "Le conseil instaure un Service Public d'Assainissement Non Collectif au niveau de la commune.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Assurance employés communaux SOFAXIS",
+      "famille": 3,
+      "resume": "Le conseil renouvelle le contrat d'assurance statutaire auprès de SOFAXIS, qui couvre les risques financiers de la commune en cas d'arrêts maladie des agents titulaires.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

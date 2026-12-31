@@ -689,6 +689,16 @@ export function adresseALire(url: string): string {
   return SIGNEES.get(url) ?? (d ? d[1] + url.slice(d[0].length) : url);
 }
 
+/** L'adresse dont partent les liens relatifs d'une page : sa balise `<base>`, sinon la page elle-même, comme dans un navigateur. */
+export function baseDe(html: string, page: string): string {
+  const m = html.match(/<base\s[^>]*href\s*=\s*["']([^"']+)["']/i);
+  try {
+    return m ? new URL(sansEntites(m[1]), page).toString() : page;
+  } catch {
+    return page;
+  }
+}
+
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(\?[^"'#]*\bSignature=[^"'#]*)["']/gi)) {
@@ -714,7 +724,8 @@ export function pdfsDe(html: string, base: string): string[] {
   // Le site d'Arpajon-sur-Cère sert ses PDF sous « /fr/media/<nom>/ » ; `garder` y choisit les comptes rendus.
   if (/cab-SlideshowItem/.test(html)) for (const m of html.matchAll(/href="(\/fr\/media\/[^"/?#]+\/)"/gi)) vus.add(new URL(m[1], base).toString());
   for (const u of affichageIntraMuros(html)) vus.add(u);
-  return [...vus];
+  // La visionneuse pdf.js (« viewer.html?file=https://…/PV.pdf », Arlebosc) : le document est celui qu'elle montre.
+  return [...new Set([...vus].map((u) => (/\/viewer\.html$/i.test(new URL(u).pathname) && new URL(u).searchParams.get('file')?.match(/^https?:\/\/\S+$/)?.[0]) || u))];
 }
 
 const MOIS_ECRITS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
@@ -826,7 +837,7 @@ export function departager(urls: string[], dossier: string) {
     if (membres.length < 2) continue;
     const fichier = join(dossier, `${id}.json`);
     const garde = existsSync(fichier) ? (JSON.parse(readFileSync(fichier, 'utf8')) as { url?: string }).url : undefined;
-    for (const u of membres) if (u !== garde && accentsDecomposes(u) !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
+    for (const u of membres) if (!memeAdresse(u, garde ?? '') && accentsDecomposes(u) !== garde) SUFFIXES.set(u, createHash('sha256').update(u).digest('hex').slice(0, 8));
   }
 }
 
@@ -842,6 +853,30 @@ const tesseract = (image: string, mode: string, options: string[] = []) =>
     maxBuffer: 1 << 26,
     env: { ...process.env, OMP_THREAD_LIMIT: '1' },
   });
+
+/** La part des points sombres d'une image PGM (huit bits), sur un échantillon. */
+export function encre(pgm: Uint8Array): number {
+  let sombres = 0, vus = 0;
+  for (let i = 64; i < pgm.length; i += 7, vus++) if (pgm[i] < 128) sombres++;
+  return sombres / Math.max(1, vus);
+}
+
+/** Une image PGM (P5, huit bits) tournée d'un quart de tour, vers la droite (90) ou vers la gauche (270). */
+export function tournerPgm(pgm: Uint8Array, sens: 90 | 270): Uint8Array {
+  const tete = /^P5\s+(\d+)\s+(\d+)\s+255\s/.exec(Buffer.from(pgm.subarray(0, 64)).toString('latin1'));
+  if (!tete) throw new Error('image PGM inattendue.');
+  const [l, h] = [Number(tete[1]), Number(tete[2])];
+  const source = pgm.subarray(tete[0].length);
+  const debut = Buffer.from(`P5\n${h} ${l}\n255\n`, 'latin1');
+  const sortie = new Uint8Array(debut.length + l * h);
+  sortie.set(debut);
+  for (let y = 0; y < h; y++)
+    for (let x = 0; x < l; x++) {
+      const [nx, ny] = sens === 90 ? [h - 1 - y, x] : [y, l - 1 - x];
+      sortie[debut.length + ny * h + nx] = source[y * l + x];
+    }
+  return sortie;
+}
 
 /** La part des petits mots du français dans une page : un cinquième à un tiers d'un texte, presque rien d'une page
  * lue à l'envers. « à » ne compte pas : c'est aussi ce que Tesseract voit dans le bruit. */
@@ -918,10 +953,23 @@ export function ocr(octets: Uint8Array): string[] {
       const image = join(dossier, 'p.pgm');
       execFileSync('pdftoppm', ['-r', '300', '-gray', '-f', String(i + 1), '-l', String(i + 1), '-singlefile', join(dossier, 'd.pdf'), join(dossier, 'p')]);
       const page = tesseract(image, '4');
-      if (lisible(page)) return page;
+      const courte = (t: string) => t.replace(/\s/g, '').length < 100;
+      // Presque rien de lu : une page blanche ou de signatures, ou bien une page couchée. L'encre les départage.
+      if (lisible(page) && !(courte(page) && encre(readFileSync(image)) > 0.01)) return page;
       // Une page scannée à l'envers ou couchée : le mode 1 cherche d'abord son sens. On garde la plus lisible.
       const redressee = tesseract(image, '1');
-      return petitsMots(redressee) > petitsMots(page) ? redressee : page;
+      if (lisible(redressee) && !courte(redressee)) return redressee;
+      // Une page couchée au texte rare : le mode 1 n'en trouve pas le sens. On la tourne nous-mêmes, d'un côté puis
+      // de l'autre (listes de Saint-Jean-de-Muzols et de Sampzon, 2025-2026).
+      const pgm = readFileSync(image);
+      const lectures = [page, redressee];
+      for (const sens of [90, 270] as const) {
+        writeFileSync(image, tournerPgm(pgm, sens));
+        lectures.push(tesseract(image, '4'));
+        if (lisible(lectures.at(-1)!) && !courte(lectures.at(-1)!)) return lectures.at(-1)!;
+      }
+      if (courte(page)) return page;
+      return lectures.reduce((a, b) => (petitsMots(b) > petitsMots(a) ? b : a));
     });
     PROPRES.set(textes, numerique.map((x) => x !== null));
     return textes;
@@ -1252,10 +1300,13 @@ export interface Lecteur {
 export const SESSION = join(RACINE, '.cache', 'lecture-session');
 const baseSession = (code: string, url: string) => join(SESSION, code, idDe(url));
 
+/** La même adresse, au protocole près : le site des Vans donne ses liens tantôt en https, tantôt en http. */
+export const memeAdresse = (a: string, b: string) => a.trim().replace(/^http:/i, 'https:') === b.trim().replace(/^http:/i, 'https:');
+
 /** Le dépôt de séance est-il bien celui de cette adresse ? */
 const deposeDe = (code: string, url: string) => {
   const base = baseSession(code, url);
-  return existsSync(`${base}.url`) && readFileSync(`${base}.url`, 'utf8').trim() === url;
+  return existsSync(`${base}.url`) && memeAdresse(readFileSync(`${base}.url`, 'utf8'), url);
 };
 
 export const lecteurSession: Lecteur = {
@@ -1348,7 +1399,7 @@ export const robotsAbsent = (e: unknown) => /: 4\d\d$/.test(e instanceof Error ?
 /** Ce document est-il déjà rangé à cette adresse exacte ? */
 function dejaRangee(dossier: string, url: string): boolean {
   const f = join(dossier, `${idDe(url)}.json`);
-  return existsSync(f) && (JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url === url;
+  return existsSync(f) && memeAdresse((JSON.parse(readFileSync(f, 'utf8')) as { url: string }).url, url);
 }
 
 /** Lit les documents nouveaux des communes, jusqu'au plafond. */
@@ -1405,7 +1456,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
             urls.push(...theme.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
           }
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
-          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
+          urls.push(...pdfsDe(html, baseDe(html, p)).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;

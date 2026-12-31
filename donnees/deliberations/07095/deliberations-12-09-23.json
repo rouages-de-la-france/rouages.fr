@@ -1,0 +1,38 @@
+{
+  "id": "deliberations-12-09-23",
+  "url": "https://gilhocsurormeze.fr/wp-content/uploads/2023/09/Deliberations-12-09-23.pdf",
+  "sha256": "85a2e53b89cdddd569f60a5ce3f9faa6f1f3290e98f6016260c730458b4e6fb3",
+  "nature": "liste",
+  "seance": "2023-09-12",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "CESSION TERRAIN RUE DU TEMPLE",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2023/22",
+      "objet": "ACQUISITION TERRAIN",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        4,
+        2,
+        1
+      ],
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2023/12 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

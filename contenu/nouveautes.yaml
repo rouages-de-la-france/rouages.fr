@@ -15,6 +15,25 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-ardeche
+  date: 2026-12-31
+  genre: donnees
+  titre: Ce que votent 77 communes de l’Ardèche
+  texte: >-
+    Viviers, Saint-Péray, Vesseaux, Les Vans, Guilherand-Granges, Largentière, Le Cheylard et 70 autres : leurs pages
+    disent ce que le conseil municipal a décidé, d’après les procès-verbaux publiés par chaque commune. Près de
+    24 000 délibérations, depuis 2011 pour la plus ancienne. Quand un document manque ou n’est qu’un projet, la
+    page le dit.
+  lien: /commune/07346
+- id: deliberations-pages-couchees
+  date: 2026-12-31
+  genre: correction
+  titre: Des intitulés de délibérations retrouvés à Thiers, Retournac et ailleurs
+  texte: >-
+    Quand une mairie avait numérisé une page de côté, nous la prenions pour une page blanche : la délibération était
+    comptée, sans son intitulé. Environ 270 intitulés sont revenus dans onze communes, dont Saint-Georges-de-Mons,
+    Chaponnay et Belmont-de-la-Loire.
+  lien: /commune/63430
 - id: conseiller-sans-nom
   date: 2026-12-31
   genre: page

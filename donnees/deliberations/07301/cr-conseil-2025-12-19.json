@@ -1,0 +1,57 @@
+{
+  "id": "cr-conseil-2025-12-19",
+  "url": "http://www.saint-victor-ardeche.fr/conseil/fichiers-cr/CR-Conseil_2025-12-19.pdf",
+  "sha256": "d3fa036b6f1fea59b27510699baf7a48d33e5a51956ac00b3f982aee3454135a",
+  "nature": "proces-verbal",
+  "seance": "2025-12-13",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Admissions en non-valeur de titres de recettes pour l'exercice 2025 d'un montant total de 6,88 €",
+      "famille": 6,
+      "resume": "Le conseil admet en non-valeur des titres de recettes dus par La Poste, d'un montant total de 6,88 €.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "4",
+      "objet": "Frais de scolarité Étables (2 délibérations)",
+      "famille": 7,
+      "resume": "Le conseil accepte la participation aux frais scolaires de l'école publique d'Étables pour un enfant de la commune, d'un montant total de 514,60 € au titre de l'année 2024/2025.",
+      "resultat": "adoptee",
+      "voix": [
+        6,
+        3,
+        1
+      ],
+      "page": 2
+    },
+    {
+      "numero": "4",
+      "objet": "Frais de scolarité Étables (2 délibérations)",
+      "famille": 6,
+      "resume": "Le conseil accepte une subvention de 47,00 € pour participer aux sorties scolaires de l'école publique d'Étables au titre de l'année 2024/2025.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : porte sur une personne, compté sans objet ni résumé",
+    "4 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}

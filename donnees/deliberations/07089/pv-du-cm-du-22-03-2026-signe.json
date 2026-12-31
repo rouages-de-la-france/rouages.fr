@@ -1,0 +1,63 @@
+{
+  "id": "pv-du-cm-du-22-03-2026-signe",
+  "url": "https://felines-ardeche.fr/wp-content/uploads/2026/04/PV-du-CM-du-22.03.2026-SIGNE.pdf",
+  "sha256": "1d0375dad526c638180602f0067da9cdbc0add7677271e3b95f1a252d4c75ff5",
+  "nature": "proces-verbal",
+  "seance": "2026-03-22",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "CM-2026-002",
+      "objet": "Approbation du procès-verbal de la séance du Conseil Municipal du 22 janvier 2026",
+      "famille": 4,
+      "resume": "Le conseil approuve le procès-verbal de la séance du 22 janvier 2026.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "CM-2026-003",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "CM-2026-004",
+      "objet": "Détermination du nombre d’adjoints",
+      "famille": 4,
+      "resume": "Le conseil décide de créer 5 postes d'adjoints au maire.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "CM-2026-005",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "CM-2026-006",
+      "objet": "Détermination du montant des indemnités des élus",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "CM-2026-003 : porte sur une personne, compté sans objet ni résumé",
+    "CM-2026-005 : porte sur une personne, compté sans objet ni résumé",
+    "CM-2026-006 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
+  ]
+}

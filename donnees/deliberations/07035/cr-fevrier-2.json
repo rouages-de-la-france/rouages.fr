@@ -1,0 +1,62 @@
+{
+  "id": "cr-fevrier-2",
+  "url": "https://www.boffres.fr/download/298/2026/12443/cr-fevrier-2.pdf",
+  "sha256": "44bac3d04d4733be8377b84920b95bebdc899629bc07d5358cea355bb10ef031",
+  "nature": "proces-verbal",
+  "seance": "2026-02-24",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 8,
+  "deliberations": [
+    {
+      "numero": "01-2026",
+      "objet": "Approbation du Procès-verbal du conseil municipal du 9 décembre 2025",
+      "famille": 4,
+      "resume": "Le conseil approuve le procès-verbal du conseil municipal du 09/12/2025.",
+      "resultat": "adoptee",
+      "voix": [
+        12,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "02-2026",
+      "objet": "Approbation du PLUIH",
+      "famille": 1,
+      "resume": "Le conseil donne un avis favorable à l'approbation du plan local d'urbanisme intercommunal tenant lieu de programme local de l'habitat (PLUiH) de la Communauté de communes Rhône-Crussol.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "03-2026",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "04-2026",
+      "objet": "Suppression d'un emploi permanent",
+      "famille": 3,
+      "resume": "Le conseil supprime à compter du 1/03/2026 un emploi permanent d'adjoint technique à temps non complet de 30h par semaine, à la suite d'un avancement de grade.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "02-2026 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "03-2026 : porte sur une personne, compté sans objet ni résumé",
+    "04-2026 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

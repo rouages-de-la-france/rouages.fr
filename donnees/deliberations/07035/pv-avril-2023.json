@@ -1,0 +1,92 @@
+{
+  "id": "pv-avril-2023",
+  "url": "https://www.boffres.fr/download/216/2023/10267/pv-avril-2023.pdf",
+  "sha256": "8cc007d63c15e631491e2201ac594f8193c32cc8312254c415d8ebcf83655ac1",
+  "nature": "proces-verbal",
+  "seance": "2023-04-04",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 38,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "APPROBATION DU PV DU 23/02/2023",
+      "famille": 4,
+      "resume": "Approuve le procès-verbal du conseil municipal du 23 février 2023.",
+      "resultat": "unanimite",
+      "voix": [
+        10,
+        0,
+        0
+      ],
+      "page": 2
+    },
+    {
+      "numero": "08-2023",
+      "objet": "VOTE DU COMPTE DE GESTION 2022",
+      "famille": 6,
+      "resume": "Approuve le compte de gestion 2022 des trésoriers municipaux, qui n'appelle ni observation ni réserve.",
+      "resultat": "adoptee",
+      "voix": [
+        10,
+        0,
+        0
+      ],
+      "page": 3
+    },
+    {
+      "numero": "09-2023",
+      "objet": "VOTE DU COMPTE ADMINISTRATIF 2022",
+      "famille": 6,
+      "resume": "Approuve, hors de la présence du maire, le compte administratif du budget communal 2022 : résultat de clôture de + 391 637,83 € en fonctionnement et de - 97 349,88 € en investissement.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 5
+    },
+    {
+      "numero": "10-2023",
+      "objet": "Affectation des résultats",
+      "famille": 6,
+      "resume": "Affecte l'excédent de fonctionnement : 171 070,09 € au compte 1068 en investissement et 220 567,74 € au compte 002, excédent de fonctionnement reporté.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 12
+    },
+    {
+      "numero": "11-2023",
+      "objet": "VOTE DU BUDGET PRIMITIF 2023",
+      "famille": 6,
+      "resume": "Approuve le budget primitif 2023, en dépenses et en recettes : 712 836,74 € en fonctionnement et 517 323,95 € en investissement. Le taux de fongibilité est de 7,50 %.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 13
+    },
+    {
+      "numero": "12-2023",
+      "objet": "VOTE DES TAUX 2023",
+      "famille": 6,
+      "resume": "Maintient en 2023 les taux d'imposition de 2022 : taxe foncière sur les propriétés bâties 31,92 %, sur les propriétés non bâties 54,67 %, taxe d'habitation 8,18 %.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 17
+    },
+    {
+      "numero": "13-2023",
+      "objet": "Subventions aux associations 2023",
+      "famille": 6,
+      "resume": "Décide le versement d'une subvention de 145 € aux associations le sou des écoles de Boffres, l'envolée, les pangolins et le club rencontre et amitiés.",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        1,
+        1
+      ],
+      "page": 21
+    }
+  ],
+  "ecartes": [
+    "07-2023 : numéro absent de la lecture de Tesseract, retiré",
+    "10-2023 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

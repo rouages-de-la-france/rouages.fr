@@ -1,0 +1,61 @@
+{
+  "id": "liste-des-deliberations-11-04-2025",
+  "url": "https://bozas.fr/wp-content/uploads/2025/04/Liste-des-deliberations-11.04.2025.pdf",
+  "sha256": "6dc10ba976043d98c5730172cc9cf2655d6d10ec01ba599736ae01c77f3caf59",
+  "nature": "liste",
+  "seance": "2025-04-11",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2025-013",
+      "objet": "Vote des taux de fiscalité directe locale 2025.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2025-014",
+      "objet": "Budget primitif 2025 du budget principal.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2025-015",
+      "objet": "Fixation tarifs cimetière.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2025-016",
+      "objet": "Modification délibération Régie pour rajout du cimetière.",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2025-014 : décompte des voix absent de la lecture de Tesseract, retiré",
+    "2025-016 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}

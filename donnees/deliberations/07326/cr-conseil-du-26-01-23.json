@@ -1,0 +1,36 @@
+{
+  "id": "cr-conseil-du-26-01-23",
+  "url": "https://uscladesetrieutord.org/wp-content/uploads/2023/02/CR-conseil-du-26-01-23.pdf",
+  "sha256": "48b6566450f972787a52eb3590130e4eb56fe0b62610b870eb5f2fd555729442",
+  "nature": "proces-verbal",
+  "seance": "2023-01-26",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "ELECTION DU 2EME ADJOINT",
+      "famille": 4,
+      "resume": "Le conseil vote pour garder actif le poste de 2ème adjoint, à la suite d'une démission.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "DELIBERATION DE DISSOLUTION DU SIVOM",
+      "famille": 4,
+      "resume": "Le conseil délibère pour la dissolution du SIVOM, dont les actifs et passifs seront partagés entre les communes membres.",
+      "resultat": "unanimite",
+      "voix": [
+        4,
+        0,
+        3
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": []
+}

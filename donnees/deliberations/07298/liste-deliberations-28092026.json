@@ -1,0 +1,35 @@
+{
+  "id": "liste-deliberations-28092026",
+  "url": "https://saint-symphorien-sous-chomerac.fr/wp-content/uploads/2026/10/liste-deliberations-28092026.pdf",
+  "sha256": "834c35e8835d359703d8ecbec58f3d64167b1ff9fc0259dcf00b309278a5a4c5",
+  "nature": "liste",
+  "seance": "2026-09-28",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026-008",
+      "objet": "Approbation de la convention de mise à disposition du refectoire",
+      "famille": 2,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026-009",
+      "objet": "Taxe sur la vacance des locaux d'habitation ERREUR DOUBLONS",
+      "famille": 6,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "2026-008 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
+    "2026-009 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
+  ]
+}
