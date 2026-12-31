@@ -8,6 +8,7 @@
  */
 import { nomAffiche, nommables, type PersonneAnnonce } from './entreprises-emettre.ts';
 import { retraitsDe } from './retraits.ts';
+import { ligneConseiller, parNom } from './conseils-emettre.ts';
 import { annonceRetenue, titulairesMontres, titulairesRetenus, type AnnonceFichier } from '../src/modele/retraits-entreprises.ts';
 import { empreinteCollaborateur, empreintesCollaborateursDe, lignesSansOpposes } from '../src/modele/retraits-declarations.ts';
 
@@ -164,5 +165,20 @@ attendre(lignesSansOpposes('https://www.hatvp.fr/pages_nominatives/autre-fictif'
 attendre(lignesSansOpposes(PAGE, masquees, opposes), masquees, 'build après la collecte : rien à refaire');
 attendre(JSON.stringify(masquees.slice(2)).toUpperCase().includes('FICTIF'), false, 'le nom d’un opposé ne s’écrit dans aucun champ');
 
-console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises et des collaborateurs conformes.${RAZ}`);
+// Un conseiller municipal qui demande à ne plus être nommé : son siège reste. Noms inventés.
+const conseil = [
+  ligneConseiller('Claude', 'ZFICTIF', '1960', false),
+  ligneConseiller('Camille', 'AFICTIF', '1980', true),
+  ligneConseiller('Dominique', 'BFICTIF', '1970', false),
+].sort(parNom);
+attendre(conseil.length, 3, 'conseiller opposé : son siège reste compté');
+attendre(conseil[2], ['', '', ''], 'ni nom, ni prénom, ni année de naissance ; en dernier, pas à sa place alphabétique');
+attendre(conseil.slice(0, 2).map((x) => x[1]), ['BFICTIF', 'ZFICTIF'], 'les autres conseillers restent nommés, par nom');
+attendre(
+  [...retraitsDe('elus:\n  - commune: "03165"\n    empreinte: "abc"\n').empreintes],
+  ['abc'],
+  'l’empreinte d’un conseiller se lit sans sa fonction',
+);
+
+console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises, des collaborateurs et des conseillers conformes.${RAZ}`);
 process.exit(echecs ? 1 : 0);

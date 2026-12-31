@@ -378,6 +378,7 @@ export interface Fiche {
   /** `cc` : la fonction au conseil communautaire, quand l'élu y siège. */
   adjoints: { fonction: string; prenom: string; nom: string; depuis: string; naissance: string | null; cc: string | null }[];
   /** Les autres membres du conseil municipal, par nom. */
+  /** `nom` vide : le conseiller a demandé le retrait de son nom, son siège reste. */
   conseillers: { prenom: string; nom: string; naissance: string | null; cc: string | null }[];
   /** Le siège du maire au conseil communautaire, d'après le même répertoire. */
   maireCc: string | null;
