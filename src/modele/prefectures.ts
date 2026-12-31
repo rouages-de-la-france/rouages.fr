@@ -16,7 +16,7 @@ export const PREFECTURES: Record<string, { site: string; entree: string }> = {
   '12': { site: 'https://www.aveyron.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
   '19': { site: 'https://www.correze.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
   '21': { site: 'https://www.cote-dor.gouv.fr', entree: '/Publications/Recueils-des-Actes-Administratifs' },
-  '26': { site: 'https://www.drome.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-RAA' },
+  '26': { site: 'https://www.drome.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
   '36': { site: 'https://www.indre.gouv.fr', entree: '/raa-recueils-des-actes-administratifs' },
   '69': { site: 'https://www.rhone.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs-du-Rhone-RAA' },
   '87': { site: 'https://www.haute-vienne.gouv.fr', entree: '/Publications/Recueil-des-actes-administratifs' },
