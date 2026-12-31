@@ -342,6 +342,35 @@ avec la mention « nom retiré à sa demande ».
 - *Ce qui ne change pas.* Un maire ou un adjoint se retire par sa fonction, et
   sa ligne disparaît, comme avant.
 
+**Le retrait ne réécrit pas l'historique du dépôt (31 décembre 2026).** Un
+nom retiré du site reste dans les anciennes versions du fichier, que GitHub
+garde en public. Décision du mainteneur : l'historique reste entier, et le
+dépôt reste le même — en changer pour repartir sans historique manquerait de
+transparence.
+
+- *Pourquoi.* L'historique dit ce que le site a publié, à quelle date, et ce
+  qu'il a corrigé ; le modifier après coup lui ôterait cette valeur. Une
+  réécriture changerait l'identifiant de tous les commits suivants, sans
+  garantir l'effacement : les références des PR fermées ne se réécrivent que
+  par le support de GitHub, et les clones gardent tout.
+- *Le fondement.* L'intérêt légitime (RGPD, article 6, paragraphe 1, point f)
+  et la liberté d'information (article 17, paragraphe 3, point a). Pour les
+  élus, le décret n° 2014-1479 du 9 décembre 2014 (relu à Légifrance le
+  31 décembre 2026) donne au répertoire la finalité d'informer les citoyens
+  (article 4), y range la date de naissance (article 5) et la rend
+  communicable à toute personne, coordonnées exclues (article 8). La CNIL a
+  jugé ces données « adéquates, pertinentes et non excessives »
+  (délibération n° 2013-406 du 19 décembre 2013).
+- *Ce que ce fondement ne règle pas.* La délibération est antérieure au RGPD et
+  porte sur le fichier du ministère, où le droit d'opposition ne s'applique
+  pas ; il s'applique ici. Chaque demande s'examine donc pour elle-même, et un
+  refus se motive par écrit, avec la voie de la CNIL, dans le mois. Une donnée
+  publiée par erreur, que sa source ne publiait pas, n'est pas couverte par
+  cette décision.
+- *Ce que le lecteur en sait.* `/signaler` et `/mentions` disaient que « le
+  dépôt n'en garde que l'identifiant, jamais le nom » : c'est vrai de
+  `retraits.yaml`, pas de l'historique. Les deux pages le disent maintenant.
+
 ### Les élus des départements, des régions et du Parlement (2 octobre 2026)
 
 Le répertoire national des élus publie aussi les conseillers départementaux,
