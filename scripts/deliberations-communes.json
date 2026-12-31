@@ -1051,8 +1051,12 @@
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
   ],
-  "garder": "/[^/]*(pv|cm|pc-|conseil)[^/]*$",
+  "garder": "2026/12/(?!cm-1\\.)[^/]*(pv|cm|pc-|conseil)[^/]*$|/(?!2026/12/)\\d{4}/\\d\\d/[^/]*(pv|cm|pc-|conseil)[^/]*$",
   "sansLien": [
+   "pv-cm",
+   "Conseil-Municipal-Beauchastel-05-10-2021",
+   "pvcm-2103",
+   "pvcm",
    "pv-cm-2304"
   ]
  },
@@ -1670,6 +1674,8 @@
   ],
   "garder": "/[^/]*pv[^/]*$",
   "sansLien": [
+   "pv-16-12-2013",
+   "pv-01-06-2015",
    "pv-25-09-2017",
    "pv-18-12-2017",
    "pv-09-07-2018",
@@ -1727,6 +1733,12 @@
    "les procès-verbaux du conseil"
   ],
   "sansLien": [
+   "15-06-2020-pv-conseil-municipal-FR-33",
+   "10-07-2020-pv-conseil-municipal-FR-47",
+   "21-12-2020-pv-conseil-municipal-FR-49",
+   "21-11-2022-pv-conseil-municipal-FR-82",
+   "11-04-2022-pv-conseil-municipal-saint-jean-le-centenier-FR-71",
+   "pv-conseil-municipal-fevrier-2023-FR-85",
    "03-04-2023-pv-conseil-municipal-FR-91",
    "pv-conseil-municipal-saint-jean-le-centenier-FR-116",
    "skm-c250i25031815150-1-FR-120",
@@ -1970,6 +1982,7 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "PV_CM_7.04.26_compressed",
    "compte-rendu-cm-14-decembre-2017",
    "compte-rendu-cm-17-fevrier-2015",
    "Compte_rendu_CM_du_10_juin_2021",
@@ -2019,6 +2032,7 @@
   ],
   "garder": "/(proces|compte)[^/]*$",
   "sansLien": [
+   "proces-verbal-du-18-12-2024-FR-589",
    "compte-rendu-du-14-12-2022-FR-307",
    "compte-rendu-du-06-04-2022-FR-223",
    "compte-rendu-du-06-05-2022-FR-228",
@@ -2074,6 +2088,11 @@
    "les comptes rendus du conseil"
   ],
   "sansLien": [
+   "conseil-municipal-du-19-juin-2015-fr-63",
+   "conseil-municipal-du-14-septembre-2016-fr-84",
+   "Liste-délibérations-du-30-janvier-2023",
+   "CR-CONSEIL-octobre",
+   "CR-CONSEIL-novembre",
    "Compte-rendu-du-8-septembre-2025",
    "Compte-rendu-du-18-mai-2026"
   ]
@@ -2089,6 +2108,7 @@
   ],
   "garder": "/(?!edito)[^/]*$",
   "sansLien": [
+   "PV-01-04-2025",
    "Liste-des-deliberations-CM-25-03-2024",
    "Liste-des-deliberation-du-Conseil-Municipal-du-19-06-2023",
    "Deliberations-du-Conseil-Municipal-du-19-06-2023",
