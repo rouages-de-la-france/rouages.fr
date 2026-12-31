@@ -683,7 +683,7 @@ const HOTES_SIGNES = ['cdn.website-editor.net'];
  * Le dossier des fichiers de Saint-Georges (Cantal) renvoie vers celui de son hébergeur, mais l'un de ses serveurs
  * oublie parfois la redirection et répond « Access Denied » (30 décembre 2026) : on demande l'adresse d'arrivée.
  */
-const REDIRIGES: [string, string][] = [['https://www.saint-georges-cantal.fr/fs/', 'https://v-assets.cdnsw.com/fs/']];
+const REDIRIGES: [string, string][] = ['https://www.saint-georges-cantal.fr/fs/', 'https://www.omps.fr/fs/'].map((de) => [de, 'https://v-assets.cdnsw.com/fs/']);
 export function adresseALire(url: string): string {
   const d = REDIRIGES.find(([de]) => url.startsWith(de));
   return SIGNEES.get(url) ?? (d ? d[1] + url.slice(d[0].length) : url);
@@ -713,7 +713,35 @@ export function pdfsDe(html: string, base: string): string[] {
   for (const m of html.matchAll(/data-downloadurl="(https:\/\/[^"?]+\/download\/[^"?/]+\/)\?wpdmdl=(\d+)/gi)) vus.add(`${m[1]}?wpdmdl=${m[2]}`);
   // Le site d'Arpajon-sur-Cère sert ses PDF sous « /fr/media/<nom>/ » ; `garder` y choisit les comptes rendus.
   if (/cab-SlideshowItem/.test(html)) for (const m of html.matchAll(/href="(\/fr\/media\/[^"/?#]+\/)"/gi)) vus.add(new URL(m[1], base).toString());
+  for (const u of affichageIntraMuros(html)) vus.add(u);
   return [...vus];
+}
+
+const MOIS_ECRITS = ['janvier', 'fevrier', 'mars', 'avril', 'mai', 'juin', 'juillet', 'aout', 'septembre', 'octobre', 'novembre', 'decembre'];
+/** « 2026-12-14 » pour « Délibérations du Conseil Municipal du 14 décembre 2026 » ; `''` sans date écrite en lettres. */
+function seanceEcrite(titre: string): string {
+  const m = titre.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().match(/\b(\d{1,2})(?:er)?\s+([a-z]+)\s+(20\d\d)\b/);
+  const mois = m ? MOIS_ECRITS.indexOf(m[2]) + 1 : 0;
+  return m && mois ? `${m[3]}-${String(mois).padStart(2, '0')}-${m[1].padStart(2, '0')}` : '';
+}
+
+/**
+ * L'« affichage légal » d'IntraMuros (Maurs, 2026) porte ses documents dans les données de la page, sans lien. On en
+ * garde les procès-verbaux du conseil, et les délibérations des seules séances sans procès-verbal : les autres
+ * diraient deux fois la même chose. Ni ordre du jour, ni arrêté, ni constat.
+ */
+export function affichageIntraMuros(html: string): string[] {
+  const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!m || !m[1].includes('"legalDisplayDocuments"')) return [];
+  type Publication = { name?: string; category_name?: string; files?: { file?: string; name?: string }[] };
+  const publies = (JSON.parse(m[1]) as { props?: { pageProps?: { legalDisplayDocuments?: Publication[] } } }).props?.pageProps?.legalDisplayDocuments ?? [];
+  const fichiers = (motif: RegExp, categorie: string) =>
+    publies
+      .filter((d) => d.category_name === categorie && motif.test(d.name ?? ''))
+      .flatMap((d) => (d.files ?? []).filter((f) => /^https:\/\/files\.appli-intramuros\.com\/.+\.pdf$/i.test(f.file ?? '')).map((f) => ({ url: f.file!, seance: seanceEcrite(f.name ?? '') || seanceEcrite(d.name ?? '') })));
+  const pv = fichiers(/conseils? municip/i, 'Procès-verbal');
+  const tenues = new Set(pv.map((f) => f.seance));
+  return [...pv, ...fichiers(/d[ée]lib[ée]rations du (conseil|cm)\b/i, 'Délibération').filter((f) => f.seance && !tenues.has(f.seance))].map((f) => f.url);
 }
 
 /**
