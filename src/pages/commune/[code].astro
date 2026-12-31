@@ -852,9 +852,16 @@ import Synonymes from '../../composants/Synonymes.astro';
       </details>
     )}
 
-    {fiche?.maire && (
+    {fiche && (fiche.maire || fiche.adjoints.length + fiche.conseillers.length > 0) && (
       <p class="p-source-territoire c-maire-source">
-        {`Le maire${fiche.adjoints.length + fiche.conseillers.length > 0 ? ' et son conseil viennent' : ' vient'} du répertoire national des élus (${fiche.maire.maj}${fiche.adjointsMaj && fiche.adjoints.length + fiche.conseillers.length > 0 ? ` ; conseil : fichiers des conseillers municipaux et communautaires lus le ${fiche.adjointsMaj}, rapprochés sur la commune, le nom, le prénom et la date de naissance` : ''}). Pour une correction : `}
+        {fiche.adjoints.length + fiche.conseillers.length === 0 ? 'Le maire vient du ' : fiche.maire ? 'Le maire et son conseil viennent du ' : 'Le conseil vient du '}
+        <a href="https://www.data.gouv.fr/datasets/repertoire-national-des-elus-1/" rel="noopener" target="_blank">répertoire national des élus</a>
+        {', que publie le ministère de l’Intérieur' +
+          (fiche.maire ? ` (lu le ${dateLongue(fiche.maire.maj)})` : '') +
+          (fiche.adjointsMaj && fiche.adjoints.length + fiche.conseillers.length > 0
+            ? ` ; conseil : fichiers des conseillers municipaux et communautaires${fiche.adjointsMaj === fiche.maire?.maj ? '' : ` lus le ${dateLongue(fiche.adjointsMaj)}`}, rapprochés sur la commune, le nom, le prénom et la date de naissance`
+            : '') +
+          '. Pour une correction : '}
         <a href="/signaler">le signalement</a>{' ; pour un retrait : '}<a href="/signaler#retrait">la demande à l’éditeur</a>.
         {' Les conseillers départementaux et régionaux, les députés et les sénateurs sont sur '}
         <a href={`/departement/${commune.dep === '67' || commune.dep === '68' ? '67A' : commune.dep}#elus`}>la page du département</a>.

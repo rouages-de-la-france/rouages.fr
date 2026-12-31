@@ -15,6 +15,14 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: source-elus-municipaux
+  date: 2026-12-31
+  genre: correction
+  titre: La source du nom des élus, sous la liste du conseil municipal
+  texte: >-
+    Sur la page de chaque commune, la liste du maire, des adjoints et des conseillers renvoie maintenant au répertoire
+    national des élus, d’où viennent ces noms. Le lien manquait à cet endroit.
+  lien: /commune/03165#elus
 - id: retrait-historique-public
   date: 2026-12-31
   genre: correction
