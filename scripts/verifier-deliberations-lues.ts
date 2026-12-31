@@ -300,6 +300,21 @@ ok(
     pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/215" class="x" data-type="PDF">', 'https://www.exemple.fr').length === 1,
   "les fiches d'une liste se suivent sur le même hôte, et leurs pièces jointes se trouvent",
 );
+{
+  const f = (n: string, name: string) => ({ file: `https://files.appli-intramuros.com/legal_documents/1/${n}.pdf`, name });
+  const publies = [
+    { name: 'Procès-verbaux des Conseils municipaux année 2026', category_name: 'Procès-verbal', files: [f('pv', 'PV CM du 02 mars 2026')] },
+    { name: "Constat d'abandon de concessions", category_name: 'Procès-verbal', files: [f('constat', 'Constat')] },
+    { name: 'Délibérations du Conseil Municipal du 2 mars 2026', category_name: 'Délibération', files: [f('double', 'Tarifs')] },
+    { name: 'Délibérations du Conseil Municipal du 14 décembre 2026', category_name: 'Délibération', files: [f('seule', 'Tarifs')] },
+    { name: 'Ordre du jour du Conseil Municipal du 14 décembre 2026', category_name: 'Ordre du jour', files: [f('ordre', 'Ordre du jour')] },
+  ];
+  const page = `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { legalDisplayDocuments: publies } } })}</script>`;
+  ok(
+    pdfsDe(page, 'https://www.intramuros.org/embed/affichage-legal').map((u) => u.split('/').pop()).join() === 'pv.pdf,seule.pdf',
+    "l'affichage légal d'IntraMuros : les procès-verbaux, et les délibérations des seules séances sans procès-verbal",
+  );
+}
 ok(
   pdfsDe('<a href="https://api.neopse.com/rest/site/files/download/216" class="x" title="Télécharger">PV.pdf (PDF - 0.85Mo)</a>', 'https://www.exemple.fr').length === 1,
   "une pièce jointe de Neopse se reconnaît aussi au texte de son lien",

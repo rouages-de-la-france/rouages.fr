@@ -1017,6 +1017,19 @@
    "les comptes rendus du conseil"
   ]
  },
+ "15011": {
+  "site": "https://www.arnac.fr/",
+  "pages": [
+   "https://www.arnac.fr/vie-municipale/"
+  ],
+  "quoi": [
+   "les délibérations de 2026"
+  ],
+  "garder": "/Deliberations[^/]*$",
+  "sansLien": [
+   "Deliberations-2026-1"
+  ]
+ },
  "15012": {
   "site": "https://www.arpajonsurcere.com/fr/",
   "pages": [
@@ -1122,6 +1135,16 @@
    "1670849527-PROCES-VERBAL-REUNION-07-OCTOBRE-2022_compressed-1",
    "1674568395-PV-02-DECEMBRE-2022_compressed"
   ]
+ },
+ "15049": {
+  "site": "http://www.cheylade.fr/",
+  "pages": [
+   "http://www.cheylade.fr/liste-des-deliberations"
+  ],
+  "quoi": [
+   "les délibérations du conseil"
+  ],
+  "garder": "/(?!1700047857|1700047607|1700047159|1700046327)\\d+-[^/]*$"
  },
  "15069": {
   "site": "https://www.ferrieres-st-mary.com/",
@@ -1324,6 +1347,15 @@
    "les délibérations de 2026"
   ]
  },
+ "15111": {
+  "site": "https://www.madic.fr/",
+  "pages": [
+   "https://www.madic.fr/comptes-rendus-de-conseil"
+  ],
+  "quoi": [
+   "le compte rendu du conseil"
+  ]
+ },
  "15114": {
   "site": "http://www.marcenat15.fr/",
   "pages": [
@@ -1395,6 +1427,31 @@
    "FE776503-DFA5-4F90-8C11-F6016E5CC4F5-PV 15 octobre 2025"
   ]
  },
+ "15122": {
+  "site": "https://www.ville-maurs.fr/",
+  "pages": [
+   "https://www.intramuros.org/embed/affichage-legal?collectivite-id=3222&zoom=1&hide=q",
+   "https://www.ville-maurs.fr/archives-compte-rendus-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux depuis 2020",
+   "les comptes rendus avant 2020"
+  ],
+  "garder": "/(?!36dc6e5eadc4|968f745620b6|c9429a95e58c|333fd6d2465a|1da2636dce74|58aba3086695|2dfee6c85597|bc9720f651c0|61e33a7e75a1)[^/]*$",
+  "sansLien": [
+   "crcm271115",
+   "109e0a235c8e55d2ccafe7bda1d61736",
+   "c78e3eb7cac9ad42ed009e19a7e8c2b9",
+   "efd93707e309caa26337a333f62e6ab4",
+   "c5554f5f4a2cee910a4c1086e5adc626",
+   "7f59937e30f3ed602cff79bdbdc30eeb",
+   "8c1effe53aedcd3d913fbb51e7a6b11e",
+   "crcm-111013",
+   "191-CR-du-24-Janvier-2019",
+   "crcm131115",
+   "crcm040715"
+  ]
+ },
  "15123": {
   "site": "https://www.meallet.fr/",
   "pages": [
@@ -1408,6 +1465,19 @@
    "COMPTE-RENDU-CM-DU-29-JUIN-2021",
    "COMPTE-RENDU-CM-du-18-OCTOBRE-2024",
    "COMPTE-RENDU-CM-du-09-AOUT-2023"
+  ]
+ },
+ "15124": {
+  "site": "https://www.menet.fr/",
+  "pages": [
+   "https://www.menet.fr/deliberations-conseil-municipal"
+  ],
+  "quoi": [
+   "les délibérations du conseil"
+  ],
+  "garder": "/[^/]*DELIB (?!budget 2026 page|Annexe|[^/]*Cylindrage-tampon \\()[^/]*$",
+  "sansLien": [
+   "8806F9DB-8A09-4177-BD5E-9939BDEE5D73-DELIB Défense devant TJ autorisation à ester en justice Procédure expulsion "
   ]
  },
  "15127": {
@@ -1428,6 +1498,21 @@
    "1714380229-2024-1-PV-CM-du-Vendredi-23-Fevrier-2024-adopte",
    "1765534952-PV-du-Lundi-3-Novembre-2025-adopte",
    "1746620496-PV-du-vendredi-21-mars-2025-adopte"
+  ]
+ },
+ "15128": {
+  "site": "https://lamonselie.fr/",
+  "pages": [
+   "https://lamonselie.fr/comptes-rendus-du-conseil-municipal/",
+   "https://lamonselie.fr/les-deliberations-soumises-au-conseil-municipal/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil",
+   "les délibérations de 2024 et 2025"
+  ],
+  "garder": "/2026/09/Proces-verbal[^/]*$|/2026/07/(?!Arrete-et|Proces-verbal|Deliberation-sur-le-compte-administratif-LA-MONSELIE-2024-(?:Asst|Residence)|Deliberation-pour-laffectation-du-resultat-?de-fonctionnement-LA-MONSELIE-2024-(?:Asst|Residence)|Deliberation-sur-le-budget-primitif-LA-MONSELIE-2025-Commune|Deliberation-sur-le-compte-de-gestion-LA-MONSELIE-Residence|[^/]*58-section-ZD)[^/]*$",
+  "sansLien": [
+   "Proces-verbal-de-la-seance-du-25-septembre-2026"
   ]
  },
  "15133": {
@@ -1484,6 +1569,24 @@
    "1680857811-Compte-rendu-conseil-municipal-du-23-03-2023"
   ]
  },
+ "15144": {
+  "site": "https://www.omps.fr/Accueil/b0l/Tous",
+  "pages": [
+   "https://www.omps.fr/Comptes-rendus-conseils-municipaux",
+   "https://www.omps.fr/Comptes-rendus-conseils-municipaux/b1l/Tous",
+   "https://www.omps.fr/Vie-municipale/b16746c0/Deliberations"
+  ],
+  "quoi": [
+   "les procès-verbaux",
+   "les procès-verbaux plus anciens",
+   "les délibérations"
+  ],
+  "garder": "/[^/]*(PV-DU|Proces-Verbal)[^/]*$|/(g71j5|g4cd)[^/]*$",
+  "sansLien": [
+   "g4ccp-PV-DU-30-JANVIER-2024",
+   "fyj66-PV-DU-20-JUIN-2023-4-"
+  ]
+ },
  "15152": {
   "site": "https://www.pierrefort.fr/",
   "pages": [
@@ -1531,6 +1634,19 @@
    "17-Deliberations_du_29.09.2021-1",
    "18-20211201_Deliberations-1",
    "20220620-Deliberations"
+  ]
+ },
+ "15154": {
+  "site": "https://www.polminhac.fr/",
+  "pages": [
+   "https://www.polminhac.fr/proces-verbaux-mairie-polminhac"
+  ],
+  "quoi": [
+   "les procès-verbaux et délibérations du conseil"
+  ],
+  "garder": "/[^/]*(-PV du [^/]*|20\\d\\d-\\d\\d-\\d\\d[- ]PV[^/]*|Séance du [^/]*|Procès verbal 6 mars[^/]*|-DE_(?:009_ |01[1-7]_(?!2025)|020_ |028_2026)[^/]*|-DE_021_2025[^/]*)$",
+  "sansLien": [
+   "014AC9C0-548A-4EC7-BE3D-599A913F2517-PV du 19 novembre 2026"
   ]
  },
  "15156": {
@@ -1674,6 +1790,15 @@
    "1702540957-PV_CM_24032023",
    "1702540914-PV_CM_21072023",
    "1757591567-CM_05_09_2025"
+  ]
+ },
+ "15184": {
+  "site": "https://www.saint-etienne-de-maurs.fr/",
+  "pages": [
+   "https://www.saint-etienne-de-maurs.fr/compte-rendus-de-conseils"
+  ],
+  "quoi": [
+   "le compte rendu du conseil"
   ]
  },
  "15188": {
@@ -1825,6 +1950,60 @@
   "sansLien": [
    "1741855519-PV-du-210225_20250311102526",
    "1790242729-Pv-du-18-mai-2026"
+  ]
+ },
+ "15248": {
+  "site": "https://valuejols.fr/",
+  "pages": [
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/avril-2026/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/juin-2026/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/mars-2026/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/janvier-2026/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/decembre-2023/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/octobre-2023-2/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/septembre-2023/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/juillet-2023/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/juin-2023-2/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/avril-2023/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/janvier-2023/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/decembre-2022/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/novembre-2022/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/septembre-2022/",
+   "https://valuejols.fr/la-mairie/compte-rendu-du-conseil-municipal/juillet-2022/"
+  ],
+  "quoi": [
+   "les délibérations de avril 2026",
+   "les délibérations de juin 2026",
+   "les délibérations de mars 2026",
+   "les délibérations de janvier 2026",
+   "les délibérations de décembre 2023",
+   "les délibérations de octobre 2023",
+   "les délibérations de septembre 2023",
+   "les délibérations de juillet 2023",
+   "les délibérations de juin 2023",
+   "les délibérations de avril 2023",
+   "les délibérations de janvier 2023",
+   "les délibérations de décembre 2022",
+   "les délibérations de novembre 2022",
+   "les délibérations de septembre 2022",
+   "les délibérations de juillet 2022"
+  ],
+  "garder": "/(?!043-2026|005-2026|008-2026|n[^/]{0,3}25-2022|[^/]*plan-deliberation|[^/]*budget-participatif-Mon)[^/]*$",
+  "sansLien": [
+   "015-2026-Tableau-du-conseil-municipal",
+   "037-2026-Renouvellement-de-la-commission-communale-des-impots-directs-CCID"
+  ]
+ },
+ "15251": {
+  "site": "https://www.vedrinessaintloup.com/",
+  "pages": [
+   "https://www.vedrinessaintloup.com/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les délibérations du conseil"
+  ],
+  "sansLien": [
+   "Délibérations du conseil municipal du 5 novembre 2022"
   ]
  },
  "15255": {
