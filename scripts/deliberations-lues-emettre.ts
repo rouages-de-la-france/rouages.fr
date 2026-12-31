@@ -689,6 +689,16 @@ export function adresseALire(url: string): string {
   return SIGNEES.get(url) ?? (d ? d[1] + url.slice(d[0].length) : url);
 }
 
+/** L'adresse dont partent les liens relatifs d'une page : sa balise `<base>`, sinon la page elle-même, comme dans un navigateur. */
+export function baseDe(html: string, page: string): string {
+  const m = html.match(/<base\s[^>]*href\s*=\s*["']([^"']+)["']/i);
+  try {
+    return m ? new URL(sansEntites(m[1]), page).toString() : page;
+  } catch {
+    return page;
+  }
+}
+
 export function pdfsDe(html: string, base: string): string[] {
   const vus = new Set<string>();
   for (const m of html.matchAll(/href\s*=\s*["']([^"'#]+\.pdf)(\?[^"'#]*\bSignature=[^"'#]*)["']/gi)) {
@@ -1405,7 +1415,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
             urls.push(...theme.pdfs.filter((d) => !c.garder || c.garder.test(d.titre)).map((d) => d.url));
           }
           if (c.fiches) for (const f of fichesDe(html, p, c.fiches)) if (!aLire.includes(f)) aLire.push(f);
-          urls.push(...pdfsDe(html, c.site).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
+          urls.push(...pdfsDe(html, baseDe(html, p)).map((u) => (c.enHttps ? u.replace(/^http:/, 'https:') : u)).filter((u) => !c.garder || c.garder.test(cheminDe(u))));
         } catch (e) {
           injoignable = e instanceof Error ? e.message : String(e);
           break;

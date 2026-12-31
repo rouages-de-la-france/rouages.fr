@@ -1289,6 +1289,12 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les listes de délibérations"
+  ],
+  "sansLien": [
+   "cm-du-13-12-2022-FR-294",
+   "cm-du-10-03-2026-FR-567",
+   "cm-du-03-06-2025-FR-512",
+   "cm-du-29-07-2025-FR-525"
   ]
  },
  "07131": {
@@ -1443,6 +1449,7 @@
    "les procès-verbaux du conseil"
   ],
   "sansLien": [
+   "PV-cm2-14.04.2025",
    "PV-CM2-8.4.2024"
   ]
  },
@@ -1478,7 +1485,13 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/[^/]*pv[^/]*$"
+  "garder": "/[^/]*pv[^/]*$",
+  "sansLien": [
+   "pv-20-11-2023",
+   "3-PV-07-juillet-2025-1",
+   "4-PV-05-juin-2026-1",
+   "5_PV-du-28-septembre-2026"
+  ]
  },
  "07240": {
   "site": "https://www.saint-georges-les-bains.fr/",
@@ -1722,6 +1735,13 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "compte-rendu-cm-17-septembre-2018",
+   "Compte_rendu_du_conseil_municipal_26_fevrier_2020",
+   "CR_du_CM_du_20_octobre_2020",
+   "PV_signé_CM_16_12_2024R",
+   "compte-rendu-cm-26-juin-2014"
   ]
  },
  "07333": {
@@ -1750,6 +1770,8 @@
   ],
   "garder": "/(proces|compte)[^/]*$",
   "sansLien": [
+   "proces-verbal-03-09-2026-FR-800",
+   "proces-verbal-du-29-04-2026-FR-774",
    "proces-verbal-du-27-03-2026-FR-746"
   ]
  },
@@ -1761,6 +1783,26 @@
   "quoi": [
    "les procès-verbaux du conseil",
    "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(projet|provisoire))[^/]*$",
+  "sansLien": [
+   "Conseil_Municipal_CR_du_25_septembre_2020",
+   "Conseil_Municipal_CR_du_19_juin_2020",
+   "Conseil_Municipal_CR_du_3_juillet_2020",
+   "Conseil_Municipal_CR_du_28_aout_2020",
+   "Conseil_Municipal_CR_du_2_juin_2020",
+   "Conseil_Municipal_CR_du_22_janvier_2021",
+   "Conseil_Municipal_CR_du_28_mai_2021",
+   "Conseil_Municipal_CR_du_27_aout_2021",
+   "PV-du-CM-du-30-septembre-2022",
+   "PV-du-CM-12-mai-2023",
+   "PV-du-CM-du-24-novembre-2023",
+   "PV-du-CM-du-22-septembre-2023",
+   "PV-CM-05-juillet-2024",
+   "PV-CM-du-22-juillet-2025",
+   "PV-du-CM-du-17-octobre-2025",
+   "PV-CM-du-12-decembre-2025",
+   "Pv-du-CM-du22-Mai-2026"
   ]
  },
  "07339": {

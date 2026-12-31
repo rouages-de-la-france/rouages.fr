@@ -1,50 +1,54 @@
 {
-  "id": "2024-05-22-conseil-municipal-du-22-mai-2024-fr-415",
-  "url": "https://www.meyras.fr/uploads/documents/2024-05-22-conseil-municipal-du-22-mai-2024-FR-415.pdf",
-  "sha256": "d277c99b2ed9a1256bb25653a35ad770aac2ec08d7a437e2dd1e1e027eb3a258",
-  "nature": "proces-verbal",
-  "seance": "2024-05-22",
-  "lu": "2026-12-31",
-  "modele": "session",
-  "cout": 0,
-  "pages": 2,
-  "deliberations": [
-    {
-      "numero": "2",
-      "objet": "Choix des entreprises concernant le commerce multi-services",
-      "famille": 0,
-      "resume": "Le conseil choisit les entreprises les moins disantes pour la création du commerce multi-services, dont la consultation comprenait 8 lots ; le lot 4 est infructueux.",
-      "resultat": "adoptee",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "4",
-      "objet": "Choix du prestataire concernant la restauration scolaire et prix du repas",
-      "famille": 7,
-      "resume": "Le conseil choisit l'ADAPEI pour la restauration scolaire à compter de septembre 2024 et fixe le prix du repas à 4,50 €, 1,00 € pour un quotient familial entre 601 et 1000 et 0,70 € entre 0 et 600.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 1
-    },
-    {
-      "numero": "5",
-      "objet": "Validation du règlement intérieur du marché hebdomadaire et prix de l’emplacement",
-      "famille": 7,
-      "resume": "Le conseil approuve le règlement intérieur du marché hebdomadaire et le prix de l'emplacement, de 3,00 € par dimanche.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "6",
-      "objet": "Conventions de déploiement de la fibre optique sur l’ensemble de la commune de Meyras",
-      "famille": 7,
-      "resume": "Le conseil autorise le maire à signer les conventions de déploiement de la fibre optique avec le syndicat Ardèche Drôme Numérique et la société ADTIM FTTH.",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 2
-    }
-  ],
-  "ecartes": []
+ "id": "2024-05-22-conseil-municipal-du-22-mai-2024-fr-415",
+ "url": "https://www.meyras.fr/uploads/documents/2024-05-22-conseil-municipal-du-22-mai-2024-FR-415.pdf",
+ "sha256": "d277c99b2ed9a1256bb25653a35ad770aac2ec08d7a437e2dd1e1e027eb3a258",
+ "nature": "proces-verbal",
+ "seance": "2024-05-22",
+ "lu": "2026-12-31",
+ "modele": "session",
+ "cout": 0,
+ "pages": 2,
+ "deliberations": [
+  {
+   "numero": "2",
+   "objet": "Choix des entreprises concernant le commerce multi-services",
+   "famille": 0,
+   "resume": "Le conseil choisit les entreprises les moins disantes pour la création du commerce multi-services, dont la consultation comprenait 8 lots ; le lot 4 est infructueux.",
+   "resultat": "adoptee",
+   "voix": [
+    11,
+    0,
+    2
+   ],
+   "page": 1
+  },
+  {
+   "numero": "4",
+   "objet": "Choix du prestataire concernant la restauration scolaire et prix du repas",
+   "famille": 7,
+   "resume": "Le conseil choisit l'ADAPEI pour la restauration scolaire à compter de septembre 2024 et fixe le prix du repas à 4,50 €, 1,00 € pour un quotient familial entre 601 et 1000 et 0,70 € entre 0 et 600.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 1
+  },
+  {
+   "numero": "5",
+   "objet": "Validation du règlement intérieur du marché hebdomadaire et prix de l’emplacement",
+   "famille": 7,
+   "resume": "Le conseil approuve le règlement intérieur du marché hebdomadaire et le prix de l'emplacement, de 3,00 € par dimanche.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 2
+  },
+  {
+   "numero": "6",
+   "objet": "Conventions de déploiement de la fibre optique sur l’ensemble de la commune de Meyras",
+   "famille": 7,
+   "resume": "Le conseil autorise le maire à signer les conventions de déploiement de la fibre optique avec le syndicat Ardèche Drôme Numérique et la société ADTIM FTTH.",
+   "resultat": "unanimite",
+   "voix": null,
+   "page": 2
+  }
+ ],
+ "ecartes": []
 }
