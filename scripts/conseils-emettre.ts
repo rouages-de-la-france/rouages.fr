@@ -28,6 +28,11 @@
  * en garde la fonction et la date de prise de fonction en plus. Les maires
  * délégués d'une commune nouvelle, adjoints de droit, en sont.
  *
+ * **Un conseiller qui demande le retrait de son nom garde son siège** (décision
+ * du 31 décembre 2026, `docs/07-risques.md`) : sa ligne reste, sans prénom, nom
+ * ni année de naissance, et passe en dernier — sa place dans l'ordre
+ * alphabétique dirait encore entre quels noms le sien se trouvait.
+ *
  * **Ce qu'on refuse encore : le nombre total de sièges d'une intercommunalité.**
  * Compter les lignes du répertoire donne 81 pour CA Vichy Communauté, qui en
  * publie 77, et ne rattache ses élus qu'à 38 de ses 39 communes.
@@ -97,8 +102,11 @@ export interface ConseilCommune {
    * « conseiller communautaire »).
    */
   a?: [string, string, string, string, string?, string?][];
-  /** Les autres conseillers, par nom : prénom, nom, année de naissance, siège communautaire. */
-  m?: [string, string, string, string?][];
+  /**
+   * Les autres conseillers, par nom : prénom, nom, année de naissance, siège
+   * communautaire. Les trois premiers sont vides après une opposition.
+   */
+  m?: LigneConseiller[];
   /** Le siège communautaire du maire, s'il en a un. */
   mc?: string;
 }
@@ -121,6 +129,16 @@ function rangAdjoint(fonction: string): number | null {
   if (/^maire délégué/i.test(fonction)) return 1000;
   return null;
 }
+
+export type LigneConseiller = [string, string, string, string?];
+
+/** La ligne d'un conseiller sans fonction : son siège seul, s'il a demandé le retrait de son nom. */
+export const ligneConseiller = (prenom: string, nom: string, annee: string, retire: boolean): LigneConseiller =>
+  retire ? ['', '', ''] : [prenom, nom, annee];
+
+/** Par nom ; un siège sans nom vient en dernier. */
+export const parNom = (x: LigneConseiller, y: LigneConseiller): number =>
+  Number(!x[1]) - Number(!y[1]) || x[1].localeCompare(y[1], 'fr') || x[0].localeCompare(y[0], 'fr');
 
 export interface Conseils {
   maj: string;
@@ -220,11 +238,12 @@ export async function collecterConseils(
         aCompleter.set(cle(code, l), (cc) => (ligne[5] = cc));
         adjoints++;
       }
-    } else if (nom && !conseillerRetire(code, nom, prenom, (l['Date de naissance'] ?? '').trim())) {
-      const ligne: [string, string, string, string?] = [prenom, nom, annee];
+    } else if (nom) {
+      const retire = conseillerRetire(code, nom, prenom, (l['Date de naissance'] ?? '').trim());
+      const ligne = ligneConseiller(prenom, nom, annee, retire);
       (c.m ??= []).push(ligne);
       aCompleter.set(cle(code, l), (cc) => (ligne[3] = cc));
-      nommes++;
+      if (!retire) nommes++;
     }
     const a = age((l['Date de naissance'] ?? '').trim(), aujourdhui);
     if (a !== null) {
@@ -268,7 +287,7 @@ export async function collecterConseils(
     c.age = v.length === 0 ? [0, 0, 0] : [Math.min(...v), mediane(v), Math.max(...v)];
     c.p.sort((a, b) => b[1] - a[1] || a[0] - b[0]);
     c.a?.sort((x, y) => (rangAdjoint(x[0]) ?? 0) - (rangAdjoint(y[0]) ?? 0) || x[2].localeCompare(y[2], 'fr'));
-    c.m?.sort((x, y) => x[1].localeCompare(y[1], 'fr') || x[0].localeCompare(y[0], 'fr'));
+    c.m?.sort(parNom);
   }
 
   const partFemmes = Math.round((femmes / total) * 1000) / 10;

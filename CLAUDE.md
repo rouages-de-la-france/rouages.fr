@@ -300,7 +300,10 @@ Ce qui est autorisé à ce jour :
   d'après le répertoire national des élus : nom, prénom, fonction, date de
   prise de fonction, et le siège au conseil communautaire, rapproché sur la
   commune, le nom, le prénom et la date de naissance complète. Le sexe et la
-  profession restent des agrégats ;
+  profession restent des agrégats. **Un conseiller sans fonction qui demande le
+  retrait de son nom garde son siège dans la liste** (décision du 31 décembre
+  2026) : ni nom ni année de naissance, la mention « nom retiré à sa
+  demande », par son empreinte dans `retraits.yaml` ;
 - **les élus des autres échelons** — conseillers départementaux par canton,
   conseillers régionaux par section départementale, députés par
   circonscription, sénateurs par département — d'après le même répertoire :

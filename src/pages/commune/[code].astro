@@ -818,7 +818,7 @@ import Synonymes from '../../composants/Synonymes.astro';
         <ul>
           {fiche.conseillers.map((m) => (
             <li>
-              <span class="p-adjoint-nom">{`${m.prenom} ${m.nom}`}</span>
+              <span class="p-adjoint-nom">{m.nom ? `${m.prenom} ${m.nom}` : 'Nom retiré à sa demande'}</span>
               {m.naissance && <span class="p-adjoint-naissance"><abbr title="année de naissance">n.</abbr>{`\u00a0${m.naissance}`}</span>}
               {m.cc && <span class="p-adjoint-naissance">{siegeCc(m.cc)}</span>}
             </li>

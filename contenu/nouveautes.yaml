@@ -15,6 +15,15 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: conseiller-sans-nom
+  date: 2026-12-31
+  genre: page
+  titre: Un conseiller municipal peut retirer son nom, pas son siège
+  texte: >-
+    Un conseiller qui demande à ne plus être nommé reste compté dans la liste du conseil, sans son nom ni son
+    année de naissance, avec la mention « nom retiré à sa demande ». Jusqu’ici, sa ligne disparaissait, et la page
+    annonçait un conseiller de moins.
+  lien: /signaler#retrait
 - id: deliberations-vic-le-comte
   date: 2026-12-31
   genre: donnees
