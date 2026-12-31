@@ -22,7 +22,7 @@
       "numero": "2",
       "objet": "Vote des taxes",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil maintient les taux 2023 à 38,00 % pour la taxe foncière bâtie, 30,97 % pour la taxe foncière non-bâtie et 4,47% pour la taxe d'habitation.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -31,16 +31,16 @@
       "numero": "3",
       "objet": "Vote des budgets primitifs 2023 : commune, assainissement, eau et camping",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil adopte les budgets 2023, dont le budget général à 2 147 500,57 € en fonctionnement et 1 665 823,99 € en investissement.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
     },
     {
-      "numero": "",
+      "numero": "4",
       "objet": "Subventions 2023",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil attribue des subventions aux associations et organismes pour un total de 21 800 €, dont 7 000 € à Saint Rock et 3 000 € à l'UCIA.",
       "resultat": "unanimite",
       "voix": null,
       "page": 3
@@ -49,7 +49,7 @@
       "numero": "5",
       "objet": "Tarifs location salle des fêtes",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil fixe les tarifs de la salle des fêtes à compter du 1er mai 2023, dont 250 € la grande salle en semaine et 400 € le week-end pour les particuliers locaux.",
       "resultat": "unanimite",
       "voix": null,
       "page": 4
@@ -58,7 +58,7 @@
       "numero": "6",
       "objet": "Créances éteintes",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil admet en non-valeur des titres de recettes pour 10 628,53 € au budget commune.",
       "resultat": "unanimite",
       "voix": null,
       "page": 6
@@ -67,7 +67,7 @@
       "numero": "7",
       "objet": "SYDESL : travaux éclairage public",
       "famille": 7,
-      "resume": "",
+      "resume": "Le conseil accepte le projet de déplacement d'ouvrage d'éclairage public présenté par le SYDESL et son plan de financement.",
       "resultat": "unanimite",
       "voix": null,
       "page": 6
@@ -76,13 +76,13 @@
       "numero": "8",
       "objet": "SYDESL : avenant à la convention de reversement de la TCCFE",
       "famille": 6,
-      "resume": "",
+      "resume": "Le conseil autorise le maire à signer l'avenant n°1 à la convention avec le SYDESL sur les nouvelles modalités de perception et de reversement de la TCCFE, dont le taux de reversement serait de 99,5% du produit.",
       "resultat": "non_indique",
       "voix": null,
       "page": 7
     },
     {
-      "numero": "",
+      "numero": "9",
       "objet": "Modification régime indemnitaire Police",
       "famille": 3,
       "resume": "Le conseil institue le régime indemnitaire de la filière police municipale : indemnités horaires pour travaux supplémentaires, indemnité d'administration et de technicité et indemnité spéciale mensuelle de fonction.",
@@ -91,15 +91,5 @@
       "page": 9
     }
   ],
-  "ecartes": [
-    "2 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "3 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "4 : numéro absent de la lecture de Tesseract, retiré",
-    "4 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "5 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "6 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "7 : résumé trop éloigné de la lecture de Tesseract, retiré",
-    "8 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "9 : numéro absent de la lecture de Tesseract, retiré"
-  ]
+  "ecartes": []
 }
