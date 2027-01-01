@@ -45,8 +45,12 @@ permissions:
 
 jobs:
   deployer:
-    # Seule la branche par défaut est publiée, quel que soit son nom.
-    if: github.event_name == 'workflow_dispatch' || github.ref_name == github.event.repository.default_branch
+    # Seule la branche par défaut est publiée, quel que soit son nom, à la main
+    # comme après un push. Cette condition garde d'une erreur ; ce qui protège,
+    # c'est l'environnement : réservé à `main` dans les réglages du dépôt, il
+    # porte les secrets, qu'une autre branche ne peut alors pas lire.
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    environment: production
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v5
@@ -55,6 +59,16 @@ jobs:
           node-version: 26
           cache: npm
       - run: npm ci
+
+      # `/sources` montre le dernier passage de la veille, qui le garde sur sa
+      # propre branche. Sans elle, la page montre celui que porte `main`.
+      - name: Joindre l'état de la veille
+        run: |
+          if git fetch -q --depth=1 origin veille-etat && git show FETCH_HEAD:veille/etat.json > /tmp/etat.json; then
+            cp /tmp/etat.json veille/etat.json
+          else
+            echo "::warning::Branche veille-etat absente ou injoignable : la page des sources montre l'état gardé dans main."
+          fi
 
       # `npm run publier` valide le contenu avant de générer : un réseau
       # incohérent ne peut pas être mis en ligne. Il exige en outre les

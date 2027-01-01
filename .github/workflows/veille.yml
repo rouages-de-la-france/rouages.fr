@@ -27,6 +27,20 @@ jobs:
       # Pour lire les PDF des aides locales et y chercher les citations du registre.
       - run: sudo apt-get install -y --no-install-recommends poppler-utils
 
+      # L'état vit sur sa propre branche : `main` n'accepte que des PR (audit du
+      # 1er janvier 2027). Au premier passage, elle n'existe pas encore : on part
+      # de celui que porte `main`. Un réseau en panne, lui, arrête le job.
+      - name: Reprendre l'état du dernier passage
+        run: |
+          code=0
+          git ls-remote --exit-code --heads origin veille-etat > /dev/null || code=$?
+          case "$code" in
+            0) git fetch -q --depth=1 origin veille-etat
+               git show FETCH_HEAD:veille/etat.json > veille/etat.json ;;
+            2) echo "::notice::Pas encore de branche veille-etat : elle sera créée." ;;
+            *) exit "$code" ;;
+          esac
+
       - name: Contrôler les sources et chercher les nouveautés
         id: veille
         # Le script sort en 2 dès qu'il y a quelque chose à regarder : ce n'est
@@ -71,10 +85,20 @@ jobs:
 
       - name: Retenir l'état, pour savoir la prochaine fois ce qui a bougé
         run: |
-          if [ -n "$(git status --porcelain veille/etat.json)" ]; then
-            git config user.name  "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add veille/etat.json
-            git commit -m "veille : état du $(date -u +%Y-%m-%d)"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Un commit qui ne porte que ce fichier, à la suite du précédent.
+          parent=""
+          if git ls-remote --exit-code --heads origin veille-etat > /dev/null; then
+            git fetch -q --depth=1 origin veille-etat
+            parent=$(git rev-parse FETCH_HEAD)
           fi
+          fichier=$(git hash-object -w veille/etat.json)
+          dossier=$(printf '100644 blob %s\tetat.json\n' "$fichier" | git mktree)
+          arbre=$(printf '040000 tree %s\tveille\n' "$dossier" | git mktree)
+          if [ -n "$parent" ] && [ "$(git rev-parse "$parent^{tree}")" = "$arbre" ]; then
+            echo "État inchangé."
+            exit 0
+          fi
+          commit=$(git commit-tree "$arbre" ${parent:+-p "$parent"} -m "veille : état du $(date -u +%Y-%m-%d)")
+          git push -q origin "$commit:refs/heads/veille-etat"

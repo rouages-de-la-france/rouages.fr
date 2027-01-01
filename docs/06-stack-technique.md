@@ -174,6 +174,11 @@ interroge, pas le serveur.
 depuis la dernière fois » plutôt que de tout redécouvrir. Pour les sources qui
 n'exposent aucun millésime, une empreinte du contenu joue ce rôle.
 
+Depuis le 1er janvier 2027, le passage hebdomadaire garde cet état sur la
+branche **`veille-etat`**, qui ne porte que ce fichier : `main` n'accepte plus
+de push direct. La veille le reprend de là, et le déploiement aussi, pour la
+page `/sources`. La copie de `main` n'est plus que le point de départ.
+
 **La découverte** (`--decouvrir`) interroge data.gouv.fr sur les mots-clés
 déclarés. Le tri y est le vrai travail : data.gouv est très majoritairement
 alimenté par des collectivités qui publient leur propre territoire, et sur
@@ -444,6 +449,12 @@ détruire quoi que ce soit : il se contente d'ajouter.
 | `FTP_UTILISATEUR` · `FTP_MOTDEPASSE` | le compte FTP |
 | `FTP_RACINE` | la racine du site, `public_html` par défaut |
 | `CLOUDFLARE_ZONE` · `CLOUDFLARE_JETON` | facultatifs : sans eux, le dépôt réussit mais avertit que le cache n'est pas purgé |
+
+Ces secrets vont dans l'environnement **`production`** (*Settings →
+Environments*), réservé à la branche `main` (« Deployment branches and tags »,
+règle `main`) : le workflow le demande, et une autre branche ne peut pas les
+lire. Tant qu'ils restent au niveau du dépôt, le déploiement marche aussi, mais
+sans cette protection. Le déploiement ne part que de `main`, même à la main.
 
 `workflow_dispatch` accepte une entrée **simulation** qui exécute le miroir en
 `--dry-run` : de quoi vérifier ce qui serait écrit avant de l'écrire.
