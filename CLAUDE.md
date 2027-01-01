@@ -66,6 +66,7 @@ npm run relecture-parcelle   réécrit la fiche de relecture de la parcelle (doc
 npm run verifier-types       les types, fichiers .astro compris — `tsc` seul ne les voit pas
 npm run verifier-accessibilite  axe-core sur quarante-quatre pages du build, en clair, en sombre et à 390 px
 npm run verifier-securite    sur le build : script-src 'self', aucun script en ligne ni ressource d'un autre site
+npm run verifier-sources     sur le build : chaque encadré « Sources » qui dit « d’après… » porte un lien
 npx tsx scripts/mesure-copier.ts  recopie le script d'Umami dans public/ct.js (à relire)
 npm run build                valide puis génère (le build refuse un contenu invalide)
 npm run relire               les fiches encore à vérifier contre leur source
@@ -143,7 +144,7 @@ n'est jamais relu, et arrive par PR ; l'ingestion n'en fait que l'émission,
 gratuite. Une clé d'API Anthropic ne peut pas être un secret réseau de
 l'environnement de développement : l'essai se fait par le workflow. Ajouter
 une préfecture, c'est ajouter sa page d'entrée à `PREFECTURES` dans
-`scripts/raa-emettre.ts`, puis vérifier ce que `--lister` en trouve. Le mode
+`src/modele/prefectures.ts`, puis vérifier ce que `--lister` en trouve. Le mode
 `essai` du workflow relit les fascicules déjà lus avec un autre modèle et
 compare.
 

@@ -93,7 +93,7 @@ const ENTREES: Entree[] = [
     liens: [{ titre: 'BANATIC, la base nationale de l’intercommunalité', url: 'https://www.banatic.interieur.gouv.fr/' }],
   },
   {
-    motif: /allocations familiales/i,
+    motif: /données communales de la Caisse nationale des allocations familiales/i,
     liens: [{ titre: 'Foyers allocataires par commune (CNAF)', url: 'https://data.caf.fr/explore/dataset/s_ben_com_f/' }],
   },
 
@@ -299,10 +299,6 @@ const ENTREES: Entree[] = [
     ],
   },
   {
-    motif: /recueils des actes administratifs de la préfecture/i,
-    liens: [{ titre: 'Préfecture de l’Allier — recueil des actes administratifs', url: 'https://www.allier.gouv.fr/Publications/Recueil-des-actes-administratifs-arretes' }],
-  },
-  {
     motif: /liste des entreprises RGE publiée/i,
     liens: [
       { titre: 'Liste des entreprises RGE (ADEME)', url: dg('62bd63b70ff1edf452b83a6b') },
@@ -384,7 +380,8 @@ const ENTREES: Entree[] = [
     ],
   },
   {
-    motif: /SINOE/,
+    // L'annuaire des déchèteries a son entrée plus bas.
+    motif: /(?<!déchèteries )SINOE/,
     liens: [
       { titre: 'SINOE, les communes desservies par la collecte des déchets (ADEME)', url: 'https://data.ademe.fr/datasets/communes-desservies-par-annee-donnees-publiques' },
       { titre: 'SINOE, les services de collecte (ADEME)', url: 'https://data.ademe.fr/datasets/liste-des-services-de-collecte-par-annee-donnees-publiques' },
@@ -523,7 +520,8 @@ const ENTREES: Entree[] = [
     liens: [{ titre: 'Base des lieux et équipements culturels (Basilic), ministère de la Culture', url: dg('61777ddaa9101d073e5506cd') }],
   },
   {
-    motif: /base Mérimée/i,
+    // « Comme dans la base Mérimée » (patrimoine mondial) compare, ne cite pas.
+    motif: /(?<!comme dans la )base Mérimée/i,
     liens: [
       { titre: 'Immeubles protégés au titre des monuments historiques', url: dg('5af120e5b595087cfabcde81') },
       { titre: 'Le fichier', url: 'https://ministere-culture.s3.sbg.io.cloud.ovh.net/POP/merimee.csv' },
@@ -606,6 +604,170 @@ const ENTREES: Entree[] = [
       },
     ],
   },
+
+  // --- Relevé du 31 décembre 2026 : les blocs qui citaient leur source sans lien
+  {
+    motif: /comptes individuels des communes/i,
+    liens: [{ titre: 'Comptes individuels des communes, année par année (DGFiP)', url: 'https://data.economie.gouv.fr/explore/?q=comptes+individuels+des+communes' }],
+  },
+  {
+    motif: /comptes individuels des groupements/i,
+    liens: [{ titre: 'Comptes individuels des groupements à fiscalité propre, année par année (DGFiP)', url: 'https://data.economie.gouv.fr/explore/?q=comptes+individuels+des+groupements' }],
+  },
+  {
+    motif: /comptes individuels des départements/i,
+    liens: [{ titre: 'Comptes individuels des départements, année par année (DGFiP)', url: 'https://data.economie.gouv.fr/explore/?q=comptes+individuels+des+departements' }],
+  },
+  {
+    motif: /comptes individuels des régions/i,
+    liens: [{ titre: 'Comptes individuels des régions, année par année (DGFiP)', url: 'https://data.economie.gouv.fr/explore/?q=comptes+individuels+des+regions' }],
+  },
+  {
+    motif: /comptes des intercommunalités publiés par l.OFGL/i,
+    liens: [{ titre: 'Comptes des intercommunalités (OFGL)', url: ofgl('ofgl-base-gfp') }],
+  },
+  {
+    motif: /dotations des départements publiés par la DGCL/i,
+    liens: [{ titre: 'Dotations des départements (OFGL)', url: ofgl('dotations-departements') }],
+  },
+  {
+    motif: /services d.incendie et de secours de la direction générale/i,
+    liens: [{ titre: 'Interventions des services d’incendie et de secours', url: dg('interventions-realisees-par-les-services-d-incendie-et-de-secours') }],
+  },
+  {
+    motif: /effectifs de police municipale/i,
+    liens: [{ titre: 'Police municipale, effectifs par commune', url: dg('police-municipale-effectifs-par-commune') }],
+  },
+  {
+    motif: /déclarations que la HATVP publie/i,
+    liens: [
+      { titre: 'Les déclarations en données ouvertes (HATVP)', url: 'https://www.hatvp.fr/open-data/' },
+      { titre: 'La liste des déclarations', url: 'https://www.hatvp.fr/livraison/opendata/liste.csv' },
+    ],
+  },
+  {
+    motif: /Observatoire open data des territoires/i,
+    liens: [{ titre: 'Observatoire open data des territoires, édition 2022 (OpenDataFrance)', url: dg('63db8d9c1d2a80d301eb3891') }],
+  },
+  {
+    motif: /Marché du travail de France Travail/i,
+    liens: [
+      { titre: 'API Référentiel des agences (France Travail)', url: 'https://francetravail.io/data/api/referentiel-agences' },
+      { titre: 'API Marché du travail (France Travail)', url: 'https://francetravail.io/data/api/marche-travail' },
+    ],
+  },
+  {
+    motif: /forêts publiques de l.Office national des forêts/i,
+    liens: [
+      { titre: 'Forêts publiques (Office national des forêts)', url: dg('6491b09a3dbe0ea1e23311b1') },
+      { titre: 'Le taux de boisement communal sur la Géoplateforme (IGN)', url: 'https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities' },
+    ],
+  },
+  {
+    motif: /registre parcellaire graphique/i,
+    liens: [{ titre: 'Registre parcellaire graphique (IGN)', url: 'https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_RPG' }],
+  },
+  {
+    motif: /publiée par le Cerema avec la consommation d.espaces/i,
+    liens: [{ titre: 'Consommation d’espaces naturels, agricoles et forestiers', url: dg('6a01b9280dd2d45907e5fc61') }],
+  },
+  {
+    motif: /BD TOPO/,
+    liens: [{ titre: 'BD TOPO (IGN)', url: 'https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO' }],
+  },
+  {
+    motif: /Cartofriches/,
+    liens: [
+      { titre: 'Sites référencés dans Cartofriches (Cerema)', url: dg('61892a26c94e39bde1dbf7ac') },
+      { titre: 'Cartofriches, la carte', url: 'https://cartofriches.cerema.fr/' },
+    ],
+  },
+  {
+    motif: /LOVAC/,
+    liens: [{ titre: 'Logements vacants du parc privé, LOVAC en version ouverte', url: dg('61816c6e23197bb34835228e') }],
+  },
+  {
+    motif: /base (de données )?nationale des bâtiments/i,
+    liens: [{ titre: 'Base de données nationale des bâtiments (CSTB)', url: dg('base-de-donnees-nationale-des-batiments') }],
+  },
+  {
+    motif: /ex-BASOL/,
+    liens: [{ titre: 'Information de l’administration sur une pollution suspectée ou avérée, ex-BASOL (BRGM)', url: dg('666028129ef292c03b9fc8f5') }],
+  },
+  {
+    motif: /couverture théorique 4G/i,
+    liens: [{ titre: 'Cartes de couverture théorique, trimestre par trimestre (Arcep)', url: 'https://data.arcep.fr/mobile/couvertures_theoriques/' }],
+  },
+  {
+    motif: /annuaire des déchèteries SINOE/i,
+    liens: [{ titre: 'SINOE, annuaire des déchèteries (ADEME)', url: 'https://data.ademe.fr/datasets/sinoe-(r)-annuaire-des-decheteries-dma' }],
+  },
+  {
+    motif: /registre national des cantines/i,
+    liens: [
+      { titre: 'Registre national des cantines', url: dg('6482def590d4cf8cea3aa33e') },
+      { titre: 'Résultats des campagnes de télédéclaration', url: dg('6482ed2ee3f9ec5215b41828') },
+    ],
+  },
+  {
+    motif: /Alim.confiance/i,
+    liens: [{ titre: 'Résultats des contrôles sanitaires, Alim’confiance', url: dg('5593aab9c751df35d8a453ba') }],
+  },
+  {
+    motif: /stations de traitement des eaux usées du Sandre/i,
+    liens: [{ titre: 'Systèmes de traitement des eaux usées (Sandre)', url: dg('6663269f7683aed116fd0fbc') }],
+  },
+  {
+    motif: /arrêts du Point d.accès national/i,
+    liens: [
+      { titre: 'Arrêts de transport en France (Point d’accès national)', url: dg('651d2ece3af956b8dd0d7648') },
+      { titre: 'Les horaires de chaque réseau', url: 'https://transport.data.gouv.fr/' },
+    ],
+  },
+  {
+    motif: /Territoires & Climat/,
+    liens: [
+      { titre: 'Plans climat, démarches de la version 2 du registre (ADEME)', url: 'https://data.ademe.fr/datasets/pcaet-(v2)-demarches-partie-1-entete' },
+      { titre: 'Plans climat, démarches de la version 1 (ADEME)', url: 'https://data.ademe.fr/datasets/pcaet-demarches-partie-1-entete' },
+    ],
+  },
+  {
+    motif: /périmètres de l.\s?INPN/i,
+    liens: [{ titre: 'Espaces naturels protégés (INPN)', url: dg('66601a40716de0ce799fc8f4') }],
+  },
+  {
+    motif: /liste de l.\s?UNESCO/i,
+    liens: [{ titre: 'Liste du patrimoine mondial (UNESCO)', url: 'https://data.unesco.org/explore/dataset/whc001/' }],
+  },
+  {
+    motif: /populations légales de l.\s?INSEE/i,
+    liens: [{ titre: 'Les résultats des recensements de la population (INSEE)', url: 'https://www.insee.fr/fr/information/2008354' }],
+  },
+  {
+    motif: /découpage administratif publié par Etalab/i,
+    liens: [{ titre: 'Découpage administratif, communes', url: 'https://geo.api.gouv.fr/decoupage-administratif/communes' }],
+  },
+  {
+    motif: /API Recherche d.entreprises/i,
+    liens: [{ titre: 'API Recherche d’entreprises', url: 'https://www.data.gouv.fr/dataservices/api-recherche-dentreprises' }],
+  },
+  {
+    motif: /jeux de délibérations publiés au schéma/i,
+    liens: [{ titre: 'Le schéma national des délibérations', url: 'https://schema.data.gouv.fr/scdl/deliberations/' }],
+  },
+  // Les séries de `scripts/indices-emettre.ts`, une par territoire et par secteur.
+  ...(
+    [
+      ['en France métropolitaine', [['secteur libre', '010600351'], ['secteur social', '010600358']]],
+      ['en Guadeloupe', [['secteur libre', '010600354'], ['secteur social', '010600361']]],
+      ['en Martinique', [['secteur libre', '010600355'], ['secteur social', '010600362']]],
+      ['en Guyane', [['tous secteurs', '010600370']]],
+      ['à La Réunion', [['secteur libre', '010600357'], ['secteur social', '010600364']]],
+    ] as [string, [string, string][]][]
+  ).map(([ou, series]) => ({
+    motif: new RegExp(`indice des loyers de l.INSEE ${ou}`),
+    liens: series.map(([secteur, id]) => ({ titre: `Indice des loyers ${ou}, ${secteur} (INSEE)`, url: `https://www.insee.fr/fr/statistiques/serie/${id}` })),
+  })),
 ];
 
 /** Les liens des sources que nomme un texte, sans doublon, dans l'ordre du répertoire. */

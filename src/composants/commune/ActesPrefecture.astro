@@ -7,11 +7,15 @@
  * pas.
  */
 import type { ActesPrefecture } from '../../modele/fiche-vie.ts';
+import { PREFECTURES } from '../../modele/prefectures.ts';
 
 interface Props {
   a: ActesPrefecture;
+  /** Le département : chaque préfecture a sa page des recueils. */
+  dep: string;
 }
-const { a } = Astro.props;
+const { a, dep } = Astro.props;
+const prefecture = PREFECTURES[dep];
 const MONTRES = 15;
 const jour = (d: string) => (d ? new Date(`${d}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
 const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -46,5 +50,5 @@ const nominatifs = a.actes.some((x) => x.nominatif);
   listé ici.
 </p>
 <p class="p-source-territoire">
-  {`D’après les recueils des actes administratifs de la préfecture, lus par un modèle de langue puis contrôlés (${a.maj}).`}
+  {'D’après '}{prefecture ? <a href={prefecture.site + prefecture.entree} target="_blank" rel="noopener">les recueils des actes administratifs de la préfecture</a> : 'les recueils des actes administratifs de la préfecture'}{`, lus par un modèle de langue puis contrôlés (${a.maj}).`}
 </p>

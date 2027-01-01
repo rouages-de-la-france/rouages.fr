@@ -73,7 +73,7 @@ const date = (iso: string | null) => (iso ? iso.split('-').reverse().join('/') :
   </div>
 )}
 {comparaison && (
-  <p class="p-source-territoire">
+  <p class="p-strate">
     {`Sur ${pluriel(comparaison.ici.total, 'commune')} ici${comparaison.region ? `, ${n(comparaison.region.total)} dans la région` : ''} et ${n(comparaison.france.total)} en France, outre-mer compris. ` +
       'Mêmes fichiers et mêmes règles que plus haut. Le patrimoine mondial se compare mal d’une région à l’autre : là où la région ne publie pas les périmètres de ses biens, seules les communes de leurs éléments sont rattachées.'}
   </p>

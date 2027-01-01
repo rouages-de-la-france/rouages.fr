@@ -57,5 +57,5 @@ const fragile = lignes.some(([, x]) => x.fragile);
 )}
 <p class="p-source-territoire">
   {`D’après la carte des loyers ${l.millesime} du ministère chargé du logement : estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin, pour une annonce du troisième trimestre (${l.maj}).` +
-    (enPlace ? ' Les loyers en place : indice des loyers de l’INSEE, base 100 en janvier 2019, banque de données macro-économiques.' : '')}
+    (enPlace ? ` Les loyers en place : indice des loyers de l’INSEE ${enPlace.ou}, base 100 en janvier 2019, banque de données macro-économiques.` : '')}
 </p>
