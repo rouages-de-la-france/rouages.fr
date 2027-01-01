@@ -27,6 +27,13 @@ x-image: &image
 services:
   runner:
     <<: *image
+    # Rien d'autre du `.env` : un job qui tourne ici lirait tout ce que le
+    # conteneur reçoit, et les secrets viennent du workflow.
+    env_file: []
+    environment:
+      RUNNER_TOKEN: ${RUNNER_TOKEN:-}
+      RUNNER_URL: ${RUNNER_URL:-}
+      RUNNER_NAME: ${RUNNER_NAME:-}
     user: node
     command: runner.sh
     restart: unless-stopped

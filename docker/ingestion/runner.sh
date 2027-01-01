@@ -30,4 +30,6 @@ if [ ! -f .runner ]; then
     --labels rouages --work _work
 fi
 
+# Les jobs n'ont pas à connaître le jeton d'inscription.
+unset RUNNER_TOKEN
 exec ./run.sh

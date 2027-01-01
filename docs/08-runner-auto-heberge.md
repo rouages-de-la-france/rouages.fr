@@ -261,6 +261,10 @@ pourrait lui faire exécuter le sien. D'où trois règles :
   machine qui ne sert qu'à cela — dans Docker, l'utilisateur `node` du
   conteneur, qui ne voit que ses volumes. Ce que la machine contient d'autre, un
   workflow compromis pourrait le lire.
+- **Le conteneur du runner ne reçoit du `.env` que le jeton d'inscription**,
+  l'adresse et le nom du runner (depuis le 1er janvier 2027) : les secrets
+  viennent du workflow. Après la mise à jour : `git pull`, puis
+  `docker compose up -d runner`. L'inscription, gardée dans son volume, tient.
 
 Dans *Settings → Actions → General*, rubrique *Approval for running fork
 pull request workflows from contributors*, choisir **Require approval for
