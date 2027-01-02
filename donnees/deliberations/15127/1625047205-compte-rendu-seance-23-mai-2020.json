@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "2020/2-1",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "2020/2-3",
-      "objet": "",
+      "objet": "Election des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -56,9 +56,9 @@
     }
   ],
   "ecartes": [
-    "2020/2-1 : porte sur une personne, compté sans objet ni résumé",
+    "2020/2-1 : désignation d'élus, gardée sans résumé",
     "2020/2-2 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2020/2-3 : porte sur une personne, compté sans objet ni résumé",
+    "2020/2-3 : désignation d'élus, gardée sans résumé",
     "2020/1-4 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "2020/1-5 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]

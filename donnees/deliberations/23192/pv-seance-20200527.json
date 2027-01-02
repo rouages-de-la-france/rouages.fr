@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "MA-DEL-2020-020",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "MA-DEL-2020-022",
-      "objet": "",
+      "objet": "Election des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -68,7 +68,7 @@
     },
     {
       "numero": "MA-DEL-2020-025",
-      "objet": "",
+      "objet": "Election des délégués (organismes extérieurs)",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -81,7 +81,7 @@
     },
     {
       "numero": "MA-DEL-2020-026",
-      "objet": "",
+      "objet": "Election des membres au CCAS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -107,10 +107,10 @@
     }
   ],
   "ecartes": [
-    "MA-DEL-2020-020 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2020-022 : porte sur une personne, compté sans objet ni résumé",
+    "MA-DEL-2020-020 : désignation d'élus, gardée sans résumé",
+    "MA-DEL-2020-022 : désignation d'élus, gardée sans résumé",
     "MA-DEL-2020-023 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "MA-DEL-2020-025 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2020-026 : porte sur une personne, compté sans objet ni résumé"
+    "MA-DEL-2020-025 : désignation d'élus, gardée sans résumé",
+    "MA-DEL-2020-026 : désignation d'élus, gardée sans résumé"
   ]
 }

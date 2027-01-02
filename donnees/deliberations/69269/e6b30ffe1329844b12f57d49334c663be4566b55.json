@@ -24,7 +24,7 @@
     },
     {
       "numero": "2",
-      "objet": "",
+      "objet": "Election du second Adjoint et modification du tableau du Conseil Municipal",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -63,7 +63,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Désignation des délégués au SIAHVY",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -332,10 +332,10 @@
     }
   ],
   "ecartes": [
-    "2 : porte sur une personne, compté sans objet ni résumé",
+    "2 : désignation d'élus, gardée sans résumé",
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
+    "5 : désignation d'élus, gardée sans résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
     "14 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]

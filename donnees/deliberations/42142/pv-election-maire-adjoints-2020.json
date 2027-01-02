@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection du maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection du premier adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection du deuxième adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection du troisième adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -56,10 +56,10 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 5 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : désignation d'élus, gardée sans résumé",
+    "page 3 : désignation d'élus, gardée sans résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
+    "page 5 : désignation d'élus, gardée sans résumé",
     "date de séance 2020-05-26 absente de la lecture de Tesseract, retirée"
   ]
 }

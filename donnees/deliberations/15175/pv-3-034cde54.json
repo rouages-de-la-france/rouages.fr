@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "DE_005_2026",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "DE_007_2026",
-      "objet": "",
+      "objet": "Election des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "DE_008_2026",
-      "objet": "",
+      "objet": "Election Représentants CLECT",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -47,8 +47,8 @@
     }
   ],
   "ecartes": [
-    "DE_005_2026 : porte sur une personne, compté sans objet ni résumé",
-    "DE_007_2026 : porte sur une personne, compté sans objet ni résumé",
-    "DE_008_2026 : porte sur une personne, compté sans objet ni résumé"
+    "DE_005_2026 : désignation d'élus, gardée sans résumé",
+    "DE_007_2026 : désignation d'élus, gardée sans résumé",
+    "DE_008_2026 : désignation d'élus, gardée sans résumé"
   ]
 }

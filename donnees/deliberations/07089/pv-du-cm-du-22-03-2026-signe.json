@@ -20,7 +20,7 @@
     },
     {
       "numero": "CM-2026-003",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "CM-2026-005",
-      "objet": "",
+      "objet": "Election des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -56,8 +56,8 @@
     }
   ],
   "ecartes": [
-    "CM-2026-003 : porte sur une personne, compté sans objet ni résumé",
-    "CM-2026-005 : porte sur une personne, compté sans objet ni résumé",
+    "CM-2026-003 : désignation d'élus, gardée sans résumé",
+    "CM-2026-005 : désignation d'élus, gardée sans résumé",
     "CM-2026-006 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

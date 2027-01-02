@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "09-2026",
-      "objet": "",
+      "objet": "Élection du maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "11-2026",
-      "objet": "",
+      "objet": "Élection des adjoints au maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -60,8 +60,8 @@
     }
   ],
   "ecartes": [
-    "09-2026 : porte sur une personne, compté sans objet ni résumé",
-    "11-2026 : porte sur une personne, compté sans objet ni résumé",
+    "09-2026 : désignation d'élus, gardée sans résumé",
+    "11-2026 : désignation d'élus, gardée sans résumé",
     "12-2026 : décompte des voix absent de la lecture de Tesseract, retiré",
     "13-2026 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

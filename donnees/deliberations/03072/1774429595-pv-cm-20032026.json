@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election du Maire de Chazemais et de ses trois adjoints dans la sérénité et à l'unanimité",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election à main levée pour désigner les délégués dans les syndicats intercommunaux",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,16 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Désignation des délégués au Syndicat Départemental d'Energie de l'Allier (S.D.E 03)",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "",
+      "objet": "Désignation des délégués au Comité National d'Action Sociale (C.N.A.S)",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -65,7 +74,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Désignation des délégués au Centre Social de Saint-Martinien",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -74,7 +83,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Désignation des délégués à l'Espace Mosaïque (résidence associative pour les séniors à Saint-Martinien)",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -83,7 +92,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Désignation des délégués à l'association Val de Cher services de Vallon-en-Sully",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -92,16 +101,7 @@
     },
     {
       "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "adoptee",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "",
-      "objet": "",
+      "objet": "Désignation d'un correspondant défense",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -137,14 +137,14 @@
     }
   ],
   "ecartes": [
-    "page 1 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 1 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
     "page 2 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

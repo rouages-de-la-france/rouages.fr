@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { accorderVoix, partielImprime, pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, tableauDe, lignesDuTableau, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { designationDElus, accorderVoix, partielImprime, pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, tableauDe, lignesDuTableau, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -57,6 +57,26 @@ const { deliberations: d, ecartes } = controler(
   OCR,
   noms,
 );
+for (const [objet, attendu] of [
+  ['Désignation des représentants de la Ville à la régie municipale des parkings', true],
+  ['ÉLECTION DES DÉLÉGUÉS AU SYNDICAT DES EAUX', true],
+  ['Élection du 3e adjoint', true],
+  ['Désignation d’un correspondant défense', true],
+  ['Désignation des agents recenseurs', false],
+  ['Nomination du directeur de la régie', false],
+  ['Désignation d’un référent déontologue pour les élus', false],
+  ['Désignation des membres de la commission communale des impôts directs', false],
+  ['Octroi de la protection fonctionnelle à une ancienne élue, déléguée aux ressources humaines', false],
+  ['Désignation d’un élu pour signer le permis de construire du maire', false],
+  ['Remplacement d’un conseiller municipal démissionnaire', false],
+  ['Cession d’une parcelle à un particulier', false],
+] as const) ok(designationDElus(objet) === attendu, `${attendu ? 'une désignation d’élus garde' : 'le cas d’une personne perd'} son intitulé : « ${objet} »`);
+{
+  const page = ['DÉSIGNATION DES DÉLÉGUÉS AU SYNDICAT DES EAUX\nM. TRUCMUCHE est désigné. Le conseil désigne les délégués.'];
+  const acte = (objet: string) => controler([lu({ objet, resume: 'Le conseil désigne les délégués.', sur_une_personne: true })], page, new Set(['trucmuche'])).deliberations[0];
+  ok(acte('Désignation des délégués au syndicat des eaux').objet !== '' && acte('Désignation des délégués au syndicat des eaux').resume === '', 'une désignation d’élus garde son intitulé, sans résumé');
+  ok(acte('Désignation de Trucmuche, délégué au syndicat des eaux').objet === '', 'une désignation qui nomme l’élu perd son intitulé');
+}
 ok(d[0].numero === '72/2026' && d[0].objet.startsWith('Finances') && d[0].resultat === 'unanimite', 'une délibération retrouvée garde numéro, intitulé et unanimité');
 ok(d[1].numero === '' && d[1].objet.startsWith('Acquisition'), 'un numéro absent de Tesseract est retiré, l’intitulé reste');
 ok(d[2].voix?.join() === '8,7,0' && d[2].resume.includes('1 500,00'), 'un décompte et un montant lus par Tesseract sont gardés (« POUR :_ 8 », « 1 500,00 »)');

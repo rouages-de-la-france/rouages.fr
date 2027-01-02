@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "2",
-      "objet": "",
+      "objet": "ELECTION D’UN PRESIDENT DE SEANCE.",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -141,7 +141,7 @@
     },
     {
       "numero": "15",
-      "objet": "",
+      "objet": "Nomination des représentants membres de l’agence France Locale",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -150,8 +150,8 @@
     }
   ],
   "ecartes": [
-    "2 : porte sur une personne, compté sans objet ni résumé",
+    "2 : désignation d'élus, gardée sans résumé",
     "13 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré",
-    "15 : porte sur une personne, compté sans objet ni résumé"
+    "15 : désignation d'élus, gardée sans résumé"
   ]
 }

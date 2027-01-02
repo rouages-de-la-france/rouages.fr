@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "0_DL_2026_001",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "0_DL_2026_003",
-      "objet": "",
+      "objet": "Élection des Adjoints au Maire",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "0_DL_2026_007",
-      "objet": "",
+      "objet": "Election des administrateurs du CCAS",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -92,9 +92,9 @@
     }
   ],
   "ecartes": [
-    "0_DL_2026_001 : porte sur une personne, compté sans objet ni résumé",
-    "0_DL_2026_003 : porte sur une personne, compté sans objet ni résumé",
-    "0_DL_2026_007 : porte sur une personne, compté sans objet ni résumé",
+    "0_DL_2026_001 : désignation d'élus, gardée sans résumé",
+    "0_DL_2026_003 : désignation d'élus, gardée sans résumé",
+    "0_DL_2026_007 : désignation d'élus, gardée sans résumé",
     "0_DL_2026_009 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

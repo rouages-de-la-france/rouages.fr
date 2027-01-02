@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "3.1",
-      "objet": "",
+      "objet": "Election du 1er adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -42,7 +42,7 @@
     },
     {
       "numero": "3.2",
-      "objet": "",
+      "objet": "Election du 2ème adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -51,7 +51,7 @@
     },
     {
       "numero": "3.3",
-      "objet": "",
+      "objet": "Election du 3ème adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -229,10 +229,10 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3.1 : porte sur une personne, compté sans objet ni résumé",
-    "3.2 : porte sur une personne, compté sans objet ni résumé",
-    "3.3 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3.1 : désignation d'élus, gardée sans résumé",
+    "3.2 : désignation d'élus, gardée sans résumé",
+    "3.3 : désignation d'élus, gardée sans résumé",
     "8.1 : porte sur une personne, compté sans objet ni résumé",
     "8.2 : porte sur une personne, compté sans objet ni résumé",
     "8.3 : porte sur une personne, compté sans objet ni résumé",

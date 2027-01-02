@@ -903,6 +903,12 @@ caractères classique (Tesseract). Pour chaque délibération sont gardés :
 - pour un procès-verbal, un **résumé** d'une phrase, neutre, sans nom de
   personne ; un nombre n'y reste que s'il figure dans la lecture de Tesseract, et
   la moitié au moins de ses mots doivent s'y retrouver ;
+- pour une délibération qui porte sur une personne, ni intitulé ni résumé — sauf
+  la **désignation d'élus** par le conseil (ses représentants dans un syndicat ou
+  une régie, les membres de ses commissions, le maire et ses adjoints) : son
+  intitulé est gardé, sans résumé, s'il ne nomme personne (décision du 2 janvier
+  2027). Un agent, un habitant ou un référent désigné, une démission, l'élu
+  chargé de signer le permis du maire restent sans intitulé ;
 - le résultat du vote : unanimité, adoptée, rejetée, retirée, et les nombres de
   voix pour, contre et d'abstentions, contrôlés sur la lecture de Tesseract ;
   un nombre que le document n'imprime pas n'est pas montré (« 40 pour, 12 contre »,

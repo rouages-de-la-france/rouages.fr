@@ -47,7 +47,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Désignation des représentants de la commune au sein de la Mission Locale de Cournon",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -87,7 +87,7 @@
     },
     {
       "numero": "9",
-      "objet": "",
+      "objet": "Désignation des représentants de la commune au Conseil d'administration du collège",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -96,7 +96,7 @@
     },
     {
       "numero": "10",
-      "objet": "",
+      "objet": "Désignation des représentants de la commune au sein de l'API",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -120,8 +120,8 @@
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé",
-    "10 : porte sur une personne, compté sans objet ni résumé"
+    "5 : désignation d'élus, gardée sans résumé",
+    "9 : désignation d'élus, gardée sans résumé",
+    "10 : désignation d'élus, gardée sans résumé"
   ]
 }

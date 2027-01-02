@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "2",
-      "objet": "",
+      "objet": "Élection du maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,8 +38,8 @@
     }
   ],
   "ecartes": [
-    "2 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
+    "2 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
     "date de séance 2020-05-25 absente de la lecture de Tesseract, retirée"
   ]
 }

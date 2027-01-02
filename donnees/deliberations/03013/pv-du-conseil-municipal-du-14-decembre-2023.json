@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Election des adjoints au Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -56,7 +56,7 @@
     },
     {
       "numero": "6",
-      "objet": "",
+      "objet": "Election des délégués à la commission d'appel d'offres communale",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "7",
-      "objet": "",
+      "objet": "Election des délégués à la commission de délégation des services publics locaux (DSP)",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -74,7 +74,7 @@
     },
     {
       "numero": "8",
-      "objet": "",
+      "objet": "Désignation des membres des commissions municipales",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -101,11 +101,11 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé",
-    "7 : porte sur une personne, compté sans objet ni résumé",
-    "8 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
+    "6 : désignation d'élus, gardée sans résumé",
+    "7 : désignation d'élus, gardée sans résumé",
+    "8 : désignation d'élus, gardée sans résumé",
     "9 : porte sur une personne, compté sans objet ni résumé",
     "10 : porte sur une personne, compté sans objet ni résumé"
   ]

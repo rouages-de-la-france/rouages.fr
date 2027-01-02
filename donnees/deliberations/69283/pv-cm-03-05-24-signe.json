@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "0_DL_2024_045",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "0_DL_2024_047",
-      "objet": "",
+      "objet": "Élection des Adjoints au Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,8 +65,8 @@
     }
   ],
   "ecartes": [
-    "0_DL_2024_045 : porte sur une personne, compté sans objet ni résumé",
-    "0_DL_2024_047 : porte sur une personne, compté sans objet ni résumé",
+    "0_DL_2024_045 : désignation d'élus, gardée sans résumé",
+    "0_DL_2024_047 : désignation d'élus, gardée sans résumé",
     "0_DL_2024_050 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "ÉLECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -56,7 +56,7 @@
     },
     {
       "numero": "6",
-      "objet": "",
+      "objet": "DESIGNATION DES MEMBRES DU CONSEIL MUNICIPAL APPELES A SIEGER AU CONSEIL D’ADMINISTRATION DU CENTRE COMMUNAL D’ACTION SOCIALE (C.C.A.S.)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,8 +65,8 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé"
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
+    "6 : désignation d'élus, gardée sans résumé"
   ]
 }

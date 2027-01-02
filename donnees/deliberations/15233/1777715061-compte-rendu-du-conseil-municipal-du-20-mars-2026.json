@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "I",
-      "objet": "",
+      "objet": "Élection du maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "III",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -69,8 +69,8 @@
     }
   ],
   "ecartes": [
-    "I : porte sur une personne, compté sans objet ni résumé",
-    "III : porte sur une personne, compté sans objet ni résumé",
+    "I : désignation d'élus, gardée sans résumé",
+    "III : désignation d'élus, gardée sans résumé",
     "V : porte sur une personne, compté sans objet ni résumé",
     "VI : porte sur une personne, compté sans objet ni résumé"
   ]

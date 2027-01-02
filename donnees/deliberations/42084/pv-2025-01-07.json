@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "DE_2025_01",
-      "objet": "",
+      "objet": "Élection du maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "DE_2025_03",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -55,7 +55,7 @@
     },
     {
       "numero": "DE_2025_05",
-      "objet": "",
+      "objet": "Élection des conseillers délégués",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -129,7 +129,7 @@
     },
     {
       "numero": "DE_2025_09",
-      "objet": "",
+      "objet": "Adhésion au Syndicat mixte AGEDI et désignation d'un délégué",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -181,12 +181,12 @@
     }
   ],
   "ecartes": [
-    "DE_2025_01 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_03 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_05 : porte sur une personne, compté sans objet ni résumé",
+    "DE_2025_01 : désignation d'élus, gardée sans résumé",
+    "DE_2025_03 : désignation d'élus, gardée sans résumé",
+    "DE_2025_05 : désignation d'élus, gardée sans résumé",
     "DE_2025_07 : porte sur une personne, compté sans objet ni résumé",
     "DE_2025_07 : porte sur une personne, compté sans objet ni résumé",
     "DE_2025_07 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2025_09 : porte sur une personne, compté sans objet ni résumé"
+    "DE_2025_09 : désignation d'élus, gardée sans résumé"
   ]
 }
