@@ -20,7 +20,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS AU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "10",
-      "objet": "",
+      "objet": "ELECTIONS DES DELEGUES DE LA COMMUNE AU SEIN DES ORGANISMES EXTERIEURS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -75,10 +75,10 @@
   ],
   "ecartes": [
     "2 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
+    "3 : désignation d'élus, gardée sans résumé",
+    "5 : désignation d'élus, gardée sans résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
     "9 : porte sur une personne, compté sans objet ni résumé",
-    "10 : porte sur une personne, compté sans objet ni résumé"
+    "10 : désignation d'élus, gardée sans résumé"
   ]
 }

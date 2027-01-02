@@ -15,6 +15,17 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: designations-elus
+  date: 2027-01-02
+  genre: donnees
+  titre: Les désignations d'élus retrouvent leur intitulé
+  texte: >-
+    Quand un conseil municipal désigne ses représentants dans un syndicat, une
+    régie ou une commission, la page de la commune affichait « Intitulé non
+    repris ». Elle montre maintenant l'intitulé, tant qu'il ne nomme personne :
+    plus de quatorze mille délibérations sont concernées. Celles qui portent sur
+    le cas d'une personne restent sans intitulé.
+  lien: /commune/66136#conseil-vote
 - id: votes-incomplets
   date: 2027-01-02
   genre: donnees

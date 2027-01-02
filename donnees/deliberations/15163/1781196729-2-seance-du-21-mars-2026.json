@@ -20,7 +20,7 @@
     },
     {
       "numero": "DE_2026_008",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "DE_2026_010",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS AU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,7 +65,7 @@
     }
   ],
   "ecartes": [
-    "DE_2026_008 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_010 : porte sur une personne, compté sans objet ni résumé"
+    "DE_2026_008 : désignation d'élus, gardée sans résumé",
+    "DE_2026_010 : désignation d'élus, gardée sans résumé"
   ]
 }

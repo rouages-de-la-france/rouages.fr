@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "ELECTION DE LA LISTE ENTIERE DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -74,7 +74,7 @@
     },
     {
       "numero": "8",
-      "objet": "",
+      "objet": "NOMINATION DES COMMISSIONS COMMUNALES",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -83,7 +83,7 @@
     },
     {
       "numero": "9",
-      "objet": "",
+      "objet": "NOMINATION DES DELEGUES DES SYNDICATS INTERCOMMUNAUX",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -101,10 +101,10 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "8 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé"
+    "8 : désignation d'élus, gardée sans résumé",
+    "9 : désignation d'élus, gardée sans résumé"
   ]
 }

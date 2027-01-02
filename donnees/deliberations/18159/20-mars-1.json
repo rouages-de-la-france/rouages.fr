@@ -20,7 +20,7 @@
     },
     {
       "numero": "4",
-      "objet": "",
+      "objet": "ÉLECTION DU CONSEILLER DELEGUÉ",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "9",
-      "objet": "",
+      "objet": "DÉSIGNATION DES DÉLÉGUÉS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -83,8 +83,8 @@
     }
   ],
   "ecartes": [
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé",
+    "4 : désignation d'élus, gardée sans résumé",
+    "9 : désignation d'élus, gardée sans résumé",
     "11 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

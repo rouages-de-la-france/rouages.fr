@@ -29,7 +29,7 @@
     },
     {
       "numero": "4",
-      "objet": "",
+      "objet": "ÉLECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "6",
-      "objet": "",
+      "objet": "ÉLECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -83,7 +83,7 @@
     },
     {
       "numero": "10",
-      "objet": "",
+      "objet": "DÉSIGNATION DES DÉLÉGUÉS AUX DIFFÉRENTS SYNDICATS OU ORGANISMES",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -101,7 +101,7 @@
     },
     {
       "numero": "11",
-      "objet": "",
+      "objet": "DÉSIGNATION DES MEMBRES DU CONSEIL D’ADMINISTRATION DU CENTRE COMMUNAL D’ACTION SOCIALE (CCAS)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -110,7 +110,7 @@
     },
     {
       "numero": "12",
-      "objet": "",
+      "objet": "DÉSIGNATION DES MEMBRES DE LA COMMISSION D’APPEL D’OFFRES (CAO)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -137,7 +137,7 @@
     },
     {
       "numero": "14",
-      "objet": "",
+      "objet": "DÉSIGNATION DES MEMBRES DES COMMISSIONS COMMUNALES",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -175,14 +175,14 @@
   "ecartes": [
     "2 : porte sur une personne, compté sans objet ni résumé",
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé",
+    "4 : désignation d'élus, gardée sans résumé",
+    "6 : désignation d'élus, gardée sans résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
-    "10 : porte sur une personne, compté sans objet ni résumé",
-    "11 : porte sur une personne, compté sans objet ni résumé",
-    "12 : porte sur une personne, compté sans objet ni résumé",
-    "14 : porte sur une personne, compté sans objet ni résumé",
+    "10 : désignation d'élus, gardée sans résumé",
+    "11 : désignation d'élus, gardée sans résumé",
+    "12 : désignation d'élus, gardée sans résumé",
+    "14 : désignation d'élus, gardée sans résumé",
     "16 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

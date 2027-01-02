@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "2026-003",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "2026-005",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -42,9 +42,9 @@
     }
   ],
   "ecartes": [
-    "2026-003 : porte sur une personne, compté sans objet ni résumé",
+    "2026-003 : désignation d'élus, gardée sans résumé",
     "2026-003 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
-    "2026-005 : porte sur une personne, compté sans objet ni résumé",
+    "2026-005 : désignation d'élus, gardée sans résumé",
     "2026-005 : résultat « adoptee » absent de la lecture de Tesseract, retiré"
   ]
 }

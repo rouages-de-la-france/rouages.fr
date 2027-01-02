@@ -173,7 +173,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election du correspondant défense",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -182,7 +182,16 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election des délégués à la Caisse des écoles",
+      "famille": 4,
+      "resume": "",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 4
+    },
+    {
+      "numero": "",
+      "objet": "Election des membres de la Commission d’appels d’offres",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -200,7 +209,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election des délégués au Comité National d’Action Sociale",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -209,7 +218,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Election des délégués au Syndicat Mixte interdépartemental et régional « LE LAC DE VASSIVIERE »",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -218,16 +227,7 @@
     },
     {
       "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "non_indique",
-      "voix": null,
-      "page": 4
-    },
-    {
-      "numero": "",
-      "objet": "",
+      "objet": "Election des délégués au Syndicat mixte du Parc Naturel Régional de Millevaches en Limousin",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -237,6 +237,7 @@
   ],
   "ecartes": [
     "page 2 : porte sur une personne, compté sans objet ni résumé",
+    "page 3 : désignation d'élus, gardée sans résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
@@ -253,12 +254,11 @@
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
     "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
-    "page 4 : porte sur une personne, compté sans objet ni résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
+    "page 4 : désignation d'élus, gardée sans résumé",
     "page 4 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

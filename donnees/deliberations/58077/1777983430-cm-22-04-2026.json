@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -69,7 +69,7 @@
     },
     {
       "numero": "2026/019",
-      "objet": "",
+      "objet": "DESIGNATION DES REPRESENTANTS DU CONSEIL AU SEIN DES ORGANISMES EXTERIEURS",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -96,9 +96,9 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 3 : désignation d'élus, gardée sans résumé",
     "2026/016 : résultat « retiree » absent de la lecture de Tesseract, retiré",
-    "2026/019 : porte sur une personne, compté sans objet ni résumé"
+    "2026/019 : désignation d'élus, gardée sans résumé"
   ]
 }

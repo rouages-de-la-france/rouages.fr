@@ -137,7 +137,7 @@
     },
     {
       "numero": "10",
-      "objet": "",
+      "objet": "Election des représentants au sein des syndicats",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -146,7 +146,7 @@
     },
     {
       "numero": "11",
-      "objet": "",
+      "objet": "Election des représentants au sein des organismes extérieurs",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -155,7 +155,7 @@
     },
     {
       "numero": "12",
-      "objet": "",
+      "objet": "Désignation des autres représentants",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -164,7 +164,7 @@
     },
     {
       "numero": "13",
-      "objet": "",
+      "objet": "Désignation des délégués au sein des associations locales",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -173,7 +173,7 @@
     },
     {
       "numero": "14",
-      "objet": "",
+      "objet": "Désignation des délégués au sein des associations extérieures",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -185,10 +185,10 @@
     "4 : porte sur une personne, compté sans objet ni résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
     "9 : porte sur une personne, compté sans objet ni résumé",
-    "10 : porte sur une personne, compté sans objet ni résumé",
-    "11 : porte sur une personne, compté sans objet ni résumé",
-    "12 : porte sur une personne, compté sans objet ni résumé",
-    "13 : porte sur une personne, compté sans objet ni résumé",
-    "14 : porte sur une personne, compté sans objet ni résumé"
+    "10 : désignation d'élus, gardée sans résumé",
+    "11 : désignation d'élus, gardée sans résumé",
+    "12 : désignation d'élus, gardée sans résumé",
+    "13 : désignation d'élus, gardée sans résumé",
+    "14 : désignation d'élus, gardée sans résumé"
   ]
 }

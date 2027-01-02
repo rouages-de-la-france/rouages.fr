@@ -37,7 +37,7 @@
     },
     {
       "numero": "04",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -59,7 +59,7 @@
     },
     {
       "numero": "06",
-      "objet": "",
+      "objet": "Election des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -87,8 +87,8 @@
   ],
   "ecartes": [
     "02 : porte sur une personne, compté sans objet ni résumé",
-    "04 : porte sur une personne, compté sans objet ni résumé",
-    "06 : porte sur une personne, compté sans objet ni résumé",
+    "04 : désignation d'élus, gardée sans résumé",
+    "06 : désignation d'élus, gardée sans résumé",
     "08 : porte sur une personne, compté sans objet ni résumé",
     "08 : décompte des voix absent de la lecture de Tesseract, retiré",
     "08 : porte sur une personne, compté sans objet ni résumé",

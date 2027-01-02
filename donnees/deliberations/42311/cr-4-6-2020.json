@@ -65,7 +65,7 @@
     },
     {
       "numero": "6",
-      "objet": "",
+      "objet": "CNAS : Désignation du représentant de la commune",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -83,7 +83,7 @@
     },
     {
       "numero": "8",
-      "objet": "",
+      "objet": "SISPD : Désignation des représentants de la commune",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -125,9 +125,9 @@
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
     "5 : porte sur une personne, compté sans objet ni résumé",
-    "6 : porte sur une personne, compté sans objet ni résumé",
+    "6 : désignation d'élus, gardée sans résumé",
     "7 : porte sur une personne, compté sans objet ni résumé",
-    "8 : porte sur une personne, compté sans objet ni résumé",
+    "8 : désignation d'élus, gardée sans résumé",
     "10 : porte sur une personne, compté sans objet ni résumé",
     "10 : porte sur une personne, compté sans objet ni résumé",
     "10 : résultat « rejetee » absent de la lecture de Tesseract, retiré"

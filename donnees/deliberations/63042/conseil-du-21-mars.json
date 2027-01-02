@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "001-2026",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "003-2026",
-      "objet": "",
+      "objet": "Elections des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -38,8 +38,8 @@
     }
   ],
   "ecartes": [
-    "001-2026 : porte sur une personne, compté sans objet ni résumé",
+    "001-2026 : désignation d'élus, gardée sans résumé",
     "002-2026 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "003-2026 : porte sur une personne, compté sans objet ni résumé"
+    "003-2026 : désignation d'élus, gardée sans résumé"
   ]
 }

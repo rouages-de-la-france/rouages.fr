@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "DE_2026_005",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -20,7 +20,7 @@
     },
     {
       "numero": "DE_2026_006",
-      "objet": "",
+      "objet": "Election du maire délégué de la commune du Rouget",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "DE_2026_007",
-      "objet": "",
+      "objet": "Election du maire délégué de la commune de Pers",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "DE_2026_009",
-      "objet": "",
+      "objet": "Elections des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "DE_2026_011",
-      "objet": "",
+      "objet": "Désignation des délégués au Syndicat des eaux de La Fontbelle, Cère et Rance",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -74,10 +74,10 @@
     }
   ],
   "ecartes": [
-    "DE_2026_005 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_006 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_007 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_009 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_011 : porte sur une personne, compté sans objet ni résumé"
+    "DE_2026_005 : désignation d'élus, gardée sans résumé",
+    "DE_2026_006 : désignation d'élus, gardée sans résumé",
+    "DE_2026_007 : désignation d'élus, gardée sans résumé",
+    "DE_2026_009 : désignation d'élus, gardée sans résumé",
+    "DE_2026_011 : désignation d'élus, gardée sans résumé"
   ]
 }

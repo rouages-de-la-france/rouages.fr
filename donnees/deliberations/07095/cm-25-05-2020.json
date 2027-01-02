@@ -20,7 +20,7 @@
     },
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Élection des adjoints au maire - Election du Premier adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Élection des adjoints au maire - Election du Second adjoint",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -56,8 +56,8 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé"
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé"
   ]
 }

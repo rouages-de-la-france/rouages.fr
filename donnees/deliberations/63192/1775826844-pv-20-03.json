@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "DE_2026_04_001",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -42,7 +42,7 @@
     },
     {
       "numero": "DE_2026_04_004",
-      "objet": "",
+      "objet": "DESIGNATION CONSEILLERS COMMUNAUTAIRES",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -51,9 +51,9 @@
     }
   ],
   "ecartes": [
-    "DE_2026_04_001 : porte sur une personne, compté sans objet ni résumé",
+    "DE_2026_04_001 : désignation d'élus, gardée sans résumé",
     "DE_2026_04_003 : numéro absent de la lecture de Tesseract, retiré",
-    "DE_2026_04_003 : porte sur une personne, compté sans objet ni résumé",
-    "DE_2026_04_004 : porte sur une personne, compté sans objet ni résumé"
+    "DE_2026_04_003 : désignation d'élus, gardée sans résumé",
+    "DE_2026_04_004 : désignation d'élus, gardée sans résumé"
   ]
 }

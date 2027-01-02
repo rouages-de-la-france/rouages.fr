@@ -1144,6 +1144,22 @@ export function pourquoiNomme(t: string, noms: Set<string>, lieux: Set<string> =
 }
 
 /**
+ * La désignation d'élus par le conseil : ses représentants dans un organisme, les membres de ses commissions, le maire
+ * et ses adjoints. Son intitulé se garde s'il ne nomme personne (décision du 2 janvier 2027) ; son résumé, non. Un
+ * agent, un habitant, un juré ou un référent désigné n'est pas un élu, et une protection fonctionnelle n'est pas une
+ * désignation.
+ */
+export function designationDElus(objet: string): boolean {
+  const t = aplatir(objet);
+  const designe = /\b(?:designations?|designer|elections?|elire|nominations?|remplacements?|renouvellements?)\b/;
+  const elus = /\b(?:representants?|delegue(?:e?s)?|(?:conseillers?|elus?) (?:municipa|communautair|referent|correspondant)\w*|membres?|commissions?|administrateurs?|maires?|adjoints?|elue?s?|syndicats?|correspondante?s? (?:\w+ ){0,2}(?:defense|incendie)|presidente?s? de (?:la )?seance)\b/;
+  const autre =
+    /\b(?:agents?|directeurs?|directrices?|personnel|recrut\w*|protection fonctionnelle|avocats?|notaires?|habitants?|citoyens?|usagers?|benevoles?|personnes? qualifiees?|personnalites?|particuliers?|deontolog\w*|jures?|jury|assises|impots? directs?|ccid|recens\w*|quartiers?|consultatif|extra municipale?|jeunes|enfants|regisseurs?|secretaire general|laureats?|locataires?|candidats? (?:au|a l|pour)|dpo|protection des donnees|assistants?|stagiaires?|indemnit\w*|salaires?|contentieux|litige|salariee?s?|demissions?|demissionnaires?|deces|decedee?s?|maladie|sante|revocation|retrait|signer|signature|signataire|permis|declaration prealable|parcelles?|cession|vente)\b/;
+  const mots = t.replace(/[^a-z0-9]+/g, ' ');
+  return designe.test(mots) && elus.test(mots) && !autre.test(mots);
+}
+
+/**
  * Le contrôle de ce que le modèle a lu, sur la lecture de Tesseract. Exporté
  * pour `scripts/verifier-deliberations-lues.ts`.
  */
@@ -1184,7 +1200,10 @@ export function controler(
     }
     let objet = d.objet.trim();
     let resume = d.resume.trim();
-    if (d.sur_une_personne) {
+    if (d.sur_une_personne && designationDElus(objet)) {
+      resume = '';
+      ecartes.push(`${etiquette} : désignation d'élus, gardée sans résumé`);
+    } else if (d.sur_une_personne) {
       objet = '';
       resume = '';
       ecartes.push(`${etiquette} : porte sur une personne, compté sans objet ni résumé`);

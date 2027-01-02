@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Election des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -81,8 +81,8 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
     "24-2026 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

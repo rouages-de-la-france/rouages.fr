@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "MA-DEL-2017-001",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "MA-DEL-2017-003",
-      "objet": "",
+      "objet": "Elections des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -42,7 +42,7 @@
     },
     {
       "numero": "MA-DEL-2017-004",
-      "objet": "",
+      "objet": "Elections des Délégués (organismes extérieurs)",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -68,7 +68,7 @@
     },
     {
       "numero": "MA-DEL-2017-006",
-      "objet": "",
+      "objet": "Election des membres au CCAS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -133,10 +133,10 @@
     }
   ],
   "ecartes": [
-    "MA-DEL-2017-001 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2017-003 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2017-004 : porte sur une personne, compté sans objet ni résumé",
-    "MA-DEL-2017-006 : porte sur une personne, compté sans objet ni résumé",
+    "MA-DEL-2017-001 : désignation d'élus, gardée sans résumé",
+    "MA-DEL-2017-003 : désignation d'élus, gardée sans résumé",
+    "MA-DEL-2017-004 : désignation d'élus, gardée sans résumé",
+    "MA-DEL-2017-006 : désignation d'élus, gardée sans résumé",
     "MA-DEL-2017-009 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

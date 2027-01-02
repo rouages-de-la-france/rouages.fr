@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -81,8 +81,8 @@
     }
   ],
   "ecartes": [
-    "page 2 : porte sur une personne, compté sans objet ni résumé",
-    "page 3 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : désignation d'élus, gardée sans résumé",
+    "page 3 : désignation d'élus, gardée sans résumé",
     "page 3 : résultat « adoptee » absent de la lecture de Tesseract, retiré",
     "page 4 : porte sur une personne, compté sans objet ni résumé",
     "page 5 : porte sur une personne, compté sans objet ni résumé"

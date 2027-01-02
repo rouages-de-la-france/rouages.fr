@@ -20,7 +20,7 @@
     },
     {
       "numero": "7",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "9",
-      "objet": "",
+      "objet": "Election des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,7 +65,7 @@
     }
   ],
   "ecartes": [
-    "7 : porte sur une personne, compté sans objet ni résumé",
-    "9 : porte sur une personne, compté sans objet ni résumé"
+    "7 : désignation d'élus, gardée sans résumé",
+    "9 : désignation d'élus, gardée sans résumé"
   ]
 }

@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -33,7 +33,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Election des adjoints au Maire",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -42,7 +42,7 @@
     },
     {
       "numero": "4",
-      "objet": "",
+      "objet": "Désignation des conseillers municipaux délégués",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -86,9 +86,9 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
-    "4 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
+    "4 : désignation d'élus, gardée sans résumé",
     "DEL20032026_06 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

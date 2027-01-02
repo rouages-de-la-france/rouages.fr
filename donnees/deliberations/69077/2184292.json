@@ -21,7 +21,7 @@
     },
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -41,7 +41,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Élections des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -71,8 +71,8 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
-    "3 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
+    "3 : désignation d'élus, gardée sans résumé",
     "6 : porte sur une personne, compté sans objet ni résumé"
   ]
 }

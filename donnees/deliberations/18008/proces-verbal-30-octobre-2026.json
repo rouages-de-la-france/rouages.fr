@@ -50,7 +50,7 @@
     },
     {
       "numero": "4",
-      "objet": "",
+      "objet": "Vote pour la désignation du correspondant défense pour la commune",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -59,7 +59,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Election de la C.A.O (commission d’appel d’offres)",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -94,8 +94,8 @@
     }
   ],
   "ecartes": [
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
+    "4 : désignation d'élus, gardée sans résumé",
+    "5 : désignation d'élus, gardée sans résumé",
     "7 : porte sur une personne, compté sans objet ni résumé",
     "7 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

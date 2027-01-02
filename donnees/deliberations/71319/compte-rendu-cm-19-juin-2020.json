@@ -47,7 +47,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Élection des membres issus du conseil municipal",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -94,7 +94,7 @@
   "ecartes": [
     "3 : porte sur une personne, compté sans objet ni résumé",
     "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
+    "5 : désignation d'élus, gardée sans résumé",
     "6 : un nombre du résumé est absent de la lecture de Tesseract, résumé retiré"
   ]
 }

@@ -20,7 +20,7 @@
     },
     {
       "numero": "180",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "182",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -157,8 +157,8 @@
     }
   ],
   "ecartes": [
-    "180 : porte sur une personne, compté sans objet ni résumé",
-    "182 : porte sur une personne, compté sans objet ni résumé",
+    "180 : désignation d'élus, gardée sans résumé",
+    "182 : désignation d'élus, gardée sans résumé",
     "185 : porte sur une personne, compté sans objet ni résumé",
     "186 : porte sur une personne, compté sans objet ni résumé"
   ]

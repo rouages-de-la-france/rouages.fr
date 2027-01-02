@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "01",
-      "objet": "",
+      "objet": "Election du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "03",
-      "objet": "",
+      "objet": "Election des Adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -56,7 +56,7 @@
     },
     {
       "numero": "06A",
-      "objet": "",
+      "objet": "Élection des membres de la Commission d’appel d’offres",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -110,7 +110,7 @@
     },
     {
       "numero": "07A",
-      "objet": "",
+      "objet": "Désignation des délégués à la Communauté de Communes Portes de Puisaye Forterre",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -119,7 +119,7 @@
     },
     {
       "numero": "07B",
-      "objet": "",
+      "objet": "Désignation des délégués à la Fédération des Eaux de Puisaye Forterre",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -132,7 +132,7 @@
     },
     {
       "numero": "07C",
-      "objet": "",
+      "objet": "Désignation d’un représentant auprès de l’Office du Tourisme de la Puisaye Nivernaise",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -145,7 +145,7 @@
     },
     {
       "numero": "07D",
-      "objet": "",
+      "objet": "Désignation du délégué au Centre social de Saint-Amand-en-Puisaye",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -158,7 +158,7 @@
     },
     {
       "numero": "07E",
-      "objet": "",
+      "objet": "Désignation des représentants auprès de l’ARNia BFC",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -167,7 +167,7 @@
     },
     {
       "numero": "07F",
-      "objet": "",
+      "objet": "Désignation des délégués au SIAEP de la Puisaye",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -176,7 +176,7 @@
     },
     {
       "numero": "07G",
-      "objet": "",
+      "objet": "Élection des délégués à la Commission Locale d’Energie (CLÉ) et à la compétence Eclairage Public transférée au SIEEEN",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -185,7 +185,7 @@
     },
     {
       "numero": "07H",
-      "objet": "",
+      "objet": "Désignation d’un correspondant Défense",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -212,23 +212,23 @@
     }
   ],
   "ecartes": [
-    "01 : porte sur une personne, compté sans objet ni résumé",
-    "03 : porte sur une personne, compté sans objet ni résumé",
-    "06A : porte sur une personne, compté sans objet ni résumé",
+    "01 : désignation d'élus, gardée sans résumé",
+    "03 : désignation d'élus, gardée sans résumé",
+    "06A : désignation d'élus, gardée sans résumé",
     "06B : numéro absent de la lecture de Tesseract, retiré",
     "06B : porte sur une personne, compté sans objet ni résumé",
     "06C : porte sur une personne, compté sans objet ni résumé",
     "06D : porte sur une personne, compté sans objet ni résumé",
     "06E : porte sur une personne, compté sans objet ni résumé",
     "06F : porte sur une personne, compté sans objet ni résumé",
-    "07A : porte sur une personne, compté sans objet ni résumé",
-    "07B : porte sur une personne, compté sans objet ni résumé",
-    "07C : porte sur une personne, compté sans objet ni résumé",
-    "07D : porte sur une personne, compté sans objet ni résumé",
-    "07E : porte sur une personne, compté sans objet ni résumé",
-    "07F : porte sur une personne, compté sans objet ni résumé",
-    "07G : porte sur une personne, compté sans objet ni résumé",
-    "07H : porte sur une personne, compté sans objet ni résumé",
+    "07A : désignation d'élus, gardée sans résumé",
+    "07B : désignation d'élus, gardée sans résumé",
+    "07C : désignation d'élus, gardée sans résumé",
+    "07D : désignation d'élus, gardée sans résumé",
+    "07E : désignation d'élus, gardée sans résumé",
+    "07F : désignation d'élus, gardée sans résumé",
+    "07G : désignation d'élus, gardée sans résumé",
+    "07H : désignation d'élus, gardée sans résumé",
     "07I : numéro absent de la lecture de Tesseract, retiré",
     "07I : porte sur une personne, compté sans objet ni résumé",
     "08 : porte sur une personne, compté sans objet ni résumé"

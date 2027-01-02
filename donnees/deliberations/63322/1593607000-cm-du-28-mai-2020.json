@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "16",
-      "objet": "",
+      "objet": "Election du Maire (bulletin secret)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "18",
-      "objet": "",
+      "objet": "Elections des adjoints au Maire (bulletin secret)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -47,7 +47,7 @@
     },
     {
       "numero": "20",
-      "objet": "",
+      "objet": "Election des conseillers municipaux délégués",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -82,8 +82,8 @@
     }
   ],
   "ecartes": [
-    "16 : porte sur une personne, compté sans objet ni résumé",
-    "18 : porte sur une personne, compté sans objet ni résumé",
-    "20 : porte sur une personne, compté sans objet ni résumé"
+    "16 : désignation d'élus, gardée sans résumé",
+    "18 : désignation d'élus, gardée sans résumé",
+    "20 : désignation d'élus, gardée sans résumé"
   ]
 }

@@ -11,7 +11,7 @@
   "deliberations": [
     {
       "numero": "1",
-      "objet": "",
+      "objet": "Election du maire",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -29,7 +29,7 @@
     },
     {
       "numero": "3",
-      "objet": "",
+      "objet": "Election des adjoints (vote à bulletin secret)",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "7",
-      "objet": "",
+      "objet": "Election des représentants du conseil municipal au CCAS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -74,7 +74,7 @@
     },
     {
       "numero": "8",
-      "objet": "",
+      "objet": "Désignation des commissions et référents par villages",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -83,7 +83,7 @@
     },
     {
       "numero": "9",
-      "objet": "",
+      "objet": "Désignation des délégués au syndicat intercommunal des Eaux de Venteuges",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -92,7 +92,7 @@
     },
     {
       "numero": "10",
-      "objet": "",
+      "objet": "Désignation des délégués au SPANC Vissac-Auteyrac",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -101,7 +101,7 @@
     },
     {
       "numero": "11",
-      "objet": "",
+      "objet": "Désignation des délégués au secteur intercommunal d’énergie de Saugues",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -119,22 +119,22 @@
     }
   ],
   "ecartes": [
-    "1 : porte sur une personne, compté sans objet ni résumé",
+    "1 : désignation d'élus, gardée sans résumé",
     "2 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "3 : porte sur une personne, compté sans objet ni résumé",
+    "3 : désignation d'élus, gardée sans résumé",
     "4 : décompte des voix absent de la lecture de Tesseract, retiré",
     "5 : porte sur une personne, compté sans objet ni résumé",
     "5 : décompte des voix absent de la lecture de Tesseract, retiré",
     "6 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "7 : porte sur une personne, compté sans objet ni résumé",
+    "7 : désignation d'élus, gardée sans résumé",
     "7 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "8 : porte sur une personne, compté sans objet ni résumé",
+    "8 : désignation d'élus, gardée sans résumé",
     "8 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "9 : porte sur une personne, compté sans objet ni résumé",
+    "9 : désignation d'élus, gardée sans résumé",
     "9 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "10 : porte sur une personne, compté sans objet ni résumé",
+    "10 : désignation d'élus, gardée sans résumé",
     "10 : décompte des voix absent de la lecture de Tesseract, retiré",
-    "11 : porte sur une personne, compté sans objet ni résumé",
+    "11 : désignation d'élus, gardée sans résumé",
     "11 : décompte des voix absent de la lecture de Tesseract, retiré",
     "12 : décompte des voix absent de la lecture de Tesseract, retiré"
   ]

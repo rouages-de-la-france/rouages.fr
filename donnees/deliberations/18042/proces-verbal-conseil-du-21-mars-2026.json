@@ -24,7 +24,7 @@
     },
     {
       "numero": "2026-018",
-      "objet": "",
+      "objet": "Élection du Maire",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -46,7 +46,7 @@
     },
     {
       "numero": "2026-020",
-      "objet": "",
+      "objet": "Élection des adjoints",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -94,7 +94,7 @@
     },
     {
       "numero": "2026-025",
-      "objet": "",
+      "objet": "Élection / désignation des délégués titulaires et suppléants dans les syndicats",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -107,7 +107,7 @@
     },
     {
       "numero": "2026-026",
-      "objet": "",
+      "objet": "Désignation des membres des diverses commissions",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -142,12 +142,12 @@
     }
   ],
   "ecartes": [
-    "2026-018 : porte sur une personne, compté sans objet ni résumé",
-    "2026-020 : porte sur une personne, compté sans objet ni résumé",
+    "2026-018 : désignation d'élus, gardée sans résumé",
+    "2026-020 : désignation d'élus, gardée sans résumé",
     "2026-022 : numéro absent de la lecture de Tesseract, retiré",
     "2026-022 : porte sur une personne, compté sans objet ni résumé",
     "2026-023 : porte sur une personne, compté sans objet ni résumé",
-    "2026-025 : porte sur une personne, compté sans objet ni résumé",
-    "2026-026 : porte sur une personne, compté sans objet ni résumé"
+    "2026-025 : désignation d'élus, gardée sans résumé",
+    "2026-026 : désignation d'élus, gardée sans résumé"
   ]
 }

@@ -56,7 +56,7 @@
     },
     {
       "numero": "4",
-      "objet": "",
+      "objet": "Désignation d’un représentant auprès de l’agence Cher Ingénierie des Territoires (CIT)",
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
@@ -65,7 +65,7 @@
     },
     {
       "numero": "5",
-      "objet": "",
+      "objet": "Election des membres à voix délibérative de la commission d’appel d’offres",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -83,7 +83,7 @@
     },
     {
       "numero": "7",
-      "objet": "",
+      "objet": "Renouvellement de la commission de contrôle des élections",
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
@@ -154,10 +154,10 @@
     "1 b : numéro absent de la lecture de Tesseract, retiré",
     "1 c : numéro absent de la lecture de Tesseract, retiré",
     "3 : porte sur une personne, compté sans objet ni résumé",
-    "4 : porte sur une personne, compté sans objet ni résumé",
-    "5 : porte sur une personne, compté sans objet ni résumé",
+    "4 : désignation d'élus, gardée sans résumé",
+    "5 : désignation d'élus, gardée sans résumé",
     "6 : porte sur une personne, compté sans objet ni résumé",
-    "7 : porte sur une personne, compté sans objet ni résumé",
+    "7 : désignation d'élus, gardée sans résumé",
     "8 : porte sur une personne, compté sans objet ni résumé",
     "10 : porte sur une personne, compté sans objet ni résumé"
   ]

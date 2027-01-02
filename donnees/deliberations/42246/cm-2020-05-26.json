@@ -20,7 +20,7 @@
     },
     {
       "numero": "",
-      "objet": "",
+      "objet": "ELECTION DU MAIRE",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -38,7 +38,7 @@
     },
     {
       "numero": "V",
-      "objet": "",
+      "objet": "ELECTION DES ADJOINTS",
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
@@ -49,7 +49,7 @@
   "ecartes": [
     "I : numéro absent de la lecture de Tesseract, retiré",
     "III : numéro absent de la lecture de Tesseract, retiré",
-    "III : porte sur une personne, compté sans objet ni résumé",
-    "V : porte sur une personne, compté sans objet ni résumé"
+    "III : désignation d'élus, gardée sans résumé",
+    "V : désignation d'élus, gardée sans résumé"
   ]
 }
