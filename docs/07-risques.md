@@ -342,6 +342,22 @@ avec la mention « nom retiré à sa demande ».
 - *Ce qui ne change pas.* Un maire ou un adjoint se retire par sa fonction, et
   sa ligne disparaît, comme avant.
 
+**L'élu qui demande le retrait de sa seule année de naissance (2 janvier
+2027).** Le retrait d'un conseiller emportait son nom ; une demande ne visait
+que l'année, et voulait garder le mandat. C'est maintenant possible, pour un
+maire, un adjoint ou un conseiller.
+
+- *Pourquoi l'accepter.* Savoir qui siège est la question du site ; l'année
+  n'est qu'un complément, et l'élu garde le nom et la fonction publics. Retirer
+  moins que le nom sert mieux le lecteur que de retirer les deux.
+- *Ce qui reste.* L'âge de l'élu compte toujours dans les âges du conseil
+  (le plus jeune, la médiane, le plus âgé), qui ne désignent personne.
+- *Ce qui change dans le code.* `src/modele/retraits-annees.ts` : une empreinte
+  SHA-256 de la commune et du nom, sans clé privée — le nom est affiché, elle
+  n'a rien à cacher que la page ne montre. Appliquée à l'ingestion et au build.
+  Les élus des départements, des régions et du Parlement n'y sont pas encore :
+  aucune demande à ce jour.
+
 **Le retrait ne réécrit pas l'historique du dépôt (31 décembre 2026).** Un
 nom retiré du site reste dans les anciennes versions du fichier, que GitHub
 garde en public. Décision du mainteneur : l'historique reste entier, et le

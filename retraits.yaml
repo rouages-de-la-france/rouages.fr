@@ -32,6 +32,13 @@
 #                 avec ROUAGES_RETRAITS_SECRET défini dans l'environnement :
 #                 son siège reste dans la liste, sans nom ni année de
 #                 naissance, avec la mention « nom retiré à sa demande ».
+#                 Pour la seule année de naissance d'un maire, d'un adjoint
+#                 ou d'un conseiller, dont le nom reste, l'empreinte que
+#                 calcule `npx tsx scripts/retraits.ts --annee <commune> "<prénom et nom>"`,
+#                 sans la clé privée :
+#                   - commune: "03165"
+#                     annee: "…"
+#                 Appliqué à l'ingestion et dès le build.
 #   declarations: la page nominative de l'élu à la HATVP et la rubrique
 #                 retirée (« activité du conjoint », « observation »…) — pour
 #                 un conjoint qui demande à ne plus figurer, sans être nommé
@@ -79,6 +86,9 @@ elus:
   # son nom et de son année de naissance. Son siège reste dans la liste.
   - commune: "15074"
     empreinte: "57e80cf2c01ce332e3237b2bb18114c6f7be74f64536a386d79b34ec0e1cf1c1"
+  # Reçue le 2 janvier 2027 : retirer la seule année de naissance, garder le mandat.
+  - commune: "95197"
+    annee: "387fa04240530d1051ddcc87547cfff14ec06cc7efbd9a613f0183a682891edc"
 declarations:
   # Reçue le 28 décembre 2026 : un collaborateur demande que son nom soit supprimé
   # ou anonymisé. Sa ligne reste, sans son nom.

@@ -33,6 +33,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { eluRetire } from './retraits.ts';
+import { anneeMontree } from '../src/modele/retraits-annees.ts';
 import { indisponible } from './echecs.ts';
 
 /**
@@ -90,7 +91,7 @@ export async function collecterMaires(
         nom,
         prenom,
         depuis: String(l['Date de début de la fonction'] ?? l['Date de début du mandat'] ?? ''),
-        naissance: /^(\d{4})-/.exec(String(l['Date de naissance'] ?? ''))?.[1] ?? '',
+        naissance: anneeMontree(code, prenom, nom, /^(\d{4})-/.exec(String(l['Date de naissance'] ?? ''))?.[1]),
       });
     }
   };

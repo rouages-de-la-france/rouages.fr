@@ -53,6 +53,7 @@ import { fileURLToPath } from 'node:url';
 import { lignesCsvOuvert, ressourcesDuJeu } from './donnees-ouvertes.ts';
 import { telechargerSiAbsent } from './par-departement.ts';
 import { conseillerRetire, eluRetire } from './retraits.ts';
+import { anneeMontree } from '../src/modele/retraits-annees.ts';
 import { indisponible } from './echecs.ts';
 
 /** Le jeu du ministère, et les deux fichiers qu'on y prend. */
@@ -221,7 +222,8 @@ export async function collecterConseils(
     const prenom = (l["Prénom de l'élu"] ?? '').trim();
     const nom = (l["Nom de l'élu"] ?? '').trim();
     // L'année de naissance seule : le répertoire publie le jour, on ne le reprend pas.
-    const annee = /^(\d{4})-/.exec((l['Date de naissance'] ?? '').trim())?.[1] ?? '';
+    // Vide si l'élu a demandé son retrait ; les âges du conseil, eux, le comptent toujours.
+    const annee = anneeMontree(code, prenom, nom, /^(\d{4})-/.exec((l['Date de naissance'] ?? '').trim())?.[1]);
     const ici = c;
     if (fonction === 'Maire') {
       aCompleter.set(cle(code, l), (cc) => (ici.mc = cc));

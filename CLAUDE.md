@@ -316,7 +316,9 @@ Ce qui est autorisé à ce jour :
 - **la date de naissance**, quand une source la donne, au mois et à l'année
   seulement, comme l'INPI la diffuse pour les dirigeants. Pour les élus,
   **l'année seule** : elle dit la génération, c'est ce qui sert. Le répertoire
-  des élus publie le jour : on ne le reprend pas ;
+  des élus publie le jour : on ne le reprend pas. **Un élu municipal peut faire
+  retirer cette seule année** (décision du 2 janvier 2027) : son nom et sa
+  fonction restent, par l'empreinte `annee` dans `retraits.yaml` ;
 - **les candidats et les listes aux élections, avec leur nuance politique**,
   telle que le ministère de l'Intérieur l'attribue et sous son libellé
   officiel, sans commentaire, et **les têtes de liste** d'après le fichier des
