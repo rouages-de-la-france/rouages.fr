@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: deliberations-perpignan
+  date: 2027-01-02
+  genre: donnees
+  titre: Les délibérations de Perpignan, de 2020 à 2026
+  texte: >-
+    Les cinquante séances du conseil municipal de Perpignan tenues de février 2020 à septembre 2026 se lisent sur la
+    page de la ville : plus de trois mille délibérations, avec leur objet, leur résumé et leur résultat.
+    Baho, Thuir et Saint-Féliu-d’Amont ouvrent avec elle les Pyrénées-Orientales. Les comptes rendus qui nomment des
+    particuliers ne sont pas liés directement : la page de la ville qui les liste l’est.
+  lien: /commune/66136#conseil-vote
 - id: liens-des-sources
   date: 2026-12-31
   genre: correction

@@ -13261,6 +13261,283 @@
   ],
   "garder": "/(?!Note synth|2026\\.10-02 LISTE)[^/]*$"
  },
+ "66012": {
+  "site": "https://www.baho.fr/",
+  "pages": [
+   "https://www.baho.fr/comptes-rendus-du-conseil-municipal-commune-de-baho-66"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "1783360196-Proces-verbal-de-la-seance-du-CM-du-25-juin-2026",
+   "1774105249-PV-de-lelection-du-Maire-et-des-Adjoints",
+   "1656925131-Compte-rendu-du-Conseil-municipal-du-30-juin-2022",
+   "1690364176-Compte-rendu-Conseil-Municipal-du-6-juillet-2023"
+  ]
+ },
+ "66042": {
+  "site": "https://www.mairie-cassagnes66.com/",
+  "pages": [
+   "https://www.mairie-cassagnes66.com/informations-mairie/compte-rendus/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "66045": {
+  "site": "https://catllar.fr/",
+  "pages": [
+   "https://catllar.fr/la-vie-municipale/comptes-rendus-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "66050": {
+  "site": "https://claira.fr/",
+  "pages": [
+   "https://claira.fr/mairie/le-conseil-municipal/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/(?![^/]*([Cc]onvoc|CONVOC|ODJ|decisions))[^/]*$",
+  "sansLien": [
+   "les-deliberation-juin-2026"
+  ]
+ },
+ "66056": {
+  "site": "https://www.corbere-les-cabanes.fr/",
+  "pages": [
+   "https://www.corbere-les-cabanes.fr/comptes-rendus-du-conseil-municipal-de-corbere-les-cabanes"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "66092": {
+  "site": "https://www.lansac.fr/",
+  "pages": [
+   "https://www.lansac.fr/proces-verbaux.html"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ]
+ },
+ "66094": {
+  "site": "http://www.latour-bas-elne.com/",
+  "pages": [
+   "https://www.latour-bas-elne.com/comptes-rendus/",
+   "https://www.latour-bas-elne.com/deliberations-du-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les délibérations du conseil"
+  ]
+ },
+ "66095": {
+  "site": "https://www.latour-de-carol.fr/",
+  "pages": [
+   "https://www.latour-de-carol.fr/proces-verbaux-des-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "/(?![^/]*(Plan\\+|Randos))[^/]*$"
+ },
+ "66109": {
+  "site": "https://www.molitg.com/",
+  "pages": [
+   "https://www.molitg.com/commune/comptes-rendus-conseils-municipaux"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ],
+  "garder": "/(?![^/]*(Charte|BP-))[^/]*$"
+ },
+ "66129": {
+  "site": "http://www.mairie-ortaffa.fr/",
+  "pages": [
+   "http://www.mairie-ortaffa.fr/annonces-et-affichages-legaux/comptes-rendus-conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil"
+  ]
+ },
+ "66136": {
+  "site": "https://www.mairie-perpignan.fr/",
+  "pages": [
+   "https://www.mairie-perpignan.fr/municipalite/conseil-municipal/comptes-rendus-du-conseil?field_annee_target_id=All&page=0",
+   "https://www.mairie-perpignan.fr/municipalite/conseil-municipal/comptes-rendus-du-conseil?field_annee_target_id=All&page=1",
+   "https://www.mairie-perpignan.fr/municipalite/conseil-municipal/comptes-rendus-du-conseil?field_annee_target_id=All&page=2",
+   "https://www.mairie-perpignan.fr/municipalite/conseil-municipal/comptes-rendus-du-conseil?field_annee_target_id=All&page=3",
+   "https://www.mairie-perpignan.fr/municipalite/conseil-municipal/comptes-rendus-du-conseil?field_annee_target_id=All&page=4"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les comptes rendus du conseil, page 2 de la liste",
+   "les comptes rendus du conseil, page 3 de la liste",
+   "les comptes rendus du conseil, page 4 de la liste",
+   "les comptes rendus du conseil, page 5 de la liste"
+  ],
+  "sansLien": [
+   "crs-du-24-03-2022",
+   "crs_du_16-02-2021",
+   "cr-25-03-2021",
+   "cpte-rendu-deliberations-24-septembre-2026",
+   "cpte-rendu-delib-site-",
+   "compte_rendu_sommaire",
+   "compte-rendu-sommaire-2022-05-19_0",
+   "COMPTE RENDU SEANCE DU 6 MAI 2021",
+   "compte-rendu-10-fevrier-2023",
+   "COMPTE RENDU-08-09-2021",
+   "compte-rendu-sommaire-22-06-2022",
+   "cr-19-05-2020",
+   "cr-24-09-2020",
+   "compte_rendu_sommaire_seance_du_17_decembre_2020",
+   "COMPTE RENDU SOMMAIRE",
+   "cr-12-11-2020",
+   "compte-rendu-du-conseil-municipal-24092025-15h00_1",
+   "compte-rendu-sommaire-29-06-2023",
+   "COMPTE RENDU SOMMAIRE - 2022-02-03",
+   "compte-rendu-du-conseil-municipal-28032024-17h00",
+   "COMPTE RENDU SOMMAIRE-16-12-2021",
+   "compte-rendu-du-conseil-municipal-19122023-17h00",
+   "compte-rendu-du-conseil-municipal-09112023-17h00",
+   "compte-rendu-du-conseil-municipal-13112025-17h00",
+   "compte-rendu-du-conseil-municipal-18122025-15h00",
+   "compte-rendu-du-conseil-municipal-19022026-17h00",
+   "compte-rendu-du-conseil-municipal-16042026-14h30",
+   "compte-rendu-conseil-municipal-du-27-septembre-2023",
+   "compte-rendu-cm-15-decembre-2022",
+   "compte-rendu-du-conseil-municipal-07022024-17h00",
+   "compte-rendu-2025-06-25_0",
+   "compte-rendu-30-mars-2023-",
+   "COMPTE RENDU 2906_1",
+   "compte-rendu-2025-04-04",
+   "compte-rendu-2025-05-14",
+   "compte-rendu-2025-02-13",
+   "2022-09-22-compte-rendu-sommaire_0",
+   "compte-rendu-10-11-22",
+   "compte-rendu-2024-06-13",
+   "compte-rendu-2024-09-26",
+   "compte-rendu-2024-12-20",
+   "compte-rendu-2023-05-10",
+   "compte-rendu-2024-11-18"
+  ]
+ },
+ "66148": {
+  "site": "https://www.port-vendres.com/",
+  "pages": [
+   "https://www.port-vendres.com/vie-municipale/conseil-municipal"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/(?![^/]*([Oo]rdre_|ORDRE_|ODJ|[Aa]ffichage|CONVOC|[Cc]onvoc))[^/]*$"
+ },
+ "66173": {
+  "site": "https://saintfeliudamont.fr/",
+  "pages": [
+   "https://saintfeliudamont.fr/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "COMPTE-RENDU-DU-13-JUIN",
+   "COMPTE-RENDU-DU-12-09-2022",
+   "compte-rendu-du-09.06.23",
+   "Compte-rendu-du-08-septembre-2025",
+   "PV-20.12.24",
+   "SEANCE-DU-12-DECEMBRE-2022",
+   "COMPTE-RENDU-DU-03-11-2022",
+   "COMPTE-RENDU-DE-LA-SEANCE-DE-11-JUILLET"
+  ]
+ },
+ "66178": {
+  "site": "https://stjeanpladecorts.fr/",
+  "pages": [
+   "https://stjeanpladecorts.fr/proces-verbaux-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ]
+ },
+ "66182": {
+  "site": "https://www.saintemarielamer.com/",
+  "pages": [
+   "https://www.saintemarielamer.com/comptes-rendus/",
+   "https://www.saintemarielamer.com/deliberation/"
+  ],
+  "quoi": [
+   "les comptes rendus du conseil",
+   "les délibérations du conseil"
+  ],
+  "sansLien": [
+   "CR-SOMMAIRE-CM-du-08.12.2026",
+   "Compte-rendu-sommaire-du-15.09.20"
+  ]
+ },
+ "66210": {
+  "site": "https://thuir.fr/",
+  "pages": [
+   "https://thuir.fr/citoyenne/conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "garder": "/(?![^/]*(presentation|synthese|budget))[^/]*$",
+  "sansLien": [
+   "PV-CM-7.6.2022",
+   "seance-02-07-2020"
+  ]
+ },
+ "66214": {
+  "site": "https://www.tresserre.fr/",
+  "pages": [
+   "https://www.tresserre.fr/vie-municipale/conseil-municipal/archives-2020-2026/",
+   "https://www.tresserre.fr/vie-municipale/conseil-municipal/archives-2014-2020/",
+   "https://www.tresserre.fr/vie-municipale/conseil-municipal/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil",
+   "les comptes rendus et procès-verbaux du conseil",
+   "les comptes rendus et procès-verbaux du conseil"
+  ]
+ },
+ "66228": {
+  "site": "https://www.mairie-villeneuvedelariviere.fr/",
+  "pages": [
+   "https://mairie-villeneuvedelariviere.fr/ma-mairie/le-conseil-municipal/les-conseils-municipaux/"
+  ],
+  "quoi": [
+   "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "P.V-du-28-fevrier-2024",
+   "Deliberations-du-16-Decembre-2025",
+   "P.V-du-24-septembre-2024",
+   "Conseil-Municipal-du-28-novembre-2024",
+   "Conseil-Municipal-du-16-decembre-2024",
+   "16-avril-2026",
+   "Conseil-Municipal-du-9-avril-2025",
+   "Conseil-Municipal-du-17-Septembre-2026",
+   "17-Septembre-2026",
+   "18-juin-2026"
+  ]
+ },
+ "66230": {
+  "site": "https://mairiedevinca.fr/",
+  "pages": [
+   "https://mairiedevinca.fr/proces-verbaux/"
+  ],
+  "quoi": [
+   "les procès-verbaux du conseil"
+  ],
+  "garder": "/(?![^/]*(Organigramme|Sante|Services|com[.]pdf|Feuille|Dechets|associations|Manifestation|Dossier|Courrier|ARTISANS))[^/]*$"
+ },
  "69006": {
   "site": "http://www.amplepuis.fr/",
   "pages": [
