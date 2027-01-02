@@ -13304,6 +13304,15 @@
   ],
   "garder": "/(?![^/]*([Cc]onvoc|CONVOC|ODJ|decisions))[^/]*$",
   "sansLien": [
+   "Deliberation-CM-05-juillet-2023",
+   "DELIBERATION-23-NOV-23",
+   "PV-CM-DU-06022024",
+   "LES-DELIBERATIONS-06-02-24",
+   "deliberation-septembre-24",
+   "CM-7-MARS-2025-DELIBERATIONS",
+   "DELIBERATION-SEPTEMBRE-2025",
+   "delib-du-9-dec-25-Claira",
+   "deliberation-fev-26",
    "les-deliberation-juin-2026"
   ]
  },
@@ -13314,6 +13323,19 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "1703064433-00-Proces-verbal-du-9-juin-2023",
+   "1680676249-00-pv-27-fevrier-2023-19h00",
+   "1729689859-00-PV-du-la-reunion-du-16-septembre-2024",
+   "1591620080-0-Proces-verbal-de-la-reunion-du-07-02-2019",
+   "1476994858-0-cr-de-la-r-union-du-05-09-2016",
+   "1466623250-0-cr-du-13-avril-2016",
+   "1528701788-0-CR-DU-11-AVRIL-2018",
+   "1514371941-01-CR-DE-LA-SEANCE-DU-28-JUIN-2017",
+   "1502268207-0-CR-DE-LA-REUNION-DU-31-MAI-2017",
+   "1793630167-PV-du-CM-du-22-09-26",
+   "1793630071-PV-du-CM-du-18-06-26-V2"
   ]
  },
  "66092": {
@@ -13435,7 +13457,23 @@
   "quoi": [
    "les comptes rendus et procès-verbaux du conseil"
   ],
-  "garder": "/(?![^/]*([Oo]rdre_|ORDRE_|ODJ|[Aa]ffichage|CONVOC|[Cc]onvoc))[^/]*$"
+  "garder": "/(?![^/]*([Oo]rdre_|ORDRE_|ODJ|[Aa]ffichage|CONVOC|[Cc]onvoc))[^/]*$",
+  "sansLien": [
+   "PV_du_28_septembre_2023",
+   "P-V_DU_13_DECEMBRE_2023",
+   "PV_du_23_juin_2023",
+   "PROCES-VERBAL_DU_9_AOUT_2023",
+   "Proces_verbal_du_9_decembre_2022",
+   "Proces-verbal_du_22_juillet_2022",
+   "Proces_verbal_du_21_octobre_2022",
+   "Proces-verbal_du_20_mai_2022",
+   "PROCES-VERBAL_DU_16_MARS_2023",
+   "Proces-verbal_du_14_avril_2023",
+   "P-V_du_9_juin_2023",
+   "CR_SUCCINCT_DU_22_SEPTEMBRE_2021",
+   "CR_SUCCINCT_DU_22_NOVEMBRE_2021",
+   "CR_Succinct_du_20_mai_2022"
+  ]
  },
  "66173": {
   "site": "https://saintfeliudamont.fr/",
@@ -13463,6 +13501,15 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "PV-CM_14-03-2024",
+   "crcm-220303",
+   "PV_25-05-22",
+   "PV-CM_27-04-23",
+   "PV-CM_24-04-25",
+   "PV-CM_18-04-24",
+   "PV-CM_14-04-26"
   ]
  },
  "66182": {
@@ -13476,6 +13523,19 @@
    "les délibérations du conseil"
   ],
   "sansLien": [
+   "Deliberations-CM-du-15.11.2022",
+   "Deliberations-CM-du-15.12.2022",
+   "Deliberations-CM-du-24.01.2023",
+   "Deliberations-02.05.2023",
+   "Deliberations-CM-du-09.06.2023",
+   "Deliberations-CM-du-06.06.2024.pdf",
+   "Deliberations-CM-du-18.12.2024.pdf",
+   "Deliberations-CM-du-13.11.2024.pdf",
+   "Deliberations-CM-du-05.07.2025.pdf",
+   "Deliberations-CM-du-08.12.2025",
+   "Deliberation-22.06.2026-1",
+   "Deliberations-CM-du-08.12.26-2",
+   "Deliberations-CM-du-08.12.26-1",
    "CR-SOMMAIRE-CM-du-08.12.2026",
    "Compte-rendu-sommaire-du-15.09.20"
   ]
@@ -13516,6 +13576,13 @@
    "les comptes rendus et procès-verbaux du conseil"
   ],
   "sansLien": [
+   "Compte-rendu-Conseil-24-juin-2021",
+   "PV-CM",
+   "Conseil-Municipal-du-7-septembre-2023",
+   "Compte-rendu-conseil-municipal-9-juin-2023",
+   "Deliberations-du-Conseil-Municipal-du-07.09.2023",
+   "Compte-rendu-conseil-municipal-13-avril-2023",
+   "Conseil-Municipal-du-29-Avril-2026",
    "P.V-du-28-fevrier-2024",
    "Deliberations-du-16-Decembre-2025",
    "P.V-du-24-septembre-2024",

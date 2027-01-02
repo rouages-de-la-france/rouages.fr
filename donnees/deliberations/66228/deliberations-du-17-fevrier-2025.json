@@ -1,0 +1,39 @@
+{
+  "id": "deliberations-du-17-fevrier-2025",
+  "url": "https://mairie-villeneuvedelariviere.fr/wp-content/uploads/2025/05/Deliberations-du-17-fevrier-2025.pdf",
+  "sha256": "f96959ce2398bdd985b92e4723ef22d842c8803266d98fa59924377b4dec0289",
+  "nature": "proces-verbal",
+  "seance": "2025-02-17",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "1/2025",
+      "objet": "",
+      "famille": 2,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        14,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2/2025",
+      "objet": "Adhésion de la commune à la Fondation du patrimoine",
+      "famille": 7,
+      "resume": "Le conseil se prononce en faveur de l'adhésion de la commune à la Fondation du patrimoine, pour 200 euros par an.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 4
+    }
+  ],
+  "ecartes": [
+    "1/2025 : porte sur une personne, compté sans objet ni résumé",
+    "2/2025 : décompte des voix absent de la lecture de Tesseract, retiré"
+  ]
+}
