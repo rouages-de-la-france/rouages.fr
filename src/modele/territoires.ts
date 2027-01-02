@@ -13,6 +13,7 @@
  */
 import { lienWeb } from './lien-web.ts';
 import { dernierChangement } from './fiche-commune.ts';
+import { anneeMontree } from './retraits-annees.ts';
 import { lignesSansOpposes } from './retraits-declarations.ts';
 import { deliberationRetiree } from './retraits-deliberations.ts';
 import { annonceRetenue, type AnnonceFichier } from './retraits-entreprises.ts';
@@ -667,20 +668,20 @@ export function ficheCommune(c: CommuneIndex, competences: { id: string; banatic
     verdicts,
     reserve: (comp) => m.reserves?.[comp] ?? null,
     maire: brutMaire
-      ? { prenom: brutMaire[0], nom: brutMaire[1], depuis: brutMaire[2], naissance: brutMaire[3] || null, maj: elus!.maj }
+      ? { prenom: brutMaire[0], nom: brutMaire[1], depuis: brutMaire[2], naissance: anneeMontree(c.code, brutMaire[0], brutMaire[1], brutMaire[3]) || null, maj: elus!.maj }
       : null,
     adjoints: (adjointsDep?.c[c.code]?.a ?? []).map(([fonction, prenom, nom, depuis, naissance, cc]) => ({
       fonction,
       prenom,
       nom,
       depuis,
-      naissance: naissance || null,
+      naissance: anneeMontree(c.code, prenom, nom, naissance) || null,
       cc: cc || null,
     })),
     conseillers: (adjointsDep?.c[c.code]?.m ?? []).map(([prenom, nom, naissance, cc]) => ({
       prenom,
       nom,
-      naissance: naissance || null,
+      naissance: anneeMontree(c.code, prenom, nom, naissance) || null,
       cc: cc || null,
     })),
     maireCc: adjointsDep?.c[c.code]?.mc ?? null,

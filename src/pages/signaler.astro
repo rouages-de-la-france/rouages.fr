@@ -111,7 +111,9 @@ const fiches = reseau.noeuds.map((n) => {
     </p>
     <p>
       Si vous êtes conseiller municipal, votre siège reste dans la liste du conseil&nbsp;: votre nom et votre année de
-      naissance n’y sont plus écrits, remplacés par la mention «&nbsp;nom retiré à sa demande&nbsp;».
+      naissance n’y sont plus écrits, remplacés par la mention «&nbsp;nom retiré à sa demande&nbsp;». Maire, adjoint ou
+      conseiller, vous pouvez aussi demander le retrait de votre seule année de naissance&nbsp;: votre nom et votre
+      mandat restent affichés.
     </p>
     <p>
       Pour la déclaration d’intérêts d’un élu qui vous nomme comme collaborateur, la ligne reste dans sa
@@ -122,11 +124,12 @@ const fiches = reseau.noeuds.map((n) => {
       La demande n’est pas discutée en public et n’a pas à être motivée. Notre
       liste d’oppositions, publique, n’en garde que l’identifiant — le numéro SIREN d’une entreprise, ou
       la commune et la fonction d’un élu ; pour un conseiller sans fonction,
-      une empreinte HMAC calculée avec une clé privée ; pour une délibération,
+      une empreinte HMAC calculée avec une clé privée ; pour une année de
+      naissance, l’empreinte de la commune et du nom ; pour une délibération,
       l’empreinte de son intitulé ; pour un collaborateur d’élu, celle de son
       nom et de la page de l’élu —, jamais le nom, et la mise à jour suivante
       des données cesse de l’afficher. Une délibération retirée, une annonce
-      d’entreprise ou le nom d’un collaborateur changent dès la publication
+      d’entreprise, une année de naissance ou le nom d’un collaborateur changent dès la publication
       suivante du site. Les sources
       d’origine continuent de publier : le BODACC, le répertoire des élus, les
       données essentielles de la commande publique et SIRENE relèvent de leurs

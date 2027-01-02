@@ -15,6 +15,14 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: retrait-annee-naissance-seule
+  date: 2027-01-02
+  genre: page
+  titre: Un élu municipal peut retirer sa seule année de naissance
+  texte: >-
+    Un maire, un adjoint ou un conseiller qui le demande garde son nom et son mandat sur la page de sa commune, sans
+    son année de naissance. Jusqu’ici, un conseiller ne pouvait retirer que les deux à la fois.
+  lien: /signaler#retrait
 - id: designations-elus
   date: 2027-01-02
   genre: donnees

@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { parse } from 'yaml';
 import { deliberationRetiree, empreinteDeliberation } from '../src/modele/retraits-deliberations.ts';
 import { empreinteCollaborateur } from '../src/modele/retraits-declarations.ts';
+import { empreinteAnnee } from '../src/modele/retraits-annees.ts';
 
 export { deliberationRetiree, empreinteDeliberation };
 
@@ -96,6 +97,10 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && pro
   const [page, ...nom] = process.argv.slice(3);
   if (!page || !nom.length) console.log('npx tsx scripts/retraits.ts --collaborateur <page nominative de l’élu à la HATVP> "<nom tel que publié>"');
   else console.log(`  - empreinte: "${empreinteCollaborateur(page, nom.join(' '))}"`);
+} else if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv[2] === '--annee') {
+  const [commune, ...nom] = process.argv.slice(3);
+  if (!commune || !nom.length) console.log('npx tsx scripts/retraits.ts --annee <code INSEE> "<prénom et nom de l’élu>"');
+  else console.log(`  - commune: "${commune}"\n    annee: "${empreinteAnnee(commune, nom.join(' '))}"`);
 } else if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const [commune, nom, prenom, naissance] = process.argv.slice(2);
   if (!commune || !nom || !prenom || !naissance) console.log('npx tsx scripts/retraits.ts <code INSEE> <NOM> <Prénom> <AAAA-MM-JJ>');

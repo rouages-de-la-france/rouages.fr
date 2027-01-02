@@ -9,6 +9,7 @@
 import { nomAffiche, nommables, type PersonneAnnonce } from './entreprises-emettre.ts';
 import { retraitsDe } from './retraits.ts';
 import { ligneConseiller, parNom } from './conseils-emettre.ts';
+import { anneeMontree, empreinteAnnee, empreintesAnneesDe } from '../src/modele/retraits-annees.ts';
 import { annonceRetenue, titulairesMontres, titulairesRetenus, type AnnonceFichier } from '../src/modele/retraits-entreprises.ts';
 import { empreinteCollaborateur, empreintesCollaborateursDe, lignesSansOpposes } from '../src/modele/retraits-declarations.ts';
 
@@ -180,5 +181,24 @@ attendre(
   'l’empreinte d’un conseiller se lit sans sa fonction',
 );
 
-console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises, des collaborateurs et des conseillers conformes.${RAZ}`);
+// Un élu qui demande le retrait de sa seule année de naissance : son nom reste. Noms inventés.
+const annees = empreintesAnneesDe(`
+elus:
+  - commune: "03165"
+    empreinte: "abc"
+  - commune: "03165"
+    annee: "${empreinteAnnee('03165', 'Zoé LE-FICTIF')}"
+`);
+attendre(annees.size, 1, 'le retrait d’un nom n’est pas celui d’une année');
+attendre(empreinteAnnee('03165', 'le fictif zoe'), empreinteAnnee('03165', 'Zoé LE-FICTIF'), 'ni l’ordre, ni la casse, ni les accents ne comptent');
+attendre(anneeMontree('03165', 'Zoé', 'LE-FICTIF', '1970', annees), '', 'année retirée');
+attendre(anneeMontree('03165', 'Zoé', 'AUTRE-FICTIF', '1971', annees), '1971', 'un autre élu de la commune garde la sienne');
+attendre(anneeMontree('72191', 'Zoé', 'LE-FICTIF', '1970', annees), '1970', 'un homonyme d’une autre commune garde la sienne');
+attendre(
+  retraitsDe(`elus:\n  - commune: "03165"\n    annee: "${'a'.repeat(64)}"\n`).empreintes.size,
+  0,
+  'le retrait d’une année ne retire pas le nom',
+);
+
+console.log(echecs ? `${ROUGE}${echecs} échec(s).${RAZ}` : `${VERT}Retraits des entreprises, des collaborateurs et des élus conformes.${RAZ}`);
 process.exit(echecs ? 1 : 0);
