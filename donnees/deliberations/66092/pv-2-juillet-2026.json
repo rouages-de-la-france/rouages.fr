@@ -1,0 +1,36 @@
+{
+  "id": "pv-2-juillet-2026",
+  "url": "https://www.lansac.fr/data/rawdata/pv-2-juillet-2026.pdf",
+  "sha256": "78689fe2e1a186bef32fabf315e20f875d629a515e29478c84bb7c305467a10c",
+  "nature": "proces-verbal",
+  "seance": "2026-07-02",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 5,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "PRESENTATION DE LA SOCIETE ACTIFRIP RECYCLAGE DE TEXTILE",
+      "famille": 7,
+      "resume": "Le conseil souhaite faire un essai de collecte de textiles de septembre à décembre 2026 avant un éventuel engagement d'un an.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "VOTE DE LA CHARTE AVEC LA DIRECTION GENERALE DES FINANCES PUBLIQUES (DGFIP)",
+      "famille": 6,
+      "resume": "Le conseil autorise la signature d'une charte partenariale avec la DGFIP sur le recouvrement des recettes.",
+      "resultat": "adoptee",
+      "voix": [
+        13,
+        null,
+        1
+      ],
+      "page": 1
+    }
+  ],
+  "ecartes": []
+}

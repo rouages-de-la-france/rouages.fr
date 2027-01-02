@@ -13283,6 +13283,19 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "PV+CONSEIL+MUNICIPAL+DU+07+06+2021",
+   "PV+CONSEIL+MUNICIPAL+DU+0612",
+   "PV+CONSEIL+MUNICIPAL+DU+08+06",
+   "PV+CONSEIL+MUNICIPAL+DU+07+12",
+   "PV+CONSEIL+MUNICIPAL+du+06+09+2021",
+   "PV+CONSEIL+MUNICIPAL+10+01+2022",
+   "PV+conseil+Municipal+07+02+2022",
+   "PV+CONSEIL+MUNICIPAL+01+03+2021",
+   "PV+CONSEIL+DU+11012021",
+   "PV+CM+Cassagnes+07032022",
+   "CM+06+11+2023"
   ]
  },
  "66045": {
@@ -13292,6 +13305,12 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "CR-n-06-04-decembre-2023",
+   "CR-n-04-08-juin-2026",
+   "CR-n-04-28-novembre-2022",
+   "CR-n-05-23-octobre-2023"
   ]
  },
  "66050": {
@@ -13304,6 +13323,7 @@
   ],
   "garder": "/(?![^/]*([Cc]onvoc|CONVOC|ODJ|decisions))[^/]*$",
   "sansLien": [
+   "ProcesVerbal26janvier2023",
    "Deliberation-CM-05-juillet-2023",
    "DELIBERATION-23-NOV-23",
    "PV-CM-DU-06022024",
@@ -13345,6 +13365,13 @@
   ],
   "quoi": [
    "les procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "pv-2-juillet-2026",
+   "pv-05-mai-8ffa",
+   "pv-3-septembre-2026-pour-diffusion",
+   "pv-1er-octobre-2026----diffuser",
+   "2026-02-fevrier"
   ]
  },
  "66094": {
@@ -13356,6 +13383,17 @@
   "quoi": [
    "les comptes rendus du conseil",
    "les délibérations du conseil"
+  ],
+  "sansLien": [
+   "ilovepdf_merged-26",
+   "ilovepdf_merged-4",
+   "delibs-octobre-2026",
+   "ilovepdf_merged",
+   "ilovepdf_merged-1",
+   "CRCM-8oct-26",
+   "cr-cm-fevrier-24",
+   "CR-CM-fevrier",
+   "CR-CM"
   ]
  },
  "66095": {
@@ -13366,7 +13404,16 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/(?![^/]*(Plan\\+|Randos))[^/]*$"
+  "garder": "/(?![^/]*(Plan\\+|Randos))[^/]*$",
+  "sansLien": [
+   "Conseil+Municipal+du+29+août+2024",
+   "Conseil+Municipal+du+28+juillet+2025",
+   "Conseil+Municipal+du+23-02-2023",
+   "Conseil+municipal+du+26-07-2021",
+   "Conseil+Municipal+du+19+février+2025",
+   "Conseil+Municipal+du+15-11-2023",
+   "Conseil+Municipal+du+01-09-2021"
+  ]
  },
  "66109": {
   "site": "https://www.molitg.com/",
@@ -13376,7 +13423,12 @@
   "quoi": [
    "les comptes rendus du conseil"
   ],
-  "garder": "/(?![^/]*(Charte|BP-))[^/]*$"
+  "garder": "/(?![^/]*(Charte|BP-))[^/]*$",
+  "sansLien": [
+   "cr-cm-20-09-2023",
+   "CR-CM-16-2-2022",
+   "compte-rendu-11dec20"
+  ]
  },
  "66129": {
   "site": "http://www.mairie-ortaffa.fr/",
@@ -13385,6 +13437,24 @@
   ],
   "quoi": [
    "les comptes rendus du conseil"
+  ],
+  "sansLien": [
+   "pv-seance-13-04-2023",
+   "pv-seance-30-03-2023-1",
+   "pv-seance-du-21-03-2023",
+   "pv-seance-8-07-2024",
+   "pv-seance-22-01-2024",
+   "pv-seance-15-04-2024",
+   "pv-seance-14-04-2025",
+   "pv-seance-12-12-2023",
+   "pv-seance-09-12-2024",
+   "compte_rendu_du_26_novembre_2020",
+   "compte_rendu_6",
+   "0916_compte_rendu_seance_du_21_novembre_odt_053868900_1655_31032017",
+   "0316_compte_rendu_seance_du_21_mars_011588500_1254_27042016",
+   "compte-rendu-de-la-seance-du-conseil-municipal-11-07-2022",
+   "compte_rendu_2_5cdada824fe7a",
+   "compte_rendu_1_5cdada5f6824e"
   ]
  },
  "66136": {
@@ -13459,6 +13529,9 @@
   ],
   "garder": "/(?![^/]*([Oo]rdre_|ORDRE_|ODJ|[Aa]ffichage|CONVOC|[Cc]onvoc))[^/]*$",
   "sansLien": [
+   "PV_DU_20_FEVRIER_2024",
+   "Proces_verbal_du_27_mars_2024",
+   "PROCES_VERBAL_DU_11_AVRIL_2024",
    "PV_du_28_septembre_2023",
    "P-V_DU_13_DECEMBRE_2023",
    "PV_du_23_juin_2023",
@@ -13523,6 +13596,11 @@
    "les délibérations du conseil"
   ],
   "sansLien": [
+   "Deliberations-CM-du-20.09.2022-2",
+   "Deliberations-CM-du-23.11.2021",
+   "Deliberations-Conseil-Municipal-du-21.07.2020",
+   "Deliberations-CM-du-01.12.2020",
+   "Delibs-Conseil-Municipal-du-27.03.2021",
    "Deliberations-CM-du-15.11.2022",
    "Deliberations-CM-du-15.12.2022",
    "Deliberations-CM-du-24.01.2023",
@@ -13565,6 +13643,13 @@
    "les comptes rendus et procès-verbaux du conseil",
    "les comptes rendus et procès-verbaux du conseil",
    "les comptes rendus et procès-verbaux du conseil"
+  ],
+  "sansLien": [
+   "PROCES_VERBAL_11-04-2024_CM",
+   "9-SEPT-2025-PV",
+   "28-AVRIL-2026-PV",
+   "27-OCTOBRE-2026-PV-S",
+   "15-SEPTEMBRE-2026-PV-S"
   ]
  },
  "66228": {
@@ -13603,7 +13688,17 @@
   "quoi": [
    "les procès-verbaux du conseil"
   ],
-  "garder": "/(?![^/]*(Organigramme|Sante|Services|com[.]pdf|Feuille|Dechets|associations|Manifestation|Dossier|Courrier|ARTISANS))[^/]*$"
+  "garder": "/(?![^/]*(Organigramme|Sante|Services|com[.]pdf|Feuille|Dechets|associations|Manifestation|Dossier|Courrier|ARTISANS))[^/]*$",
+  "sansLien": [
+   "20231026-PVCM-26-octobre-2023",
+   "29-DEC-2024",
+   "20250923-PVCM-mardi-23-septembre-2025",
+   "20251126-PVCM-26-novembre-2025",
+   "20240410-PVCM-du-10-avril-2024",
+   "20240131-PVCM-du-31-janvier-2024",
+   "20241023-PVCM-du-23-octobre-2024",
+   "20240523-PVCM-23-mai-2024-1"
+  ]
  },
  "69006": {
   "site": "http://www.amplepuis.fr/",

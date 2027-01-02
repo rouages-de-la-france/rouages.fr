@@ -1,0 +1,52 @@
+{
+  "id": "cr-03112025",
+  "url": "https://www.mairie-cassagnes66.com/app/download/8336954861/CR+03112025.pdf",
+  "sha256": "d57fcc876fbd2632d1598b5b9189a558eba27263e9edd6eccd39e7a8e3201dbd",
+  "nature": "proces-verbal",
+  "seance": "2025-11-03",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "",
+      "objet": "Délibération Banque Populaire",
+      "famille": 6,
+      "resume": "Le conseil engage la commune à verser 2 annuités d'emprunt cette année à la Banque Populaire et à se conformer au plan de lissage proposé.",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 3,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        8,
+        0,
+        0
+      ],
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Utilisation de la route du barrage",
+      "famille": 5,
+      "resume": "Le conseil refuse aux organisateurs d'un rallye automobile de faire des essais de véhicules entre la sortie du village et le barrage.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "page 1 : porte sur une personne, compté sans objet ni résumé",
+    "page 2 : résultat « rejetee » absent de la lecture de Tesseract, retiré"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "compte-rendu-11dec20",
+  "url": "https://www.molitg.com/wp-content/uploads/compte-rendu-11dec20.pdf",
+  "sha256": "c93e035e011111561f638f75b7709bd7b208233bdc166f5d83400c4e22a6fdaa",
+  "nature": "proces-verbal",
+  "seance": "2020-12-11",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "I",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "Commande Pépinière Départementale",
+      "famille": 7,
+      "resume": "Le conseil décide de reporter à l'année prochaine la commande à la pépinière départementale.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "IV",
+      "objet": "",
+      "famille": 6,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "V",
+      "objet": "Questions diverses",
+      "famille": 7,
+      "resume": "Il est décidé de se rapprocher de l'Agence RS au sujet du panneau « Eau potable » de la fontaine.",
+      "resultat": "non_indique",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "I : porte sur une personne, compté sans objet ni résumé",
+    "II : numéro absent de la lecture de Tesseract, retiré",
+    "II : porte sur une personne, compté sans objet ni résumé",
+    "III : numéro absent de la lecture de Tesseract, retiré",
+    "IV : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "compte-rendu-presse",
+  "url": "https://www.tresserre.fr/wp-content/uploads/2015/02/COMPTE-RENDU-PRESSE.pdf",
+  "sha256": "72e27640df6ce114aa97023203cd137f6c098cb89db4f33475c13068bc36791a",
+  "nature": "proces-verbal",
+  "seance": "2018-03-06",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 4,
+  "deliberations": [
+    {
+      "numero": "201802-002",
+      "objet": "",
+      "famille": 7,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "201802-003",
+      "objet": "Délibération pour validation de travaux relatif à l'amélioration du réseau 4G",
+      "famille": 7,
+      "resume": "Le conseil approuve les projets de la société Orange (nœud de raccordement d'abonnés et site de relais mobile, loyer annuel de 1000€ HT pour ce dernier).",
+      "resultat": "adoptee",
+      "voix": [
+        11,
+        1,
+        1
+      ],
+      "page": 2
+    },
+    {
+      "numero": "201802-004",
+      "objet": "Délibération pour opposition sur l'installation d'un champ de panneaux photovoltaïques sur la commune de Banyuls Dels Aspres",
+      "famille": 7,
+      "resume": "Le conseil exprime son opposition au projet de parc photovoltaïque à Banyuls-dels-Aspres dans la localisation prévue.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    },
+    {
+      "numero": "201802-005",
+      "objet": "Délibération demande de subvention au titre de la DETR 2018",
+      "famille": 6,
+      "resume": "Le conseil approuve la transformation de l'ancienne bibliothèque en appartement (devis estimatif de 44 835 € ht) et demande une subvention au titre de la DETR 2018.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 3
+    }
+  ],
+  "ecartes": [
+    "201802-002 : porte sur une personne, compté sans objet ni résumé"
+  ]
+}

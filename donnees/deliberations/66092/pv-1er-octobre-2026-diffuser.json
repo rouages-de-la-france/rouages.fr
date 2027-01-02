@@ -1,0 +1,45 @@
+{
+  "id": "pv-1er-octobre-2026-diffuser",
+  "url": "https://www.lansac.fr/data/rawdata/pv-1er-octobre-2026----diffuser.pdf",
+  "sha256": "5b05f1748e63e9e78b01aa28a56a43fc17af9fb4fc25a5ff2f44a8fc51092c3c",
+  "nature": "proces-verbal",
+  "seance": "2026-10-01",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 3,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "Montant du loyer du logement communal",
+      "famille": 2,
+      "resume": "Le conseil fixe à 500 € hors charges le loyer mensuel d'un logement communal, révisé chaque année selon l'indice de référence des loyers.",
+      "resultat": "adoptee",
+      "voix": [
+        10,
+        4,
+        null
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2",
+      "objet": "Délibération et Convention d’occupation du domaine public pour machine à pizza",
+      "famille": 2,
+      "resume": "Le conseil autorise la signature d'une convention d'occupation du domaine public, sans redevance, pour un distributeur automatique de pizzas.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    },
+    {
+      "numero": "3",
+      "objet": "Indemnités de missions : remboursement des frais de déplacement et de repas temporaires aux agents",
+      "famille": 3,
+      "resume": "Le conseil adopte les règles de remboursement des frais de déplacement et de repas des agents.",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 2
+    }
+  ],
+  "ecartes": []
+}
