@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la délibération du 23 mai 2023 et fixe à nouveau les attributions déléguées au maire, dont l'admission en non-valeur des titres de recettes de 100 € maximum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le programme de rénovation de la salle Henri Cochet, d'un coût prévisionnel de 2 793 731 € TTC, et autorise le maire à solliciter des subventions et à lancer la consultation de maîtrise d'œuvre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la carte communale, qui sera transmise en préfecture pour approbation par le préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

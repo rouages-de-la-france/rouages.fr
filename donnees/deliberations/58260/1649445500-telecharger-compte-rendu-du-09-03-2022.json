@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le don à 2 000.00 €, auxquels s'ajoutent 1 000.00 € du conseil municipal des enfants, soit 3 000.00 € versés à ACTED.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil met le gîte communal à disposition pour l'accueil de ressortissants ukrainiens.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

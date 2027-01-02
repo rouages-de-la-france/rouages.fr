@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter l'aide FIC du Conseil Départemental pour la rénovation de la Maison des jeunes / Cité administrative (2019 / 2020) et la construction du garage municipal (2021).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à créer au tableau des effectifs un poste d'adjoint administratif territorial afin de consolider les missions de communication.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -78,7 +86,11 @@
       "famille": 4,
       "resume": "Le conseil modifie son règlement intérieur sur le droit d'expression des élus : forfait pour chacune des listes de 800 caractères dans le bulletin d'information et de 1500 caractères dans le magazine municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 7
     },
     {

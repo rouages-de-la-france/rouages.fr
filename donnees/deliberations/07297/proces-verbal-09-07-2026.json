@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

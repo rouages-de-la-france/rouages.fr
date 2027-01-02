@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention exceptionnelle de 1000 € au comité des fêtes de Saint-Amand-Montrond pour les 500ème Foires d'Orval et met gratuitement à disposition le centre socioculturel le 26 octobre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

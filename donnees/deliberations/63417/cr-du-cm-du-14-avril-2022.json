@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement en douze fois des subventions d’équilibre 2022 : 288 165,00 € pour l’accueil de loisirs et 129 679,00 € pour le CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 7
     },
     {

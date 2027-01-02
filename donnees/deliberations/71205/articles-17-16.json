@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Après un vote à bulletins secrets, le conseil confirme son refus du paiement par la Communauté de Communes de la contribution communale au SDIS.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        11,
+        null
+      ],
       "page": 1
     },
     {

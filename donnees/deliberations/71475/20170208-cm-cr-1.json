@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil révise l'autorisation de programme n°003 pour les voies du lotissement « Les Géraniums », ramenée de 313 500 euros à 213 500 euros, dont 80 000 euros de crédits de paiement en 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 4
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte de la tenue du débat d'orientations budgétaires pour l'exercice 2017 et de l'existence du rapport de présentation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 7
     },
     {

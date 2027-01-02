@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil se prononce favorablement sur l'octroi de subventions aux associations pour un total de 100 992,00 €, dont 29 000,00 € à l'Association Musicale de Fourchambault, 22 000,00 € à Asf Omnisports et 26 000,00 € de reversement au Centre Social, avec 15 000,00 € pour des évènements exceptionnels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reverser au Centre Social la prestation de la CAF sous forme d'un acompte de 70% de son droit prévisionnel de 25 999,62 €, soit 18 199,73 €, puis le solde à la présentation des comptes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 6
     },
     {

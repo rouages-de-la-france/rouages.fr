@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil modifie les tarifs de la garderie : les familles de 3 enfants seront facturées pour 2.5 au lieu de 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

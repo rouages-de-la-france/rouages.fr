@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la suppression d’un poste d’adjoint au maire, à la suite d’une démission, et ramène le nombre d’adjoints à quatre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

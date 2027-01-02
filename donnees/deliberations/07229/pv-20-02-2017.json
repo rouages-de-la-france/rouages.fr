@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions 2017 à l'UFAC (270 €), Un Sourire en chantant (350 €), FCSD (2 700 €), Les Rendez-Vous du Jeudi (270 €) et St Didier Patchwork (350 €).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2017 de 330 € au Club de Gym.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2017 de 270 € à Cool Danse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2017 de 2 140 € à l'Amicale Laïque, réduite du montant de sa participation aux séances d'éveil musical, soit 844 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -123,7 +139,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 100 euros à l'association des jeunes Sapeurs-Pompiers d'Aubenas pour son vingtième anniversaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -159,7 +179,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

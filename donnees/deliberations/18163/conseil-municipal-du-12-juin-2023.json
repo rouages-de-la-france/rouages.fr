@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide d'exercer le droit de préemption sur les parcelles AB 19, AB 20, AB 21, AB 22 en vue d'aménager le centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

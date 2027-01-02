@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le classement dans le domaine public des parcelles section C 1232, 1301, 1305, 1297, 1304, 1294, 1303 et 1292 et fixe la longueur de cette voie communale à 450 mètres linéaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

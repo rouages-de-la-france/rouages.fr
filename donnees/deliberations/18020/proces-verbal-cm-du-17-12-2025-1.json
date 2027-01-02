@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les tarifs communaux 2026 : concessions du cimetière à 120 € pour 15 ans et 180 € pour 30 ans, emplacements du marché artisanal de 6 € à 15 €, location de la salle polyvalente de 120.00 € à 300.00 € pour les personnes de la commune et de 160.00 € à 370.00 € hors commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le maire à transférer au Syndicat Départemental d’Energie du Cher la compétence relative aux infrastructures de recharge pour véhicules électriques ou hybrides rechargeables, afin de mettre à jour le transfert de 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

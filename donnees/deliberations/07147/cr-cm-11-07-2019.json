@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil laisse la société Aurance Energies porter l'installation de panneaux photovoltaïques sur le toit de la mairie, qu'il lui loue, et autorise la convention d'occupation temporaire de la toiture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

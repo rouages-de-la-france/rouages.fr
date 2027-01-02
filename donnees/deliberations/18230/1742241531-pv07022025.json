@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l’ouverture du poste de rédacteur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2, liée à des dépenses exceptionnelles ou imprévues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil accorde à l'association un créneau supplémentaire dans la salle ERA, le mercredi, pour un cours destiné aux enfants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +86,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +99,11 @@
       "famille": 5,
       "resume": "Le conseil crée 2 zones « sans tabac », devant l'école et dans l'aire de jeux des enfants devant la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

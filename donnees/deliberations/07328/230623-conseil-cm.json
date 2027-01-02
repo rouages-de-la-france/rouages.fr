@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le changement de prestataire de la cantine scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une participation communale de 50 centimes pour la cantine scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

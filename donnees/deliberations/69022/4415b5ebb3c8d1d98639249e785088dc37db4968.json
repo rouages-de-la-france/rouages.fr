@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil municipal porte le taux de la taxe d'habitation de 16.31% à 17.31%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

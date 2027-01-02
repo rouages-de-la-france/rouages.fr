@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l'augmentation du prix du repas de la cantine par le prestataire API Restauration, de 3,07 € à 3,28 € TTC à compter du 1er octobre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

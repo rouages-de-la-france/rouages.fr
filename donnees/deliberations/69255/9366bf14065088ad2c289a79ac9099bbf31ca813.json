@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à recruter des vacataires à compter du 1er mai 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les avenants aux marchés de travaux des lots 2, 3, 4 et 7, pour un total de 9 835,56 € HT, et autorise le maire à les signer avec les entreprises titulaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        5,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        3,
+        null
+      ],
       "page": 12
     },
     {
@@ -69,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil donne un accord de principe à la réalisation du projet de ferme photovoltaïque de la société Luxel et des Papillons Blancs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 16
     },
     {

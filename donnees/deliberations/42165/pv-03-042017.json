@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2017 à 10,47 % pour la taxe d'habitation, 15 % pour le foncier bâti et 36,09 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe, à compter du 1er septembre, les tarifs de la cantine selon le quotient familial : 3,60 €, 4,10 € et 4,60 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     },
     {

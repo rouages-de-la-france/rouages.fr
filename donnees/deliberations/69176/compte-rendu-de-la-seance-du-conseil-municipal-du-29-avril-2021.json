@@ -100,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil municipal valide le nom et le positionnement de voies privées, en accord avec leurs propriétaires : impasse du Ransuel, montée de la Paix, allée du Mont-Blanc, allée des Buissons, impasse des Magnolias, impasse des Hérissons, place du Bachat et impasse de la Fraisse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 12
     }
   ],

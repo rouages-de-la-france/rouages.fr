@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2023 du lotissement de la Parro.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 3
     },
     {

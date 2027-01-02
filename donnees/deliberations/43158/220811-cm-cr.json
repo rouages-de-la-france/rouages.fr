@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil fixe les heures de nuit de 21 heures à 7 heures et la rémunération de la nuit sur la base de 3 heures, majorées de 50 % le week-end et les jours fériés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

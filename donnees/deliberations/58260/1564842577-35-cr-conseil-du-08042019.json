@@ -166,7 +166,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas adhérer à la compétence optionnelle « maîtrise de la demande en énergie et conseil en énergie partagé » proposée par le SIEEEN.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

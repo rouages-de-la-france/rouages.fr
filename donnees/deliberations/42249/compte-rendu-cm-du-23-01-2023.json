@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’avenant n°1 à la convention de mutualisation CoPLER, relatif à la facturation du service ADS aux communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        11
+      ],
       "page": 2
     },
     {

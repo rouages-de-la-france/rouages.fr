@@ -86,7 +86,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente de la parcelle communale dite du ruisseau, d'une superficie de 1a 96ca, pour la somme de 1 €, le preneur prenant à sa charge les frais de bornage, de division parcellaire et de notaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 7
     },
     {

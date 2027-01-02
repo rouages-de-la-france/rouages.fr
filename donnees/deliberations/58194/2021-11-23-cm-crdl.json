@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la mise en vente du bâtiment de la Bourse du Travail avec l’ensemble des étages, le sous-sol, la partie de rez-de-chaussée correspondante et la conciergerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        6,
+        null
+      ],
       "page": 76
     },
     {
@@ -172,7 +176,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de partenariat avec Nièvre Habitat pour une Maison des Projets, espace d’échanges pour les habitants couplé à une résidence d’artistes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        38,
+        null,
+        1
+      ],
       "page": 81
     },
     {
@@ -208,7 +216,11 @@
       "famille": 5,
       "resume": "Le conseil adopte la convention de mise en œuvre du rappel à l’ordre entre le maire et le Tribunal Judiciaire de Nevers.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        6
+      ],
       "page": 85
     },
     {

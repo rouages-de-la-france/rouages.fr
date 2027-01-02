@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil accepte l'exploitation de la parcelle 12 par l'ONF, avec des travaux sylvicoles de 3700€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 7
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le changement du chauffe-eau de la salle de convivialité et le devis d'une entreprise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 8
     },
     {

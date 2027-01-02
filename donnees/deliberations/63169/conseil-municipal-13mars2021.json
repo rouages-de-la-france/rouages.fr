@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'adhérer à la Fondation du patrimoine, pour un montant de 55 €, et de signer la convention de souscription et d'abondement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 6
     },
     {

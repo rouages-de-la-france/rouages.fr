@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de supprimer la vente de concessions perpétuelles à compter du 01/01/2023 et fixe les tarifs : 250 € ou 500 € pour les concessions trentenaires, 400 € ou 800€ pour les cinquantenaires, selon le nombre de places.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

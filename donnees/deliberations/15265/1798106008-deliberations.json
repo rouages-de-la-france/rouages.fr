@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'appliquer, pour l'année 2027, les tarifs municipaux annexés pour les loyers et locations proposés par la commune, les locations des salles communales et les prestations et ventes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 3
     },
     {

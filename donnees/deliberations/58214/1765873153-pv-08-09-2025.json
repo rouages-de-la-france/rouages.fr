@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention qui permet à GRDF de construire des ouvrages de gaz sur la commune et de rattacher ceux de Tronsanges à la concession de Pougues les Eaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil met à jour le plan de financement, de 863 826,00 €, dont 431 913,00 de la Région, 184 450,00 de DSIL et 247 463,00 de la commune, et confirme la demande à la Région.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 20
     }
   ],

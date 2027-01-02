@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "La convention avec le promoteur SMCI assure un droit de passage piéton ouvert au public et répartit l’entretien des espaces non bâtis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 21
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        5,
+        null
+      ],
       "page": 22
     },
     {
@@ -132,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil vote la tenue du débat sur les orientations budgétaires de l’exercice 2018 et l’existence du rapport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        5,
+        null
+      ],
       "page": 32
     },
     {
@@ -159,7 +171,11 @@
       "famille": 6,
       "resume": "Les crédits de paiement 2017 sont fixés à 523 400 € pour la halle des sports, 1 785 000 € pour la Maison de toutes les générations et 1 111 000 € pour l’église de Genas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 35
     },
     {
@@ -213,7 +229,11 @@
       "famille": 4,
       "resume": "Le tableau annexe des indemnités est modifié, en supprimant l’aspect nominatif, à compter de la démission effective de la 2ème adjointe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 44
     }
   ],

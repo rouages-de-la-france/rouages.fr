@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote pour 2018 des subventions à sept associations, dont 3 000 € à l'Amicale Laïque et 2 700 € au Football Club de St Didier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote pour 2018 une subvention de 380 € au Club des Aînés de la Plaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil vote pour 2018 une subvention de 270 € à Cool Danse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

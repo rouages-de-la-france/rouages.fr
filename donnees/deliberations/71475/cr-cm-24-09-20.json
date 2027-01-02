@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires en fonctionnement et en investissement, dont 30 000 € de crédits complémentaires pour les travaux de bâtiments et une baisse de 40 000 € des recettes du restaurant scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil ne réévalue pas les tarifs de la taxe locale sur la publicité extérieure à compter du 1er janvier 2021 : ceux de l'année précédente continuent de s'appliquer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -177,7 +185,11 @@
       "famille": 7,
       "resume": "Le conseil décide la fin du conventionnement avec l'État de la résidence pour personnes âgées Louis Aragon, de 27 logements, qui arrive à échéance le 30 juin 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 24
     },
     {
@@ -195,7 +207,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 27
     }
   ],

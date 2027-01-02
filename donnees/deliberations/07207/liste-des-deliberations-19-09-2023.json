@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -100,7 +104,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la proposition retenue par la commission « appel d'offres », l'offre de l'Entreprise BL PRO, pour l'achat d'un tracteur-épareuse et d'un chargeur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les tarifs et conditions de location de 2 mobil-homes au Camping municipal de l'Ardour : 55 € la nuit pour 4 places, 70 € la nuit pour 6 places, avec un chèque de caution de 300.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la location de la salle polyvalente aux associations extérieures à 5 € la séance, avec les deux premiers mois gratuits, et autorise le maire à signer la convention de location.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

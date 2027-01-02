@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’acquisition des parcelles CB 386 et CB 387, rue des Devants, à l’euro symbolique, et le classement d’une partie d’entre elles dans le domaine public.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de céder pour partie cinq parcelles de la Zone d’Aménagement Concertée des Carmes, d’environ 14 214 m², au prix de 2 € le m², pour un montant d’environ 28 428 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -217,7 +225,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -298,7 +310,11 @@
       "famille": 6,
       "resume": "Le conseil autorise l’attribution des subventions proposées et la signature des conventions qui en fixent les conditions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 7
     },
     {
@@ -325,7 +341,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2020 du budget principal Ville et des budgets annexes camping et cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 7
     }
   ],

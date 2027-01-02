@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil élit 3 délégués et 3 suppléants en vue des élections sénatoriales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil confie au Syndicat Départemental d'Energies de la Haute-Loire le renouvellement de l'éclairage public, estimé à 193 135.67 € HT, et fixe la participation de la commune à 106 224.62 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        null
+      ],
       "page": 3
     },
     {

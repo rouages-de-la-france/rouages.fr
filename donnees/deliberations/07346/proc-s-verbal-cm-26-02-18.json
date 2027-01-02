@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal du conseil municipal du 18 décembre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite l’Etat au titre de la DETR pour une subvention de 99 400 €, soit 50% du coût de la deuxième tranche de la vidéo protection, évalué à 198 800 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        2,
+        null
+      ],
       "page": 11
     },
     {

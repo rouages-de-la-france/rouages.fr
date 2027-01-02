@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis de remplacement du système de commande des cloches de l'église, pour 1 222,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 5
     },
     {

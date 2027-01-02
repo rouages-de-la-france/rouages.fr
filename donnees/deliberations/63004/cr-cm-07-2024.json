@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil retient le cabinet Morpho et le bureau d’étude R3i pour le projet de réhabilitation de l’école élémentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

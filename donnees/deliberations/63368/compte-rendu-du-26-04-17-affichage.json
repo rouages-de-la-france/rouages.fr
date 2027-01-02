@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les nouveaux statuts du SIEG, qui intègrent la communauté urbaine de Clermont Auvergne Métropole et créent treize secteurs intercommunaux d'énergie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

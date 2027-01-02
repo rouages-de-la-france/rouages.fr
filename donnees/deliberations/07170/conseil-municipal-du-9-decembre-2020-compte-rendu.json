@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "La commune se porte candidate auprès de la SAFER pour l’achat de l’ensemble des terres, un peu plus de 46 ha, afin de sécuriser la zone de la source des Bauds.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 1
     },
     {

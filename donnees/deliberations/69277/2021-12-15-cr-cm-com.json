@@ -159,7 +159,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs municipaux pour 2022, revalorisés de 1,5 % conformément à l'inflation prévisionnelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 49
     }
   ],

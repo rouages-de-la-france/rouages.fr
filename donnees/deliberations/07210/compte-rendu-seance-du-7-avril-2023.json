@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil décide de nommer La Croix une portion de chemin à Haut-Ségur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 2
     }
   ],

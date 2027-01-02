@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Par un vote de principe, le conseil se prononce pour la reprise des bals, dans le respect des directives de la Préfecture ; la commission JSRA poursuit la réflexion sur la salle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue par solidarité une aide de 160 € à la commune de Pommiers en Forez, en difficultés financières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {

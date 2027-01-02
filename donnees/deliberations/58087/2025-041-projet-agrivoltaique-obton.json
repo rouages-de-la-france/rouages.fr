@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil accepte le projet de centrale agrivoltaïque de 9 ha de la société Obton sous réserve du respect d'une distance de 250 mètres des habitations existantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

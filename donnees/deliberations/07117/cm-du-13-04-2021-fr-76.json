@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 de la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 de l’eau et de l’assainissement, qui s’élève à 1 452 944.20 € en fonctionnement et à 1 534 939.81 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil vote pour participer au capital de la SCIC Beaume Drobie Solaire pour un montant de 2000€, soit 20 parts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

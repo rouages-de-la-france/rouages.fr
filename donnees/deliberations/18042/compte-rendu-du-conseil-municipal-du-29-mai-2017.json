@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'octroyer une subvention de 300 € à la Coopérative Scolaire de LA CELLE pour financer des sorties scolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

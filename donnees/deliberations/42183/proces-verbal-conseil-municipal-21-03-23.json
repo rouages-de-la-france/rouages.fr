@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023 de la Ville, à 11 457 500 € en fonctionnement et 2 931 980 € en investissement, ainsi que les travaux prévus et les demandes de subventions correspondantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le vote porte sur le maintien des taux d'imposition : 43,41 % pour la taxe foncière sur les propriétés bâties, 47,60 % pour les propriétés non bâties et 13,32 % pour la taxe d'habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +99,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d'un poste d'adjoint technique et d'un poste de garde champêtre chef à temps complet, et la suppression d'un poste d'adjoint technique à 22h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -114,7 +130,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec l'association « Coup de Pouce – Partenaire de la réussite à l'école » pour l'année scolaire 2022-23, pour un montant total de 1 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 8
     }
   ],

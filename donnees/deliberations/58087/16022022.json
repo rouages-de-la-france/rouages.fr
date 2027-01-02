@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil décide l'installation de quatre caméras sur les grands axes du bourg, pour un coût global de 9 050,48 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accepte d'affecter la DCE 2021 (8 329 €) à la sécurisation du centre bourg (installation de caméras de surveillance) et aux travaux de bâtiments.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        null
+      ],
       "page": 1
     },
     {

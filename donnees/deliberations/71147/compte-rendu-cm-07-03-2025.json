@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote et arrête les résultats du compte financier unique 2024, avec un résultat définitif de 228 094.18 pour l’ensemble des sections.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

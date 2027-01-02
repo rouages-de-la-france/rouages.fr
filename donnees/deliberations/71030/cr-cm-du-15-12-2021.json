@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'adhésion de la commune au groupement de commandes pour l'achat d'énergies coordonné par le syndicat d'énergie de la Nièvre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2019, dont le budget général équilibré à 583 339,99 € en fonctionnement et 356 920,58 € en investissement, et quatre budgets annexes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer des subventions 2023, dont 3 933,00 € à l'Ecole Publique pour la classe découverte neige, 2 302,50 € au Comité d'organisation du Comice Agricole 2023 et 690,75 € à la SPBA Marmagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif communal 2023, arrêté à 1 404 684,98 € en fonctionnement et à 1 818 395,72 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     },
     {

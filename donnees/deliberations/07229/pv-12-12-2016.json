@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil municipal émet un avis défavorable à la demande de la commune de Lavilledieu pour adhérer au périmètre intercommunal de la Communauté de Communes du Pays d'Aubenas-Vals.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

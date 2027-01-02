@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 500 € à l'ADEC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 11
     },
     {

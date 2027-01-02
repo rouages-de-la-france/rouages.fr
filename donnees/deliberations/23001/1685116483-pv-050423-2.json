@@ -190,7 +190,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le programme de travaux 2023 de l'Office National des Forêts pour la Forêt du Mas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {

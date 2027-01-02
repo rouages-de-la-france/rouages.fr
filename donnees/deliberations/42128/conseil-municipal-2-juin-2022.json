@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Accorde une subvention exceptionnelle à l’association ADMR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Fixe à 100€ le montant de la subvention exceptionnelle à l’ADMR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

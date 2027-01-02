@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le tarif de la cantine scolaire est fixé à 4.50€ par enfant et 7€ par adulte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 4
     },
     {

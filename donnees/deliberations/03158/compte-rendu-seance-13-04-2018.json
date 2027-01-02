@@ -141,7 +141,11 @@
       "famille": 0,
       "resume": "Le conseil choisit un cabinet d’Huriel pour la maitrise d’œuvre de la maison de village de Maillet, à un taux de 9.5002 %, soit 23 171 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 6
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        7
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à verser une participation financière de 9522,89 pour les actions qui se sont déroulées ; une élue ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à Immobilière Rhône Alpes sa garantie à hauteur de 15 % d’un emprunt de 260 000 euros, soit 39 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à Lyon Métropole Habitat sa garantie d’emprunt à hauteur de 30.53 %, soit 133 866.69 euros ; le maire, président de cet organisme, ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +85,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l’Opac du Rhône sa garantie d’emprunt à hauteur de 30.53 %, soit 23 478.19 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -91,7 +111,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la vente à l’association Al Nour d’environ 3 000 m² à 34.5 euros/m², soit 103 500 euros, réglés en 16 échéances semestrielles de 6 468,75 euros sans intérêt.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -162,7 +186,11 @@
       "famille": 3,
       "resume": "Le conseil crée cinq emplois d’agents recenseurs, de mi janvier à mi février de chaque année, rémunérés 5,24 euros brut par feuille de logement remplie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -171,7 +199,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de trois postes en contrat d’accompagnement dans l’emploi et autorise le maire à signer les contrats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -180,7 +212,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d’emplois non titulaires pour des accroissements temporaires d’activités en 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -189,7 +225,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 6
     }
   ],

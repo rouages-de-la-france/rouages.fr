@@ -285,7 +285,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 39,
       "seance": "2012-10-12"
     },

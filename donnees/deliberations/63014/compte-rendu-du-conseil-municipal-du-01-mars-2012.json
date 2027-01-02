@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative du budget assainissement relative aux comptes de tiers pour les branchements de particuliers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des subventions 2012 aux associations de la commune, pour leur fonctionnement, leurs projets et la formation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +95,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'adjoint administratif de 2ème classe à temps non complet de 17 h 50 au service Etat-Civil.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -222,7 +234,11 @@
       "famille": 4,
       "resume": "Le conseil demande au gouvernement de prendre le temps de la concertation sur la loi votée le 13 décembre 2011 et la suppression de chambres régionales des comptes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 8
     },
     {

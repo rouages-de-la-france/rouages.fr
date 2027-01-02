@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la Commission Locale d'Evaluation des Charges Transférées de Riom Limagne et Volcans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil ajuste les crédits de 2025, avec 100 000 € de plus pour l'électricité et 100 850 € de moins pour les constructions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les créations et suppressions de postes au 1er janvier 2026, à la suite de promotions internes et d'un départ en retraite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 7
     },
     {

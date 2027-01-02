@@ -73,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil adopte l’ensemble des grilles tarifaires des services de la ville pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        6,
+        null
+      ],
       "page": 41
     },
     {
@@ -145,7 +149,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi de chargé de mission pour le transfert du pôle séniors, de catégorie A.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        6
+      ],
       "page": 49
     },
     {
@@ -235,7 +243,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à neuf ouvertures dominicales des commerces de détail pour l’année 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        6,
+        null
+      ],
       "page": 60
     },
     {

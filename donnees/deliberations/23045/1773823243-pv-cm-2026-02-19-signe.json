@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -118,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une subvention de 200€ pour le Tour cycliste de Montluçon, qui passe à Chambon le 24 mai.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

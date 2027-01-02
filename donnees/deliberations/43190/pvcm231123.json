@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'actualisation des statuts de la Communauté d'agglomération du Puy-en-Velay.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 3
     },
     {

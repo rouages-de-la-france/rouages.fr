@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser à la Société de Chasse de Saint-Genès-Champespe une subvention exceptionnelle de 1 000,00 € pour l’aider à acquérir une chambre froide.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 5
     },
     {

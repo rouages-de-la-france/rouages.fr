@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil décide de réaliser la réfection de la VC34 de Montpeyroux à sortie de commune, sur 390 ml.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 4
     },
     {

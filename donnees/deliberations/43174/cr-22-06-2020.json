@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à informer les habitants de la possibilité de souscrire une complémentaire santé proposée par AXA France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 1
     }
   ],

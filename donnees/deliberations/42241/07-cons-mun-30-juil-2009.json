@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'installer l'agence postale communale dans le local de l'actuel office du tourisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 1
     },
     {

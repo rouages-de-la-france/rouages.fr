@@ -46,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -100,7 +104,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de partenariat avec la FNCCR et le SIGERLy pour la rénovation énergétique des écoles, avec une aide de 125 000 € pour un budget prévisionnel estimé à 350 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        1
+      ],
       "page": 19
     },
     {
@@ -199,7 +207,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 de l'exercice 2021, qui porte des mouvements entre chapitres pour l'école Simone Veil, le centre commercial des Vernes et deux préemptions.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 30
     },
     {
@@ -239,7 +251,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les modifications du tableau des effectifs, qui accompagnent la réorganisation des services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 33
     },
     {

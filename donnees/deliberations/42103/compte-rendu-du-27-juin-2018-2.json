@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention de six ans mettant gratuitement à disposition de Saint-Etienne Métropole les espaces nécessaires à la recharge des véhicules électriques, place Charles de Gaulle et parking de la salle Roger Rivière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -150,7 +154,11 @@
       "famille": 2,
       "resume": "Le conseil émet un accord de principe sur la cession, à titre gratuit, d'une partie de la parcelle communale section D n° 177 à Loire Habitat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        6
+      ],
       "page": 7
     }
   ],

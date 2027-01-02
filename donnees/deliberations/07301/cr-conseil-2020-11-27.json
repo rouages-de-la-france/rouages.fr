@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil vote le paiement des frais scolaires de trois enfants de St Victor à l'école publique de St Jeure d'Ay pour l'année scolaire 2020-2021, soit 3442,28 € au total.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'adjoint technique d'une durée hebdomadaire de 17,5h annualisée, pour le ménage et l'accueil des gîtes et le ménage de la salle des fêtes de Pouyol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -87,7 +95,11 @@
       "famille": 4,
       "resume": "Le conseil s'oppose au transfert à ARCHE Agglo de la compétence en matière de plan local d'urbanisme et de carte communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -96,7 +108,11 @@
       "famille": 5,
       "resume": "Les élus donnent un avis favorable à une campagne de stérilisation des chats errants, dont le coût est de 10€ par chat si elle est réalisée par la Fondation Brigitte Bardot.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre la moins disante, présentée par l'entreprise EUROVIA, d'un montant de 322 935,00 € HT, et non celle de RMCL, d'un montant de 328 798,00 € HT, proposée par CIT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention exceptionnelle de 100,00 € à l'Ensemble scolaire Notre-Dame des Miracles pour un voyage scolaire à Paris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

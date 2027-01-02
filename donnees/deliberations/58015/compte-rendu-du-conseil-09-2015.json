@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la suppression du CCAS et le transfert de son budget sur le budget communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un devis de 2100 euros pour l'étude et la maîtrise d'œuvre de la sécurité de la départementale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        9,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 7,
       "resume": "Le conseil opte pour la prise en charge du transport scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +67,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 2
     },
     {

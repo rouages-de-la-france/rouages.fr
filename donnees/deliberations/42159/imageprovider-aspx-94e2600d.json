@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide de faire valoir son droit de préemption et d'acquérir le bâtiment AB 204, 4 rue de la Gare, de 71 m², pour un montant de 144 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil accepte de poursuivre le projet de logements locatifs, retient un bureau d'études et autorise le maire à solliciter des subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 1
     },
     {

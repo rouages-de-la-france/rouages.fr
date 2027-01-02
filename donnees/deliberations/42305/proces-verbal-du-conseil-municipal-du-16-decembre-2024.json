@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d'investissement avant le vote du budget 2025, dans la limite du quart des crédits inscrits à l'exercice précédent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil approuve pour 3 ans, du 1er janvier 2025 au 31 décembre 2027, la convention de coopération avec la commune de Sio (Mali) et la délégation de maîtrise d'ouvrage au Comité de Jumelage-Coopération.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -69,7 +77,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n°1 de la société Stop Amiante pour le désamiantage du chantier du pôle artistique, d'un montant de 6 381.58€ hors taxes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 9
     },
     {

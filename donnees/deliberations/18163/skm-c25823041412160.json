@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 500 € par an le loyer de la licence IV mise à disposition des exploitants du site de la Cathédrale Linard.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 3
     }
   ],

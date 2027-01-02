@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil n’accorde pas de subvention à l’école élémentaire de Felletin pour un voyage scolaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        9,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de fonctionnement de 80 € à l’Office National des Anciens combattants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil n’accorde pas de subvention de fonctionnement au Tour du Limousin.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        9,
+        null
+      ],
       "page": 4
     },
     {

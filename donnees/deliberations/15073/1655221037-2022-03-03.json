@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce pour la proposition de vendre au Conservatoire du Littoral une parcelle acquise par la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 6
     },
     {

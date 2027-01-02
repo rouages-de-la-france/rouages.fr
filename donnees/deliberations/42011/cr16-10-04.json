@@ -163,7 +163,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis de 11 642 € pour l'éclairage des tennis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 10
     }
   ],

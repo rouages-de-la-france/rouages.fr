@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve les comptes de gestion du trésorier municipal pour l'exercice 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Approuve les comptes administratifs 2019 du budget général et du budget lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Affecte l'excédent de fonctionnement de 1 104 293,09 € du budget général : 680 176,29 € en réserves d'investissement et 424 116,80 € en report de fonctionnement ; reporte le déficit de 0,14 € du budget lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -51,7 +63,11 @@
       "famille": 0,
       "resume": "Approuve des modifications des marchés de travaux de réhabilitation de la mairie pour 17 357,62 € HT, ce qui porte leur montant total à 1 450 137,10 € HT, et donne pouvoir au maire pour autoriser le président du SDEA à signer les actes modificatifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 6
     },
     {
@@ -60,7 +76,11 @@
       "famille": 0,
       "resume": "Approuve l'avenant de 12 459 € HT au marché de travaux et arrête le nouveau montant du marché à 180 232,50 € HT, soit 216 279,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 7
     },
     {

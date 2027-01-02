@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’adhésion de la commune à l'Agence France Locale et la demande d’un prêt relais de 180 000 € pour financer les investissements dans l’attente du versement des subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

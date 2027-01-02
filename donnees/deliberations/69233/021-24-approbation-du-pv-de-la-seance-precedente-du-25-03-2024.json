@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du lundi 25 mars 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1,
       "seance": "2024-06-17"
     },
@@ -35,7 +39,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2024, équilibré en recettes et en dépenses à 1 084 800,00 € en fonctionnement et 366 454,36 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 9,
       "seance": "2024-03-25"
     },
@@ -45,7 +53,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à procéder à des virements de crédits de chapitre à chapitre, hors dépenses de personnel, dans la limite de 7,5% des dépenses réelles de chacune des sections.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 10,
       "seance": "2024-03-25"
     },
@@ -55,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d'imposition pour 2024 : taxe foncière sur propriétés bâties 33%, taxe foncière sur propriétés non bâties 34,86 %, taxe d'habitation sur les résidences secondaires 11,80 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 11,
       "seance": "2024-03-25"
     },

@@ -186,7 +186,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 9
     },
     {
@@ -204,7 +208,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 9
     },
     {

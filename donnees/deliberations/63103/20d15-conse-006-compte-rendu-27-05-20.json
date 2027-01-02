@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 8 le nombre de postes d'adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction du maire, des adjoints et des conseillers délégués pour 2020-2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {

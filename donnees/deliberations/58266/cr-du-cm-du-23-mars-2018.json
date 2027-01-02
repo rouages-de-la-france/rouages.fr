@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil choisit l'achat d'un désherbeur thermique Ripagreen à 2300.00€ HT, avec formation comprise et 1 bouteille de gaz.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

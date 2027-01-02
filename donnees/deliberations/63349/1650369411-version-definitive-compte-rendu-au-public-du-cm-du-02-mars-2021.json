@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à engager les consultations d'entreprises pour réaliser des cabinets médicaux dans l'ancienne boucherie du centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil fixe les loyers des cabinets médicaux à 100 € / mois / cabinet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à recourir à l'emprunt, pour 70 000 € maximum, afin d'acquérir un tracteur d'occasion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

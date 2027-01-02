@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 7 € le repas de cantine en cas d'inscription hors délai, à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

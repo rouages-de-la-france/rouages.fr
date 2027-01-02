@@ -217,7 +217,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la délibération générale qui permet de recruter des agents contractuels sur emploi permanent en cas de recherche infructueuse de candidats statutaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 31
     },
     {

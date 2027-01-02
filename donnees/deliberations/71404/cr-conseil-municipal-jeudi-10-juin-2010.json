@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs 2010-2011 de la garderie et du restaurant scolaire, dont le repas à 3,72 € pour les enfants et 5,22 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 3
     },
     {

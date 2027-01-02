@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil renouvelle pour trois ans (2024, 2025 et 2026) la convention avec le festival de la Chaise Dieu, pour 7 000 €/an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

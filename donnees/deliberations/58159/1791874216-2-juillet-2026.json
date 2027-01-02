@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accepte d’inscrire au budget les crédits nécessaires pour les non-valeurs, d’un montant de 200 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {

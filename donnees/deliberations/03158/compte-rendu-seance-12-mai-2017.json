@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux des taxes locales : taxe d'habitation 23.17, taxe foncière (bâti) 8.50, taxe foncière (non bâti) 29.15, pour un produit attendu de 286 311 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -55,7 +59,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        8,
+        null
+      ],
       "page": 2
     },
     {

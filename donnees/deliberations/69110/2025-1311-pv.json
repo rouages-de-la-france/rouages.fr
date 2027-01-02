@@ -73,7 +73,11 @@
       "famille": 7,
       "resume": "Par un vote de principe, le conseil se prononce en faveur de la demande de 2 associations, YGTeam et Team Sanguyze quad, d'organiser un nouveau bal en 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 6
     },
     {

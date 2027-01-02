@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "Le conseil accepte le transfert de la compétence CTEAC à la Communauté de Communes Creuse Confluence et approuve la modification de ses statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 12
     },
     {

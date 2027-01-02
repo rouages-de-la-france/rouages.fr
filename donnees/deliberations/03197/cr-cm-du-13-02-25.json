@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil accepte les offres d'acquisition des parcelles G 913, G 914 et G 915 en partie, sur lesquelles sont implantées des infrastructures de téléphonie mobile, pour un montant global de 66 000 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

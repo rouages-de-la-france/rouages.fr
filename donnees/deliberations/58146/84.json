@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Valide à nouveau la subvention de 2000 € à l'amicale des sapeurs-pompiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

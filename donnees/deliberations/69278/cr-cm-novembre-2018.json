@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le paiement des dépenses d’investissement sur l’exercice 2019 à concurrence de 25% des prévisions des chapitres 21 et 23 du budget primitif 2018, pour un total de 835 000,00 €, avant l’adoption du budget primitif 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi fonctionnel de Directeur Général des Services au 1er décembre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 9
     },
     {

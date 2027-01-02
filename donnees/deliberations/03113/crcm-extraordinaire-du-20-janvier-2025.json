@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une décision modificative qui prélève sur l’investissement les 4 146,72 € manquant à la section de fonctionnement.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

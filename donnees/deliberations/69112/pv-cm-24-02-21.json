@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 8
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer une déclaration préalable pour le plateau sportif et un permis de construire pour la réalisation de la salle, et à signer tout document relatif à ces autorisations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 8
     },
     {
@@ -33,7 +41,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer une déclaration préalable pour la pose de panneaux photovoltaïques sur le toit de l'école, sous réserve que le projet ne présente aucun risque sur la continuité et la compatibilité des garanties décennales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 9
     },
     {

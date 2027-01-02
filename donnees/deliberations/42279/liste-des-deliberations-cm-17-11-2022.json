@@ -123,7 +123,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        27
+      ],
       "page": 2
     }
   ],

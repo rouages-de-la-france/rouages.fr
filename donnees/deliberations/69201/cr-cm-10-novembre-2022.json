@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "Le conseil retient l'âge de 65 ans pour le repas des anciens, qui deviendra « repas des Aînés », et maintient le colis à compter de 70 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 6
     },
     {

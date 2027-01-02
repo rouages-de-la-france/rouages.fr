@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la cantine à 3.90 € pour le forfait et 4.60 € pour le ticket journalier dès le 1er septembre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2021 de la commune, à 1 078 815.18 € en fonctionnement et 2 490 112.06 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     },
     {

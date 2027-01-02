@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil municipal fixe le nombre d'adjoints à huit au lieu de neuf.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve le compte de gestion du trésorier municipal pour l'exercice 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        null
+      ],
       "page": 11
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil municipal affecte 2 637 844,08 € d'excédent de fonctionnement à l'investissement, reporte 56 000 € en fonctionnement et 3 733 409,42 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 17
     },
     {
@@ -69,7 +81,11 @@
       "famille": 6,
       "resume": "Le conseil municipal adopte les taux des taxes locales pour 2020, avec une taxe sur le foncier bâti passant de 26,07 % à 24,5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 18
     },
     {
@@ -87,7 +103,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve un abattement exceptionnel de 50 % sur la taxe locale sur la publicité extérieure 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 25
     },
     {
@@ -195,7 +215,11 @@
       "famille": 3,
       "resume": "Le conseil municipal crée les emplois saisonniers de l'année 2020, notamment pour la piscine, les animations d'été, la voirie et les espaces verts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 39
     },
     {
@@ -204,7 +228,11 @@
       "famille": 3,
       "resume": "Le conseil municipal approuve les modifications du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 40
     },
     {
@@ -231,7 +259,11 @@
       "famille": 5,
       "resume": "Le conseil municipal adopte la modification du plan d'organisation de la surveillance et des secours de l'espace nautique à compter du 22 juin 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 42
     },
     {
@@ -240,7 +272,11 @@
       "famille": 2,
       "resume": "Le conseil municipal accepte la cession du véhicule volé à la compagnie d'assurances Groupama Rhône-Alpes Auvergne, pour percevoir l'indemnité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 43
     }
   ],

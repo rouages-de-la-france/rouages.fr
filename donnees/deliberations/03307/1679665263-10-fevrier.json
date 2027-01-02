@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil décide que l'espace à aménager pour les jeux d'enfants se situera derrière la salle communale des Tilleuls.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -69,7 +73,11 @@
       "famille": 8,
       "resume": "Le conseil demande une application différenciée de la loi sur la zéro artificialisation nette et soutient les propositions de l'Association des Maires de France, dont une enveloppe minimale d'un hectare par commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

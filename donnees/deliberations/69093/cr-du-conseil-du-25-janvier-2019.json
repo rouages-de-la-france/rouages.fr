@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter de 2% les tarifs des salles communales à compter du 1er mars 2019 et de 30 € la location de la salle l'Etoile, en laissant la gratuité du vendredi en cas de mariage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 2 % les tarifs des concessions du cimetière et des droits de place du marché et des fêtes foraines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

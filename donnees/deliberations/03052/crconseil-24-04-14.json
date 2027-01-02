@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2013 du budget principal, dont le résultat global est de 86 023,61.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2013 du budget annexe assainissement, dont le résultat global est de -148 038,36.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 4
     },
     {

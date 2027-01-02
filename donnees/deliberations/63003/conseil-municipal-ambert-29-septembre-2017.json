@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Les stands du marché de Noël sont fixés à 120 € pour un chalet en bois et à 90 € pour un chapiteau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 2
     },
     {

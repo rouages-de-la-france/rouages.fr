@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet d’élevage porcin au lieu-dit « La varenne », à Saint-Geneys-Près-Saint-Paulien, et à son plan d’épandage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 1
     },
     {

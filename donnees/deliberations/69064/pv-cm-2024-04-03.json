@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 de la commune, le maire s'étant retiré.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2024, maintenus en l'état : 27,20 % pour la taxe foncière sur les propriétés bâties, 36,82 % pour les propriétés non bâties et 7,81 % pour la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil prévoit au budget une participation directe au SIGIS de 60 000 €, le reliquat demeurant fiscalisé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 11
     },
     {
@@ -87,7 +99,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas prévoir au budget de participation directe au SYDER, l'ensemble de la contribution étant fiscalisée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 12
     },
     {
@@ -123,7 +139,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 18
     },
     {

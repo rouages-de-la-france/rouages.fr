@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition de la société MonCasierFrais pour 48 casiers réfrigérés, d'un montant de 32 530,55 € HT, sous réserve de l'actualisation du devis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement des services d'accueil périscolaire et porte le tarif du restaurant scolaire à 4.20€ le repas à compter de la rentrée 2021/2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'intervention d'un programmiste dans le cadre du projet de cuisine scolaire, pour un coût de 10 025€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil adopte le nouveau règlement du cimetière, qui ajoute des concessions trentenaires et met fin à la vente de places à l'avance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

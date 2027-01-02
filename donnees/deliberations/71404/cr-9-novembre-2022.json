@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la rénovation énergétique et la mise en sécurité de l’école maternelle, de l’ordre de 224 754,45 € HT, et sollicite 25 000 € du Conseil Départemental.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite du Grand Chalon une aide de 50 000,00 € pour la rénovation énergétique de l’école maternelle, de l’ordre de 224 754,45 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

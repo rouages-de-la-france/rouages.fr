@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d’extension du réseau télécom réalisés par le SIEL-TE pour 2 lots à bâtir allée du stade et la participation prévisionnelle de la commune de 3 180 €, amortie en 5 années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

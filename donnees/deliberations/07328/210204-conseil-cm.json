@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil ne retient pas la pose de panneaux photovoltaïques sur l'église, l'école, la maison pour tous, la mairie et le musée.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        12,
+        null
+      ],
       "page": 1
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de réévaluer la taxe de raccordement au réseau d'assainissement à 2500 €, contre 2000 euro auparavant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {

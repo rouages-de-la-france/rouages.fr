@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil donne au maire tout pouvoir de signature du compromis et de l'acte de vente d'une maison cadastrée E 480 dans le bourg, pour un montant maximum de 30 000 €, sous réserve des résultats des diagnostics obligatoires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {

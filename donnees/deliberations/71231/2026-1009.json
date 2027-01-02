@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100 € à Alliance Dojo Montceau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 1
     },
     {
@@ -154,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil rejette l'instauration d'une exonération temporaire de taxe foncière pour les logements ayant fait l'objet de travaux de rénovation énergétique.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        11,
+        null
+      ],
       "page": 3
     },
     {

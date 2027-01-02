@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le Schéma Global de Gestion des Risques Inondation du bassin versant du Frayol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 14
     },
     {

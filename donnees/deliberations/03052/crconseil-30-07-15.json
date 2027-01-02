@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la demande de la société ERASTEEL pour de nouvelles installations d’aciérie sur la commune de Commentry.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -96,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil donne, à bulletin secret, un avis défavorable au projet de l’association Viltaïs visant à intégrer 2 logements de la commune dans le projet CADA.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        12,
+        null
+      ],
       "page": 9
     }
   ],

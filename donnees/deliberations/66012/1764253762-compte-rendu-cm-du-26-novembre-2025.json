@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil autorise une convention de trois ans avec le fonds de dotation « Arbore en France » pour la reforestation de parcelles communales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        6
+      ],
       "page": 1
     }
   ],

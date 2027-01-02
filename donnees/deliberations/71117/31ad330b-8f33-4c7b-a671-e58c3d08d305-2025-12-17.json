@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil décide de ne plus proposer à la location les bâches, qui ne sont plus conformes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {

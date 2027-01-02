@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 500 € à l’association Fusion FM pour l’organisation d’un concert le 27 juin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {

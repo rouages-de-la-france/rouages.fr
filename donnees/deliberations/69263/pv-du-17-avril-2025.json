@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative numéro 1 sur les travaux en régie du 1er trimestre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 3
     }
   ],

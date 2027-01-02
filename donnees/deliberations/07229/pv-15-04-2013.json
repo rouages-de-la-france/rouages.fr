@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil émet un avis favorable à l'octroi à l'association « Cool Danse » d'un deuxième créneau à la salle polyvalente, les jeudis de 20h à 22h30, à compter de la rentrée de septembre 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

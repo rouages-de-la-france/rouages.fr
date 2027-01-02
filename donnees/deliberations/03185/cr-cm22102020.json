@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la démolition et la reconstruction de la passerelle, estimées à 586 000,00 € T.T.C., et autorise la consultation et la signature des marchés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        10
+      ],
       "page": 17
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil autorise l'achat à Montluçon Communauté de quatre parcelles avenue de l'Europe au prix de 120 000 euros, pour un parking de 516 places.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        13,
+        null
+      ],
       "page": 22
     },
     {
@@ -177,7 +185,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur 28 713.07 € de titres émis entre 2005 et 2018 sur le budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        5
+      ],
       "page": 34
     },
     {

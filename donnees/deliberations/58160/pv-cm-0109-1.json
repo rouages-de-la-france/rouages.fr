@@ -213,7 +213,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis très défavorable au projet de centrale agrivoltaïque des « Pâtureaux », qui prévoit des panneaux sur 8.34 ha.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 18
     },
     {

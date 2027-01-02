@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil municipal accepte la mise en place d’une convention avec le service remplacement du centre de gestion du Rhône, pour pallier une absence ou un surcroît d’activité au service administratif de la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis de Casal Sport pour l’achat de buts rabattables, à 2559,89 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        3
+      ],
       "page": 2
     },
     {

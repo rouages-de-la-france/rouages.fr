@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil constitue une provision de 216 € pour risque de non-recouvrement de créances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 7
     },
     {

@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil s'oppose à la demande de la société TRMC pour le renouvellement et l'extension de la carrière de Sainte Cécile.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        7,
+        null
+      ],
       "page": 1
     },
     {

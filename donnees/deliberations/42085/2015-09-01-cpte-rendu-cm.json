@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le remboursement trimestriel, sur présentation de pièces justificatives, des frais de mission des conseillers municipaux, hors élus ayant une indemnité, à savoir le maire et les adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {

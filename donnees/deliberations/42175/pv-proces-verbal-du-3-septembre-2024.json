@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'enrobé de l'allée et du chemin le Mignard et valide le devis d'une entreprise de 21 247,80 € HT, soit 25 497,36 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'aménagement d'un plateau traversant rue des Tisseurs et valide le devis d'une entreprise de 7 987,60 € HT, soit 9 585,12 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {

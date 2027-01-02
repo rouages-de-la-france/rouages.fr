@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget principal, qui inscrit 14 586,40 euros en dépenses et en recettes d'investissement pour régulariser une avance versée sur les travaux du Centre d'Art Contemporain.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        9
+      ],
       "page": 12
     },
     {

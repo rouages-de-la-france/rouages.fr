@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil se prononce pour l'achat d'un tracteur tondeuse KUBOTA pour 17 646,00 € après reprise du tracteur actuel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

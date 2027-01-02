@@ -105,7 +105,11 @@
       "famille": 0,
       "resume": "Le conseil décide de maintenir l'énergie verte sur 50 % de la consommation dans le groupement d'achat d'électricité du SIEL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif de l'exercice 2023, avec un excédent de fonctionnement de 241 284,36 €, un déficit d'investissement de 35 429,79 € et un résultat de 205 854,57 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas user du droit de préemption urbain sur la parcelle AT 644 de 3 614 m² avec habitation, vendue au prix de 120 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 2
     }
   ],

@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession au SYRIBT des parcelles AD 1 et AD 12, pour un total de 1 588 m², au prix de 3970,00 euros.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 24
     },
     {

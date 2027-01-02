@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide, après un vote à bulletin secret, de continuer à louer le logement du presbytère plutôt que de le vendre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 1
     },
     {

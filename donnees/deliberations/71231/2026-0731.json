@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil met le logement en location non meublée pendant deux mois au prix de 300 € mensuels ; s'il n'est pas loué à l'issue de cette période, il sera proposé en meublé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {

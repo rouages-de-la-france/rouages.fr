@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2019 de la commune, équilibré à 673 680,00 en fonctionnement et 951 970,00 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

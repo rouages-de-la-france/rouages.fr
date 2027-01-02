@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l’Association de l’Equipe de Soins Primaires une subvention de 100,00 € pour l’année 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 5
     },
     {

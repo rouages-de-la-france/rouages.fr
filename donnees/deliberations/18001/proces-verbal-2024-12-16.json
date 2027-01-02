@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention de 240 € (60€ par élève) au collège Béthune Sully pour un voyage en Espagne en 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 5
     },
     {

@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de mutualisation avec le SIEEEN pour la répartition des Certificats d'Economies d'Energie, qui restitue à la commune 80% du montant de la vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -114,7 +118,11 @@
       "famille": 4,
       "resume": "Le conseil confie au SIEEEN les missions de délégué à la protection des données et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 9
     },
     {

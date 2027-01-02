@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient les propositions d'une entreprise pour la toiture de l'église (35 272,56€ HT, 42 327,07€ TTC) et la réfection des abat-sons du clocher (6 672€ HT, 8 006,40€ TTC).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

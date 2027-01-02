@@ -150,7 +150,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché de travaux de vidéoprotection à la société Infracity, pour un montant de 550 206,87 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 33
     }
   ],

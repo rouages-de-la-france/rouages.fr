@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil adopte un découpage en trois secteurs pour les écoles maternelles Beauséjour, Rive Droite et Rive Gauche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 11
     },
     {

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis du SIEL pour remplacer un candélabre cassé, de 1 883€ HT, dont 847 € HT à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis du SIEL, de 2 256€ HT, pour étendre le réseau électrique jusqu'au futur local technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil supprime un poste d'ATSEM principal de 2ème classe et crée un poste d'adjoint technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

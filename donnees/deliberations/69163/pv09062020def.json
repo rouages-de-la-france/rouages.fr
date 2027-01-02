@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Un amendement proposant d’annuler aussi le loyer d’avril 2020 d’un magasin resté ouvert est rejeté.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        19,
+        null
+      ],
       "page": 7
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil exonère de loyers des commerces locataires de la commune et l’ADMR, ainsi qu’un café de sa redevance d’occupation du domaine public, pour un total de 10 381,40 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 7
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "Un amendement proposant de reprendre les taux d’indemnités des adjoints et conseillers délégués du mandat précédent est rejeté.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        19,
+        null
+      ],
       "page": 10
     },
     {
@@ -78,7 +90,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à 16.00 % pour le premier adjoint, 13.50 % pour les autres adjoints et 11.50 % pour les conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 9
     },
     {

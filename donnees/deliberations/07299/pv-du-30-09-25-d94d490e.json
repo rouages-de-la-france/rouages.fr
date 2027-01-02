@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 26 le nombre de sièges du conseil communautaire de la communauté de communes du Val d'Ay, dont 1 pour la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

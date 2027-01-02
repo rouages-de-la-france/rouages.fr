@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation financière des communes à 500.00 € par élève scolarisé en classe UEEA.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport du 10 juillet 2023, qui évalue à 78 498 € les charges transférées pour Saint-Rémy, liées à la piscine Camille Muffat et aux abribus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 11
     }
   ],

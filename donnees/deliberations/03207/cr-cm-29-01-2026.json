@@ -37,7 +37,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l’arrêt du PLUI en maintenant ses réserves sur le classement de plusieurs parcelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        6
+      ],
       "page": 2
     },
     {

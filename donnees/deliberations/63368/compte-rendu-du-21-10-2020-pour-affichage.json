@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 0,
       "resume": "Le conseil valide la proposition de La Poste pour la remise commentée de leur nouvelle adresse aux usagers, au tarif de 2.15 € H.T. par adresse remise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 14
     }
   ],

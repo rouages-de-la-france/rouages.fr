@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 50 000 € à l'association « les Petits Lutins ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 12 000 € à l'association « Poly'Gones ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 500 € à l'association « Vibratos ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 5
     },
     {

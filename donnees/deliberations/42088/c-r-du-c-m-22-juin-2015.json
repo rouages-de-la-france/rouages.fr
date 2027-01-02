@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’exécution budgétaire 2014 du lotissement, avec 257 007,16 € de dépenses et 257 008,02 € de recettes de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -114,7 +118,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le principe de retenir pour ses agents le plan pluriannuel de formation inter collectivités validé par le Comité technique intercommunal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -186,7 +194,11 @@
       "famille": 4,
       "resume": "Le conseil approuve une motion de soutien face à la fermeture de la Trésorerie de Balbigny au 1er janvier 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 7
     }
   ],

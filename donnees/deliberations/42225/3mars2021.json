@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce favorablement sur le pacte de gouvernance proposé par Saint-Étienne Métropole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 15
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander à l'Etat une subvention de 157 549 € au titre de la DETR 2021 pour la réhabilitation de l'école élémentaire du pôle scolaire Victor-Elie LOUIS, estimée à 630 195 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 15
     },
     {

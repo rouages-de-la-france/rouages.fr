@@ -195,7 +195,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux : 36,50 % pour le foncier bâti, 33,50 % pour le foncier non bâti et 12,60 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     },
     {

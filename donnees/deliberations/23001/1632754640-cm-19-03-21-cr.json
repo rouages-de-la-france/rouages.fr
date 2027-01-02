@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil fixe la participation aux nouveaux raccordements à 50 % pour la commune et 50 % pour le demandeur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {

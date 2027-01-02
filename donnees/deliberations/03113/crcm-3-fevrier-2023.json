@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil donne un accord de principe pour poursuivre avec la Caisse d’Epargne la demande de prêt destinée aux travaux du préau de l’école, en essayant de diminuer les frais de dossier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

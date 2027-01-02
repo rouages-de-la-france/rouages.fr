@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1, qui transfère 300 000.00€ de crédits d'investissement vers l'acquisition de bâtiments.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 5
     },
     {

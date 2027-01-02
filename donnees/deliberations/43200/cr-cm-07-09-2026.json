@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil reporte sa décision sur les titres restaurant et réévaluera la situation au moment du budget de l'année 2027.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        5
+      ],
       "page": 3
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif principal 2021, équilibré à 6 669 123 € pour la section de fonctionnement et à 4 090 591 € pour la section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -98,7 +102,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe 2021 du restaurant le Bistrot Comtois, équilibré à 22 126 € en fonctionnement et à 20 280 € en investissement, avec une subvention de la commune de 7 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {

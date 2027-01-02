@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil s'oppose au transfert de la compétence assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {

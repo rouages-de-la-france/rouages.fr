@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la création d'un Conseil Municipal des Jeunes, fixe à 15 le nombre de ses élus et approuve sa charte de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 3
     },
     {

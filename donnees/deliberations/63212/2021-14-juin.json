@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil étend à tous les marchés la délégation donnée au maire pour leur passation et leur exécution, avenants inférieurs à 20 000 euros compris, lorsque les crédits sont inscrits au budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil valide le nettoyage et la rénovation des fontaines de Marsat, d’un coût prévisionnel de 5 013 € HT, sous réserve d’obtenir l’aide financière de la Fondation du Patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’adhésion au groupement de commandes coordonné par Riom Limagne et Volcans pour une centrale photovoltaïque de 9 kWc en toiture, avec 18 400 € HT de dépenses prévues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

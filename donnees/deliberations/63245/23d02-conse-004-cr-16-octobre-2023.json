@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le règlement intérieur de l'Arlequin, applicable dès le 17 octobre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'installation d'une vidéo-protection dans le bourg, pour 43 558.80 € HT, et sollicite une aide de la Région.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 7
     },
     {

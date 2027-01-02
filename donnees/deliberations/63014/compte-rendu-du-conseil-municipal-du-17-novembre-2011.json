@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte de nouveau le budget primitif 2011 de l’assainissement, après l’annulation de la délibération du 11 janvier 2011 par le Tribunal Administratif de Clermont-Ferrand pour vice de procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 2
     }
   ],

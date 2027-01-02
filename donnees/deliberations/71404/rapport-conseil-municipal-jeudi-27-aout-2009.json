@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil accepte l'alimentation électrique en aérien d'une installation d'émission-réception SFR sur la parcelle communale cadastrée section D numéro 1267, le premier poteau devant être en retrait de la chaussée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

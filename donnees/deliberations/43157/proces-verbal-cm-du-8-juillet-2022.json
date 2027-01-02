@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil adopte la modification des statuts de la SEML du Velay, qui porte à sept jours le délai d'envoi des ordres du jour aux administrateurs et à 75 ans l'âge du président.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        6,
+        null
+      ],
       "page": 12
     },
     {

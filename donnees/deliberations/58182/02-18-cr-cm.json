@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Le conseil décide de faire étudier, pour un coût estimé à 7 000 €, l'aménagement de logements pour séniors au dernier étage du Bon Laboureur, et de rechercher des financeurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

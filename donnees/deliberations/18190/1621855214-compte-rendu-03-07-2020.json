@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire la décision de créer des classes dans les établissements d'enseignement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire la réalisation des lignes de trésorerie dans la limite du budget primitif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire le renouvellement de l'adhésion aux associations dont la commune est membre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 5
     },
     {

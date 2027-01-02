@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve, hors de la présence du maire, le compte financier unique 2025 du budget principal, dont le résultat de clôture en fonctionnement est de 84 016,48 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     },
     {

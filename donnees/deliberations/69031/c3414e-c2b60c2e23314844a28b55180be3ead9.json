@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil décide de nommer « Rue La Croix Saint Denis » la voirie du nouveau lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        6,
+        null
+      ],
       "page": 6
     },
     {

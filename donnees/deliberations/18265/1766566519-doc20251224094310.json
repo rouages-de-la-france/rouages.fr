@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 9 769,60 € au Comité des Fêtes de Torteron, correspondant à la somme versée à la commune par l'association « Torteron en Fête » à sa dissolution.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

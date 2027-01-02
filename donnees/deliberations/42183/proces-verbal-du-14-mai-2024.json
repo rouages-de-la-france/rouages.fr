@@ -105,7 +105,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de coordination entre la police municipale et la Police Nationale, qui abroge celle de mars 2006.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -114,7 +118,11 @@
       "famille": 8,
       "resume": "Le conseil approuve un vœu demandant au gouvernement de ne pas remettre en cause la capacité d'agir des collectivités et de garantir leur autonomie financière et fiscale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 8
     }
   ],

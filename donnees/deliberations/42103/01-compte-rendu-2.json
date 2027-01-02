@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'appliquer le tarif maximal de la TLPE, soit pour la commune 20,60 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les nouveaux tarifs de la restauration scolaire et de l'accueil périscolaire au 1er septembre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -159,7 +167,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 10
     },
     {

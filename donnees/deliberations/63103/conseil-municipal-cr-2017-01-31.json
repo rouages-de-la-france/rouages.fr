@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2017 de la commune, avec une section d'investissement de 900 K€ et des taux d'imposition inchangés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 2
     },
     {

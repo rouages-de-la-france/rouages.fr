@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide l'admission en non valeur de titres de loyers et de cantine non recouvrés des années 2019 à 2024, pour la somme totale de 3 942,60 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

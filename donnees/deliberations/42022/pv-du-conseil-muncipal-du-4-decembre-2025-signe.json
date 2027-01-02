@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accorde la garantie de la commune à hauteur de 50 % pour un prêt de 687 136 € souscrit par le Toit Forézien auprès du Crédit Coopératif, pour 4 logements individuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 8
     },
     {

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil décide de poursuivre l'étude de rénovation de la salle des fêtes et de lancer une consultation auprès des architectes afin de disposer d'un avant-projet détaillé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil entérine la modification des statuts : nouvelle composition du Conseil Communautaire, création de l'école de musique intercommunale et convention territoriale d'éducation artistique et culturelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 1
     },
     {

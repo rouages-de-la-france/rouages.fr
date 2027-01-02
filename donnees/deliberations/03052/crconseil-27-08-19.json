@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un avenant de 15 104,80 € HT au marché de maîtrise d'œuvre de la cantine, qui porte son montant total à 47 889,80 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

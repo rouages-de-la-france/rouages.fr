@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'AKTIFCD pour la réalisation du bulletin municipal, de 1296,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

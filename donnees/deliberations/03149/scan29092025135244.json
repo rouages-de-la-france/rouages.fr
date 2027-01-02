@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide d’acquérir une licence pour un montant de 5000 €, les frais d’acte étant à la charge de la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

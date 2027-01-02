@@ -82,7 +82,11 @@
       "famille": 3,
       "resume": "Crée un emploi permanent d'Adjoint d'Animation Territorial de 2ème classe à temps non-complet (25/35ème) à compter du 01/09/2015 et met à jour le tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 8,
       "resume": "Adopte une motion sur le maintien du service d'application des droits des sols à la D. D. T. de Mauriac et Saint Flour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

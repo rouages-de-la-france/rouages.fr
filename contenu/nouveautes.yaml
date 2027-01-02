@@ -15,6 +15,16 @@
 # - aucune personne nommée.
 # Les plus récentes en tête.
 nouveautes:
+- id: votes-incomplets
+  date: 2027-01-02
+  genre: donnees
+  titre: Les votes des conseils municipaux, même quand le document n'en donne qu'une partie
+  texte: >-
+    Beaucoup de comptes rendus impriment « 40 pour, 12 contre » sans parler des
+    abstentions. Rouages.fr n'affichait alors aucun chiffre ; il montre désormais
+    ceux que le document donne, et seulement ceux-là. Environ treize mille votes
+    sont concernés, à Perpignan comme dans les autres départements lus.
+  lien: /commune/66136#conseil-vote
 - id: deliberations-perpignan
   date: 2027-01-02
   genre: donnees

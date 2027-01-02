@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil attribue à l'école de musique de Balbigny une subvention de 100 € par enfant, soit un montant total de 300 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la proposition de participation financière de la commune à la demande de solidarité de la mairie de Saumos après un incendie.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        null
+      ],
       "page": 5
     },
     {
@@ -114,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative pour reverser à la Communauté de communes de Forez-Est 3 973,50 € d'une subvention de l'Agence de l'eau perçue en 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

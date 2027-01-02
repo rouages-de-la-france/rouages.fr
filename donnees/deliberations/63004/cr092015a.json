@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le tarif de location du studio est fixé à 250 € par mois, charges comprises, et le logement est réservé à un but social.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

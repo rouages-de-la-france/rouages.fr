@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil décide de mettre en vente les deux maisons communales chez 2 mandataires, une agence immobilière et un notaire de Chagny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au plan de mobilités des territoires lyonnais arrêté par SYTRAL Mobilités, avec des observations sur les liaisons de périphéries à périphéries, le maintien des lignes existantes et la sécurisation des piétons et vélos.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les avenants aux marchés de travaux et autorise le maire à les signer avec les entreprises titulaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        5,
+        null
+      ],
       "page": 2
     },
     {

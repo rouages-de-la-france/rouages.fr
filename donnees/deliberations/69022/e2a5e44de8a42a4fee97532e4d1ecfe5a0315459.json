@@ -78,7 +78,11 @@
       "famille": 5,
       "resume": "Le conseil valide, par un accord de principe, le passage du rallye de Charbonnières édition 2026 sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 8
     }
   ],

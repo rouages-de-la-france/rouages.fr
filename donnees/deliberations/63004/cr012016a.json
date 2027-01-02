@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention avec La Poste pour une ouverture du bureau de 24 heures hebdomadaires et un passage en Agence Postale Communale à l'horizon 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     },
     {

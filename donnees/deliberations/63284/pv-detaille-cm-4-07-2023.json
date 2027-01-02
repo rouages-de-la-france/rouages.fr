@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à déployer le dispositif « Participation citoyenne » dans les quartiers dès lors qu'un référent est identifié et validé par la gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        4,
+        null
+      ],
       "page": 1
     },
     {

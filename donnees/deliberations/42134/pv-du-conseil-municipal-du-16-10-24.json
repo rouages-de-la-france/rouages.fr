@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de Loire Forez agglomération, dont la restitution du Parc Résidentiel de Loisirs à la commune de Usson-en-Forez et la nouvelle répartition des compétences.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        9
+      ],
       "page": 1
     },
     {

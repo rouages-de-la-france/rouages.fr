@@ -141,7 +141,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'installer une balise à chevrons dans le virage de la côte des Rocs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 10
     }
   ],

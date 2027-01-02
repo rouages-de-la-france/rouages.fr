@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la création d'un tarif de 5 € pour participer aux conférences des Jeudis Philo, à compter du 1er septembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        3,
+        null
+      ],
       "page": 16
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil garantit à 100 % un emprunt de 1 161 819,00 € que le bailleur social Vilogia contracte auprès de la Caisse des Dépôts pour réhabiliter 64 logements collectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        3
+      ],
       "page": 19
     },
     {

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de partenariat et d'objectifs en matière de lecture publique avec le Département de la Loire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

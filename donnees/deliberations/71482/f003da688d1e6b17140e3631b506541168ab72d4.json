@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil adopte une convention de mise à disposition de la salle au Foyer Rural, précisant les modalités d'occupation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {

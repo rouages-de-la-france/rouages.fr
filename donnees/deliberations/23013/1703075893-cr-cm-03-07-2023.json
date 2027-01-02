@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil municipal accorde un soutien financier de 200 € à la commune de Pontarion, touchée par une tornade.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil municipal demande l'inscription du chemin de Coux, sur la boucle de la Combraille, au Plan Départemental des Itinéraires de Promenade et de Randonnée de la Creuse.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 6
     },
     {
@@ -87,7 +95,11 @@
       "famille": 4,
       "resume": "Le conseil municipal accepte l'adhésion des communes de Saint Silvain Bellegarde et Saint Quentin La Chabane au SDIC 23.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 7
     },
     {
@@ -96,7 +108,11 @@
       "famille": 2,
       "resume": "Le conseil municipal confirme le numéro 8 chemin de Villechereix pour la parcelle AC 146 et attribue le numéro 6 à la parcelle AC 147.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 7
     }
   ],

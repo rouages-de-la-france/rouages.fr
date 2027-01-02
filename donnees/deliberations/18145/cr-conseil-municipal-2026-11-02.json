@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas adhérer au dispositif d'aide à la rénovation des façades proposé par la Communauté de communes Terres du Haut Berry.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        14,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 0,
       "resume": "Retient le devis d'une société pour la refonte du site internet de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

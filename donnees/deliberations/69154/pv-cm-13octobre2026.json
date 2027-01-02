@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 500 € à la Société de Chasse de Pollionnay pour 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 3
     },
     {

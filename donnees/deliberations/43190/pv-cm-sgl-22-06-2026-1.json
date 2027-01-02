@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable avec réserves sur la régularisation par une entreprise d’une station tri-transit de produits minéraux à Peyrard, dont des mesures sonores sur une période d’un mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 7
     },
     {

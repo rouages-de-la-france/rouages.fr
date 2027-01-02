@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil instaure le régime indemnitaire RIFSEEP, composé de l'IFSE et du CIA, qui prendra effet après avis du comité technique du Centre de Gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

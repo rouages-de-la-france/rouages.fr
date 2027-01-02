@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Décide l'éviction de l'exploitant agricole d'un terrain de la section d'Auzat et la plantation de cet espace d'environ 2 500 m², avec bornage et coût de plantation à la charge des propriétaires, en préservant les passages existants vers les parcelles A 88 et A 87.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        5,
+        null
+      ],
       "page": 4
     },
     {
@@ -136,7 +140,11 @@
       "famille": 8,
       "resume": "Soutient la délibération prise le 14 février 2025 par la mairie de Chastreix concernant la servitude de passage à Chastreix Sancy.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 7
     }
   ],

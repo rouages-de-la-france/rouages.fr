@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil donne un accord de principe à l’installation d’un système de vidéosurveillance aux abords de l’école publique « Le Moulinage » et à l’entrée du village.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

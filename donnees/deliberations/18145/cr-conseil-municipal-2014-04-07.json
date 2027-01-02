@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil accepte de verser une indemnité au maire, aux adjoints et au conseiller municipal ayant reçu délégation, en conservant la même enveloppe budgétaire que celle dédiée aux indemnités des élus du précédent mandat.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        7
+      ],
       "page": 3
     }
   ],

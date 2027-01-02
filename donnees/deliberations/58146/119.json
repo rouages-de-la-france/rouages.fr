@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil valide la solution de rénovation du pont des Arnoux, proposée à 256 022,56 € HT, et l'assistance à maîtrise d'ouvrage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil permet par anticipation à Nièvre Ingénierie de missionner la maîtrise d'œuvre de la rénovation du pont des Arnoux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

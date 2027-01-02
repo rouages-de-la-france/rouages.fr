@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de demander des subventions à la Région et au titre des fonds Leader, et à l’ADEME si elles étaient refusées, pour la rénovation énergétique du restaurant communal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l’achat d’une épareuse de 1991 pour 2 600 € H.T.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "Le conseil retient le logo F parmi les propositions présentées pour la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        0
+      ],
       "page": 3
     }
   ],

@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil municipal accepte d'allouer 100 € à l'association « solidaires avec les paysans ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 7
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil municipal accepte d'allouer 100 € à l'AFM Téléthon pour 2025, la voix du maire étant prépondérante en cas de partage égal des voix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 8
     }
   ],

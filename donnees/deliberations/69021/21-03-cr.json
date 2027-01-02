@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020, avec un excédent global de clôture de 411 012.10 €, dont 277 493.08 € en fonctionnement et 133 519.02 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2020 du percepteur, identique au compte administratif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le budget 2021, équilibré sans emprunt, de 1 457 623.00 € en section de fonctionnement et 775 420.57 € en section d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

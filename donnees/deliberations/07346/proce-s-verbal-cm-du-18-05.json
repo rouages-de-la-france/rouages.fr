@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification du règlement intérieur, qui permet la présence aux séances de personnes qualifiées extérieures souhaitée par le maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire les décisions sur les marchés et accords-cadres d'un montant inférieur à 214 000 € HT et leurs avenants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 7
     },
     {
@@ -123,7 +131,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'opter pour l'assujettissement à la T.V.A. des dépenses et recettes relatives à la construction de la maison de santé pluridisciplinaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 12
     },
     {

@@ -614,7 +614,7 @@ export interface DelibLue {
   resume: string;
   resultat: 'unanimite' | 'adoptee' | 'rejetee' | 'retiree' | 'non_indique';
   /** Pour, contre, abstentions, contrôlés sur la lecture de Tesseract ; nuls sinon. */
-  voix: [number, number, number] | null;
+  voix: Decompte | null;
   page: number;
   /** La date de sa séance, quand le document en réunit plusieurs. */
   seance?: string;
@@ -1211,17 +1211,20 @@ export function controler(
       ecartes.push(`${etiquette} : résumé trop éloigné de la lecture de Tesseract, retiré`);
     }
     let voix: DelibLue['voix'] = null;
-    if (d.pour !== null && d.contre !== null && d.abstention !== null) {
+    const decompte = [d.pour, d.contre, d.abstention];
+    if (voixLisibles(decompte)) {
       // « Pour : 17, contre : 2, abstention : 0 », ou « 17 voix pour, 2 voix contre et 0 abstention » : les trois nombres
       // dans la même forme, sinon le « 17 pour, 2 contre » de l'une confirmerait un « pour 2 » de l'autre.
       const apres = (mot: string, n: number) => new RegExp(`${mot}[^a-z0-9]{0,5}${n === 0 ? '[0o]{1,3}' : `0?${n}`}\\b`, 'g');
       const avant = (mot: string, n: number) => new RegExp(`(?<!\\d)(?<!\\d[,.])(?:${nombreDit(n)})\\)?\\s*(?:voix|votes?|suffrages?|bulletins?)?\\s*[«»"(]?\\s*${mot}\\b`, 'g');
       const forme = (nom: string, motif: typeof apres) => {
-        const cles: [string, RegExp][] = [[`${nom}p${d.pour}`, motif('pour', d.pour!)], [`${nom}c${d.contre}`, motif('contre', d.contre!)], [`${nom}a${d.abstention}`, motif('(?:abstentions?|abst|absentions?)', d.abstention!)]];
+        // Un nombre que le document n'imprime pas n'est ni cherché ni inventé : « 40 pour, 12 contre », sans abstention.
+        const mots: [string, string, number | null][] = [['p', 'pour', d.pour], ['c', 'contre', d.contre], ['a', '(?:abstentions?|abst|absentions?)', d.abstention]];
+        const cles = mots.flatMap(([lettre, mot, n]): [string, RegExp][] => (n === null ? [] : [[`${nom}${lettre}${n}`, motif(mot, n)]]));
         return cles.every(([cle, m]) => (restants.get(cle) ?? compter(m)) > 0) && cles.every(([cle, m]) => prendre(cle, m));
       };
-      const ok = forme('apres', apres) || forme('avant', avant);
-      if (ok) voix = [d.pour, d.contre, d.abstention];
+      const ok = (d.contre !== null && d.abstention !== null || partielImprime(decompte, pagesOcr.slice(d.page - 1, d.page + 1))) && (forme('apres', apres) || forme('avant', avant));
+      if (ok) voix = decompte;
       else ecartes.push(`${etiquette} : décompte des voix absent de la lecture de Tesseract, retiré`);
     }
     // Les mots par lesquels un conseil dit ce résultat : un refus s'écrit plus souvent « refuse » ou « avis défavorable » que « rejeté ».
@@ -1234,7 +1237,7 @@ export function controler(
     };
     let resultat = d.resultat;
     // Un décompte confirmé dit le résultat à lui seul.
-    const parVoix = voix && ((resultat === 'adoptee' && voix[0] > voix[1]) || (resultat === 'rejetee' && voix[0] < voix[1]));
+    const parVoix = voix && voix[1] !== null && ((resultat === 'adoptee' && voix[0] > voix[1]) || (resultat === 'rejetee' && voix[0] < voix[1]));
     if (!parVoix && !temoins[resultat].test(texte)) {
       ecartes.push(`${etiquette} : résultat « ${resultat} » absent de la lecture de Tesseract, retiré`);
       resultat = 'non_indique';
@@ -1317,9 +1320,44 @@ export function adresseNominative(url: string): boolean {
   return /(?:^|[^a-z])(?:mme|mlle|mr|monsieur|madame|mademoiselle)[^a-z0-9]+(?!le |la |les |l |maire)[a-z]{2,}/.test(nom) || /(?:^|[^a-z])(?:consorts|epoux|indivision)[^a-z0-9]+(?!le |la |les |l |de |du |des |et )[a-z]{3,}/.test(nom) || /(?:^|[^a-z])(?:de|a|par|avec|contre) m[-. ]+[a-z]{3,}/.test(nom.replace(/-/g, ' '));
 }
 
-/** Pour, contre et abstentions, tous les trois en nombres entiers : le seul décompte qui se montre. */
-export const voixEntieres = (v: unknown): v is [number, number, number] =>
-  Array.isArray(v) && v.length === 3 && v.every((n) => Number.isInteger(n) && n >= 0);
+/** Pour, contre, abstentions ; null pour un nombre que le document n'imprime pas. */
+export type Decompte = [number, number | null, number | null];
+
+/**
+ * Un décompte qui se montre : les voix pour, et au moins l'un des deux autres nombres. Un « 52 pour » seul ne dit rien
+ * de plus que le résultat, et un « 1 contre » seul laisserait croire le reste (décision du 2 janvier 2027).
+ */
+export const voixLisibles = (v: unknown): v is Decompte => {
+  const entier = (n: unknown) => Number.isInteger(n) && (n as number) >= 0;
+  return Array.isArray(v) && v.length === 3 && entier(v[0]) && v.slice(1).every((n) => n === null || entier(n)) && v.slice(1).some(entier);
+};
+
+/**
+ * Un décompte partiel se confirme plus strictement qu'un décompte entier, où trois nombres se tiennent : les deux
+ * nombres se suivent sur la page, et celui que la lecture dit absent n'est pas imprimé à côté — sinon elle l'a oublié,
+ * ou elle a pris « 24 pour, 7 abstentions » pour sept voix contre (Roche-la-Molière, 2016).
+ */
+export function partielImprime(v: Decompte, pages: string[]): boolean {
+  const texte = pages.join(' ').replace(/\s+/g, ' ');
+  const mots = ['pour\\b', 'contre(?:\\(s\\))?', 'abst(?:entions?|ention\\(s\\))?'];
+  const motif = (i: number, n: string) => `(?:(?<!\\d)0?${n}\\)?[^\\p{L}\\d]{0,3}(?:voix|votes?)?[^\\p{L}\\d]{0,3}${mots[i]}|${mots[i]}[^\\p{L}\\d]{0,5}0?${n}(?!\\d))`;
+  const places = (i: number) => [...texte.matchAll(new RegExp(motif(i, String(v[i])), 'giu'))].map((m) => [m.index, m.index + m[0].length]);
+  const dit = v[1] === null ? 2 : 1;
+  const absent = new RegExp(motif(3 - dit, '\\d{1,3}'), 'iu');
+  // Le passage le plus serré est celui du vote : un autre, plus loin dans la page, ne le rachète pas.
+  const passages = places(0)
+    .flatMap(([a, b]) => places(dit).map(([c, d]) => [Math.min(a, c), Math.max(b, d)]))
+    .sort((x, y) => x[1] - x[0] - (y[1] - y[0]));
+  if (passages.length === 0) return false;
+  const [debut, fin] = passages[0];
+  return fin - debut < 400 && !absent.test(texte.slice(Math.max(0, debut - 25), fin + 260));
+}
+
+/** Deux lectures d'un même vote : chacune complète l'autre ; 0 si elles se contredisent. */
+export function accorderVoix(a: Decompte, b: Decompte): Decompte | 0 {
+  if (a.some((n, i) => n !== null && b[i] !== null && n !== b[i])) return 0;
+  return [a[0], a[1] ?? b[1], a[2] ?? b[2]];
+}
 
 /** Un nombre de voix en chiffres ou en lettres : 1 → « 1|01|un|une », 0 → « 0|00|zero|aucune? ». */
 function nombreDit(n: number): string {
@@ -1678,7 +1716,7 @@ export async function lire(codes: string[], plafond: number, limite: number, mod
  * résumé, résultat, voix ou 0, document, page]. Le résultat : u unanimité, a
  * adoptée, r rejetée, w retirée, '' non indiqué.
  */
-export type LigneDelib = [string, string, number, string, string, string, [number, number, number] | 0, number, number];
+export type LigneDelib = [string, string, number, string, string, string, Decompte | 0, number, number];
 
 export interface DeliberationsCommune {
   /** La page de la commune où elles se lisent. */
@@ -1841,9 +1879,9 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
     // Les écarts de numéros de ce document, d'après les intitulés qui se reconnaissent sans doute possible.
     const ecarts = ecartsDe(doc.deliberations, libres);
     for (const [k, brute] of doc.deliberations.entries()) {
-      // Un décompte ne s'émet qu'entier : une lecture gardée qui n'en porte qu'une partie (le Chambon-sur-Lignon,
-      // séance du 17 octobre 2013, a fait tomber le build du 23 décembre 2026) est émise sans décompte.
-      const x = voixEntieres(brute.voix) ? brute : { ...brute, voix: null };
+      // Un décompte sans les voix pour (le Chambon-sur-Lignon, séance du 17 octobre 2013, a fait tomber le build du
+      // 23 décembre 2026) est émis sans décompte.
+      const x = voixLisibles(brute.voix) ? brute : { ...brute, voix: null };
       const num = cleNumero(x.numero);
       const parNumero = num ? libres.find((l) => cleNumero(l[1]) === num) : undefined;
       // 1. Même numéro, et des intitulés qui s'accordent ou dont l'un manque.
@@ -1882,7 +1920,7 @@ export function reunir(fiche: CommuneLue, docs: DocumentLu[]): DeliberationsComm
       // « Approuvée » dans la liste, neuf contre dans l'extrait : la lecture qui donne les voix l'emporte ; sinon, rien.
       else if (lu && (lu === 'r') !== (deja[5] === 'r')) deja[5] = x.voix && !deja[6] ? lu : deja[6] && !x.voix ? deja[5] : '';
       if (x.voix && deja[6] === 0) deja[6] = x.voix;
-      else if (x.voix && deja[6] && deja[6].join() !== x.voix.join()) deja[6] = 0;
+      else if (x.voix && deja[6]) deja[6] = accorderVoix(deja[6], x.voix);
       if (pv) {
         deja[7] = i;
         deja[8] = x.page;

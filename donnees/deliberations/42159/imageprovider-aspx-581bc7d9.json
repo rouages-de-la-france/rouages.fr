@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la réalisation d’un emprunt de 300 000 € pour le budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 1
     },
     {

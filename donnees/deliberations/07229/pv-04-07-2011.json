@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention exceptionnelle de 200 € au Syndicat National des Secrétaires de Mairie pour l'organisation de son Congrès National 2012 à Vogüe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

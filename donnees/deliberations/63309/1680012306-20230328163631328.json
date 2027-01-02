@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil municipal accepte de participer au programme de travaux de Territoire d'Energie Puy-de-Dôme sur l'éclairage public, d'un coût de 4 500 € HT dont 450 € HT à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {

@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le nom de rue du Feu à la place du chemin de la Ronzière, derrière la caserne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 10
     },
     {

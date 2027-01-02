@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de trois ans avec l'OGEC de l'école Charles de Foucauld de Lamastre, qui prévoit une participation de 700 € par enfant et par année scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 3
     },
     {

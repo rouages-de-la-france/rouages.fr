@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        14,
+        null
+      ],
       "page": 3
     },
     {

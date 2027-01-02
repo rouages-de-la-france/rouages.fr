@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2024 du budget communal, avec un résultat de clôture de 218 563.45 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2024 du budget annexe eau et assainissement, avec un résultat de clôture de 34 124.14 € en exploitation et de -33 255.63 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        2
+      ],
       "page": 2
     },
     {

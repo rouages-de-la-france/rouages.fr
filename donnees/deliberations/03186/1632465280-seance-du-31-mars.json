@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 de la commune, équilibré à 2 081 419 € en fonctionnement et à 1 080 307 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 8
     },
     {

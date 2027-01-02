@@ -159,7 +159,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs 2022 du cimetière, dont 35,00 € le m² pour une concession de 15 ans et 75,00 € le m² pour 30 ans, ainsi que ceux de l’espace cinéraire et des monuments issus de reprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 20
     },
     {

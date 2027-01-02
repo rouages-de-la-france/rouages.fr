@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil instaure une amende administrative pour l'auteur identifié d'un dépôt sauvage, de 75 € pour la première fois et de 150 € en cas de récidive.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

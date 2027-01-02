@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil valide la pose de 7 caméras extérieures sur la voie publique, pour un coût approximatif de 45 000€ HT, et autorise le maire à solliciter des financements de la Région et de l'État.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

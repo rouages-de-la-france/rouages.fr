@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit le loyer annuel de 300€ payé par le SIEHVA à la commune pour son siège en mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +95,11 @@
       "famille": 1,
       "resume": "Le conseil s'oppose au transfert de la compétence PLU à la COR prévu au 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -96,7 +108,11 @@
       "famille": 0,
       "resume": "Le conseil reconduit le groupement de commandes avec la COR pour l'achat de panneaux et outils de signalisation verticale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 3
     },
     {

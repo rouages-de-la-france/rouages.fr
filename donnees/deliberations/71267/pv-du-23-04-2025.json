@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil, à bulletins secrets, décide de ne pas autoriser le maire à signer la convention relative à la carrière de Lugny.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 2
     },
     {

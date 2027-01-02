@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 4 le nombre des adjoints de la commune d'Orval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

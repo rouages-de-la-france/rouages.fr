@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2019 du budget principal, qui présente un excédent global de 150 941.35 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 4
     },
     {

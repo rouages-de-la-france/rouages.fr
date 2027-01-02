@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Porte la part communale de la taxe sur le foncier bâti de 2.50 % à 3% et maintient la taxe sur le foncier non bâti à 31.35 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Approuve la demande de subvention au Département pour l'éclairage et les rideaux de la Médiagora, un projet de 5 776 €, à la condition que la subvention soit au minimum de 70%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

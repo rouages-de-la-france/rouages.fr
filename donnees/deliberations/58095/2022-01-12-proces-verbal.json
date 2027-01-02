@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs des salles Théodore Gérard à compter du 1er février 2022, dont 1 000,00 € par jour pour la salle complète louée à des utilisateurs locaux et 1 200,00 € à des utilisateurs extérieurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 7
     },
     {

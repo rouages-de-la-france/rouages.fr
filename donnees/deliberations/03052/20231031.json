@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 100 € à l'association « Pétanque Chamblétoise ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "La maire est autorisée à signer les pièces relatives à la pose d'une antenne bas débit par le SIEL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {

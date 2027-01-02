@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une décision modificative qui ajuste les crédits d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 3
     },
     {

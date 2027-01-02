@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil opte pour le maintien du camion-pizza ambulant sur la place du marché.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 3
     },
     {

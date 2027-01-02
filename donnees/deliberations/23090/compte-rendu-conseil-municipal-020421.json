@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux appliqués en 2020 : 39.01% pour la taxe foncière sur le bâti, avec prise en compte du taux départemental (22.93%), et 83.02% pour la taxe foncière sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

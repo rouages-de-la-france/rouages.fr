@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer les demandes d’urbanisme pour aménager la Maison du projet et à solliciter des subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        2,
+        null
+      ],
       "page": 3
     },
     {

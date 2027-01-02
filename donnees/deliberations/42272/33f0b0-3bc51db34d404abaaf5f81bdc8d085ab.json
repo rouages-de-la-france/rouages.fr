@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil décide d'interrompre l'éclairage public la nuit pendant 6 heures, dès que les aspects techniques seront opérationnels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 5,
       "resume": "Le conseil fixe l'extinction de l'éclairage public de 23 h à 5 h et demande au maire de prendre l'arrêté correspondant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 2
     },
     {

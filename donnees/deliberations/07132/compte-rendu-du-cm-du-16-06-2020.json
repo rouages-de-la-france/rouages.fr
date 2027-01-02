@@ -168,7 +168,11 @@
       "famille": 4,
       "resume": "Décide de former des commissions municipales pour la durée du mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 11
     },
     {
@@ -177,7 +181,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 11
     },
     {
@@ -186,7 +194,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 12
     },
     {
@@ -195,7 +207,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 12
     },
     {
@@ -204,7 +220,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 12
     },
     {
@@ -213,7 +233,11 @@
       "famille": 4,
       "resume": "Délègue au maire, pour la durée de son mandat, l'ensemble des attributions prévues à l'article L. 2122-22 du Code général des collectivités territoriales, notamment d'ester en justice au nom de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 12
     },
     {
@@ -240,7 +264,11 @@
       "famille": 5,
       "resume": "Confie le projet de vidéo protection à la commission « Largentière au quotidien et sécurité » et autorise le maire à solliciter toutes subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 18
     }
   ],

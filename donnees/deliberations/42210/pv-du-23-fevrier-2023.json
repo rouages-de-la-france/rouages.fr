@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de parking de 80 places sur la parcelle AK143, estimé à 197 487 € H.T, et son plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 450 € le loyer mensuel de l'appartement communal et à 10 € les charges, et confie sa gestion à une agence immobilière pour 6% TTC du loyer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

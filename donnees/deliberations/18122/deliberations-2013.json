@@ -85,7 +85,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 10,
       "seance": "2013-04-05"
     },
@@ -115,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser 50 € au Comité des Fêtes du canton de Levet pour une manifestation organisée le 22 juin 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 15,
       "seance": "2013-04-05"
     },

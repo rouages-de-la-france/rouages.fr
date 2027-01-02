@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil n'autorise pas la signature de la convention avec le département pour l'aménagement de la traversée du Bourg et demande au maire d'organiser une réunion avec le CIT pour redéfinir le projet.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        5,
+        null
+      ],
       "page": 1
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention exceptionnelle de 15 400 euros au Comité des Œuvres Sociales, soit 100 euros par agent, pour compenser les effets de la crise sanitaire sur les foyers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 3
     },
     {

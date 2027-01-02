@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l'avenant au marché de maîtrise d’œuvre de l’ATELIER AMPÈRE, de 14.268,48 € HT, qui porte la mission à 54.243,48 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

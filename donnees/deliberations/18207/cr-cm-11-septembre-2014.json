@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'abonder le fonds de solidarité au logement pour un montant de 3 000€, ajusté exceptionnellement à la baisse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -208,7 +212,11 @@
       "famille": 4,
       "resume": "Le conseil soutient les demandes de l'Association des Maires de France : réexamen du plan de réduction des dotations de l'Etat, arrêt des transferts de charges et réunion d'une instance nationale de dialogue.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 15
     },
     {

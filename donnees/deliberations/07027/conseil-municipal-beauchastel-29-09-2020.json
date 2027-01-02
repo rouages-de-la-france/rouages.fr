@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la convention d'assistance administrative du Centre de Gestion pour les dossiers de retraite CNRACL, IRCANTEC et RAFT, pour la période du 1er Juillet 2020 au 31 Décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {

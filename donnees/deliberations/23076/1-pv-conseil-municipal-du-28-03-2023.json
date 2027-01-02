@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2022 du budget « SIAEP Evaux-Budelière-Chambon » dressé par le trésorier municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable pour l’adhésion du SIAEP Boussac Gouzon au syndicat mixte de production et d’interconnexion d’eau potable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 4
     },
     {

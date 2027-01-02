@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil crée 15 postes d’agents recenseurs maximum et un poste d’adjoint administratif principal de 1ère classe comme coordonnateur, pour le recensement qui se déroule du 4 janvier au 23 février 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 6
     },
     {
@@ -114,7 +118,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention avec le SIGERLy pour la mise en place des illuminations festives de fin d’année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 8
     },
     {

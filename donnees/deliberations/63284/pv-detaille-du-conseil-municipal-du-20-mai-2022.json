@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention d’Opération de revitalisation du territoire avec l’Etat et la Métropole, d’une durée de 5 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 6
     },
     {

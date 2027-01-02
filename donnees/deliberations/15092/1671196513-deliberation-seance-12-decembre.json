@@ -133,7 +133,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le programme de voirie 2023, estimé à 248 871,40 € HT, et demande à l'État une subvention au taux de 40 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 16
     },
     {

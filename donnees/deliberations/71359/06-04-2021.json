@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2021 les taux de 35,17% pour la taxe foncière sur le bâti et de 47,78% sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

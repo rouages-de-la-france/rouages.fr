@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2014 à 11 % pour la taxe d'habitation, 15,50 % pour le foncier bâti et 33 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation de la commune à divers organismes et se retire de la Route des Grands Vins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "Le conseil renouvelle la convention avec l'association Airsoft Sport Extrême 71 pour l'usage du site de l'ancienne carrière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -118,7 +122,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -306,7 +314,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        5,
+        null
+      ],
       "page": 4
     },
     {
@@ -418,7 +430,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -427,7 +443,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -445,7 +465,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -454,7 +478,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -481,7 +509,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -535,7 +567,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 6
     },
     {
@@ -643,7 +679,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        6,
+        null
+      ],
       "page": 7
     },
     {
@@ -652,7 +692,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        6,
+        null
+      ],
       "page": 7
     },
     {

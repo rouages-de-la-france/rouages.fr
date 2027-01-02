@@ -64,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil rejette l'électrification de la cloche de l'église, chiffrée à 3 170.35 euros, et privilégie des travaux de drainage.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        13,
+        null
+      ],
       "page": 3
     },
     {

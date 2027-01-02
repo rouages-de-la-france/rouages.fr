@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce favorablement pour le projet de classement du site, qui concerne 15 communes dont Bannay.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce favorablement pour le projet de classement des 15 communes dont Bannay fait partie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {

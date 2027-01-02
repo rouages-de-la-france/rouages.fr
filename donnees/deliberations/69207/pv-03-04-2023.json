@@ -120,7 +120,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 2 800,00 € au Futsal pour 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        5,
+        null
+      ],
       "page": 11
     },
     {
@@ -138,7 +142,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 5 192,00 € au Rammo d'Or pour 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 11
     },
     {

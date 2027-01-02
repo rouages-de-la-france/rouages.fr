@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil valide le dépôt du projet de lotissement locatif conventionné de 26 logements, sous réserve de l'interdiction de tourner à gauche en entrée et sortie de lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

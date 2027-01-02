@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil municipal adopte les délégations consenties au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Approuve la restitution aux trente-et-une communes de la compétence relative aux infrastructures de charge pour véhicules électriques ou hybrides rechargeables et la modification des statuts de la Communauté d'agglomération de l'Ouest Rhodanien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Approuve les conventions, d'une durée de 3 ans, relatives à la gestion en flux des réservations de logements sociaux avec 3F Immobilière Rhône Alpes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

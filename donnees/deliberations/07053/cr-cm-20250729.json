@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre d’une entreprise pour le réaménagement du carrefour D104/VC de la Vignasse, avec la variante « bute-roues en bordure de chaussée », pour un montant de 26 955,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une aide de 1600,00 € à l’association du Marché de Chandolas pour les évènements de la saison estivale 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {

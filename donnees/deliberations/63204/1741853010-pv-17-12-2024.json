@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les tarifs de la salle polyvalente pour un week-end avec sonorisation, 350 € pour les administrés et 800 € pour les extérieurs, et 50 € pour le vidéo projecteur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 2
     },
     {

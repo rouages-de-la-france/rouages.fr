@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le bail entre la commune et la Caisse d'Epargne Loire Drôme Ardèche pour un local communal au rez-de-chaussée du 9 rue du 11 Novembre 1918, au loyer de 1625 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 2
     },
     {

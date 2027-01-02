@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la délibération modificative n° 4 du budget 2024 de la Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la délibération modificative n° 2 du budget 2024 des Lotissements communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager, liquider et mandater les dépenses d’investissement avant le vote du budget 2025, dans la limite du quart des crédits ouverts en 2024, soit 1 954 225 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -105,7 +117,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 9
     },
     {
@@ -114,7 +130,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -132,7 +152,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 12
     },
     {
@@ -298,7 +322,11 @@
       "famille": 8,
       "resume": "Le conseil adopte un vœu demandant au Gouvernement de renoncer aux mesures du projet de loi de finance 2025 pesant sur les collectivités locales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 25
     }
   ],

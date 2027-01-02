@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil décide de n’octroyer aucune subvention à BERRY FM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

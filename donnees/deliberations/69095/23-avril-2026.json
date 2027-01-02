@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux d’imposition de 1% : 25.66 % pour la taxe foncière sur les propriétés bâties, 35.83 % pour les propriétés non bâties et 15.71 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

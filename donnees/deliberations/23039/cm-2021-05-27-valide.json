@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil institue une régie mixte de recettes et d'avances « Tourisme », avec une encaisse maximale de 3 000 € et une avance maximale de 1 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil institue une régie de recettes « Sports et Activités de pleine nature », avec une encaisse maximale de 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

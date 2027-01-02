@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la proposition du Crédit Agricole pour un prêt de 255 000 € sur 30 ans, destiné à l’extension du réseau d’assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil contracte auprès du Crédit Agricole Centre Loire un prêt de 255 000 € sur 30 ans, au taux fixe de 1.68 %, pour les travaux d’extension d’assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

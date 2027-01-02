@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil fixe au 1er janvier 2024 la location de la salle multiactivités, du lundi au jeudi, à 200 € la journée sans cuisine et 300 € avec cuisine, et celle de la cuisine seule à 100 € la journée avec une caution de 1000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil valide l’achat des parcelles G 1108 et G 1174, de 49 m2 et 9 253 m2, rue de Cornille, pour 46 510 €, afin de créer un lotissement d’environ 10 lots.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

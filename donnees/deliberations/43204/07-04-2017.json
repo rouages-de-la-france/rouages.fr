@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le budget primitif 2017 de la commune présenté par le maire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        6,
+        null
+      ],
       "page": 2
     },
     {

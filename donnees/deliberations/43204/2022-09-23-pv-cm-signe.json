@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil donne un avis favorable à la mise en vente de cette maison communale, dont les recettes serviraient à rénover un appartement situé dans la mairie, après avis des domaines et estimation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 7
     },
     {

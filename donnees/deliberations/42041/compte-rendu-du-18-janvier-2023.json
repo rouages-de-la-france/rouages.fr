@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil valide à titre exceptionnel un tarif de 23 € la carte annuelle pour 13 membres du Club Carpe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

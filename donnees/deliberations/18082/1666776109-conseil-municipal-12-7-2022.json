@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil maintient à 80,00 € le loyer de la société de chasse pour 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

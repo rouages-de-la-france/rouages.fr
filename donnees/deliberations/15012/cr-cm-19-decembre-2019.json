@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs des loyers pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 1
     },
     {

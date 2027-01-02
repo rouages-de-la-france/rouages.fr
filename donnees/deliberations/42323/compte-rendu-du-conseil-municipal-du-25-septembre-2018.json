@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -60,7 +68,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {

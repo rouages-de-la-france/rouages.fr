@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur et la charte de bonne conduite pour le restaurant et la garderie périscolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le rapport de la commission locale d’évaluation des charges transférées sur le transfert de la compétence eau des communes d’Yzeure et Moulins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil dénonce la convention APL du logement, qui arrive à échéance en juin 2018, afin de pouvoir le proposer à des familles quel que soit leur revenu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

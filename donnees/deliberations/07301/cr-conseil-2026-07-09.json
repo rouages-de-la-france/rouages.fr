@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil valide le principe de la mise en vente d'un immeuble communal de 224 m² acquis en juin 2021, dont la remise en état serait trop coûteuse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

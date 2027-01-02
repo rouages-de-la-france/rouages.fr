@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le devis de l'entreprise Menuiserie Sanfloraine pour le remplacement des fenêtres de la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 3
     },
     {

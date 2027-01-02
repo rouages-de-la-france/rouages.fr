@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget général 2013, équilibré à 913 253.50 euros en fonctionnement et 422 661.64 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

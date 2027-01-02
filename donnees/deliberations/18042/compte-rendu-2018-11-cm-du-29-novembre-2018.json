@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "Le conseil donne une réponse favorable à l’Agence Cher ingénierie des Territoires pour l’accompagnement en matière de protection des données personnelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {

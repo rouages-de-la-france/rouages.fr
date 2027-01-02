@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 15 € au collège de Balbigny pour un voyage concernant un élève.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

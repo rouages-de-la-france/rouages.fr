@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        1,
+        null
+      ],
       "page": 73
     },
     {
@@ -204,7 +208,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le forfait communal à 2 368,13 € par élève de maternelle et 842,44 € par élève d'élémentaire, soit 457 306,88 € pour l'année scolaire 2023-2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        6,
+        null
+      ],
       "page": 92
     },
     {

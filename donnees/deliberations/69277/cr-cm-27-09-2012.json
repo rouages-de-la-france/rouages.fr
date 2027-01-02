@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -87,7 +95,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l’aménagement de la rue des Étangs et de l’entrée du site de Mathan et autorise le maire à signer les demandes d’autorisation d’urbanisme et à solliciter les subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 14
     },
     {
@@ -96,7 +108,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager la construction de la gendarmerie sur le site du « Triangle du Dormont » selon le décret n° 93-130 du 28 janvier 1993 et sollicite les subventions de l’État et de toute autre institution.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 15
     },
     {
@@ -141,7 +157,11 @@
       "famille": 6,
       "resume": "Le conseil corrige une erreur matérielle et approuve les nouveaux tarifs de la restauration scolaire, de 3.47 € à 3.86 € le repas selon le quotient familial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 23
     },
     {
@@ -186,7 +206,11 @@
       "famille": 6,
       "resume": "Le conseil fixe l’entrée à la patinoire à 2,00 € plein tarif et 1,50 € tarif réduit pour les moins de 12 ans, avec un carnet de 10 tickets pour les entreprises et commerçants de la ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 27
     },
     {
@@ -195,7 +219,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°4 du budget principal, avec notamment une provision de 1 000 € pour impayés, 67 000 € de recettes de taxes additionnelles aux droits de mutations et un virement inter-sections de 50 840 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 28
     },
     {
@@ -213,7 +241,11 @@
       "famille": 4,
       "resume": "Le conseil étend la délégation du maire en matière de marchés aux avenants des marchés d’un montant égal ou supérieur à 5 000 000 € HT en travaux et à 200 000 € HT en fournitures et services, s’ils n’augmentent pas de plus de 15 % le montant initial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 30
     },
     {
@@ -240,7 +272,11 @@
       "famille": 3,
       "resume": "Le conseil supprime le poste de psychomotricienne et augmente le temps de travail de postes des crèches les Boutchoux, les Frimousses et Calincadou et d’un poste d’éducateur sportif, porté de 21 heures à 28 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 39
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 1 700 € au 1er novembre 2025 la participation au financement de l’assainissement collectif, pour les constructions nouvelles comme pour les bâtiments existants non raccordés, contre 1 500 € par logement auparavant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

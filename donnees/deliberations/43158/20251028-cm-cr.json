@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord de principe à une installation de téléphonie mobile et autorise la société à demander le défrichement, sous réserve de l’accord de l’ONF.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 8
     }
   ],

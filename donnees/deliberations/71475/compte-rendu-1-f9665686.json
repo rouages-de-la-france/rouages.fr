@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à déclasser un terrain d’environ 400 m² sur la parcelle AB n°355 et à poursuivre les démarches en vue de son bornage puis de sa cession.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 11
     }
   ],

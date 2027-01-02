@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Par un vote de principe, le conseil accepte l'inscription au budget d'un montant en investissement pour l'acquisition d'un horodateur sur le parking communal de la gare.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 2
     },
     {

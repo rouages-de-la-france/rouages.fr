@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 300,00 € à l'association FASE 07.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 7
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 500,00 € au Comité des Fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 8
     },
     {
@@ -154,7 +162,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le Compte Administratif 2020 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        5,
+        null
+      ],
       "page": 28
     },
     {
@@ -163,7 +175,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le Compte Administratif 2020 du budget annexe « Port ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        5,
+        null
+      ],
       "page": 28
     },
     {
@@ -199,7 +215,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2020 du budget principal, soit 1 604 577,93 €, en section d'investissement au compte R 1068.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 32
     },
     {
@@ -208,7 +228,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat 2020 du budget annexe « Port », soit 685.45 €, en section d'exploitation au compte R 002.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 32
     },
     {
@@ -217,7 +241,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021 du budget principal : 4 377 813,00 € en fonctionnement et 3 770 783,43 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 43
     },
     {
@@ -262,7 +290,11 @@
       "famille": 4,
       "resume": "Le conseil rejette un vœu en faveur de la prise de compétence « mobilité » par la communauté de communes « du Rhône aux Gorges de l'Ardèche ».",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        20,
+        null
+      ],
       "page": 55
     }
   ],

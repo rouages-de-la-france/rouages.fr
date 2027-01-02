@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative, équilibrée à 159 332 € en fonctionnement et à 259 450 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 9
     },
     {

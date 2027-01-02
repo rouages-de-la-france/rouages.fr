@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Compte Administratif 2016 du budget annexe « Panneaux photovoltaïques ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -135,7 +139,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        6,
+        null
+      ],
       "page": 1
     }
   ],

@@ -127,7 +127,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire des compétences de gestion courante pour la durée du mandat, sauf la fixation des tarifs des droits de voirie et de stationnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 4
     },
     {

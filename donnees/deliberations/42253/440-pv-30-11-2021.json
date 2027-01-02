@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil missionne le bureau d'études Réalités, pour 5 649 € TTC, afin d'accompagner la modification du Plan Local d'Urbanisme sur le secteur du Bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil confie l'entretien de la salle E.R.A à une entreprise de Roanne : 79.20 € TTC par intervention pour le sol et les sanitaires, 36.00 € TTC pour les vitres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil fixe la location 2022 de la salle E.R.A à 460 € pour les habitants, 560 € pour les personnes extérieures et 150 € pour les associations au-delà des 3 locations gratuites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 4,
       "resume": "Le conseil dissout le C.C.A.S à partir du 31.12.2021, exerce directement cette compétence et transfère son budget dans celui de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -105,7 +121,11 @@
       "famille": 1,
       "resume": "Le conseil délègue à Roannais Agglomération le droit de préemption urbain sur les zones du PLU à vocation économique, à compter du 1er janvier 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -114,7 +134,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition de Roannaise de l'Eau pour contrôler et entretenir les 22 Points d'Eau Incendie de la commune, pour 4 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 7
     },
     {
@@ -123,7 +147,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise de Saint Etienne pour vérifier les 23 extincteurs communaux, à 2.80 € HT par extincteur et 15.00 € HT de vacation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

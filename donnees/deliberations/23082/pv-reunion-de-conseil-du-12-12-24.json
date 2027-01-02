@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil décide de choisir l'entreprise la moins-disante pour la réalisation de ces travaux, d'un montant de 22 518,60 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 5
     },
     {

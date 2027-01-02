@@ -46,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil décide de changer le tracteur communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {

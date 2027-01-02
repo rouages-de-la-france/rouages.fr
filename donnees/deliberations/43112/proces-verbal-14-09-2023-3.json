@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le principe d'un marché à bons de commande pour les travaux de voirie entre 2023 et 2027, d'un montant maximum de 650 000.00 euros sur la période, et autorise le maire à lancer la consultation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        4
+      ],
       "page": 7
     },
     {

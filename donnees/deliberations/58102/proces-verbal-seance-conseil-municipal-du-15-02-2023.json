@@ -140,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet Pumptrack, de 76.620,05 € HT, et son plan de financement avec 45.972,03 € de l'Agence Nationale du Sport et 15.208,00 € du Conseil Départemental.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 13
     }
   ],

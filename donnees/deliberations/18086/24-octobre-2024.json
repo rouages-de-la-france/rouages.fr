@@ -41,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable à la demande d’enregistrement pour la création d’une installation de méthanisation sur la commune de Faverdines, au lieu-dit « Huffaut ».",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        13,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention de 50 € à l'Association « La Fabrique à sourires » au titre de l'année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve qu’une location de la salle des fêtes « La Cyriade » soit offerte à chaque association de la commune 1 fois par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

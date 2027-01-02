@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le taux de la taxe d'aménagement à 5%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 18
     },
     {

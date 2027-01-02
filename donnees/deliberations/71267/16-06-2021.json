@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les nouveaux tarifs du cimetière : tombes (2m²) 300,00 pour 30 ans et 450,00 pour 50 ans, case de columbarium 350,00 pour 15 ans et 550,00 pour 30 ans, cavurne (1m²) 250,00 pour 30 ans et 350,00 pour 50 ans, jardin du souvenir gratuit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

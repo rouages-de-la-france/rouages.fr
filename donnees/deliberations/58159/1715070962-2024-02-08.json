@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil décide d’adhérer au groupement d’achat d’énergie du SIEEEN.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

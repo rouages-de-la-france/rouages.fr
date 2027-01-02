@@ -132,7 +132,11 @@
       "famille": 5,
       "resume": "Le conseil décide de mettre en place l'extinction de l'éclairage public de 23 heures à 6 heures à compter du 1er janvier 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 6
     },
     {

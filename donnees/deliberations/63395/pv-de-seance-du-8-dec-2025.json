@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 650 Euros charges non comprises le loyer mensuel du logement communal 4 rue de l’Arbre Blanc et autorise le maire à confier le mandat de location à une agence immobilière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

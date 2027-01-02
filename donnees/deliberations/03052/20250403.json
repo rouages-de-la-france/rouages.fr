@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 de la commune, équilibré à 996 454,25 en investissement, restes à réaliser compris, et à 1 221 641,60 en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 1
     },
     {

@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2022 à 36,40 % pour la taxe foncière (bâti), 31,78 % pour la taxe foncière (non bâti) et 22,86 % pour la contribution foncière des entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 14
     },
     {

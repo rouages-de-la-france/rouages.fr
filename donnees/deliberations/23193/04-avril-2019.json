@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif principal 2019, à 2 204 725 euros en fonctionnement et 1 589 831 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 10
     },
     {

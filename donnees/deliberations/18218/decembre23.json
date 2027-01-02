@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil inscrit plusieurs parcelles, ainsi que le bâti des zones U et AU du PLUI, en zones d'accélération des énergies renouvelables pour la production photovoltaïque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

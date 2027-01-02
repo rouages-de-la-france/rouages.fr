@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil n'approuve pas la convention d'usage des points d'apport volontaire en domaine public destinés à la collecte des déchets, proposée avec la Communauté de Communes du Pays de L'Arbresle.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        7,
+        null
+      ],
       "page": 6
     },
     {

@@ -82,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de participation aux frais du Centre Médico-Scolaire de Feurs à compter de l’année scolaire 2023-2024, calculée selon le nombre d’élèves.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 9
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le repas de cantine à 4.50 € pour les enfants et 4.70 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

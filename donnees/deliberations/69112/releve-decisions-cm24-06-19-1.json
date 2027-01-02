@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil autorise un nouveau bornage du site puis la vente d'une partie du bien à une entreprise au prix de 1 050 000 €, les frais de notaire étant à la charge de l'acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 22
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à déposer un dossier de demande de subvention auprès du Fonds d'Aide au Football Amateur pour la réalisation éventuelle de deux terrains de football à cinq.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 32
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’article 9 modifié des statuts du syndicat, qui prévoit que toutes ses communes membres sont représentées au bureau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 2
     },
     {

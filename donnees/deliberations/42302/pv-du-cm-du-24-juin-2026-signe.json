@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le résultat de fonctionnement est affecté pour 1 679 297.18 € au compte 002 et 450 000.00 € au compte 1068, et l’excédent d’investissement de 564 947.60 € est reporté au compte 001.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 16
     },
     {

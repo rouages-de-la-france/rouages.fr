@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention d'objectifs avec l'AS Genay Football pour la saison sportive 2020-2021 et une subvention supplémentaire de 17 000€, dont 10 000€ pour 2020 et 7 000€ pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 11
     },
     {

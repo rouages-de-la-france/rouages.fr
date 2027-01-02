@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil, revotant à bulletins secrets, se prononce pour la semaine scolaire à 4 jours à compter de la rentrée de septembre 2025, contre 3 voix pour 4,5 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        0
+      ],
       "page": 3
     }
   ],

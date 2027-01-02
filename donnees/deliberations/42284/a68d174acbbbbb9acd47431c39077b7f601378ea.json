@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif du repas enfant au restaurant scolaire à 4,35 €, malgré une proposition alternative à 4,30 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 4
     },
     {

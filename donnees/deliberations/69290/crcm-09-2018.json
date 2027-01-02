@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget supplémentaire 2018, dont + 18 741 938,03 euros en investissement et + 855 473,00 euros en fonctionnement pour le budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        8,
+        null
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la Communauté de communes Coeur de Chartreuse de parcelles d’une surface globale de 29 118 m², au prix de 11 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 4
     },
     {

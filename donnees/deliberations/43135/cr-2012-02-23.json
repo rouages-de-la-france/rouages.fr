@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la proposition de la Direction Régionale des Affaires Culturelles de lancer un diagnostic sur l'état de l'abbatiale, estimé à 30 000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Les comptes administratifs sont approuvés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le budget primitif de l'eau est approuvé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        5,
+        null
+      ],
       "page": 3
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le budget primitif de l'assainissement est approuvé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        5,
+        null
+      ],
       "page": 3
     },
     {
@@ -150,7 +166,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 4
     },
     {

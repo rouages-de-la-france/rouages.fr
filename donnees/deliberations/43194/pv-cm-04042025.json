@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil ne retient pas une offre inférieure au prix fixé pour le 2° lot (828 m2) du terrain communal de la Pénide.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        7,
+        null
+      ],
       "page": 1
     },
     {

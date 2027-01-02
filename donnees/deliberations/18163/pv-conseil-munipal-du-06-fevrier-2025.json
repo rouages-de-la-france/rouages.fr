@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil vote la destruction de la maison située au pied de la Motte du site de Vesvre, en mauvais état.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

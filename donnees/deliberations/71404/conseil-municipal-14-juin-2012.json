@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable au bilan de la concertation et au projet de plan local d'urbanisme tel qu'il sera arrêté par le Conseil Communautaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l'avenant n°2 au contrat de maîtrise d'œuvre Cœur de Village Plus proposé par le Cabinet BYG Architecte, l'enveloppe globale de travaux étant révisée à 1 431 562,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -105,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil décide de changer le nom de l'actuelle Place de la Mairie et de la renommer Place de l'Église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

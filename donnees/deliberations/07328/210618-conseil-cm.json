@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement à la Communauté des communes des Gorges de l'Ardèche d'un fonds de concours de 17 028.75€ pour l'entretien de chemins communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la révision annuelle des loyers des logements communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

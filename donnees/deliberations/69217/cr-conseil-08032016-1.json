@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit les taux d'imposition pour 2016 : 4,41 pour la taxe d'habitation, 5,65 pour la taxe foncière sur le bâti et 19,58 sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

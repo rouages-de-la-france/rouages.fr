@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à contracter un prêt de 200 000 € sur 25 ans auprès du Crédit Agricole pour le financement du centre de loisirs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 7
     },
     {

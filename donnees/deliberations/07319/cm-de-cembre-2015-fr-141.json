@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce sur le projet de schéma départemental, qui propose la fusion des communautés de communes Rhône-Helvie et Barres Coiron.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 3
     },
     {

@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        11
+      ],
       "page": 2
     },
     {
@@ -46,7 +50,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        11
+      ],
       "page": 3
     },
     {
@@ -55,7 +63,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        11
+      ],
       "page": 3
     },
     {
@@ -64,7 +76,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        11
+      ],
       "page": 3
     },
     {
@@ -118,7 +134,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -127,7 +147,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        11,
+        null
+      ],
       "page": 4
     },
     {
@@ -154,7 +178,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -221,7 +249,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        32
+      ],
       "page": 7
     }
   ],

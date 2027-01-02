@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 17 925,89€ la contribution de la commune à l'école Ste Agathe pour 2018, plutôt que la somme de 7 909,28€ issue d'un autre calcul.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {

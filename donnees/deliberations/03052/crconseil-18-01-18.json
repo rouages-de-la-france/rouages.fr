@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la construction de la cantine, estimée à 570 035,00 € HT, et sollicite l’aide de l’Etat (DETR), du Conseil Départemental de l’Allier et de la Région Auvergne Rhône Alpes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la construction de la Maison d’Assistantes Maternelles, estimée à 340 340,00 € HT, et sollicite l’aide de l’Etat, du Conseil Départemental de l’Allier et une aide Leader de 45 946 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

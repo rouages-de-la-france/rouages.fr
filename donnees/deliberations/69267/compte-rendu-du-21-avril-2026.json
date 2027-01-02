@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        6
+      ],
       "page": 10
     },
     {
@@ -141,7 +145,11 @@
       "famille": 2,
       "resume": "Le conseil instaure une clause interdisant toute revente des parcelles cédées pendant cinq ans à compter de la signature de l'acte de vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 10
     },
     {

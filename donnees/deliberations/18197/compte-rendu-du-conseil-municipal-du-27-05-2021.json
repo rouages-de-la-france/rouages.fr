@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide de céder une partie de la parcelle cadastrée BB 311, pour une superficie d'environ 22 000 m², à l'euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le principe de confier la gestion du camping municipal à une concession de service public d'une durée de 10 ans à compter du 1er janvier 2022 et autorise le lancement de la procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 1
     },
     {

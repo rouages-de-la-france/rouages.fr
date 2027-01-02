@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de signer avec la Société Broc des Lys un bail dérogatoire de 4 mois, renouvelable au maximum 3 fois, à compter du 1er juin 2026, pour un loyer mensuel de 980€ TVA incluse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 5
     },
     {

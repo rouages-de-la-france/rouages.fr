@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 35 € le tarif de la nuit supplémentaire au gîte communal, accolée à un week-end ou à une semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

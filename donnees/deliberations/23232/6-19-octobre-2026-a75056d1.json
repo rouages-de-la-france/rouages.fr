@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce pour demander l’adhésion de la commune au Parc Naturel Régional de Millevaches, dont la cotisation annuelle est de 1,40 € par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

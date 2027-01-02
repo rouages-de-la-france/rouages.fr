@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil valide le recrutement à l’école publique de trois CDD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 1
     },
     {

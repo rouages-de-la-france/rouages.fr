@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2014 du budget principal, avec un résultat de clôture excédentaire de 15 685.18 € en fonctionnement et déficitaire de 73 135.48 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -126,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la demande d’admission en non valeur d’une facture impayée de 171.71 € au budget eau et assainissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        null
+      ],
       "page": 2
     },
     {

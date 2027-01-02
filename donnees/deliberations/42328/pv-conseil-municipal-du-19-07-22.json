@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au PPA St Etienne-Loire Forez (PPA3 SELF) pour la période 2023-2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la cantine à 4.10 € pour les repas enfants et 4.70€ pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     },
     {

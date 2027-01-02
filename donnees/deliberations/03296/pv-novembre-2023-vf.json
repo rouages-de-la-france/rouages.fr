@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil privilégie, pour les zones d'accélération des énergies renouvelables, la pose de panneaux photovoltaïques en toiture sur des bâtiments particuliers, agricoles et communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 8
     }
   ],

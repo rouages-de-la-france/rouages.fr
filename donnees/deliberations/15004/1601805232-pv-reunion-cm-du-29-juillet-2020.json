@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil accepte de réfléchir à la possibilité de préempter une maison mise en vente, mitoyenne des bâtiments de l'école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

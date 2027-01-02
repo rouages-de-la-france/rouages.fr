@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        5
+      ],
       "page": 10
     },
     {
@@ -221,7 +225,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la conclusion avec ENEDIS d’une convention de servitude relative au chemin rural des Carres, les frais étant à charge d’ENEDIS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 19
     },
     {
@@ -230,7 +238,11 @@
       "famille": 2,
       "resume": "Le conseil dénomme « place Johnny Hallyday » la place publique située sur l’îlot B1 de la ZAC Berliet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        2
+      ],
       "page": 19
     },
     {
@@ -257,7 +269,11 @@
       "famille": 6,
       "resume": "Le conseil approuve, avec effet rétroactif à compter du 1er janvier 2020, les nouveaux tarifs des établissements d’accueil du jeune enfant, résultant de l’évolution des taux d’effort définis par la CNAF.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 20
     },
     {

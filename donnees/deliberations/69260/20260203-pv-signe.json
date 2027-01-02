@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'instaurer les indemnités horaires pour travaux supplémentaires et de compenser les heures supplémentaires soit par un repos compensateur, soit par le versement de cette indemnité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 4
     },
     {

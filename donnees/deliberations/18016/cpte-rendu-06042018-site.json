@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2017 du receveur, qui n'appelle ni observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2017 : 26 130.79 euros en réserve et 175 746.63 euros en excédent reporté en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2018, équilibré à 405 964.00 euros en fonctionnement et 486 806.00 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -87,7 +99,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable au transfert à la communauté de communes Terres du Haut Berry des compétences complémentaires à la GEMAPI.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

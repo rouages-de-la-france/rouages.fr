@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Décide de maintenir pour 2022 les taux de 2021 : 28,31 % pour la taxe sur le foncier bâti et 103,17 % pour le foncier non-bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Approuve le budget primitif 2022, équilibré à 1 690 095,00 € en section de fonctionnement et à 1 447 033,75 € en section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        5
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour l’aménagement paysager devant la salle des fêtes, pour un devis de 7934.80€ H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

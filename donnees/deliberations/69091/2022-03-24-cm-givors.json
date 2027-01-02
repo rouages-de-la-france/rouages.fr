@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l’exercice 2021, qui n’appelle ni observation ni réserve de sa part.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 12
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement de 2 691 560,41 € pour 1 300 000,00 € en excédent de fonctionnement capitalisé et pour 1 391 560,41 € en excédent de fonctionnement reporté, et reporte le solde d’investissement de 820 556,38 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 14
     },
     {
@@ -136,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les règles d’amortissement comptable liées au passage à la nomenclature M57, avec un amortissement au prorata temporis des biens acquis à compter du 1er janvier 2022, aménagé pour les biens dont le prix unitaire n’excède pas 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        3,
+        null
+      ],
       "page": 29
     },
     {
@@ -424,7 +436,11 @@
       "famille": 7,
       "resume": "Le conseil prend acte des rapports 2020 de la Métropole de Lyon sur le prix et la qualité des services publics de l’eau potable et de l’assainissement et du service public de prévention et gestion des déchets ménagers et assimilés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        3
+      ],
       "page": 54
     },
     {
@@ -433,7 +449,11 @@
       "famille": 4,
       "resume": "Le conseil prend acte du rapport financier 2020 de la Métropole de Lyon.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        3
+      ],
       "page": 55
     }
   ],

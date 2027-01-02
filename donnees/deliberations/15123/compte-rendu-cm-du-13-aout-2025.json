@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de fixer à 31 le nombre de sièges du Conseil Communautaire de la Communauté de communes du Pays de Mauriac, dans le cadre de l'accord local.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {

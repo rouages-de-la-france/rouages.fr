@@ -159,7 +159,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet de plan de protection de l'atmosphère (PPA3) Saint-Etienne Loire Forez.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -168,7 +172,11 @@
       "famille": 7,
       "resume": "Le conseil adopte les propositions de la Préfète visant à réduire les émissions de poussières issues du chauffage au bois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        10
+      ],
       "page": 10
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’évolution du périmètre de centralité, qui englobera l’église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

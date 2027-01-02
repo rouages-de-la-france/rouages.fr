@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil alloue des subventions aux associations pour un montant total de 18.500 €, dont une aide de 2.500€ au CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

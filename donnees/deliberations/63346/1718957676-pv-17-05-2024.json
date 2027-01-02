@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 500,00 € versée au Lycée Louis Pasteur à Marmilhat pour la participation d'élèves au Trophée International de l'Enseignement Agricole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

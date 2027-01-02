@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget principal de l’exercice 2021, avec un résultat de clôture de 1 132 150,78 € en fonctionnement et de -744 659,26 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 10
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat 2021 : 682 150,78 € en excédent de fonctionnement reporté et 450 000,00 € en excédents de fonctionnement capitalisés pour le besoin de financement de la section d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 11
     },
     {
@@ -96,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les taux d’imposition pour 2022 : 30,86 % pour la taxe foncière sur les propriétés bâties et 49,10 % pour la taxe foncière sur les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 13
     },
     {
@@ -114,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil met à jour l’autorisation de programme de l’aménagement sportif des bords du Rhône, portée à 620 000 €, avec des crédits de paiement de 422 000 en 2022 et de 198 000 en 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 16
     },
     {

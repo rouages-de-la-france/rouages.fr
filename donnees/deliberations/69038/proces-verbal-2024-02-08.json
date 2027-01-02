@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil exonère à 50 % de taxe foncière les logements neufs qui satisfont aux critères de performance énergétique et environnementale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à l'extension de l'unité de méthanisation de Haute-Rivoire, en appelant à la vigilance sur les odeurs, le bruit, les rejets et l'épandage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

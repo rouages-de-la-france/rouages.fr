@@ -190,7 +190,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le nouveau règlement du service vie scolaire au 1er janvier 2026 : horaires d'accueil modifiés et absences à signaler la veille avant 9 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 27
     },
     {

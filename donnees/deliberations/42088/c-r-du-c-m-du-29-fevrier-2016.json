@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil accepte de payer 568 € à la CoPLER pour la mise à disposition d’un agent administratif en renfort au secrétariat de mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

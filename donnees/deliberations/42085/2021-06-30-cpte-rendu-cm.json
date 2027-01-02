@@ -105,7 +105,11 @@
       "famille": 8,
       "resume": "Le conseil approuve la motion de la Fédération Nationale des Communes Forestières, qui exige le retrait de la contribution complémentaire des communes forestières et la révision du contrat Etat – ONF.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

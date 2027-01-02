@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil choisit l'entreprise Bourgogne Sud TP pour la démolition d'un GAEC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil ne juge pas utile de créer un « Espace du souvenir » pour la date du 19 Mars et est plutôt favorable à la dénomination d'une rue à la mémoire des anciens combattants.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 8
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur du restaurant scolaire et fixe le prix du repas à 4,75 € pour un enfant, 6,70 € pour un enfant non inscrit et 7,25 € pour un adulte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -159,7 +159,11 @@
       "famille": 7,
       "resume": "Le conseil décide de refuser le remplacement des compteurs communaux en état de marche par des compteurs linky.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 5
     },
     {

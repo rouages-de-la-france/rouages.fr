@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote les taux : 37,09 % pour la taxe foncière bâtie, 36.68 % pour la non bâtie et 10,72 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'école 40 € par élève et des aides aux déplacements, classes vertes et investissement, 8 000 € au CCAS, et rien au conseil municipal des jeunes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

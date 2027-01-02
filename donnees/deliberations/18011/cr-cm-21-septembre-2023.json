@@ -123,7 +123,11 @@
       "famille": 2,
       "resume": "Le conseil désaffecte et déclasse du domaine public la parcelle AK 695, de 568 m², rue Nicolas Leblanc, en vue de la céder à une SCI pour une activité de pompes funèbres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 8
     },
     {

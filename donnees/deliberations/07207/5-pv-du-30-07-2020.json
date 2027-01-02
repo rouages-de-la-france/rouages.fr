@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget principal pour l’année 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le principe d’une remise gracieuse pour les commerçants du marché.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

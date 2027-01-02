@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reverser la somme de 600 000 € de l'excédent du budget eau au budget général.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reverser la somme de 400 000 € de l'excédent du budget assainissement au budget général de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -69,7 +77,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le Rapport Social Unique 2020 de la collectivité.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {

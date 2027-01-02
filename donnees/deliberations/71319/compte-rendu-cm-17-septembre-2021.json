@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil refuse de rembourser aux administrés les factures de vétérinaire réglées pour des animaux errants blessés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2026 les taux de 40.43% pour la taxe foncière sur les propriétés bâties, 14.30 % pour la taxe d'habitation et 56.48 % pour la taxe foncière sur les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention de 450 € au Comité des foires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

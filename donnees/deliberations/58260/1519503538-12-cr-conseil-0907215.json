@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 450.00 € le loyer mensuel du rez-de-chaussée du bâtiment de la poste, à compter de la réception des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {

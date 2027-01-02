@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le prix des stages d'arts plastiques de Noël 2009 à 33 € par personne pour Genas et la CCEL et à 48 € pour les extérieurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        3
+      ],
       "page": 13
     },
     {
@@ -126,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget annexe 2010 des locaux à usage commercial, équilibré à 20 310 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        8
+      ],
       "page": 42
     },
     {

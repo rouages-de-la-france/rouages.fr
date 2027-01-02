@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 64 510 € de subventions pour 2025 : 50 280 € aux associations de la commune, 1 600 € à celles extérieures et 12 630 € d’aide aux voyages scolaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 9,
       "seance": "2025-06-30"
     },

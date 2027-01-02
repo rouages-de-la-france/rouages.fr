@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 29 janvier 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1,
       "seance": "2024-03-25"
     },
@@ -25,7 +29,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte du compte de gestion établi par la trésorière principale pour l'exercice 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 4,
       "seance": "2024-01-29"
     },
@@ -35,7 +43,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif de l'exercice 2023, avec un excédent de fonctionnement de 241 284,36 €, un déficit d'investissement de 35 429,79 € et un résultat de 205 854,57 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 4,
       "seance": "2024-01-29"
     },

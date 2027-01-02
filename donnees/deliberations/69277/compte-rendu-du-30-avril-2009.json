@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        7
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la résiliation de la convention préalable à la signature du traité de concession avec la SARL GENAS SALENGRO et la passation d'un avenant, sans versement d'indemnité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        7,
+        null
+      ],
       "page": 4
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -78,7 +90,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur de l'accueil périscolaire du matin et du soir et de la restauration scolaire pour l'année scolaire 2009 / 2010.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 14
     },
     {
@@ -87,7 +103,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs périscolaires 2009/2010, en augmentation de 2 %, avec la gratuité à partir du 3e enfant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 15
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la signature d’un prêt de 1 000 000 € avec la Banque Postale, sur 15 ans, au taux fixe maximum de 3,39 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -123,7 +127,11 @@
       "famille": 1,
       "resume": "Le conseil habilite la Maire à déposer la demande de permis de construire du centre aquatique intercommunal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 16
     },
     {
@@ -159,7 +167,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet de construction d’un entrepôt de stockage de produits finis combustibles dans la ZI de la Vaure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 19
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil refuse d’attribuer une subvention à l’AFSEP.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        null
+      ],
       "page": 1
     },
     {

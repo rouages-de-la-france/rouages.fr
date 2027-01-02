@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la rémunération des heures d'accompagnement méthodologique des élèves de l'école publique aux instituteurs désignés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -123,7 +131,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le montant des travaux définitifs de dissimulation du réseau France Télécom Rue Langlois et Champ de Foire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -132,7 +144,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le montant des travaux définitifs de dissimulation du réseau France Télécom rue des Bouleaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -141,7 +157,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le montant des travaux définitifs de dissimulation du réseau France Télécom au Poste du Champ de Foire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -150,7 +170,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le montant des travaux définitifs de dissimulation du réseau France Télécom pour le Mas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {

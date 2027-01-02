@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Donne son accord aux travaux d'éclairage du Syndicat Départemental d'Energies du Cantal, de 7 786, 00€ HT, et au versement d'un fonds de concours de 50%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

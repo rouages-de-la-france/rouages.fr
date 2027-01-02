@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil choisit l'achat du panneau lumineux plutôt que la location, proposé par la société prismaflex pour 13310 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil propose de vendre une maison en direct au prix de 70 000 euros, hors frais de notaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter une subvention du département au titre des amendes de police 2023, pour un dossier de travaux de 20000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter une subvention du département pour l'appel à projet 2023, afin de financer l'éclairage solaire des parkings.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

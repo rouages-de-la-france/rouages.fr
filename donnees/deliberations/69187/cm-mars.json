@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du CREDIT AGRICOLE CENTRE-EST un emprunt de 200 000 euros, sur 120 mois, au taux d'intérêt de 3.34 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

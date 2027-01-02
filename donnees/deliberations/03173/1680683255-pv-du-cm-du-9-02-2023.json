@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la Convention Territoriale Globale proposée par la CAF, conclue pour la période du 1er janvier 2022 au 31 décembre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'admission en non-valeur de titres de recettes pour un montant de 29,44 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès de la Caisse d'Epargne un prêt de 1 000 000 € sur 25 ans, au taux fixe de 0,85%, pour financer les travaux 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

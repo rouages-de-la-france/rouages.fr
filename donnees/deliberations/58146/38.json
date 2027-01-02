@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les nouveaux tarifs de l’accueil périscolaire, des mercredis et des vacances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

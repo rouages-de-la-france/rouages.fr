@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil maintient à 3.20 € le prix du repas à payer par les familles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        5,
+        null
+      ],
       "page": 3
     }
   ],

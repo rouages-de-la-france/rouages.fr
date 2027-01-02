@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions inscrites au budget primitif 2024 pour un montant de 10 110.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil porte l'abonnement annuel à 85 €, la location de compteur à 20 € par an et le prix du m³ à 1,80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de modification simplifiée n°1 du PLUH de Billom Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {

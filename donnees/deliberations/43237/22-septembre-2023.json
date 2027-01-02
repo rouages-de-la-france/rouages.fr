@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil décide l'achat d'un gyrobroyeur d'occasion de marque GYRAX, à 500 €, pour nettoyer le centre des chemins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 0,
       "resume": "Le conseil décide de demander à l'entreprise d'annuler le devis prévu pour la reconstruction d'un mur de soutènement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 2
     },
     {

@@ -127,7 +127,11 @@
       "famille": 4,
       "resume": "Le conseil décide que le nouvel adjoint, désigné après la démission du 6ème adjoint, prendra le 8ème rang, les 7ème et 8ème adjoints remontant dans l’ordre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 14,
       "seance": "2013-03-28"
     },
@@ -147,7 +151,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2013 de l’eau potable, équilibré à 249.414,95 € en exploitation et 947.400,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 15,
       "seance": "2013-03-28"
     },
@@ -191,7 +199,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport provisoire de la CLECT sur les charges transférées des communes de Saint Pierre-de-Chandieu et Toussieu, et donne son accord à une clause de revoyure en N+1.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 17,
       "seance": "2013-03-28"
     },
@@ -341,7 +353,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’adjoint technique 2ème classe à temps complet, à effet du 1er juin 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        8,
+        null
+      ],
       "page": 29,
       "seance": "2013-04-18"
     },
@@ -491,7 +507,11 @@
       "famille": 0,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, la passation des marchés inférieurs à 200 000 € HT pour les fournitures et services et à 5 000 000 € HT pour les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        7,
+        null
+      ],
       "page": 45,
       "seance": "2013-07-11"
     },

@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention de servitudes avec Engie PV Grande Sable pour une centrale photovoltaïque sur l'ancienne gravière à Perreux, avec une indemnité d'immobilisation de 4 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

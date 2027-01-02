@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif du budget principal 2016, arrêté en dépenses et en recettes à 81 434 983 euros, dont 63 017 471 en fonctionnement et 18 417 512 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        10,
+        null
+      ],
       "page": 3
     },
     {

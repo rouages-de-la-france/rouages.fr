@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un avenant de 68 570.55 € H.T. en supplément du montant du marché initial d'aménagement de la ZAC des Perrières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

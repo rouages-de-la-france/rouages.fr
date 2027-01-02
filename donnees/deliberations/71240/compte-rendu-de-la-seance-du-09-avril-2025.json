@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de fixer les taux communaux pour l'année 2025, sans augmentation : taxe d'habitation 6,05 %, taxe foncière bâtie 27.51 %, taxe foncière non bâtie 32.44 %.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -64,7 +68,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 4
     },
     {

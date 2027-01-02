@@ -55,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’achat d’un broyeur à végétaux d’occasion à 12 480 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

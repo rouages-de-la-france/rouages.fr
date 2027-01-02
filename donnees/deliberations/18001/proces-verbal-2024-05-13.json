@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer à l'Association Secours Catholique une subvention de 50 € au titre de l'année 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 5
     },
     {

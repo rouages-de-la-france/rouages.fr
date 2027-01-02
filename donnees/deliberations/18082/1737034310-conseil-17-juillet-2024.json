@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil maintient le loyer de la société de chasse à 80,00 € pour 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 1
     },
     {

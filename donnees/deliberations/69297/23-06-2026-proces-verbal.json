@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs des services périscolaires et extrascolaires délégués, applicables à partir du 1er mars 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention qui confie à la communauté de communes la maîtrise d'ouvrage de l'aire de jeux de l'avenue des Pierres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 8
     },
     {

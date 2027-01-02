@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2020 du budget principal, arrêté en dépenses et en recettes à 93 647 825 euros, dont 67 910 670 en fonctionnement et 25 737 155 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'avis sur les dérogations d'ouverture dominicale des commerces de détail en 2020, dont les 6, 13 et 20 décembre 2020 pour les commerces d'équipement du foyer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        4,
+        null
+      ],
       "page": 5
     },
     {
@@ -181,7 +189,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention constitutive d'un groupement de commandes de fourniture de denrées alimentaires entre la Ville de Saint-Priest et le Centre Communal d'Action Sociale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        1
+      ],
       "page": 10
     },
     {

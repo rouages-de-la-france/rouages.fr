@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil vote les délégations proposées par le maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

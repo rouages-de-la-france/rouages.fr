@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de créer neuf postes d'adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 7
     },
     {

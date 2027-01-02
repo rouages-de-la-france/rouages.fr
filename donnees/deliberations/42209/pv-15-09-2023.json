@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la pose d'un compteur électrique demandé par une entreprise locataire, les travaux n'étant engagés que si elle achète sa partie du bâtiment.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        null
+      ],
       "page": 2
     },
     {

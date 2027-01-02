@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil décide de dénoncer la convention conclue le 26 septembre 2007 pour la maison d’habitation située 4 route d’Ahun, les frais étant à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

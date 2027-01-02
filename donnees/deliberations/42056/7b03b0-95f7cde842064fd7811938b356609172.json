@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2023 de la commune, avec un excédent de clôture de 745 391,40 € en fonctionnement et un déficit de clôture de 57 593,11 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif de la commune, équilibré à 2 473 280 € en fonctionnement et à 1 819 358.20 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 3
     },
     {

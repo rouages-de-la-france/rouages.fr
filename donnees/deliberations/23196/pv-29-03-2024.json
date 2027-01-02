@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de fonctionnement de 50 € à Felletin Patrimoine Environnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 6
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil n’accorde pas de subvention de fonctionnement à Radio Vassivière.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        10,
+        null
+      ],
       "page": 7
     },
     {
@@ -96,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil n’accorde pas de subvention de fonctionnement au Secours Populaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        0,
+        10,
+        null
+      ],
       "page": 7
     },
     {

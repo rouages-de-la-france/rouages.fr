@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'éclairage public confiés au SIEL et la participation de la commune, et décide d'amortir le fonds de concours en 15 années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {

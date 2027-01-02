@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil choisit à la majorité, par un vote à main levée, la semaine à 4,5 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Une société est autorisée à étudier la faisabilité de 5 éoliennes sur la commune, sans engagement du conseil pour la suite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

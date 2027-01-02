@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet d'agrandissement d'un atelier de stockage et de préparation d'épices sur la commune du Subdray.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 3
     },
     {

@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -91,7 +95,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport annuel d'activité de Givors Développement au titre de l'année 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -163,7 +171,11 @@
       "famille": 0,
       "resume": "Le conseil entérine le programme de l'opération et autorise le maire à lancer les procédures relatives à la maîtrise d'œuvre et aux études et diagnostics divers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -190,7 +202,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer la convention de rétrocession du tènement à l'euro symbolique avec une SCI.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -199,7 +215,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à signer la convention avec la communauté urbaine de Lyon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -208,7 +228,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer la convention de gestion de la halte fluviale de Givors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -217,7 +241,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'instruction, la préparation et le suivi d'exécution des arrêtés de police de la circulation par les services de la commune pour le compte de la Métropole de Lyon et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -226,7 +254,11 @@
       "famille": 3,
       "resume": "Le conseil adopte le régime indemnitaire, applicable à compter du 1er janvier 2015, et abroge à compter du 31 décembre 2014 les délibérations antérieures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        8
+      ],
       "page": 4
     },
     {
@@ -235,7 +267,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à demander auprès de l'Etat le versement des subventions au titre de la programmation CEL 2014-2015, la subvention étant de 10 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -257,7 +293,11 @@
       "famille": 3,
       "resume": "Le conseil décide la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 5
     }
   ],

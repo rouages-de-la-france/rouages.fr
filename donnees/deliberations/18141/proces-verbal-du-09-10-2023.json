@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 au budget 2023, qui s'équilibre à – 325 500,00 € en investissement et à – 11 132 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 16
     },
     {

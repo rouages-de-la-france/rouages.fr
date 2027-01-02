@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil adopte la convention d’occupation du domaine public par l’IME pour l’installation d’une chaufferie au bois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil refuse de reporter la décision sur la chaufferie au bois de l’IME.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -78,7 +86,11 @@
       "famille": 2,
       "resume": "Le conseil décide de rester propriétaire du terrain de la caserne, que le département souhaite acheter, et propose une convention pour un bail.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

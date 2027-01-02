@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la part communale de l'assainissement à 32,00 € HT de prime fixe annuelle et 1,70 € HT par mètre cube d'eau, à compter du 1er juillet 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

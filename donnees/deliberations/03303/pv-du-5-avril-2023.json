@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 200 € à la coopérative scolaire et des subventions aux associations de la commune, dont 300 € à Venas Pétanque, et refuse les demandes des associations extérieures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’entreprise ADN Travaux Publics pour les travaux de voirie, à 17 923.00 € HT, et sollicite une aide de 5 376.90 € du conseil départemental.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

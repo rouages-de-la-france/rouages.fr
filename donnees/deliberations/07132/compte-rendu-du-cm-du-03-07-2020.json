@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve le compte administratif 2019 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Approuve le compte de gestion 2019 du receveur municipal pour le budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Maintient les taux de 2019 pour 2020 : foncier bâti 9,53 %, foncier non bâti 103,17 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -55,7 +67,11 @@
       "famille": 6,
       "resume": "Approuve le budget primitif 2020, équilibré à 1 586 339,01 € en fonctionnement et 11 193 009,09 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     }
   ],

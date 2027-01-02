@@ -186,7 +186,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 500,00 € à la Société de Chasse pour les honoraires d'architecte de l'agrandissement du local de chasse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 10
     },
     {

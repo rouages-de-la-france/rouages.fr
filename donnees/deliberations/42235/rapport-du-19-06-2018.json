@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour l’extinction de nuit de l’éclairage public de 0 h 00 à 5 h 00 ; les travaux nécessaires sont évalués à 2.655 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

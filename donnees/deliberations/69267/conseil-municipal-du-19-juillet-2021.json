@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil approuve une motion d'opposition à la dotation globale de fonctionnement dérogatoire et à l'attribution des dotations de l'état par les établissements publics de coopération intercommunale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

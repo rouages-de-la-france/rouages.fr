@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'admission en non-valeur de créances éteintes d'un montant total de 2532,99 €, concernant 5 administrés pour les années 2007 à 2011.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 2
     },
     {

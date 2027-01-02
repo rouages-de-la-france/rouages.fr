@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le réaménagement de l’emprunt du Parc de la Roche auprès du Crédit Agricole aux nouvelles conditions : mise en place le 10 mars 2024 et taux fixe de 3.75 % avec une marge de +/- 0.25%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        9
+      ],
       "page": 5
     },
     {

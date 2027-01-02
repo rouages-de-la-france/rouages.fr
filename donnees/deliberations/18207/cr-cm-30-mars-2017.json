@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accorde la garantie de la commune à hauteur de 1 200 000 €, soit 80 % d'un emprunt de 1 500 000 € souscrit par la SEM Territoria auprès de la Caisse d'Epargne Loire Centre pour la ZAC du Bois d'Argent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 13
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention financière avec AGGLOBUS, qui demande à la commune une participation de l'ordre de 6 941 € HT pour la navette entre l'arrêt Salengro et Massoeuvre pendant les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 14
     },
     {

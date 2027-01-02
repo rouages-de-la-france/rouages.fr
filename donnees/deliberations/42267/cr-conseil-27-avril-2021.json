@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le montant de la participation de ST BONNET DE CRAY, de 370 € par élève, soit un total de 1 480 € pour 4 élèves.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -105,7 +109,11 @@
       "famille": 3,
       "resume": "Le conseil décide d’adhérer à la convention « hygiène et sécurité » du CDG42, pour un montant mensuel de dix euros, et de solliciter des prestations en fonction des besoins.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 3
     },
     {

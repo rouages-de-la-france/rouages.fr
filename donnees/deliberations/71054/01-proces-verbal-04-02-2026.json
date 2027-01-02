@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur des créances communales que le trésorier n'a pu recouvrer, pour 406.80 € au budget assainissement et 161.93 € au budget communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 3
     },
     {

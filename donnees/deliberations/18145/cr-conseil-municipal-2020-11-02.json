@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil décide de retenir le bureau d'étude I.R.H. pour la réalisation du diagnostic des réseaux d'assainissement de la commune, trois propositions ayant été reçues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     },
     {

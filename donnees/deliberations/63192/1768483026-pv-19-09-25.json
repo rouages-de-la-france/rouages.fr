@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Décide de poursuivre les travaux à l'église pour un montant global d'environ 10 000 €, à achever au 01.05.2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {

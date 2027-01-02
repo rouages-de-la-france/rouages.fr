@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'attribution aux entreprises des lots du projet Cure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {

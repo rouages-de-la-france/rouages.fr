@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de réfection de l'enrobé de l'entourage de la grille de caniveau du roulet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

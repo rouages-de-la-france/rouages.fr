@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe l'augmentation des tarifs communaux à + 1,2 % pour l'année 2025 et le permis de stationner des terrasses à 6 € le m² par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la collaboration entre le DIME ALTERIS – IME Nord et l'accueil collectif de mineurs de la commune et autorise le maire à signer la convention de partenariat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

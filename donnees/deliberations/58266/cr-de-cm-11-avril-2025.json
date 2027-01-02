@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100€ à l’Association des Petites Rêveries.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {

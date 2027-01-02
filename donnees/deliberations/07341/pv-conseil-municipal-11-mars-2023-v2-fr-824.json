@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le principe d’une mise à disposition des salles communales à titre gratuit pour les associations, pour les besoins de leurs activités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 7
     }
   ],

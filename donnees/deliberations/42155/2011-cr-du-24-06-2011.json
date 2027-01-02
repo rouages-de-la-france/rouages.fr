@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide d’approuver la fusion des 3 communautés de communes de Balbigny, Feurs et Panissières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de pose de balises au centre de la chaussée avec un marquage au sol, pour ralentir les véhicules dans la traversée de Nervieux et de Grénieux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

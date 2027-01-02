@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le pacte financier et fiscal entre la Communauté de communes DRAGA et ses communes membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        6,
+        null
+      ],
       "page": 14
     },
     {
@@ -42,7 +46,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de plan local d'urbanisme intercommunal valant programme local de l'habitat arrêté par le conseil communautaire le 11 avril 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        6
+      ],
       "page": 29
     },
     {

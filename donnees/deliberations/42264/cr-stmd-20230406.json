@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil émet, à bulletin secret, un avis favorable à la demande de renouvellement et d’extension de l’exploitation des Carrières de Savy.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 5
     }
   ],

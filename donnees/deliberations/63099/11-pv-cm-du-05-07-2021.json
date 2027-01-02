@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la création d’un marché communal hebdomadaire et autorise le maire à en définir par arrêté les modalités d’organisation et le règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande d’autorisation présentée par la société GROUPE BACACIER pour exploiter des ateliers sur la commune de Riom.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 6
     }
   ],

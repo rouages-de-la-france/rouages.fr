@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d’un géomètre pour le relevé du bâtiment de la maison intergénérationnelle, pour 2 500 € HT soit 3 000 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5
     },
     {

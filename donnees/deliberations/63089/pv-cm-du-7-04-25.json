@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2024 de la commune, avec un excédent global de clôture de 231 023.22 € en fonctionnement et de 3 376.60 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2024 du budget annexe Energies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

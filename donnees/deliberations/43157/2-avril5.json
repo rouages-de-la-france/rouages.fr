@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'enveloppe annuelle 2017 destinée aux organismes de gestion de l'enseignement catholique et les avenants à la convention de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -276,7 +280,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2016 du budget de la ville, le maire ayant quitté la séance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        4,
+        null
+      ],
       "page": 10
     },
     {
@@ -384,7 +392,11 @@
       "famille": 6,
       "resume": "Le conseil adopte par chapitre le budget primitif 2017 du budget principal de la ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 13
     }
   ],

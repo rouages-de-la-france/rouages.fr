@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil adopte un avis sur la demande d'autorisation environnementale déposée par la société FAREVA LA VALLEE, dans le cadre de l'enquête publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil soutient le projet de parc solaire de la société ENOVA ENERGIE, de 4 114 panneaux sur environ 1,8 Ha de terrains privés au lieu-dit « Le Grand Champ ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 5
     },
     {

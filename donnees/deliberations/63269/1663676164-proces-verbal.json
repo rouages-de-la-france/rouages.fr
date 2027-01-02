@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le taux de la taxe d'aménagement est fixé à 5 % à compter du 1er janvier 2023, au lieu de 4 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire le pouvoir d'ester en justice pour défendre la commune, sauf devant une juridiction pénale, d'agir en demande en cas d'urgence, et de fixer les honoraires des avocats, notaires, huissiers et experts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

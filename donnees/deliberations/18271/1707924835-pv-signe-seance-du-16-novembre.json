@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil accepte l'achat d'un ensemble immobilier au prix de 100 000,00 euros hors frais, pour y reloger l'Agence Postale et aménager une classe maternelle dans les locaux libérés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil donne à l'école publique de Vasselay le nom de « Groupe Scolaire Bernard LOUIS ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 5
     },
     {

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n° 2 du budget principal 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 9
     }
   ],

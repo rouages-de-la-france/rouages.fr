@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport sur le prix et la qualité du service public d'assainissement collectif et décide de le mettre en ligne sur le site des services d'eau et d'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 4
     },
     {

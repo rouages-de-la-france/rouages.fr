@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à délivrer des concessions à titre payant aux personnes domiciliées sur le territoire de la commune ou inscrites sur sa liste électorale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 2
     },
     {

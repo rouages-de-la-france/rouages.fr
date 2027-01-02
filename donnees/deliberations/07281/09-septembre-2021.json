@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 7 le nombre d'adjoints et approuve les taux d'indemnité des élus, dont 31% pour le maire, 20% pour le 1er adjoint et 18% pour les autres adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 4
     },
     {

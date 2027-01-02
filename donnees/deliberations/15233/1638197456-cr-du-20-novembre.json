@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide un tarif forfaitaire de la vaisselle de 40 € à partir de 2020 pour les locataires de la salle des fêtes, de la commune ou hors commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 2
     },
     {

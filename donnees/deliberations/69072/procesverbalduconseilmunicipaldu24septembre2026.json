@@ -78,7 +78,11 @@
       "famille": 3,
       "resume": "Le conseil remplace, au 1er octobre 2026, un poste de rédacteur principal de 2ème classe par un poste d'adjoint administratif à temps complet ouvert à tous les grades.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 18
     }
   ],

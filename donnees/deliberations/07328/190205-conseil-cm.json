@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour le projet photovoltaïque de la société Eléments, sur une vingtaine d’hectares.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la réfection d’une petite portion supplémentaire du soutènement du chemin du Frigoulet, pour un coût de 1 173 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     },
     {

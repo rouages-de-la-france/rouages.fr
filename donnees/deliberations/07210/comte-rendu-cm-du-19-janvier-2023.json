@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil approuve les résultats de l'enquête publique afin que la CCBA puisse soumettre au conseil communautaire l'approbation du PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

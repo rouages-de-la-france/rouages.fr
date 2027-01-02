@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte de gestion 2021 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2021 de la commune, dont le résultat définitif est de 99 057.06 en fonctionnement et de 146 103.05 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement de la commune, de 99 057.06, à l'excédent reporté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2020 du lotissement communal, équilibré à 69 159.00 € en investissement et à 35 536.00 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -82,7 +86,11 @@
       "famille": 2,
       "resume": "Le conseil loue la salle E.R.A et la salle d'évolution de l'école maternelle à l'association Energie Yoga au tarif horaire de 4.80 €, avec trois occupations gratuites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -91,7 +99,11 @@
       "famille": 2,
       "resume": "Le conseil loue la salle E.R.A à l'association Créa'Dance pour l'année scolaire 2020-2021 au tarif horaire de 4.80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

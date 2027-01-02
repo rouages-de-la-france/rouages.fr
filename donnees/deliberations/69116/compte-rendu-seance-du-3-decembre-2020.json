@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d'investissement avant le vote du budget primitif 2021, dans la limite du quart des crédits inscrits au budget 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec Dardilly pour l'usage de ses terrains de football par le FC Limonest Saint Didier, contre une participation de 4000 € de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 12
     },
     {

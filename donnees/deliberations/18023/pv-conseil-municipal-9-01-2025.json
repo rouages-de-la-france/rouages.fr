@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve un don de 500 € à la Protection civile pour soutenir les victimes du cyclone CHIDO à Mayotte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe sur la vacance des locaux d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la pose d'un grillage autour de l'espace de jeux et retient le devis de Districlos Auvergne pour 1 349,93 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

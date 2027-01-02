@@ -33,7 +33,11 @@
       "famille": 8,
       "resume": "Le conseil autorise le jumelage de la commune avec la ville d’Oleggio Castello en Italie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil accepte les conditions d’utilisation des véhicules communaux, réservés aux besoins de service des agents et des élus, un minibus pouvant être mis à la disposition des associations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +59,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 5
     },
     {

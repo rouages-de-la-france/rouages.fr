@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’évaluation à 146 700 € des charges transférées liées à la compétence tourisme exercée par Néris-les-Bains.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -114,7 +118,11 @@
       "famille": 4,
       "resume": "Le conseil déclare son opposition au projet de réorganisation de la Direction Départementale des Finances Publiques et demande le maintien des trésoreries et des services des impôts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

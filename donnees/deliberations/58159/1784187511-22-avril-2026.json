@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil augmente, à la majorité des présents, les tarifs de location de la salle des fêtes : habitants 165 € l’été et 200 € l’hiver, non habitants 330 € l’été et 360 € l’hiver.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 2
     },
     {

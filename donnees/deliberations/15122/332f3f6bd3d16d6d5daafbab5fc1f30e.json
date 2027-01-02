@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l’indice 1015, à 45.13 % pour le maire, 15.43% pour les 5 adjoints et 3.86% pour les 5 conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 5
     },
     {

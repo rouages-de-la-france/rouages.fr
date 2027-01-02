@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit les taux de 2021 : taxe foncière bâtie 35 % et taxe foncière non bâtie 75 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        null
+      ],
       "page": 2
     },
     {

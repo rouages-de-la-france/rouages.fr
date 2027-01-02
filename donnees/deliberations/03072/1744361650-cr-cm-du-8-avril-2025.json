@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Délibère contre la demande d'implantation d'un parc éolien sur les communes de Saint-Vitte et d'Epineuil-le-Fleuriel, dans le Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

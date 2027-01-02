@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2013 à 6.21 % pour la taxe d'habitation, 15.05 % pour le foncier bâti et 37.51 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -73,7 +73,11 @@
       "famille": 5,
       "resume": "Le conseil valide la convention de mise à disposition des agents de police municipale de Tassin-la-Demi-Lune au bénéfice de Charbonnières-les-Bains, pour sécuriser les abords du lycée Blaise Pascal, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 23
     },
     {

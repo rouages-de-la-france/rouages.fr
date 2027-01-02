@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "La commune fait apparaître sur les factures d'assainissement collectif la redevance pour modernisation des réseaux de collecte, de 0.17 € par m3 d'eau consommée pour 2009.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil délibère pour la mise en place d'un abribus à Nervieux et l'approbation du contrat de mise à disposition correspondant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 2
     },
     {

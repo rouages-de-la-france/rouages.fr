@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la charte du Parc Naturel Régional du Pilat 2026-2041, ce qui vaut renouvellement de l'adhésion au Syndicat mixte du Parc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 4
     },
     {

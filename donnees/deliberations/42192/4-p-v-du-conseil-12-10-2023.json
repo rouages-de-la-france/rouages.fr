@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la destruction par des tirs des pigeons de clocher, le piégeage ayant montré ses limites ; un arrêté sera pris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

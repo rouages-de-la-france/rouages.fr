@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil décide de recourir à des emplois vacataires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 3
     },
     {

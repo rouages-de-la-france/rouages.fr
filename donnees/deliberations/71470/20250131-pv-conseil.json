@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide de supprimer le solaire photovoltaïque au sol de la cartographie des zones d'accélération des énergies renouvelables de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil décide de garder l'exclusion de l'énergie éolienne de la cartographie des zones d'accélération des énergies renouvelables, la commune étant en zone NATURA 2000.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 4
     },
     {

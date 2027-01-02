@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les statuts de la communauté de communes du Clunisois, qui l'habilitent à préparer, passer et exécuter des marchés publics pour ses communes membres groupées ; la voix du maire est prépondérante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 4
     },
     {

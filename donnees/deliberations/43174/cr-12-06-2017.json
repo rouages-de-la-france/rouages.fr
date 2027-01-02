@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas mettre en place, dans l'immédiat, de mutuelle communale « santé ».",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     }
   ],

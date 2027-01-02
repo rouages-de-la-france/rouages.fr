@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 du budget principal, avec un excédent de clôture de 1 593 486.12 en fonctionnement et un déficit de 1 112 959.62 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        4,
+        null
+      ],
       "page": 5
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 du budget annexe AEP, avec un résultat de clôture de 35 641.04 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        4,
+        null
+      ],
       "page": 5
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 du budget annexe assainissement, avec un résultat de clôture de 634 594.31 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        4,
+        null
+      ],
       "page": 5
     },
     {
@@ -136,7 +152,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2026 de la commune, équilibré à 5 802 500.00 € en fonctionnement et 4 511 500.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 8
     },
     {
@@ -145,7 +165,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2026 AEP, équilibré à 173 500.00 € en fonctionnement et 141 300.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 8
     },
     {
@@ -154,7 +178,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2026 assainissement, équilibré à 429 000.00 € en fonctionnement et 652 000.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 8
     },
     {

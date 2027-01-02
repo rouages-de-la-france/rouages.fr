@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l'indemnité des quatre adjoints à 10,7 % de l'indice brut terminal de la fonction publique, soit 416,17 € brut par mois, à compter du 25 mai 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 4
     },
     {

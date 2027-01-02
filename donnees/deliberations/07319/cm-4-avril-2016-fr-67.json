@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 4 % le taux de la taxe d'habitation pour 2016, porté à 13,46 %, les deux autres taux restant inchangés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        5,
+        null
+      ],
       "page": 29
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2016 de la commune, équilibré à 8 946 769,00 € et, pour les projets en cours et prévus, à 3 105 349,59 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        5,
+        null
+      ],
       "page": 30
     },
     {

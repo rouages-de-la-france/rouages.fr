@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil décide l'interdiction totale du stationnement sur la place Saint-Hugues du 1er juillet au 31 août.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

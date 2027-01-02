@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil décide de diminuer de moitié la somme allouée à l'association L'Arche de Manu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 2
     },
     {

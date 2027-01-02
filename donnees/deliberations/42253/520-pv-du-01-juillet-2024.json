@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la charte de Roannais Agglomération pour la dotation à l'investissement communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 5
     },
     {

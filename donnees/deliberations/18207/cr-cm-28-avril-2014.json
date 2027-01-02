@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avenant à la convention signée avec l'ACEP qui ramène la subvention de 34 000€ à 24 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil ramène de 600€ à 550€ la subvention exceptionnelle au Comité de jumelage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 4
     },
     {

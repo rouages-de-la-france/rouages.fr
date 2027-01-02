@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2023 de la commune, équilibré à 787738.46€ en fonctionnement et à 1041436.35 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {

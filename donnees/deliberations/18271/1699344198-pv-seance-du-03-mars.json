@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 5,
       "resume": "Le conseil renouvelle la convention avec la Société Berrichonne de Protection des Animaux pour la mise en fourrière des chiens errants, contre un versement de 0,45 € par habitant pour l'année 2023, soit 690,75 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 5
     },
     {

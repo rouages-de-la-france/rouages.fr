@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2016 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 5
     },
     {

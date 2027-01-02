@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre d'OVH à 4,99 € HT par mois pour le site internet de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

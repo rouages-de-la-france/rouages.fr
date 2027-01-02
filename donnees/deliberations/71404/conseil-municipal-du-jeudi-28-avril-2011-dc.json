@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux : taxe d'habitation 10,50 %, taxe foncière sur le bâti 15,00 %, taxe foncière sur le non-bâti 32,50 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif assainissement 2011, équilibré à 97 955,74 euros en exploitation et 184 191,02 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil annule la délibération n°8 du 23 février 2011, accepte le nouveau plan de financement du restaurant scolaire, de 497 761 € HT, et sollicite une subvention de l'État au titre de la DETR 2011 et de l'Europe au titre du FEADER 2011.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

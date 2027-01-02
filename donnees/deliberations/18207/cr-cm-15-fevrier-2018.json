@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander au conseil départemental 30 365.00 € pour un système de vidéoprotection de 75 914.12 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 5
     },
     {

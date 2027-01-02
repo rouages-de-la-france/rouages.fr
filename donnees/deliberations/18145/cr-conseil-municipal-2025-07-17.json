@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la nouvelle convention avec la CCTHB à compter du 1er juillet 2025, pour un an reconductible tacitement, avec un montant de référence de 110 € par acte, une part fixe de 1,20 € par habitant et une participation exceptionnelle forfaitaire de 252 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        2,
+        null
+      ],
       "page": 2
     },
     {

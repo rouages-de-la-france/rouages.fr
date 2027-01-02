@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une nouvelle grille tarifaire des salles communales au 1er janvier 2024 et la gratuité pour 2 utilisations par salle pour les associations communales, applicable au 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 6
     },
     {

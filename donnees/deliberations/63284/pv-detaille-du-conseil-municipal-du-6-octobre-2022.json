@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à cinq dérogations au repos dominical en 2023 : le 15 janvier et les 3, 10, 17 et 24 décembre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 6
     },
     {

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 300 € à l'association, dans le cadre de sa création.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 6
     },
     {

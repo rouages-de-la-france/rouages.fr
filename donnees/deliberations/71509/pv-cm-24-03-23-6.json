@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux d’imposition de 2022 en 2023, soit 36.55 % pour la taxe foncière (bâti), 42.14 % pour la taxe foncière (non bâti) et 10.64 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +95,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 3
     },
     {

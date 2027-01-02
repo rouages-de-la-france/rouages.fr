@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une convention avec l'association « Les Chats Libres du Cher » pour la gestion des chats errants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

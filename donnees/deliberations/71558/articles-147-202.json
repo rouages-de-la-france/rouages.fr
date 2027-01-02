@@ -69,7 +69,11 @@
       "famille": 3,
       "resume": "Le conseil municipal valide la prime du pouvoir d’achat, au montant maximum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

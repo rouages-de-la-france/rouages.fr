@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient deux entreprises pour la création d’un local technique communal, pour 61 042,24 € HT (lot n°1) et 82 362,56 € HT (lot n°2), soit un montant total de 143 404,80 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {

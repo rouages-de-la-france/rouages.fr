@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accorde au comité des fêtes une subvention exceptionnelle de 2 000 € pour le feu d'artifice.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        3
+      ],
       "page": 1
     },
     {

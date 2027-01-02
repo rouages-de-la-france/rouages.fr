@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi d'agent recenseur non titulaire, à temps non complet, du 04 janvier au 18 février 2023, avec un forfait net de 726 €, 50 € pour la formation et 100 € pour les frais liés au transport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

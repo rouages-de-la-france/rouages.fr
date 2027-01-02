@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce pour que les travaux de démolition d'un mur qui délimitait un silo soient effectués par l'association et les gravats évacués par ses membres ; la place gagnée ne sera pas à utiliser pour le stationnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

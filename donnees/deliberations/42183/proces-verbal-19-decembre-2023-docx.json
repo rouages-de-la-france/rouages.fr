@@ -375,7 +375,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de 3 ans avec LOIRE HABITAT pour le dispositif « Tranquillité et Médiation », soutenu par une subvention annuelle de 14 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 28
     },
     {

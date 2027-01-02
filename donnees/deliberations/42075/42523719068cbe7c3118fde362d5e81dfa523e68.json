@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la rétrocession à la commune, puis à LFA, de certains lots des lotissements Les Charmilles, les Muriers et Le clos Pelot, pour un coût total d’environ 2 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

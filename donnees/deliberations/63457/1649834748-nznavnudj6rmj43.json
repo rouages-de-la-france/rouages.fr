@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 11
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avant-projet d'alimentation BT Z.A.C. des Meules, confié au S.I.E.G. du Puy-de-Dôme, et fixe la participation de la commune à 3 050,00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 12
     },
     {

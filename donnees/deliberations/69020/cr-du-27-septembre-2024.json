@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil valide les garanties de la convention de participation prévoyance conclue avec la MNT au 1er janvier 2025, avec une participation de la commune fixée à 12 € par agent et par mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {

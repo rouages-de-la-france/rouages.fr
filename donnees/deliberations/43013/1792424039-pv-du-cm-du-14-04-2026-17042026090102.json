@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 50 € le tarif de la location de la salle de Lachaud aux associations de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 250 € le tarif de la location de la salle de Lachaud aux associations hors commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {

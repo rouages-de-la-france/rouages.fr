@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la création du poste à compter du 1er octobre 2021, pour l'avancement de grade d'un agent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

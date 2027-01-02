@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil choisit la livraison des repas aux enfants de l'école par le laboratoire de Salornay, plutôt que leur restauration à l'hôpital local de La Guiche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil décide de ne pas mettre en place le forfait mobilités durables pour les agents communaux.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        12,
+        null
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        6
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la majoration de 1,25% des heures de nuit réalisées avant 7h par les services techniques, pour la seule période d’astreinte hivernale.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 7
     },
     {

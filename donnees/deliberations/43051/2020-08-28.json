@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des ajustements du budget principal de la commune, la pandémie ayant impacté les prévisions arrêtées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à souscrire un emprunt à long terme à hauteur maximale de 1 344 000€ pour refinancer plusieurs emprunts à court terme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 4
     },
     {

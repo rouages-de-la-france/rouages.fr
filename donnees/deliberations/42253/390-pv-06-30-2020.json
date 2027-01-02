@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil vote pour 2020 des taux inchangés de 15.70 % pour la taxe foncière bâti et de 35.79 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

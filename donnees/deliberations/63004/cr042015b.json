@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la mise en vente du bâtiment au prix de 25 000 € à débattre et les diagnostics immobiliers nécessaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil vote un virement de crédits de 50.00 € du chapitre des charges à caractère général vers celui des charges financières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        null
+      ],
       "page": 4
     }
   ],

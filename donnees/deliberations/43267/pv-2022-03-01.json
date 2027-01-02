@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement de la cotisation à l'office de tourisme de l'agglomération du Puy.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'Amicale Laïque une subvention de 950 €, soit 50 € par élève, pour financer le voyage scolaire des élèves de CM1 et CM2 de l'école Louis Jouvet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {

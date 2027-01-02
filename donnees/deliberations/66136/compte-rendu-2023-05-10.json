@@ -127,7 +127,11 @@
       "famille": 1,
       "resume": "Le conseil accepte la création gracieuse d'un lexique architectural pour le quartier Saint-Jacques par la Table Ronde de l'Architecture et approuve la convention, la Ville prenant en charge l'hébergement, le transport et les repas de l'équipe pour 2 302,58 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 29
     },
     {

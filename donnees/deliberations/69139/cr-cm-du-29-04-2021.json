@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil approuve une révision simplifiée du PLU dans les zones A et N, pour faciliter des projets de professionnels et de particuliers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux d’imposition pour 2026 : foncier bâti 29,28 %, foncier non bâti 25,44 %, taxe d’habitation des maisons secondaires 8,79 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022 du Budget Lotissement, de 231 852 € en fonctionnement et de 252 919,34 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 11
     },
     {

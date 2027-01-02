@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avant-projet d'aménagement du dernier tronçon de la RD305, avenue des Marronniers, qui s'élève à 635 700€ HT, et autorise le maire à solliciter une subvention maximum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avant-projet d'aménagement de la RD103 devant l'ancien tribunal (plateau traversant, trois passages piétons, trottoir), qui s'élève à 148 000 € HT, et autorise le maire à solliciter une subvention maximum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

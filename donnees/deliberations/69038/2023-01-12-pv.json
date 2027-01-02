@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le maire est autorisé à mandater le maître d’œuvre AC2SPORT pour préparer le dossier de consultation des entreprises et à lancer la consultation pour la transformation du terrain de football en terrain synthétique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

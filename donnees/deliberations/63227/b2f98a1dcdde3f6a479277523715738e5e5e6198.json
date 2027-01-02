@@ -87,7 +87,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion demandant le maintien des moyens des Missions Locales et des dispositifs d’insertion des jeunes dans le projet de loi de finances 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        11
+      ],
       "page": 9
     }
   ],

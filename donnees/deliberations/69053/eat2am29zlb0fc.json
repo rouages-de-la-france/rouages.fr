@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil choisit de lancer une négociation avec les trois entreprises candidates pour obtenir de meilleurs prix sur le marché de l’aire de loisirs, estimé à 344 814 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 1
     },
     {

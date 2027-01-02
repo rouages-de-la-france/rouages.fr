@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote la demande de subventions à la Région et à l’agence de l’eau pour un revêtement drainant dans la cour de l’école publique, d’un montant de 23850€ HT, et pour la sécurisation de l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 2
     },
     {

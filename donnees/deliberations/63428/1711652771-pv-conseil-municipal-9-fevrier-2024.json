@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas donner suite à la proposition de la communauté de communes Pays de Saint-Eloy de poser des panneaux photovoltaïques sur la mairie et la salle des fêtes.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        6,
+        null
+      ],
       "page": 2
     },
     {

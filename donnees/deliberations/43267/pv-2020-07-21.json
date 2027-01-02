@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif général 2020, qui s’établit à 1 829 226 € en fonctionnement et à 1 558 715 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {

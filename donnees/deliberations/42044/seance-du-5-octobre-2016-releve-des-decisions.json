@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve une décision modificative n°2 au budget primitif 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 3
     },
     {

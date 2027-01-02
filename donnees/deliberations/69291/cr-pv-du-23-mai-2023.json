@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la précédente délibération sur les délégations accordées au maire et lui délègue, pour la durée de son mandat, 29 attributions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le nouveau règlement intérieur des activités périscolaires, avec notamment une pénalité de retard de 10 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {

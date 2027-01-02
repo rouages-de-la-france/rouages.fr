@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil décide l’implantation d’une borne de recharge pour véhicule électrique au parking de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

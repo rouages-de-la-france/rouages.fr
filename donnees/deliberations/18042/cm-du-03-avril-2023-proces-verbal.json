@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil accepte le devis de 11 082 € HT de l'entreprise « Terrassement de Chalais » pour la réfection du chemin des Argentières, sous réserve de la réception d'un devis moins disant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 4
     },
     {

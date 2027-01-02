@@ -100,7 +100,11 @@
       "famille": 0,
       "resume": "Le conseil choisit la société Val’alu, pour 4000 € TTC, pour l’installation de 4 volets roulants solaires à la salle pour tous.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {

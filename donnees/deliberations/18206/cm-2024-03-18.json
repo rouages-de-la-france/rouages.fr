@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention de 380,09 € à la crèche associative « Haut comme 3 Pommes », située à Saint Martin d'Auxigny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 7
     },
     {

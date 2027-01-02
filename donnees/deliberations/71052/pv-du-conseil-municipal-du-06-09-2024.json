@@ -73,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le maintien de l'affouage 2024/2025 au prix de 30 € et de 12 € par moule, et la mise en place d'un affouage façonné à 37 € le stère, de 4 à 30 stères.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

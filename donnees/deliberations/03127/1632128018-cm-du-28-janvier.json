@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil adopte le tableau des effectifs actualisé qui prend effet le 1er mars 2019, avec un poste d'agent technique polyvalent à 30 h.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 1
     },
     {

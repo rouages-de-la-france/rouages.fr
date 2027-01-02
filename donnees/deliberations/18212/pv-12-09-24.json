@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Donne un avis favorable, au titre de l'évaluation environnementale, au projet de centrale photovoltaïque au sol de 5MWc présenté par la société WPD Solar France et sa filiale sur les parcelles ZH 17 et ZH 18.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

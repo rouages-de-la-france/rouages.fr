@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les statuts votés par le conseil communautaire le 18/01/2021, qui ajoutent la compétence d’autorité organisatrice de la mobilité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -113,7 +117,11 @@
       "famille": 0,
       "resume": "Le conseil valide les avenants n° 2 et 3 avec une entreprise de travaux, qui portent le marché de 31 903.24 € à 43 970.94 € H.T., et autorise la maire à les signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 11
     },
     {
@@ -122,7 +130,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le tableau des effectifs modifié, avec des suppressions de postes après mutations, retraites et changements de durée de travail, et des créations de postes pour remplacer le responsable du Centre social.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

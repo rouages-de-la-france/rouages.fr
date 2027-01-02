@@ -100,7 +100,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de l’entreprise M2D pour la fabrication d’étagères de la bibliothèque, pour un montant de 962 € HT soit 1 152 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 5
     },
     {

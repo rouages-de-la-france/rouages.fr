@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil subordonne l'aide aux façades à une demande de travaux préalable et à l'accord des BF et de la DDT, et l'attribue par ordre de présentation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {

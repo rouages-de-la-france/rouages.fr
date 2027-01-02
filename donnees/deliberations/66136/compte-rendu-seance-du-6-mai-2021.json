@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil fixe la vacation par tour de scrutin à 300 € pour la présidence ou le secrétariat d'un bureau de vote et à 200 € pour la vice-présidence.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 14
     },
     {
@@ -168,7 +172,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 15.800 € à l'association Les Francas pour un centre de loisirs en 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        54,
+        null,
+        1
+      ],
       "page": 31
     },
     {
@@ -294,7 +302,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        12,
+        null
+      ],
       "page": 41
     },
     {
@@ -438,7 +450,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition à la SA Keolis de parcelles de 7.856 m² boulevard Saint Assiscle au prix de 1.700.000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 53
     },
     {

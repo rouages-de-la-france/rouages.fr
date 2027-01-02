@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le nouveau règlement intérieur des activités périscolaires à compter du 1er janvier 2025, qui prévoit de facturer 15 euros le repas des enfants sans réservation au restaurant scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les nouveaux tarifs des activités périscolaires applicables à compter du 1er janvier 2025 et abroge ceux de 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 6
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les prix de location des tables, des chaises, de la vaisselle et des couverts, gratuits pour les associations de la commune ; la vaisselle complète de 1 à 50 unités coûte 35,00 € aux résidents et 70,00 € aux autres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 290 € plus 85 € de charges par mois le prix des gîtes loués à l'année, à compter des prochaines locations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {

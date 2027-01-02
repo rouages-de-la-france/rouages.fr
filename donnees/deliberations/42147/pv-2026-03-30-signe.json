@@ -232,7 +232,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 30
     },
     {

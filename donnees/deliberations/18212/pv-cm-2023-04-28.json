@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide l’élection d’un nouvel adjoint, sans élections complémentaires d’un conseiller, qui prendra rang après les adjoints déjà élus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

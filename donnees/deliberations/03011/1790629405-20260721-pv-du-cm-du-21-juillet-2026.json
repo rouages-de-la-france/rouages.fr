@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce pour la construction et l'exploitation d'un parc agrivoltaïque par la société Light Source France Development SAS ; un conseiller concerné par le projet ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 11
     },
     {

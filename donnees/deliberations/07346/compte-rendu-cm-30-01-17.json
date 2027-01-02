@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la Communauté de Communes « du Rhône aux Gorges de l'Ardèche », en application de la loi n° 2015-991 du 7 août 2015 (NOTRe).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre 97 000 € de crédits d'investissement avant le vote du budget primitif 2017, dont 60 000 € pour les travaux de voirie et 29 000 € pour les travaux de bâtiments.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre 2 770 € TTC de crédits d'investissement au budget assainissement pour des travaux de réseaux, avant le vote du budget primitif 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 2
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Pour un projet de 241 000 € HT, le conseil sollicite le Conseil Général du Cantal : 14 000.00 et 2 000.00 au titre du FEC et 7 500.00 au titre des amendes de police.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 2
     },
     {

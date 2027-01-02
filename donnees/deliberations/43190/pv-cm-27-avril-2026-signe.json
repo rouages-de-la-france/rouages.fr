@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de centrale solaire au sol, sous réserve que le porteur de projet fasse preuve de réactivité en cas de signalement de phénomènes d’éblouissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 4
     },
     {

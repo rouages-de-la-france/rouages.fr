@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente au groupe ATRIUM des tènements immobiliers cadastrés B 1616 et B 1617, qui comprennent deux maisons, au prix de 425 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 3
     },
     {

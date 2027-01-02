@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions 2026 aux associations, pour un total de 3800 €, dont 750.00 € à Mesves Anim'.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 5
     },
     {

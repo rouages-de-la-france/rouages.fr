@@ -150,7 +150,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas poursuivre le projet d'installation d'une antenne New Deal à Chezenas.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        16,
+        null
+      ],
       "page": 6
     }
   ],

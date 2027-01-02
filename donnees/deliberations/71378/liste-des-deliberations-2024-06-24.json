@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention exceptionnelle de 300 € à l'association « Confrérie Rubiliaco Vinorum de Rully » au titre de l'année 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 6
     },
     {

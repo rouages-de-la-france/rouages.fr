@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil arrête le montant prévisionnel des travaux à 350 000.00€ HT et le coût global de l’opération à 441 200 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        9
+      ],
       "page": 7
     },
     {

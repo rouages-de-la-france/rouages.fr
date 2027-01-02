@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’avenant qui autorise l’Agence Technique Départementale à partager avec ses partenaires les données cartographiques dont la commune est propriétaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 2
     },
     {

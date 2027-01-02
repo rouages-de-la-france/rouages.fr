@@ -85,7 +85,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2016 de la commune ; le maire ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        null
+      ],
       "page": 3,
       "seance": "2017-03-02"
     },
@@ -115,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le Débat d’Orientations Budgétaires pour 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 3,
       "seance": "2017-03-02"
     },
@@ -165,7 +173,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les dépenses de fonctionnement du budget principal 2017, hors article 6574 ; la section de fonctionnement s’élève à 6.339.594,34 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 5,
       "seance": "2017-03-22"
     },
@@ -195,7 +207,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les dépenses d’investissement du budget principal 2017 ; la section d’investissement s’élève à 8.291.000,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 5,
       "seance": "2017-03-22"
     },
@@ -245,7 +261,11 @@
       "famille": 6,
       "resume": "Le conseil décide de fiscaliser la totalité des charges 2017 du syndicat intercommunal SYDER.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 6,
       "seance": "2017-03-22"
     },
@@ -255,7 +275,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction du maire et des adjoints au taux maximal, en référence à l’indice brut terminal de la fonction publique, à compter du 1er janvier 2017 ; elles suivront les revalorisations du point d’indice.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 6,
       "seance": "2017-03-22"
     },
@@ -605,7 +629,11 @@
       "famille": 2,
       "resume": "Le conseil valide la convention d’occupation du domaine public avec la société « PLACES OF EVENTS », pour exploiter le « château de Rajat », à compter du 1er janvier 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 18,
       "seance": "2017-09-28"
     },
@@ -705,7 +733,11 @@
       "famille": 4,
       "resume": "Le conseil valide le projet de mutualisation et autorise le maire à signer la convention avec la CCEL pour la création d’un service mutualisé ressources humaines au 1er Janvier 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 21,
       "seance": "2017-12-06"
     },
@@ -745,7 +777,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande de la société « SORETEL » de réaliser une installation de stockage de déchets inertes au lieu-dit « Les Brosses ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 22,
       "seance": "2017-12-06"
     }

@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la maire à engager la procédure de reprise par la commune de la totalité des biens de sections.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

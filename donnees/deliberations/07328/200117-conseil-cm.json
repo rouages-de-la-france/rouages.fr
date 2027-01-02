@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de convention avec l’association des Amis du musée médiéval pour la garde et la gestion de la billetterie du musée, le prix des entrées (3 €) étant versé à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {

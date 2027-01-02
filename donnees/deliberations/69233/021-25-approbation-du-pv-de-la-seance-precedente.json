@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 31 mars 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1,
       "seance": "2025-06-16"
     },
@@ -25,7 +29,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte du compte de gestion établi par la trésorière principale pour l'exercice 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3,
       "seance": "2025-03-31"
     },
@@ -35,7 +43,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2024, avec un excédent de fonctionnement de 356 595,84 €, un déficit d'investissement de 47 579,99 € et un résultat cumulé de 309 015,85 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 4,
       "seance": "2025-03-31"
     },
@@ -55,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025, équilibré à 1 173 815,85 € en fonctionnement et 530 347,97 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 6,
       "seance": "2025-03-31"
     },
@@ -65,7 +81,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à procéder à des virements de crédits de chapitre à chapitre, hors dépenses de personnel, dans la limite de 7,5 % des dépenses réelles de chacune des sections.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 7,
       "seance": "2025-03-31"
     },
@@ -75,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2025 : taxe foncière sur propriétés bâties 33 %, sur propriétés non bâties 34,86 %, taxe d'habitation sur les résidences secondaires 11,80 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 8,
       "seance": "2025-03-31"
     },
@@ -95,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2025 hors Saint Romain en Fête, dont 127 000,00 € pour la DSP Léo Lagrange, 7 281,00 € à l'ASI, 5 000,00 € au centre communal d'action sociale et 3 080,00 € à la caisse des écoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 9,
       "seance": "2025-03-31"
     },

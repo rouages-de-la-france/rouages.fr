@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 400,00 € à CASTEL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions au COFeP : 500,00 € et 400,00 € pour Noël.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -96,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 300 € à Cervon Patrimoine, en attente de l'AG.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 6
     },
     {

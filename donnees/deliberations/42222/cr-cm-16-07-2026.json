@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs 2027 de location des salles municipales, avec une augmentation de 1%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 5
     },
     {

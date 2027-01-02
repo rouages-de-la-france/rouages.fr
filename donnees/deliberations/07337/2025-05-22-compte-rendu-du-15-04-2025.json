@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil relève de 1,5 % les taux de la taxe foncière sur les propriétés bâties et de la taxe d'habitation ; les taux 2025 sont de 37.66 % sur le bâti et de 76.51 % sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        6,
+        null
+      ],
       "page": 6
     },
     {

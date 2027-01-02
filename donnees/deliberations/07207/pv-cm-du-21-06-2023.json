@@ -181,7 +181,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’ajout d’une caméra (306,25 € HT) au système filaire de la mairie, proposé par l’entreprise ADS Protection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        null
+      ],
       "page": 17
     },
     {

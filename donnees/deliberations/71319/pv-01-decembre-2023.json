@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 300 € à la MARPA de Simard.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 100€ à la fédération des restaurants scolaires de Saône et Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     },
     {

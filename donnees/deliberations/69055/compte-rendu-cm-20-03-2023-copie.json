@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'attribution des lots 1 (aménagements extérieurs) et 2 (espaces verts) aux entreprises classées premières par la commission d'appel d'offres, pour un montant total de 385 323.48 € HT, et autorise le maire à signer les marchés de travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

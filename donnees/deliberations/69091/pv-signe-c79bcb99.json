@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 13
     },
     {
@@ -298,7 +302,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l’adhésion à la convention avec le service de médecine statutaire et de contrôle du CDG 69, pour une participation annuelle estimée à 2 400 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        2
+      ],
       "page": 77
     },
     {

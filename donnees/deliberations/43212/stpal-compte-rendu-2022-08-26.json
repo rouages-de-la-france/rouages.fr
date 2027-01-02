@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la réalisation des démarches administratives de l'adressage auprès des services du cadastre et des impôts fonciers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 1
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande d’une subvention DETR de 8 730,52 euros, soit 45 % d’une dépense de 19 401,15 euros HT, pour six caméras de vidéosurveillance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {

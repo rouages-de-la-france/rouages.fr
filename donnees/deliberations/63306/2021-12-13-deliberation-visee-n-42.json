@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la signature de l'avenant avec Géoval pour un montant supplémentaire de 5 200 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la dissolution du budget annexe « Atelier Relais » à la fin de l'exercice 2022 et sa réintégration dans le budget principal à compter du 1er janvier 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 4,
       "resume": "Le conseil valide la motion contre la modification des critères de calcul de la contribution annuelle des communes adhérentes au SIRB.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +99,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature avec l'EPF des conventions de portage et de gardiennage relatives à l'Auberge Le St Georges, parcelle BK n° 350.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -96,7 +112,11 @@
       "famille": 1,
       "resume": "Le conseil prescrit la révision du PLU sur l'intégralité du territoire et fixe les objectifs et les modalités de la concertation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 6
     },
     {
@@ -118,7 +138,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander à la Région Auvergne Rhône Alpes la subvention « Aménager un premier ou dernier commerce en milieu rural ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

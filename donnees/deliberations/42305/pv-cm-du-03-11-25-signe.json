@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil approuve une modification de 4 765,18 € HT, qui porte le marché du lot n° 5 à 231 009,76 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 15
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative qui ajuste le budget 2025 par des réajustements et de nouvelles inscriptions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 21
     },
     {

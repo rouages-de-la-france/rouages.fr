@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil municipal fixe les taux d'imposition à 33.28 % pour le foncier bâti et à 34.36 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 10
     },
     {

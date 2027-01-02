@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la signature de la convention avec la Fondation 30 millions d'amis et l'attribution d'un montant de 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 2
     },
     {

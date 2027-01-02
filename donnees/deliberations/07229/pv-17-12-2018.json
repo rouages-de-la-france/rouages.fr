@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’avant-projet sommaire d’un Club House, d’un montant de 159 000 € H. T., et autorise le maire à solliciter l’Etat (DETR et DSIL 2019), le Département, le CNDS et la Fédération Française de Football.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 3
     },
     {

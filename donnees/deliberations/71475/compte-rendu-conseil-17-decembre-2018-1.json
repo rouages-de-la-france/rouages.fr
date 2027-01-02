@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les nouvelles modalités de tarification des Accueils de Loisirs Sans Hébergement selon le quotient familial, avec un forfait semaine, à compter du 07/01/2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil procède à un mouvement budgétaire de 50.00 des dépenses imprévues vers les dépôts et cautionnements reçus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 6
     }
   ],

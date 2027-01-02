@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'admission en non-valeur proposée par la Trésorerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention avec le centre socio-culturel Le Palabre, qui engage la commune à verser 23 € par jour par enfant pour les vacances scolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

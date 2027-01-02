@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la mise en place du projet de vidéoprotection sur la commune et la proposition d'équiper les sites stratégiques du territoire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'opération, d'un total de 78 000 € HT, et sollicite des subventions de l'Etat, de 31 200 €, et de la Région, de 23 400 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

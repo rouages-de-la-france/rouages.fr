@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à encaisser 10 % des recettes d'un spectacle, soit 31 €, pour les frais d'occupation de la salle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

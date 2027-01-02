@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la redevance d'assainissement à partir du 1er janvier 2027 à 45 € de part fixe annuelle et 2,50 € par m³ consommé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

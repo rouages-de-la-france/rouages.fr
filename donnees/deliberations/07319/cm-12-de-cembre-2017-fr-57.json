@@ -96,7 +96,11 @@
       "famille": 5,
       "resume": "Le conseil fixe les dérogations au repos dominical aux dimanches 1er juillet et 9, 16, 23 et 30 décembre 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 9
     },
     {

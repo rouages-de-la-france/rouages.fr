@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2017, équilibré à 1 705 401.56 € en fonctionnement et à 783 651.50 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux en 2017 : 21 80 % pour la taxe d'habitation, 10.49 % pour la taxe foncière sur le bâti et 27.25 % sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil confirme la participation de la commune à la politique biodiversité de la communauté de communes, à hauteur de 1 500 € par an pendant quatre ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil apporte 1 500 € pour 2027 mais refuse la convention financière 2027-2030, dont le montant serait fixé par le bureau des maires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve un virement de crédits de 20 000,00 en investissement, des frais d'études vers le remboursement de dettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 6
     },
     {

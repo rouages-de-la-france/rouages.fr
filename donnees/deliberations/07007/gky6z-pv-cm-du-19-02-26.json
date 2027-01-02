@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable à l'approbation du plan local d'urbanisme intercommunal tenant lieu de programme local de l'habitat (PLUiH) de la communauté de communes Rhône-Crussol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        4
+      ],
       "page": 4
     },
     {

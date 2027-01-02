@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une aide financière de 500 € à l'Ukraine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

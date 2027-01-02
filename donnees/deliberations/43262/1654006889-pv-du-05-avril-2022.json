@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le rachat à l’EPF-Smaf d’immeubles du secteur des Lasses, au prix de cession de 42 837.85 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 15
     },
     {
@@ -123,7 +127,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les montants actualisés à verser au syndicat pour le chemin des Grandes : 5 692.97 € pour l’éclairage public et 3 545.95 € pour l’enfouissement télécom.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 16
     }
   ],

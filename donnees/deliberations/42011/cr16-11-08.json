@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve un bail de douze ans avec TDF pour installer un site radioélectrique avec pylône sur 50 m² de la parcelle B 1013, contre un loyer de 500 € par an, plus 1500 € par an et par opérateur installé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100 € au sou des écoles de Balbigny pour le Noël des écoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -168,7 +176,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 9
     },
     {
@@ -195,7 +207,11 @@
       "famille": 8,
       "resume": "Le conseil approuve une motion de soutien au centre hospitalier de Feurs et à son comité de défense, pour le maintien de ses secteurs d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 11
     },
     {
@@ -204,7 +220,11 @@
       "famille": 7,
       "resume": "Le conseil approuve, à bulletin secret, l'installation pendant 33 jours d'une centrale d'enrobés mobile sur le site SAMRO par une entreprise titulaire du marché de voirie de la 2x2 voies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 11
     }
   ],

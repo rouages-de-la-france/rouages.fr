@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil augmente la taxe foncière sur le bâti, portée à 35 % en 2021, et garde le taux du foncier non bâti à 39,60 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5
     },
     {

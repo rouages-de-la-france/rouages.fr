@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux d'imposition pour 2020 : 19.04 pour la taxe foncière bâti et 47.11 pour la taxe foncière non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        null
+      ],
       "page": 5
     },
     {

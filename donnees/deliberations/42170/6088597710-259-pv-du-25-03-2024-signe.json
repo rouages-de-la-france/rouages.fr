@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'appliquer en 2024 les taux de 28,22 % pour la taxe foncière sur les propriétés bâties, 34,16 % pour les propriétés non bâties et 8,95 % pour la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -222,7 +226,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le retrait de la délibération n°2022-017 relative aux travaux d'éclairage public de la zone artisanale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 10
     }
   ],

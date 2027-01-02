@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil ramène à 33 € le prix de vente du m² au lotissement de Seytive.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {

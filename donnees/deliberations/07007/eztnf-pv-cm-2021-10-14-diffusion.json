@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil valide la modification des statuts de la CCRC, qui classe l’avenue Sadi Carnot (Guilherand-Granges, Soyons) parmi les voiries d’intérêt communautaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {

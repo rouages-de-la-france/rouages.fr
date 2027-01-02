@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente aux enchères de la maison du Mas-Léger.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        null
+      ],
       "page": 3
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif de la garderie à 1.00 € pour une garderie par jour et par enfant et à 1.50 € pour deux, celle de midi étant gratuite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le prix du repas à 4.50 € pour les familles de la commune et à 5.50 € pour les familles extérieures, avec une majoration en cas d'inscription tardive.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'éclairage de l'allée des Acacias confiés au SIEL-TE, de 1 846 € HT, avec une participation prévisionnelle de la commune de 830 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -51,7 +63,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'éclairage du giratoire du Cabaret de l'Ane confiés au SIEL-TE, de 9 568 € HT, avec une participation prévisionnelle de la commune de 4 305 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +76,11 @@
       "famille": 3,
       "resume": "Le conseil décide de participer à la consultation du Centre de Gestion de la Loire pour la protection sociale complémentaire prévoyance des agents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

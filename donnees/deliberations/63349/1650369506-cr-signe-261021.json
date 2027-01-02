@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil prononce le retrait de la DCM n° 2021-78, afin que la consultation du public intervienne après le 29 décembre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil valide de nouvelles conditions de mise à disposition au public du dossier de modification simplifiée n°3 du PLU, du 15 janvier 2022 au 15 février 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer les avenants n°1 aux lots 1, 2 et 3 du marché de création de cabinets médicaux : + 13 351 € HT, + 1 854.70 € HT et - 15 076.90 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la CLECT (Commission Locale d'Evaluation des Charges Transférées) du mois de septembre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +94,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 3
     }
   ],

@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil modifie les taux d'imposition et les porte en 2023 à 20.67 % pour la taxe d'habitation des résidences secondaires, 33.56 % pour la taxe foncière bâtie et 34.17% pour la taxe foncière non bâtie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -150,7 +154,11 @@
       "famille": 1,
       "resume": "Le conseil donne son accord pour que le maire dépose un avis sur le registre de l'enquête publique relative au projet de plateforme logistique VIRTUO à Vierzon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 7
     },
     {

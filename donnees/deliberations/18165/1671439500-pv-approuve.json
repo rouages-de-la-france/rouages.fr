@@ -132,7 +132,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les statuts de la SCIC du domaine de la Grande Garenne et une participation à son capital de 5 000.00 €, soit 10 parts sociales, et désigne la maire pour représenter la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 9
     },
     {

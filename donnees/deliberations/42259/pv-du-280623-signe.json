@@ -177,7 +177,11 @@
       "famille": 2,
       "resume": "Le conseil, dont l'avis est sollicité, se prononce pour une halle à structure acier avec panneaux solaires et bail emphytéotique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        1,
+        null
+      ],
       "page": 18
     }
   ],

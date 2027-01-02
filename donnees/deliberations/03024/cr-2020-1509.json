@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil décide la première étape du projet de fleurissement du bourg, avec un budget de 1 500 € pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {

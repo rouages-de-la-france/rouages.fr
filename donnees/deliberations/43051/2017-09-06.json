@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la signature d’avenants au marché de l’école élémentaire provisoire, de 4 701,30 € HT pour la plâtrerie-peinture et de 1 312,95 € HT pour les menuiseries.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -118,7 +122,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’ATSEM principal de 1re classe pour l’avancement de grade d’un agent de l’école maternelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

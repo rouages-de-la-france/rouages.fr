@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de biennale de sculpture du 24 avril au 1er mai 2022, d’un coût prévisionnel de 34 000,00 € HT, et la recherche de financements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 33
     }
   ],

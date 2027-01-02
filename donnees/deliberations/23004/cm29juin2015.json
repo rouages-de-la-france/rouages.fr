@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention d'occupation du domaine public par Phoebus Energy pour la voirie nécessaire à un éventuel parc éolien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil porte à 4,50 € les repas des adultes pour la rentrée 2015-2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {

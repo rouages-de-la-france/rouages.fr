@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil ajuste les crédits du budget principal en fonctionnement et en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 2
     },
     {

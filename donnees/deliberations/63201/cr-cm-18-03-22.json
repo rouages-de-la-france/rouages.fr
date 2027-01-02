@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente du terrain et du bâtiment de l'ancienne caserne des pompiers, en vue d'une activité commerciale, pour 6 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 3
     },
     {

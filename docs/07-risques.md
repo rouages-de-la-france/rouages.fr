@@ -905,6 +905,8 @@ caractères classique (Tesseract). Pour chaque délibération sont gardés :
   la moitié au moins de ses mots doivent s'y retrouver ;
 - le résultat du vote : unanimité, adoptée, rejetée, retirée, et les nombres de
   voix pour, contre et d'abstentions, contrôlés sur la lecture de Tesseract ;
+  un nombre que le document n'imprime pas n'est pas montré (« 40 pour, 12 contre »,
+  décision du 2 janvier 2027), et un décompte sans les voix pour est écarté ;
   quand la liste et le procès-verbal donnent des nombres différents, aucun n'est
   repris ;
 - le lien vers le PDF et sa page, sur le site de la commune.

@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’adjoint technique principal de 1ère classe au 1er novembre 2022 et supprime l’ancien poste d’adjoint technique principal de 2ème classe au 31 décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’ATSEM principal de 2ème classe de 30 heures hebdomadaires au 1er novembre 2022 et supprime l’ancien poste de 29 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les nouveaux statuts du Syndicat des Eaux du Lignon après l’intégration de la commune de Chambéon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 4,
       "resume": "Le conseil accueille favorablement la modification des statuts de la Communauté de Communes de Forez-Est, qui lui permet d’apporter son appui aux communes membres pour la passation et l’exécution de marchés publics.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le reversement à la Communauté de Communes de Forez-Est de 1% de la part communale de la taxe d’aménagement perçue à partir de l’année 2022, dans l’attente de la validation du pacte financier et fiscal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -60,7 +80,11 @@
       "famille": 7,
       "resume": "Le conseil donne tous pouvoirs au maire pour signer les documents nécessaires à la mise à disposition de la plateforme SIG de la Communauté de Communes de Forez-Est.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -69,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 4 000€ au Sou des Ecoles pour un projet cinéma à Bully du 22 au 24 février 2023, dont le coût global s’élève à 9 472€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

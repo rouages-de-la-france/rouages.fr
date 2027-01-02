@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2018, équilibré à 28 824 392,16 € en investissement et 53 111 509,80 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        13,
+        null
+      ],
       "page": 24
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux de 2017 : 19,25 % pour la taxe d’habitation, 26,19 % pour le foncier bâti et 88,51 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        5,
+        null
+      ],
       "page": 25
     },
     {
@@ -186,7 +194,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les subventions aux associations sportives et autorise le maire à signer les conventions de versement au-delà de 7 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        6,
+        null
+      ],
       "page": 35
     },
     {
@@ -204,7 +216,11 @@
       "famille": 6,
       "resume": "Le conseil alloue aux clubs sportifs des subventions pour l’encadrement et autorise le maire à signer les conventions de versement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        6,
+        null
+      ],
       "page": 36
     },
     {
@@ -375,7 +391,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 20 000 € aux Vitrines de Nevers, 1 000 € aux Ardilliers, 1 000 € aux Boutiques de Colbert et 3 000 € à L’Arrosoir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 59
     },
     {
@@ -393,7 +413,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à signer la convention, qui vise à prévenir les incivilités et les actes de malveillance sur les parcs d’activités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        13
+      ],
       "page": 61
     },
     {
@@ -402,7 +426,11 @@
       "famille": 6,
       "resume": "Le conseil accorde 6 000 € à la radio NEVERS FM pour 2018, sous condition du maintien de la fréquence, dont 4 500 € restent à verser.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        13,
+        null
+      ],
       "page": 62
     }
   ],

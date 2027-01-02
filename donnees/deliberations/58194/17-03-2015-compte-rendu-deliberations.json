@@ -55,7 +55,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        7,
+        null
+      ],
       "page": 14
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'association Interstice une avance de subvention de 16 250 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        36,
+        null,
+        1
+      ],
       "page": 16
     },
     {
@@ -82,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 5 000 € à la Croix Rouge Française pour les victimes de la Syrie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        1,
+        null
+      ],
       "page": 17
     },
     {

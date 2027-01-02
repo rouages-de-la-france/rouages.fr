@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de réaliser auprès du Crédit Agricole Centre Loire un emprunt de 240 000 € sur 25 ans, au taux fixe de 3,49 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n°3 du budget principal, équilibrée à 70 400,00 € en section d'investissement, pour les projets de la place et de l'école maternelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 4
     },
     {

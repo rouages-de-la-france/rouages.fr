@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil décide la mise en vente de l'immeuble sis montée du Tillit, cadastré AI n° 12, et dit que le locataire en place sera prioritaire pour un relogement dans le parc des bailleurs sociaux de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 7
     }
   ],

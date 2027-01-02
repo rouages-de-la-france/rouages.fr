@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil retient la proposition de prêt du C.R.C.A., de 200.000 € sur 20 ans au taux de 3,92 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        null
+      ],
       "page": 3
     }
   ],

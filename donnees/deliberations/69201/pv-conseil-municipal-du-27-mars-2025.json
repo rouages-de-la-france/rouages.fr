@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les trois taxes de 1.56 % et fixe les taux à 32.50 % pour le foncier bâti, 35.19 % pour le foncier non bâti et 9.99 % pour la taxe d’habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        null
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil confie ces travaux à la SCIRPE pour 14 057 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

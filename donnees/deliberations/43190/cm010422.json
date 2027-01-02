@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2022 du budget principal, en équilibre à 3 850 429,00 € en fonctionnement et 3 889 384,58 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 3
     },
     {

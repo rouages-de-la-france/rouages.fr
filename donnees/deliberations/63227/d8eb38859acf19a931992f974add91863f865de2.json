@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux : 38,77 % pour le foncier bâti, 128,74 % pour le non bâti et 12,39 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 1
     },
     {

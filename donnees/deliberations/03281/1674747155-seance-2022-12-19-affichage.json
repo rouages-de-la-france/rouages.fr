@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet éolien de Le Theil – Deux-Chaises.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        6,
+        null
+      ],
       "page": 2
     }
   ],

@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil crée au 1er janvier 2019 un poste d'ingénieur, 3 postes d'adjoint technique principal de 2ème classe et un poste d'adjoint administratif principal 1ère classe, et supprime un poste d'assistant socio-éducatif principal et un poste de rédacteur à temps non complet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 13
     },
     {

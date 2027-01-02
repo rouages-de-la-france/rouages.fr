@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil accepte de prendre en charge les frais de scolarité à hauteur de 500 euros par enfant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

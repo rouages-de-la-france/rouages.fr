@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le Plan Partenarial de Gestion de la Demande de logement social et d'Information des demandeurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 9
     },
     {

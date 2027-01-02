@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention de 1 000.00 € à l'association Football Club Sud Loire Allier 09.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 8
     },
     {

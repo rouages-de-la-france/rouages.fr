@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil accepte que la commune de Joyeuse adhère aux compétences eau potable et assainissement collectif du Syndicat des eaux du bassin de l'Ardèche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

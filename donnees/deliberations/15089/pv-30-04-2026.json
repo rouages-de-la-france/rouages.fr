@@ -105,7 +105,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer pour l'année 2026 des subventions aux associations, établissements et organismes, pour un montant total de 6000.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 10
     },
     {

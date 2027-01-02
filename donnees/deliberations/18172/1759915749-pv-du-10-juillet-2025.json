@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil donne un avis favorable sur le projet de périmètre et les statuts du syndicat d'eau Val de Noirlac, issu de la fusion de trois syndicats d'eau potable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'accord local fixant à 38 sièges la composition du conseil communautaire, dont 3 pour Orval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

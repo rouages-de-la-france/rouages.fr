@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil municipal décide que la voirie du lotissement de la station de Chastreix Sancy sera transférée dans le domaine public de la commune dès que l'enrobé sera réalisé, après un état des lieux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

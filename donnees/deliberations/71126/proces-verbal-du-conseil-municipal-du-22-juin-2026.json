@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention par laquelle le Sou des écoles prend en charge des spectacles de théâtre pour 1 007,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

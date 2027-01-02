@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'achat d'un mur de cibles de tir à l'arc pour l'espace sportif, à la société SAS Universel Archery, pour 10 488 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 6
     },
     {

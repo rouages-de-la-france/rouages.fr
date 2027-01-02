@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à effectuer les démarches pour établir un bail à ferme de 9 années avec le GAEC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 1
     },
     {

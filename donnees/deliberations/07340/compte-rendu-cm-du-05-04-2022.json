@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil répartit les subventions aux associations pour un montant total de 6 287,20 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

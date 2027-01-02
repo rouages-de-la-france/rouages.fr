@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l’avenant financier avec l’Agence d’Urbanisme de la Région Stéphanoise, qui prévoit une subvention de 30 750,00€ de la Ville.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 18
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d’une compensation financière de 4.731,70 € à Saint-Étienne Tourisme et Congrès.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 20
     },
     {
@@ -222,7 +230,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 36
     },
     {

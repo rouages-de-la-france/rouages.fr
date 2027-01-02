@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les avant-projets de travaux, avec une participation communale de 5 000 € H.T. pour les télécoms et de 8 000,00 € H.T. pour l’électricité, et demande une subvention au titre du FIC 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 1
     },
     {

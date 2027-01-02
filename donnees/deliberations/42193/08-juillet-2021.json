@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Après des nuisances sonores, le conseil opte pour le maintien des règlements des salles de l'Amicale Laïque et Communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

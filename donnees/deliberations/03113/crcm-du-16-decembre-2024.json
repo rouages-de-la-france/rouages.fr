@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil adopte, à titre exceptionnel et selon les besoins, un forfait de 8 € de participation aux frais de repas des agents communaux pris à l’extérieur de la commune, dans le cadre de la mutualisation avec Lavoine.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

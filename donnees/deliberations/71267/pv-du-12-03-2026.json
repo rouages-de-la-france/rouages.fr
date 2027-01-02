@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte financier unique, une majorité des voix ne s'étant pas dégagée contre son adoption.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        7,
+        null
+      ],
       "page": 1
     },
     {

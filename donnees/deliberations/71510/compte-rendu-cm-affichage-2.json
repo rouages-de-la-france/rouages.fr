@@ -64,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil accepte le déplacement du compteur électrique chemin des Croix par ENEDIS, pour un coût de 3 038,52 € ttc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        6
+      ],
       "page": 6
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve deux demandes de subvention au Département du Rhône : 100 000 € pour les vestiaires et le club-house du club de football, et 200 000 € pour une Maison de Santé Pluriprofessionnelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la mise à disposition de la salle ludique du bâtiment des associations à l'association Urban Krav System, pour un an renouvelable, avec une participation de 10 € par heure d'utilisation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

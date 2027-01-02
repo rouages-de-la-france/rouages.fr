@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil instaure une prime exceptionnelle COVID-19 d'un montant plafond de 500 €, proratisée selon le temps de travail et versée en une seule fois en 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 5
     },
     {

@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2013 du budget de l’assainissement, avec un résultat de 44 921.79 € en fonctionnement et de - 46 778.80 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le renouvellement de la ligne de trésorerie d’un montant de 700 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 2
     },
     {

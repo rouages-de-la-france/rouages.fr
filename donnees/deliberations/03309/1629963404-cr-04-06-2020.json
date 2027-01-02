@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil accorde au maire 5 des délégations possibles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 3
     }
   ],

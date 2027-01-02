@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce sur la prévision d'un coût pour faire élaborer et chiffrer le projet par un architecte après une analyse thermique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

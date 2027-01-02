@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil accorde un chèque cadeau de 100 € à chaque agent titulaire et de 50 € à l'agent saisonnier, à utiliser dans les magasins du territoire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

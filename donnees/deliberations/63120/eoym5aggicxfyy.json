@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide de demander au Département une subvention complémentaire au titre de la DALD, pour financer une séance de cinéma en plein air organisée par la caisse des écoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

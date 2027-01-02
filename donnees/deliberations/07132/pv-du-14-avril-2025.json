@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement de 638 468,11 € : 300 000.00 à l'investissement et 338 468.11 en excédent de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025, équilibré à 1 910 673,11 € en fonctionnement et 2 651 672,65 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 2
     },
     {

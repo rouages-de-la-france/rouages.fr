@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil vote pour conserver le PLU communal et se positionne contre l'instauration du plan local d'urbanisme intercommunal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

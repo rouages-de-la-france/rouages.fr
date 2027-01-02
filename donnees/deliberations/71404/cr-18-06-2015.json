@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil accepte d’acquérir auprès d’une entreprise une parcelle de 2 000 m² pour 30 000,00 €, en vue de la construction d’une caserne de gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil s’engage à céder à l’euro symbolique 7 985,00 m² de parcelles à un opérateur privé pour la construction d’une caserne de gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -78,7 +86,11 @@
       "famille": 2,
       "resume": "Le conseil décide de retirer de la vente les parcelles communales situées avenue du Stade, faute d’acheteur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 8
     },
     {

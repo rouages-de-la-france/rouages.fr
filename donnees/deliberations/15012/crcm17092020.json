@@ -231,7 +231,11 @@
       "famille": 7,
       "resume": "La commune finance 50 % de travaux d'éclairage public d'un montant de 6 280,07 € hors taxes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 18
     },
     {

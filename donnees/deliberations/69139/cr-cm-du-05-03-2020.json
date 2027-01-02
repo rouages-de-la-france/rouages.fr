@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce pour le zonage d’assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce pour le Plan Local d’Urbanisme modifié après les conclusions du commissaire enquêteur, avec notamment le passage de la zone 2AU de Saint-Martin en zone A et la suppression de la zone artisanale de l’Olivière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {

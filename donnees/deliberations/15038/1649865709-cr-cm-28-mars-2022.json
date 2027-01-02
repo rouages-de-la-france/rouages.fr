@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2021 de l'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 de l'assainissement, avec une balance positive de 12359,86 € en fonctionnement et de 6723,04 € en investissement grâce aux résultats reportés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil adopte l'affectation du résultat 2021 de l'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {

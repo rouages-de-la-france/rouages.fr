@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'installation à Romégières d'un abribus fourni par la région, pour le passage de la ligne de transport scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {

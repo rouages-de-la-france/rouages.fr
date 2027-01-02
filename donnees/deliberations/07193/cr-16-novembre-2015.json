@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil rejette la proposition du préfet de créer au 1er janvier 2017 une communauté d'agglomération par fusion de cinq communautés de communes, dont le Val de Ligne, et demande un délai moins serré.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

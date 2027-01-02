@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire des attributions portant notamment sur les marchés publics, les contrats de location, la gestion des biens communaux, les dons et legs, les droits de préemption et les actions en justice.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à 28.1% de l’indice brut terminal pour le maire et à 10.89% pour chacun des adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "Le conseil attribue à chaque conseiller municipal délégué une indemnité de fonction de 3% de l’indice brut terminal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

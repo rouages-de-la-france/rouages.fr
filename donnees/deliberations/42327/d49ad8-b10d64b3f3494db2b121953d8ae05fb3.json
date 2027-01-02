@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de l'entreprise Pilat Espaces Verts de 2.612,00 € HT soit 3.134,00 € TTC pour la fourniture et la pose d'une table de tennis de table.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

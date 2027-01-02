@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil décide l’extinction de l’éclairage public entre 23h et 6h et demande au maire de prendre l’arrêté précisant les modalités d’application.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {

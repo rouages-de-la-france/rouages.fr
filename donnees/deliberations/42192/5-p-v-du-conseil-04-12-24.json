@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil prend acte de la présentation du rapport sur le prix et la qualité des services publics d'assainissement collectif et non collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 2
     },
     {

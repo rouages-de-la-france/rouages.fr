@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil valide une convention précaire avec l’ADMR pour l’occupation de l’ex-gendarmerie par ses employés lors de la pause méridienne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -114,7 +118,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord au remboursement des frais de déplacement des conseillers municipaux munis d’un ordre de mission du maire, selon le barème de la fonction publique territoriale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 5
     },
     {

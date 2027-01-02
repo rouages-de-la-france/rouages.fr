@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec GRDF, les communes concernées et le SDE 03 pour le raccordement au réseau de gaz de l'unité de biométhane de la Société METHAGENETE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 3
     },
     {

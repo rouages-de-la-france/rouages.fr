@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avant-projet d'agrandissement de la mairie et son plan de financement, d'un montant de 52 400.00 € H. T., et sollicite l'Etat au taux maximal de 30 % dans le cadre de la DETR 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la tenue à la salle polyvalente de la manifestation pour les 40 ans du lotissement Prélafont.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        7
+      ],
       "page": 6
     },
     {

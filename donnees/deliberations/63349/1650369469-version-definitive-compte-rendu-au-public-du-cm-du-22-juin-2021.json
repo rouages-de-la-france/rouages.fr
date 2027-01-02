@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient la société VERIFERME pour la création de deux cabinets médicaux dans l'ancienne boucherie, pour un montant de travaux de 163 266.70 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à signer un avenant avec le bureau d'études pour la réalisation d'une étude environnementale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 1
     },
     {

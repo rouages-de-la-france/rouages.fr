@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention exceptionnelle de 80 € à l'Amicale des sapeurs pompiers de la caserne de La Chaise-Dieu pour changer leur drapeau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 70 € la subvention exceptionnelle à l'association ALAD'IN, qui réalise une animation en août sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 9
     },
     {

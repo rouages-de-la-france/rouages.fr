@@ -186,7 +186,11 @@
       "famille": 6,
       "resume": "Une subvention de 9.000 € est allouée à l'Amicale du Marché Vieux pour 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -195,7 +199,11 @@
       "famille": 6,
       "resume": "Une subvention de 5.200 € est allouée à l'association Virad'A Auto Club Creusois pour 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

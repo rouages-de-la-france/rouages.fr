@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve des ouvertures dominicales en 2023 pour les commerces de détail (15 janvier, 1er juillet, 10, 17 et 21 décembre) et pour ceux du secteur automobile (15 janvier, 12 mars, 11 juin, 17 septembre et 15 octobre).",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

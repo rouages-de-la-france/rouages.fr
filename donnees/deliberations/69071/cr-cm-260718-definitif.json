@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget de la commune, dont + 600,00 € pour la micro-crèche et - 700,00 € sur les bâtiments publics.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une contribution de 24.185 € pour 2014 aux dépenses de fonctionnement de l’Ecole privée “Jeanne d’Arc”, sur la base de 895,71 € par élève.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention de 1.532 € à COUNTRY WORLD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

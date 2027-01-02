@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d’une entreprise, d'un montant de 4 000 H.T., pour mettre aux normes le tableau électrique de la salle communale et réaliser divers petits travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la nouvelle convention d'occupation avec l'association \"la clé des contes\", pour 3 ans à compter du 1er mai 2025, avec une redevance mensuelle de 475,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {

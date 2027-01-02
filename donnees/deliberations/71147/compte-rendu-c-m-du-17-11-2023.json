@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de l’EURL DAUJEAN pour la réfection des murs de soutènement Nord et Ouest du parc de la Cure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 8
     },
     {

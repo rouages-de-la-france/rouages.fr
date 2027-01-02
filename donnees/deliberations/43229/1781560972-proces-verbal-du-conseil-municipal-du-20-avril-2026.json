@@ -122,7 +122,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet d'arrêté portant protection du biotope de la zone humide de Bleu, et dit que la délibération pourra être représentée une fois les incertitudes levées.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        14,
+        null
+      ],
       "page": 9
     },
     {

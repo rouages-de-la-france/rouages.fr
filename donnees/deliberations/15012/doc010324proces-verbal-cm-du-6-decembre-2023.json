@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote la décision modificative n° 3 du budget de la commune, avec 100 000 € de recettes supplémentaires au titre du centre de loisirs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil adopte les tarifs de location des salles au 1er janvier 2024, dont 500 € la journée pour la grande salle de la Vidalie avec le bar et 240 € pour les Arpajonnais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -132,7 +140,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention de mise à disposition de la base canoë pour la formation des fonctionnaires de l'administration pénitentiaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 11
     },
     {
@@ -186,7 +198,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 16
     },
     {
@@ -204,7 +220,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les travaux d'éclairage public du Syndicat Départemental d'Energies du Cantal, estimés à 1 660.00 € H.T., et le versement d'un fonds de concours égal à 50% de ce montant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 17
     },
     {

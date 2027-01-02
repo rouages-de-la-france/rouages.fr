@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le tableau des subventions 2026 aux associations, dont 2 500 € à BANDA’MI, 2 500 € à La Montacutaine et 1 950 € de fonctionnement au Comité des Fêtes ; des présidents d’associations ne prennent pas part au vote concernant leur association.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil annule la délibération du 18 février 2021 et vote la taxe d’aménagement à 5% sur tout le territoire de la commune, le maire proposant une application à compter du 1er janvier 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 7
     }
   ],

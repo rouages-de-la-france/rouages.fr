@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la commission qui évalue les charges transférées à l'intercommunalité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil valide le projet d'aménagement du local de chasse, pour lequel une subvention d'un montant HT de 4 390.00 € peut être sollicitée auprès de la Région.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de mettre à disposition de l'association « Sou des écoles », à titre gracieux, des locaux de rangement à la Maison Communale et de modifier la convention en conséquence.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

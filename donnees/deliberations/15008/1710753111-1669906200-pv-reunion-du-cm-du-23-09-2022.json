@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil adopte le projet, d'un montant prévisionnel de 643 000 € HT, et le lancement de la consultation de maîtres d'œuvre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 4
     },
     {

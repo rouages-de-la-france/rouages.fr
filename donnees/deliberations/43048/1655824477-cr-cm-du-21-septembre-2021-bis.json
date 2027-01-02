@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil décide de poursuivre la procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

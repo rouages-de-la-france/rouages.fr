@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une répartition libre du FPIC 2015, sur le principe d'un partage à 50 % de l'augmentation du FPIC d'une année sur l'autre entre l'EPCI et les communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 1
     },
     {

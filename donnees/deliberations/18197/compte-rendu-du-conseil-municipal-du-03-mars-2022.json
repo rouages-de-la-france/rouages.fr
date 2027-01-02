@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil décide de céder à Val de Berry les parcelles BB 316 et BB 321, de 9 m² et 2 m², à l’euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -154,7 +158,11 @@
       "famille": 7,
       "resume": "Le conseil valide la modification formalisant les nouvelles conditions de financement par la Ville des dépenses de fonctionnement des classes maternelles et élémentaires de l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 5
     },
     {

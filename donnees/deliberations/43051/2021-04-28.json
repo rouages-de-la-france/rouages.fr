@@ -127,7 +127,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à recruter des vacataires pour des actes déterminés, ponctuels et rémunérés à l’acte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

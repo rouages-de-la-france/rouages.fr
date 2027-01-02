@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2024, équilibré à 708 860.10 en fonctionnement et 118 057.58 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

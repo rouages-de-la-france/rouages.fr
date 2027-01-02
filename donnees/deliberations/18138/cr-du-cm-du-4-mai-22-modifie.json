@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil arrête la liste des tarifs communaux, qui évoluent selon l'inflation 2021 de 1,60%, sauf les repas des deux premières tranches de quotient familial, maintenus à 0,92 € et 1,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        6,
+        null
+      ],
       "page": 1
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil valide le compte administratif 2015, qui présente un excédent de 6 380 474.67 € en section de fonctionnement et, restes à réaliser compris, un déficit net de 1 989 094.52 € en section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        9,
+        null
+      ],
       "page": 32
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2015, excédentaire de 6 380 474.67 €, en report à nouveau de la section de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        8
+      ],
       "page": 33
     },
     {

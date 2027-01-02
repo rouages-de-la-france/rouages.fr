@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2018 du budget principal, arrêté à un total de 1 069 163.65 € en fonctionnement et de 4 983 280.63 € en investissement, reports compris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 5
     },
     {

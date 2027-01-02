@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 de la commune, le maire étant sorti pour le vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        6,
+        null
+      ],
       "page": 6
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil affecte les résultats de 2021 aux deux sections du budget, dont 796 338,99 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022, équilibré à 4 572 720,00 € en fonctionnement et 2 589 840,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 7
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2022, inchangés, à 26,20 % pour la taxe foncière sur les propriétés bâties et 35,47 % pour les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -132,7 +148,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la nouvelle convention avec l’URFOL, qui encaissera directement les recettes des séances de cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 20
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la délibération du 25 mai 2020 et fixe les taux d'indemnité à 55% pour le maire et 22% pour les adjoints, soit une enveloppe globale mensuelle de 8 984,53 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +63,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les taux d'indemnité des élus avec la majoration de 15 % au titre de commune chef-lieu de canton, soit une enveloppe globale mensuelle de 10 332,21 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 6
     },
     {

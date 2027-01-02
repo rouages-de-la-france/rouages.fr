@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la décision de la Commission d'Appel d'Offres sur le lot 1 maçonnerie : un avenant de + 23 472.87 € H.T., qui porte le marché à 199 628.89 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 1
     },
     {

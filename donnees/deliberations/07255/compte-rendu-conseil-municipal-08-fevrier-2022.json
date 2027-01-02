@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention de 230 016,79 € au préfet de l'Ardèche et valide le plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention de 200 000 € à la Région Auvergne Rhône Alpes et valide le plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -168,7 +176,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention de 50 000 € au Conseil Départemental et valide le plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 4
     }
   ],

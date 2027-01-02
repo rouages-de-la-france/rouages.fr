@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la signature d'un contrat avec la société « plein sud » pour les repas de la cantine scolaire jusqu'à la fin de l'année scolaire, à 3.50 € le repas, et la prise en charge par la commune de la différence de tarif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

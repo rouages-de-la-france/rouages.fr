@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative du budget afin de financer la rénovation du logement de l'ancienne école, qui porte 22 000 € au compte 615 228.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

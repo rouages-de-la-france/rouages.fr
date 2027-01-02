@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil décide d’acquérir de l’OPAC du Rhône la parcelle AC 248, de 517 m² environ, pour un montant de 288 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 13
     },
     {
@@ -141,7 +145,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        5,
+        null
+      ],
       "page": 25
     }
   ],

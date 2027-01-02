@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une participation de 652,66 € par élève à la commune de Saint-Félicien pour 3 enfants en 2022-2023, soit 1957,98 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

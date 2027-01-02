@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avant projet d’aménagement du VC9 et donne mission au Cabinet d’études GéoVRD de Montluçon d’établir le dossier de projet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 1
     },
     {

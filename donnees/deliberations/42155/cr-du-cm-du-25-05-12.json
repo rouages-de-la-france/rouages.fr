@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la création d’un terrain de tennis à côté du cimetière, pour un montant de travaux de 30 000 € ; des aides financières à hauteur de 55 % seront sollicitées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil valide l’acquisition d’une parcelle dans l’axe du Chemin de Bel Air, d’une surface estimée à 4500 m2 à 1 €/m2, et le projet d’achat de terrains sur la parcelle ZN 23, d’une superficie estimée à 5000 m2, au prix de 1 €/m2 en terrain agricole et 0.80 €/m2 pour le chemin et ses abords.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

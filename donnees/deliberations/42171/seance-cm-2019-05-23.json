@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le passage de l'éclairage public communal en LED avec affaiblissement nocturne, pour un montant à la charge de la commune de 30 000€ sur 3 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        2,
+        null
+      ],
       "page": 1
     },
     {

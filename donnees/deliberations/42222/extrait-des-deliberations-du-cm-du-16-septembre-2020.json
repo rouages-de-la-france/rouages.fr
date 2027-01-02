@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "Le conseil décide à la majorité la modification du tableau des effectifs avec la création de deux postes au 1er novembre 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 1
     },
     {

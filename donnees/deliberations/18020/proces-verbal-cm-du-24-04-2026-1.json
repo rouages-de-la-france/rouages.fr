@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil municipal décide de créer un emploi d'adjoint administratif à temps non complet, soit 28/35ème, notamment pour l'agence postale, l'urbanisme et l'état civil, à compter du 1 juillet 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve les montants de la redevance d'assainissement non collectif, dont 200 € pour le contrôle de conception, 130 € pour le contrôle de bon fonctionnement et 170 € dans le cadre d'une vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 7
     },
     {
@@ -114,7 +122,11 @@
       "famille": 7,
       "resume": "Le conseil municipal accepte de passer le tarif enfant et adulte du restaurant scolaire à 3,90 € le repas à compter du 1 septembre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 8
     },
     {

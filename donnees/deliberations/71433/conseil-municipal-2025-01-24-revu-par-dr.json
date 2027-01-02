@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil choisit le devis d'une entreprise pour la réfection du clocher et la rénovation du coq.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil décide que le coût du bail dérogatoire est pris en charge pour moitié par chacune des 2 parties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 4
     },
     {

@@ -73,7 +73,11 @@
       "famille": 1,
       "resume": "Par un vote de principe, le conseil se prononce pour la modification de l’OAP de l’ancien stade de foot.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 5
     },
     {

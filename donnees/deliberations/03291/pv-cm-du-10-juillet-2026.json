@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’instituer la taxe sur la vacance des locaux d’habitation, à compter du 1er janvier 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le Plan Local d'Urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        8
+      ],
       "page": 1
     },
     {

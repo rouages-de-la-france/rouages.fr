@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux de réfection des voiries de La Gilbernie, de Magnol à La Rue, La Faye, Le Petit Vert et Le Bec, et sollicite leur inscription au Programme 2017 d'Aide à la Voirie du Conseil départemental.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     },
     {

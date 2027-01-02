@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n°3 du budget principal, qui porte surtout sur des virements de crédits entre chapitres ; les seuls crédits nouveaux, 13 300 €, permettent le remboursement d'une taxe d'aménagement perçue à tort.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le montant définitif de l'attribution de compensation communale au titre de l'année 2024, qui s'élève à 1 224 087,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -77,7 +85,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 5
     },
     {

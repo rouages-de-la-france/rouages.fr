@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025, équilibré à 3 220 578,00 € en investissement et 4 363 706,73 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 1,
       "resume": "Le conseil accepte l'avenant n°1 à la convention de veille foncière avec l'EPORA, qui intègre l'État comme cosignataire le temps de la carence SRU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        1,
+        null
+      ],
       "page": 5
     },
     {

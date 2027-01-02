@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil demande à la SAFER d'exercer son droit de préemption sur la parcelle ZK 26 à Maillet, en vue d'y implanter des panneaux photovoltaïques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 5
     },
     {

@@ -46,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition à la SAFER de la parcelle B 54, d'une superficie de 23 030 m², pour 9 680 euros HT, hors frais d'acte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 3
     },
     {

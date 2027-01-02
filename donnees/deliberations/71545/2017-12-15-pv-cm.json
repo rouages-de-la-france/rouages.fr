@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide d’attaquer en appel le jugement du tribunal administratif qui confirme le refus de permis de construire pour les travaux de l’ancienne gendarmerie ; les honoraires de l’avocate sont de 3000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 1
     },
     {

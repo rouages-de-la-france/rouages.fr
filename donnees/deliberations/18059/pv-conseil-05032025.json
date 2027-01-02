@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement du SDE 18, d'un total de 973,32 € h.t dont 486,66 € à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -87,7 +91,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la location de trois caméras de vidéo surveillance à l'entreprise C-CURE SYSTEMS pour 237,96 € ttc par mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 7
     },
     {

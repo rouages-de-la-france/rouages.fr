@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil valide le recours à une procédure de déclaration d’utilité publique pour acquérir le terrain du futur bâtiment si la voie amiable n’a pas abouti fin juin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

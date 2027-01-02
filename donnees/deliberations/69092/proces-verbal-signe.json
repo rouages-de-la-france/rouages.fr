@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -114,7 +118,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à la liste de 8 dimanches d’ouverture des commerces en 2023, en ajoutant le dimanche 31 décembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 18
     }
   ],

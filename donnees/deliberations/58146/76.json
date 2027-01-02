@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 du budget communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

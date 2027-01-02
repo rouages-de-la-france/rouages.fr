@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe sur la vacance des locaux d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser un don de 200 € à la Protection civile en soutien aux communes touchées par les feux de forêt.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 4
     },
     {

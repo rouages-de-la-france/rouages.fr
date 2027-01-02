@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d'adjoints au maire à huit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire pour certaines de ses attributions prévues à l'article L 2122-22, dont les marchés publics, les droits de préemption dans la limite de 300 000 € et les lignes de trésorerie jusqu'à 350 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

@@ -114,7 +114,11 @@
       "famille": 1,
       "resume": "Le conseil émet auprès de la Communauté de Communes Mâconnais Tournugeois un avis favorable sur sept demandes de modification du PLUi, dont le passage de parcelles en zone constructible UCp ou en zone artisanale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

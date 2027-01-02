@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts, qui porte entre autres sur la prévention des inondations, l'accueil des gens du voyage et les aires de camping-cars.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {

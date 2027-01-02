@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le rapport de la Commission locale d’évaluation du transfert des charges de la CDC Gorges de l’Ardèche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        7
+      ],
       "page": 2
     },
     {

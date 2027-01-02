@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil choisit le projet de halle couverte de 120 m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 5
     },
     {

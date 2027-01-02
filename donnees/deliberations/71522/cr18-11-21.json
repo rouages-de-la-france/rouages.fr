@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention pour l'année 2021 à l'Amicale des Sapeurs-Pompiers de Simandre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        7
+      ],
       "page": 1
     },
     {

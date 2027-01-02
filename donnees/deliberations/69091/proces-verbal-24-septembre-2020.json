@@ -181,7 +181,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la convention tripartite avec la Région Auvergne-Rhône-Alpes et la Métropole de Lyon pour les projets Oussekine et du centre commercial des Vernes, et autorise sa signature.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        3
+      ],
       "page": 30
     },
     {

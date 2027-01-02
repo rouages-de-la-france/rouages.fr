@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -105,7 +109,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis de VAL'ALU, de 3 069,20 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -132,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le principe du versement d'une subvention au cabinet de kinésithérapie de Verdun-Ciel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -141,7 +153,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une aide exceptionnelle de solidarité d'un montant de 1 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

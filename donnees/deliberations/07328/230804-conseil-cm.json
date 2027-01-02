@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'achat à une SCI de 294 m2 de terrain, au prix de 5€ le m2, pour élargir la RD 579 et l'accès au Chemin des Vignes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

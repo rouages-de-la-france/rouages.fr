@@ -103,7 +103,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 500 euros à l'association du Moulin Butoir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 20
     },
     {
@@ -130,7 +134,11 @@
       "famille": 6,
       "resume": "Le conseil vote 300 euros, au lieu des 600 euros sollicités, pour l'animation d'une soirée estivale au camping par Bistrot culture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        7
+      ],
       "page": 21
     },
     {

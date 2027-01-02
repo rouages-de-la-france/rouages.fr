@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil rejette un amendement à la délibération sur la cour de l'école du Chatelard, qui demandait l'achèvement des travaux et la sécurisation des abords avant la végétalisation.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        37,
+        null
+      ],
       "page": 54
     },
     {
@@ -104,7 +108,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        4
+      ],
       "page": 61
     },
     {
@@ -113,7 +121,11 @@
       "famille": 3,
       "resume": "Le conseil autorise la suppression et la création des postes modifiés au tableau des effectifs.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        11
+      ],
       "page": 62
     },
     {
@@ -157,7 +169,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la proposition du SIEL pour la rénovation de l'éclairage public de la place Île-de-France, d'un montant de 102 680 € HT pour la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        2
+      ],
       "page": 78
     },
     {
@@ -346,7 +362,11 @@
       "famille": 4,
       "resume": "Le conseil valide l'accord local qui ajoute 11 sièges et porte le conseil métropolitain à 123 sièges.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        2
+      ],
       "page": 109
     },
     {

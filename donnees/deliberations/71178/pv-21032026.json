@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 8
     },
     {
@@ -78,7 +82,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'accorder à l'entreprise STUDIS le marché de maîtrise pour la sécurisation de l'accès au groupe scolaire, dont le devis s'élève à 15 150 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 12
     },
     {

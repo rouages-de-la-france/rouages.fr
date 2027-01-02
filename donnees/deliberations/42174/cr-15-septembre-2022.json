@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le rapport sur le Prix et la Qualité du Service de l’assainissement pour l’année 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet de régularisation de la situation administrative de l’établissement d’abattage exploité à Feurs par la société FOREZIENNE D’ABATTAGE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -159,7 +159,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet de Plan de Déplacement Urbain de l'agglomération lyonnaise 2017-2030.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        8,
+        null
+      ],
       "page": 7
     },
     {

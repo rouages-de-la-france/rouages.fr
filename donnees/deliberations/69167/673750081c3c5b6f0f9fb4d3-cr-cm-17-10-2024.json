@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil décide la résiliation de l'adhésion au CNAS ; une autre action sociale sera proposée aux salariés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

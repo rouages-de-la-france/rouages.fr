@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la proposition de mission complète de l'agence Mesure Architectes, arrêtée au montant total HT de 2 800 euros, pour la mise aux normes PMR de la salle Le Tilleul.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

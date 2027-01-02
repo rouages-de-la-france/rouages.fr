@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la création de six postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil accorde au maire les délégations prévues à l'article L. 2122-22 du Code Général des Collectivités Territoriales, à l'exclusion du point 25.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre de membres du CCAS, en plus du président, à 5 membres élus en son sein et 5 membres nommés par le maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 11
     }
   ],

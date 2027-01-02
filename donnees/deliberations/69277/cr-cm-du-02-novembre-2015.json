@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l’Agenda d’Accessibilité Programmée, qui reprend les travaux de mise en accessibilité de 40 ERP sur deux périodes de 3 ans, pour un total de 880 730,00 € hors taxes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 6
     },
     {

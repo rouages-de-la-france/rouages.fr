@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil renouvelle pour 6 ans la convention SAGE avec le SIEL, avec une contribution de 675 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil décide d’aider les personnes ukrainiennes arrivant sur la commune à hauteur de 100.00 € par personne, une seule fois, dans la limite d’une enveloppe de 1 500.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Choisit l’affichage sur le panneau municipal devant la mairie comme mode de publicité des actes de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Inscrit au budget 16 100 € en recette et en dépense, pour reverser à l’association VHB les subventions de la CAF au titre de la petite enfance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

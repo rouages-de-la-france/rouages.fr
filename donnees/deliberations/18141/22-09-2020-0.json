@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote la décision modificative n°1 au budget 2020, qui augmente de 26 000 € le virement de la section de fonctionnement à l'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 10
     },
     {
@@ -168,7 +172,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 19
     },
     {

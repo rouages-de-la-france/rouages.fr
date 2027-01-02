@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention avec le Département de l’Ardèche pour un panneau lumineux au carrefour de la RD 104 et de la RD 460A, évalué à 22 080 € TTC, dont 20 % à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     },
     {

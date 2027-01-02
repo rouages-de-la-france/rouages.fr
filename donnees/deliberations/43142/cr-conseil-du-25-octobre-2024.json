@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil valide la dissolution du Syndicat des Eaux Loire Lignon, qui sera remplacé par une Société Publique Locale, à des conditions à définir dans une prochaine délibération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 28 €/m2 le tarif de vente des 3 lots issus du terrain H 1027, route de Cursoux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

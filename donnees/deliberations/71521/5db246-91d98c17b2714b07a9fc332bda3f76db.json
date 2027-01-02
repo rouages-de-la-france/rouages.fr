@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil accorde aux familles une participation de 2,33 € par repas de cantine scolaire à partir de la rentrée 2022-2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

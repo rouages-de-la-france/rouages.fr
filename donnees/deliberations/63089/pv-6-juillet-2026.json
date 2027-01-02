@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de déroger à l'organisation de la semaine scolaire, approuve son maintien sur 4 jours et propose au directeur académique de nouveaux horaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

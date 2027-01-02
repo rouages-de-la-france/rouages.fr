@@ -42,7 +42,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion contre le projet de réforme portant l'âge légal de départ en retraite à 64 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        5
+      ],
       "page": 5
     },
     {

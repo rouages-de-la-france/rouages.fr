@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil décide que le projet de convention avec le CAUE sur les mobilités du hameau de Maisonneuve peut être soumis au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer avec le CAUE une convention d'accompagnement pour l'organisation des mobilités sur le hameau de Maisonneuve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 5,
       "resume": "Le conseil adopte la limitation de la circulation des poids lourds à 19 tonnes, 2 essieux, sur les chemins communaux, avec des dérogations sur demandes écrites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

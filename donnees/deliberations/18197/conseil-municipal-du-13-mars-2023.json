@@ -375,7 +375,11 @@
       "famille": 5,
       "resume": "Le conseil approuve les ouvertures dominicales des commerces pour 2023 : 7 dimanches pour l'équipement de la maison, 5 pour l'équipement de la personne, 5 pour les concessions automobiles et 6 pour les commerces à prédominance alimentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 23,
       "seance": "2022-12-08"
     },

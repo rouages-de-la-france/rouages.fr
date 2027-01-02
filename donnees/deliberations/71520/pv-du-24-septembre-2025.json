@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil modifie le règlement intérieur du restaurant scolaire sur les allergies : « Les repas ne seront ni modifiés ni adaptés ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

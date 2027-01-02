@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil municipal accepte d'allouer des cartes « CADO » d'un montant de 50 € aux 18 agents communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 3
     },
     {

@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet SEEDRANOVA de construction d'un centre de tri multi-filières des déchets et assimilés sur la commune de Mably.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {

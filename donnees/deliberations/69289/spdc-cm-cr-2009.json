@@ -133,7 +133,11 @@
       "famille": 4,
       "resume": "Le conseil décide de surseoir au remplacement d’un adjoint afin de repenser la répartition des tâches.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 9,
       "seance": "2009-03-24"
     },
@@ -143,7 +147,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget principal, à 6 603 085,98 € en fonctionnement et 7 331 606,00 € en investissement ; le chapitre relatif aux subventions est adopté par 18 voix pour et 3 abstentions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 9,
       "seance": "2009-03-24"
     },

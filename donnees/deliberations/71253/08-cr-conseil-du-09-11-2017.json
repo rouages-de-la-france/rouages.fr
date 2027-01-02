@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte les statuts modifiés de la communauté d'agglomération, concernant la gestion des milieux aquatiques et la prévention des inondations ainsi que l'accueil des gens du voyage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil autorise l'adhésion de la commune au groupement de commandes pour l'achat d'électricité et de services associés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -109,7 +113,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion de Châtelus, Chevrières, Grammond, Maringes, Saint-Denis-sur-Coise, Virigneux et Viricelles à compter du 1er janvier 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     },
     {

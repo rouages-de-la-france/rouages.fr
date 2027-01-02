@@ -114,7 +114,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable à l'arrêt du PLUI, avec demande de prise en compte de remarques, dont la suppression des indications concernant le patrimoine archéologique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        null
+      ],
       "page": 6
     }
   ],

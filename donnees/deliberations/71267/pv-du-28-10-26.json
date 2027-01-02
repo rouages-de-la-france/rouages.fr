@@ -195,7 +195,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'organisation de la fête, avec un spectacle avec magicien, la présence d'associations et la fourniture par la mairie de barnums avec lumières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 4
     },
     {

@@ -33,7 +33,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion de soutien aux agents de l’Office Français de la Biodiversité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        8
+      ],
       "page": 2
     }
   ],

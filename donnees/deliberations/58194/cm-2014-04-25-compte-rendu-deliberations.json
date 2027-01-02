@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil crée 2 postes d'adjoints aux quartiers, en plus des 11 adjoints déjà désignés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        9
+      ],
       "page": 6
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2014 à 20.25% pour la taxe d'habitation, 27.55% pour le foncier bâti et 93.11% pour le foncier non bâti, soit une baisse de près de 2.25%.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -136,7 +144,11 @@
       "famille": 4,
       "resume": "Le conseil demande à l'État le surclassement de la commune dans la catégorie des villes de 40 000 à 80 000 habitants.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 18
     },
     {

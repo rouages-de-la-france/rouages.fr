@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le programme de travaux d’optimisation des systèmes de gestion de l’éclairage public, estimé à 2 100 € HT, avec un fonds de concours communal de 210 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux de mise en conformité des commandes d’éclairage public, estimés à 2 300 € HT, avec un fonds de concours communal de 920 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 6
     },
     {

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2021 à 36,98 % pour la taxe foncière sur le bâti, part départementale comprise, et à 72,45 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 3
     },
     {

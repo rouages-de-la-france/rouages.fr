@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le loyer de la maison d’assistantes maternelles sera de 0 € de 0 à 6 mois, 200 € de 6 à 9 mois, 400 € de 9 à 12 mois et 600 € à partir de 12 mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "La subvention doit financer une partie des plaques et poteaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +67,11 @@
       "famille": 6,
       "resume": "Le maire est autorisé à mandater 25 % du budget 2023 pour les dépenses d’investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     }
   ],

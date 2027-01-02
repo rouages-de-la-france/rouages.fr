@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la signature du bail emphytéotique avec la DIANA pour un loyer de 2 000 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil valide l'achat d'une saleuse au prix de 1 300 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 1
     },
     {

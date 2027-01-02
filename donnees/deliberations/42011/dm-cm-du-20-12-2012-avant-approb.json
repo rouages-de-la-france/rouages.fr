@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le projet de la ZAC du Levant en 5 tranches, sur 20 ans, pour 282 logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'extension du réseau d'électricité jusqu'au chemin des Pins, pour un devis de 4777 € à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -78,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil approuve un avenant au contrat avec le SIEMLY pour le Mont et Montagne et vote une augmentation de 2,10 % des tarifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable, au titre de l’évaluation environnementale, au projet de parc agrivoltaïque de la société QAIR FRANCE au bois de la Roche, sur 287 652 m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

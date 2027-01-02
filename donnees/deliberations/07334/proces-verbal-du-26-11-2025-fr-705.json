@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide de déposer cinq demandes de dotations d’État : signalétique, aménagements extérieurs de fitness, travaux du beffroi de l’église, vidéoprotection et renouvellement de fauteuils au cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 6
     },
     {

@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil valide la révision de la carte communale, avec les modifications apportées par le commissaire enquêteur, avant transmission au préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la proposition du cabinet d’études pour la maîtrise d’œuvre du parking du Bourg, qui permettra de lancer la consultation des appels d’offres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

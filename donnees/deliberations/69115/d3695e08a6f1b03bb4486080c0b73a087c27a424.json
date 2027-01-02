@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sans réserve sur le Plan de Prévention des Risques Naturels d'Inondation (PPRNI) du Morgon et du Nizerand.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

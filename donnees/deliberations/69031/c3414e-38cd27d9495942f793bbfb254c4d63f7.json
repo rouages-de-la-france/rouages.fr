@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil augmente au 1er janvier 2024 les tarifs de la cantine de 0.20 € par tranche et ceux de la garderie de 0.10 € par tranche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

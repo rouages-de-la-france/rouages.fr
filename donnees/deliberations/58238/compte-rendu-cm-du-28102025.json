@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le procès-verbal de la séance du 16 septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve un virement de 7000€ de l'article Construction vers l'article Urbanisme, pour financer l'étude de modification du Plan Local d'Urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -87,7 +95,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la vente des 7 parcelles issues de la parcelle communale AT78, au prix de 55€ / m2, et donne pouvoir au maire de signer les actes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -105,7 +117,11 @@
       "famille": 4,
       "resume": "Le conseil prend acte du rapport d'activité 2024 de Nevers Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -132,7 +148,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la suppression du repos dominical du personnel du centre E. LECLERC de St Eloi pour 6 dimanches, du 22 novembre 2026 au 27 décembre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 6
     },
     {

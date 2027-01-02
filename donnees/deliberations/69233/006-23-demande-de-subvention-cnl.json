@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite auprès du Centre National du Livre (CNL) une subvention pour la Bibliothèque de Saint Romain au Mont d’Or et autorise le Maire à faire les démarches nécessaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        0
+      ],
       "page": 1
     }
   ],

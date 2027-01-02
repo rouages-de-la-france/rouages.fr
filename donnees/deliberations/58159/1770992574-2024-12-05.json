@@ -96,7 +96,11 @@
       "famille": 1,
       "resume": "Le conseil préfère différer sa délibération et charge le maire de consulter la population.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 4
     },
     {

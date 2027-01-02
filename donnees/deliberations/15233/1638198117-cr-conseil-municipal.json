@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 150 euros à l'APE Crandelles et de 100 euros à l'APE Naucelles.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {

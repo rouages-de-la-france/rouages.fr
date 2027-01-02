@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la mise à jour du tableau de classement des voies communales, qui retire 1 200 m² aux voies à caractère de place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 9
     },
     {

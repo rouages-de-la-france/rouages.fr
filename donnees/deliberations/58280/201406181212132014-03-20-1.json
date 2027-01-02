@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2014 de la commune, équilibré à 722 079,00 € en fonctionnement et 1 285 654,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -186,7 +190,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 6
     },
     {

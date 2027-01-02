@@ -78,7 +78,11 @@
       "famille": 5,
       "resume": "Le conseil approuve, à titre exceptionnel, l’ouverture des commerces les dimanches 24 et 31 décembre 2017 de 09 h 00 à 18 h 00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 13
     }
   ],

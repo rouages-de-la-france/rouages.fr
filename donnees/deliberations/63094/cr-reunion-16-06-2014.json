@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "Le conseil décide de prendre une délibération pour argumenter le choix de l’implantation du bâtiment, à l’appui de la demande de permis de construire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 2
     },
     {

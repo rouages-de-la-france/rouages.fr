@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la Forézienne de Promotion de la parcelle AD 269 de 4 593 m², pour 390 000 €, en vue d'un projet de 11 maisons en accession à la propriété.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -114,7 +118,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable avec souhaits sur le projet de PLUi de Loire Forez agglomération et présente des observations sur les orientations d'aménagement et le zonage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 11
     }
   ],

@@ -68,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la réparation du candélabre accidenté AA-4-74, pour un montant estimatif de 1 541,91 € HT, avec une participation de la commune de 848,05 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 8
     },
     {

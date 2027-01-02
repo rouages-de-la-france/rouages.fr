@@ -68,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à porter la commune caution à hauteur maximum de 35 000 € pour les travaux du terrain de foot.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -77,7 +81,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à lancer la procédure de modification simplifiée du PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

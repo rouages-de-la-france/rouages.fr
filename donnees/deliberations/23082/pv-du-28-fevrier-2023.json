@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil municipal retient le devis le moins cher d'une entreprise, à savoir 1 750,00 € HT, pour l'arrachage de la haie et la pose d'une clôture au n°4 route de Brézenty.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {

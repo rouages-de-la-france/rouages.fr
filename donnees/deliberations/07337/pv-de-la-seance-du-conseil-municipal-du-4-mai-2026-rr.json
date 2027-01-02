@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil rejette la demande de ramener de 1/3 à 1/6 des membres du conseil le taux requis pour modifier le règlement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        18,
+        null
+      ],
       "page": 5
     },
     {

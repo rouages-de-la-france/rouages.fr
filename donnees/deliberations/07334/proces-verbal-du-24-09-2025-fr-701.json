@@ -46,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention avec la société SPBR1 pour installer une deuxième infrastructure de recharge pour véhicules électriques et hybrides sur le parking de l'Espace VIVANS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -73,7 +77,11 @@
       "famille": 3,
       "resume": "Le conseil accepte le contrat d'assurance des risques statutaires du personnel proposé par CNP Assurances et le courtier Relyens SPS, pour 4 ans à compter du 01/01/2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        6
+      ],
       "page": 9
     }
   ],

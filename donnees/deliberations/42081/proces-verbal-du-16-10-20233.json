@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil crée des emplois administratifs à temps complet et à 28 heures hebdomadaires à compter du 1er janvier 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

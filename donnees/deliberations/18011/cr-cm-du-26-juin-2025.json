@@ -159,7 +159,11 @@
       "famille": 2,
       "resume": "Le conseil décide de donner au Pôle musical et culturel, inauguré en avril 2024, le nom d'un ancien maire, en hommage à celui qui a initié ce projet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 14
     }
   ],

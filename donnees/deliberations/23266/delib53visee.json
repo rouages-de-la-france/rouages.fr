@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une entreprise pour des portes pleines, d'un montant HT de 4 292,00 € (4 528,06 € TTC).",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     }
   ],

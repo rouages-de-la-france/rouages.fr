@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le règlement intérieur de la salle des associations et celui de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le remplacement du fourneau gaz par un piano de cuisson électrique et retient l'offre de Froid Équipement Service pour 2 721,88 € HT, soit 3 266,26 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

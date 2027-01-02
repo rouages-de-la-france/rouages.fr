@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la réactualisation des conventions avec Rivas sur le fonctionnement du RPI.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 0,
       "resume": "Le conseil renouvelle le contrat de maintenance du panneau lumineux, pour 1 610 € annuel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

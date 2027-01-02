@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 1 000 € à l'ASD pour ses frais de transport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        3,
+        null
+      ],
       "page": 66
     },
     {

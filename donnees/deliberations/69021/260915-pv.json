@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification de l'article 3 du chapitre 1 du règlement intérieur du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 1
     },
     {

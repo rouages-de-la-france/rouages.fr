@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil municipal décide de mettre à disposition du SDIS, à titre gratuit, la travée du garage communal attenante à la salle des radios et des sanitaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

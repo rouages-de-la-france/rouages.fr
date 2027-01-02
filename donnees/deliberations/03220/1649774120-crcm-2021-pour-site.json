@@ -489,7 +489,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la proposition de la société MONDAY de racheter le matériel et le mobilier du restaurant pour 2 400,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 16,
       "seance": "2021-09-10"
     },
@@ -603,7 +607,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la modification du PDIPR, demande la conservation et l'inscription de chemins ruraux et s'engage à conserver le caractère public et ouvert des chemins inscrits.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 20,
       "seance": "2021-12-03"
     }

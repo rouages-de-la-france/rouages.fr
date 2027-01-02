@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la réadhésion de la commune au groupement de commandes d'électricité porté par le Syndicat Départemental d'Energies du Cantal et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -50,7 +54,11 @@
       "famille": 1,
       "resume": "Le conseil accepte le transfert de la compétence en matière d'élaboration des documents d'urbanisme à la Communauté de Communes du Pays de Mauriac.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

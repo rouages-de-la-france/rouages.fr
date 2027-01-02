@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avenant à la convention du point de médiation numérique, qui fixe la facturation à 42 € pour un rendez-vous individuel d’une heure, 84 € pour un atelier collectif de deux heures et 14 € par date d’intervention pour le trajet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 14
     },
     {

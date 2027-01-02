@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas adopter le compte administratif 2014 de la commune, qui présente un excédent de fonctionnement de 259 391,15 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas approuver le compte de gestion 2014 de la commune.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas affecter comme proposé le résultat de fonctionnement 2014 de 259 391,15 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil refuse le budget primitif 2015 de la commune, présenté à 675 818,00 € en fonctionnement et 2 883 570,00 € en investissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 4
     }
   ],

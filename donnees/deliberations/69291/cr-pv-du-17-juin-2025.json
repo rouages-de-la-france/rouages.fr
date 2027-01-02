@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention exceptionnelle de 300 € au Rugby Club du Pays de l'Ozon pour l'aider à financer un tournoi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget annexe Assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 10
     },
     {
@@ -114,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 10
     }
   ],

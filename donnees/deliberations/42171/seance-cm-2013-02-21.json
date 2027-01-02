@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du CRCA un emprunt de 70 000 € pour l’achat d’une maison et un emprunt de 250 000 € pour la réhabilitation de la Salle d’Animation, au taux fixe de 4.07 % sur 20 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {

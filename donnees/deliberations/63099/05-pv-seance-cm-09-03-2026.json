@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte administratif 2025, avec un résultat définitif de 658 850,13 €, le maire s’étant retiré.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 520 000,00 € du résultat de fonctionnement en réserve et reporte 150 448,78 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026, équilibré à 3 180 000 € en fonctionnement et à 3 144 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil approuve deux plans de financement de l’opération, de 1 967 638 € HT, l’un avec une subvention du Fonds Vert, l’autre avec une subvention du FEDER.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 5
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la Taxe d’Aménagement et fixe son taux à 1.5 % sans sectorisation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

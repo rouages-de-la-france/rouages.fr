@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil décide de retenir une parcelle de 2 ha comme zone d'accélération des énergies renouvelables, uniquement pour une éventuelle installation de panneaux photovoltaïques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 4
     },
     {

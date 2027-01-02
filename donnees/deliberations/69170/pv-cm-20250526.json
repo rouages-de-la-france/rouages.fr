@@ -69,7 +69,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion de soutien aux chasseurs, dont il partage les préoccupations face aux contraintes qui pèsent sur eux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

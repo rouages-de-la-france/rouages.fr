@@ -135,7 +135,11 @@
       "famille": 2,
       "resume": "Le conseil limite à 2 % la hausse des loyers des logements communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        6
+      ],
       "page": 31,
       "seance": "2025-03-10"
     },
@@ -315,7 +319,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        4
+      ],
       "page": 95,
       "seance": "2025-09-09"
     },

@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Les élus émettent un avis favorable sur les menuiseries en pvc proposées dans le devis d'une entreprise pour l'école, plutôt que sur l'alu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 10
     }
   ],

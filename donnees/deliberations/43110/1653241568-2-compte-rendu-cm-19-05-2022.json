@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil accepte l’installation d’un poteau d’éclairage public à la salle polyvalente, pour éclairer le terrain de pétanque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

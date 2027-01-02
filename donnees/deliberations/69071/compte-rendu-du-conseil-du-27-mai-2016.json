@@ -41,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -50,7 +54,11 @@
       "famille": 2,
       "resume": "La hausse du loyer de la Cure n'est pas appliquée à l'association paroissiale pendant les six prochains mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {

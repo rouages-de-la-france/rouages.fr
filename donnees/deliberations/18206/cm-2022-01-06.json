@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Après l'abandon d'exploitation de la parcelle n°1 par une société, le conseil décide de valider la proposition de l'affouage, l'une des deux possibilités proposées par l'ONF.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 3
     },
     {

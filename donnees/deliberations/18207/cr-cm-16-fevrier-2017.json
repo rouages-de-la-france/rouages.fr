@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement des travaux de sécurisation et d’accessibilité de l’école maternelle Beauséjour, de 22 534.00 HT, et sollicite 7 887.00 au titre de la DETR 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil décide de mettre gracieusement des salles municipales à disposition des familles endeuillées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 10
     }
   ],

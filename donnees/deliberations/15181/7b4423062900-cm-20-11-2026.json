@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil vote pour la mise en place de caméras de vidéoprotection sur les lieux de collecte des déchets, par une commande groupée proposée par la communauté de communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

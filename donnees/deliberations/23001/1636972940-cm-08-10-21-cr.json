@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la mise en vente du presbytère au prix de 65 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2013 du budget principal, qui fait ressortir un excédent de 37 079,84 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 1
     },
     {

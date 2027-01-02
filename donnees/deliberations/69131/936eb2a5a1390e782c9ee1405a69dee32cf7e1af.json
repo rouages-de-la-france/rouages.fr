@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession de la parcelle C20, sise 10 Rue de Verdun, au profit de la SAS EDMP ARA, au prix de 200 000 euros.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 2
     },
     {

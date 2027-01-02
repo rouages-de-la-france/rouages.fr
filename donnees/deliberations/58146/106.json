@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les nouveaux tarifs du centre de loisirs, avec une augmentation de 10 % pour l'accueil extrascolaire, et révise ceux de l'accueil périscolaire à compter du 1er septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

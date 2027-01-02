@@ -150,7 +150,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord à l’adhésion de la commune au Syndicat Intercommunal du Service Public de l’Eau en Cévennes à effet au 1er janvier 2025 et au transfert de la compétence eau et assainissement collectif, avec clôture du budget annexe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 11
     }
   ],

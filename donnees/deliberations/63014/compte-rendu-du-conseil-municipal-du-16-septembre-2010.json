@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°02 relative au budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le lancement du renouvellement du contrat d’affermage du marché de plein air.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement des travaux du complexe sportif Paul Bourzac et autorise une demande de subvention auprès du Conseil Général du Puy-de-Dôme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le contrat RGPD avec la société GAIA, d’une durée de 5 ans et d’un montant annuel de 400€, et sa nomination comme délégué à la protection des données.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 7
     },
     {

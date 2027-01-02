@@ -15,7 +15,11 @@
       "famille": 8,
       "resume": "Le conseil autorise le don de 13 gilets pare-balles réformés à l’association Giletukraine.org, à destination de la population civile et du personnel soignant en Ukraine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -204,7 +208,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de 2 postes d’adultes relais à la direction prévention médiation sécurité et autorise le maire à signer la convention avec l’État.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        3,
+        null
+      ],
       "page": 60
     },
     {

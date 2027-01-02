@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Fixe à 7 le nombre des adjoints au maire, soit 2 postes supplémentaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 5,
       "resume": "Autorise le maire à solliciter l’avis conforme de Riom Limagne et Volcans pour ouvrir les commerces de détail six dimanches en 2018, puis à prendre les arrêtés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        1,
+        null
+      ],
       "page": 3
     },
     {

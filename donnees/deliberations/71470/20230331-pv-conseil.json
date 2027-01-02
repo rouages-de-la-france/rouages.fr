@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux communaux pour 2023 : taxe d’habitation sur les résidences secondaires 5.78 %, taxe foncière sur les propriétés bâties 30.90 % et taxe foncière sur les propriétés non bâties 20.59 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        null
+      ],
       "page": 2
     },
     {

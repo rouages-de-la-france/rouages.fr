@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter le Département du Puy-De-Dôme, la Préfecture, la région AURA et le programme LEADER pour financer la gestion automatisée des accès au complexe sportif Jean Duval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter le Département du Puy-De-Dôme, la Préfecture, la région AURA et le programme LEADER pour financer le chauffage de l'église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

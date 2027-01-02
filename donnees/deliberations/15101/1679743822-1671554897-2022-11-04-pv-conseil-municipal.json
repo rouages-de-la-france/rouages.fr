@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec Hautes Terres Communauté qui revoit les points de collecte des déchets ménagers, moins nombreux et plus proches des axes de transports principaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil clôture le budget du CCAS, en conséquence du passage à la M57.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 3
     },
     {

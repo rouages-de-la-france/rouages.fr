@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide de créer deux places de stationnement « Arrêt minutes » au niveau de la place du marché.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 500 € à l'association « Cinépassion ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2016 : 3 319 919,99 € en fonctionnement et 2 391 053,73 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 5
     },
     {

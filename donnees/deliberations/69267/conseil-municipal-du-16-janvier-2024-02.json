@@ -42,7 +42,11 @@
       "famille": 8,
       "resume": "Le conseil décide de ne pas donner une suite favorable à la proposition de l'application « Jouons Local ».",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        9,
+        null
+      ],
       "page": 2
     },
     {

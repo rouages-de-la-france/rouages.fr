@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Approuve l'avenant n° 1 à la convention de conseil en énergie partagé : aucune contribution pour 2023 et 250.00 € pour 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Approuve un avis favorable, assorti d'observations sur les territoires ruraux, au projet de Plan de Mobilité des Territoires Lyonnais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        7
+      ],
       "page": 5
     },
     {

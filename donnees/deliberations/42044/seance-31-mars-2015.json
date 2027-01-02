@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à lancer une consultation de maîtrise d'œuvre par procédure négociée pour réhabiliter la piscine municipale, dont les travaux sont estimés à 3 900 000 € HT, et à solliciter tout financeur possible.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -186,7 +190,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention d'adhésion à l'Association pour le développement et la promotion des marchés, pour une cotisation annuelle de 2 100 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 9
     },
     {
@@ -195,7 +203,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter une subvention auprès de la Région au titre du Projet Stratégique Agricole et de Développement Rural pour la création d'un marché de producteurs.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 10
     },
     {
@@ -249,7 +261,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'inscription de la commune au concours des villes et villages fleuris pour le maintien de la 3ème fleur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 11
     },
     {

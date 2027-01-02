@@ -91,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le changement de nom du SITS du secteur d'Avord, remplacé par SITS de la Septaine, et le transfert de son siège social à la Communauté de communes de la Septaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le projet de démolition de la friche industrielle et autorise le maire à engager une procédure de consultation (MAPA).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le démantèlement de 5 aérogénérateurs existants et l’implantation de 4 nouveaux par la société parc éolien de Forge, à Mareuil-sur-Arnon et Saint-Ambroix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        1,
+        null,
+        14
+      ],
       "page": 6
     }
   ],

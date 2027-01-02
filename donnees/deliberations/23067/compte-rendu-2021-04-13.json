@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux d'imposition en 2021 et de les porter à 40,81 % pour la taxe foncière sur les propriétés bâties et 43.65 % pour les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

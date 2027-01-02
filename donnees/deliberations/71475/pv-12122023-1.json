@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil adopte des mouvements de crédits en fonctionnement et en investissement sur le budget principal 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {

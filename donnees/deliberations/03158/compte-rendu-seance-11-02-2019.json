@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l’Association Raid Cord une subvention exceptionnelle de 5 000€ pour le Championnat de France de Tire à la Corde, montant choisi par 11 voix, contre 6 voix pour 3 000€ et 3 voix pour 4 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 4
     },
     {

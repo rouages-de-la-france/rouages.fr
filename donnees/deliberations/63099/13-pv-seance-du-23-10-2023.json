@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Donne un avis favorable à la demande de la société exploitante de prolongation d’exploitation et de remise en état de la carrière de basalte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 3
     },
     {

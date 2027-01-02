@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avant projet d'aménagement, dont le coût peut être évalué entre 250 000 € et 296 650 €, et autorise la poursuite des études.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 3
     },
     {

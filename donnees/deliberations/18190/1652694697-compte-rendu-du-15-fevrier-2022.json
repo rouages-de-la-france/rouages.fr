@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil retient une répartition des tarifs de la cantine en 5 niveaux selon le quotient familial, de 1€ à 4.00€ le repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil maintient en 2025 les taux 2024 : foncier bâti 37.33 %, foncier non bâti 34.34 %, taxe d'habitation 11,32 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le budget 2025 de la commune : 342 313.82 € en fonctionnement et 541 837.83 € en investissement, soit un budget total de 884 151.65 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -87,7 +95,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

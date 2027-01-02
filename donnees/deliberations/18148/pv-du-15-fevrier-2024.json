@@ -177,7 +177,11 @@
       "famille": 6,
       "resume": "Le conseil municipal valide une aide de 500 € maximum par jeune de la commune pour passer le BAFA, avec un montant annuel de 2 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 8
     }
   ],

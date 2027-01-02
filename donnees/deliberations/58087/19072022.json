@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil valide le principe architectural et l'implantation de la chaufferie, le tuyau de raccordement des logements passant par l'extérieur de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

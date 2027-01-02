@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil refuse, par un vote à bulletins secrets, le projet de création d'une micro crèche sur les communes de BRINAY, CHERY, QUINCY et LURY.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 2
     },
     {

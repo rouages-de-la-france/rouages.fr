@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la demande d'aide à la Région pour la réhabilitation de quatre locaux de l'ancienne école.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention pour une étude de l'agence ACDEAU, d'un montant de 35850,00 € HT, sur la réhabilitation de la cité Saint-Beauzire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la demande de subvention pour changer le chauffage de la mairie ou de la salle des fêtes.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil valide la demande de subvention au Fonds Cantal Solidaire 2025 pour ces travaux, d'un montant de 28524,11 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 5
     },
     {
@@ -60,7 +76,11 @@
       "famille": 6,
       "resume": "La demande de subvention au Fonds Cantal Solidaire 2026 pour ces travaux, estimés à 96 850,00 € HT, est refusée par la voix prépondérante du maire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        7,
+        null
+      ],
       "page": 5
     }
   ],

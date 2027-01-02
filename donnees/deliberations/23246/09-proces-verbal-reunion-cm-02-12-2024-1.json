@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 200 € le loyer du local du 25 route d'Aubusson, si le syndicat d'eau accepte d'y installer son secrétariat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil écarte un loyer de 180 € pour le local du 25 route d'Aubusson proposé au syndicat d'eau.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        6,
+        null
+      ],
       "page": 2
     },
     {

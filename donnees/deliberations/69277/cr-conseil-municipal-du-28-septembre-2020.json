@@ -150,7 +150,11 @@
       "famille": 4,
       "resume": "Le conseil refuse ce transfert automatique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        2,
+        null
+      ],
       "page": 29
     },
     {
@@ -168,7 +172,11 @@
       "famille": 6,
       "resume": "Les crédits de paiement 2020 augmentent de 70 000 € pour le complexe sportif Marcel Gonzales et de 10 000 euros pour la rue de la République.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 33
     },
     {

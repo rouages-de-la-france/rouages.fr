@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes administratifs 2017 des lotissements Bellevue, Montifaux, Seytive et La Provende 1, 2 et 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les Budgets Primitifs 2018 des sections La Bitortie, Gouttemaine, Rambe, Seytive, La Chevalerie Les Bessières, Le Poyol et Vachon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

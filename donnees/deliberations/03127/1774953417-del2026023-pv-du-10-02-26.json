@@ -132,7 +132,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la convention de services avec l'association RJFM pour 2026, avec une contribution de 220,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 6
     },
     {

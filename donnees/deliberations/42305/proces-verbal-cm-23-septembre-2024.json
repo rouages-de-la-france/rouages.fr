@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil approuve un groupement de commandes avec Saint-Jean-Bonnefonds et Sorbiers pour la gestion du lieu d'accueil enfants-parents, coordonné par Saint-Jean-Bonnefonds.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil adhère au groupement de commandes pour l'acquisition de kits Micro-Folie mobiles et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 5
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "Le conseil modifie sa délibération du 6 novembre 2023 et valide l'avant-contrat de vente de la parcelle AD n° 626, de 1 415 m², au profit des sociétés du futur pôle santé.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 14
     },
     {

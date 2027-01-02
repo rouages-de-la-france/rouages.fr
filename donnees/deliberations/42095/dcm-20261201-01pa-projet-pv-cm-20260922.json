@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 10 avril 2026 et reporte celui du 26 mai 2026 au prochain conseil.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        8
+      ],
       "page": 3
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe sur la vacance des locaux d'habitation, en remplacement de la taxe d'habitation sur les logements vacants, à compter de l'année 2027.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 16
     },
     {
@@ -82,7 +90,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 20
     },
     {
@@ -100,7 +112,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        8
+      ],
       "page": 22
     },
     {
@@ -109,7 +125,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        8
+      ],
       "page": 23
     },
     {
@@ -118,7 +138,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        8
+      ],
       "page": 23
     },
     {
@@ -127,7 +151,11 @@
       "famille": 4,
       "resume": "Le conseil abroge son règlement intérieur du 26 mai 2026 et approuve le nouveau pour la mandature 2026-2032, qui modifie les questions du public en fin de séance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 25
     },
     {
@@ -136,7 +164,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs : il supprime un poste de technicien et un poste d'adjoint technique, et crée un poste de technicien principal et un poste d'adjoint administratif.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 26
     },
     {
@@ -145,7 +177,11 @@
       "famille": 3,
       "resume": "Le conseil crée au maximum 30 emplois non permanents pour l'encadrement des enfants durant le temps périscolaire, du 1er septembre 2026 au 03 juillet 2027.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 27
     },
     {
@@ -154,7 +190,11 @@
       "famille": 3,
       "resume": "Le conseil crée des emplois non permanents pour les activités destinées aux adultes dans les centres sociaux, du 14/09/2026 au 30/06/2027.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 28
     },
     {
@@ -163,7 +203,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à signer avec le CCAS les conventions individuelles de mise à disposition d'agents auprès de la Ville, qui remboursera leurs rémunérations et charges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 28
     },
     {
@@ -315,7 +359,11 @@
       "famille": 6,
       "resume": "Le conseil crée des abonnements de 10 heures (25 € pour Firminy, 36 € pour les extérieurs) et de 20 heures (45 € et 68 €), et une entrée à 1 € pour les habitants en période de vigilance rouge canicule.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 47
     },
     {

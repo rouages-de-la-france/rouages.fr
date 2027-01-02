@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer la convention constitutive d'un groupement de commande permanent entre la commune et le CCAS d'Écully.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 16
     },
     {
@@ -96,7 +104,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le règlement général de la centrale d'achat territoriale de la Métropole de Lyon, autorise la signature de la convention d'adhésion et délègue au maire la décision d'y recourir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 17
     },
     {
@@ -105,7 +117,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention entre l'Etat, le centre commercial Ecully Grand Ouest et la ville visant au développement d'un plan de sécurisation de cet espace commercial, pour une durée de un an renouvelable et sans engagement financier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        2,
+        null
+      ],
       "page": 18
     },
     {
@@ -145,7 +161,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition auprès de Lyon Métropole Habitat d'un local commercial de 59 m² au 11 rue Tramier, à 100 000 euros hors frais et taxes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 26
     },
     {
@@ -154,7 +174,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer le permis de construire d'un office de cuisine temporaire de 36 m² pendant la construction du restaurant scolaire de Charrière Blanche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 28
     },
     {

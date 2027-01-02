@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil accepte, à titre très exceptionnel, de louer la SAR à la classe en 4 de Saint-Lager pour le week-end des conscrits des 2 et 3 mars 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi non permanent d’adjoint technique principal 2ème classe de 20.50/35ème, pour une durée maximale de 12 mois sur une période de 18 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le rapport annuel sur le prix et la qualité du service public « Déchets » de l'exercice 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

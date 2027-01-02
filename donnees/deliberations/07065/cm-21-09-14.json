@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil abandonne définitivement le recouvrement d'une dette d'eau, entre 1500 et 1800 euros, laissée par Verytex, qui gérait le Moulinage jusqu'à la fermeture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

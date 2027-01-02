@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -86,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2022 à 10,46 % pour la taxe d'habitation, 30,79 % pour le foncier bâti et 27,23 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -108,7 +116,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -117,7 +129,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 6
     },
     {

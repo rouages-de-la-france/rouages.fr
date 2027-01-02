@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil décide de donner suite à la proposition de LOIRE HABITAT pour la création de logements sur la Route de Roanne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil octroie, à compter du 1er janvier 2027, la gratuité de la salle des fêtes aux associations communales pour 2 prêts à l'année et l'assemblée générale de chaque association, la fête patronale et la brocante annuelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement d'utilisation des deux salles municipales à destination des associations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement d'utilisation de la salle des fêtes à destination des particuliers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -69,7 +81,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement d'utilisation de la salle à destination des particuliers, suite aux changements concernant la régie de location.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -96,7 +112,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 5
     },
     {

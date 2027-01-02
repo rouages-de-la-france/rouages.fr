@@ -163,7 +163,11 @@
       "famille": 8,
       "resume": "Le conseil refuse, à bulletin secret, le passage sur le territoire de la commune d'une canalisation de gaz qui relierait au réseau une unité de production de biométhane projetée à Chavannes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 14
     },
     {

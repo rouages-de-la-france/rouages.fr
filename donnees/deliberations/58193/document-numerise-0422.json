@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil valide le recours à l'emprunt pour la réhabilitation de l'école élémentaire, avec un crédit relais de 1.128.080,00 € sur 3 ans et un prêt à taux fixe de 1.271.920,00 € sur 19 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

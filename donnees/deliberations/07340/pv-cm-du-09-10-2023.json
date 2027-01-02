@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise une décision modificative de 21 500 € en dépenses et en recettes d'investissement, dont 41 000 € de plus pour les documents d'urbanisme et 19 500 € de plus pour les bâtiments publics.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 1
     },
     {

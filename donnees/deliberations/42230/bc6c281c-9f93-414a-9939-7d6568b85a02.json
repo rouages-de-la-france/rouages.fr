@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser à la Chambre de Métiers et de l'Artisanat une subvention de 125 € par jeune en formation, soit 250 € pour 2 jeunes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

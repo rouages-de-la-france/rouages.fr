@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil est favorable au maintien du point lecture jusqu’au renouvellement du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        3
+      ],
       "page": 4
     },
     {

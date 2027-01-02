@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil confie au Syndicat Départemental d’Energies la collecte des redevances d’occupation du domaine public dues par les opérateurs de communications électroniques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une participation de 22256,48€ pour les enfants de la commune scolarisés à l’école privée de la Présentation à Langeac.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

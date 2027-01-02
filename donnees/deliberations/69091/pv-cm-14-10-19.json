@@ -109,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil cède à la Métropole de Lyon, au prix de 57 €/m², des biens situés 19, 21, 23 et 29 rue Longarini et la salle Malik Oussekine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 50
     },
     {
@@ -190,7 +194,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les modifications du tableau des effectifs de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 57
     },
     {
@@ -199,7 +207,11 @@
       "famille": 3,
       "resume": "Le conseil crée des emplois contractuels pour faire face à des accroissements temporaires d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 58
     },
     {
@@ -217,7 +229,11 @@
       "famille": 5,
       "resume": "Le conseil autorise la signature d'un avenant à la convention de vidéoprotection avec l'État, qui ne souhaite plus piloter les caméras depuis ses services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 59
     },
     {

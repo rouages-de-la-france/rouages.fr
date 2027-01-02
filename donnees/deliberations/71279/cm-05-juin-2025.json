@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de PLUi de la Communauté de Communes Le Grand Charolais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

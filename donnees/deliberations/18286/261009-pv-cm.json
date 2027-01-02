@@ -41,7 +41,11 @@
       "famille": 7,
       "resume": "Le conseil municipal vote l’achat de poubelles bi-flux par l’intermédiaire du SICTREM, à 800€ l’unité avec une participation de CITEO de 400€ par poubelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

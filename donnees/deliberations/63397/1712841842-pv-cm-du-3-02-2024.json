@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "Le conseil refuse de donner une suite favorable à la demande d'études techniques et de campagne de mesure de la société Tenergie Développement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        13,
+        null
+      ],
       "page": 6
     },
     {

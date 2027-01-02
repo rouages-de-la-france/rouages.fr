@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le projet de restauration de façade, retient une entreprise pour le lot Maçonnerie pour 62 679 € HT, soit 75 214,80 € TTC, et déclare infructueux le lot Menuiseries bois, qui sera relancé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux de mise en place de la coupure de nuit de l'éclairage public confiés au SIEL-TE, avec 4 panneaux pour 480 € HT, dont 288 € à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

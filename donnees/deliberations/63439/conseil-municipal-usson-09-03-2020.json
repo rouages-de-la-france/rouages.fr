@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe, la voix du maire étant prépondérante, les taux 2020 : taxe d'habitation 9.47 %, taxe foncière des propriétés bâties 16.50 % et des propriétés non bâties 72.45 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 1
     },
     {

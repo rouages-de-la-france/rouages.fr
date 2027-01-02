@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la société Habitat Dauphinois à vendre 8 villas situées rue des Melzasses.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 3
     },
     {

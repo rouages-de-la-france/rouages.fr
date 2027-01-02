@@ -67,7 +67,11 @@
       "famille": 1,
       "resume": "Le conseil approuve, à bulletin secret, le projet de PLUi arrêté par la communauté de communes, avec des demandes de changement de zonage, dont l’inclusion de parcelles dans la zone urbaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 7
     },
     {

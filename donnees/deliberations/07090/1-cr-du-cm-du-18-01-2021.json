@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les demandes de subventions auprès de la Région et de l'Etat, le plan de financement et le calendrier des opérations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

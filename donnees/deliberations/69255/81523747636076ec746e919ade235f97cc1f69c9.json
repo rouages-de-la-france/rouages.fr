@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la charte de l'évolution durable de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 2
     },
     {

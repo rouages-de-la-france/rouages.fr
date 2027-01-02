@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d'une entreprise pour reprendre un regard et le busage d'un fossé à Chez Charles, avec 1500€ HT à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 1
     },
     {

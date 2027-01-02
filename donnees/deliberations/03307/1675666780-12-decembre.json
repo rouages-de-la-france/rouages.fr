@@ -114,7 +114,11 @@
       "famille": 5,
       "resume": "Le conseil donne son accord à l'extinction complète de l'éclairage public dans le bourg à partir de minuit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 5
     },
     {

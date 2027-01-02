@@ -46,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'implanter à l'entrée du village, à la charge de la mairie, un panneau indiquant le jumelage avec Bolsena.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {

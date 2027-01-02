@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le transfert de 40 000,00 € de crédits des frais d'études vers les installations, le matériel et l'outillage de voirie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le transfert de 500,00 € de crédits des charges de personnel vers les autres charges de gestion courante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        4
+      ],
       "page": 8
     },
     {

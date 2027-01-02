@@ -78,7 +78,11 @@
       "famille": 8,
       "resume": "Le conseil soutient l'appel pour un Pacte finance-climat européen et affirme la volonté de la commune de s'engager dans la lutte contre le dérèglement climatique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        5
+      ],
       "page": 5
     }
   ],

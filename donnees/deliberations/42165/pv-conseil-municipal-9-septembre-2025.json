@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve, au scrutin secret, le transfert de la compétence assainissement collectif à la communauté de communes de Forez-Est au 01/01/2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        8,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil approuve, au scrutin secret, le transfert de la compétence eau potable à la communauté de communes de Forez-Est au 01/01/2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        9,
+        null
+      ],
       "page": 3
     },
     {

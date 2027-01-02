@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs du Conservatoire Municipal applicables à compter du 1er septembre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 15
     }
   ],

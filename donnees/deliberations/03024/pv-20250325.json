@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil retient la proposition de la Caisse d'Epargne pour un emprunt de 47 000 € à taux fixe de 3.34 % sur 7 ans, à échéance trimestrielle, avec 100 € de frais de dossiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

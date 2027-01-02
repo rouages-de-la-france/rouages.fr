@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la cession d'une partie de la parcelle section E n° 777 dans les mêmes conditions à la SCI AQUARELLE, avec faculté de substitution pour tout organisme de crédit-bail.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 3
     },
     {

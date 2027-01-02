@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil accepte les moins-values de -16 988 € HT sur le lot volets et de -1 940 € HT sur le lot plomberie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l’école primaire privée de Saint-Félicien la subvention demandée de 11 € par enfant et par nuit pour une classe de découverte en mars 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {

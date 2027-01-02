@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions aux associations telles qu’elles figurent dans le tableau joint en annexe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 11
     },
     {

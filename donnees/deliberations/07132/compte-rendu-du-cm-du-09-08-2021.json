@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention tripartite d'études et de veille foncière avec l'EPORA et la Communauté de Communes du Val de Ligne pour l'îlot Saint-Vincent, d'une durée de 4 ans prorogeable, l'EPORA finançant les études à 80% dans la limite de 24 000€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil alloue aux associations des subventions de fonctionnement pour un montant global de 10 490.00€ au titre de l'exercice 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 4
     }
   ],

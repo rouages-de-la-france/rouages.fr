@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide la réalisation des aménagements de sécurité rue du Coudet et rue des écoles, pour un montant de 9 907.50 € HT, et sollicite une subvention au titre des amendes de police auprès du Département du Puy de Dôme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit la taxe d'aménagement au taux de 5 %, avec une exonération à 100% pour les logements sociaux et à 50% pour les habitations principales financées avec un prêt à taux zéro pour les surfaces supérieures à 100 m2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {

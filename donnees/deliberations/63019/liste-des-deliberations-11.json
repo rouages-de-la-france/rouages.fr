@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026 du budget principal, sans reprise des résultats antérieurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026 du budget annexe des bâtiments locatifs, avec un nouvel emprunt de 450 000 € pour le réaménagement de la Croix-Blanche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 4
     },
     {

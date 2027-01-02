@@ -91,7 +91,11 @@
       "famille": 3,
       "resume": "Le conseil adopte un amendement du maire qui retire du projet toutes les suppressions de postes et 11 créations de postes, pour n'en garder que trois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 64
     },
     {
@@ -109,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil adopte un amendement présenté par le maire à la délibération sur les tarifs municipaux de 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 68
     },
     {

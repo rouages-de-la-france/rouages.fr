@@ -51,7 +51,11 @@
       "famille": 8,
       "resume": "Le conseil, au scrutin secret, formule le vœu que le projet de Centre Educatif Fermé à Riocreux ne puisse se réaliser si préalablement la majorité des riverains n’y adhère pas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 3
     },
     {

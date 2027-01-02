@@ -42,7 +42,24 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
+      "page": 2
+    },
+    {
+      "numero": "2020 / 021",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        9,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,16 +77,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
-      "page": 2
-    },
-    {
-      "numero": "2020 / 021",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

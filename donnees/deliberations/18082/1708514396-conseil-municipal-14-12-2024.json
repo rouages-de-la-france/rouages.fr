@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil émet un avis favorable sur la vente par SA France LOIRE d’un logement situé dans le lotissement des Fourmis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

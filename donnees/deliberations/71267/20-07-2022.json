@@ -114,7 +114,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'ouverture d'un poste statutaire d'adjoint technique territorial de 30H84.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

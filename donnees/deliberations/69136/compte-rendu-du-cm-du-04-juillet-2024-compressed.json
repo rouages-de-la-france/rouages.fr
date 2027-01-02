@@ -91,7 +91,11 @@
       "famille": 5,
       "resume": "Le conseil valide le projet d’extension du système de vidéoprotection et autorise le maire à solliciter auprès du département du Rhône une subvention estimée à 91 391.00 € HT, pour une première tranche de 182 782.00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 5
     },
     {

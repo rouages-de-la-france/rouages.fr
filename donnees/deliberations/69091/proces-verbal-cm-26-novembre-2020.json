@@ -195,7 +195,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur des titres de recettes pour un montant total de 29 891,52 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 47
     },
     {

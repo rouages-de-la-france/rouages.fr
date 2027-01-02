@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de mettre en non valeur un chèque sans provision reçu d'une entreprise à la suite de dégradations de voirie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

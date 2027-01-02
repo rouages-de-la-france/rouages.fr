@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2023 : taxe d’habitation 20,41 %, foncier bâti 53,10 % et foncier non bâti 93,82 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        5,
+        null
+      ],
       "page": 38
     },
     {
@@ -222,7 +226,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de mise à disposition de 24 380 heures de prestation de police municipale intercommunale, pour une durée d’un an.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        5
+      ],
       "page": 67
     },
     {

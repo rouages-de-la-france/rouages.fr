@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de soutien pour la lutte contre les déchets abandonnés diffus avec Citeo, du 1er janvier 2023 au 31 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

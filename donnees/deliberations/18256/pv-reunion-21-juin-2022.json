@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide de confier à une entreprise l’empierrement d’une partie du chemin communal du « Chezal Charpy », pour 1 978,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

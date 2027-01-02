@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 4
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le déclassement d'un terrain de 1 440 m² environ avec ses bâtiments, sur les parcelles AW n°9 et AW n°276, en vue de sa cession.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 13
     },
     {
@@ -132,7 +140,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la vente du terrain de 1 440 m² environ et de son bâtiment au prix de 190 000 € net vendeur, la société RV Immobilier ayant fait une offre d'achat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 14
     },
     {
@@ -249,7 +261,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs par des créations et des suppressions de postes dans les filières administrative, sportive, animation et technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 26
     }
   ],

@@ -127,7 +127,11 @@
       "famille": 1,
       "resume": "Le conseil décide d’intégrer le périmètre d’élaboration du plan local d’urbanisme intercommunal et habitat (PLUiH).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

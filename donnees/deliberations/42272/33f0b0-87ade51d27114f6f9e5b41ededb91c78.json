@@ -150,7 +150,11 @@
       "famille": 8,
       "resume": "Le conseil refuse de valider une motion contre la réforme des retraites 2023.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        10,
+        null
+      ],
       "page": 6
     },
     {

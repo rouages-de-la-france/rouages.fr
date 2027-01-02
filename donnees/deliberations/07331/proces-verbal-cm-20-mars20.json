@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la création de 6 postes d'adjoints au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction des élus : maire 48% de l'IM 835, premier adjoint 15.7%, adjoints 12.4%, avec des indemnités forfaitaires aux conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 7
     },
     {
@@ -73,7 +81,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 12 le nombre de membres du conseil d'administration du CCAS : 6 membres élus et 6 représentants de la société civile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 13
     },
     {
@@ -91,7 +103,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 15
     },
     {
@@ -100,7 +116,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 16
     },
     {

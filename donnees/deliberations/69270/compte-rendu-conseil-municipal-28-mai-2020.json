@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, les attributions prévues par l'article L. 2122-22 du code général des collectivités territoriales, à l'exception des points 21 et 22.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 3
     }
   ],

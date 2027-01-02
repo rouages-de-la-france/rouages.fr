@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce favorablement sur la possibilité d'installation d'un pylône de téléphonie, notamment sur le site du Brandy-Bas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

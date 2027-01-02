@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'attribution d'une subvention de 1000€ à l'association La Turdine Mobile pour financer la pose du logo de la commune sur le véhicule engagé au « 4 L TROPHY ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 5
     },
     {

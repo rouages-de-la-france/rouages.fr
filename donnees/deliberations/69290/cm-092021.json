@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la société H.T Invest de la parcelle BI 150, d’une surface de 2 601 m², au prix de 600 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -204,7 +208,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°2 au lot gros œuvre étendu de la réhabilitation du Théâtre Théo Argence, pour 268 491,03 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -213,7 +221,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°2 au lot menuiseries extérieures aluminium de la réhabilitation du Théâtre Théo Argence, pour 2 421,86 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        2
+      ],
       "page": 10
     },
     {

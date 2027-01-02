@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport adopté le 13 mars 2023 par la CLECT sur les charges transférées des communes à la Métropole de Lyon pour la gestion des milieux aquatiques et la prévention des inondations et pour les terrains familiaux locatifs ; la commune n’est pas concernée par ces charges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

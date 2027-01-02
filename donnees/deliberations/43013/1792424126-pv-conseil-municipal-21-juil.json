@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'équipe menée par ACA ARCHITECTES pour un montant total de 79 042.58€ HT et sollicite des subventions de 39 521.29 € auprès de la DRAC, 23 712.77 € auprès de la région et 15 808.52 € auprès du département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 1,
       "resume": "Le conseil prescrit l'élaboration de la carte communale de Vissac-Auteyrac afin de conserver l'hectare de consommation d'espaces naturels, agricoles et forestiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

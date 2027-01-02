@@ -168,7 +168,11 @@
       "famille": 0,
       "resume": "Le conseil retient le bureau d'étude NCA ENVIRONNEMENT, pour une mission de base de 2 390 € HT et une option de 4 680 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     },
     {

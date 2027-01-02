@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient le repas à 3.90 € pour les familles de la commune et 4.90 € pour les familles extérieures, portés à 5.00 € et 6.00 € en cas d'inscription tardive ou absente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil maintient la garderie à 1.00 € par jour et par enfant, 1.50 € pour 2 garderies, celle de midi restant gratuite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de Roanne Tronçonneuse, de 28000 € hors taxes, pour une tondeuse autoportée, avec reprise de l'ancienne pour 5.320 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -51,7 +63,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de l'entreprise CLAAS, de 4320 € TTC, pour un gyrobroyeur, avec reprise de la balayeuse pour 2000 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     },
     {

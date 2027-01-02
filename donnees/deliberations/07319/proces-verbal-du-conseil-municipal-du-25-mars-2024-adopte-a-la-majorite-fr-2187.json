@@ -109,7 +109,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le programme de protection contre les éboulements rocheux au quartier du Château, boulevard Pasteur et montée du château, son budget réévalué à 344 226 € H.T. et la demande au Département d'une subvention de 103 268 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 12
     },
     {
@@ -171,7 +175,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la programmation prévisionnelle du projet d'expérimentation, d'un coût évalué à 338 100 €, et sollicite le soutien de l'Union Européenne à hauteur de 132 920 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 18
     }
   ],

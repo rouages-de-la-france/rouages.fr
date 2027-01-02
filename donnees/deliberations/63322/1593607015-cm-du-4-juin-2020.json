@@ -64,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil maintient la semaine scolaire sur 4 jours à compter de la rentrée 2020-2021 : lundi, mardi, jeudi et vendredi, 6 heures par jour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

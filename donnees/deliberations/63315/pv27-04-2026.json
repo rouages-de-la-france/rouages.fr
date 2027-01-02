@@ -82,7 +82,11 @@
       "famille": 5,
       "resume": "Le conseil fixe l'extinction de l'éclairage public de minuit à six heures du matin sur tout le territoire communal à compter du 11 mai 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 10
     }
   ],

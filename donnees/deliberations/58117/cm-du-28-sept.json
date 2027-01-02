@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget supplémentaire 2021, avec 633 437,17 € de dépenses et 971 658,55 € de recettes de fonctionnement, et 448 181,50 € de dépenses d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de la construction d'un préau, d'un total de 73 338 € HT, dont 34 870 € de DSIL (Etat) et 21 000 € de DCE (Département), et autorise le maire à déposer les demandes de subvention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 6
     },
     {

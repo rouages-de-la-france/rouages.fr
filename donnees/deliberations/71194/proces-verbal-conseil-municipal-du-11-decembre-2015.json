@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de mettre le tarif de la location à 165 € pour l’Association des Paralysés de France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -114,7 +114,11 @@
       "famille": 4,
       "resume": "La désignation d'un délégué à la protection des données, en interne ou par l'ATDA, est reportée.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        10,
+        16,
+        null
+      ],
       "page": 9
     },
     {

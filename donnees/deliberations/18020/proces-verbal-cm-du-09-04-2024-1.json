@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les subventions 2024, pour un total de 6 950 €, dont 5 000 € à la Garderie d’enfants de Bannay et 1 500 € à l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {

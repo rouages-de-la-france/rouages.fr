@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'acheter une tondeuse débroussailleuse autoportée de marque ISEKI pour un montant de 10 200 € hors taxes et de céder, pour une valeur de reprise de 200 € hors taxes, la tondeuse autoportée acquise en 2008.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil accepte un cadeau de fin d'année d'une valeur de 100 euros pour chaque agent titulaire ou contractuel, en chèques cadeaux ou cartes cadeaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 3,
       "resume": "Le conseil accepte les nouveaux montants annuels de base de l'IFSE et du CIA, dont les maxima vont de 6 000 € à 16 000 € pour l'IFSE et de 1 200 € à 2 380 € pour le CIA, pour un agent à temps complet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 3
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil loue à titre gracieux la salle des fêtes à l'Amicale des Sapeurs-Pompiers de Levet le 6 décembre 2025, l'électricité restant à la charge de l'association.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil acte la dissolution du SIRS de Dun-sur-Auron à compter du 01/01/2026 et accepte les conditions de liquidation de la convention de partage, en optant pour l'option 1.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

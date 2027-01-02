@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avant-projet et le plan de financement du SDE 03 pour le remplacement de l'éclairage extérieur de l'église Saint-Julien, d'un montant de 16 040 € HT, dont 3 208 € HT à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

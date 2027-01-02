@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la convention mettant une partie des services techniques de la commune à disposition de la CC Forez-Est pour l'assainissement collectif, remboursée sur la base de 243,9 heures annuelles à 25 € HT de l'heure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -117,7 +121,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis d'achat d'une table réglable pour un montant de 1 249 € HT, soit 1 503 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

@@ -163,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Budget Supplémentaire 2022, avec 1 354 506,73 € en recettes et en dépenses de fonctionnement, 1 561 668,95 € en recettes d'investissement et 1 414 528,72 € en dépenses d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 59
     },
     {

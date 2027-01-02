@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une demande de subvention de 350 000 € au fonds vert pour le projet de maison partagée, estimé à un million d’euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 975 € au centre social pour l’accueil de loisirs, en hausse de 195 € par rapport au pacte de coopération validé le 28 mars 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {

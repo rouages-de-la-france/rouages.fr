@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'adhésion de la commune à l'association Sainte-Barbe pour l'année 2027, avec une cotisation annuelle de 1.50 euros par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

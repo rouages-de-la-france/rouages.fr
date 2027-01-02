@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le découpage de la commune en deux secteurs d'intervention des pompiers : un nord géré par la caserne de Boën, un sud géré par la caserne de Montbrison.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

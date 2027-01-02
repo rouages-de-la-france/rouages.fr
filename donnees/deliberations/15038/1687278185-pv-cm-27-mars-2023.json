@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le compte administratif 2022 de la commune.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion dressé par le receveur pour l'exercice 2022 n'appelle ni observation ni réserve de sa part.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le compte administratif 2022 de l'assainissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        7,
+        null
+      ],
       "page": 3
     },
     {
@@ -68,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion de l'assainissement dressé par le receveur pour l'exercice 2022 n'appelle ni observation ni réserve de sa part.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 4
     },
     {

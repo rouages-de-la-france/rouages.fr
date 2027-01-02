@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention au titre de la réserve parlementaire d'un sénateur pour l'équipement audio-vidéo et les praticables de la salle d'animation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

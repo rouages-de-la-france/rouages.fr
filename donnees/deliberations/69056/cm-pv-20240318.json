@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 650 euros au Club de l’amitié au titre de l’année 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

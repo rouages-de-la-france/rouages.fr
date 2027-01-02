@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la location des barnums à 150 € pour un et 250 € pour deux, pour les particuliers et les communes non adhérentes à la CCBLM et leurs associations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

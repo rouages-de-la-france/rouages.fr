@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le projet d'enfouissement des lignes électriques et télécoms dans la traverse de Laschamps, qui s'élève à 54 620 euros pour la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

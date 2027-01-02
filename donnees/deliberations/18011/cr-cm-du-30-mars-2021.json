@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 6
     },
     {

@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil émet un avis favorable à la demande du club de pétanque « Le Cochonnet » de s'implanter sur l'ancien terrain de football du Bec d'Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

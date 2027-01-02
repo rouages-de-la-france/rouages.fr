@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil confirme l'achat de l'ensemble immobilier AXAUTO pour 300.000,00 euros et la souscription d'un prêt du même montant auprès de la Caisse d'Epargne, au taux de 4,42 % sur 15 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 4
     },
     {

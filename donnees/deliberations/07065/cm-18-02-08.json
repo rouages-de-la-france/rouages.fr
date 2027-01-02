@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil instaure une taxe sur le bénéfice réalisé lors de la première vente d'un terrain devenu constructible.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 1
     },
     {

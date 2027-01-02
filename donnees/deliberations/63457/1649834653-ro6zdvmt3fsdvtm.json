@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif principal 2022, équilibré à 6 890 500 € pour la section de fonctionnement et 4 897 846 € pour la section d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -137,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe 2022 du restaurant de la chaussade, équilibré à 22 690 € en fonctionnement et 23 458 € en investissement, avec une subvention communale de 7 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 6
     },
     {

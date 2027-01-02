@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil décide l'extinction de l'éclairage public de 23h00 à 5h00 sur toute la commune à compter du 1er juillet 2022, avec un bilan au printemps suivant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        null
+      ],
       "page": 1
     }
   ],

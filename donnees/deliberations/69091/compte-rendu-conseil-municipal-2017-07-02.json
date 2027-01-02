@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les taux d’imposition des 3 taxes locales pour 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -55,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la convention pour 2017, une subvention de 224 800 euros à l’association des Centres Sociaux et une participation de 65 035 euros dans le cadre du CEJ.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -82,7 +94,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la convention pour 2017 et le versement d’une subvention de 50 000 euros à Uni-Est.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -91,7 +107,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la convention pour 2017 et le versement d’une subvention de 25 000 euros à l’association de maintien à domicile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -127,7 +147,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à verser une participation financière à hauteur de 50 % du montant de l’action et à signer les conventions du dispositif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 5
     },
     {
@@ -136,7 +160,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à verser une participation financière à hauteur de 50% du montant de l’action et à signer les conventions du dispositif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -154,7 +182,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -163,7 +195,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -172,7 +208,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d’un fonds de concours de 76.000 euros à la Métropole de Lyon au titre du fonds d’initiative communale 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -181,7 +221,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la procédure de vidéo-verbalisation comme moyen de lutte contre les infractions listées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -289,7 +333,11 @@
       "famille": 3,
       "resume": "Le conseil adopte le programme pluriannuel d’accès à l’emploi titulaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -298,7 +346,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -307,7 +359,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        8,
+        null
+      ],
       "page": 8
     },
     {
@@ -316,7 +372,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        6,
+        null
+      ],
       "page": 9
     }
   ],

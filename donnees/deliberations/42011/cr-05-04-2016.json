@@ -240,7 +240,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention d'accompagnement du SIEL, au tarif journalier de 320 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        5,
+        null
+      ],
       "page": 18
     },
     {

@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché de construction d'une salle de spectacle et des fêtes, en 18 lots, pour un montant total de 2 070 792,62 € H.T. et de 2 484 951,13 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -118,7 +126,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention, d'une durée de 15 ans, pour le financement d'une mare sur le site du verger conservatoire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -140,7 +152,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec ENEDIS la convention de servitudes pour une canalisation souterraine sur la parcelle communale section E n° 481.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 9
     },
     {
@@ -167,7 +183,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec le Rhino Jazz pour un concert le 19 octobre 2018, avec une participation financière de la commune prévue à 2 320 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 10
     }
   ],

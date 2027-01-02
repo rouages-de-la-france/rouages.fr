@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la proposition de la commission d'appel d'offres de retenir l'entreprise ADS PROTECTION pour la vidéoprotection, pour 71 195.01 € HT soit 85 434.01 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 3
     },
     {

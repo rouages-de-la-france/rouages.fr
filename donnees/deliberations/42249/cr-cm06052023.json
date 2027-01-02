@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le vote des taux, en remplacement de la délibération 2023-20 du 30 mars 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        4
+      ],
       "page": 9
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les orientations budgétaires 2021 telles que présentées dans le rapport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 20
     },
     {

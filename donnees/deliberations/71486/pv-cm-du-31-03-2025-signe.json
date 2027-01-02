@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan pluriannuel d'investissement de la ville 2025-2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention d'équilibre de 37 331 € du budget principal de la ville au budget annexe CCAS au titre de l'année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 7
     },
     {
@@ -150,7 +158,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 21
     }
   ],

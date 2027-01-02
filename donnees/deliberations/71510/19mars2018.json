@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2018 : taxe d'habitation 14,15 %, taxe foncière (bâti) 11,92 %, taxe foncière (non bâti) 46,20 %, C.F.E. 20,10 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 3
     },
     {

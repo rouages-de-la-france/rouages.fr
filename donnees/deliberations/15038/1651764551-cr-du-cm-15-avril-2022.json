@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget assainissement 2022, équilibré à 56 494.86 € en exploitation et à 261 211.14 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        null
+      ],
       "page": 2
     },
     {

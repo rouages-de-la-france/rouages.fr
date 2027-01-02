@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026, de 965 023,43 € en fonctionnement et 293 671,96 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 3
     },
     {

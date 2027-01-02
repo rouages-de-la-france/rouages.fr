@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil émet un avis favorable à une participation des stagiaires de 15 € par personne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {

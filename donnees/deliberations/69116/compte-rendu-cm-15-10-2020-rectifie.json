@@ -123,7 +123,11 @@
       "famille": 3,
       "resume": "Le conseil adopte des créations et des suppressions d'emplois au centre de loisirs, au Conservatoire, aux marchés publics et à la crèche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 17
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le programme de travaux du nouveau pôle multifonctions et sollicite une subvention de 3 500 000 euros auprès de la Région Auvergne-Rhône-Alpes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 20
     },
     {

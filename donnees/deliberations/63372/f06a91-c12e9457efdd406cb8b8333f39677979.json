@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le règlement intérieur du Conseil Municipal des Jeunes, composé de 8 articles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

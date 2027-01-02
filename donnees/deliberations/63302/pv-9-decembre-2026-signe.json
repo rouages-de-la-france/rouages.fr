@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le marché de maîtrise d'œuvre avec l'entreprise Ingénierie et Technique de la Construction pour 16 000 € HT et le lancement de l'appel d'offres pour les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 5
     },
     {

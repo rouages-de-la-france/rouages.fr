@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil vote la sectorisation du réseau d'eau potable avec 12 compteurs équipés d'une télégestion, une opération estimée à 140 620€ HT et subventionnée à 80%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

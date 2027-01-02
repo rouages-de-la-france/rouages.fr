@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil alloue à l'école privée Les Marronniers une subvention de 200 € par élève de moins de trois ans domicilié dans la commune pour l'année scolaire 2024/2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        6,
+        null
+      ],
       "page": 2
     },
     {

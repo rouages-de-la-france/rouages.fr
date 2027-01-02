@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la demande de subvention pour la mise en sécurité du mur de la rue de la Croix des Pères, estimée à 24 464 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

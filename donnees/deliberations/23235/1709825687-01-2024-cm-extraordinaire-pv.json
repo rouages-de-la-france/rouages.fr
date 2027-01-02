@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Pour le lot « matelas », le conseil retient Equiphébergement pour 2 100 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

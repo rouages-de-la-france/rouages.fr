@@ -141,7 +141,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la révision du PLU et l'engagement d'une consultation pour choisir un bureau d'étude.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        2,
+        null
+      ],
       "page": 9
     },
     {

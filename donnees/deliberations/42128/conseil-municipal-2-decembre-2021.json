@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil se positionne favorablement au projet éolien « Monts d'Eole » dans sa contribution à l'enquête publique, en relevant des avis sur l'impact paysager et des craintes sur la santé, la faune et la flore.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 3
     },
     {

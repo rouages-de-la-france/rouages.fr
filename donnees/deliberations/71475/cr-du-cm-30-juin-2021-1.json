@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires sur le budget principal, en sections de fonctionnement et d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 1
     },
     {

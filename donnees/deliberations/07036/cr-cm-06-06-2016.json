@@ -77,7 +77,11 @@
       "famille": 4,
       "resume": "Répartition des sièges du futur conseil communautaire selon le droit commun, dont 21 pour Annonay et 1 pour Bogy.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

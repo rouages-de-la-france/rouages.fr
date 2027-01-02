@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 150 € au Sou des Ecoles pour financer les calculatrices des 10 élèves de CM2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 6
     },
     {

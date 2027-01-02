@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil valide le projet d'organisation du temps scolaire, identique à l'existant : lundi, mardi, jeudi et vendredi de 9 heures à 12 heures et de 13h30 à 16h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

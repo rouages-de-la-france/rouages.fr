@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 20€ le prix du mètre carré viabilisé des terrains Chemin des Perrières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        6,
+        null
+      ],
       "page": 3
     }
   ],

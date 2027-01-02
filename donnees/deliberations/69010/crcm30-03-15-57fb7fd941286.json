@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil crée une commission extramunicipale affaires sociales, qui réunit les élus de la commission affaires sociales, des professionnels, des partenaires et des citoyens.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2014 de la commune, avec un résultat cumulé de 542 721,52 € en fonctionnement et de -151 543,71 € en investissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2014 de la commune, conforme au compte administratif.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 151 543,71 à la couverture du besoin de financement en investissement et reprend 391 177,81 en fonctionnement au budget 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        null
+      ],
       "page": 8
     },
     {
@@ -78,7 +94,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2015 de la commune, équilibré à 6 148 158,81 € en fonctionnement et 2 508 460,71 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 13
     },
     {

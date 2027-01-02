@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil décide de remplacer le repas par un colis dont bénéficieront les Anciens à partir de 70 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

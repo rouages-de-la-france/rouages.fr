@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de maintenir la délibération sur la salle multigénérationnelle, mais sans demander la subvention DETR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 1
     },
     {

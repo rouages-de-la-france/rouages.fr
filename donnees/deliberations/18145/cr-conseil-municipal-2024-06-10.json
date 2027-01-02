@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet agrivoltaïque à l'étude présenté par la société HARMONY ENERGY, qui couple une production d'électricité avec un élevage ovin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 1
     },
     {

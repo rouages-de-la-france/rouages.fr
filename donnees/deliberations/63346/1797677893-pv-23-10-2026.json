@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas donner suite à la demande de participation financière au Fonds Solidarité Logement pour 2026.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        10,
+        null
+      ],
       "page": 9
     },
     {

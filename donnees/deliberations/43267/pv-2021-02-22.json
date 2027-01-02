@@ -114,7 +114,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre la moins disante, à 4 860 € TTC, pour l’élagage de 23 platanes avenue Philibert Besson et de 7 arbres chemin du parcours de santé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

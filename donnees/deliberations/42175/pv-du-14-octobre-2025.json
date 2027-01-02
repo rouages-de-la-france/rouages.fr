@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le rapport d’activité 2024 de la CCFE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

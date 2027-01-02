@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil abandonne pour le moment le projet de voirie 2022 et ne sollicitera pas la DETR de 45 447€ ni les 20 000€ accordés par le Conseil Départemental.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

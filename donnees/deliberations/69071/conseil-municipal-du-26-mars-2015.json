@@ -104,7 +104,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer avec le Syndicat Mixte des Monts d'Or une convention pour l'élimination rapide des décharges sauvages, la commune payant 20% des 6 108.25 euros TTC d'un dépôt contenant de l'amiante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        0,
+        null
+      ],
       "page": 3
     }
   ],

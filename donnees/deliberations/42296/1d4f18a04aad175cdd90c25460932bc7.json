@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord à une mission d'études pour la reconstruction du pigeonnier de Donzy, sur un devis de 2 240 € HT, dont les frais seront pris en charge par l'association du patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {

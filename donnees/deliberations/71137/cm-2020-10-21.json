@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil décide de créer, pour la durée du mandat, un 8ème poste d’adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 8
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil fixe au 1er novembre 2020 les indemnités de fonction à 55% de l’indice brut terminal de la fonction publique pour le maire et à 17.6% pour les adjoints et conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 9
     },
     {

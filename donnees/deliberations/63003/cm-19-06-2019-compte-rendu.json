@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention, dans la limite de 10 000 €, du budget principal au budget annexe de l'abattoir en vue d'une étude juridique sur son mode de gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -186,7 +190,11 @@
       "famille": 3,
       "resume": "Le conseil supprime le poste d'attaché principal, catégorie A, à temps complet, et crée un poste d'attaché, catégorie A, à temps complet, à compter du 1er juillet 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 18
     },
     {

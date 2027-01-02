@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une participation de 300 € à l'école maternelle pour la venue d'intervenants du Musée des tissus de Lyon, dont le coût s'élève à 890 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        5,
+        null
+      ],
       "page": 3
     },
     {

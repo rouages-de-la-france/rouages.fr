@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le compte administratif 2023 du budget communal.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        12,
+        null
+      ],
       "page": 9,
       "seance": "2024-04-12"
     },
@@ -65,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le compte administratif 2023 du budget eau.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        12,
+        null
+      ],
       "page": 11,
       "seance": "2024-04-12"
     },
@@ -75,7 +83,11 @@
       "famille": 6,
       "resume": "Le conseil rejette le compte administratif 2023 du budget service municipal de loisirs.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        12,
+        null
+      ],
       "page": 13,
       "seance": "2024-04-12"
     },

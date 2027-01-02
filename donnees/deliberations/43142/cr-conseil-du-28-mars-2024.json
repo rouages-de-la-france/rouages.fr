@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil valide le budget primitif 2024 du lotissement Les Hauts de Birol : 283 060,00 € en fonctionnement et 282 460,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

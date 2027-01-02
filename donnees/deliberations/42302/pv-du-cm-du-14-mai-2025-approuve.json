@@ -64,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'adhésion à l'association Réseau Vélo et Marche pour un montant annuel de 250 € et une durée de 4 ans avec reconduction tacite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -82,7 +86,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs par des créations et suppressions de postes liées à des recrutements et à des départs dans les services techniques, la culture et l'enfance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 12
     },
     {
@@ -109,7 +117,11 @@
       "famille": 7,
       "resume": "Le conseil adhère à la Charte de la biodiversité proposée par Saint-Etienne Métropole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 16
     },
     {

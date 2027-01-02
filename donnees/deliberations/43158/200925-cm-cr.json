@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce pour le départ de la communauté d'agglomération du Puy en Velay du Syndicat des eaux du Velay Rural.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

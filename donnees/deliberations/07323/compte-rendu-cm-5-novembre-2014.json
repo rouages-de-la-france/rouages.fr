@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet d’installation de 5 éoliennes, soumis à enquête publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 1
     },
     {

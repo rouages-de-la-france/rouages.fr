@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil retient le scénario « gestion syndicale standard » comme scénario d'évolution de la mission voirie d'EVOLIS 23 et se déclare prêt à s'y engager si c'est le scénario retenu majoritairement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        5
+      ],
       "page": 2
     },
     {

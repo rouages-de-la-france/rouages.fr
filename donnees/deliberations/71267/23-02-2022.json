@@ -96,7 +96,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la demande d'une étude sur la mise en place de la vidéo-protection et les demandes de subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 2
     },
     {

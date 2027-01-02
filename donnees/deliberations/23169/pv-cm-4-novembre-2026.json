@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil municipal émet un avis favorable sur le projet de pacte de gouvernance de la Communauté d’agglomération du Grand Guéret.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        6
+      ],
       "page": 8
     },
     {

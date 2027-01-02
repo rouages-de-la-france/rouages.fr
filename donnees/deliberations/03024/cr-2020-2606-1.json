@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil arrête les taux pour 2020 à 13.01 % pour le foncier bâti et 33.01 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

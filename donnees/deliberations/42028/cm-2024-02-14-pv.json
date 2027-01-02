@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes de gestion 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil, hors la présence du maire, approuve les comptes administratifs 2023, avec un résultat de clôture du budget principal de 175 373.15 € en fonctionnement et de -54 657.35 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement du budget communal pour 127 759,70 euros au compte 002 et 47 613,45 au compte 1068, et reporte le déficit d'investissement de 54 657,35 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent d'exploitation de 4 649.60€ au compte 002 et reporte l'excédent d'investissement de 54 735.67€ au compte 001.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

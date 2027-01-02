@@ -64,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil approuve, à compter du 1er août 2021, le tableau des effectifs, avec la création de postes d’agent de maîtrise principal, d’adjoint technique principal de 1ère classe et d’adjoint technique principal de 2ème classe pour le centre technique municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 10
     }
   ],

@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte de la tenue du débat d'orientations budgétaires sur l'exercice 2026 au vu du rapport d'orientations budgétaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -46,7 +50,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet de Programme Local de l'Habitat 2026-2031 arrêté par la CCVL, incluant le diagnostic, les orientations et le programme d'actions, ainsi que sur les moyens à mettre en place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        2
+      ],
       "page": 5
     },
     {

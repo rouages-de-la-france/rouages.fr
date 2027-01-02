@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'installation d'un distributeur automatique de pizzas rue du Commerce et fixe la redevance d'occupation du domaine public à 1200 € pour l'année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la proposition d'assurance des risques statutaires d'ALLIANZ, pour 4 ans à compter du 1er janvier 2023, au taux de 8,60 % pour les agents affiliés à la CNRACL, et autorise la convention de suivi avec le Centre de Gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 5
     },
     {

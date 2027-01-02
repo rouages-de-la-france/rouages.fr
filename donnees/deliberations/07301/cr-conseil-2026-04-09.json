@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire 20 compétences, dont les marchés, les contrats d'assurance, les concessions dans les cimetières et le droit de préemption pour les opérations d'un montant inférieur à 200 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

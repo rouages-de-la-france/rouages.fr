@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à contracter un prêt de 84 200 € au taux de 0,59 %, en 7 échéances annuelles, pour l’achat d’un tracteur de 103 200,00 € TTC, après reprise de l’ancien pour 19 000,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

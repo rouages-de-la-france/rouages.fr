@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil rejette l’amendement qui proposait de supprimer les tarifs majorés des accueils périscolaires pour les enfants non domiciliés dans la commune.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        20,
+        null
+      ],
       "page": 19
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs des accueils périscolaires au 1er septembre 2022 selon le quotient familial, de 0,31 € à 0,50 € les 15 minutes pour les enfants domiciliés dans la commune, avec une majoration de 20% pour les autres, et des forfaits annuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 20
     },
     {
@@ -114,7 +122,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le nouveau règlement intérieur des accueils périscolaires, applicable à partir de la rentrée de septembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 21
     },
     {
@@ -123,7 +135,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention de mandat avec le S.D.E.A. pour la construction d’une nouvelle école maternelle, une opération estimée à 1 771 920 € H.T., avec une rémunération du S.D.E.A. de 59 920 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 23
     },
     {

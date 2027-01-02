@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -114,7 +118,11 @@
       "famille": 7,
       "resume": "Le conseil reconduit pour 2025 le dispositif d'aide à la rénovation des façades avec la communauté de communes des rives du Haut-Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        null
+      ],
       "page": 4
     },
     {

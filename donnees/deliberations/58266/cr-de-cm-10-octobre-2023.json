@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil refuse l’aide financière demandée par le Département pour le Maroc à la suite du tremblement de terre.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "Le conseil vote le principe d’une prime de fin d’année pour le personnel, dont le montant sera décidé lors d’une prochaine réunion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 2
     },
     {

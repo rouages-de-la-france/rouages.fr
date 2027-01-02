@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Une subvention de 200.00 € est versée à l’association « Les Ankikikaspattes ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le procès-verbal de mise à disposition gratuite des biens de l’assainissement à la Communauté de Communes Saône Beaujolais est approuvé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {

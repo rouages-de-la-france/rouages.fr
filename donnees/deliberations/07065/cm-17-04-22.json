@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le budget général 2017, qui prévoit 195 619 € d'investissements, dont l'agrandissement du fournil de Pont de Veyrières et la réfection des places du village.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

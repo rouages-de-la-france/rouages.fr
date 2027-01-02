@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 5 postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil fixe, à compter du 27 mars 2026, les indemnités à 45 % de l'indice brut terminal pour le maire et à 19.6 % pour chacun des adjoints et une conseillère déléguée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire les attributions de l'article L. 2122-22, dont les emprunts dans la limite annuelle de 200 000 euros et les marchés de travaux inférieurs à 216 000 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        0
+      ],
       "page": 8
     }
   ],

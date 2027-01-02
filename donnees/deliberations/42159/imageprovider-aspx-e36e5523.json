@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Approuve le compte administratif, avec un résultat global de fonctionnement de -2 287.97 € et un résultat global d'investissement de 4 285.29 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -208,7 +212,11 @@
       "famille": 6,
       "resume": "Approuve les budgets des sections de La Chevalerie et Les Bessières, La Bitortie, Gouttemaine, Seytive, Rambe, Le Poyol et Vachon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 4
     },
     {

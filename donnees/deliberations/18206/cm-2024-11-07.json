@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil se positionne contre l'implantation d'éoliennes sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

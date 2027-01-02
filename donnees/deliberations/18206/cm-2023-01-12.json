@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter le prix du repas scolaire facturé aux familles, qui est de 4,25 € à compter du 1er février 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter le prix de l'heure de garderie facturé aux familles, de 1,60 € à 1,80 € à compter du 1er février 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        6
+      ],
       "page": 4
     },
     {

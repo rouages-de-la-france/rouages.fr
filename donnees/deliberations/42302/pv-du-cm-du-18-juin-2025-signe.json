@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2024 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2024 : 1 515 654.30 € au compte 002 et 950 000.00 € au compte 1068.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 13
     },
     {
@@ -55,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 de 42 364.94 € en fonctionnement et de 602 447.75 € en investissement, avec une réduction de l'emprunt à hauteur de 1 000 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 14
     },
     {
@@ -100,7 +112,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2024 du budget annexe de la nouvelle piscine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 20
     },
     {
@@ -118,7 +134,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat 2024 de la nouvelle piscine : 97 696.00 € au compte 1068, le déficit d'investissement reporté au compte 001 étant de 571 924.88 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 22
     },
     {
@@ -127,7 +147,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget de la nouvelle piscine, de 97 696,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 23
     },
     {
@@ -154,7 +178,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la signature d'un contrat de prêt de 2 000 000 € auprès de la Caisse des Dépôts et Consignations, d'une durée de 25 ans, au taux du livret A + marge 0,40 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 25
     },
     {

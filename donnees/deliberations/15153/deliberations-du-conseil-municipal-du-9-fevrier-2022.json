@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil valide l'offre d'un cabinet d'architectes, avec une étude préalable de 28 750 € H.T., et autorise le maire à signer l'accord-cadre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une aide de 100 euros par élève de la commune participant au voyage d'étude du Lycée Georges Pompidou d'Aurillac.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 18
     },
     {

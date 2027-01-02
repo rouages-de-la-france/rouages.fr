@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        8,
+        null
+      ],
       "page": 11
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la convention de versement à l'association Interstice d'une subvention de 48 750 € pour 2015, en plus de l'avance de 16 250 € déjà accordée, pour la prévention spécialisée.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        1
+      ],
       "page": 20
     },
     {
@@ -141,7 +149,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la convention de versement à l'association Nevers Médiation d'une subvention de 60 000 € pour 2015, en plus de l'avance de 20 000 € déjà accordée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        1,
+        null
+      ],
       "page": 21
     },
     {
@@ -150,7 +162,11 @@
       "famille": 2,
       "resume": "Le conseil met en vente, par mise en concurrence, un immeuble d'environ 200 m2 au 153, faubourg du Grand Mouësse, au prix minimum de 10 000 €, et valide le règlement de vente.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 21
     },
     {
@@ -159,7 +175,11 @@
       "famille": 2,
       "resume": "Le conseil met en vente, par mise en concurrence, un immeuble d'environ 130 m2 aux 157 et 159, faubourg du Grand Mouësse, au prix minimum de 30 000 €, et valide le règlement de vente.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 22
     }
   ],

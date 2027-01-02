@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -132,7 +136,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'établir un bail commercial avec la société LACHARMETTE selon les mêmes conditions que le bail précaire, qui arrive à échéance au 31 décembre 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 5
     },
     {

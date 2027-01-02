@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une aide exceptionnelle de 300 € au comité d'organisation de la fête de la Terre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 4
     },
     {

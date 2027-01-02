@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le transfert à Clermont Auvergne Métropole, à titre gratuit, d’un réseau de collecte des eaux de 18 km environ et du bassin de rétention des eaux pluviales des « Pradats ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -132,7 +132,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d'achat et de pose de rideaux pour la pergola extérieure du restaurant l'Embuscade.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

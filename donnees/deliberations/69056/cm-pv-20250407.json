@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2024 de la commune, 168 529,84 €, en réserves R 1068 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2025 les taux votés en 2024 : 27,90 % pour la Taxe foncière (bâti), 26,28 % pour la Taxe foncière (non bâti) et 12,88 % pour la Taxe d'habitation des résidences secondaires et autres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil assujettit à la taxe d'habitation, au taux de 12,88 %, les logements vacants depuis plus de deux années au 1er janvier de l'année d'imposition.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil reconduit pour l’année scolaire 2024/2025 les horaires et les tarifs de la garderie : 1,50 € le matin, 2,00 € l’après-midi et 2,50 € pour les deux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {

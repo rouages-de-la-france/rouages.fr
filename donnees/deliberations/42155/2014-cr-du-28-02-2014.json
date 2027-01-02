@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -118,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas approuver le projet de budget assainissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        5,
+        null
+      ],
       "page": 5
     },
     {

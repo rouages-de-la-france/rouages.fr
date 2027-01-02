@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif du budget principal pour l'exercice 2024, équilibré à 5 226 974,00 en fonctionnement et 3 244 487,00 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        5,
+        null
+      ],
       "page": 13
     },
     {
@@ -177,7 +181,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser à la MJC le solde de la subvention pour la saison 2023-2024 pour un montant de 24 969,00€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 20
     },
     {

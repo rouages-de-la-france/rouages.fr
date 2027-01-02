@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 300 € le tarif de location de la salle des fêtes un week-end pour les habitants de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        5,
+        null
+      ],
       "page": 5
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil porte à 100 € la caution nettoyage et clé de la salle des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        5,
+        null
+      ],
       "page": 5
     },
     {

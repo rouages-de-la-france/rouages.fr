@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché d'aménagement de la place à l'entreprise EUROVIA (variante 3) pour 267 498,00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -91,7 +95,11 @@
       "famille": 8,
       "resume": "Le conseil soutient l'opposition du VALTOM au projet de consigne pour recyclage, et non pour réemploi, des bouteilles plastiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 4
     },
     {

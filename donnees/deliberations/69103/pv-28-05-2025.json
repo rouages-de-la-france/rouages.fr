@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil décide de dénommer l'école primaire de Juliénas « George SAND ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 5
     },
     {

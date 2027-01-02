@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat cumulé de fonctionnement de 493 537,29 € : 324 438,46 € en réserves d'investissement et 169 098,83 € en report au fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2025, équilibré à 1 749 868,83 € en fonctionnement et à 1 725 964,29 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 8
     },
     {

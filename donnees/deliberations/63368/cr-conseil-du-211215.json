@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention de groupement de commandes coordonné par Clermont-Ferrand pour la fourrière animale, pour une durée maximale de 4 ans, avec une estimation annuelle de 960.80 € HT pour la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

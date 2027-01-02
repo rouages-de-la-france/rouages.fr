@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une subvention de 800 € à l'école de pétanque « Val de Rhins » pour financer la création d'une école de pétanque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        5
+      ],
       "page": 7
     },
     {

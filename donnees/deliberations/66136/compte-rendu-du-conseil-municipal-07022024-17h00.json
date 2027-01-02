@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la mise en place d'une mutuelle communale et retient la proposition de MUT'COM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        52,
+        null,
+        3
+      ],
       "page": 30
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des articles sur la dénomination et les missions dans les statuts de l'Office de Tourisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        13,
+        null
+      ],
       "page": 30
     },
     {
@@ -141,7 +149,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        4
+      ],
       "page": 37
     },
     {
@@ -150,7 +162,11 @@
       "famille": 8,
       "resume": "Le conseil autorise un jeu-concours pour la Saint-Valentin, dont le gagnant recevra un bouquet de fleurs chaque mois pendant un an, et approuve son règlement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        13
+      ],
       "page": 38
     },
     {
@@ -375,7 +391,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        47,
+        null,
+        3
+      ],
       "page": 60
     },
     {

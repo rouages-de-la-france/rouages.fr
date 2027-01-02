@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 500 € à l'association « Cinépassion ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2017 du budget principal, avec un déficit de fonctionnement de 8 621,86 € et un déficit d'investissement de 26 449,84 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -141,7 +149,11 @@
       "famille": 6,
       "resume": "Le conseil reporte au budget 2018 le déficit de fonctionnement de 8 621,86 € et le déficit d'investissement de 26 449,84 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -150,7 +162,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2018 de la commune : 3 088 202,48 € en fonctionnement et 3 108 675,78 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -168,7 +184,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2017 du budget annexe de l'assainissement, avec un excédent de fonctionnement de 34 866,91 € et un excédent d'investissement de 106 364,26 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -177,7 +197,11 @@
       "famille": 6,
       "resume": "Le conseil reporte au budget 2018 de l'assainissement l'excédent de fonctionnement de 34 866,91 € et l'excédent d'investissement de 106 364,26 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -186,7 +210,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2018 de l'assainissement : 348 551,18 € en fonctionnement et 251 924,15 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -204,7 +232,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2017 du budget annexe de la chaufferie bois, avec un excédent de fonctionnement de 13 614,99 € et un déficit d'investissement de 29 662,30 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -213,7 +245,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 13 614,99 € à la section d'investissement du budget 2018 de la chaufferie bois et y reporte le déficit d'investissement de 29 662,30 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -222,7 +258,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2018 de la chaufferie bois : 157 223,73 € en fonctionnement et 98 695,53 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -240,7 +280,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2017 du budget annexe de l'eau potable, avec un excédent de fonctionnement de 233 185,76 € et un excédent d'investissement de 148 100,90 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -249,7 +293,11 @@
       "famille": 6,
       "resume": "Le conseil reporte au budget 2018 de l'eau potable l'excédent de fonctionnement de 233 185,76 € et l'excédent d'investissement de 148 100,90 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 8
     },
     {
@@ -258,7 +306,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2018 de l'eau potable : 483 793,43 € en fonctionnement et 309 706,72 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 8
     },
     {
@@ -267,7 +319,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer avec le Crédit Agricole une ligne de trésorerie de 300 000,00 € sur une durée de 12 mois, au taux variable indexé sur l'Euribor 3 Mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 8
     },
     {
@@ -276,7 +332,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer avec le Crédit Agricole Loire Haute-Loire un emprunt de 600 000,00 € au taux fixe de 1,54 % pour une durée de 20 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        4
+      ],
       "page": 8
     },
     {
@@ -285,7 +345,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à entamer les négociations pour acquérir des locaux au centre du village en vue de créer une maison de santé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 8
     },
     {
@@ -294,7 +358,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de la maison de santé, d'un coût estimatif de 750 000,00 € HT, et autorise le maire à demander des subventions à l'État et aux autres partenaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 9
     },
     {
@@ -375,7 +443,11 @@
       "famille": 3,
       "resume": "Le conseil crée deux postes à mi-temps (17 h 30/semaine), l'un pour la web room et l'autre pour la partie culturelle des Bretchs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 11
     }
   ],

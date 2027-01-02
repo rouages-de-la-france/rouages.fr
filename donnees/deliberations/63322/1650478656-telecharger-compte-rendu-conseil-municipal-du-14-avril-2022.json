@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote l'opération matériel de voirie, pour 110 186.00 € de dépenses et 103 200.00 € de recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote l'opération école, pour 18 700.00 € de dépenses et 15 602.00 de recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 4
     },
     {

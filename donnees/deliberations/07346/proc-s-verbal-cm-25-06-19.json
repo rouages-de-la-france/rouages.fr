@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'extension des horaires d'ouverture de la bibliothèque municipale et sollicite une subvention auprès de la DRAC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 3,
       "resume": "Le conseil rapporte la délibération n°2019-050 du 13 mai 2019 et crée un poste d'auxiliaire de bibliothèque à compter du 1er juillet 2019, dans la limite de 30 heures par semaine, pour une durée initiale de 12 mois renouvelable dans la limite de 60 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

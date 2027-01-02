@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts, qui permet au Grand Chalon d’instruire les enseignes et publicités de communes extérieures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

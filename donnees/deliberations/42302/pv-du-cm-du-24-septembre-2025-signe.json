@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget annexe de la nouvelle piscine, qui augmente l'emprunt de 215 603,12 € et déplace 6 000 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 13
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la souscription auprès de la Caisse d'Epargne d'un prêt relais de 2 500 000 € sur 24 mois au taux de 2,84 % pour la construction de la nouvelle piscine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 14
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement par Saint-Etienne Métropole d'un fonds de concours de 1 450 000 € maximum pour la construction du centre aquatique intercommunal du Val d'Onzon, d'un montant de 9 millions d'euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 15
     },
     {

@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil donne tous pouvoirs au maire pour l’exécution de la délibération sur la fusion des EHPAD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 8
     },
     {
@@ -78,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise du Châtelet avec un devis de 2.003,50 € pour la toiture du bâtiment des classes 4-5.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -87,7 +99,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour les travaux sur la toiture des sanitaires de l’école primaire, pour la somme de 1.446 € net.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 11
     },
     {
@@ -96,7 +112,11 @@
       "famille": 7,
       "resume": "Le conseil est favorable à la reconduction pour 2023 du Fonds de Solidarité Logement sur la même base de contribution que l’an passé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 11
     },
     {
@@ -195,7 +215,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 17
     }
   ],

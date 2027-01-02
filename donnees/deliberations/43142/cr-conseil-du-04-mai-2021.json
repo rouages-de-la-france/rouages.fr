@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au classement ICPE d'une scierie, après l'enquête publique du 20/03/21 au 20/04/21.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

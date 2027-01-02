@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à présenter une demande de permis de construire au nom de la commune pour l'aménagement d'une maison d'habitation en salle de restaurant scolaire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 7
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 300 € de subvention exceptionnelle à l’association FC PLAINE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

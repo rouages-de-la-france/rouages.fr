@@ -153,7 +153,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les modifications du Contrat Reconquête Centre-Ville Centre-Bourg portées par l'avenant n°1, dont la restauration du Clocher St Sauveur, et autorise la demande des aides financières des opérations programmées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 11,
       "seance": "2026-10-14"
     },

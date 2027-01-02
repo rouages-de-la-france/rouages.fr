@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la rétrocession des parcelles du lotissement « Les Hauts de Chessy » (AC 0054) à l'euro symbolique et décide le transfert de la voirie dans le domaine public communal après signature de l'acte notarié.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 8
     },
     {

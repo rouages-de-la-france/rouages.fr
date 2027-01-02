@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord à un inventaire de la biodiversité communale avec Nature 18, d’un coût de 18 900 €, dont 2 835 € à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 4
     },
     {

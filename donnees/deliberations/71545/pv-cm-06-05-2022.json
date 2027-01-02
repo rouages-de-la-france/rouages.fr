@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil retient le cabinet AMD Architectes-Ingénieurs, pour 17 360 € HT, comme accompagnateur Bâtiments Durables des travaux de l'institut de Tramayes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la modification des horaires de l'éclairage public du centre bourg, prolongé jusqu'à 23h les jours d'ouverture de l'auberge.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

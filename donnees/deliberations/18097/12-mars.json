@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 12 350 € de subventions aux associations pour 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

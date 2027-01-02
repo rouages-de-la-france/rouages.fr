@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le montant prévisionnel des travaux de 208 955,15 € HT et la convention de transfert de maîtrise d'ouvrage unique à la commune de Moussages, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil décide de supprimer le C.C.A.S. et vote sa dissolution au 31 décembre 2025, ses résultats étant repris dans le budget principal de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 2
     },
     {

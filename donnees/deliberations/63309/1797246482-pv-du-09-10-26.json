@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer la proposition d'une entreprise, de 2 080,00 € HT, pour la coordination de sécurité et de protection de la santé de la tranche 2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 3,
       "resume": "Le conseil autorise la signature de la convention du Centre de gestion du Puy-de-Dôme concernant le pôle santé, au coût de 125 € par an par agent pour les 3 prochaines années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

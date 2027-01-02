@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget communal 2021, équilibré à 1 412 845,00 € en fonctionnement et 1 095 589,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

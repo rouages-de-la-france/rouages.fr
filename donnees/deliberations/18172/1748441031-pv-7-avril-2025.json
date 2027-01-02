@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la CLECT et la révision des attributions de compensation, ramenée pour la commune de 615 830 € à 609 672 € au 1er janvier 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        12
+      ],
       "page": 5
     },
     {

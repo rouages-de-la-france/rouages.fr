@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil accorde une prime ponctuelle de pouvoir d'achat, pour la seule année 2024, à 7 agents, pour un montant total de 3604 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le taux de la taxe d'aménagement est ramené à 5% pour l'ensemble de la commune ; la délibération 01-09-2022 est annulée et remplacée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le paiement avant le vote du budget d'une facture du SDE07 de 2316.51 €, dont la budgétisation avait été oubliée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

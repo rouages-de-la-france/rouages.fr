@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'augmenter de 50 euros le loyer de l'appartement situé 5, route de St Vincent, pour le porter à 450 euros mensuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

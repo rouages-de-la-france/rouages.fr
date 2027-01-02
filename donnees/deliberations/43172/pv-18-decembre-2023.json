@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil attribue au Comité d'Animation la totalité de la taxe de séjour 2023, soit 9 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {

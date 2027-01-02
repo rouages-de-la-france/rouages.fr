@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget communal 2020, équilibré à 1 359 496,35 en fonctionnement et à 1 650 332,35 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget Lotissement St Pierre 2020, équilibré à 5 131,60 € en fonctionnement et à 20 250,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

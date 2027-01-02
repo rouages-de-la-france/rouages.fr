@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à mettre en vente cet immeuble communal, dont la valeur vénale est estimée à 81 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -123,7 +127,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de partenariat avec l’association CIF France pour une formation du 27 au 31 janvier 2020, avec une prestation financière de 550 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        12
+      ],
       "page": 10
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve un nouveau règlement intérieur, qui remplace celui approuvé le 29 juin 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -42,7 +46,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le principe du transfert des images de vidéoprotection communale au centre opérationnel de la gendarmerie de la Loire et autorise le maire à signer la convention, d'une durée de 5 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 6
     },
     {

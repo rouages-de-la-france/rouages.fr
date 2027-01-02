@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil refuse, à bulletin secret, d'inscrire au budget la cession de 4 logements communaux et de mandater des agences pour leur vente.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 7
     },
     {

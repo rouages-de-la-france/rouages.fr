@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif à 1,05 euro le m³ jusqu'à 120 m³, 0,65 euro au-delà et 65,00 € d'abonnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {

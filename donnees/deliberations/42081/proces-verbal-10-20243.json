@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de coordination entre la police municipale de Saint Galmier/Cuzieu et la communauté de brigades de gendarmerie de Saint Galmier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la verbalisation électronique sur le territoire et autorise le maire à signer la convention entre l’ANTAI et la commune de Saint Galmier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 2
     },
     {

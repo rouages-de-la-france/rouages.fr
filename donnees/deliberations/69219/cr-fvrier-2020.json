@@ -46,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande du SITOM Sud-Rhône en vue de la création d’une déchetterie publique et intercommunale sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 1
     },
     {

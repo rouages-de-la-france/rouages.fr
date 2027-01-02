@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l’extinction de l’éclairage public entre 23 heures et 4 heures 30 et valide le renouvellement des lanternes par du LED.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 8
     },
     {

@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil donne son accord pour une subvention de 50 € à la FNACA, destinée à une gerbe déposée au monument aux morts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -91,7 +99,11 @@
       "famille": 2,
       "resume": "Le conseil ne souhaite pas lancer d'appel à projet et souhaite que l'entreprise en place développe une activité de bar, restaurant, épicerie dans le cadre d'un bail commercial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 4
     }
   ],

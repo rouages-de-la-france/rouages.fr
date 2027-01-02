@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de la société ENCIS WIND pour la fourniture de consommables et le montage du mât de mesure éolien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

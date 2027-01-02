@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le programme de voirie communale 2023, estimé à 248 871,40 € HT, et demande une subvention de l’État au taux de 40 % dans le cadre de la DETR 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 8
     },
     {

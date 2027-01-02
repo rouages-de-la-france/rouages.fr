@@ -64,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil ouvre la piscine municipale aux campeurs pour l'été 2023 au tarif forfaitaire de 1 500 € plafonné à 2 500 clients du camping, chaque personne supplémentaire étant facturée 0.60 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {

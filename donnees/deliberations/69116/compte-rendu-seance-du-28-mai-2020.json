@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil décide de fixer le nombre d'adjoints à 6.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 16
     },
     {
@@ -78,7 +86,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 16
     },
     {
@@ -87,7 +99,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 17
     },
     {
@@ -96,7 +112,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire 28 de ses compétences pour la durée du mandat, dont les emprunts dans la limite d'un montant unitaire de 4 millions d'euros et les lignes de trésorerie jusqu'à 1 200 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 19
     },
     {
@@ -150,7 +170,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 28
     },
     {
@@ -159,7 +183,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 28
     },
     {
@@ -168,7 +196,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 29
     },
     {
@@ -177,7 +209,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 29
     },
     {
@@ -186,7 +222,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 30
     },
     {
@@ -195,7 +235,11 @@
       "famille": 3,
       "resume": "Le conseil inscrit au budget les crédits nécessaires à l'engagement d'un collaborateur de cabinet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 30
     }
   ],

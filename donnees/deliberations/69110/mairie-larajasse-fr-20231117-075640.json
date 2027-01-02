@@ -73,7 +73,11 @@
       "famille": 8,
       "resume": "Par un vote de principe, le conseil municipal se prononce pour l'organisation de la manifestation des vœux du maire en 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

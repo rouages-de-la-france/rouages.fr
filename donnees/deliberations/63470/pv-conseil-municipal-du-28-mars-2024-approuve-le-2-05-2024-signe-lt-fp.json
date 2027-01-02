@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 15 février 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la grille tarifaire 2024 du camping, avec un forfait camping à 15 € hors juillet-août et 22 € en juillet et août.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -203,7 +211,11 @@
       "famille": 6,
       "resume": "Le conseil crée l'autorisation de programme n° 7 pour l'extension du cabinet médical de groupe, d'un montant de 437 600 €, dont 109 400 € en 2024 et 328 200 € en 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 25
     },
     {
@@ -212,7 +224,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Budget Primitif 2024 du Budget Communal, soit 8 795 590,56 € en fonctionnement et 9 793 935,98 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        8,
+        null
+      ],
       "page": 27
     },
     {
@@ -221,7 +237,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 2 % le taux de Taxe Foncière sur les Propriétés Bâties et approuve les taux 2024 : 34,62 % pour le foncier bâti, 57,71 % pour le foncier non bâti et 6,75 % pour la Taxe d'Habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        8,
+        null
+      ],
       "page": 30
     },
     {
@@ -248,7 +268,11 @@
       "famille": 6,
       "resume": "Le conseil attribue à l'Association Volvic Volcanic une subvention de 9 000 € pour l'organisation de la Volvic Volcanic eXpérience du 9 au 11 mai 2024 et approuve l'avenant correspondant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        3
+      ],
       "page": 33
     },
     {

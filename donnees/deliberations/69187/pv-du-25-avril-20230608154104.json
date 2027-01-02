@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'estimation de la société EIFFAGE ROUTE, d'un montant HT de 3 800 euros, pour un dos d'âne, un marquage et des panneaux aux abords de l'école publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 3
     },
     {

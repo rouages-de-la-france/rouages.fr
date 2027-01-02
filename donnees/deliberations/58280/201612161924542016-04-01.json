@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil refuse d'adopter le compte administratif 2015 de la Commune, qui présente un excédent de fonctionnement de 155 514,18 € et un déficit d'investissement de 111 934,66 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 10
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil refuse d'affecter comme proposé le résultat de fonctionnement 2015 de la Commune, de 155 514,18 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 11
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil refuse, à bulletins secrets, le budget primitif 2016 de la Commune, équilibré à 657 802 € en fonctionnement et 2 224 221 € en investissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 12
     },
     {

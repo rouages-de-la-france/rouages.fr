@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 350 € TTC par mois, hors charges, le loyer des locaux de la Maison d'Assistantes Maternelles, versé par l'association L'Éveil des Cygnes et révisable chaque année selon l'indice de référence des loyers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

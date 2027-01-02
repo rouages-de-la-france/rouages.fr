@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil décide qu’un arrêté de péril ordinaire sera pris dans le bas d’Olloix, rue Principale, où des cailloux sont tombés d’un mur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil refuse une subvention de 200,00€ à l’association Olloix Patrimoine et en prévoit une en 2021 si ses activités redémarrent.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        8,
+        null
+      ],
       "page": 2
     },
     {

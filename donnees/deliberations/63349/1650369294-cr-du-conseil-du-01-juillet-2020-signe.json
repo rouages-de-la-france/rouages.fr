@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote l'augmentation de la taxe foncière sur les propriétés bâties et non bâties, pour une recette supplémentaire de 106 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil valide la création d'un Conseil Municipal des Jeunes, ouvert aux jeunes entre 10 et 12 ans, avec 6 jeunes élus pour une durée de 2 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

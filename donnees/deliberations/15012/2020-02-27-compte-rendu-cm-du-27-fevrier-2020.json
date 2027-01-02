@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2020 du transport scolaire, équilibré à 51 000 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre pour un an une ligne de trésorerie de 400 000 € auprès du Crédit Agricole Centre France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 3
     },
     {

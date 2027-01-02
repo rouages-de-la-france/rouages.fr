@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l'indemnité du maire à 41% de l'indice brut terminal de la fonction publique, soit 1.685,31 € brut.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 9
     },
     {

@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil reporte au 31 mars 2013, dernier délai, la signature de l'acte de vente à une SCI d'un terrain communal situé chemin de Labeau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 5
     }
   ],

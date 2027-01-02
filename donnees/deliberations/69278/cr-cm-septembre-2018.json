@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d’adjoints de la commune à 6.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        3,
+        null
+      ],
       "page": 5
     },
     {

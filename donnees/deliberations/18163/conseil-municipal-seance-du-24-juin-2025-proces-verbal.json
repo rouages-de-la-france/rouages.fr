@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide la démolition de cette maison, dont la commune est propriétaire dans le Bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        null
+      ],
       "page": 1
     },
     {

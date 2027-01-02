@@ -150,7 +150,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le devis pour l’achat d’un broyeur à marteaux d’un montant de 5700€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 9
     }
   ],

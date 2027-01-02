@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux de 2020 : 13.01 % pour le foncier bâti, porté à 35.88 % avec le taux départemental, et 33.01 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     },
     {

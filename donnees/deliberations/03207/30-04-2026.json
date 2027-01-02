@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2026, à 586 350.48 € en fonctionnement, avec 45 626.46 € de dépenses et 103 198.46 € de recettes d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil crée un poste de conseiller municipal délégué, chargé de la voirie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à 29 % de l’indice brut terminal pour le maire et à 7.1 % pour chaque adjoint et pour le conseiller délégué.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

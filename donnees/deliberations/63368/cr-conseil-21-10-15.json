@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention annuelle de 160 euros à l'association de parents à constituer, ramenée à 32 euros pour l'année 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

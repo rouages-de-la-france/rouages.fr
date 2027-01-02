@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2023 : taxe foncière sur les propriétés bâties 33,82 %, non bâties 51,62 %, taxe d'habitation 10,36 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023 : 1.747.685,25 € en fonctionnement et 659.579,19 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 6
     },
     {

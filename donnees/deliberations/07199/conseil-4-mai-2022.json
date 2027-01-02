@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil accorde la signature d'une convention avec les assurances AXA proposant aux habitants une complémentaire santé à des conditions tarifaires promotionnelles pendant 1 an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

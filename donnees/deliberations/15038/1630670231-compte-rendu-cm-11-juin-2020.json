@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités des élus à 41,28 % de l'indice brut terminal pour le maire (1 605,54 €) et à 15,84 % pour les 4 adjoints, le conseiller délégué et le maire délégué (616,08 €).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

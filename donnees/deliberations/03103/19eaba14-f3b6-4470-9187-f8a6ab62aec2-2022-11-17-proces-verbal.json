@@ -327,7 +327,11 @@
       "famille": 7,
       "resume": "Au terme d’un vote à bulletin secret, qui compte aussi 2 bulletins blancs, le conseil émet un avis défavorable au projet de parc agrivoltaïque de la société VOLTALIA.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        10,
+        null
+      ],
       "page": 22
     },
     {

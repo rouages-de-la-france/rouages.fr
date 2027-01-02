@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’aliénation du chemin rural dit « de Champvent à Montangerand », en intégrant les deux réserves du commissaire-enquêteur, et demande au maire de mettre en demeure les propriétaires riverains d’acquérir les terrains attenants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 16
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention-cadre avec l’association Du Champ à la Fête, qui met à sa disposition 16 648 m² de terrains communaux pendant deux ans, moyennant une redevance de 1 euro par are et par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 18
     }
   ],

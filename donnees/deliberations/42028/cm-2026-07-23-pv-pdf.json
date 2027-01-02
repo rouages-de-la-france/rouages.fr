@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le bail qui permet à l'association de chasse de Burdignes de chasser sur les terrains communaux pendant un an à compter du 1er août 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

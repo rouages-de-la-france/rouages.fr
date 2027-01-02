@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les travaux d'aménagement de la route forestière des Bessières par l'entreprise SDRTP, pour un montant de 17 496 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -105,7 +109,11 @@
       "famille": 4,
       "resume": "Le conseil décide de ne pas nommer de représentant pour le futur conseil communautaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        14,
+        null
+      ],
       "page": 1
     },
     {

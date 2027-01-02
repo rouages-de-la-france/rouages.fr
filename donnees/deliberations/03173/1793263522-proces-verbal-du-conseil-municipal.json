@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une augmentation de 0,60 € du repas enfant et de 1,20 € du repas adulte : 4,60 € le repas régulier, 6,60 € le repas occasionnel et 8,70 € le repas adulte, et supprime le \"repas stagiaire\".",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil décide de demander une participation de 40 € lors du repas des aînés aux conjoints n’ayant pas 70 ans, aux conjoints des élus et du personnel et aux accompagnants aidant un aîné.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 7
     },
     {

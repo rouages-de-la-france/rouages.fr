@@ -132,7 +132,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché à la SARL ATELIER 2AI pour 47.670 € HT d’honoraires, soit 11,35 % d’un montant prévisionnel de travaux de 420.000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 13
     },
     {
@@ -141,7 +145,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au transfert de l’autorisation d’activité de l’EHPAD Le Méridien et à sa fusion-absorption par le Centre Hospitalier de Vallon Pont d’Arc au 1er janvier 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 14
     },
     {

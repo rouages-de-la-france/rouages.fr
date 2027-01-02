@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget principal 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -136,7 +140,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'avis sur les dérogations d'ouverture dominicale des commerces de détail en 2021, qui fixe les dimanches autorisés selon les activités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        3
+      ],
       "page": 8
     },
     {
@@ -230,7 +238,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le renouvellement pour 2021-2024 des conventions d'objectifs et de moyens avec quatre associations sportives et la conclusion d'une convention avec Gymnique Association Saint-Priest.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        2
+      ],
       "page": 12
     },
     {

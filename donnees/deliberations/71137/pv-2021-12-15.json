@@ -104,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative N°3 du budget VILLE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 8
     },
     {

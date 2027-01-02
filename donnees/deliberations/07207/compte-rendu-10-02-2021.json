@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil valide le projet de mise en sécurité de l'école Alphonse Daudet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 2
     },
     {

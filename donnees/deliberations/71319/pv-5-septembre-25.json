@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil valide le choix de trois entreprises pour rénover le four à pain communal : 18 300 € HT de gros œuvre, 13 962 € HT de charpente et 953 € HT pour la porte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

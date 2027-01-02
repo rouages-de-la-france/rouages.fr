@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur des créances pour un montant de 1 401.67 €, imputé au compte 6541.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 15
     },
     {

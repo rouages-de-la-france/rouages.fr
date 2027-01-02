@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil décide de poursuivre la démarche de création d’un site internet et d’organiser une réunion entre le prestataire et la commission communication.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

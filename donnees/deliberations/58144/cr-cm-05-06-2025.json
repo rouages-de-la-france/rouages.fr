@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil décide de ne pas acquérir les parcelles A 261-266-270 situées aux Bouillats, d’une superficie totale de 2 246 m² de bois, estimées à 2000 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        8,
+        null
+      ],
       "page": 7
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 15 € le prix de vente des badges d'accès à la salle d'haltérophilie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        6
+      ],
       "page": 3
     },
     {

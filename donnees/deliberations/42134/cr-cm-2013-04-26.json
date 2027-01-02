@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce pour 38 sièges au conseil communautaire après les élections municipales de 2014.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

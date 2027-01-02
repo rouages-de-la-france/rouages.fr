@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la régularisation du taux de la taxe foncière sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la transformation d'un poste de rédacteur en un poste de technicien supérieur territorial dans le cadre du recrutement à temps complet d'un chargé de communication.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -132,7 +140,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable sur la charte des conseils de quartier d'Aubière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 3
     },
     {

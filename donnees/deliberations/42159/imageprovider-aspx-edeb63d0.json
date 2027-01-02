@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil vote contre le Schéma Départemental de Coopération Intercommunale tel qu'il est présenté par le Préfet de la Loire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        18,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil vote pour régulariser l'acquisition d'une parcelle au Centre de Loisirs de La Roche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +77,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la migration vers e.magnus et les nouveaux logiciels pour les élections, la facturation et l'état civil.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -78,7 +90,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux de renforcement BT au lieudit « Gouttemaine » et la dissimulation de l'éclairage public et du GC Télécom.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -96,7 +112,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -114,7 +134,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention pour la participation de chevaux de race percheronne d'un élevage au championnat européen de chevaux de trait.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     },
     {

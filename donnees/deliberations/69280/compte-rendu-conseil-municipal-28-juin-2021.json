@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de règlement local de publicité de la commune de Villette d’Anthon.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

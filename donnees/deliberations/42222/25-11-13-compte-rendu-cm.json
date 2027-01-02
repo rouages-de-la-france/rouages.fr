@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative N°3, qui s'équilibre à - 71 783 € en section d'investissement et à 0 € en section de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 9
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil prononce l'admission en non-valeur de deux titres de recettes du budget communal, pour la somme de 300,38 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 10
     },
     {
@@ -91,7 +99,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention exceptionnelle de 1 100 € à l'office de l'économie pour le financement des décorations de Noël.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 11
     }
   ],

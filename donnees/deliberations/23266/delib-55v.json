@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil décide de signer une convention avec chaque propriétaire qui met à disposition, pour la défense incendie, un étang (un an renouvelable) ou un terrain pour une citerne souple (dix ans renouvelable).",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, une série de compétences : marchés publics, louage de choses, assurances, concessions dans les cimetières, préemption, actions en justice dans la limite de 10 000 € par sinistre, etc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

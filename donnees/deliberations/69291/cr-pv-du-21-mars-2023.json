@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la délibération n°2022-10 du 8 février 2022 et approuve le nouveau tableau des commissions municipales, à la suite de démissions de conseillers municipaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 2
     },
     {

@@ -46,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une société pour la pose de 40 m de lisse en bois, pour la somme de 1 760 € ht (2 112 € ttc).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

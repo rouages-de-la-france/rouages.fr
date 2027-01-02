@@ -150,7 +150,11 @@
       "famille": 8,
       "resume": "Le conseil se prononce pour le refus de toute fermeture ou transformation du bureau de poste de Saint Florent sur Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        22
+      ],
       "page": 22
     }
   ],

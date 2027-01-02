@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote une indemnisation forfaitaire des commerçants touchés par les travaux : 500 € pour le salon de coiffure, 1 000 € pour le bar-restaurant, 1 500 € pour la boulangerie et 2 000 € pour l'épicerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

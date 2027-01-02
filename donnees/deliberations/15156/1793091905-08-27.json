@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil révise les tarifs de la cantine (1,00 €, 3,00 € ou 3,50 € selon le quotient familial, 6,50 € en cas d'absence injustifiée) et maintient ceux de la garderie (1,50 € le matin, 1,50 € le soir, 5 € le 1/4h commencé après 18h30).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 2
     },
     {

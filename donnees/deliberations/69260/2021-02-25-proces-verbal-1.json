@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis défavorable au projet de Pacte de cohérence métropolitain adopté par la Conférence métropolitaine du 29 janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -78,7 +82,11 @@
       "famille": 8,
       "resume": "Le conseil adopte un vœu au président de la Métropole pour que l'étude d'un nouveau pont soit inscrite au plan de mandat 2021-2026 et financée ; il soutient la construction d'un nouveau pont tous modes et la conservation de l'ouvrage existant pour les piétons et cyclistes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 24
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour la diminution de la fréquence des passages des ordures ménagères à tous les 15 jours, position que son représentant portera au SIRTOM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour des bacs de regroupement et des collectes individuelles seulement au cas par cas, position que son représentant portera au SIRTOM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 4
     },
     {

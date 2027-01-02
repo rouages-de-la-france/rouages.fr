@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil alloue aux associations locales des subventions pour un montant de 60 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

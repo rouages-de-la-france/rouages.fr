@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'abandon des loyers du Restaurant La Cabane de novembre 2020 à mai 2021, d'un montant mensuel de 250 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil retient l'idée d'une simple extinction de l'éclairage public pour participer à l'événement « Le Jour de la Nuit ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        null
+      ],
       "page": 8
     },
     {

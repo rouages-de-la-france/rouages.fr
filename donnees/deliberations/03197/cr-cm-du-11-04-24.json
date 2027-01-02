@@ -150,7 +150,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet de Programme Local de l'Habitat 2025-2030 de Moulins Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

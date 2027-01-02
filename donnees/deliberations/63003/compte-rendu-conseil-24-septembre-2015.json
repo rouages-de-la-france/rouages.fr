@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil adopte un tarif complémentaire pour l'activité Aquabike de 8 € pour 45 mn.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 3
     },
     {

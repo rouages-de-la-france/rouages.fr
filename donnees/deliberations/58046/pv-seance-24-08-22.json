@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux pour 2022 à 36.29 % pour la taxe foncière sur les propriétés bâties et à 36.71 % pour les propriétés non bâties, soit une augmentation de 9.27 % proposée par la commission finances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

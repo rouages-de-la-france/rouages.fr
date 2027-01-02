@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention de 150 € à l'association \"la Clé des Contes\" pour l'achat d'un parasol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention de 300 € à l'association \"Patrimoine\" pour l'inauguration des Teppes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 4
     },
     {

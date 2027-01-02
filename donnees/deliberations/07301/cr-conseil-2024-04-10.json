@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2023 du budget communal, établi par le Trésor Public.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024, équilibré à 1 444 000,00 € en fonctionnement et 915 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil confie à l'entreprise Val'Paysage la taille de la haie de lauriers de l'ancien terrain de basket, pour 2 000,00 € net.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

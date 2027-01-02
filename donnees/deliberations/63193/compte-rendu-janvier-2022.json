@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 de la commune, équilibré à 8 424 550,00 € en fonctionnement et à 3 136 346,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Plan Pluriannuel d’Investissements 2022-2026, qui répartit les projets de la commune sur la période.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 11
     },
     {

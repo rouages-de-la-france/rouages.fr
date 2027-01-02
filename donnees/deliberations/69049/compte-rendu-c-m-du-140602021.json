@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil vote sur une participation de 1 € par habitant au centre de vaccination des Pierres Dorées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        10
+      ],
       "page": 3
     },
     {

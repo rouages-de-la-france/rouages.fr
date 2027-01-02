@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet de demi-échangeur sur l’A7 à Reventin-Vaugris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        5
+      ],
       "page": 1
     },
     {

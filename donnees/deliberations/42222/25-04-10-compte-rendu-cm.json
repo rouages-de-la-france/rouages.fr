@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la section de fonctionnement du budget primitif 2025, à 10 125 200,00 € en dépenses et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la section d'investissement du budget primitif 2025, à 8 944 600,00 € en dépenses et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {

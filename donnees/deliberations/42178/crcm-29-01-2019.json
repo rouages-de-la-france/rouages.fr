@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 40 € au CFA BTP de St Etienne, qui demandait 90 € par apprenti résidant dans la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

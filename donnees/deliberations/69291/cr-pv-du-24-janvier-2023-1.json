@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil abroge le règlement intérieur approuvé le 18 octobre 2022 et en approuve un nouveau, modifié sur l'utilisation des téléphones mobiles et l'enregistrement des séances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 2
     },
     {

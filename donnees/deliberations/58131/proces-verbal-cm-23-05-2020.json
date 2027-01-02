@@ -141,7 +141,11 @@
       "famille": 4,
       "resume": "Le conseil municipal fixe à 8 le nombre des membres du conseil d'administration du CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 18
     },
     {
@@ -168,7 +172,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 19
     },
     {

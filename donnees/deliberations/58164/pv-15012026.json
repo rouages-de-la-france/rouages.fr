@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la gestion de la bibliothèque municipale par l'association les P'TITS BONHEURS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

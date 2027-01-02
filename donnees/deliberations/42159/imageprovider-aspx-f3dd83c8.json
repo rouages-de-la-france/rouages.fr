@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la réalisation d’un emprunt de 140 000 € auprès du Crédit Mutuel, sur 15 ans et au taux de 1.65 %, pour l’aménagement du camping.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        4
+      ],
       "page": 2
     },
     {

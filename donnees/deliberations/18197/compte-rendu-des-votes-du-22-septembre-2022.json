@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil valide la liste des biens susceptibles d'être concernés par la taxe sur les friches commerciales en 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -249,7 +253,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la Commission Locale d'Évaluation des Charges Transférées du 6 septembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 8
     },
     {

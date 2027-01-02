@@ -89,7 +89,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le règlement de location du préau et du parc du bourg, gratuite pour les associations de la commune et à 50 € la journée pour les autres, avec une caution de 150 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        6,
+        null
+      ],
       "page": 5,
       "seance": "2023-09-29"
     },

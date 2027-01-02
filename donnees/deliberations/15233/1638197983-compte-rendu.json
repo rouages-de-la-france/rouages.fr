@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accepte la signature d'une convention avec la trésorerie pour que les administrés puissent payer en ligne leurs factures dues à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 3
     },
     {

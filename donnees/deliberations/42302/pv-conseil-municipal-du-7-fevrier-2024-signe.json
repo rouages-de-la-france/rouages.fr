@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention annuelle 2024 avec la crèche associative Les Petits Filous et une subvention de 88 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le tableau des subventions aux associations pour l'année 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 9
     },
     {
@@ -82,7 +90,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention d'assistance technique avec le SIEL pour l'étude du réseau fibre nécessaire à la vidéoprotection, avec un forfait de 2 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 14
     },
     {

@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la création par la SEM Etablissement Thermal d'une filiale sous forme de SASU, pour prendre en gestion l'ensemble thermal de Neris Les Bains, et la modification des statuts de la SEM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 4
     },
     {

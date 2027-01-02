@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’inscription à l’état d’assiette de l’exercice 2021 de la parcelle 10 (5,18 ha), destine les grumes de frênes à la vente en bois façonnés par l’ONF et accepte le dépôt des bois sur le territoire communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {

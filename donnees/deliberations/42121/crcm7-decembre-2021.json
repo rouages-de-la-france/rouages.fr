@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la location d’une partie de l’appartement du presbytère pour du stockage, à 60 € par mois pour un an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil accepte la mise en place de la nomenclature M57 à partir du 1er janvier 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

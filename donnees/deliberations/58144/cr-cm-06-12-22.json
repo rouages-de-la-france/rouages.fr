@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accepte d'allouer 150 € au CLS de St Pierre le Moutier pour un projet de boutique ambulante destinée aux résidents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

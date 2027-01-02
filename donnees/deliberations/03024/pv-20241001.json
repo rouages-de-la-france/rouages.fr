@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une entreprise pour le confortement du mur du logement sis 5 rue du moulin, pour 4 232.00 € HT soit 5 078.40 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'acquérir, au prix de 5 000 €, la licence IV proposée par le Juge-Commissaire, pour le commerce communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

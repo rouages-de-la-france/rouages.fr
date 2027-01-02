@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte administratif 2017, dont le résultat de clôture est de 1 517 078,99 en fonctionnement et de -659 199,92 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -168,7 +172,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de Voie Ferrée Centre Europe Atlantique, avec la régénération de l’itinéraire et, sous réserve d’évolution technologique, l’électrification de la section Nevers-Chagny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        5,
+        null
+      ],
       "page": 10
     },
     {

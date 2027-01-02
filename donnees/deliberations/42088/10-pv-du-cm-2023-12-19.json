@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention pour une structure de renforcement musculaire en extérieur, d'un coût de 12 909,75 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

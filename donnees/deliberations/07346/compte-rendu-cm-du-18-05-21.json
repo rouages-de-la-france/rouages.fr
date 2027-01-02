@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification de l'article 20 de son règlement intérieur, qui permet à des personnes extérieures d'assister aux séances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil complète le 4ème alinéa des attributions déléguées au maire, qui peut prendre toute décision concernant les marchés et accords-cadres d'un montant inférieur à 214 000 € HT, ainsi que leurs avenants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'opter pour l'assujettissement à la T.V.A. des dépenses et des recettes relatives à la construction de la maison de santé pluridisciplinaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 5
     },
     {

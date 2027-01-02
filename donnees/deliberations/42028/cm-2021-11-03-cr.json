@@ -28,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil autorise un échange de terrain à titre gratuit avec le GAEC de la Source, nécessaire au renouvellement de la station d'épuration, les frais étant à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {

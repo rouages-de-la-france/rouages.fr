@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022 du lotissement communal : 221 000.00 € en fonctionnement et 221 000.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 6
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’un emprunt crédit-relais de 221 000 € sur 24 mois, au taux de 0.99 %, dans l’attente de la vente des lots du lotissement Les Queyras.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 7
     },
     {

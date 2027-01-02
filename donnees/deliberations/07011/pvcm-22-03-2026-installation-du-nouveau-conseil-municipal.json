@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil confie au maire, pour la durée du mandat, les délégations prévues à l'article L 2122-22 du Code général des collectivités territoriales, dont l'aliénation de gré à gré de biens mobiliers jusqu'à 4 600 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 11
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 13
     }
   ],

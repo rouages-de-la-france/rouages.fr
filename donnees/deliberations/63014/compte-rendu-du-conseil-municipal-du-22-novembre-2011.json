@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative du budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la modification du règlement de la semaine de la photo et le montant des prix attribués aux lauréats pour l’année 2012.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -114,7 +122,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la prolongation de deux années de la convention publique d’aménagement de la ZAC de Malmouche.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 9
     },
     {
@@ -123,7 +135,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la modification n°03 du Plan Local d’Urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        7,
+        null
+      ],
       "page": 9
     },
     {

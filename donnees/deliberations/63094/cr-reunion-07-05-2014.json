@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil donne son accord pour effectuer les démarches pour l’élaboration d’une carte communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

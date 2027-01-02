@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil verse une participation de 500 € à l'association ARCADE, qui a organisé un chantier de jeunes au château.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 7
     },
     {

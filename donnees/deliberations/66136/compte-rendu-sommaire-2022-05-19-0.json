@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de santé modifié du Centre Municipal de Santé, avec une ouverture du lundi au vendredi de 8h00 à 19h00 et le samedi matin de 9h00 à 12h00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        12,
+        null
+      ],
       "page": 22
     },
     {
@@ -87,7 +91,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        12,
+        null
+      ],
       "page": 23
     },
     {
@@ -456,7 +464,11 @@
       "famille": 2,
       "resume": "Le conseil prononce le déclassement du domaine public communal d'environ 480 m² de la route du Moulin d'Orles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        12,
+        null
+      ],
       "page": 64
     },
     {
@@ -519,7 +531,11 @@
       "famille": 3,
       "resume": "Le conseil fixe le tableau des effectifs du personnel territorial de la Ville conformément à l'annexe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        12
+      ],
       "page": 71
     },
     {
@@ -528,7 +544,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        11,
+        null
+      ],
       "page": 72
     },
     {

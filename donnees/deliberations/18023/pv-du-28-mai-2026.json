@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil modifie son règlement intérieur en supprimant à l’article 32 la phrase « tout autre membre du conseil municipal est autorisé à y participer sans avoir droit à prendre la parole ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

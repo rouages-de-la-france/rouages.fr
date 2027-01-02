@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative du budget 2026 relative aux dépenses d'investissement du projet de vidéoprotection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

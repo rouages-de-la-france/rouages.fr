@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal du conseil municipal du 20 février 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil attribue des subventions 2017 complémentaires : 1 000,00 € au Collectif du Château de Verchaüs, 500,00 € à Aide et Partage Burkina et 750,00 € à la coopérative scolaire OCCE Maternelle Lamarque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        2,
+        null
+      ],
       "page": 4
     },
     {

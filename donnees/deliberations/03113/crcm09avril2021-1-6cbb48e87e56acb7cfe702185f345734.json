@@ -111,7 +111,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2021 de la commune, équilibré à 528 938,62 € en fonctionnement et à 266 657,04 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 6
     },
     {

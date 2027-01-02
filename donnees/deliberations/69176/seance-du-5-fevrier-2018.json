@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil municipal émet un avis favorable au retour à la semaine de 4 jours à compter de la rentrée scolaire 2018-2019, en maternelle et en élémentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 4
     },
     {

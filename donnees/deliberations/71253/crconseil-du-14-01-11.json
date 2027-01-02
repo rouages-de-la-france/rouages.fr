@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil se prononce pour la location du matériel informatique du poste de la secrétaire de mairie, sous réserve de réponses favorables aux demandes de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil valide la reconduction du partenariat avec l'association organisatrice des contes givrés, pour une prestation de 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

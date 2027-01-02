@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 : excédent de fonctionnement de 2 214 026,14 € et déficit d'investissement cumulé de 677 332,60€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit pour 2026 les tarifs 2025 de la piscine, dont 4,50 € pour un adulte et 3,50 € pour un enfant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 15
     },
     {

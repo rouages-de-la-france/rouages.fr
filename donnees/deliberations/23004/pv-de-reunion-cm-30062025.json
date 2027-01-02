@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil opte pour la répartition de droit commun du conseil communautaire, avec 51 conseillers contre 55 auparavant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

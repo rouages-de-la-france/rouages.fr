@@ -73,7 +73,11 @@
       "famille": 1,
       "resume": "Le conseil accepte d'instaurer une zone d'accélération pour le solaire photovoltaïque au sol sur les parcelles ZX n° 1 (14 806 m²) et ZX n° 2 (10 363 m²).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     },
     {

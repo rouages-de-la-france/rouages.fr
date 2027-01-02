@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil autorise un avenant de 1 500 € HT, soit 1 800 € TTC, au lot carrelage, dont le nouveau montant est de 31 867.00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 1
     },
     {

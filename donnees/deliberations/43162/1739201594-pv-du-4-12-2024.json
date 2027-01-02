@@ -24,7 +24,11 @@
       "famille": 8,
       "resume": "Le conseil approuve la motion de l'Association des Maires de la Haute-Loire relative au projet de loi de finances 2025, qui refuse que les communes et les intercommunalités soient des variables d'ajustement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -82,7 +90,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 6
     },
     {

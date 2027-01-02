@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la nouvelle tarification des redevances des services municipaux (location de salles, marchés, culture, concessions de cimetière, occupation du domaine public), applicable dès le 1 mars 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        0
+      ],
       "page": 1
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative N° 2 pour la Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil refuse de fixer à 892.66 € la participation versée à l'école privée du Sacré Cœur pour les enfants de Cluny inscrits à la rentrée scolaire 2021/2022.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        22,
+        null
+      ],
       "page": 9
     },
     {
@@ -150,7 +158,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le tableau des effectifs à compter du 1er décembre 2021, avec des suppressions de postes devenus inutiles après recrutement et des créations de postes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 14
     }
   ],

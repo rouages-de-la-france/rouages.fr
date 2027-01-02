@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil applique une hausse de 1% des taux communaux pour 2024 : 4,73 % pour la taxe d'habitation, 26,91 % pour la taxe foncière sur le bâti et 28,80 % sur le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -114,7 +118,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux de mise en place de la coupure de nuit de l'éclairage public, réalisés par le SIEL-TE pour 1 866 € HT, avec une participation de la commune de 1 119 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 4
     },
     {

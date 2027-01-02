@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à compter du 1er mars 2025 le tarif des stands de la fête Vins et Rigottes, 100,00 € la table dans la salle de l’Arbuel et 70,00 € sous le chapiteau, et celui des séances de cinéma de l’accueil de loisirs, 4,00 € par enfant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 10
     }
   ],

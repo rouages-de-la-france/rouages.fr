@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord à l'entreprise NEOBAT pour les travaux de mise en sécurité de la muraille du jardin du site médiéval de Donzy, pour 32 052.50 € ht, et demande au maire de déposer des demandes de subvention, notamment à la DRAC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux pour 2025 : 14,36 % pour la taxe d'habitation des résidences secondaires, 28,32 % pour le foncier bâti et 43,58 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -99,7 +103,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une convention d'avance remboursable avec l'association Festival de la Cerise pour l'enfouissement d'une ligne électrique, dont les travaux sont estimés à 48 488.52 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     },
     {

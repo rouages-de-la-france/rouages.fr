@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 9 le nombre des adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation à la maire pour les décisions prévues et autorise leur signature par un adjoint ou un conseiller agissant par délégation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

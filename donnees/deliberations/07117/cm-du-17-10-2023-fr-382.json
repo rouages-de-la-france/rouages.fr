@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs d'occupation de la salle d'exposition de la mairie, de 10€ pour 1 jour par semaine à 120€ pour 23 jours, avec un chèque de caution de 300€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la participation financière de la commune au service biodiversité de la CdC Beaume Drobie, de 1500 € minimum par an sur 3 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

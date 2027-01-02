@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition auprès de l'EPORA de la parcelle ZC 606, 4 rue du Volvon, pour 124 186 euros 74 TTC, afin de finaliser l'aménagement d'un parking.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     }
   ],

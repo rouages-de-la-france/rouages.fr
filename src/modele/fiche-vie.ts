@@ -282,7 +282,7 @@ const raaDep = parDepartement<RaaDep>('raa');
 type DelibLuesDep = {
   maj: string;
   familles: string[];
-  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia' | 'robots-agent'; malgre?: '' | 'robots' | 'robots-ia'; manque?: ManqueDeliberations; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number, number] | 0, number, number][] }>;
+  c: Record<string, { page: string; sources?: [string, string][]; bloque: '' | 'robots' | 'robots-ia' | 'robots-agent'; malgre?: '' | 'robots' | 'robots-ia'; manque?: ManqueDeliberations; docs: [string, string, string?, string?, string?][]; d: [string, string, number, string, string, string, [number, number | null, number | null] | 0, number, number][] }>;
 };
 const delibLuesDep = parDepartement<DelibLuesDep>('deliberations-lues');
 type BaignadeDep = { maj: string; saison: number; c: Record<string, [string, string, string, string][]> };
@@ -1142,7 +1142,8 @@ export interface DeliberationLue {
   /** Le résumé du modèle, contrôlé ; vide sinon. */
   resume: string;
   resultat: 'unanimite' | 'adoptee' | 'rejetee' | 'retiree' | '';
-  voix: { pour: number; contre: number; abstention: number } | null;
+  /** Un nombre est null quand le document ne l'imprime pas. */
+  voix: { pour: number; contre: number | null; abstention: number | null } | null;
   /** Le document : son adresse, sa nature, la page. */
   url: string;
   document: 'liste' | 'proces-verbal';
@@ -2230,7 +2231,7 @@ function deliberationsLues(c: CommuneFiche): DeliberationsLues | null {
       seance, numero, famille: d.familles[famille] ?? '', objet, resume,
       resultat: RESULTATS[resultat as keyof typeof RESULTATS] ?? '',
       // Un décompte n'est montré qu'entier : un fichier qui n'en donnerait qu'une partie ne fait pas tomber le build.
-      voix: voix && voix.length === 3 && voix.every((n) => Number.isInteger(n)) ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
+      voix: voix && voix.length === 3 && Number.isInteger(voix[0]) && voix.some((n, i) => i > 0 && Number.isInteger(n)) ? { pour: voix[0], contre: voix[1], abstention: voix[2] } : null,
       url: x.docs[doc]?.[0] ?? '', document: x.docs[doc]?.[1] === 'l' ? 'liste' : 'proces-verbal', page,
       pv: docDe(seance, 'p'),
     })),

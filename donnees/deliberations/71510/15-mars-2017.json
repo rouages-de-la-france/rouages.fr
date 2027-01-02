@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil est favorable à l'achat d'un tracteur neuf.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

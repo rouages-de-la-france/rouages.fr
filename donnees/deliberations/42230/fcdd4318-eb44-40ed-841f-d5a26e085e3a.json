@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux d'imposition de 2 % et les fixe pour 2025 à 14.34 % pour la taxe d'habitation, 26.19 % pour le foncier bâti et 32.47 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {

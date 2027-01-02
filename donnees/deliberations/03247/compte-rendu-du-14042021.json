@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote une hausse de 1% des taux de la taxe foncière, portés à 38.32 % pour le bâti et 30.13 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2021 de la commune, prévu à 1 298 600 € en fonctionnement et 691 665 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

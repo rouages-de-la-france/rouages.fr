@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions aux associations, dont 550.00 € au Comité des Fêtes, 550.00 € à l’Association Culturelle, 350.00 € au CPP et 300.00 € à l’ADMR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

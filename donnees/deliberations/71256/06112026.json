@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil accepte les devis du panneau d’affichage led (14690 € HT) et du génie civil (5440 € HT), soit 20 130 € HT, et autorise le maire à les signer et à demander une subvention au département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil valide le nombre de 3 adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

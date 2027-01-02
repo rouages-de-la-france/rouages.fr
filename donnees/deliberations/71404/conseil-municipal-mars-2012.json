@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil constate un résultat de 89 007,06 € et l'affecte à la Communauté d'Agglomération Chalon Val de Bourgogne, qui a repris la compétence eau et assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {

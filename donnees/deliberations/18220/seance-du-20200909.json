@@ -78,7 +78,11 @@
       "famille": 3,
       "resume": "Le conseil décide la mise en place d'une prime exceptionnelle pour les agents ayant assuré la continuité des services durant l'état d'urgence sanitaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

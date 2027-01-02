@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les virements de crédits N°03, pour 33 500,00 € en fonctionnement et 80 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

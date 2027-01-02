@@ -177,7 +177,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le principe de la mutualisation de services et émet un avis négatif sur le rapport et le projet de schéma de mutualisation proposés par Moulins Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 10
     },
     {

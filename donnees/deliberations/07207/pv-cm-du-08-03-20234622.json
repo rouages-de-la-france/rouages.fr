@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil adopte un avenant de 2 383.50 € H.T au lot 2 (gros œuvre) de la salle intergénérationnelle, pour un enduit supplémentaire, ce qui porte le marché à 283 740.35 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil alloue 2 856 € à la classe de découverte du cirque à Meyras des enfants des cycles 2 et 3 du RPI du Chassezac.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

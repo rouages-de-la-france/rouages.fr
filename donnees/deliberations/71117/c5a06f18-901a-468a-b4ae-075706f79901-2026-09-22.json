@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide de faire un don de 200 € à l'Association des maires de France, qui le reversera aux collectivités sinistrées par les incendies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

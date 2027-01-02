@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve, à bulletin secret, le nombre de 3 adjoints et dit que l’actuel 4e adjoint devient 3e adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 1
     },
     {

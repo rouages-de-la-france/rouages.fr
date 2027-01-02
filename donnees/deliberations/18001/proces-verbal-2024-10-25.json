@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'appliquer aux familles un tarif des repas du même montant que celui payé à Ansamble, soit 3.98 € TTC, à compter du 1er novembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 3
     },
     {

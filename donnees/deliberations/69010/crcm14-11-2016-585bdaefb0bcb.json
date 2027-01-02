@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention à la Région Auvergne-Rhône-Alpes pour l'installation d'un terrain synthétique au stade, estimée à 320 000 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        6,
+        null
+      ],
       "page": 9
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 1500 euros à l'Union Arbresloise pour un spectacle et 1500 euros à l'association Ben pour la soirée Expressions africaines.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 19
     },
     {

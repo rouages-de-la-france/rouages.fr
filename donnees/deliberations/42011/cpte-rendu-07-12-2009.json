@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil ajoute 27 636 euros aux recettes de fonctionnement du service.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 2
     },
     {

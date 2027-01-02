@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, l'aliénation de gré à gré de biens mobiliers jusqu'à 3 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la convention de mandat de gestion provisoire de la zone d'activité portuaire de Viviers, pour un an à compter du 1er janvier 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -204,7 +212,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 12
     },
     {
@@ -213,7 +225,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'étayage en urgence d'une charpente de la Maison des Chevaliers et sollicite de l'Etat une subvention représentant 35% du montant HT des devis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 13
     },
     {
@@ -222,7 +238,11 @@
       "famille": 3,
       "resume": "Le conseil décide le recrutement d'un agent contractuel comme animateur périscolaire, pour 4,5 heures hebdomadaires, du 6 mars au 7 juillet 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 13
     }
   ],

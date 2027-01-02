@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des 3 500,00 € de subventions aux associations, par sommes de 50,00 € à 150,00 € et 1 450,00 € d’autres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une participation de 500 € en 2022 au Fonds de Solidarité Logement : 200 € pour le logement, 200 € pour l’énergie et 100 € pour l’eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

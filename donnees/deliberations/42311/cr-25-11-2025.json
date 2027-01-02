@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention de 500 € à l'association Les Restaurants du Cœur pour 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 7
     }
   ],

@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’acheter 7 actions de la société par actions simplifiée Aurance Energie, pour la somme de 350 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Valide une prime exceptionnelle de pouvoir d'achat pour les agents, de 400 € maximum et dégressive selon le salaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

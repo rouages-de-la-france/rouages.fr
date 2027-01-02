@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’achat d'un véhicule utilitaire au coût de 33 981,94 € TTC, plus 441,76 € pour la carte grise, et autorise le maire à négocier la reprise du véhicule Opel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux d’imposition par rapport à 2017 : taxe d’habitation 18,87 %, foncier bâti 10,08 %, foncier non bâti 28,81 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {

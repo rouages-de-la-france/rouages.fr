@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif des concessions du cimetière à 300€/m2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {

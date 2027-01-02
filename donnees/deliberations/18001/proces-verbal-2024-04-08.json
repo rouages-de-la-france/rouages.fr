@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux des taxes locales pour l'année 2024 : taxe foncière bâti 33.78 %, taxe foncière non bâti 27.21 %, taxe d'habitation des résidences secondaires 10.60 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 4
     },
     {

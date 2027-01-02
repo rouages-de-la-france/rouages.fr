@@ -225,7 +225,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention avec le Département de l'Allier et charge le maire de prendre un arrêté permanent de mise en agglomération du secteur de Rouzat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 7,
       "seance": "2024-04-26"
     },
@@ -375,7 +379,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser au Conseil Départemental de l'Allier une contribution de 732 € au Fonds de Solidarité Logement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 13,
       "seance": "2024-10-25"
     },

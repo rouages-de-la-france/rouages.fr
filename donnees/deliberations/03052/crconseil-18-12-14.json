@@ -55,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil confirme l'approbation de la convention du groupement de commandes pour l'achat de gaz naturel coordonné par le SDE 03, dont l'attributaire est Direct Energie, et approuve l’adhésion de ses membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

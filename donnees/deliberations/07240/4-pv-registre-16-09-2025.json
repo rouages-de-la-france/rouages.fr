@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'identification des zones d'accélération des énergies renouvelables (éolien, solaire, géothermie) et sa transmission à la CCRC pour approbation en conseil communautaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     },
     {

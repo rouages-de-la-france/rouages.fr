@@ -96,7 +96,11 @@
       "famille": 4,
       "resume": "Le conseil ne donne pas suite à la demande, présentée par 171 électeurs, d’une consultation relative à « la modification du plan local d’urbanisme : enjeux et objectifs ».",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        17,
+        null
+      ],
       "page": 2
     },
     {

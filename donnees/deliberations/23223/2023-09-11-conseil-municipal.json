@@ -67,7 +67,11 @@
       "famille": 0,
       "resume": "Le conseil vote entre trois devis pour l'entretien des accotés des routes : celui de FL Travaux agricoles, de 4140,00 €, obtient le plus de voix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     },
     {

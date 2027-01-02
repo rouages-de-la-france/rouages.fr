@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 80 € le tarif de location de la salle à la société d’assurances AVIVA pour une présentation en journée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -136,7 +140,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l’indice brut terminal de la fonction publique : 17 % pour le maire et 6,60 % pour chacun des deux adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 5
     },
     {

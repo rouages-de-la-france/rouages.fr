@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget annexe assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 5
     }
   ],

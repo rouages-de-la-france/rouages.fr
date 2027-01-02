@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'extension de la vidéo-verbalisation à 4 nouvelles rues des secteurs 1 et 5 et à cinq nouvelles zones urbaines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        1,
+        null
+      ],
       "page": 5
     },
     {

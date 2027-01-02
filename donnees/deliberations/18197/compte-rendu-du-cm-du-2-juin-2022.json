@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil autorise la création d'un Comité Social Territorial commun à la commune et au Centre Communal d'Action Sociale, maintient à quatre le nombre de sièges de représentants du personnel titulaires et institue une formation spécialisée en matière de santé, de sécurité et des conditions de travail.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

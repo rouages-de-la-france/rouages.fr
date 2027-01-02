@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil se partage à égalité de voix sur l'épandage de boues de la station d'épuration de Montmorot sur 3 parcelles de la commune.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        6,
+        6,
+        null
+      ],
       "page": 2
     },
     {

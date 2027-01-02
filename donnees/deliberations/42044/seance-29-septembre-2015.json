@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la transformation de Saint-Etienne métropole en Communauté urbaine à compter du 1er janvier 2016 et ses nouveaux statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -60,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil instaure une aide à la rénovation des façades de bâtiments de qualité architecturale, de 30 % maximum du montant des travaux, plafonné à 30 000 euros TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -69,7 +81,11 @@
       "famille": 7,
       "resume": "Le conseil renouvelle l'aide aux propriétaires privés et aux bailleurs sociaux pour la rénovation du « petit patrimoine », de 50 % maximum du montant des travaux, plafonné à 5 000 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -87,7 +103,11 @@
       "famille": 7,
       "resume": "Le conseil renouvelle, dans quatre secteurs, l'aide à la transformation de commerces en logements adaptés aux personnes handicapées ou âgées, de 50 % maximum du montant des travaux, plafonnée à 3 000 € TTC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -132,7 +152,11 @@
       "famille": 6,
       "resume": "Le conseil garantit à hauteur de 80 % quatre emprunts de l'OPH de l'Ondaine : 528 000 € et 592 000 € pour des logements 33 rue Paul Langevin, 267 700 et 53 400 € pour 6 maisons individuelles 4 rue Maxime Gorki.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 6
     },
     {
@@ -150,7 +174,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le tableau récapitulatif des types de voies et ouvrages communaux, dans le cadre de la remontée de la compétence « voirie » à Saint-Etienne métropole.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 6
     },
     {

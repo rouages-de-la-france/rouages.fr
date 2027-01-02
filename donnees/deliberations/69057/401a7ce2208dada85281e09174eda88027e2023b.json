@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à mandater, avant le vote du budget 2026, les dépenses d’investissement dans la limite de 25 % des crédits d’investissement ouverts en 2025, soit 22 431,92 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

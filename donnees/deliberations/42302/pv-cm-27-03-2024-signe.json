@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil reprend par anticipation les résultats 2023 et affecte 1 646 970,15 € à l'excédent antérieur reporté (compte 002) et 950 000,00 € à l'excédent de fonctionnement capitalisé (compte 1068).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -212,7 +216,11 @@
       "famille": 1,
       "resume": "Le conseil acte un bilan neutre de la concertation et définit les zones d'accélération des énergies renouvelables, pour le photovoltaïque sur toiture et sur parkings et l'éolien terrestre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 41
     }
   ],

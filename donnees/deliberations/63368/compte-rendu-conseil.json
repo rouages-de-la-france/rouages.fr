@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable, sans observation ni demande de complément, sur le projet de PLUH de Billom Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce pour la location des terrains de la Rouveyre à d'autres personnes que des agriculteurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {

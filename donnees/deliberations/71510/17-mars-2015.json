@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2015 : taxe d'habitation 14,01 %, taxe foncière (bâti) 11,80 %, taxe foncière (non bâti) 45,75 %, C.F.E. 19,91 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

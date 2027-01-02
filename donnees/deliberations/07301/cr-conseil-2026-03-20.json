@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à compter du 20 mars 2026 les indemnités de fonction à 11,77 % de l'indice brut terminal pour chacun des trois adjoints et à 5,885 % pour chacun des deux conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

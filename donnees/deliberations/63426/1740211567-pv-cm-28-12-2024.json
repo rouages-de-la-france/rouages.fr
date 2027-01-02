@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’entreprise TPC pour les travaux de rénovation du Pont de la Garde, pour un montant de 92 000€ HT (variante).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil charge le maire de déposer auprès du Département le dossier complété de demande de subvention FIC 2025, à hauteur de 40% de 49 675€, pour la réfection du Pont de la Garde dont les dépenses sont de 99 350€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

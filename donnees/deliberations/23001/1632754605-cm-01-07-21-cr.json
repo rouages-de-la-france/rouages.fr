@@ -132,7 +132,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -141,7 +145,11 @@
       "famille": 1,
       "resume": "Le conseil donne un accord de principe à l’implantation Route du Moutier d’un collectif pouvant héberger 16 personnes âgées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -159,7 +167,11 @@
       "famille": 8,
       "resume": "Le conseil se prononce sur une motion relative à la politique énergétique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        1,
+        null,
+        13
+      ],
       "page": 6
     }
   ],

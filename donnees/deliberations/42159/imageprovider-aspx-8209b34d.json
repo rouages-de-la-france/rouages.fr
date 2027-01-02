@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil accepte, dans le cadre de l'enveloppe du Casino, un festival du rire les 4, 5 et 6 mai 2018 et les animations de la Fête de la Musique, le 23 juin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -123,7 +127,11 @@
       "famille": 5,
       "resume": "Le conseil autorise l'ouverture, à titre exceptionnel, du magasin Intermarché les dimanches 24 et 31 décembre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 1
     }
   ],

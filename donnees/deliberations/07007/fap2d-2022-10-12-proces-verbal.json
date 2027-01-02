@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil décide l’abandon du projet de « Rénovation et extension des locaux sportifs » et demande un courrier d’information à destination du sous-préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 9
     },
     {

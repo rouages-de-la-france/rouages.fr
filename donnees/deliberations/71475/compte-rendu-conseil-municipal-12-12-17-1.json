@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements sur le budget principal, de 24 769.72 en fonctionnement et de 269 500.00 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 9
     },
     {
@@ -145,7 +149,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la facturation, au tarif de 120 euros à compter du 1er janvier 2018, de la conduite à la police nationale des personnes interpellées en état d'ivresse publique manifeste.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 17
     },
     {

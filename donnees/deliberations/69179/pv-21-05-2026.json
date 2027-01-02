@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur, qui s'appliquera pour la durée du mandat municipal, sauf modification ultérieure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 1
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs des concessions : 40 € le m² pour 15 ans, 60 € le m² pour 30 ans, 300 € et 500 € pour une case de columbarium pour 15 et 30 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

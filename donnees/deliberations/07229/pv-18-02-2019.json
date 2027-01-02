@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Vote pour 2019 les subventions à l'Amicale Laïque (3 000 €), l'APRRES (240 €), l'UFAC (330 €), Un Sourire en chantant (410 €) et St Didier Patchwork (410 €).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -87,7 +99,11 @@
       "famille": 6,
       "resume": "Vote pour 2019 une subvention de 380 € au Club de Gym.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -96,7 +112,11 @@
       "famille": 6,
       "resume": "Vote pour 2019 une subvention de 410 € au Club des Aînés de la Plaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -105,7 +125,11 @@
       "famille": 6,
       "resume": "Vote pour 2019 une subvention de 300 € à Cool Danse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -132,7 +156,11 @@
       "famille": 6,
       "resume": "Refuse de donner suite à la demande de subvention de la Chambre des Métiers et de l'Artisanat du Rhône.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        12,
+        null
+      ],
       "page": 4
     },
     {

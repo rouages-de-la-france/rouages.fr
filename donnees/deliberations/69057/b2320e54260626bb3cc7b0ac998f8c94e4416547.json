@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à mandater, avant le vote du budget 2026, les dépenses d'investissement dans la limite de 25 % des crédits ouverts en 2025, soit 22 431,92 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le don, par une famille, du portrait d'un ingénieur des ponts et chaussées mort en 1881 et enterré dans le cimetière de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

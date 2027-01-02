@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 5 le nombre d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l'indice brut 1027, à 55 % pour le maire, 20 % pour chacun des adjoints et 5,7 % pour les conseillers municipaux avec délégation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 4
     }
   ],

@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil refuse d'autoriser les sociétés SOLATERRA et VALOREM à réaliser les études de faisabilité d'un parc éolien sur la commune, ainsi que la signature des promesses de contrat.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        9,
+        null
+      ],
       "page": 6
     }
   ],

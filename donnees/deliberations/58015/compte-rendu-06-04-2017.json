@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux : taxe d'habitation 17.07%, taxe foncière bâti 5.91 % et taxe foncière non bâti 26.91%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -50,7 +54,11 @@
       "famille": 2,
       "resume": "Interrogé sur la démolition de l'église, le conseil se prononce pour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

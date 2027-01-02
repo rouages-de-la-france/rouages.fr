@@ -230,7 +230,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'avenant n°7 au contrat de Ville-Centre avec le Conseil départemental, qui acte l'abandon du projet de parking rue Camille Méreau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        1,
+        null
+      ],
       "page": 22
     },
     {
@@ -329,7 +333,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une dérogation à la carte scolaire : les nouvelles inscriptions à l'école Jules Ferry sont orientées vers les écoles maternelles du Centre ou Marcel Pagnol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 34
     },
     {

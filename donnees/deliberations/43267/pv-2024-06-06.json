@@ -41,7 +41,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas exercer son droit de préemption sur la parcelle AY 460, d'une surface de 1475 m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -140,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1000 € à l'association Courir en Emblavez pour la manifestation du trail TTV 2024 et lui demande le compte de résultat de cette manifestation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 15
     },
     {

@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil décide de poursuivre la réflexion pour un projet d’ombrières sur le boulodrome et les courts de tennis de la commune, qui sera présenté en réunion publique avant prise de décision.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

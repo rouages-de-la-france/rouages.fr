@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil valide la réfection du chemin rural N° 14 et accepte le devis d'une entreprise, de 19 110.00 € HT soit 22 932.00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

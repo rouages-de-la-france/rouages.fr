@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la garderie selon quatre tranches de quotient familial, de la gratuité à 1,50 € la séance, et une pénalité de 10 € lorsque l'enfant est récupéré après 18h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le règlement intérieur sans la phrase de l'article 35 sur le style des articles du bulletin municipal, annulée par le tribunal administratif de Clermont-Ferrand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 4
     },
     {

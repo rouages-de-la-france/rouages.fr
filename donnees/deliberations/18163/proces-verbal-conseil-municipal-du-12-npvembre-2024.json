@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil retient le projet 2, sur les parcelles AB 19, 20, 21 et 22, pour l'implantation de la médiathèque, qui ne sera réalisée qu'après la validation du plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 6
     },
     {

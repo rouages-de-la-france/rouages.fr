@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil adopte les tarifs du restaurant scolaire et de la garderie pour 2025-2026, avec une hausse du prix du repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

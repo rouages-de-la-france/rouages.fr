@@ -193,7 +193,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour l'enlèvement du cabanon peint par les enfants, dans le cadre du chantier du centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 13
     }
   ],

@@ -511,7 +511,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport de la CLECT du 30 septembre 2021, qui évalue à 8.928 € pour la commune le coût de la compétence « gestion des eaux pluviales urbaines ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 12,
       "seance": "2021-11-29"
     },

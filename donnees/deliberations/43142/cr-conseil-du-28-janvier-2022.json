@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil confie au Syndicat Départemental d'Energie de la Haute-Loire la collecte, la gestion et le contrôle de la RODP due par les opérateurs de communications électroniques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 2
     },
     {

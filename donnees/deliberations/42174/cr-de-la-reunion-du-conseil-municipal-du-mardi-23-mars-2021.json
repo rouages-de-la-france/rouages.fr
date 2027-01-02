@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2020 de la commune, établi par le percepteur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -68,7 +72,11 @@
       "famille": 0,
       "resume": "Après examen des réponses et des entretiens avec trois architectes, le conseil retient à nouveau le même cabinet d'architecte pour le local technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

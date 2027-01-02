@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les statuts de l’Agence Technique Départementale de l’Allier, complétés par un service de protection des données à caractère personnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil décide d’adhérer au service de protection des données de l’ATDA et désigne cette agence comme déléguée à la protection des données à compter du 1er janvier 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 8
     },
     {

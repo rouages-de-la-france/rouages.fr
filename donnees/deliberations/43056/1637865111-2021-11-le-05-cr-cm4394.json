@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil valide la proposition d’une entreprise de Saugues pour la réfection de la route du Monget, sur 1 750 mètres, pour un montant de 66 475.00 € HT soit 79 770.00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

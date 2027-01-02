@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil opte pour la sécurisation du carrefour de la Place du 8 mai 1945, avec l'implantation d'une « zone de rencontre » signalée par des panneaux B52 et B53.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

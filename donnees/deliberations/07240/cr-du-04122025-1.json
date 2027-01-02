@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention exceptionnelle de 300 € à l’association « Pétanque – les 2 chênes » pour l’achat d’un panneau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 4
     },
     {

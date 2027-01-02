@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction en référence à l'indice brut terminal : 50 % pour le maire, 19 % pour chacun des sept adjoints et 6,5 % pour chacun des quatre conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 4
     },
     {

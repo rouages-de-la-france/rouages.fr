@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil accepte la proposition relative au retrait de la CCPM du SICALA et charge le maire de notifier cet avis au président de la CCPM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 2
     },
     {

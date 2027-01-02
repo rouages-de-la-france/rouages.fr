@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la délibération motivée sur le bâtiment d’accueil et décide de la joindre à une nouvelle demande de permis de construire si besoin ou à toute autre démarche nécessaire à la défense du dossier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

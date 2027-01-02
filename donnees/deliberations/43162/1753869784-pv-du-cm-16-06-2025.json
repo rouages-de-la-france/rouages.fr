@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention qui transfère à l’association de Jussac la gestion de l’assemblée, du four et de l’oratoire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 11
     },
     {

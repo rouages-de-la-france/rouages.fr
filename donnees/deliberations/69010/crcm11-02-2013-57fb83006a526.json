@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d’investissement avant le vote du budget 2013 dans la limite de 95 850 euros TTC, en plus des 313 000 euros TTC déjà autorisés.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 9
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 120 000 à L’AGORA pour 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 3
     },
     {

@@ -186,7 +186,11 @@
       "famille": 1,
       "resume": "Le conseil engage une modification du Plan Local d'Urbanisme pour permettre la construction d'une caserne de gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 23
     },
     {
@@ -204,7 +208,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à titre gratuit de trois parcelles à la Communauté de communes Thiers Dore et Montagne pour l'aire de grand passage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        3,
+        null
+      ],
       "page": 26
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux communaux pour 2024 : taxe d'habitation 25.12 %, taxe foncière sur les propriétés bâties 32.92 %, sur les propriétés non bâties 24.71 % et cotisation foncière des entreprises 31.71 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil décide le remplacement de la porte de la salle des fêtes communale et choisit une entreprise pour 5 186.70 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 4
     },
     {

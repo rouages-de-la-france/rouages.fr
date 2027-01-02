@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 5 au budget principal 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 13
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 15 € chacun des deux tarifs, portés à 30 € pour une famille domiciliée sur la commune et à 110 € pour une famille extérieure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 19
     }
   ],

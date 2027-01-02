@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2020, équilibré à 1 280 716.04 € en fonctionnement et à 987 561.03 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'acte de sous-traitance par lequel l'architecte du camping municipal confie la mission économiste à un cabinet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avant projet définitif de la rénovation du camping municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à réaliser un emprunt de 80 000 € auprès de la Caisse d'Epargne pour financer les travaux du bâtiment de La Barotie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -114,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil donne un accord de principe pour allouer une subvention de 1 € par habitant à l'association « La Maison de Jonathan », par l'intermédiaire du CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

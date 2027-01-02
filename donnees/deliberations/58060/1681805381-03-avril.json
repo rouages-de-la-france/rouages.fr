@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil garde en 2023 les taux de 2022 : 33.12 % pour la taxe foncière bâti, 27.30 % pour la taxe foncière non bâti et 16.90 pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 2
     },
     {

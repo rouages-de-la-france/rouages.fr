@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide que chaque année les jeunes bénéficieront de la gratuité de la salle des fêtes pour le bal de la fête des conscrits, seul le ménage restant à leur charge.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

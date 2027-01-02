@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet d'inventaire et autorise le maire à signer la convention avec Nature 18.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 3
     },
     {

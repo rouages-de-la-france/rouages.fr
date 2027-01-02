@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise Heur'Tech pour la réparation de l'installation campanaire, à 4 666,20 € TTC, et pour le contrat d'entretien, à 216€ TTC par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil adopte un avenant sans incidence financière avec la société Palin espaces verts et un avenant de 5 092 € HT avec la société Colas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 3
     },
     {

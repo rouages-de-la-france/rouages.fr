@@ -25,7 +25,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2026, avec 586 350.48 € en fonctionnement et 45 626.46 € de dépenses d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2,
       "seance": "2026-04-30"
     },
@@ -55,7 +59,11 @@
       "famille": 4,
       "resume": "Le conseil décide de créer un poste de conseiller municipal délégué, chargé de la voirie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3,
       "seance": "2026-04-30"
     },
@@ -75,7 +83,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4,
       "seance": "2026-04-30"
     },

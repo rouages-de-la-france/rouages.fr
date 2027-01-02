@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession gratuite à Loire Forez Agglomération du chemin allant de la RD 1089 au Mas et autorise le maire à en demander le déclassement au Département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

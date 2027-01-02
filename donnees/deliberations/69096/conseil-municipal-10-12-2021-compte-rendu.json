@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil accorde cinq dérogations au repos dominical en 2022 pour les supermarchés et hypermarchés, les 23/10/2022, 27/11/2022, 04/12/2022, 11/12/2022 et 18/12/2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d'investissement avant le vote du budget 2022, dans la limite du quart des crédits de l'exercice précédent, soit 568 185,42 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -51,7 +59,11 @@
       "famille": 0,
       "resume": "Le conseil valide l'attribution à un groupement d'entreprises du marché public global de performance pour la rénovation énergétique et l'extension de l'école Louis Pasteur, d'un montant de 6 437 771,84 € HT, et autorise la SPL OSER à le signer.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 4
     },
     {

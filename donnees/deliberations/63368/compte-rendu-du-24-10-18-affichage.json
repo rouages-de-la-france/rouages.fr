@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil valide l’adhésion de la commune au S.I.A.E.P. de la Basse Limagne à compter du 1er janvier 2019 et approuve la modification à venir des statuts du syndicat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 1
     },
     {

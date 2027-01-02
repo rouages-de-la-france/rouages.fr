@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la société EDPR à utiliser un chemin rural et une voie communale pour construire cinq éoliennes et enfouir des câbles, contre une indemnisation de 9 000 € par an et la remise en état des voies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        5
+      ],
       "page": 1
     },
     {

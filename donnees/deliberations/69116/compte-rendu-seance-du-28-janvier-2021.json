@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte du débat sur les orientations budgétaires pour 2021 et approuve le rapport d’orientation budgétaire du budget principal et du budget annexe « Conservatoire Municipal ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 30
     },
     {

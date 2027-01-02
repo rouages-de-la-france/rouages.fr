@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil accepte, à titre gratuit, une servitude de passage et de canalisations sur la parcelle communale AL 274 au profit de la parcelle AL 272, vendue à une société.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil accepte les conditions de la vente : l'acquéreur prend en charge l'accès, la voirie et treize places de parkings sur la parcelle AL 274 et s'engage à créer cinq ou six nouveaux logements, la commune affectant à ceux-ci dix ou douze places de parking.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

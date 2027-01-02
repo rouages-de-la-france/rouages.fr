@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le règlement intérieur du conseil municipal tel qu'il a été présenté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 0,
       "resume": "Le conseil approuve quatre avenants (n°2 à n°5) au marché de maîtrise d'œuvre du Cabinet ACA, dont les frais d'honoraires augmentent de 13 750 € H.T., 3 500 € H.T., 2 800 € H.T. et 7 855 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 1
     },
     {

@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'assujettir les logements vacants à la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 7
     },
     {

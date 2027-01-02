@@ -96,7 +96,11 @@
       "famille": 1,
       "resume": "Le conseil décide, à bulletin secret, de poursuivre la réflexion relative à un projet au centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        9,
+        null
+      ],
       "page": 9
     }
   ],

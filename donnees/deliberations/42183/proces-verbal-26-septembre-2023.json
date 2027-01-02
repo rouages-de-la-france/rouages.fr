@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la délibération modificative n°2 du budget 2023 de la ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -123,7 +127,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la gratuité des abonnements à la Médiathèque Jules Verne pour l'ensemble des habitants de la Métropole et de territoires périphériques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -132,7 +140,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le dossier de régularisation de la société CIC-VNS, qui exploite un site de traitement de surface à Saint Etienne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 10
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil crée des emplois non permanents de catégorie C : trois pour un accroissement temporaire d’activité (service technique, service administratif, affaires scolaires) et deux pour un accroissement saisonnier (service technique, service administratif).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 10
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil limite à 50% de la base imposable l’exonération de deux ans de la taxe foncière sur les propriétés bâties pour les constructions nouvelles et les conversions de bâtiments ruraux en logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 14
     }
   ],

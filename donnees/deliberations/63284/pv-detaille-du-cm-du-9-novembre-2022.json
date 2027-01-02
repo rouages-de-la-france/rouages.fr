@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget principal, équilibrée à 99 000 en fonctionnement et à 339 975 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 6
     },
     {

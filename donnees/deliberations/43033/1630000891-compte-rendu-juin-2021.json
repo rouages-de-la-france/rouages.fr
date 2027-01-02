@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise la moins disante et la mieux notée des 3 offres reçues pour le lot scénographie du Centre d'expression culturelle, pour un montant de 152 503 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {

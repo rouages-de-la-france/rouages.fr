@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 2 du budget principal 2024, avec 7 320€ de crédits nouveaux en section de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 14
     },
     {

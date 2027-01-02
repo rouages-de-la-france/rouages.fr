@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil accorde au Multiservices « Le Bistrot Pradinois » une remise gracieuse supplémentaire pour le mois de Mai 2021, d'un montant de 240,00 € H.T, soit 288,00 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     }
   ],

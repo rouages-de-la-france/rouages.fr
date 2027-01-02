@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte de gestion du budget général, qui affiche un excédent de 232.123,74€ en investissement et de 350.705,46€ en fonctionnement.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif du budget général, qui correspond au compte de gestion.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 1
     },
     {

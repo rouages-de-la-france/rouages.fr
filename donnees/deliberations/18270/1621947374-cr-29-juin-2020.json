@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil décide de vendre à l'entreprise ECB une partie de la parcelle A 1683, au prix de 1,50 € le m², pour une activité de tri et de réparation de palettes, les frais de bornage et de notaire étant à la charge de l'entreprise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

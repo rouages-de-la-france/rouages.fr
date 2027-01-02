@@ -177,7 +177,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de fourrière animale 2024-2025 avec la Société protectrice des animaux Lyon et Sud-Est, pour une participation de 0,60 € par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 20
     },
     {

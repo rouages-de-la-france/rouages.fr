@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 2 postes d'adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire une partie de ses compétences pour la durée du mandat, dont les marchés, les contrats d'assurance, les concessions dans les cimetières, les droits de préemption et l'aliénation de biens mobiliers jusqu'à 4 600 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 5
     },
     {

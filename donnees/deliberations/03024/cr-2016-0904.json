@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2016 à 10.33 % pour la taxe d'habitation, 12.82 % pour le foncier bâti et 32.52 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        null
+      ],
       "page": 2
     },
     {

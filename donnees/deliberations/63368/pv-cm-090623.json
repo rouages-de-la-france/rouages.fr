@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil donne son accord pour solliciter 2 208 € de l'Etat au titre du Fonds Vert, pour un panneau Halt o stop.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

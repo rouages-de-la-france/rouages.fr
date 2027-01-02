@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil se dit favorable à une solution intermédiaire pour la cour d'école, si la subvention DSIL n'était pas obtenue : la réalisation de la zone enherbée équipée de quelques mobiliers, jusqu'à 10 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas préempter les parcelles AL 150-151-152-145-300, d'une superficie de 1 436 m² avec habitations, au prix de 55 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -87,7 +91,11 @@
       "famille": 1,
       "resume": "Le conseil tire le bilan de la concertation et arrête le projet de révision avec examen conjoint du plan local d'urbanisme, qui crée 3 zones NI sur les secteurs des Fades, Roche Pointue et Perol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 4
     },
     {

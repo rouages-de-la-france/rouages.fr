@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil décide de confier les travaux de la traversée du Bourg à l'entreprise RMCL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 50 % le taux de la taxe sur la vacance des locaux d'habitation pour l'année 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

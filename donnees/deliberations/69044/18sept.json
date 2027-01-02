@@ -73,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la signature d'une nouvelle convention avec l'Association Cinématographique de Charbonnières-les-Bains sur l'occupation de l'Espace Culturel Alpha.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 14
     },
     {
@@ -91,7 +95,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec la Fédération Française des Véhicules d'Epoque (FFVE) pour obtenir le label « Ville d'accueil des véhicules d'époque ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 19
     }
   ],

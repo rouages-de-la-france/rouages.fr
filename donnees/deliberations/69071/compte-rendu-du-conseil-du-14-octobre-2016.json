@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil modifie les crédits : 131 200 euros retirés au compte 2313-124, 130 000 euros ajoutés au compte 2111-064 et 1 200 euros au compte 21311-091.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {

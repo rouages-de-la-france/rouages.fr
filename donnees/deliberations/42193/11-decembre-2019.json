@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer des mandats de vente avec la société « Propriétés-privées.com » pour les parcelles du lotissement « Les Sapins », avec des honoraires de 3.500 € ou 4.500 € selon le prix de vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

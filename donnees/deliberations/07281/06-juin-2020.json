@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil arrête les taux de la fiscalité locale directe pour 2020 : Taxe d'Habitation 18,75 %, Taxe sur le Foncier Bâti 22,46 %, Taxe sur le Foncier Non Bâti 76,72 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 6
     },
     {

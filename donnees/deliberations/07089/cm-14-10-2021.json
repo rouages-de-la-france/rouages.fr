@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 1 500.00 € à l’Association Graine de culture pour la manifestation Festisoup du 23 octobre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 2
     },
     {

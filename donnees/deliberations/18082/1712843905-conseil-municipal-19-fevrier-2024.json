@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur la vente d'un logement situé dans le lotissement des Fourmis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 1
     },
     {

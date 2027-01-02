@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de financer le trajet aller-retour en bus du voyage scolaire au centre Eden à Cuisery, pour un montant de 650€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

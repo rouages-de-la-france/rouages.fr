@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil valide dans l'ensemble le projet d'extension du site Natura 2000 « Loire et ses affluents » et propose d'en retirer des parcelles comportant des habitations ou des bâtiments et d'y intégrer des prairies naturelles de fauche et des landes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        4
+      ],
       "page": 3
     },
     {

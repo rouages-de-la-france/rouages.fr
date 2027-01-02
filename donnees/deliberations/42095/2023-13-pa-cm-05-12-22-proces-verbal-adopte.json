@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager, liquider et mandater des dépenses d'investissement avant le vote du Budget Primitif 2023, pour un montant total de 1 080 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 14
     },
     {
@@ -150,7 +154,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable sur le calendrier 2023 des ouvertures dominicales des commerces et des concessionnaires automobiles.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 27
     },
     {
@@ -348,7 +356,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les règlements de fonctionnement modifiés de l'Accueil Collectif de Mineurs dans les centres sociaux municipaux, avec une pré facturation effective en avril 2023.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 51
     },
     {
@@ -384,7 +396,11 @@
       "famille": 8,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        26
+      ],
       "page": 54
     }
   ],

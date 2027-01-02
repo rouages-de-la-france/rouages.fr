@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la délibération n°2020-76 du 15 décembre 2020 et approuve le nouveau tableau des commissions municipales, à la suite de la démission d'une conseillère municipale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -78,7 +86,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -114,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022 de l'assainissement, d'un total de 1 229 663.69 € en recettes et en dépenses, dont 345 100.00 € en exploitation et 884 563.69 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -123,7 +139,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion 2021 de la commune dressé par le comptable n'appelle ni observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -132,7 +152,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 du budget communal, qui présente un excédent global de 1 702 860.65 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -141,7 +165,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2021, soit 572 509.05 €, en recettes de la section d'investissement (article 1068).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 10
     },
     {
@@ -159,7 +187,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022 de la commune, d'un total de 11 570 775 € en recettes et en dépenses, dont 6 621 175 € en fonctionnement et 4 949 600 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 12
     }
   ],

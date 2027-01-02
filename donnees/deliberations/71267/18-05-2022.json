@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve des subventions aux associations pour un total de 2 150,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

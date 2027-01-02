@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2013, avec un excédent de fonctionnement de 5 790 447.18 € et un déficit d'investissement de 5 195 552.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        31
+      ],
       "page": 19
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 5 195 552 € du résultat de fonctionnement 2013 aux réserves d'investissement et 594 895.18 € au report à nouveau de fonctionnement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 20
     },
     {
@@ -208,7 +216,11 @@
       "famille": 3,
       "resume": "Le conseil supprime un emploi d'attaché chargé de mission auprès des commissions et crée un emploi d'attaché chargé de mission, consultant interne en conduite du changement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        7
+      ],
       "page": 27
     },
     {
@@ -316,7 +328,11 @@
       "famille": 6,
       "resume": "Le conseil accepte la participation de la ville aux écoles privées, de 508.66 € par élève pour 214 élèves, soit 108 853.24 € pour 2013-2014.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 39
     },
     {
@@ -370,7 +386,11 @@
       "famille": 6,
       "resume": "Le conseil autorise une contre-garantie de la ville auprès de la Caisse d'Épargne, afin de libérer les fonds de l'association bloqués au profit de son fournisseur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        1,
+        null
+      ],
       "page": 43
     },
     {
@@ -388,7 +408,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec la société ENEA et le CCAS créant un fonds de solidarité de 15.000 € par an pour les usagers du chauffage urbain.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 45
     },
     {

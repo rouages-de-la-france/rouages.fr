@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil porte à 900 € par an et par élève domicilié dans la commune, à compter du 1er septembre 2021, la participation aux frais de fonctionnement de l'école primaire privée Le Sacré Cœur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 4
     },
     {

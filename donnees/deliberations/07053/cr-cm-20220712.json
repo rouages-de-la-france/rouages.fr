@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une aide de 500,00 € à SEVEN JAZZ pour l’organisation du concert de cet automne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à modifier la date d’ouverture de la convention avec la MAM au 1er août 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

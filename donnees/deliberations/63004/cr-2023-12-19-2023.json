@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un avenant de 14 921.91 € HT soit 17 906.29 € TTC au marché du projet de la maison de santé, présenté pour une entreprise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {

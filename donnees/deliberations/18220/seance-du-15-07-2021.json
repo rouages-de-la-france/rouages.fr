@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil adopte la souscription à l'application Illiwap, qui envoie des alertes et des informations aux habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

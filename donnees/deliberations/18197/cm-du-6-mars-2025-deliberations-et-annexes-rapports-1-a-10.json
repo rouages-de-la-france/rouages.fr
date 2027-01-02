@@ -35,7 +35,11 @@
       "famille": 6,
       "resume": "Le conseil décide de réviser les tarifs municipaux en cours, applicables à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 6,
       "seance": "2024-12-05"
     },
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil décide de céder à la SEM Territoria les parcelles cadastrées BV 264 et BV 272, d’une superficie totale de 43 041 m², dans la ZAC de la Cité de l’Or, au prix de 6 € TTC le m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 8,
       "seance": "2024-12-05"
     },
@@ -125,7 +133,11 @@
       "famille": 5,
       "resume": "Le conseil approuve les propositions d’ouvertures dominicales des commerces pour l’année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        2,
+        null
+      ],
       "page": 10,
       "seance": "2024-12-05"
     },

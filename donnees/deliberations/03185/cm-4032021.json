@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -123,7 +127,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve son règlement intérieur, complété notamment sur la convocation et le vote par des outils numériques, la police de l'assemblée et la tenue du débat d'orientation budgétaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        5
+      ],
       "page": 32
     },
     {
@@ -150,7 +158,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        6
+      ],
       "page": 65
     },
     {

@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil retient un cabinet d'architecte pour la maîtrise d'œuvre des travaux de la salle des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

@@ -150,7 +150,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 12
     },
     {
@@ -168,7 +172,11 @@
       "famille": 2,
       "resume": "Le conseil est favorable à la mise à disposition gracieuse de l’ADMR de locaux au 1er étage de la mairie, à compter du 1er octobre 2021 pour trois ans renouvelables, et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 13
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 1 000€ à l'association Amicale Boule.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

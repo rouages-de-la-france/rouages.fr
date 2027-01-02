@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient 50 % d'énergie verte pour l'électricité de l'église, de la mairie et du CTM et y renonce pour le gaz.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil accorde pour 2021 des subventions et participations d'un total de 6 508.80 €, dont 3 956.00 € de fournitures scolaires et 1 500.00 € de déplacements des élèves.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil verse un don de 250 euros au C.C.A.S de Riorges en remerciement du mobilier urbain donné par cette ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

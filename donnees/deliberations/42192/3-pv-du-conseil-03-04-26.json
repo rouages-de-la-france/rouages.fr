@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, la préparation, la passation, l'exécution et le règlement des marchés d'un montant inférieur à 10 000 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire six attributions, dont les contrats d'assurance, les régies comptables, les concessions dans les cimetières et la vente de biens mobiliers jusqu'à 4600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

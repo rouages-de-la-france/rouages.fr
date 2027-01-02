@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2022, conforme au compte de gestion du même exercice, et reconnaît la sincérité des restes à réaliser.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'affectation des résultats de l'exercice 2022 : 1 124 128,15 € au compte 1068 en section d'investissement et 1 570 369,10 € en excédent de fonctionnement reporté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2023, dont la section de fonctionnement est équilibrée à 9 395 222 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -82,7 +82,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à une même entreprise le lot 1, travaux souterrains, pour 219 002,00 euros HT, et le lot 2, travaux de surface, pour 418 444,94 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        3,
+        null
+      ],
       "page": 12
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget principal 2022, avec un total d'investissement de 5 400 000,00 € en dépenses et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 24
     },
     {

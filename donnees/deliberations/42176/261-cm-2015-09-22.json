@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature de la convention avec GRDF pour des équipements de télérelève en hauteur, pour une durée initiale de 20 ans et une redevance annuelle de 50 € H.T. par site.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 3
     },
     {

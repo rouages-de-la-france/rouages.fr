@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil renouvelle le bail de la forêt communale « La Faye » à l'association communale de chasse agréée, à condition d'un compte rendu des effectifs abattus chaque fin de mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la motion de l'AMRF sur le Zéro Artificialisation Nette, qui vise à rééquilibrer les possibilités de construction en faveur des petites communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 1
     },
     {

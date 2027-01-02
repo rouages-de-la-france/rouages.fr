@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable sur les dimanches d'ouverture des commerces en 2022, de 3 à 6 dates selon la branche d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 9
     },
     {

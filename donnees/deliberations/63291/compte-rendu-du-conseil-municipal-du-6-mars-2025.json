@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil prend en charge, par une subvention exceptionnelle versée sur présentation de la facture, le financement d’une des tables de compétition de l’association de tennis de table de Puy-Guillaume.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2022 du budget général et affecte le résultat de fonctionnement cumulé : 561 931,89 € en recette d'investissement et 504 870,20 € en excédent de fonctionnement reporté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif principal 2023, équilibré à 7 277 289,00 € en fonctionnement et à 5 513 807,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 4
     },
     {
@@ -177,7 +185,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2023 du restaurant La Colombe Gourmande, équilibré à 24 427,00 € en fonctionnement et à 25 529,00 € en investissement, avec une subvention de la commune de 7 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 9
     },
     {

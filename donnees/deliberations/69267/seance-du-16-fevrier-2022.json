@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de payer 1/3 du devis de 1 413€ TTC, soit 471€, pour la réparation et la révision du matériel de chronométrage, à la demande de la mairie de Fleurie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -64,7 +68,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

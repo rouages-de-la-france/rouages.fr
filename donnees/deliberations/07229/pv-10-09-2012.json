@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché avec l'entreprise SNEF de Valence pour la fourniture et l'installation d'un système de vidéoprotection urbaine, d'un montant H. T. de 56 807.25 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil émet un avis favorable à l'utilisation de la salle polyvalente par l'association « Cool Danse » le mercredi soir, de 20 h 00 à 22 h 30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -145,7 +145,11 @@
       "famille": 0,
       "resume": "Le conseil retient le « modèle mixte » d'abri bus, fourni gratuitement par la Région.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 5
     },
     {

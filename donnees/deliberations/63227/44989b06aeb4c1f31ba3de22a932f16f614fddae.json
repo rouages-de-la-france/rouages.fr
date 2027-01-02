@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil valide la participation de la commune au dispositif « Participation Citoyenne » de prévention de la délinquance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

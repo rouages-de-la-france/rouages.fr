@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget, avec un total de 694 149,00 en investissement et 816 928,00 en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget annexe, avec un total de 63 496,00 en investissement et 59 814,00 en exploitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     },
     {

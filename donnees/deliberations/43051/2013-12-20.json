@@ -177,7 +177,11 @@
       "famille": 3,
       "resume": "Le conseil accorde une participation de la commune à hauteur de 40 % à la cotisation des agents à la MNT pour le maintien de salaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        8,
+        null
+      ],
       "page": 5
     },
     {
@@ -249,7 +253,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la location du centre de tennis à la société Telligo et à la ville de Charly, dans l’attente de l’étude des autres offres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

@@ -123,7 +123,11 @@
       "famille": 0,
       "resume": "Le conseil ne retient pas la tranche 2, l'arrachage de souches d'arbres, proposée à 1 554,00 € TTC.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        8,
+        null
+      ],
       "page": 9
     },
     {

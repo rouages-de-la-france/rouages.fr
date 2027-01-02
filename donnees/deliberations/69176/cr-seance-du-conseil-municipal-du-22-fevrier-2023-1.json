@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l'indice brut terminal de la fonction publique, à 55 % pour le maire, 15,427 % pour les adjoints et le conseiller délégué 1 et 0 % pour les conseillers délégués 2 et 3, à compter du 23 février 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -69,7 +73,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention de mise en commun des policiers municipaux de Soucieu-en-Jarrest, Messimy et Thurins et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 8
     },
     {

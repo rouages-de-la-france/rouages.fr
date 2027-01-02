@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les dépenses de fonctionnement du budget principal 2026, dont la section de fonctionnement s’équilibre à 7 811 970 €, et autorise le maire à des mouvements de crédits entre chapitres dans la limite de 7,5% des dépenses réelles de chaque section.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les dépenses d’investissement du budget principal 2026, dont la section d’investissement s’équilibre à 7 095 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 2
     },
     {

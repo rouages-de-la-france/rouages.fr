@@ -37,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'instaurer une garderie payante de 18h 00 à 18h 30, à raison de 3,00 € par enfant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        5,
+        null
+      ],
       "page": 4
     },
     {

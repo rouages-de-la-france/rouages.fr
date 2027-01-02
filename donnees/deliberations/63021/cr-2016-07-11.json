@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil refuse toute implantation sur le territoire communal du dépôt Antargaz de Cournon d'Auvergne, classé SEVESO seuil haut.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

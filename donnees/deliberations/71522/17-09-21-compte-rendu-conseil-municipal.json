@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord pour reconstruire l'abribus au bourg en gabions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -114,7 +118,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {

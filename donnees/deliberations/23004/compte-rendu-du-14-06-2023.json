@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil valide l'acquisition d'une maison place de l'église, proposée à 100 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {

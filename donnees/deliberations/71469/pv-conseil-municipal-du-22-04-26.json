@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la délibération permettant à la commune de sortir de la société de projet, dont elle détient 63€ de parts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 3 000€ de subventions, dont 1 600€ à l’Ecole de musique de la Haute Grosne et 400€ aux Pompiers de Matour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {

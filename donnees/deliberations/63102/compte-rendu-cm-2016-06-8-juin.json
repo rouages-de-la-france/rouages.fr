@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de périmètre de fusion des communautés de communes « Entre Allier et Bois Noirs », « Thiers Communauté », « la Montagne Thiernoise » et du « Pays de Courpière ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

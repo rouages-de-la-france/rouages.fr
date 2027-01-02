@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’implantation de 20 foyers lumineux supplémentaires chemin de Bois Picot, pour 66 000 € HT, et fixe la participation de la commune à 33 000 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 12
     },
     {

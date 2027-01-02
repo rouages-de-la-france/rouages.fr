@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil crée au 1er janvier 2026 un emploi non permanent à temps complet d'agent de maîtrise, chef du service technique, pour une durée prévisible de 3 ans, afin de réorganiser ce service.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 3
     },
     {

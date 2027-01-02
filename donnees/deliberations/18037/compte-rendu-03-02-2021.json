@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil désapprouve l’accord local n°1, qui fixait à 36 le nombre de sièges du conseil communautaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        10,
+        null
+      ],
       "page": 10
     },
     {

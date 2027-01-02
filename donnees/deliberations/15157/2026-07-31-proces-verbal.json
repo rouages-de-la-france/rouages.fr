@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'association de chasse une subvention complémentaire de 200 €, portant le montant total de la subvention annuelle à 400 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 5
     },
     {

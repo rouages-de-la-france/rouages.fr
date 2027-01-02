@@ -168,7 +168,11 @@
       "famille": 7,
       "resume": "Le conseil décide de verser une participation de 20 € par classe au RASED pour l'année scolaire 2019-2020, soit 180 € pour 9 classes de maternelles et de primaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        3,
+        null
+      ],
       "page": 6
     },
     {

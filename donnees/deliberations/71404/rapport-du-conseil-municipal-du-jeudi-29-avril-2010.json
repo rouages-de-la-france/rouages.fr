@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil verse des subventions pour 2010, dont 310 € au Club Amitié Loisirs Saint Désert, 200 € à l'Harmonie de Givry, 150 € aux Jeunes sapeurs pompiers de Givry et 100 € à PEP 71.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la convention de mise à disposition d'un agent technique communal à la Maison de Retraite de Saint-Désert pour l'entretien des espaces verts et fixe le tarif horaire à 20 €/heure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {

@@ -280,7 +280,11 @@
       "famille": 3,
       "resume": "Le conseil instaure une prime de pouvoir d'achat exceptionnelle forfaitaire pour les agents, de 400 € à 250 € selon la rémunération brute, versée en une seule fois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 11
     },
     {

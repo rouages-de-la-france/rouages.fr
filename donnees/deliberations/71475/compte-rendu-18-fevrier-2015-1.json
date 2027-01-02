@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil approuve une convention constitutive d'un groupement de commandes avec le CCAS de Saint-Marcel pour la fourniture de repas conditionnés en faveur des personnes âgées et/ou handicapées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 3
     },
     {
@@ -195,7 +203,11 @@
       "famille": 4,
       "resume": "Le conseil abroge la délibération n° 3729/14 du 04 juin 2014 et adopte un nouveau règlement intérieur, qui réduit de 10 jours à 48 heures le délai de dépôt des questions orales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        22
+      ],
       "page": 16
     },
     {

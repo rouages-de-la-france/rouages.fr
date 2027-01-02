@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 de la commune, équilibré à 9 726 438.62 € en fonctionnement et 8 240 101.75 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 6
     },
     {
@@ -100,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 du Service de l'Eau, équilibré à 1 531 327.82 € en fonctionnement et 610 079.93 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 7
     },
     {
@@ -109,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2021 du Service de l'Assainissement, équilibré à 1 177 806.47 € en fonctionnement et 1 392 584.57 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 7
     },
     {
@@ -127,7 +139,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à notifier les subventions attribuées à deux entreprises, 2 000 € et 532 €, dans le cadre du dispositif d'aides aux commerces, artisans et services avec point de vente.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 8
     },
     {

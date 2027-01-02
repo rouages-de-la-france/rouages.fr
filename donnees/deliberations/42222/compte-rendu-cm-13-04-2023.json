@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la section de fonctionnement du budget primitif 2023, équilibrée à 9 880 300,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 8
     },
     {

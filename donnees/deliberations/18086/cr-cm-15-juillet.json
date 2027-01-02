@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil refuse, à bulletin secret, la vente au SMIRTOM des locaux communaux de l’avenue Gérard Morel et de deux parcelles attenantes pour 110.000 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        7,
+        null
+      ],
       "page": 2
     },
     {

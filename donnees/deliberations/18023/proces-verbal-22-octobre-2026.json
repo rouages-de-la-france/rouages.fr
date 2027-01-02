@@ -87,7 +87,11 @@
       "famille": 8,
       "resume": "Le conseil soutient la candidature de Belleville-sur-Loire pour accueillir une paire de réacteurs nucléaires EPR2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil décide que les salles municipales seront mises à disposition des candidats au tarif en vigueur, selon les disponibilités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        1,
+        null
+      ],
       "page": 6
     },
     {

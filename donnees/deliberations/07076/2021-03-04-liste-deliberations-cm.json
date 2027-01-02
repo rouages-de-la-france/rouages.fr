@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil valide le nouveau projet de système de vidéoprotection urbaine, qui comprendra à terme 30 caméras, et autorise le maire à déposer une nouvelle demande d’autorisation d’exploitation auprès de la Préfecture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 5
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil valide la convention de partenariat avec le Syndicat Départemental des Énergies de la Creuse pour le projet d'autoconsommation photovoltaïque, pour un montant maximum de 5 833 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     },
     {

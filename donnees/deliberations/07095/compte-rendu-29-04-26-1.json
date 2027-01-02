@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la demande de l'association Gym et de L'APEL d'avoir la gratuité de la salle polyvalente pour la randonnée du dimanche 10 mai 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

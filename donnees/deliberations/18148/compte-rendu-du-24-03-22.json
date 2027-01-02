@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une subvention de 500 € à l'association pour réduire les frais de deux adhérents qualifiés aux championnats de France à Bordeaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

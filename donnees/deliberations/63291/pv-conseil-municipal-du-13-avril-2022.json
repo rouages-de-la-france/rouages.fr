@@ -186,7 +186,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de statuts modifiés de la Communauté de communes Thiers Dore et Montagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        2
+      ],
       "page": 26
     },
     {

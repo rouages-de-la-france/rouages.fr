@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve un avenant fixant au 31 décembre la fin de la convention de service commun de Roannais Agglomération pour toutes les communes adhérentes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil maintient à 3,90 € le tarif des repas de la cantine pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 2,
       "resume": "Le conseil reconduit la mise à disposition de la salle E.R.A à l'association « Espace Energie Yoga » et porte le tarif horaire à 5,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

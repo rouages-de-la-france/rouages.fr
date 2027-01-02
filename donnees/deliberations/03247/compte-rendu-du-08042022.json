@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2022 de la commune, prévu à 1 445 268 € en fonctionnement et 1 061 131 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

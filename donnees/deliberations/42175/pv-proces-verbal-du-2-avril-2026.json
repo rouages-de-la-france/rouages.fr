@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l'indemnité de fonction de chacun des trois adjoints à 21.38% de l'échelle indiciaire de la fonction publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée de son mandat, 23 attributions, dont les emprunts dans la limite de 50 000 € par an et les lignes de trésorerie jusqu'à 500 000 € par année civile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -87,7 +95,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -105,7 +117,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

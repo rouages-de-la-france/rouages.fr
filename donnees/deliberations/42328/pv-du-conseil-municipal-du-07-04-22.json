@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2022 à 29.47 % pour le foncier bâti et 43.51 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {

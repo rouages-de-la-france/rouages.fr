@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil renouvelle le conseil municipal senior, de 29 membres, pour la durée du mandat et approuve son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'attribution de bons cadeaux de fin d'année aux agents titulaires et contractuels, pour un montant approximatif de 3 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 6
     },
     {

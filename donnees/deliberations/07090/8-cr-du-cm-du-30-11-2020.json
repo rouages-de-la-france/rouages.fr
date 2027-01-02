@@ -91,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil valide la dissolution du CCAS, la gestion directe de l'action sociale par le conseil municipal et la création d'un comité consultatif communal d'action sociale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

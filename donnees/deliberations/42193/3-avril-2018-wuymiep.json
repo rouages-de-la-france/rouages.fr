@@ -78,7 +78,11 @@
       "famille": 8,
       "resume": "Le conseil se prononce sur une motion demandant à l’Etat la réhabilitation collective des fusillés pour l’exemple de la guerre de 14-18.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        11
+      ],
       "page": 2
     }
   ],

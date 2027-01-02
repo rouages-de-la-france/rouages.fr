@@ -141,7 +141,11 @@
       "famille": 2,
       "resume": "Le conseil donne un accord de principe pour entreprendre des travaux de rénovation de l'immeuble sis 22 rue de la Chana afin de le louer à un vétérinaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 2
     }
   ],

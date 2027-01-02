@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil nomme l’école maternelle Pierre et Marie CURIE ; 4 voix se sont portées sur Marie et Pierre CURIE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 5
     },
     {

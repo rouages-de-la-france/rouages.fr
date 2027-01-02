@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil vote pour la rénovation du bâtiment actuel en future mairie, plutôt que l'aménagement d'une nouvelle mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "Le conseil vote pour l'ajout à l'intercommunalité de la compétence sur l'étude des aires d'accueil des gens du voyage, à partir du 01/01/2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        7
+      ],
       "page": 3
     },
     {

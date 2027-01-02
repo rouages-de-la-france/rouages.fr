@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Répartit les frais d'eau entre le restaurant (65 %), le logement (25 %) et la mairie (10 %), avec remboursement des factures depuis Janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

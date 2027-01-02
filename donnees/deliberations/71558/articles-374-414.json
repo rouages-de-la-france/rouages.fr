@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil vote un avis consultatif sur le projet agrivoltaïque de 2 sites sur la commune (Butillarde et Duc), avec 3 votes blancs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 1
     },
     {

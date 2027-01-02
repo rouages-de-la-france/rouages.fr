@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le taux de la taxe foncière sur le foncier non bâti à 52.68%, soit + 0.58 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

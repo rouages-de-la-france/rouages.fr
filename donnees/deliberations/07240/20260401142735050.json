@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide l'affectation anticipée du résultat 2025 : 348 981.15 euros au compte 002, en recettes de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2026, équilibré à 1 990 501.15€ en fonctionnement et à 1 062 685.79€ en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 3
     },
     {

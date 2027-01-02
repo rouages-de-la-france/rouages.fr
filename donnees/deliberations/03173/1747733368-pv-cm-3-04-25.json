@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas appliquer de droit de place au food-truck « la Goguette » et maintient le tarif de 30 € pour le camion outillage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget communal 2025 (1 171 845,39 € en fonctionnement et 208 797,60 € en investissement) et les budgets annexes « assainissement », « multiservices » et « lotissement Champ Bedu ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

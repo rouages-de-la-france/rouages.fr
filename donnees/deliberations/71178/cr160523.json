@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de continuer de travailler sur le projet de gymnase communautaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

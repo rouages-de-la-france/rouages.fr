@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Adopte une convention avec la CN'AIR pour les aménagements et la remise en état des éléments de voirie communale utilisés pour le chantier du parc éolien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 3,
       "seance": "2019-12-09"
     },

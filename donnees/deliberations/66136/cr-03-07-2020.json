@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 21 le nombre des adjoints au maire, dont 5 postes d'adjoints chargés principalement de quartiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 5
     },
     {

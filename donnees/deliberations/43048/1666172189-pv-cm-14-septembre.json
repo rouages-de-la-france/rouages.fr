@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la modification n°1 au budget 2022, de 1100 €, qui retire la délibération 56_2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

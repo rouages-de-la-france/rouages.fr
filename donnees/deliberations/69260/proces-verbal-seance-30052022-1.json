@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil valide la nouvelle rédaction de l’article 24 du règlement intérieur, qui permet aux groupes d’élus de publier sur le site internet de la commune une tribune limitée à 2 000 caractères, différente de celle du bulletin municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 9
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 24
     }
   ],

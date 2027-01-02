@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la création d’un poste d’adjoint du patrimoine à temps non complet (17,5 heures) pour le projet Micro-Folie en 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        6
+      ],
       "page": 1
     },
     {

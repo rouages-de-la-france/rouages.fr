@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'acquérir un tracteur tondeuse chez TERRALIM pour 8 154.35 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la modification du plan d'épandage d'un élevage porcin soumis à autorisation, dont le périmètre s'étend à Valigny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     },
     {

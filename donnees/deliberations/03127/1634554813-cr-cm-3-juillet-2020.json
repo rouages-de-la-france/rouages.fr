@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 17,61 % le taux de la taxe foncière sur les propriétés bâties pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 42,00 % le taux de la taxe foncière sur les propriétés non bâties pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’inscription de sept chemins au plan départemental des itinéraires de promenades et de randonnées et la désinscription d’une impasse et d’une partie de sentier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

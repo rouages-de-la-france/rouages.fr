@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Les taux sont fixés à 35,31 % pour le foncier bâti, 36,45 % pour le foncier non bâti et 11,33 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 10
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 200 € à l'association de parents d'élèves \"la Tribu des Ecoliers\".",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

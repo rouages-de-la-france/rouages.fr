@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires en fonctionnement et en investissement, avec notamment de nouvelles subventions et des compléments de crédits d'entretien et d'assurances.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à l'euro symbolique à la société Habellis de parcelles d'environ 4 662 m², rue Louis Aragon, pour construire 24 logements adaptés aux seniors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {

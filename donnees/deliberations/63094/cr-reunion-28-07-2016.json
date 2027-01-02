@@ -136,7 +136,11 @@
       "famille": 2,
       "resume": "Les membres du conseil certifient que le bâtiment de la boucherie n’a pas subi de modification lors de sa rénovation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

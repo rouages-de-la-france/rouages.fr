@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la communauté de communes de l'est lyonnais, qui prend en charge la compétence « organisation des transports urbains ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        5
+      ],
       "page": 12
     }
   ],

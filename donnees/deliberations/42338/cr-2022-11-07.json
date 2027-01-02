@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la redevance d'assainissement à 10€ de part fixe annuelle et à 0.90€ par m3 d'eau consommé, à compter du 1er décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 6
     },
     {

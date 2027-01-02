@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le remplacement de la statue volée au rond-point, avec une souscription communale si son prix dépassait le budget possible.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

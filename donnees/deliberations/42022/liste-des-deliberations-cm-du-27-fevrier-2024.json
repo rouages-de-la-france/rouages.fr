@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la nouvelle convention pour le stand de tir « Force de Sécurité » d’Andrézieux-Bouthéon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les termes de la nouvelle convention de signalétique économique avec la Société VISEO.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -105,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la désaffectation du domaine public qui s’inscrit dans le projet d’aménagement du Centre-Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 4
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide un emprunt de 600 000 € auprès du Crédit Mutuel, à un taux fixe de 4.55 % sur 15 ans, remboursé par trimestre, pour financer les travaux de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 2
     },
     {

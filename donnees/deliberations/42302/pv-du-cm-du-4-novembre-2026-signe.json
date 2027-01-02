@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative de 228 220 euros en dépenses et en recettes d’investissement pour régulariser des avances consenties à des entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -87,7 +91,11 @@
       "famille": 5,
       "resume": "Le conseil approuve une convention de trois ans qui met à disposition sept agents de police municipale, au coût de 30 euros par heure et par agent mobilisé pour les communes bénéficiaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 13
     },
     {

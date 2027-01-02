@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la société Coop Habitat Bourgogne des parcelles AD 43, 44, 45, 46 et 450 pour partie, d’une superficie d’environ 2 840 m², au prix de 207 000 HT, pour des logements en accession à la propriété.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 5
     },
     {

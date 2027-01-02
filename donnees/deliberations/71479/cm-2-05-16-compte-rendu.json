@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la poursuite du projet de résidence sénior sur la commune avec la Société d’Economie mixte de construction du département de l’Ain.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 4
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d’imposition des taxes directes locales pour 2021 à 25.90 % pour la TFPB et à 35.00 % pour la TFPNB.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 1
     },
     {

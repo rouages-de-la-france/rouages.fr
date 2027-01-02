@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour la construction d'un nouvel échangeur à Bourges sud entre Saint Amand et Levet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {

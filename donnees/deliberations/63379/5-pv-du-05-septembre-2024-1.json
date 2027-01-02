@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la convention avec le Centre de Gestion 63 pour le remplacement du secrétaire de mairie, facturé 200 € par journée de 6 heures, et une permanence téléphonique à 100 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

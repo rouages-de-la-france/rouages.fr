@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil refuse, à bulletins secrets, la décision modificative qui intégrait au budget les dépenses et recettes de la salle évènementielle financée par la CCSN (599 036 € HT).",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 1
     },
     {

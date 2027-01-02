@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les taux d'imposition 2017 : 3.73 % pour la taxe d'habitation, 10.51 % pour la taxe foncière sur les propriétés bâties et 14.76 % pour la taxe foncière sur les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 8
     },
     {

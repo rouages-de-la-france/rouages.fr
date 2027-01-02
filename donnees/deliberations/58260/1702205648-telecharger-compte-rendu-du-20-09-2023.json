@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil verse au FCSLA le solde de sa subvention, soit 1 250.00 €, une équipe séniors ayant été constituée en septembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas participer financièrement aux actions d’aide aux populations du Maroc touchées par le séisme, vu les contraintes budgétaires de la collectivité.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        10,
+        null
+      ],
       "page": 7
     }
   ],

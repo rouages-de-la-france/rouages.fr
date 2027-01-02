@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le pacte de gouvernance de Loire Forez agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve des achats de matériel informatique pour l’école et sollicite une subvention de l’Etat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        null
+      ],
       "page": 4
     },
     {

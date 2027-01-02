@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite une subvention de la Région Auvergne-Rhône-Alpes pour l’installation d’un chalet club house destiné au Tennis Club de Cailloux, opération estimée à 35 833,33 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 11
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur trois créances de 2019 pour un montant total de 9 088,45 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 12
     },
     {

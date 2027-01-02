@@ -89,7 +89,11 @@
       "famille": 0,
       "resume": "Le conseil refuse le contrat de maintenance de l'installation électrique de la Salle des Fêtes présenté par une entreprise, d'un coût annuel de 243 € H.T.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        6,
+        null
+      ],
       "page": 9,
       "seance": "2014-02-20"
     },

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention « lire et faire lire » 2022/2023 avec la Fédération des Œuvres Laïques de l'Ardèche et à payer la participation des deux écoles publiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 6
     },
     {

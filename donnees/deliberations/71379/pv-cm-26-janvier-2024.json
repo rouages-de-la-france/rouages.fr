@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil vote sur l’interprétation de la délibération relative aux autorisations d’absence pour événements familiaux, dont l’absence de 5 jours accordée à un agent qui se pacse plusieurs fois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        null
+      ],
       "page": 3
     },
     {

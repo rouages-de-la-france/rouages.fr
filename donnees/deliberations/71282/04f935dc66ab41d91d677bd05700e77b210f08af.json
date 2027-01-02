@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 250 € à l'association « Festival des Lycéens 71 ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {

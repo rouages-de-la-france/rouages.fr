@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide le versement d’une subvention de 600€ à l’amicale des sapeurs-pompiers pour la fête du centenaire de la caserne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil valide le tarif de 50€ par jour pour la redevance de charges d’occupation du terrain et de la cuisine du stade, qui fera l’objet d’une délibération lors du prochain conseil.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 2
     }
   ],

@@ -79,7 +79,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Compte Financier Unique 2024 du budget de la section de Murat, dont le résultat de clôture est de 28 313,61.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 11,
       "seance": "2025-04-09"
     },

@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'adhérer au réseau « Emerveillés par l'Ardèche ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 2
     },
     {

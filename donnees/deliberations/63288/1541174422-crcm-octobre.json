@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le maire à signer l’avenant au procès-verbal de mise à disposition de la voirie et des espaces publics, afin d’en exclure les chemins ruraux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -132,7 +132,11 @@
       "famille": 4,
       "resume": "Approuve le rapport de gestion, le rapport sur le gouvernement d'entreprise et les états financiers 2020 de la SPL Cap Métropole, dont la commune est actionnaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 14
     },
     {

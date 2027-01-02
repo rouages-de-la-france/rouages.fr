@@ -87,7 +87,11 @@
       "famille": 8,
       "resume": "Le conseil vote la motion du Barreau de St-Etienne contre le projet de loi programmation de la justice 2019-2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

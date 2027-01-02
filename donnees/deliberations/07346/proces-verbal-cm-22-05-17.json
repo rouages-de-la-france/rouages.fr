@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget annexe « Port », qui inscrit 389 500,00 € en dépenses et en recettes d'investissement au compte 458 « Opérations pour le compte de tiers » pour les travaux de réaménagement du port.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        2,
+        null
+      ],
       "page": 3
     }
   ],

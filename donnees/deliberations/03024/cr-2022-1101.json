@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil verse une aide de 1 000 €, affectée uniquement aux familles des enfants de Bert, pour un voyage scolaire à Paris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la proposition de l’entreprise ICRPI pour un équipement informatique de 1 346.30 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

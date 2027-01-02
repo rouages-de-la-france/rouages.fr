@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2019 du trésorier municipal pour le budget principal, sans observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2019 du trésorier municipal pour le budget annexe boulangerie, sans observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2019 du budget annexe boulangerie, dont le résultat global est de 9 874,09.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -55,7 +67,11 @@
       "famille": 6,
       "resume": "Le conseil reporte en fonctionnement l’excédent d’exploitation 2019 de 167 392,57.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -64,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l’excédent de 13 015,77 : 3 141,68 en réserve et 9 874,09 reportés en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {

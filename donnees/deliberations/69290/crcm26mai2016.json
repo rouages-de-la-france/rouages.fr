@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes de gestion pour 2015 tels que présentés par le trésorier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -130,7 +134,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer une convention avec la société GL Events pour la manifestation « Mc Do Kids Sports », destinée aux enfants de 5 à 12 ans, au cours du Raid urbain 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        1
+      ],
       "page": 6
     },
     {

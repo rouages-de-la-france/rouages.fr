@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'un don de 50.00 € pour la fourniture de générateurs en Ukraine par la Protection Civile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 4
     },
     {

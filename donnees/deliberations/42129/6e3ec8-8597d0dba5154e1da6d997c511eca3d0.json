@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Une subvention exceptionnelle de 100 € est accordée à l'Amicale des Boules de Maclas pour sa qualification aux championnats de France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 8
     }
   ],

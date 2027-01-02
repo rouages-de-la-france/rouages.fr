@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 au budget général 2023, de + 71 928 € en fonctionnement et - 291 407 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 8
     },
     {

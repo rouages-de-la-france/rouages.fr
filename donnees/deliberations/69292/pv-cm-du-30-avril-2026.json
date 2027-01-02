@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil affecte les résultats 2025 : 254.135,99 € en recettes de fonctionnement, 1.149.687,19 € et 400.000 € en recettes d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 13
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil vote par chapitre le budget primitif 2026, équilibré à 7 082 730,06 € en fonctionnement et 3 163 562,95 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 14
     },
     {

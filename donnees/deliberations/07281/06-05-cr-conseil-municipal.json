@@ -64,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la société SLRT- ERV la convention d'occupation du domaine privé et tout avenant y afférent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -82,7 +86,11 @@
       "famille": 3,
       "resume": "Le conseil décide la création d'un comité social territorial commun compétent pour les agents de la commune et de l'EHPAD Malgazon et fixe à 3 le nombre de représentants du personnel titulaires et suppléants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 5
     },
     {

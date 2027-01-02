@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les comptes de gestion 2020 du budget principal et des budgets annexes, sans observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        2
+      ],
       "page": 108
     },
     {
@@ -118,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget principal, équilibrée à 887 435,32 € en investissement et 260 203,36 € en fonctionnement, et porte l'autorisation d'emprunt à 5 670 000 euros pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        5
+      ],
       "page": 749
     },
     {
@@ -266,7 +274,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les nouveaux statuts du syndicat, qui changent sa dénomination et son siège.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        2
+      ],
       "page": 1031
     },
     {

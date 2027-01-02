@@ -96,7 +96,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à l'ouverture des commerces de détail alimentaire les dimanches 20 et 27 décembre 2020 et autorise l'ouverture des commerces de toutes branches les dimanches de janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 7
     },
     {

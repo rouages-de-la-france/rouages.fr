@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 2 postes d'adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée du mandat, un certain nombre de décisions, dont les marchés, les contrats d'assurance, les concessions dans les cimetières et l'aliénation de gré à gré de biens mobiliers jusqu'à 4 600 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil décide de maintenir le taux des taxes à leur niveau de 2019 : 10.29 % pour la taxe foncière bâtie et 20.24 % pour la taxe foncière non bâtie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 3
     },
     {

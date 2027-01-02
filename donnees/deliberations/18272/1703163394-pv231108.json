@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la proposition d’une entreprise pour la réfection du mur situé entre le 4, rue des vallées et le 1, rue de la cure, pour un montant de 2 156.00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les travaux de la salle de bain du logement communal du 4, rue des vallées : devis d’une entreprise de 2 413.00 € H.T. et devis de matériel de Plomberie du Haut Berry de 2 757.00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {

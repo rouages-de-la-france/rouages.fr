@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil municipal vire 6 000 € à l'article 6745 (subvention aux personnes de droit privé), à la suite d'un mandat au bénéfice de la pisciculture de Romanange, en prenant 2 500€ sur le personnel non titulaire et 3 500€ sur les dépenses imprévues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

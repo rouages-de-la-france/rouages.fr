@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil accepte l'ouverture de la garderie du matin à 7h00, la suppression du certificat médical pour annuler une réservation et un tarif du repas de 4,25 € à compter du 1er septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 5
     },
     {

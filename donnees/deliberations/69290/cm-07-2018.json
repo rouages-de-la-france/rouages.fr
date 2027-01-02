@@ -145,7 +145,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à la société « Château de Saint-Priest » la délégation de service public pour la gestion d'un établissement de restauration et la commercialisation d'espaces dans le château.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        3,
+        null
+      ],
       "page": 7
     },
     {

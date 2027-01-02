@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil adopte le contrat de service avec BERGER-LEVRAULT – SEGILOG pour le prélèvement à la source : 99 € HT à la première mise en service et un abonnement annuel de 39 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre par anticipation des crédits d'investissement avant le vote du budget primitif 2024, dans la limite du quart des crédits ouverts au budget précédent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 8
     },
     {

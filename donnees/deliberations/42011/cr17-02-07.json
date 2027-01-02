@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2016 de la commune, dont les résultats sont identiques à ceux du compte de gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -159,7 +163,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition à titre gratuit et en la forme administrative de parcelles situées chemin de la Goutte Rouge, frappées d'alignement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 7
     },
     {

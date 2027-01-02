@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 290,00 € au Comité des fêtes et de 500,00 € au Football Club Sud Loire Allier 09.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 9
     },
     {

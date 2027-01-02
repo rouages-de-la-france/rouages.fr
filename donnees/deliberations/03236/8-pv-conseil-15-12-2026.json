@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création, à compter du 1er janvier 2027, d'un emploi non permanent d'adjoint d'animation de 6 heures par semaine en période scolaire (le mercredi), pourvu par un CDD de 12 mois maximum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 2
     },
     {

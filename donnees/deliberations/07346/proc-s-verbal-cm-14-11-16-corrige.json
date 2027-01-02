@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 26 septembre 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la modification n°1 du plan local d'urbanisme, en intégrant les corrections proposées par le maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        10,
+        null
+      ],
       "page": 5
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve des travaux de mise hors d'eau et hors d'air et leur maîtrise d'œuvre pour 154 976 € HT et sollicite de l'Etat une subvention de 77 488 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 8
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil approuve des travaux de mise hors d'eau et hors d'air et leur maîtrise d'œuvre pour 154 976 € HT et sollicite du Département de l'Ardèche une subvention de 46 493 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 8
     },
     {
@@ -51,7 +67,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer la demande d'autorisation de travaux pour la Maison des Chevaliers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 9
     },
     {

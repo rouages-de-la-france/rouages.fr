@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention de 1000.00 euros à l'association « Concert de Vollore ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

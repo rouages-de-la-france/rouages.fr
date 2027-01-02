@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le projet d'audit des comptes communaux et retient l'offre de GESTION 4 au prix de 5 400.00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5
     },
     {

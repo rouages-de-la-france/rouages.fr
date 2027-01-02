@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Les membres du conseil se prononcent par 5 voix pour et 5 voix contre sur la réservation des parcelles C 54, C 55, C 56 et C 57, au lieu-dit « la pièce », pour des projets photovoltaïques au sol.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 5
     },
     {

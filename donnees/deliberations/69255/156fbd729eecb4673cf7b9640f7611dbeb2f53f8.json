@@ -123,7 +123,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -132,7 +136,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention d'intervention foncière avec l'EPORA et la communauté de communes pour le terrain du 2, rue du Laval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 2
     },
     {

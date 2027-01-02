@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'éclairage en led des terrains de tennis par le SIEL, de 16 650 €, avec une participation communale de 11 822 € amortie sur quinze années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention par laquelle l'association chavanoise de tennis rembourse 11 822 € pour le passage en éclairage led des 3 terrains de tennis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 3
     },
     {

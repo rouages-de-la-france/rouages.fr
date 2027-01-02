@@ -64,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil constate la désaffectation de l'immeuble du 22, rue Général Lafayette et approuve son déclassement en vue de la cession décidée le 8 mars.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 4
     },
     {

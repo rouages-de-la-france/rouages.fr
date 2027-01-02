@@ -114,7 +114,11 @@
       "famille": 8,
       "resume": "Le conseil retient l'organisation hebdomadaire du bureau de poste en 2021 : ouvert du mardi au samedi le matin, et l'après-midi les mercredi et vendredi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 6
     },
     {

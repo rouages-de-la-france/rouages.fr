@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le défraiement des déplacements des conseillers, sur les barèmes fiscaux pour les frais kilométriques et un forfait de 15€ pour les repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

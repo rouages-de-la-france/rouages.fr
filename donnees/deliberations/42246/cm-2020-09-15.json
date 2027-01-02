@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accorde 11 260 € de subventions à treize associations, dont 2 200 € à Tu joues ? et 1 600 € à Label des chants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {

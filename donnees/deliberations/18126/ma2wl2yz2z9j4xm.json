@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide de réaliser une ligne de trésorerie de 350 000 € sur 12 mois auprès du Crédit Agricole Centre Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

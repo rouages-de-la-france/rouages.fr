@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une subvention exceptionnelle de 78.00 € au Collège Charles de Foucauld de Lamastre pour l'achat de sapins de Noël.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le tarif d'utilisation du domaine public communal au mètre linéaire : 1.80 € par jour, 4.00 € le trimestre, 6.50 € le semestre et 13.00 € à l'année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 8
     },
     {

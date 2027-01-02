@@ -55,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil fixe la composition du conseil d'administration du CCAS : le maire, président de droit, 4 élus au sein du conseil municipal et 4 membres nommés par le maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        0,
+        null
+      ],
       "page": 23
     },
     {

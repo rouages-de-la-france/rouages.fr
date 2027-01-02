@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Met en créances éteintes la somme de 417.17 € due par une entreprise dont la liquidation judiciaire a été clôturée pour insuffisance d'actif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        5
+      ],
       "page": 6
     },
     {

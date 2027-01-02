@@ -258,7 +258,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer les marchés de travaux du pôle de service et de santé dans la limite de l'estimation, avec un seuil de tolérance de 5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 10
     },
     {

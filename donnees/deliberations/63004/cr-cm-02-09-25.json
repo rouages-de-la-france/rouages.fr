@@ -114,7 +114,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le transfert de l’assainissement collectif au Syndicat Mixte de Sioule et Morge au 1er janvier 2026, avec les biens, les subventions, les emprunts et les résultats du budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 8
     },
     {
@@ -132,7 +136,11 @@
       "famille": 4,
       "resume": "Le conseil accepte l’adhésion de ces communes au Syndicat Mixte de Sioule et Morge pour la compétence « eau ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil s'oppose, au second vote à bulletin secret, au versement d'une aide exceptionnelle à la société de chasse.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     },
     {

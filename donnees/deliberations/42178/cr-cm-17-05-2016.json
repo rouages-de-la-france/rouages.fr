@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 3,50 € le prix du repas de cantine scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 du budget communal, avec 684 230,96 € de recettes et 625 335,42 € de dépenses de fonctionnement, 316 544,62 € de recettes et 239 951,45 € de dépenses d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2022 de la commune, équilibré à 924 181 € en fonctionnement et 569 153 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {

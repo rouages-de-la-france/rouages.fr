@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les nouveaux tarifs 2016 des salles municipales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 4
     },
     {

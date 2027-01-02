@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une participation de 200 € au Conseil Départemental du Cher au titre du Fonds de Solidarité pour le Logement (FSL).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2024 à 9,07 % pour la taxe d'habitation, 31,04 % pour la taxe foncière sur les propriétés bâties et 20,57 % pour la taxe foncière sur les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la section d'investissement du budget primitif 2024, à 11 326 600,00 € en dépenses et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 5
     },
     {
@@ -114,7 +122,11 @@
       "famille": 2,
       "resume": "Le conseil approuve les échanges et acquisitions de terrains sur le site de la Rose des Vents en vue du parking, moyennant une soulte de 490 000,00 EUR TTC à la charge de la commune, et l'acquisition à l'euro symbolique d'une bande de terrain d'environ 470 m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 10
     },
     {
@@ -123,7 +135,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 11
     },
     {
@@ -132,7 +148,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 12
     },
     {

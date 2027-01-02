@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif des repas adultes à 7,00 € pour les indices supérieurs à 376 et à 6,00 € pour les indices inférieurs ou égaux à 376.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la charte d’utilisation de l’outil informatique de l’Observatoire fiscal de Roannais Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

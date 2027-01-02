@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au programme local de l'habitat élaboré par la CCMDL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 2
     },
     {

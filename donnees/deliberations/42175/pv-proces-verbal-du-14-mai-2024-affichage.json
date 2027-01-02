@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 11 000 € à l'association Foll’Enfance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil maintient le taux de la taxe d'aménagement à 3% sur l'ensemble du territoire communal, sauf le secteur AUa1.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

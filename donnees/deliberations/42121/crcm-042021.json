@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de PLUi, avec plusieurs souhaits sur le périmètre constructible et les orientations d’aménagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

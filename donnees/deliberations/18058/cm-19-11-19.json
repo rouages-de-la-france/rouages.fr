@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable uniquement pour deux places d'arrêt minutes devant la pharmacie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil annule la délibération D2021-11-62 et autorise le maire à signer le devis d'une entreprise de travaux pour l'extension du réseau d'eau potable ; la participation du pétitionnaire est de 3 902,50€ HT au total et celle de la commune de 3 802,50€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

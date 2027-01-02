@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 3 800 € à l'Union Locale Syndicat CFDT Ondaine et 9 500 € à l'Union Locale Syndicat CGT de la Vallée de l'Ondaine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 27
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de fonctionnement de 1 500 € au Comité d'Entente UFAC.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 27
     },
     {

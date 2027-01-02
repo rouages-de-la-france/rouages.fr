@@ -145,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif annexe boulangerie 2015, équilibré à 184 896,00 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 8
     }
   ],

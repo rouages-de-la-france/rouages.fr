@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil décide que l'éclairage public sera éteint de 23 heures à 5 heures 30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 6
     },
     {

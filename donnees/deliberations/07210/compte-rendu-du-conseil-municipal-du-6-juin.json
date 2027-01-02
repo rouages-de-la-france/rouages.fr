@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'augmentation des loyers des logements communaux au 01/07/2024, avec une évaluation de + 5,36 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 680 € par mois, hors charges, le loyer d'un logement communal qui vient d'être libéré.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {

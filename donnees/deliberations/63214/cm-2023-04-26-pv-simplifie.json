@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'adhérer au réseau d'achat partagé UNADERE pour une cotisation annuelle de 50€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil fixe une tarification sociale de la cantine à dix tranches, de 1,00 € à 5,45 € le repas, à compter de septembre 2023 pour une durée de 3 ans renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs du restaurant scolaire applicables en septembre 2023, de 1,00 € à 5,45 € par enfant selon le coefficient social et de 5,66 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -69,7 +81,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 5
     },
     {

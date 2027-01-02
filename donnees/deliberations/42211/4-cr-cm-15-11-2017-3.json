@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le nouveau tableau des effectifs, qui rééquilibre les quotités horaires des postes de l’Agence Postale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        7
+      ],
       "page": 3
     },
     {

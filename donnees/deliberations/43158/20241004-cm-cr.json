@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au plan de financement du projet, de 74 014,19 € HT dont 36 980,83 € affectés à Queyrières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 1
     },
     {

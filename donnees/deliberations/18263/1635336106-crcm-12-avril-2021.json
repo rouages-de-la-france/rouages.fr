@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2020 de la commune, avec un résultat définitif d’ensemble de 50 375,04.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2020 de l’assainissement, avec un résultat définitif d’ensemble de 39 989,17.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

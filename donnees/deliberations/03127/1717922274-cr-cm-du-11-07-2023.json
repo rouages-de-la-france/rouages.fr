@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'achat d'un aspirateur à feuilles d'un montant de 6 850 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de louer l'ancienne école maternelle au théâtre La Belle Meunière du 15.08.2023 au 30.04.2024, l'eau et l'électricité restant à la charge du théâtre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

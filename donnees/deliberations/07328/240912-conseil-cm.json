@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil révise les loyers des logements communaux d'après l'indice de référence des loyers, soit une augmentation de 3,5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

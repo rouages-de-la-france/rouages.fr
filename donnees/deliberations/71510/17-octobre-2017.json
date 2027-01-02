@@ -69,7 +69,11 @@
       "famille": 3,
       "resume": "Le conseil charge le maire de demander l'intervention du Centre de Gestion pour la réalisation du document unique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     },
     {

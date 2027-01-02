@@ -131,7 +131,11 @@
       "famille": 2,
       "resume": "Le conseil adopte la convention de mise à disposition du gymnase communal au Lycée Professionnel Raymond Cortat, au prix de 30 € de l’heure, du 13 janvier au 3 février 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 16
     },
     {

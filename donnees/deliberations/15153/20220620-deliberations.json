@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la signature du marché de maîtrise d'œuvre avec le bureau d'études « THE EDGE » pour un montant d'honoraires de 12 500 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

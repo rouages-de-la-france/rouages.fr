@@ -9,7 +9,7 @@ import { textesRevenus } from '../src/modele/deliberations-retraits.ts';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, tableauDe, lignesDuTableau, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
+import { accorderVoix, partielImprime, pageDeControle, apiLegalView, themeLegalView, accentsDecomposes, adresseALire, adresseNominative, fichesDe, sansLienDirect, COMMUNES, departager, robotsAbsent, deposes, ressemblance, acces, controler, Delib, idDe, lisible, nomsDu, numeroRetrouve, tableauDe, lignesDuTableau, pourquoiNomme, elusDe, baseDe, memeAdresse, tournerPgm, pdfsDe, categorieEchec, cheminDe, reunir, seanceDuNom, seanceVerifiee, type DocumentLu, pageNumerique, surfacesImages } from './deliberations-lues-emettre.ts';
 import { controleAntiRobots } from './raa-emettre.ts';
 import type { z } from 'zod';
 
@@ -170,7 +170,7 @@ ok(r.d.every((x) => r.docs[x[7]][1] === 'p'), 'le lien mène au procès-verbal, 
       { numero: '83/2026', objet: 'Tarifs de la cantine', famille: 6, resume: '', resultat: 'adoptee', voix: [12, 2, 1], page: 3 },
     ]),
   ]);
-  ok(partiel.d.length === 2 && partiel.d[0][6] === 0, 'un décompte des voix incomplet n’est pas émis');
+  ok(partiel.d.length === 2 && partiel.d[0][6] === 0, 'un décompte sans les voix pour n’est pas émis');
   ok(JSON.stringify(partiel.d[1][6]) === '[12,2,1]', 'un décompte entier l’est toujours');
 }
 
@@ -356,6 +356,14 @@ ok(
   const voixDe = (pour: number, contre: number, abstention: number, page: string) => controler([lu({ numero: '', resume: '', pour, contre, abstention })], [page], new Set()).deliberations[0].voix?.join() ?? '';
   ok(voixDe(17, 2, 0, 'à la majorité (17 voix pour, 2 voix contre et 0 abstention)') === '17,2,0' && voixDe(12, 1, 1, 'douze voix pour, une voix contre et 1 abstention') === '12,1,1', 'un décompte « 17 voix pour » se confirme');
   ok(voixDe(18, 0, 0, 'Vote : Pour18 / ContreO / Abstention 0O') === '18,0,0' && voixDe(27, 0, 0, '27 voix pour,0 voix contre et O abstention') === '27,0,0' && voixDe(8, 0, 0, 'Pour : 08 Contre : 00 Abstentions : 00') === '8,0,0', 'un zéro lu comme la lettre O reste un zéro');
+  // Décision du 2 janvier 2027 : Perpignan imprime « 40 POUR / 12 CONTRE(S) », sans ligne d'abstention.
+  const nombres = (pour: number | null, contre: number | null, abstention: number | null, page: string) => JSON.stringify(controler([lu({ numero: '', resume: '', pour, contre, abstention })], [page], new Set()).deliberations[0].voix);
+  ok(nombres(40, 12, null, 'adopte à la majorité\n40 POUR\n12 CONTRE(S) : trois élus') === '[40,12,null]' && nombres(51, null, 1, '51 POUR\n1 ABSTENTION(S)') === '[51,null,1]', 'un décompte partiel est gardé tel qu’imprimé');
+  ok(nombres(40, 13, null, '40 POUR\n12 CONTRE(S)') === 'null' && nombres(52, null, null, '52 POUR') === 'null' && nombres(null, 1, 2, '1 contre, 2 abstentions') === 'null', 'un décompte partiel démenti, ou sans de quoi comparer, est retiré');
+  ok(nombres(24, 7, null, 'Pour : 24 Abstention : 7 Contre : / NBRE VOIX\nPour 20 Contre 7') === 'null' && nombres(24, 3, null, '24 voix pour, 3 contre et 2 abstentions') === 'null', 'un décompte partiel dont le troisième nombre est imprimé à côté est retiré');
+  ok(partielImprime([40, 12, null], ['Approuvée à la majorité : 40 pour, 12 contre (M. X).']), 'un vote imprimé sans abstention se garde tel quel');
+  ok(!partielImprime([12, null, 1], ['par 12 voix pour, 1 abstention et 2 contre : vote le budget.', 'Point suivant : 12 voix pour, puis, après un long échange entre les élus, 1 abstention.']), 'le troisième nombre imprimé au même vote fait écarter le décompte partiel');
+  ok(JSON.stringify(accorderVoix([40, 12, null], [40, 12, 3])) === '[40,12,3]' && accorderVoix([40, 12, null], [39, 12, 3]) === 0, 'deux décomptes d’un même vote se complètent, ou s’annulent');
   ok(voixDe(2, 0, 0, '17 voix pour, 2 voix contre, 0 abstention') === '' && voixDe(7, 2, 0, '17 voix pour, 2 voix contre, 0 abstention') === '', 'un autre décompte est retiré, même proche');
 }
 

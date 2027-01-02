@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil vote les participations 2026 aux syndicats et organismes, fiscalise la totalité de celle du SYDER, de 160 585.13 €, et budgétise celle du Syndicat intercommunal Le Verger, de 6 947 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

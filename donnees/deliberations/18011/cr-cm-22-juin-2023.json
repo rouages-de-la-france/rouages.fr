@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil municipal approuve la cession à une entreprise, pour 25 000 euros, d'une parcelle de 568 m² rue Nicolas Leblanc dont elle est locataire, en vue d'y créer une chambre funéraire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 4
     },
     {

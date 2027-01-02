@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil vote en faveur du projet de parc de 3 éoliennes de la commune de Lury-sur-Arnon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        8
+      ],
       "page": 4
     }
   ],

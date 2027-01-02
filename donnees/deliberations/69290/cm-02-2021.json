@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable avec réserves au projet de pacte de cohérence métropolitain adopté le 29 janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 4
     },
     {

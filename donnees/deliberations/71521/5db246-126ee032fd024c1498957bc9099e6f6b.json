@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil accorde des subventions à seize associations pour 2023, dont 600 € au Foyer Rural de Sigy-le-Châtel, pour un total de 1 490 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

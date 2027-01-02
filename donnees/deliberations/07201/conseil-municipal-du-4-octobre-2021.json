@@ -195,7 +195,11 @@
       "famille": 7,
       "resume": "Le conseil est favorable à un essai pendant un an de l'application PanneauPocket, dont l'abonnement est de 290 TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        8,
+        null
+      ],
       "page": 11
     }
   ],

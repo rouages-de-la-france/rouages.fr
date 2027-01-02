@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Attribution d'une subvention de 600 € au Comité des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

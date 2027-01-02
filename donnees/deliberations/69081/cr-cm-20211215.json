@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les orientations budgétaires telles que présentées dans le rapport d'orientations budgétaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 21
     },
     {

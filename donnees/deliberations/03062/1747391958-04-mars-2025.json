@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord à l’adhésion de la Communauté de communes au Pôle Métropolitain Clermont Vichy Auvergne, d’environ 15 500 € / an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le transfert de l’organisation du Service Public de la Petite Enfance à la Communauté de communes et approuve la modification de ses statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

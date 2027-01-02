@@ -154,7 +154,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la mise à disposition gratuite de l'Embarcadère à l'association A Vélo sans Age le 16 novembre 2025 et la signature de la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 11
     },
     {
@@ -221,7 +225,11 @@
       "famille": 3,
       "resume": "Le conseil crée deux emplois permanents d'adjoint du patrimoine à temps non complet, l'un de bibliothécaire à 25h et l'autre d'animatrice à l'Embarcadère à 20h par semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 15
     }
   ],

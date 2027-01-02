@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil confie le marché de maîtrise d'œuvre pour la création d'un restaurant scolaire à la société ARCAD'26, pour des honoraires estimés à 40 083,50 € HT, soit 47 940 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la réalisation d'une étude complémentaire pour l'intégration d'un projet urbain dans le Plan Local d'Urbanisme, estimée à 2 300 € HT, par avenant à la mission du bureau d'études Conseil Développement Habitat et Urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

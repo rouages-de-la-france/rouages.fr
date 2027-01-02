@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les taux d’imposition pour 2024 : 31,78 % pour la taxe foncière sur les propriétés bâties, 51,19 % pour la taxe foncière sur les propriétés non bâties et 6,56 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 1
     },
     {

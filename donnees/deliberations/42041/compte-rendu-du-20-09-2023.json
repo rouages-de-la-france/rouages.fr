@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil valide la prise en charge du projet de l'école sur l'eau pour 1640 €, ou du reste à payer si une subvention est allouée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 2
     },
     {

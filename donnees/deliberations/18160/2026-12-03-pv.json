@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 250 € à l’association « les danseuses du désert », qui participe au rallye Aïcha des gazelles, en échange de l’apposition du logo de la commune sur le véhicule.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 6
     },
     {

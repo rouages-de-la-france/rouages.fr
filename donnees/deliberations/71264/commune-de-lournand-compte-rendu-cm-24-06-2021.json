@@ -78,7 +78,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce, par la voix prépondérante du maire, pour le transfert automatique de la compétence « Plan Local d’Urbanisme » à la communauté de communes du Clunisois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 2
     },
     {

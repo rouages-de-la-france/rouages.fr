@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 4 le nombre d'adjoints de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les taux des indemnités : 40.38% pour le maire, 15,49% pour les adjoints, 7.05% pour le conseiller délégué et 6.00% pour les conseillers municipaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 4
     },
     {

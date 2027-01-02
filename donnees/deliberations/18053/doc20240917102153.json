@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'instituer sur l'ensemble de la commune un taux de taxe d'aménagement de 2 %, pour une durée d'un an reconductible tacitement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil municipal accepte le devis de l'entreprise STINEO pour la fourniture et la pose de deux panneaux dynamiques sur la RD30, pour 5495,77 € HT, soit 6594,92 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 3
     },
     {

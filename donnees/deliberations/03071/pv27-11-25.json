@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de PLUI arrêté par la communauté de communes Entr’Allier Besbre et Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 4
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Maintient les taux de 2023 : foncier bâti 50.02 %, foncier non bâti 76.82 % et taxe d'habitation 14,35 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Adopte le budget 2024 de la commune, équilibré à 6 223 000 € en fonctionnement et 4 495 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -87,7 +95,11 @@
       "famille": 7,
       "resume": "Renouvelle les conventions avec cinq associations, sur les locaux et les aides de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 6
     }
   ],

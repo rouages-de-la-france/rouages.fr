@@ -54,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une décision modificative du budget assainissement, par virement de crédits.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de schéma de mutualisation des services de la Communauté de Communes Saône-Beaujolais et de ses communes membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la division en deux lots du terrain communal situé « chemin du Colombier » et leur vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

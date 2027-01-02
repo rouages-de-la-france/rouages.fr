@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les prix de vente au Lieu de Mémoire d’un catalogue d’exposition (25 €), d’une affiche (3 €) et d’un livre en version poche (6,90 €).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -100,7 +104,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -109,7 +117,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -163,7 +175,11 @@
       "famille": 8,
       "resume": "Le conseil demande que la réforme du système de santé prenne en considération des enjeux comme la lutte contre les « déserts médicaux », l’accès à des soins de qualité pour tous et le maintien du service public hospitalier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 5
     }
   ],

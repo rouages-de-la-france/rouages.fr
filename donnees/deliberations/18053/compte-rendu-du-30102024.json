@@ -87,7 +87,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'attribuer aux agents communaux un chèque cadeau d'un montant de 80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 4
     },
     {

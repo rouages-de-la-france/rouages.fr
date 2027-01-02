@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2022 de la mairie, de 1 486 269.00 € en fonctionnement et de 1 468 940.93 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil vote une augmentation de 3% du taux des taxes foncières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 3
     },
     {

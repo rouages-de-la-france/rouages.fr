@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le nouveau règlement intérieur du Palais ducal, qui élargit les locations aux réceptions privées pour les mariages et limite les exonérations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        null,
+        2
+      ],
       "page": 53
     },
     {
@@ -132,7 +136,11 @@
       "famille": 1,
       "resume": "Le conseil donne son accord à la démolition par Nièvre Habitat d'un bâtiment de 84 logements, vacant depuis octobre 2015 ; les terrains libérés seront cédés à titre gratuit à la Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 60
     },
     {
@@ -213,7 +221,11 @@
       "famille": 6,
       "resume": "Le conseil attribue à l'Association Sainte Bernadette de Nevers un complément de subvention de 5 740 €, qui s'ajoute aux 30 K€ versés en 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        8
+      ],
       "page": 66
     },
     {
@@ -258,7 +270,11 @@
       "famille": 8,
       "resume": "Le conseil apporte son soutien à la candidature de la ville de Paris à l'organisation des Jeux Olympiques et Paralympiques d'été 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        2,
+        null
+      ],
       "page": 70
     }
   ],

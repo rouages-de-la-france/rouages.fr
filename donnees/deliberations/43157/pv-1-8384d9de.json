@@ -217,7 +217,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement des travaux du square et autorise le maire à solliciter une subvention de la Région.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 10
     },
     {

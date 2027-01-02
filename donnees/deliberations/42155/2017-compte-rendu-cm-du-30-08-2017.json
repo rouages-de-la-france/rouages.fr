@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les tarifs de la cantine pour 2017-2018 : 4.00 € pour un enfant inscrit, 6.75 € pour un enfant non inscrit et 6.50 € pour un adulte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

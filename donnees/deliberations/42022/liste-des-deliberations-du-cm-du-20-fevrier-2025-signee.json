@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature de l'acte de vente à la société SOFINVEST de l'ancien magasin LIDL, d'une contenance de 2 790m², pour 1 020 000€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 6
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil garantit à hauteur de 37% un prêt de 1 192 218 € souscrit par Bâtir et Loger pour la construction de 10 logements avenue de Saint-Marcellin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        null
+      ],
       "page": 8
     },
     {

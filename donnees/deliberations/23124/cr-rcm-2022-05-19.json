@@ -96,7 +96,11 @@
       "famille": 1,
       "resume": "Le conseil prononce un avis favorable au projet de construction d'un parc photovoltaïque au lieu-dit « Le Mont », déposé par la société EREA INGENIERIE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {

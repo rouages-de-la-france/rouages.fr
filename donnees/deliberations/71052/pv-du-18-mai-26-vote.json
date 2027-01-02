@@ -102,7 +102,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les orientations du droit à la formation des élus et décide d'inscrire 1 350 € (3% des rémunérations) au budget primitif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        0
+      ],
       "page": 3
     },
     {

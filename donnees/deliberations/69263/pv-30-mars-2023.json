@@ -41,7 +41,7 @@
       "famille": 6,
       "resume": "Le conseil vote le budget principal 2023, équilibré à 1 028 955,74 euros en fonctionnement et 630 796,99 euros en investissement, et reporte en fonctionnement le résultat d'exploitation 2022 de 411 507.74.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": 0,
       "page": 1
     },
     {
@@ -50,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter les taux d'imposition et les fixe pour 2023 à 31.12 pour la taxe foncière sur le bâti, 48.11 pour la taxe foncière sur le non bâti et 15.11 pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 2
     },
     {

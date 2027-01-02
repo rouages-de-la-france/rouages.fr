@@ -45,7 +45,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la démarche portée par le SI de la Haute Artense sur la distribution de l'eau potable et autorise le maire à participer aux actions engagées dans ce cadre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        7
+      ],
       "page": 4,
       "seance": "2022-09-06"
     },

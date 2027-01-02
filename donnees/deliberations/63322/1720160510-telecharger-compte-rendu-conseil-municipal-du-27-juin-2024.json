@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à émettre un titre de recette et à encaisser la somme de 1500€ fixée par le Tribunal Administratif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

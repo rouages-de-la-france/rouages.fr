@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le projet de nouveaux équipements de vidéoprotection, d'un coût prévisionnel de 29 362,29 € HT, et sollicite l'aide de l'État, soit 8 808,69 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 11
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le projet de nouveaux équipements de vidéoprotection, d'un coût prévisionnel de 29 362,29 € HT, et sollicite l'aide de la Région Auvergne-Rhône-Alpes, soit 14 681,14 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 13
     },
     {
@@ -87,7 +95,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention par laquelle la CAPCA confie à la commune la gestion de la zone d'activité économique du Molière, avec un remboursement des charges de 2 624 euros par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 14
     },
     {
@@ -105,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du budget principal pour l'exercice 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 17
     },
     {
@@ -114,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020 du budget principal, avec un excédent de fonctionnement de 514 759,22 € et un excédent d'investissement de 119 144,89 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        null
+      ],
       "page": 18
     }
   ],

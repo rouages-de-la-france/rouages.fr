@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote et arrête les résultats du compte administratif 2023 de la commune, avec un résultat définitif de 268 728.15 pour l’ensemble des sections.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

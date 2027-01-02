@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil retient le nom «Impasse de Crohet» pour la nouvelle voirie privée du lotissement de « La Planèze», en connexion avec le Chemin de la Planèze.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

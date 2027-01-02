@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le prix de la location de l’espace loisirs pour les conscrits de Lantignié à 550 € hors charges pour les 3 années à venir (2023 à 2025).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

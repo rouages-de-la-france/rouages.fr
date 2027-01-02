@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil rejette le transfert au SMVVA de la gestion de la compétence assainissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        9,
+        null
+      ],
       "page": 1
     },
     {
