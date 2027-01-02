@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le périmètre intercommunal proposé par le Préfet du Rhône et son extension aux communes volontaires, et souhaite que soit étudié son élargissement aux communes du Pays de L'Arbresle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2,
       "seance": "2016-08-26"
     },

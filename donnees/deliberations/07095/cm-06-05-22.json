@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord pour que la commune opte pour le dispositif de télétransmission S2LOW de ADULLACT retenu par le Syndicat Mixte NUMERIAN, et pour la signature de la convention avec la Préfecture sur la dématérialisation des actes soumis au contrôle de légalité.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 5,
       "resume": "Le conseil soumet la location pour de courtes durées d’un local meublé à une déclaration préalable soumise à enregistrement auprès de la commune, et autorise le maire à signer une convention avec la Communauté de Communes du Pays de Lamastre pour la mise à disposition de l’outil Déclaloc.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition de la Sarl B.E.M.P. (Aubusson), pour 38 400.00€ HT, comme maître d’œuvre des gros travaux de la caserne de gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil fixe à 150,00 € par année scolaire et par enfant la participation des communes ayant des enfants à l’école, à compter de l’année scolaire 2023/2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la garderie municipale à 2,00 € par matin et 2,00 € par soir et par enfant, à partir de 7 heures 30 et jusqu’à 18 heures 15.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -123,7 +135,11 @@
       "famille": 5,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     },
     {

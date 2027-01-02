@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil valide le tableau des subventions et participations 2018, dont 18 000 € à la MJC de Bussières, 73 142.81 € à l'ADMR Crèche et Ram et 37 151 € à l'OGEC (St Joseph).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -168,7 +172,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les tarifs des heures d'étude surveillée applicables à compter du 1er avril 2018 : 20,03 € pour les instituteurs, 21,86 € pour les professeurs des écoles de classe normale et 22,34 € pour ceux hors classe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        2
+      ],
       "page": 13
     }
   ],

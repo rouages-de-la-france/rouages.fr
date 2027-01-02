@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil fixe la participation communale à l’école de musique pour 2026/2027 à 250 € (tarif 1) ou 700 € (tarif 2) pour les enfants et 700 € pour les étudiants de moins de 25 ans, avec un maximum de 3000 € pour l’année.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 900 € à l’association Saint Martin pour l’achat de fournitures pour la réfection de l’abside de la chapelle Saint-Martin de Galéjas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

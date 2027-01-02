@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les créations d’emploi des délibérations 2026-64 et 2026-65, dont un emploi permanent de chargé de bâtiment, et la mise à jour du tableau des emplois et des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 4
     }
   ],

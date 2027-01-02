@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Délibère contre la demande d'implantation de trois éoliennes à proximité du lieu-dit « Les Bergeroux », portée par la commune d'Audes et la société Champs Ixia.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

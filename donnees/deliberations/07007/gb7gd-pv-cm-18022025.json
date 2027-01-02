@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil donne son accord pour un emprunt compris entre 115 000€ et 250 000€ afin de financer la part communale du projet de création d'un réseau de chaleur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

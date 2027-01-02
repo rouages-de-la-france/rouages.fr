@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le droit de place des petits cirques de passage à 15 € par jour et par caravane, plus 5 € par jour par caravane supplémentaire, à compter du 10 avril 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {

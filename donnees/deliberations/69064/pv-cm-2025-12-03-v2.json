@@ -82,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de Biennale internationale de sculpture « Rives du Rhône » de juin 2026, pour un coût prévisionnel de 34 000,00 € HT, et sollicite des soutiens financiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 20
     },
     {
@@ -140,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une subvention de 17 000,00 € du produit des amendes de police pour l’installation de feux tricolores et s’engage à réaliser les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 29
     }
   ],

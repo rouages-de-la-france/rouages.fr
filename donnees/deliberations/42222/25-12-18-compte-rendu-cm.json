@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°4 du budget 2025, qui reprend notamment 30 000 € au chapitre 012 pour abonder le chapitre 011.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 8
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2012, équilibré à 486 854,56 en fonctionnement et à 270 957,30 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

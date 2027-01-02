@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la taxe d'habitation à 5,36, la taxe foncière « bâti » à 9,67 et la taxe foncière « non bâti » à 37,90.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

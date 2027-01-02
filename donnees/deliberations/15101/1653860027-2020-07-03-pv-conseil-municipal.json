@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote une augmentation de 0.5% de la taxe sur le foncier bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        6,
+        null
+      ],
       "page": 1
     },
     {

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2023 à 45.70 % pour la taxe foncière (bâti), 60.81% pour la taxe foncière (non bâti) et 13.00 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        null
+      ],
       "page": 5
     },
     {

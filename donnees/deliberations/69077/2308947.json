@@ -45,7 +45,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la refacturation au propriétaire de la destruction des nids de frelons asiatiques sur le domaine privé, par l'émission d'un titre de recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 5,
       "seance": "2026-10-05"
     },

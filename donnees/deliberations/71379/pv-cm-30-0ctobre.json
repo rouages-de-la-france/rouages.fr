@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à choisir l’équipement de paiement par carte bancaire pour la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

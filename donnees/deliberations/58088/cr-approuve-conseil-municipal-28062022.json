@@ -258,7 +258,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de coopération avec l'agglomération de Nevers, en retirant le site du futur parking du projet Grand Saule, et désigne le maire comme représentant de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        10
+      ],
       "page": 32
     },
     {

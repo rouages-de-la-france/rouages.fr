@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Fixe les tarifs de la garderie à compter du 1er septembre 2022 : 6€ la carte de 10 demi-heures, 15€ celle de 30 et 24€ celle de 50.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 4
     },
     {

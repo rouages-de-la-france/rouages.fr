@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le devis d’une entreprise pour des travaux d’emplois partiels, de 9 360.00€ TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

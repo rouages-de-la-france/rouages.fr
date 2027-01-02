@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’inscrire 11 000 euros au budget primitif 2025 pour les subventions aux associations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la société HIVORY un bail de 12 ans sur un emplacement d’environ 160 m2, pour une redevance annuelle de 4000 euros nets, indexée de 1 % chaque année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 14
     },
     {
@@ -105,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil approuve un bail emphytéotique de 50 ans avec la société coopérative « Ceinture Verte Clermont Auvergne », pour une redevance annuelle de l’ordre de 600 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 16
     }
   ],

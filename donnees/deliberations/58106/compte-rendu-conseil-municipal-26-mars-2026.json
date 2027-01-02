@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à 28,10% pour le maire, 15,77% pour le 1er adjoint, 7,00 % pour le 2ème adjoint et 9,90% pour le 3ème adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil accorde au maire les délégations prévues à l'article L.2122-22 du Code général des collectivités territoriales, les engagements financiers importants restant soumis à sa validation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

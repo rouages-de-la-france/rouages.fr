@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "Le conseil limite les délégations du maire à 25 000 € pour le droit de priorité, à 80 000 € pour les demandes de subventions et à 25 000 € pour les demandes d'autorisation d'urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -82,7 +94,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la location de tables et bancs à 30 €, ou 50 € avec tank à lait et congélateur, et de la buvette du stade à 150 €, avec une caution de 250 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

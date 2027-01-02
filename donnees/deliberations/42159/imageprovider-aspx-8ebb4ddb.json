@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 du budget annexe des logements sociaux passifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif principal 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 1
     },
     {

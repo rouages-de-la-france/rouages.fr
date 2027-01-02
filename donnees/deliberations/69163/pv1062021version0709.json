@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil rend un avis favorable sur le projet de la société Sanofi Pasteur à Neuville sur Saône : production de lots de vaccin rage et construction d'un nouveau bâtiment de production.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 9
     },
     {

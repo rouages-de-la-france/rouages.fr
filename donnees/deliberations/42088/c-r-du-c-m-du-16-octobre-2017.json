@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande d'une entreprise d'exploiter (renouvellement et extension) une carrière de sables et graviers à Civens, lieux-dits « La Motasse » et « Aigrasse », avec des remarques sur les crues, les espèces animales et végétales et le cheminement piéton des bords de Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        null
+      ],
       "page": 1
     },
     {

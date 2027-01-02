@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Après un vote à bulletins secrets, le conseil refuse que le paiement de la contribution au SDIS soit effectué par la Communauté de Communes.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        10,
+        null
+      ],
       "page": 1
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de modifier le montant de l'engagement de la commune pour l'aménagement d'un terrain synthétique, porté par la Copler : la participation se monte à 8 350 €, sous forme de fonds de concours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de rembourser 19,50 € à l'association Villages Partages pour l'achat d'un livre destiné à la bibliothèque municipale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 200 € à l'amicale de la caserne de St Cyr, à la suite d'une formation aux premiers gestes qui sauvent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

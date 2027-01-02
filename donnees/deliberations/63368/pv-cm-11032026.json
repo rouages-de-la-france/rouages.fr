@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2025 de 301 757,86 €, dont 295 519,36 € en réserve et 6 238,50 € reportés en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

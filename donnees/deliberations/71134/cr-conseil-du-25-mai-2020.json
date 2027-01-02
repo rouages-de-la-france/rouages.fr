@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à quatre le nombre des adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 3
     },
     {

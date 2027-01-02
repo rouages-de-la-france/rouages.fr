@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil adopte la demande d'un conseiller de poursuivre la séance à huis clos.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 4
     },
     {

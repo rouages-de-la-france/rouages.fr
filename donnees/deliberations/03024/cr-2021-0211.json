@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les travaux d’éclairage du clocher de l’église par le SDE03, d’un montant total de 6 375 €, et étale la part communale à raison de 259 € sur 5 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 4
     },
     {

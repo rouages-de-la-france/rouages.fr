@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la maire à exercer le droit de préférence de la commune sur la vente de parcelles au village de Jupille, sans obligation d'achat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

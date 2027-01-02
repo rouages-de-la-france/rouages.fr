@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce en faveur de la dérogation à l'obligation de collecte hebdomadaire des déchets ménagers, sollicitée par la communauté de communes pour une durée de 2 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

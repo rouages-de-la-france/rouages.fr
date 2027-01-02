@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le choix d’une société comme concessionnaire de service public pour la gestion de la fourrière de véhicules, ainsi que le cahier des charges valant convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

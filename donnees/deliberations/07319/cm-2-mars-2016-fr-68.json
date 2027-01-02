@@ -114,7 +114,11 @@
       "famille": 3,
       "resume": "Le conseil supprime un emploi au sein des effectifs pour des raisons financières, après avis du Comité Technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        5,
+        null
+      ],
       "page": 13
     },
     {

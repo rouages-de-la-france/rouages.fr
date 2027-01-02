@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil décide de maintenir à 390 € le loyer du logement communal situé au 1er étage de l'ex-mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -64,7 +68,11 @@
       "famille": 0,
       "resume": "Le conseil décide de retenir RS Toiture pour la charpente de la mairie, dont le devis est de 12 204 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

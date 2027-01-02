@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la restitution à la commune de la compétence « voirie », que la Communauté de Communes Forez Est n'exercera plus à compter du 1er janvier 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 8,
       "resume": "Le conseil refuse l'abandon de service public de l'assurance maladie et demande à la CPAM de la Loire de maintenir l'accueil de proximité des assurés sociaux aux antennes de Chazelles-sur-Lyon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 3
     },
     {

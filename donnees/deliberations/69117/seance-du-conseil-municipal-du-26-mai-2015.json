@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif des temps d'activités périscolaires en élémentaire de 0,50 € à 2,75 € par semaine et par enfant selon le quotient, et la gratuité en maternelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 1
     },
     {

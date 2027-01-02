@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'adjoint administratif principal de 1ère classe à temps non complet (26 h/semaine) à compter du 13 juillet 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

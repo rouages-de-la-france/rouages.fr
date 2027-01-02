@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil attribue à l’association AGORA une première subvention de 32 000 €, à déduire du montant total qui sera arrêté lors du vote du budget primitif 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande d’enregistrement de la société AXIMA CENTRE pour une installation de concassage et de criblage à Arnas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 7
     },
     {

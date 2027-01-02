@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la convention de mutualisation d'un véhicule de service avec Nevers Agglomération, qui rembourse 50 % des frais d'utilisation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        7
+      ],
       "page": 52
     },
     {
@@ -213,7 +217,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la vente du bâtiment de la Bourse du Travail pour 340.000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        7,
+        null
+      ],
       "page": 68
     },
     {
@@ -474,7 +482,11 @@
       "famille": 5,
       "resume": "Le conseil autorise la signature du contrat de sécurité intégrée entre l'État et la ville.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        7
+      ],
       "page": 105
     },
     {

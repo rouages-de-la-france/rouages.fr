@@ -177,7 +177,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les modifications des statuts du SDE 18.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 50 € au Musée de la Borne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 50 € à l'AFM téléthon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'accord local fixant à 52 sièges la composition du conseil communautaire, dont 1 pour Neuvy deux Clochers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

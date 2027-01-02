@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’adjoint technique à temps non complet (28 heures hebdomadaires) pour la fonction de cuisinier au restaurant scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -46,7 +50,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une semaine scolaire de 4 jours, les lundi, mardi, jeudi et vendredi de 8h30 à 11h30 et de 13h30 à 16h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

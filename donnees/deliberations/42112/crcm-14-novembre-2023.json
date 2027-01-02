@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser 35 € aux PEP 42 pour la participation d'une classe de l'école au Prix littéraire organisé par cette association.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 1
     },
     {

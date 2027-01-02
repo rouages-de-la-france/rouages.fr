@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil n’autorise pas le maire à apurer le compte de TVA 4784 du budget eau, qui présente un solde débiteur de 17823,79€.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        11,
+        null
+      ],
       "page": 9
     },
     {

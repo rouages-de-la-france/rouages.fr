@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Rejette la mise en vente de la parcelle AA 121, d'une superficie de 3 299 m², située Chaume de Raymond.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -141,7 +145,11 @@
       "famille": 2,
       "resume": "Autorise la diffusion d'une annonce et la vente pour 12 000 euros de la désherbeuse de voirie acquise en 2019 pour 19 106,40 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {

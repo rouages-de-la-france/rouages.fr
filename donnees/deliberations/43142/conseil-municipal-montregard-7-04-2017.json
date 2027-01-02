@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2017 de la commune, de 674 000,00 € en fonctionnement et 574 926,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

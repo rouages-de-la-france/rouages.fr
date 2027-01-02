@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à quatre le nombre d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

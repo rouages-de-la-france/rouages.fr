@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 3 000 € aux victimes du séisme au Maroc par l'intermédiaire du fonds d'action extérieure des collectivités territoriales (FACECO).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        4
+      ],
       "page": 3
     },
     {

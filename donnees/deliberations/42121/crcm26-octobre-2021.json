@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à déposer les demandes de subvention auprès du Département pour les toilettes publiques et la pose d’un volet roulant à l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

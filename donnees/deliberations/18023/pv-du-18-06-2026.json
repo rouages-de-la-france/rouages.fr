@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil sollicite l’ouverture d’une agence postale communale à compter du 1er novembre 2026, approuve la convention entre la commune et La Poste et autorise le maire ou l’adjoint délégué à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

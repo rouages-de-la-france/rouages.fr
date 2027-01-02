@@ -106,7 +106,7 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taux d'imposition et applique pour 2024 : foncier bâti 31,39 %, foncier non-bâti 51,77 %, taxe d'habitation 15,53 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 17
     },
     {
@@ -155,7 +155,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le versement d'une subvention 2024 de 6 489,00 € au Rammo d'Or.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 20
     },
     {

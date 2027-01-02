@@ -123,7 +123,11 @@
       "famille": 1,
       "resume": "Le conseil accepte de confier le traitement des dossiers d'urbanisme à la Communauté de Communes en Terres Vives, sous réserve que soit revu le mode de calcul des participations demandées aux 11 communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        5,
+        null
+      ],
       "page": 3
     },
     {

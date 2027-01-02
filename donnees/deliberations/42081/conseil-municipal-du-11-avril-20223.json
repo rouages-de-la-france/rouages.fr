@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement des subventions aux associations pour l'année 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 3
     },
     {

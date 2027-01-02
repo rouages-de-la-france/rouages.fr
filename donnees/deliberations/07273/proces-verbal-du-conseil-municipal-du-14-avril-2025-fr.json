@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 100 euros à l’association Patrimoine et Environnement en Ibie, la voix du maire étant prépondérante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 4
     }
   ],

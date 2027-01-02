@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Fixe les tarifs du repas de cantine à compter du 01/10/2025 : 4.50 € pour un quotient familial supérieur à 641 et 4.10 € en dessous.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 3
     },
     {

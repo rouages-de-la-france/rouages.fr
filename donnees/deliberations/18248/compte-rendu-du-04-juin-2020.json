@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rythme scolaire de 4 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

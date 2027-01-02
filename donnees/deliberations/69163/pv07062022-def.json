@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du comptable public pour l’année 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 du budget principal, avec un résultat cumulé de 282 765,30 € en investissement et de 1 587 572,27 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil reporte le résultat de fonctionnement de 1 587 572,27 € au 002 et le résultat d’investissement de 282 765,30 € au 001.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 4
     }
   ],

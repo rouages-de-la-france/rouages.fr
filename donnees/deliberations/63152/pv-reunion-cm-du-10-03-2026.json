@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de continuer à verser une subvention de 150 € à la paroisse Sainte-Marie-en-Combraille en 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 2
     },
     {

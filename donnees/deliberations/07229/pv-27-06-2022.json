@@ -118,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas donner suite à la demande de subvention de 250 € présentée par la Chambre des Métiers et de l’Artisanat.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -127,7 +131,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 8
     }
   ],

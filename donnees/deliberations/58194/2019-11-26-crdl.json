@@ -222,7 +222,11 @@
       "famille": 5,
       "resume": "Donne un avis favorable à huit dérogations au repos dominical des commerces de détail pour l'année 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        4,
+        null
+      ],
       "page": 71
     }
   ],

@@ -123,7 +123,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, qui peut être modifié ou actualisé par délibération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 16
     },
     {

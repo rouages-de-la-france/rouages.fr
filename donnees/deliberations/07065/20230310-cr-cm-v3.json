@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil vote la proposition d’achat des parcelles AE 705, AE 706, AE 452, AE 453 et AE 454 au prix inchangé de 1€/m2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la réfection du mur séparant la route de la plaine du Fez et la parcelle AI 006, sur 120m de long, si elle n’empêche pas les 5 autres postes de travaux priorisés par les habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

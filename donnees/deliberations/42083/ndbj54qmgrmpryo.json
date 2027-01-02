@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil décide l'aliénation de la maison communale située 28 rue du Lozange à Tartaras.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 3
     },
     {

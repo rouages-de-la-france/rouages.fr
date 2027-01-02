@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention annuelle d’objectifs et de moyens 2025 avec la crèche associative « Les Petits Filous » et une subvention de 88 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le tableau des subventions 2025 aux associations qui ne bénéficient pas de convention d’objectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 11
     },
     {

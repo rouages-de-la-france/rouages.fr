@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget communal 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le transfert à la CoPLER de la zone d'activités Lafayette au prix de 15 euros HT/m², soit un prix prévisionnel de 300 000 euros HT pour 2 ha.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

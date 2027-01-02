@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, intégrant les modifications proposées en séance, et autorise le maire à le mettre en application.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        8
+      ],
       "page": 2
     },
     {

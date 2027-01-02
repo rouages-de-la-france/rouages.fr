@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil décide de ramener le loyer mensuel de la boulangerie de 1575 euros HT à 1075 euros HT jusque fin décembre 2024, un point étant prévu en janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     },
     {

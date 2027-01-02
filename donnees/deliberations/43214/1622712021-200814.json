@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil décide de ne pas donner suite à l'adhésion aux Communes Forestières.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        null
+      ],
       "page": 1
     },
     {

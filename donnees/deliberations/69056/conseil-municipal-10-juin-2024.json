@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 1,
       "resume": "Le conseil définit comme zones d'accélération des énergies renouvelables deux sites industriels, le groupe scolaire et le complexe sportif, et valide la transmission de leur cartographie au sous-préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 7
     }
   ],

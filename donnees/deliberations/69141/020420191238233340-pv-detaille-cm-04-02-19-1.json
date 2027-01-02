@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le recrutement de 1 adjoint administratif et de 1 adjoint technique non titulaires, à 35h00 par semaine, pour un accroissement temporaire d’activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de location des salles de réunion de la Maison des associations aux entreprises, dont 100 € la journée en salle Rodin et 50 € en salle Renoir pour une entreprise mornantaise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -87,7 +95,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la déclaration de projet emportant mise en compatibilité du PLU, qui concerne un projet de salle de 600 à 800 places.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 9
     },
     {

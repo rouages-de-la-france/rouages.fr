@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet de schéma départemental d’accueil et d’habitat des gens du voyage du Puy-de-Dôme 2023-2028.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        9
+      ],
       "page": 4
     }
   ],

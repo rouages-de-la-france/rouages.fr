@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à retenir l’offre d’électricité la plus économiquement avantageuse dans la journée même de sa communication par les fournisseurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil met un terme au projet d’installation de ralentisseurs dans le bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        7
+      ],
       "page": 13
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 18
     },
     {
@@ -123,7 +135,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la grille tarifaire de la Société de Courses Hippiques de Lignières et propose une subvention réduite à 250,00 € pour l’organisation d’une course.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 19
     }
   ],

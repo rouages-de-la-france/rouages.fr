@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2015 du budget principal, équilibré à 7 956 049 euros en fonctionnement et 4 678 296 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 6
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2015 du budget annexe, avec 272 350 euros en fonctionnement et, en investissement, 95 859 euros de dépenses et 333 554 euros de recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 6
     },
     {

@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable à la cartographie des zones d'accélération des énergies renouvelables sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 9
     },
     {

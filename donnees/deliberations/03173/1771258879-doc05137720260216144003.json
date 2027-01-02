@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 600 € au Comité des Fêtes, qui a réglé l'animation de la fête patronale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 17
     },
     {

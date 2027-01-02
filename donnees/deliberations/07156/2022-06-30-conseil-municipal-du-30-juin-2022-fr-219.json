@@ -68,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil retient la proposition du Crédit Agricole d’un prêt de 50 000 € à taux fixe à 1.73% sur 15 ans pour les travaux du futur commerce.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 2
     },
     {

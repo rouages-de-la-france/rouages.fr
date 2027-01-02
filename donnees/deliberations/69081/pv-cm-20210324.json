@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -150,7 +154,11 @@
       "famille": 0,
       "resume": "Le conseil accorde une remise partielle de pénalités de retard à la société ATELIERS BOIS ET COMPAGNIE, titulaire du lot « Charpente métallique » de la Maison des Sports, et fixe la pénalité définitive à 3887,56 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 37
     },
     {

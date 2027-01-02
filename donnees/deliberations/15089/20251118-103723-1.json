@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil sollicite la création du Syndicat des Eaux Est Châtaigneraie, réunissant neuf communes pour l'exercice des compétences eau potable et assainissement collectif, et en approuve les statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil décide de retenir une entreprise pour les travaux d'installation de la vidéoprotection et accepte son devis pour les travaux d'étude de la première phase, d'un montant de 4.520,00 € HT, soit 5.424,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil décide de fixer à 0,01 € HT/m3 la contre-valeur de la redevance pour performance des systèmes d'assainissement collectif, répercutée sur chaque usager à compter du 13 janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 3
     },
     {

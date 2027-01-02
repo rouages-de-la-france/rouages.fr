@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l'adhésion de Charlieu Belmont Communauté au syndicat mixte du SCoT du Roannais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        8
+      ],
       "page": 1
     },
     {

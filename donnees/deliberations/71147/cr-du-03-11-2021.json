@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis de la SARL G.P. CHARPENTE, d'un montant de 9 576,60 € T.T.C., pour la réfection du toit du local cantonnier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'amortir le bâtiment de la Cure (Maison d'Assistantes Maternelles et logement) sur 20 ans à compter de son intégration dans l'actif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +86,11 @@
       "famille": 3,
       "resume": "Le conseil renouvelle le contrat d'assurance des risques statutaires avec le CIGAC du 01 janvier 2022 au 31 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 4
     },
     {

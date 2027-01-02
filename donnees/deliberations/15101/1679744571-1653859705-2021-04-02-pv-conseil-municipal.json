@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la demande de subventions pour la future station d'épuration.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        6
+      ],
       "page": 2
     },
     {

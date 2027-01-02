@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion 2020 de l’assainissement n’appelle ni observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020 du budget annexe Assainissement, dont l’excédent global est de 662 121.53 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -69,7 +81,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat d’exploitation 2020 de l’assainissement, soit 137 668.34 €, en section d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -78,7 +94,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 de l’assainissement, de 1 125 801 € : 307 100 € en exploitation et 818 701 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -87,7 +107,11 @@
       "famille": 6,
       "resume": "Le conseil déclare que le compte de gestion 2020 de la commune n’appelle ni observation ni réserve.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -96,7 +120,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020 du budget communal, dont l’excédent global est de 2 178 746.26 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -105,7 +133,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2020 de la commune, soit 682 253.00 €, en recettes d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 8
     },
     {
@@ -123,7 +155,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 de la commune, de 12 099 847 € : 6 581 875 € en fonctionnement et 5 517 972 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 10
     }
   ],

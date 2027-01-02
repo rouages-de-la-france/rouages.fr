@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil charge le maire, pour la durée de son mandat, de prendre certaines décisions prévues à l'article L.2122-22 du Code Général des Collectivités Territoriales, dont les emprunts prévus au budget, les marchés, le louage de choses pour une durée n'excédant pas douze ans et l'aliénation de gré à gré de biens mobiliers jusqu'à 4 600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        0,
+        null
+      ],
       "page": 4
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil donne mandat au maire pour signer les actes de vente ou de cession des biens immobiliers dont les dossiers sont en cours d'instruction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        0,
+        null
+      ],
       "page": 5
     }
   ],

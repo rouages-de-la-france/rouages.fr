@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention d'un an, du 1er juin 2026 au 31 mai 2027, pour la stérilisation et l'identification des chats errants, avec un budget de 500 € pour 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 9
     },
     {

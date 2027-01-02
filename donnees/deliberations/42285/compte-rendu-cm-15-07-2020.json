@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire une série de compétences, dont les marchés dans la limite de 90 000 € HT, les lignes de trésorerie d'un montant maximum de 200 000 € et l'exercice du droit de préemption.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -60,7 +72,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 6
     },
     {
@@ -78,7 +94,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -87,7 +107,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -123,7 +147,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de fourniture de repas par le collège Léonard de Vinci à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -132,7 +160,11 @@
       "famille": 3,
       "resume": "Le conseil supprime un poste d'adjoint administratif principal de 2ème classe et deux postes de police municipale, crée un poste d'adjoint administratif et un poste de brigadier-chef principal, et porte un poste d'adjoint technique de 30 à 35h00 hebdomadaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 9
     },
     {
@@ -150,7 +182,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        8
+      ],
       "page": 10
     }
   ],

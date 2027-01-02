@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 2 du budget communal 2022, qui déplace 63 000,00 € de crédits en fonctionnement et 53 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 13
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre par anticipation 111 325,00 € de crédits d’investissement avant le vote du budget primitif 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 14
     },
     {

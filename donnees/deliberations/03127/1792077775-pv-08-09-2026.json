@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 400 € à l'association Musée Marcellin Simonnet pour l'impression de flyers à l'occasion d'une exposition.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 9
     },
     {

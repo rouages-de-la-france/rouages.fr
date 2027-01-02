@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion de la commune au groupement d'intérêt public RECIA et sa convention constitutive, et désigne un représentant titulaire et un représentant suppléant à son assemblée générale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 7
     },
     {

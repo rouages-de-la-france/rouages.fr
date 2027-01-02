@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil accorde une majoration d'indemnité de 15 % aux adjoints et conseillers municipaux délégués, la commune étant un ancien chef-lieu de canton.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

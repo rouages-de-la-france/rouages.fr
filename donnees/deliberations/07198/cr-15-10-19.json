@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil refuse le déclassement des compteurs d'électricité existants et interdit leur remplacement par des compteurs communicants Linky sans le consentement préalable de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 4
     },
     {

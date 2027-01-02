@@ -195,7 +195,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce pour conserver le périmètre actuel de la Communauté de Communes du Haut-Lignon, mais se montre favorable à une fusion des 3 communautés de communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -213,7 +217,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 2 000,00 € pour la réalisation du documentaire « Héros malgré eux ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        6
+      ],
       "page": 6
     }
   ],

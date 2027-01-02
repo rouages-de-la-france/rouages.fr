@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention de 2 500 € à l'association Les Amis de la Ferme Perrel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        1
+      ],
       "page": 2
     },
     {

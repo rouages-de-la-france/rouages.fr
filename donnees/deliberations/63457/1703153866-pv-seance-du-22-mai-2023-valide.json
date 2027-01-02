@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le plan-guide d'aménagement du centre-bourg, qui comprend 21 actions pour les 10 ans à venir, et autorise le maire à en engager l'exécution.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil réaffirme son engagement dans le programme Petites Villes de Demain et autorise la signature de la convention d'Opération de Revitalisation de Territoire avec l'État et Mond'Arverne Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 5
     },
     {

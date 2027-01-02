@@ -289,7 +289,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention relative aux séances de formation au tir des policiers municipaux au stand de tir d’Andrézieux-Bouthéon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 65
     },
     {

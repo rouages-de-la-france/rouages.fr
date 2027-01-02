@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre la moins-disante, celle de la SMABTP à 3422€, pour la garantie dommage ouvrage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

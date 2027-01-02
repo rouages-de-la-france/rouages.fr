@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil donne pouvoir au maire pour rencontrer le propriétaire d'une parcelle à la vente, utile au projet « Lieu de convivialité », et engager les négociations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 5
     },
     {

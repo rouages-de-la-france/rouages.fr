@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la nouvelle grille tarifaire du camping municipal, dont l'emplacement reste à 5,00 € par jour et les véhicules à moteur passent à 3,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire, jusqu'à l'adoption du budget primitif 2024, à engager, liquider et mandater les dépenses d'investissement dans la limite de 318 971,25 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        5
+      ],
       "page": 4
     }
   ],

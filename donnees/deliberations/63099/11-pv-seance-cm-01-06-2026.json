@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil valide le renouvellement de la convention de l'école de musique de la Vallée du Bédat, qui réunit Cébazat, Châteaugay, Blanzat, Nohanent et Durtol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 6
     },
     {

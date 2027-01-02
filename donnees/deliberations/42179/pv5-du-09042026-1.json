@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d'imposition à 24,03 % pour la taxe foncière sur le bâti, 34 % pour la taxe foncière sur le non bâti et 8,30 % pour la taxe d'habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

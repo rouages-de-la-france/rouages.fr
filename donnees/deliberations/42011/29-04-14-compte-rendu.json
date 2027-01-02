@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil vote les participations au raccordement, de 1400 € pour une habitation de 40 à 60 m2 à 1900 € au-delà de 120 m2, avec 10 € par m2 supplémentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        10,
+        null
+      ],
       "page": 3
     },
     {

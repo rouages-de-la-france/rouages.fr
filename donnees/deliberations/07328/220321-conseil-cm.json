@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l'augmentation de la taxe d'aménagement de 4,80 à 5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 1
     },
     {

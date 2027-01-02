@@ -158,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention de participation financière entre la métropole de Lyon et la commune de Givors et autorise la maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -167,7 +171,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le contrat territorial 2017-2020 avec la Métropole de Lyon et autorise la maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        10
+      ],
       "page": 6
     },
     {
@@ -207,7 +215,11 @@
       "famille": 2,
       "resume": "Le conseil constate la désaffectation et prononce le déclassement du domaine public communal d'une emprise foncière d'environ 117 m² située entre le chemin de la châtelaine et la route de Varissan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        7
+      ],
       "page": 7
     },
     {
@@ -216,7 +228,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        7
+      ],
       "page": 8
     },
     {
@@ -256,7 +272,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le versement de l'indemnité horaire pour travail normal du dimanche et jours fériés pour chaque heure de travail effectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        4
+      ],
       "page": 9
     },
     {
@@ -265,7 +285,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 9
     },
     {
@@ -274,7 +298,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 9
     },
     {
@@ -283,7 +311,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        2,
+        null
+      ],
       "page": 9
     },
     {
@@ -292,7 +324,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 10
     }
   ],

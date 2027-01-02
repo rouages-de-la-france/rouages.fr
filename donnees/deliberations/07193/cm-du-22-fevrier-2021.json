@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention de 50 € à l'amicale des sapeurs forestiers pour l'année 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 2
     },
     {

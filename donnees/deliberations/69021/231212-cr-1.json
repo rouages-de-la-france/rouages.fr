@@ -186,7 +186,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le transfert à la CCPA de la compétence culture dans sa nouvelle rédaction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 6
     },
     {

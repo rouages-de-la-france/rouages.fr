@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Les tarifs du cimetière au 1er janvier 2022 sont validés, à 130 € pour une concession simple de 15 ans et 260 € pour 30 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Les tarifs 2022 des salles sont validés sans augmentation, avec une caution ménage de 100€ pour la salle associative et la halle à 20€ pour les habitants et 40 € pour les autres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 2
     }
   ],

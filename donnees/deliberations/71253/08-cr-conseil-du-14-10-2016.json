@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil confirme sa décision initiale de maintenir la zone NAX, dont le Grand Chalon préconise le reclassement en agricole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 3
     },
     {

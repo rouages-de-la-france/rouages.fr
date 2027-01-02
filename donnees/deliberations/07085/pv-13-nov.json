@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la demande de solidarité de Saumos, commune dévastée par les incendies.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        6,
+        null
+      ],
       "page": 3
     }
   ],

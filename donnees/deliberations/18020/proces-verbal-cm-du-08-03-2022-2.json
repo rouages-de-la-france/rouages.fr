@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil accepte d'adhérer à la convention de prestation en psychologie du travail du Centre de Gestion du Cher, facturée 70 € l'acte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

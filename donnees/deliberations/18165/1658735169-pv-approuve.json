@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de réaliser auprès du Crédit Agricole un emprunt de 80 000.00 € sur 12 ans, au taux fixe de 0.54 %, pour financer du matériel d'exploitation du budget Eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil crée au tableau des effectifs un emploi permanent à temps complet d'agent spécialisé des écoles maternelles principal de 1ère classe, relevant de la catégorie C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

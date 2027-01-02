@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil approuve un contrat d'accompagnement commercial de 12 mois avec le cabinet Prospactive, pour 950 € HT par mois correspondant à 2 demi-journées sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

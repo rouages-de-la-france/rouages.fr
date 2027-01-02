@@ -755,7 +755,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 17,
       "seance": "2017-10-20"
     },

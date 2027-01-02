@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil porte la taxe foncière bâtie à 43,38% et la taxe foncière non bâtie à 43%, pour un produit attendu de 301420 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {

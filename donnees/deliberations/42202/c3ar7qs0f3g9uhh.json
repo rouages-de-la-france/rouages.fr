@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 120 € la location avec repas de la salle du presbytère pour un particulier extérieur au village.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

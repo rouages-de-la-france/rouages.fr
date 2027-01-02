@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil n'approuve pas la convention d'usage des points d'apport volontaire destinés à la collecte des déchets et n'autorise pas le maire à la signer avec la Communauté de Communes du Pays de L'Arbresle.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        7,
+        null
+      ],
       "page": 1
     }
   ],

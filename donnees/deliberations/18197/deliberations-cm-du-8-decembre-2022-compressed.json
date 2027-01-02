@@ -267,7 +267,11 @@
       "famille": 7,
       "resume": "Le conseil valide les modifications apportées au parcours de la navette urbaine Pépita.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 236
     },
     {

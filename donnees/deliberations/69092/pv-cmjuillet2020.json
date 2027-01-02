@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif pour l'exercice 2020, équilibré à 5 403 393,00 € en section de fonctionnement et à 4 936 005,67 € en section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions et participations annoncées pour le centre de loisirs Agora.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -159,7 +167,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 24
     },
     {

@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'adhérer au groupement de commandes proposé par le SMAD des Combrailles pour le rééquipement informatique, avec une configuration au tarif estimé à 1 600.00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

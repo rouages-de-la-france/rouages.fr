@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve un emprunt de 48 000 euros sur 7 ans, au taux fixe de 0.65 %, pour financer ces achats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

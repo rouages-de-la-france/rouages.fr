@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil donne un mandat spécial aux élus qui se déplaceront au congrès des maires et prend en charge l'intégralité des frais sur la base des dépenses réelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 5
     },
     {

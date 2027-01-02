@@ -109,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2018 de la commune et l’affectation des résultats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 5,
       "seance": "2019-02-28"
     },
@@ -149,7 +153,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le débat d’orientations budgétaires pour 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 5,
       "seance": "2019-02-28"
     },
@@ -179,7 +187,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le Plan Local d’Urbanisme, arrêté puis amendé après enquête publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 6,
       "seance": "2019-02-28"
     },
@@ -189,7 +201,11 @@
       "famille": 1,
       "resume": "Le conseil instaure un droit de préemption sur les secteurs de la commune classés en zones U et AU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 6,
       "seance": "2019-02-28"
     },
@@ -209,7 +225,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2019 de l’eau potable : 157.006,69 € en exploitation et 354.000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 7,
       "seance": "2019-03-27"
     },
@@ -219,7 +239,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2019 de l’assainissement : 96.006,37 € en exploitation et 156.000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 7,
       "seance": "2019-03-27"
     },
@@ -313,7 +337,11 @@
       "famille": 4,
       "resume": "Le conseil soutient la résolution du congrès des maires de novembre 2018, l’AMF demandant un moratoire sur la fermeture des services publics de l’État.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        3
+      ],
       "page": 9,
       "seance": "2019-03-27"
     },
@@ -403,7 +431,11 @@
       "famille": 3,
       "resume": "Le conseil crée 6 emplois non permanents pour l’été, 3 pour les services administratifs et la bibliothèque et 3 pour les ateliers municipaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 13,
       "seance": "2019-06-05"
     },
@@ -493,7 +525,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à signer une convention avec les entreprises retenues pour proposer aux habitants du matériel d’alarme intrusion sans fil à des prix garantis pendant deux ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 15,
       "seance": "2019-07-11"
     },

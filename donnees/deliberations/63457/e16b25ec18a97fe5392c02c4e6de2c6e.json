@@ -50,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux de fiscalité 2026, en augmentation de 5% : 45,57 % pour la taxe foncière sur les propriétés bâties, 148,37 % pour les propriétés non bâties et 18,07 % pour la taxe d’habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 13
     },
     {
@@ -131,7 +135,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 19
     },
     {
@@ -149,7 +157,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le renouvellement de la demande de dérogation pour garder la semaine scolaire sur 4 jours dans les écoles de la commune et la sollicite pour une durée de trois ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 23
     },
     {

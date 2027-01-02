@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'acquérir la parcelle AC 369, d'une superficie de 18 924 m², au prix de 0.45 € le m², frais notariés en plus, pour se reconstituer une réserve foncière et permettre des constructions futures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

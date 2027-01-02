@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif communal 2024, dont la section de fonctionnement s’équilibre à 329 736,94 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "Le conseil vote la mise à disposition de l’entreprise JUST QUEEN d’environ 9m2 à côté de la salle polyvalente pour un distributeur de pizza, contre un loyer mensuel de 200€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

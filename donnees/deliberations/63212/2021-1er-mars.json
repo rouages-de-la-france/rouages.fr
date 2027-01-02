@@ -37,7 +37,11 @@
       "famille": 0,
       "resume": "Le conseil choisit un cabinet d’architectes pour la maîtrise d’œuvre de l’aménagement de l’espace public « Cœur de Marsat », à 9.85 % du montant HT des travaux, soit 17 730 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {

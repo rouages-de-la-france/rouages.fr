@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'abattre sans attendre les 5 tilleuls de la Place de l'Eglise, conformément à un devis de 2 100 € TTC ; la replantation se fera en fin d'année 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 3
     },
     {

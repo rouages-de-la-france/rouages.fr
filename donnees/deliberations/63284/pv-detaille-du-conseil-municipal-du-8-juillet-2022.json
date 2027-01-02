@@ -113,7 +113,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à recruter des agents contractuels sur des emplois non permanents et permanents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 13
     },
     {

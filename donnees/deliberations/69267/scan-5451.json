@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer une subvention d'un montant de 3 600.00 € à l'ensemble des classes de l'école élémentaire, soit 600€ par classe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil fixe l'heure d'étude à 2.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

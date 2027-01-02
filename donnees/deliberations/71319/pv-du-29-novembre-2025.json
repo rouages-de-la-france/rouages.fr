@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la rénovation du four à pain communal si le taux de subvention attendu est au minimum de 40 %, et autorise le maire à solliciter les subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 9
     },
     {

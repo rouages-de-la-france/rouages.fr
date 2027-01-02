@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil valide les tarifs de la saison culturelle 2026-2027, dont un plein tarif de 15 € pour les spectacles tout public et de 6,50 € pour le cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 12
     },
     {
@@ -213,7 +217,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi permanent à temps complet d'agent d'entretien des bâtiments communaux au 1er septembre 2026 et supprime le poste de gardien logé.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 36
     },
     {

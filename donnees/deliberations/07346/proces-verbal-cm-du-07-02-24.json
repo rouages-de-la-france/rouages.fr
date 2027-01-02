@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la modification de la convention de mandat avec le S.D.E.A., qui porte l'enveloppe prévisionnelle à 986 990,00 € H.T., dont 33 376,47 € H.T. de rémunération du mandataire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 9
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement prévisionnel de 986 990 € HT et la sollicitation de financements de l'Etat, de la Région et du Département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 11
     },
     {

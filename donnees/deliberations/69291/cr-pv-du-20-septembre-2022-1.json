@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil arrête à nouveau le projet de révision du plan local d’urbanisme, ajusté après les avis des personnes consultées, et le leur soumet de nouveau pour avis. Il autorise le maire à mettre le dossier à l’enquête publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget principal 2022, qui ajuste les dépenses et les recettes votées au budget primitif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 5
     }
   ],

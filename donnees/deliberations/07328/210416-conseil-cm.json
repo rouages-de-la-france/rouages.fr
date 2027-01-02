@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021 du service assainissement, équilibré à 71 816,13€ en exploitation et à 162 595,47€ en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

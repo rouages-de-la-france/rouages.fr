@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil municipal adopte son règlement intérieur, sans retenir les amendements du groupe d'opposition.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        5
+      ],
       "page": 5
     },
     {

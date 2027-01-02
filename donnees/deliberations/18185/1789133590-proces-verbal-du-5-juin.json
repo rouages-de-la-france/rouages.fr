@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 du budget principal : résultat de clôture de 164 163.31€ en fonctionnement et de 49 409.21€ en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention 2026 de 15 696€ pour la vidéoprotection, soit 80% d’une dépense de 19 620€ HT, et le plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

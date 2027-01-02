@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement de 523 847,76 € : 300 000.00 à l'investissement et 223 847.76 en excédent de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     },
     {

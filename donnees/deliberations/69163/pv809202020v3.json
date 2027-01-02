@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil rejette les amendements au règlement intérieur déposés par la liste minoritaire ; seul l'amendement 14 est retenu.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        19,
+        null
+      ],
       "page": 9
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 9
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        4
+      ],
       "page": 10
     },
     {

@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de rendre hommage à un écrivain né dans la commune en nommant place Léon Guillaumin la place située devant l’atelier municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -123,7 +127,11 @@
       "famille": 5,
       "resume": "Le conseil adopte la construction d’un chenil, la facturation de 20 € par nuit et par chien aux propriétaires et le non-renouvellement du contrat de la SPA en 2026 (504 € par an).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

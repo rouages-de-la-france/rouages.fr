@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le prix de vente des lots du lotissement Bellevue à 3 € du m², la vente étant consentie uniquement dès lors que l'acheteur aura signé avec un constructeur et obtenu un accord de prêt.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

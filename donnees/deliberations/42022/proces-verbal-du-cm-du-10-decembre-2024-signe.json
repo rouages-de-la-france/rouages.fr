@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°5 du budget principal 2024, qui transfère des crédits en sections de fonctionnement et d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 8
     },
     {

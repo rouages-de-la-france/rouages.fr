@@ -526,7 +526,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        7,
+        null
+      ],
       "page": 8
     }
   ],

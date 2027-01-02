@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025, équilibré à 1 777 236,05 € en fonctionnement et à 1 894 393,55 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

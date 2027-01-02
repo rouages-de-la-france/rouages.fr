@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil renouvelle l'abonnement de la commune au journal « La Galipote » pour un montant de 60.00€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

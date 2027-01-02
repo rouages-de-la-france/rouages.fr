@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la mise en compatibilité par déclaration de projet du PLU de Saint-Eloi, liée au projet d'implantation d'une centrale photovoltaïque sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

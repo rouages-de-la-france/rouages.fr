@@ -109,7 +109,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la mise en place du RIFSEEP, en remplacement de l'IAT mise en place en 2009.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

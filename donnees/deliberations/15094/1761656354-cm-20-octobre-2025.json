@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 100 € à l'association MSP Laroquebrou.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -82,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 150 € à l'association Comice agricole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -109,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 500 € à l'association Gorge de la Cère.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -154,7 +166,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 100 € à l'association Comité Fer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 11
     },
     {

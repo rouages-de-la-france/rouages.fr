@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une convention de partenariat avec la société CEETRUS, l'Office du Commerce et l'Association des Commerçants pour développer l'attractivité commerciale du centre-ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        8
+      ],
       "page": 6
     },
     {

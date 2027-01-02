@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise AGEC pour remplacer l'éclairage du stade municipal, pour 27 700€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        3
+      ],
       "page": 8
     },
     {
@@ -87,7 +91,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise Spie Batignolles Malet pour la réfection du chemin de Latour, pour 18 559.60€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        3
+      ],
       "page": 11
     },
     {

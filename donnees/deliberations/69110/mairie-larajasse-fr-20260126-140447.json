@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve un vœu de soutien aux missions locales face à la coupe budgétaire prévue par le projet de loi de finances 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

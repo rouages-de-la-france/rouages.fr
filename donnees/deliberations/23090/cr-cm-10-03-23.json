@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil fixe les loyers mensuels à 42 € pour le bureau 1, 74 € pour les bureaux 2 et 3 et 374,08 € pour le logement T4 du 10 place du Monument.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

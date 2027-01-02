@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil vote les taux d’imposition 2026 : foncier bâti 26,63 %, foncier non bâti 15,59 % et taxe habitation sur les résidences secondaires 15,78 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 9
     },
     {

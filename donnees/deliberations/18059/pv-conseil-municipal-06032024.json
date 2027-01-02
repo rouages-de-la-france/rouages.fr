@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil autorise des dépenses d’investissement avant le vote du budget 2024 pour 78.902,49 €, dont l’acquisition d’un bâtiment pour 68.800,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -100,7 +108,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise du Châtelet pour la réfection de la toiture du Foyer Rural, pour 1.268 € net.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -109,7 +121,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 8
     },
     {
@@ -118,7 +134,11 @@
       "famille": 0,
       "resume": "Le conseil retient la société INFRALIM pour l’étude diagnostique du système d’assainissement, pour 42 562,50 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -127,7 +147,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite pour l’étude d’assainissement une subvention de 22 899,65 € de l’Agence de l’Eau et une aide de 20 % du Conseil Départemental du Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -145,7 +169,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 11
     }
   ],

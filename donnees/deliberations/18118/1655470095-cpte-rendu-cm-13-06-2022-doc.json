@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil municipal renouvelle pour 9 ans le bail de chasse sur les terrains communaux, moyennant une redevance annuelle de 100 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

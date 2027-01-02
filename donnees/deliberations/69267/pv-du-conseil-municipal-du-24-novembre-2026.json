@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Une subvention de 300.00 € est versée à l’association Rési'Lien'ce 69.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil est favorable au principe d’une rétrocession gratuite de la voie à la commune, sans élargissement à 4 mètres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

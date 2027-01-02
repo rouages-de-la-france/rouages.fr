@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions aux associations pour 2022, pour un montant de 43 612 €, dont 22 812 € à la MJC Centre Social 3 Rivières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 7
     },
     {

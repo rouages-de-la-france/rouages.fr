@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation financière à l'assainissement collectif à 3000 € pour les constructions existantes, payables en 3 fois, et à 8000 € pour les nouvelles constructions, payables à l'acceptation du permis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la maire à contracter un emprunt de 175 000 € sur 20 ans au taux de 2.90 % et un prêt relais de 260 000 € sur 2 ans au taux de 1.42 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil décide de demander l'annulation du budget lotissement du terrain de terre longue, la création de la voie pour desservir les lots étant suffisante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

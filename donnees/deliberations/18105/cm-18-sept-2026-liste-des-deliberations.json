@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil fixe à 40 € la valeur du cadeau de fin d'année, sous forme de cartes-cadeaux, pour les personnes de plus de 70 ans au 31 décembre 2026 inscrites sur la liste électorale et les agents communaux, soit 3 040 € pour 76 personnes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

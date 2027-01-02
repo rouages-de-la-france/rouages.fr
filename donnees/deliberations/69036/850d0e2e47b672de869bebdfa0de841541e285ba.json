@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil décide la poursuite de l’étude de mise en lumière du lavoir, estimée à 12 000 € T.T.C. avant abattement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {

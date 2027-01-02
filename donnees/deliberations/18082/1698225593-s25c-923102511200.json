@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil décide de maintenir le loyer de la société de chasse à 80,00 € pour 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, après avis favorable du comptable public, le passage du budget communal à la nomenclature M57 à compter du 01/01/2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -131,7 +131,11 @@
       "famille": 8,
       "resume": "Le conseil décide d'appuyer la lettre ouverte des délégués départementaux de l'Education Nationale concernant les enseignants et les équipes éducatives.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        8
+      ],
       "page": 5
     }
   ],

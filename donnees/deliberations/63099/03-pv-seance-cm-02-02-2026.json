@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil accepte le renouvellement de 2 emplois d’adjoint technique à temps complet pour 6 mois à compter du 1er mars 2026 et la création d’un emploi d’adjoint technique à temps complet du 01/05/2026 au 30/09/2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     },
     {

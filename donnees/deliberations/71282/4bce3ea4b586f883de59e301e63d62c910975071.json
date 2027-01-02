@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil réduit les horaires de l’éclairage public, allumé à partir de 6 heures le matin au lieu de 5 heures, éteint à 22 heures au lieu de minuit et arrêté pendant les 90 jours aux nuits les plus courtes de l’année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Le conseil approuve les coupes 2025 en forêt communale, parcelles 4A et 4B, d'un volume présumé de 190 m3 sur 1,95 ha, et retient la vente sur pied.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 7
     },
     {

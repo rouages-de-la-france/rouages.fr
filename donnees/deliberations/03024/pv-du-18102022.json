@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil autorise une décision modificative au budget 2022, pour un montant de 2 500.00 €, pour la réparation du broyeur du syndicat Têche et Besbre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {

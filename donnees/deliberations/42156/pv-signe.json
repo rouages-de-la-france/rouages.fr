@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer à la CoPLER un fonds de concours de 25 374,00 € pour participer au financement du terrain de foot synthétique de St Just la Pendue.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 7
     },
     {

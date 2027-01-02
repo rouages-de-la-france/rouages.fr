@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la réévaluation des loyers des logements communaux au 1er juillet 2026, suivant l’indice de référence des loyers du 4ème trimestre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

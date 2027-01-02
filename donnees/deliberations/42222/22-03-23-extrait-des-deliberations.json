@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil valide le schéma d'intention cyclable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 1
     },
     {

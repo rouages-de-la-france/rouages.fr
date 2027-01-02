@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil retient le scénario « arrêt de l’activité » pour la mission voirie d’Evolis 23 et, si un autre scénario est retenu, demande le retrait du syndicat avec un droit de sortie fixé à 4 019.00€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 4
     },
     {

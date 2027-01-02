@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer un avenant de 5 438.40 € TTC au marché Charpenterie des Bois Noirs de la halle couverte, si l’avis de la Commission d’Appel d’Offres est favorable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {

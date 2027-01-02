@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2024 de la commune, équilibré à 1 527 424,00 € en fonctionnement et 1 083 481,02 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 5
     },
     {

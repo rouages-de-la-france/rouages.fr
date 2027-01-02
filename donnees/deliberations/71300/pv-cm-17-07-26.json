@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil poursuit le projet de place de retournement en forêt, estimé à 29 862,20 €, avec une subvention espérée ramenée de 18 697,07 € à 14 890,20 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

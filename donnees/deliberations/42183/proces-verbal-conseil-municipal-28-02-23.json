@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte que le débat sur les orientations budgétaires 2023 a eu lieu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions 2023 de la Politique de la Ville : 6 500 € à Vivre ensemble, 15 500 € à Un tissage Coloré, 1 700 € à l'AGASEF et 300 € au Moto club St Chamond.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -127,7 +135,11 @@
       "famille": 8,
       "resume": "Le conseil approuve un vœu demandant que le gouvernement renonce à sa réforme des retraites, engage une concertation et organise un référendum.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 9
     }
   ],

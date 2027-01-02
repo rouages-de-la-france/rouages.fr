@@ -3255,7 +3255,11 @@
       "famille": 2,
       "resume": "Le conseil se prononce contre le projet d'installation d'une horloge sur l'église du bourg, présenté sur la base d'un devis de 3.775 € H.T.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        7,
+        null
+      ],
       "page": 202,
       "seance": "2021-08-27"
     },
@@ -3415,7 +3419,11 @@
       "famille": 6,
       "resume": "Le conseil porte à 205.00 € les frais fixes de raccordement et les frais des autres interventions à compter du 1er janvier 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 210,
       "seance": "2021-11-27"
     },
@@ -4649,7 +4657,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas identifier de zone d'accélération des énergies renouvelables pour la filière éolienne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 292,
       "seance": "2024-01-31"
     },
@@ -4669,7 +4681,11 @@
       "famille": 7,
       "resume": "Le conseil identifie comme zone d'accélération du photovoltaïque au sol les parcelles n° AB 156, A 876, AB 182, AB 199, AB 200 et A 374.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 293,
       "seance": "2024-01-31"
     },
@@ -5119,7 +5135,11 @@
       "famille": 6,
       "resume": "Le conseil fixe pour 2025 les tarifs de l'eau : abonnement 44.00 €, 1.20 € de 0 à 100 m3, 0.80 € de 101 à 200 m3 et 0.38 € au-delà.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 317,
       "seance": "2024-11-22"
     },
@@ -5979,7 +5999,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 386,
       "seance": "2025-11-19"
     },

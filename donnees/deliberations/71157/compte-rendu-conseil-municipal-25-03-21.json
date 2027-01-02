@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil valide l'achat du bâti de l'ancien EHPAD, pour un montant fixé à 495 000 €, et charge le maire d'engager les démarches d'achat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 5
     },
     {

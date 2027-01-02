@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte de la tenue du débat sur les orientations du budget 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux 2026 à 38,94 % pour la taxe foncière bâti, 54,87 % pour le foncier non bâti et 11,21 % pour la taxe d'habitation applicable aux résidences secondaires et aux logements vacants.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {

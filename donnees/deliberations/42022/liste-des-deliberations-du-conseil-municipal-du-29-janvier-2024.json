@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil retient le projet de la société SIFINVEST pour la requalification de l'ancien magasin LIDL en halle commerciale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Les tarifs des vélos augmentent de 15 €, à 30 € pour les familles domiciliées sur la commune et 110 € pour les autres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

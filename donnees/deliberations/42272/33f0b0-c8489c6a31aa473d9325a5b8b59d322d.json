@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Les taux de 2024 augmentent de 2 % : 9,98 % pour la taxe d'habitation, 29,92 % pour le foncier bâti et 50,47 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le budget primitif 2024 de la commune est adopté, équilibré à 1 224 000 € en fonctionnement et 1 711 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 3
     },
     {

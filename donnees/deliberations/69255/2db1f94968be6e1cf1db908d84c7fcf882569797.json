@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil attribue les lots 1, 2, 3, 5, 6, 7 et 8 des travaux d'aménagement de trois logements, pour un total retenu de 305 896.67 € HT, et déclare les lots 4, 9, 10 et 11 infructueux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 5
     },
     {

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention qui fixe la participation de la commune au financement du centre municipal de santé d’Amplepuis, pour son antenne à Saint-Just-d’Avray. La redevance loyer s’élève à 5 000 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil transfère 663 € vers le compte du fonds de péréquation, pour couvrir un prélèvement de 1 292 € alors que 629 € étaient prévus au budget 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

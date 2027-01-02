@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le repas est fixé à 3,80 € pour les demi-pensionnaires inscrits, 5 € pour un repas occasionnel et 6,60 € pour les adultes ; une réduction est faite en cas d’absence de 7 jours consécutifs ou plus justifiée par un certificat médical.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 8
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil conserve les concessions perpétuelles et en fixe le tarif à 600 € pour 2m², à compter du 1er décembre 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil accepte d'allouer un complément de 90 € au Centre Social de St Pierre le Moutier pour son projet été « adolescents ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 6
     },
     {

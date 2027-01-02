@@ -105,7 +105,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis d'un artisan pour la plomberie du logement communal, d'un montant de 5716.00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 9
     },
     {

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil attribue pour 2024 une subvention de 50€ (ADMR Marcigny).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 5
     },
     {

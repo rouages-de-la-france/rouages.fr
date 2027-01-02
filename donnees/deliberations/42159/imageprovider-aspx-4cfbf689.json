@@ -37,7 +37,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché conclu avec l’entreprise SDRTP pour le renforcement de la canalisation d’eau potable de la rue de la Provende.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non valeur la créance d’une facture d’eau irrécouvrable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 1
     },
     {

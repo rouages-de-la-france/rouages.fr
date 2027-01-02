@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet de terrain de football synthétique et sollicite des subventions de l'Etat, de la Région, du Département et de la Fédération Française de Football.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {

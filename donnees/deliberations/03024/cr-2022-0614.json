@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "À compter du 1er juillet 2022, le conseil adopte la publicité des actes par publication papier disponible à la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

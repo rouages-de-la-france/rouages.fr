@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente à la société Clerdôme de cette parcelle de 1 299 m² pour 308 000 €, en vue de la construction de logements en accession sociale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        4,
+        null
+      ],
       "page": 14
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil accorde la garantie de la commune à hauteur de 25 % pour un prêt de 1 051 euros souscrit par l'OPHIS auprès de la Caisse des Dépôts et Consignations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        4,
+        null
+      ],
       "page": 25
     },
     {

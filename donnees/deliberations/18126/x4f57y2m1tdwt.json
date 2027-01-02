@@ -73,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les plans de financement de l'éclairage public, avec une participation de la commune de 21 714,53 € pour l'aménagement et 14 268,46 € pour la mise en valeur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 6
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à signer la convention d'adhésion au service de médecine préventive du Centre de Gestion de l'Allier à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs des concessions du cimetière à 150 € les 2 m² pour une cinquantenaire, 130 € les 2 m² pour une trentenaire, 70 € pour une concession temporaire et 20 € la plaquette à graver.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

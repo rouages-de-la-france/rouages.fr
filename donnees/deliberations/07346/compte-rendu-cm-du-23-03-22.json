@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2021 du budget principal, hors la présence du maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2021 du budget annexe « Port », hors la présence du maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -159,7 +167,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 du budget principal, équilibré à 5 049 110,00 € en fonctionnement et 5 604 154.41 € en investissement, soit un total de 10 653 264.41 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 8
     },
     {
@@ -168,7 +180,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 du budget annexe « Port », équilibré à 87 490.27 € en exploitation et 98 966.27 € en investissement, soit un total de 186 456.54 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 8
     },
     {
@@ -177,7 +193,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention exceptionnelle de 34 333 € du budget communal au budget annexe « Port ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 8
     },
     {
@@ -244,7 +264,11 @@
       "famille": 8,
       "resume": "Le conseil rejette le vœu demandant au Syndicat Départemental des Energies de l'Ardèche d'agir auprès du Gouvernement pour que les communes situées dans le périmètre des centrales nucléaires puissent acheter l'électricité directement auprès de EDF, à un tarif en lien avec le coût de production.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        21,
+        null
+      ],
       "page": 13
     }
   ],

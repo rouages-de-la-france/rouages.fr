@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve trois devis pour la réfection du poids du village, d'un montant total de 10 554.60€, et demande une subvention à la communauté de communes du Massif du Sancy.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil soutient la démarche visant à retirer le renard roux de la liste des espèces susceptibles d'occasionner des dégâts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        2,
+        null
+      ],
       "page": 4
     },
     {

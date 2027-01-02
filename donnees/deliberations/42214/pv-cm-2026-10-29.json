@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le recours à la société Services-AMO pour les 3 premières phases de l'assistance à maîtrise d'ouvrage, pour 4 950.00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

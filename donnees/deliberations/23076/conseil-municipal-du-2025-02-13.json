@@ -105,7 +105,11 @@
       "famille": 5,
       "resume": "Le conseil maintient son opposition au projet de parc de 3 éoliennes et se déclare favorable à un pourvoi en cassation devant le Conseil d'Etat, aux côtés d'habitants et de l'association Combrailles Attractives.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 10
     },
     {

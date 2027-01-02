@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le taux de la taxe d’habitation sur les résidences secondaires est porté à 10,20 %, ceux du foncier bâti (32,37 %) et non bâti (38,70 %) restant inchangés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil donne un avis défavorable au transfert de la garderie périscolaire et demande à la Communauté de communes Saint Cyr Mère Boitier de le reconsidérer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 5
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget annexe de l'eau, qui présente un excédent de fonctionnement et d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +68,11 @@
       "famille": 3,
       "resume": "Le conseil vote pour l'embauche sous CDD d'un nouvel employé plutôt que des heures supplémentaires des employés actuels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

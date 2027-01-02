@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reconduire la taxe d’aménagement au taux de 4.5 % sur l’ensemble du territoire communal, sauf dans les secteurs délimités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 4
     },
     {

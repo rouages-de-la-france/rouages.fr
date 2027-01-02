@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil fixe le prix de la garderie à 2,00 € le matin ou le soir et à 3,00 € le matin et le soir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 16
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil fixe le prix du repas à 4,30 € pour un enfant et à 6,30 € pour un adulte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 16
     },
     {
@@ -51,7 +59,11 @@
       "famille": 7,
       "resume": "Le conseil fixe à 1,00 € le prix du repas des enfants ayant un projet d'accueil individualisé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 16
     },
     {

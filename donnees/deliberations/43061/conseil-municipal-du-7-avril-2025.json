@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la section d'investissement du budget primitif 2025, équilibrée à 1 011 427.50 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le financement de l'achat d'un tracteur de 69 500.00 euros HT, par autofinancement, reprise de l'ancien tracteur et un emprunt AGILOR de 18 400 euros avec le Crédit Agricole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

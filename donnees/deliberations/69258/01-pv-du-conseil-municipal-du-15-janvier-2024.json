@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil valide le projet d’aménagement de la place du village, accepte le budget prévisionnel de 327 605,40 € TTC et autorise le maire à signer les marchés publics correspondants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

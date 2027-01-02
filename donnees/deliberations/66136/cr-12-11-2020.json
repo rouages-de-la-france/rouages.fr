@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve les tarifs 2021 du crématorium.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        38,
+        null,
+        12
+      ],
       "page": 42
     },
     {
@@ -483,7 +487,11 @@
       "famille": 8,
       "resume": "Le conseil municipal adopte une motion demandant la poursuite de la mutualisation des services entre la Ville et la Communauté Urbaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        13
+      ],
       "page": 85
     }
   ],

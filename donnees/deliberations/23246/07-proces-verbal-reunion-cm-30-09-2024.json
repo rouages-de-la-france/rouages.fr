@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'acheter six panneaux « attention à nos enfants » pour les villages de Morlaix, Concizat et La Vergne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

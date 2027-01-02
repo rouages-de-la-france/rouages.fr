@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil vend à la société SAS GROUPE TREFFLE IMMOBILIER deux appartements rue Louis MARCHAND : le n°144 pour 100 000 € et le n°138 pour 30 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 6
     },
     {

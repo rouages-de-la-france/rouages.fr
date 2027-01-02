@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil décide la création d’un emploi PEC pour une durée de 12 mois, à raison de 20h par semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

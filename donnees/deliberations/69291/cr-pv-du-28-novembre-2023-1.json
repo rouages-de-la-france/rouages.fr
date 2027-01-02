@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs à compter du 1er décembre 2023, avec la fermeture de postes non pourvus et la création d'un emploi de collaborateur à temps complet au pôle services techniques, urbanisme et commande publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 9
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil adopte par chapitre la décision modificative n°2 du budget principal 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 13
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le maire est autorisé à signer avec l'agence Cher Ingénierie des Territoires une convention d'assistance pour renouveler le contrat de délégation de l'assainissement collectif, pour 8 330,00 € HT, soit 9 996,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

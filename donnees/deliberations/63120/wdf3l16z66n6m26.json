@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification statutaire n°6 de Mond’Arverne Communauté, adoptée par le conseil communautaire le 23 octobre 2025, sur le transfert et la mise à jour des compétences.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {

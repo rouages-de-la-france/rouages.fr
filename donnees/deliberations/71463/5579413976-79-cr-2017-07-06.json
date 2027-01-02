@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Refuse de créer des tarifs dégressifs pour les familles qui utilisent beaucoup la garderie.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        13,
+        null
+      ],
       "page": 2
     },
     {

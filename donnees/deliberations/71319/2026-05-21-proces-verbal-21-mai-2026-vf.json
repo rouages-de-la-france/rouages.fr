@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la proposition de réviser le complément indemnitaire du RIFSEEP en alignant les montants maximums sur le droit commun, avant envoi au comité social territorial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

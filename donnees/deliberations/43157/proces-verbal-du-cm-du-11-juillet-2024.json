@@ -186,7 +186,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les nouveaux tarifs de la restauration scolaire et des accueils de loisirs, par tranche de quotient familial, à compter du 1er septembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 18
     },
     {

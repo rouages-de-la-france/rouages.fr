@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d’une entreprise de maçonnerie, de 79 414 € HT, pour la rénovation de la toiture de l’église.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation de la commune aux voyages du collège à 30€, 50€ ou 60€ par élève de Gilhoc selon le séjour, pour un total de 400 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 60€ par élève de Gilhoc, soit 180€ au total, sa participation à un séjour aux Pays-Bas du collège du Vivarais.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 3
     }
   ],

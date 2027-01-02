@@ -71,7 +71,11 @@
       "famille": 6,
       "resume": "Le conseil valide un prêt de 3 000 000 € au taux de 1,02 % sur une durée de 20 ans pour l’acquisition du Domaine de Rajat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 3,
       "resume": "Le conseil adopte un règlement sur l’utilisation des véhicules communaux par les agents autorisés et par les élus dans le cadre de leur fonction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 4,
       "seance": "2016-10-26"
     },
@@ -249,7 +257,11 @@
       "famille": 0,
       "resume": "Le conseil choisit la société VEOLIA EAU pour la gestion du service public de l’eau potable, après la réception de trois offres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 10,
       "seance": "2016-06-16"
     },
@@ -259,7 +271,11 @@
       "famille": 0,
       "resume": "Le conseil choisit la société VEOLIA EAU pour la gestion du service public d’assainissement collectif, après la réception de trois offres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 10,
       "seance": "2016-06-16"
     },
@@ -359,7 +375,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à déposer une offre d’achat de 2 600 000 € pour le Domaine de Rajat, estimé à 3 353 000 € par le service des Domaines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 14,
       "seance": "2016-04-13"
     },
@@ -369,7 +389,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget principal 2016 : 6.469.093,78 € en fonctionnement et 8.826.000,00 € en investissement, hors vote de l’article 6574.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 15,
       "seance": "2016-03-23"
     },
@@ -419,7 +443,11 @@
       "famille": 6,
       "resume": "Le conseil décide de budgétiser la participation communale au SYDER et de continuer à fiscaliser la totalité des charges du Syndicat Intercommunal de Rajat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 16,
       "seance": "2016-03-23"
     },
@@ -499,7 +527,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        null
+      ],
       "page": 18,
       "seance": "2016-03-02"
     },

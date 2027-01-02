@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2024 du lotissement, avec un résultat de fonctionnement de 0,00 € et un déficit global d'investissement de 47 881,23 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

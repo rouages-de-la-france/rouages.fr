@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil adopte l'extinction partielle de l'éclairage public de 23h00 à 5h00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte pour 2023 un tarif de 340.00€, au lieu de 320.00€, pour la location du stade et de ses abords aux associations extérieures à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 3
     },
     {

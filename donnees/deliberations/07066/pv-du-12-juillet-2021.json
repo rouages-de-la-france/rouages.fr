@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe, à compter du 13 juillet 2021, les indemnités à 43% de l'indice brut terminal pour le maire, 17,5% pour chacun des six adjoints et 5% pour chacun des trois conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 5
     },
     {

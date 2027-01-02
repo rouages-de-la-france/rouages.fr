@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la proposition du cabinet AGAURA pour la mission de maîtrise d'œuvre du réaménagement de la Croix-Blanche, pour un montant de 50 000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable à l'ouverture des commerces les dimanches 30 novembre, 7, 14, 21 et 28 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil autorise l'engagement de dépenses d'investissement avant le vote du budget primitif, à hauteur maximale de 1 400 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 11
     },
     {
@@ -131,7 +139,11 @@
       "famille": 7,
       "resume": "Le conseil approuve pour 4 ans à compter du 29 janvier 2024 la convention d'adhésion de Cap Musique au réseau d'enseignement artistique de la Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 20
     },
     {
@@ -140,7 +152,11 @@
       "famille": 7,
       "resume": "Le conseil approuve pour 4 ans à compter du 29 janvier 2024 la convention d'adhésion de Cap Danse au réseau d'enseignement artistique de la Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 21
     },
     {

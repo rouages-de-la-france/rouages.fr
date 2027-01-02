@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil vote une augmentation de 5 € à 6€ du prix du stère pour les affouages.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

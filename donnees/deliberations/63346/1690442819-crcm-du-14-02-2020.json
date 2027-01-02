@@ -123,7 +123,11 @@
       "famille": 0,
       "resume": "Le conseil choisit l'entreprise qui offre le meilleur prix pour l'achat d'une batterie de tracteur, d'un montant de 173,48 € H.T., soit 208,18 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 11
     },
     {

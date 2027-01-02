@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet de construction d'une unité de production photovoltaïque au sol au lieu-dit « les Pâtureaux », déposé par la société PVEOLE 14.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

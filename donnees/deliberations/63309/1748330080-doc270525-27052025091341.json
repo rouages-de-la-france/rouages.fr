@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 0,33 € HT / m3 la contre-valeur de la redevance consommation d'eau potable et à 0,02 € HT / m3 celle de la performance des réseaux, applicables aux factures émises à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 0,084 € HT / m3 la contre-valeur de la redevance pour performance des systèmes d'assainissement collectif, applicable aux factures émises à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 5
     },
     {

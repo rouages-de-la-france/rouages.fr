@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide de louer un élévateur pour l'installation des banderoles dans le village lors de la fête des classes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {

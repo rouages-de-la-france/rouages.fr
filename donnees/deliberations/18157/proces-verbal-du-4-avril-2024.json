@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à assurer la collectivité auprès de CNP et à signer la convention de gestion avec le CDG18.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

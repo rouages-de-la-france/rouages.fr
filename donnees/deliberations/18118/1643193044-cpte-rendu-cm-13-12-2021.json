@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde les subventions aux associations, de 100 € à 700 €, sous réserve de la production de leur bilan, et 12 000 € au C.C.A.S.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à signer la convention avec 30 millions d'amis pour la stérilisation des chats errants, financée à hauteur de 50% par la commune, et nomme une élue pour suivre la campagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

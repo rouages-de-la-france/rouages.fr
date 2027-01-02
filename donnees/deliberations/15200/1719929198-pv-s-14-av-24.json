@@ -78,7 +78,11 @@
       "famille": 3,
       "resume": "Le conseil fixe à 100 % le ratio d'avancement du grade d'adjoint technique territorial principal 2ème classe à celui de principal 1ère classe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -87,7 +91,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'adjoint technique territorial de 1ère classe à temps non complet, 16 heures hebdomadaires, à compter du 15 avril 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

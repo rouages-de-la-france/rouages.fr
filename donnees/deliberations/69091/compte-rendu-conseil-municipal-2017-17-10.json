@@ -109,7 +109,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le versement d’une indemnité compensatrice pour les congés non pris pour cause de maladie avant un départ en retraite, sur la base d’un congé annuel minimal de 4 semaines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -118,7 +122,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     }
   ],

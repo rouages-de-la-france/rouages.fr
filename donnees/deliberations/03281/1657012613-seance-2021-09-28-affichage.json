@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de SCOT de la Communauté de Communes Saint-Pourçain Sioule Limagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

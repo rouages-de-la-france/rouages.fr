@@ -312,7 +312,11 @@
       "famille": 2,
       "resume": "Adopte le règlement intérieur et la grille tarifaire 2020 de la salle des fêtes située 30 rue Pablo Neruda.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        10
+      ],
       "page": 73
     }
   ],

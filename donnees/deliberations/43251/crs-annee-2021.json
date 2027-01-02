@@ -165,7 +165,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à lancer la consultation pour un diagnostic des voiries, estimé à 15.000,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 21,
       "seance": "2021-02-03"
     },
@@ -185,7 +189,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à lancer la consultation de maîtrise d’œuvre, estimée à 35.700,00 € HT, pour des travaux de voirie estimés à 510.000,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 23,
       "seance": "2021-02-03"
     },
@@ -285,7 +293,11 @@
       "famille": 4,
       "resume": "Le conseil décide de tenir la séance du 24 mars 2021 à huis clos.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        3,
+        null
+      ],
       "page": 42,
       "seance": "2021-03-24"
     },
@@ -355,7 +367,11 @@
       "famille": 4,
       "resume": "Le conseil décide de tenir la séance du 14 avril 2021 à huis clos.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        2,
+        null
+      ],
       "page": 56,
       "seance": "2021-04-14"
     },

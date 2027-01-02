@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités, en part de l’indice brut terminal : maire 58,3 %, première adjointe 18,5%, adjoints 13%, conseillers municipaux délégués 5%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil approuve une majoration de 40% des indemnités : maire 81,62%, première adjointe 25,9%, adjoints 18,2%, conseillers municipaux délégués 7%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 4
     },
     {

@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil valide la création d’un règlement intérieur pour les affouages.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

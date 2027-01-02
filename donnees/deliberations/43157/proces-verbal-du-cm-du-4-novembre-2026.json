@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le procès-verbal de la séance du 7 octobre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable sur le projet de pacte de gouvernance, qui précise les relations entre la Communauté d'Agglomération et ses communes membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 2,
       "resume": "Le conseil demande à l'EPF de céder à la commune la parcelle AT 225, au prix de 38 721,27 € TTC dont un restant dû de 19 229,49 €, en vue de sa cession au bailleur social Alliade Habitat pour l'euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        1,
+        null
+      ],
       "page": 7
     },
     {

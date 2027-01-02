@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil porte le taux de la taxe d'aménagement de 3% à 3.5% à compter du 1er janvier 2015, sans exonération facultative.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 5
     },
     {
@@ -96,7 +104,11 @@
       "famille": 3,
       "resume": "Le conseil supprime 1 poste d'animateur territorial, 1 poste d'attaché territorial et 2 postes d'attaché territorial principal, et crée 1 poste d'adjoint administratif de 1ère classe, à 35 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 10
     },
     {

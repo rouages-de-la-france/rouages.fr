@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil valide une participation de 75 € suite à la qualification d'une jeune fille de la commune au Championnat d'Europe en Grèce.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil se prononce sur la révision, préconisée par l'Etat, des bases de Taxes Foncières pour les équipements non recensés des habitations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

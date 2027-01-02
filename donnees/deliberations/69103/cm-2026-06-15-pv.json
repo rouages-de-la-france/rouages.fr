@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur les orientations d'aménagement et de programmation ou les dispositions du règlement du PLUi-H qui concernent directement la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter la taxe d'aménagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le taux de la taxe d'aménagement à 4.5 % à partir du 1er janvier 2027 et maintient les exonérations déjà instaurées sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

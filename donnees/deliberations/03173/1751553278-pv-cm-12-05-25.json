@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil renouvelle le loyer de la pièce mise à disposition de l’Antenne de soins infirmiers à « l’ancienne Gare », à 100 € payable mensuellement, révisé tous les 3 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -145,7 +145,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne procéder, à compter de l'année 2021, qu'à une seule facturation annuelle de l'eau potable au lieu de deux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -163,7 +167,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne procéder, à compter de l'année 2021, qu'à une seule facturation annuelle de l'assainissement collectif au lieu de deux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 5
     }
   ],

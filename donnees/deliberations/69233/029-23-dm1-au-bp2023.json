@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une décision modificative qui réaffecte des crédits de fonctionnement sans changer l’équilibre du budget : 8 000 € de moins pour l’entretien des terrains et 1 700 € de moins pour les transports collectifs, 8 000 € de plus pour les intérêts d’emprunt, 1 200 € pour l’OCCE – Caisse des écoles et 500 € pour les titres annulés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2025 : 13.90% pour la taxe d'habitation, 40.20 % pour la taxe foncière sur les propriétés bâties et 36.52 % sur les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 1
     },
     {

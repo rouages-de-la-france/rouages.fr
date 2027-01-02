@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le raccordement électrique de parcelles, de l’ordre de 15 500,00 € HT dont 9 300,00 € HT à la charge de la commune, sous réserve de l’acceptation d’un permis de construire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

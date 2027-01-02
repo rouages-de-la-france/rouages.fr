@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil prescrit la révision du plan local d’urbanisme sur l’ensemble du territoire communal, en fixe les modalités de concertation et sollicite de l’Etat une subvention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

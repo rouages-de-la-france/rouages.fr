@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif de location de la salle « La R’mise » aux associations extérieures du village : 100 € un week-end, 200 € un week-end + 1 semaine, 300 € deux week-ends + 2 semaines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

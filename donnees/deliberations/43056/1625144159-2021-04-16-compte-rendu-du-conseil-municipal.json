@@ -100,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 400€ au festival de guitares si l’animation peut avoir lieu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

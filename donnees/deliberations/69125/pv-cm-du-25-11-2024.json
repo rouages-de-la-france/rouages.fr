@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil valide le rapport d’activité 2023 de la communauté de communes Beaujolais Pierres Dorées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

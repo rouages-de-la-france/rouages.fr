@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Augmente les taux de 1 %, soit 28,08 % pour la taxe foncière sur les propriétés bâties, 40,8 % pour les propriétés non bâties et 10,45 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 2
     },
     {

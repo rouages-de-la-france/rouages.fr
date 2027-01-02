@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de fiscaliser la totalité des charges dues au SYDER par la commune pour l'année 2025, arrêtées à la somme de 296 605,49 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la location du terrain situé au 150 Avenue Léon Foillard, pour un montant de 1500 € par mois, et autorise le maire à signer le contrat de location.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        2
+      ],
       "page": 4
     },
     {

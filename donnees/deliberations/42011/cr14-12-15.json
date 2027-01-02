@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les tarifs du service assainissement pour 2015, avec une prime fixe communale de 20 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -114,7 +118,11 @@
       "famille": 4,
       "resume": "Le conseil accepte une motion contre la fermeture programmée du centre hospitalier de proximité de Feurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        3,
+        null
+      ],
       "page": 7
     },
     {
@@ -150,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil autorise une subvention exceptionnelle de 100 € au collège Montaigne de Balbigny pour un voyage à l'ONU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 9
     },
     {

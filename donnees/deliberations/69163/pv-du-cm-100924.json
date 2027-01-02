@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil accorde des subventions exceptionnelles de 400 € à l'association les Amis du Patrimoine et de 1500 € à l'OCCE pour une classe transplantée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 14
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 400 € au Sou des Ecoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 100 € à la Société de Chasse Communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

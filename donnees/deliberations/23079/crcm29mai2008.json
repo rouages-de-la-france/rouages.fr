@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 300,00 euros par élève la participation de la commune au profit de l'école Saint Louis d'Aubusson, que fréquente un enfant de Felletin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -168,7 +172,11 @@
       "famille": 5,
       "resume": "Le conseil se prononce pour un aménagement des heures sonnées par les cloches entre 7h00 et 22h00.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 9
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil décide, par un vote à bulletin secret, de poursuivre le projet de traction animale dans la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

@@ -140,7 +140,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet de la société SANOFI PASTEUR NVL à Neuville-sur-Saône, avec deux réserves sur les impacts sur les transports et les potentiels risques sanitaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 23
     }
   ],

@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 2
     },
     {

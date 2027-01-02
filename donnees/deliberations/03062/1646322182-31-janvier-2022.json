@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil supprime le poste de 3ème adjoint et fixe à deux le nombre d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil décide que le nouvel adjoint au maire prendra place au même rang que l'élu qui occupait le poste devenu vacant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

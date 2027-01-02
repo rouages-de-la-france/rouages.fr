@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Approuve la décision modificative n°5 du budget principal, qui utilise 61 440 € de dépenses imprévues d'investissement et 30 110 € de dépenses imprévues de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 31
     },
     {
@@ -150,7 +154,11 @@
       "famille": 6,
       "resume": "Approuve la décision modificative n°2 du budget annexe assainissement, qui s'équilibre en investissement à - 15 278 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 33
     },
     {
@@ -159,7 +167,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 35
     },
     {

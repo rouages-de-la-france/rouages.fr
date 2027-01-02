@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce sur l’offre de complémentaire santé « Modulango » qu’AXA propose aux habitants à des tarifs préférentiels.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        7
+      ],
       "page": 2
     },
     {

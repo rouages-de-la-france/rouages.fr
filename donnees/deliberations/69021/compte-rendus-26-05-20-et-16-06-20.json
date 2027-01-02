@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d’adjoints à 5 ; une proposition de n’en conserver que 4 avait été faite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2,
       "seance": "2020-05-26"
     },
@@ -25,7 +29,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire pour la durée de son mandat dans plusieurs domaines, dont les emprunts dans la limite du budget voté, les marchés d’un montant inférieur à 214 000 € HT et l’aliénation de biens immobiliers jusqu’à 4 600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 2,
       "seance": "2020-05-26"
     },
@@ -139,7 +147,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 16 000 € les crédits prévus au chapitre 65 pour le versement des indemnités et la formation des élus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 6,
       "seance": "2020-06-16"
     },

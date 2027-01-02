@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer le protocole d'accord du Plan Intercommunal pour l'Insertion et l'Emploi de l'Est et du Sud Lyonnais 2015-2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -175,7 +183,11 @@
       "famille": 3,
       "resume": "Le conseil décide la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 4
     },
     {

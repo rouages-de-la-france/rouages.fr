@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil valide la réhabilitation énergétique de la Croix-Blanche en boulangerie et table du midi et approuve son plan de financement de 811 182,24 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -132,7 +136,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la dénomination des voies du futur lotissement : rue Jean Daumin et rue Chantal Tomatis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil décide de faire une proposition d’achat pour la totalité des parcelles non-bâties mises en vente dans les secteurs de Malpas et Le Choumadou.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        null
+      ],
       "page": 3
     },
     {

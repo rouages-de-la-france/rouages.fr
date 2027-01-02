@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 60 € au collège Françoise Dolto de Châtelus-Malvaleix pour un séjour en Angleterre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

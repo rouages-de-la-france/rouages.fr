@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition de Centre France, formule « site personnalisé » avec l’option « création de logo », pour un montant total de 3 567 € HT, soit 4280.40 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

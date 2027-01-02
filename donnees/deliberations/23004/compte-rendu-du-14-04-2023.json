@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas augmenter les taxes 2023 : 9.21 % pour la taxe d'habitation, 34.01 % pour la taxe foncière et 43.53 % pour la taxe foncière non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

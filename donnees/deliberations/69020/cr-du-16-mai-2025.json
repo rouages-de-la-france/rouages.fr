@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil valide des travaux supplémentaires à la mairie, notamment de peinture, qui restent dans l’enveloppe budgétaire initiale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

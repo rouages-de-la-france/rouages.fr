@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil approuve des modifications du tableau des effectifs au 01/10/2024 : créations et suppressions de postes à la suite d'avancements de grade et de promotions internes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 7
     },
     {

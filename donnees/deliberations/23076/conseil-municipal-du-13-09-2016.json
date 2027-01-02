@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil alloue à l'association CAVL AGIR une subvention de 3.000 € pour les activités péri-éducatives, versée en deux fois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 10
     },
     {

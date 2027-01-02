@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil valide le virement de la subvention sur le compte de la coopérative scolaire, Office Central de la Coopération à l’École (OCCE).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil décide de limiter à 50% de la base imposable l’exonération de deux ans de la taxe foncière sur les propriétés bâties en faveur des constructions nouvelles, additions de construction, reconstructions et conversions de bâtiments ruraux en logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -96,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil décide de supprimer l’exonération de deux ans de la taxe foncière sur les propriétés bâties pour les locaux commerciaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -114,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil valide la suppression de l’exonération de CFE pour les loueurs de meublés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -123,7 +139,11 @@
       "famille": 6,
       "resume": "Le conseil valide l’instauration de la taxe sur les friches commerciales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

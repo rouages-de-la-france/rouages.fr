@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil valide le principe d'un columbarium, toutes les cases de l'actuel ayant été vendues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 2
     },
     {

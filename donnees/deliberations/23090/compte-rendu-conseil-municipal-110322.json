@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’installation de films opaques sur les baies de l’école, pour 2 608.58€ HT, avec une subvention du FIPDR à hauteur de 80% et un autofinancement de 521.71€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -109,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil porte de 152,21€ à 170€ le loyer d’un logement de 35m² sis 22 route des Mille sources.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

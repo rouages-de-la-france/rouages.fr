@@ -96,7 +96,11 @@
       "famille": 4,
       "resume": "Le conseil accepte le transfert de cette compétence à la communauté de communes du pays d'Huriel, qui rend l'étude gratuite pour chaque commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 2
     },
     {

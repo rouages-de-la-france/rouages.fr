@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil alloue au budget du CCAS la somme issue de la vente d'un matériel du SIVOM.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 3
     }
   ],

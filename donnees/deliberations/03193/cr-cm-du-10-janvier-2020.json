@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil décide le transfert total de la compétence assainissement collectif au SIVOM Région Minière, effectif au 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 3
     },
     {

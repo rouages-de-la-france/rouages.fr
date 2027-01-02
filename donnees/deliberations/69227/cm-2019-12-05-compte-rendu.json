@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs du camping pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les décisions modificatives à passer pour clôturer le budget 2019, en section d'investissement et en section de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 2
     },
     {

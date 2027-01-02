@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'instauration d'une prime exceptionnelle, dans la limite de 1 000 euros brut, pour les agents mobilisés pendant le confinement du 17 mars 2020 au 10 mai 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -159,7 +163,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 7
     },
     {

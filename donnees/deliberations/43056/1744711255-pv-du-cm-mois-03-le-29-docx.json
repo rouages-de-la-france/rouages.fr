@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Attribution d'une subvention de 400 € à Chanteuges Préservation du Patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Attribution d'une subvention de 600 € à l'Association Culturelle et Sociale de Chanteuges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

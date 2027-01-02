@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le rapport annuel du délégataire 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le rapport sur le prix et la qualité du service 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {

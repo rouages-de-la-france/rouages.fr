@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne plus attribuer au receveur municipal les indemnités de conseil et de confection des documents budgétaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 50 € à l'AFM Téléthon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux de 3 % et les fixe à 8,74 % pour la taxe d'habitation, 37,33 % pour le foncier bâti et 64,17 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

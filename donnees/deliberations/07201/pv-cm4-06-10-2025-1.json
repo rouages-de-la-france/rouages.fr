@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à la SAS EUROPE SERVICE l'achat d'une balayeuse pour 119.000 € HT et approuve la reprise de l'ancienne par une entreprise pour 5.000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil retire sa délibération sur le tarif de la cantine pour les écoliers domiciliés à Pradons, à la suite du recours gracieux de la préfète.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 3
     },
     {

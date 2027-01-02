@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2018, conforme au compte de gestion du même exercice, et reconnaît la sincérité des restes à réaliser.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 9
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil adopte le tableau des effectifs 2019, avec notamment la création au 1er avril d'un poste d'agent de maîtrise à temps complet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 11
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le Budget Primitif 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 17
     },
     {

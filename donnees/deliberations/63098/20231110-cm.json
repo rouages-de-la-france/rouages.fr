@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil municipal décide de mettre en ligne le poste d'adjoint administratif à raison de 17,50 h/semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil municipal autorise un conseiller à revoir les communes de Saint Donat et Picherande sur l'achat en commun d'un débitmètre pour les bouches à incendie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 4
     },
     {

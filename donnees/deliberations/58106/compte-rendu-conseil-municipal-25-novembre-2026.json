@@ -109,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe sur les logements vacants au taux maximal, à savoir 50 % de la valeur locative du bien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 3
     },
     {

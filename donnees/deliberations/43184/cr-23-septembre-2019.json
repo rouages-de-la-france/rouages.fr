@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil municipal émet un avis favorable à la demande de la société Coveris Flexibles France d'exploiter son site de Firminy après une augmentation du volume d'encre utilisée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        15
+      ],
       "page": 6
     }
   ],

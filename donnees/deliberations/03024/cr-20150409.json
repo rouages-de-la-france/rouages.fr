@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil répond défavorablement à la demande de détachement de la commune de Barrais-Bussolles du regroupement pédagogique Bert-Montcombroux-les-Mines.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        null
+      ],
       "page": 2
     },
     {

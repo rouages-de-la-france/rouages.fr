@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil ne donne pas suite à la proposition d'adhésion aux Communes Forestières.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        null
+      ],
       "page": 1
     },
     {

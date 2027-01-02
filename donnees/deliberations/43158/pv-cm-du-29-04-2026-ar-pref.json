@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

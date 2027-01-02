@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2023 de la commune, qui se clôt sur un excédent d’investissement de 18 131,57 € et un déficit de fonctionnement de 2 507,99 €, soit un résultat global de 15 623,58 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil reporte le déficit de fonctionnement 2023 de la commune, soit 2 507,99 €, et l’excédent d’investissement de 18 131,57 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 6
     },
     {
@@ -100,7 +108,11 @@
       "famille": 6,
       "resume": "Le conseil reporte le déficit de fonctionnement 2023 du lotissement, soit 7 105,91 €, et l’excédent d’investissement de 6 730,73 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 6
     },
     {
@@ -109,7 +121,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2024 de la commune, équilibré à 438 768 € en fonctionnement et à 534 183,89 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 7
     },
     {

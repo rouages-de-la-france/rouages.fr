@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil valide un nouveau découpage, qui ramène de 11 à 6 le nombre de Comités de Quartier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre 1 131 625 € de crédits d’investissement avant le vote du budget 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 8
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire et autorise la signature des décisions prises dans ce cadre par un adjoint, un conseiller municipal ou des agents agissant par délégation du maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur modifié.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 6
     },
     {
@@ -78,7 +86,11 @@
       "famille": 3,
       "resume": "Le conseil met à disposition un véhicule de service et un véhicule de fonction aux personnes listées dans la délibération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        3,
+        null
+      ],
       "page": 9
     },
     {
@@ -87,7 +99,11 @@
       "famille": 3,
       "resume": "Le conseil supprime les jours de congés non prévus par le cadre légal, pour respecter la durée de 1 607 heures, et approuve les cycles de travail et le règlement du temps de travail à compter du 1er janvier 2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 10
     },
     {

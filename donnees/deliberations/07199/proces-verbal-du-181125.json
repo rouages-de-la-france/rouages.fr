@@ -51,7 +51,11 @@
       "famille": 8,
       "resume": "Le conseil accepte la signature d’une offre promotionnelle de complémentaire santé pour les habitants, d’une durée de 1 an, avec des réductions de 20% ou 10%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

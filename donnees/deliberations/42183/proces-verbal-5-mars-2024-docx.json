@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte que le débat sur les orientations budgétaires 2024 a eu lieu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -150,7 +154,11 @@
       "famille": 8,
       "resume": "Le conseil approuve un vœu demandant au Gouvernement d'ouvrir un véritable débat national sur le Code Minier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 11
     },
     {
@@ -159,7 +167,11 @@
       "famille": 8,
       "resume": "Le conseil approuve un vœu demandant à l'État français de concourir à un cessez-le-feu immédiat dans la Bande de Gaza, d'œuvrer pour une libération de tous les otages, de reconnaître l'État de Palestine et de voter une subvention de 2000 Euros en faveur de Médecins sans frontières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 13
     }
   ],

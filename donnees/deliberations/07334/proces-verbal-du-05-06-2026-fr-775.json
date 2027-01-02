@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente de l’immeuble, d’une surface de 112 m², au prix de 125 000 €, le prix précédemment fixé étant de 137 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 10
     },
     {

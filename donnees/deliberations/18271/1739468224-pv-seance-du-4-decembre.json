@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil renouvelle la convention avec la Société Berrichonne de Protection des Animaux pour la mise en fourrière des chiens errants, contre un versement de 0,45 € par habitant pour l'année 2025, soit 702,45 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {

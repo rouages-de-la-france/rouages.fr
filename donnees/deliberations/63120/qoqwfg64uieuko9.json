@@ -73,7 +73,11 @@
       "famille": 8,
       "resume": "Le conseil décide de ne plus maintenir le défilé du 14 juillet sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -95,7 +99,11 @@
       "famille": 2,
       "resume": "Le conseil refuse à l'association « Le chantou » l'utilisation de la salle de l'Amphore une fois par semaine, mais accepte les locations au tarif Corentais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 8
     }
   ],

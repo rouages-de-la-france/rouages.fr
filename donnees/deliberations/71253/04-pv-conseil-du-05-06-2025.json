@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil modifie les taux votés précédemment : 41,45% pour le foncier non bâti, 43,44% pour le foncier bâti et taxe d'habitation inchangée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

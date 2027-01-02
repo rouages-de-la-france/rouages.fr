@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la Communauté de communes Cœur de France qui précise la compétence « Action sociale d'intérêt communautaire ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport définissant la révision libre des attributions de compensations, dans le cadre de l'évolution de la compétence santé de la Communauté de communes Cœur de France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

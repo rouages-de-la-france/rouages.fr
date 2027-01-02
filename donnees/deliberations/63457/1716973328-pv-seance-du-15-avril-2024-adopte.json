@@ -100,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2024 du restaurant La Colombe Gourmande, équilibré à 23 960,00 € en fonctionnement et 25 738,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 7
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2012 de 190 € à l'ACCA (chasse) de St Didier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2012 de 2 600 € à l'Amicale Laïque de St Didier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le rapport de la Commission Locale d’Evaluation des Charges Transférées sur le transfert de la compétence « aménagement, gros entretien et exploitation des équipements du plan d’eau de la Borde à Vieure ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

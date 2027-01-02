@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les thèmes de formation des élus et y affecte des crédits égaux à 2,7% du montant total des indemnités de fonction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à quatre le nombre d'adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l'indemnité de fonction du maire à 31% de l'indice 1015, soit 1 178 € brut.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l'indemnité des quatre adjoints à 8,1 %, soit 308 € brut.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {

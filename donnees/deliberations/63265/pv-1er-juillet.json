@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la CCEDA, qui ajoute la compétence supplémentaire assainissement collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la SAS API TECH une convention d’occupation du domaine public d’un an pour un distributeur de pizzas, contre une redevance mensuelle de 300.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 4
     },
     {

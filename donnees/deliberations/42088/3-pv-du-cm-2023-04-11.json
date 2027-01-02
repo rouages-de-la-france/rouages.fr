@@ -69,7 +69,11 @@
       "famille": 8,
       "resume": "Le conseil approuve une motion qui demande le maintien des urgences, du SMUR et de l'UHCD de l'Hôpital de Feurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

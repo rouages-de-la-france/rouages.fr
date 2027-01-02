@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil décide de garder la grange du bourg en équipement communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

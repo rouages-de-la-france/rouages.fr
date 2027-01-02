@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre d’un architecte pour la maîtrise d’œuvre de la Maison d’Assistantes Maternelles, pour un montant de 18 860,00 € HT soit 22 632,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

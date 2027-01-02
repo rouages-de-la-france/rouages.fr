@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 50 € au Comité départemental Handisport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 3
     },
     {

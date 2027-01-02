@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil demande que des améliorations soient apportées au carrefour de Bigny, comme un éclairage ou un rond-point, en raison de son caractère dangereux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

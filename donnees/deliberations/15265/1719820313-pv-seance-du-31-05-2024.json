@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’appel à manifestation d’intérêt pour l’installation d’une station de recharge pour véhicules électriques sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’attribuer à l’association ACADY une subvention de 1 310 € ainsi qu’une subvention de 8 500 € pour la gestion du Musée des Insectes du Monde et de l’Eglise d’Ydes-Bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 3
     },
     {

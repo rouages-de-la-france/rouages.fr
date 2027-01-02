@@ -59,7 +59,11 @@
       "famille": 6,
       "resume": "Affecte le résultat 2023 de la commune : 969 839,04 € à l'investissement et 143 182,85 € reportés en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -68,7 +72,11 @@
       "famille": 6,
       "resume": "Reporte en fonctionnement le résultat 2023 du transport scolaire, soit 6 011,96 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 8
     },
     {
@@ -104,7 +112,11 @@
       "famille": 6,
       "resume": "Accorde une subvention de 40 € au collège Jean Dauzié pour un séjour à Rome, soit 20 € par élève de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 11
     },
     {
@@ -140,7 +152,11 @@
       "famille": 3,
       "resume": "Décide de recruter un agent contractuel comme directeur général des services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 14
     },
     {
@@ -149,7 +165,11 @@
       "famille": 3,
       "resume": "Crée un emploi de collaborateur de cabinet à temps complet au 1er avril 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 15
     },
     {
@@ -194,7 +214,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 19
     }
   ],

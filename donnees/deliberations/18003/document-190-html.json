@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une aide de 500 € par solidarité aux sinistrés de la tempête Alex.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

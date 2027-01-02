@@ -82,7 +82,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -109,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil décide de faire valoir un droit de préférence pour les parcelles C 599 et C275 situées au lieu-dit « Puy de Rambe ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -149,7 +157,11 @@
       "famille": 6,
       "resume": "Le conseil valide les forfaits applicables au camping pour cette saison, compte tenu d'une ouverture tardive à cause de la crise sanitaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 1
     },
     {

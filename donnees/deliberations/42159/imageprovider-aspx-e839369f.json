@@ -114,7 +114,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la saisine du Comité Technique Intercommunal sur toute mesure modifiant l'organisation des services et du travail des agents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

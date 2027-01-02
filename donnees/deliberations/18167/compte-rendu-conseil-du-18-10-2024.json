@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil décide que seuls les contrats individuels souscrits par les agents auprès de prestataires labellisés seront pris en compte, avec une participation de 7 euros brut par agent à compter du 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 3
     },
     {

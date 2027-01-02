@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'approuver le rapport adopté lors de la CLECT du 20 juin 2023 sur les charges transférées à Mond'Arverne Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à contracter un emprunt de 150.000 €, d'une durée de 12 à 15 ans, pour financer les travaux de réhabilitation de l'ancienne Cure, de ses annexes et du parc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021 de la commune, équilibré à 228.475,83 euros en exploitation et 473.123,20 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 7
     }
   ],

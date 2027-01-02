@@ -59,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve pour 2020 les tarifs de la salle polyvalente appliqués aux associations : gratuité lors de la première manifestation, 70 euros pour la deuxième et 130 euros pour la troisième.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

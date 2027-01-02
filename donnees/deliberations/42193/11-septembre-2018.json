@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord de principe à l’implantation d’une antenne relais à Bourbonneau et approuve le bail avec la société ORANGE, d’une durée de 12 ans, pour 2.000€/an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 2
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la mise en place d’un Projet Educatif Territorial (PEDT).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 1
     },
     {

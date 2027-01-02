@@ -105,7 +105,11 @@
       "famille": 5,
       "resume": "Le conseil adopte le principe d'un système de vidéoprotection sur la voie publique pour sécuriser l'église, estimé à 30 000 € TTC, et autorise le maire à demander l'autorisation préfectorale et une subvention de 20 000 € à l'Etat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 8
     }
   ],

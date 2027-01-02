@@ -33,7 +33,11 @@
       "famille": 8,
       "resume": "Le conseil avance la cérémonie du 14 juillet au 13 juillet à 19 heures, à la demande de l'Echo Musical.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 2
     },
     {

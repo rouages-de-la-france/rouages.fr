@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil contracte auprès de la Banque Populaire un prêt relais de 300 000€ sur 2 ans, au taux fixe de 3,89 %, dans l'attente du FCTVA et des subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

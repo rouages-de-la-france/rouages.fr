@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le recours au service d'aide à l'archivage du Centre de Gestion du Puy-de-Dôme, au tarif de 275 € par journée d'intervention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la refacturation à la société BML, ou à son assureur, des frais de nettoyage engagés par la commune, soit 282,00 euros.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

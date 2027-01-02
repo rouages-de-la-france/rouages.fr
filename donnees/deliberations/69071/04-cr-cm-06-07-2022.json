@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le cahier des charges modifié de l'appel à projets pour l'activité bar/restaurant, avec un prix de cession du fonds de 45 000€ et un loyer de 800€ HT/mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

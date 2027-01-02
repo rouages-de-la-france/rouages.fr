@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil vote les indemnités des élus, dont 268,36 € brut pour le conseiller municipal délégué.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

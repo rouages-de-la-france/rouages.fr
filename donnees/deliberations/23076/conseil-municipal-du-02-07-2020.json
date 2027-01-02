@@ -222,7 +222,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'appliquer à compter de la rentrée scolaire 2020 une réduction unique de 10 % sur les prix des repas pour les familles dont 3 enfants ou plus fréquentent le restaurant scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 11
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil rejette la proposition de réunir les deux salles de la salle polyvalente en une seule et décide de conserver 2 salles.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        7,
+        null
+      ],
       "page": 4
     },
     {

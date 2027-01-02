@@ -67,7 +67,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise THERMISERVICES pour remplacer trois chaudières aux logements de l'école, pour 21 570,56 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -98,7 +102,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise VICHY BUREAU pour l'achat d'un ordinateur portable destiné aux services administratifs, pour 1 065,62 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -107,7 +115,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise VICHY BUREAU pour l'achat d'un ordinateur destiné au poste comptabilité, pour 1 245,86 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -161,7 +173,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le nouveau règlement intérieur de la cantine scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -170,7 +186,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le nouveau règlement intérieur de l'accueil de loisirs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 8
     },
     {

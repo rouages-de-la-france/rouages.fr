@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas attribuer de subvention à l’association pour l’exercice 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 6
     },
     {

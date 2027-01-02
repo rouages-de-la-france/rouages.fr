@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la création d'une terrasse sur le domaine public de la place Anglerot, de 3,5 x 4 m, démontée de la Toussaint aux vacances de Pâques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 1
     },
     {

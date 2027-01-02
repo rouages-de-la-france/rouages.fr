@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 200,00 € à l’association Foot en Salle Vivarois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire, pour la durée de son mandat, à recruter en tant que de besoin des agents contractuels pour un accroissement temporaire d’activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +95,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d’agent administratif en « parcours emploi compétences » à compter du 1er octobre 2020, à 26 heures par semaine, pour une durée initiale de 9 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 5
     },
     {
@@ -96,7 +108,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d’un poste de Rédacteur à temps complet pour les missions d’assistance de Direction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 6
     }
   ],

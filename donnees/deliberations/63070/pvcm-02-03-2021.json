@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil rejette un amendement de l'opposition, qui proposait qu'un élu de l'opposition soit associé au choix des candidatures retenues pour les conseils de quartier.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        22,
+        null
+      ],
       "page": 5
     },
     {

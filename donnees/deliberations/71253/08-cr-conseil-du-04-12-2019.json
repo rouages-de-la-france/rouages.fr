@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la fusion des deux écoles en une seule école primaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention au titre de l'appel à projets 2020 du département pour le curage de l'étang.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

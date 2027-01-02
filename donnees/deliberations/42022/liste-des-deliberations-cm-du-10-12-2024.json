@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°5 du budget principal 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d'investissement avant le vote du budget dans la limite du quart des crédits de l'exercice précédent, soit 602 057,06 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 3
     },
     {

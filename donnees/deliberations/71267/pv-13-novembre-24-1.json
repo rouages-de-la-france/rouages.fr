@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la convention de participation et au contrat collectif de prévoyance, avec une garantie de base à adhésion obligatoire à hauteur de 95 % du revenu net des agents, à effet au 1er janvier 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 3,
       "resume": "Le conseil décide de participer financièrement à la cotisation de prévoyance des agents à hauteur de 60%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 1
     },
     {

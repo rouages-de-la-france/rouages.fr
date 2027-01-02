@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2024 de la Section de Murat, avec un résultat de clôture de 28 313,61 en fonctionnement. Le maire sort de la salle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

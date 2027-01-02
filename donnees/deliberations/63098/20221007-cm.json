@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de verser à La Tour d'Auvergne la somme de 750 € par enfant pour les frais de scolarité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     },
     {

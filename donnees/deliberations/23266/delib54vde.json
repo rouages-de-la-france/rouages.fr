@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'accorder une subvention de 10 € à l'école maternelle de Crocq pour l'achat de livres à Noël.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     }
   ],

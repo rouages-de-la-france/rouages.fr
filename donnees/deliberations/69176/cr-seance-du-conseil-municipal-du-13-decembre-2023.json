@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil supprime le poste de 5ème adjoint, réduit à cinq le nombre d'adjoints au maire et fixe en conséquence l'ordre du tableau du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -37,7 +41,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction, en pourcentage de l'indice brut terminal de la fonction publique, à 55 % pour le maire, 15,427 % pour les adjoints et le conseiller délégué 1, 0,00 % pour les conseillers délégués 2 et 3 et 2,500 % pour le conseiller délégué 4, à compter du 18 décembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 3
     },
     {

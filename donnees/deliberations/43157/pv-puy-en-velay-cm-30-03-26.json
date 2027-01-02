@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités à 67,6 % de l'indice brut terminal pour le maire, 22,75 % pour les adjoints et 13,75 % pour 5 conseillers délégués, avec majorations, soit une enveloppe de 17 522,52 € par mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 11
     },
     {

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil choisit des bancs en acier galvanisé pour la Place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil maintient à 9 le nombre d'adjoints au maire après la démission d'un adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil décide que le nouvel adjoint occupera le même rang que le précédent, celui de 4e adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 3 000 € aux victimes du séisme en Turquie et en Syrie par l'intermédiaire du fonds d'action extérieure des collectivités territoriales (FACECO).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -168,7 +180,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention avec l'association MASE et lui attribue 11 000 € pour l'organisation de la course « Ecully Run » du 4 juin 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 24
     },
     {
@@ -177,7 +193,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de quatre ans entre cinq communes pour l'organisation du festival annuel Terre des Mystères, consacré au cirque et à la magie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 26
     },
     {

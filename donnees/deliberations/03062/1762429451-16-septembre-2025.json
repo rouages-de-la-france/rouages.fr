@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'admission en non-valeur de créances d'assainissement irrécouvrables, pour un montant total de 318,31 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {

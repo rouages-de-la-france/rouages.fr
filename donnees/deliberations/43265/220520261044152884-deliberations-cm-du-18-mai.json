@@ -225,7 +225,11 @@
       "famille": 7,
       "resume": "Le conseil choisit le nom de Simone Veil pour l’école publique élémentaire, à l’occasion du centenaire de l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 17,
       "seance": "2026-05-18"
     }

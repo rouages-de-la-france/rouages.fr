@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {

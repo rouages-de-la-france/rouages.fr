@@ -114,7 +114,11 @@
       "famille": 2,
       "resume": "Annule le loyer du mois de juillet 2020 du restaurant Le Marronnier, en raison de sa fermeture pendant le confinement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

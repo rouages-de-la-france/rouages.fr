@@ -177,7 +177,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable à la proposition d'Habitat Dauphinois de vendre les logements du Mussy à leurs locataires, les 15 logements faisant partie du parc locatif social de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

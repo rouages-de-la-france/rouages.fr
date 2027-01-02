@@ -127,7 +127,11 @@
       "famille": 7,
       "resume": "Le conseil valide la prise en charge par la commune de l'étude d'une friche, d'un coût total hors taxes de 32 000 €, avec une participation communale de 4 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

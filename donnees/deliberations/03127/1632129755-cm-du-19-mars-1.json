@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil transfère la compétence équipements sportifs d'intérêt communautaire à la communauté de communes du Pays de Tronçais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

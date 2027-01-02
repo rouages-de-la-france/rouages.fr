@@ -63,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux : taxe d'habitation des résidences secondaires 16.58 %, taxe foncière bâti 34.37 %, taxe foncière non bâti 54.02 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 5
     },
     {

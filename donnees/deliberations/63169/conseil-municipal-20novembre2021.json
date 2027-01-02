@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas faire implanter d'arbre sur la place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 1
     },
     {

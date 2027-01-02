@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil valide les subventions 2020 aux associations, dont 750€ à l'Union Musicale et 503€ à la coopérative scolaire élémentaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +99,11 @@
       "famille": 6,
       "resume": "Le conseil révise de 2000 euros à 200 euros la subvention accordée à l'association de conservation du petit patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 5
     },
     {
@@ -96,7 +112,11 @@
       "famille": 6,
       "resume": "Le conseil valide la création d'une régie de recette pour la participation logistique à la banque alimentaire, de 1€ par famille et par vendredi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 5
     },
     {

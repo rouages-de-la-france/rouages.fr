@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la signature de la proposition de Cher Ingénierie pour l'accompagnement du projet de restaurant intergénérationnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 4
     },
     {

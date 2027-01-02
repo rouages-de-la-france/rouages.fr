@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant de l’architecte pour la somme de 10 796,28 HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de présenter un dossier de demande de subventions (DETR, CRST) pour le bar restaurant multi services Le Saint Romble.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     },
     {

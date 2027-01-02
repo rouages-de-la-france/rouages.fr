@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil choisit la société SEFI pour la parcelle Montezain et retient l'hypothèse 2 de sa proposition, avec la dation d'un T3 d'une valeur de 281 500 € et une soulte de 168 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 4
     },
     {

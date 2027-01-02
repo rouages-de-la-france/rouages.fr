@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur, annexé à la délibération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -105,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'affecter les résultats : l'excédent de fonctionnement de 348 981.15€ est reporté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 14
     },
     {

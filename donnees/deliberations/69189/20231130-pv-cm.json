@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur actualisé du restaurant scolaire, applicable à compter du 1er Décembre 2023, qui précise que les enfants ayant un régime particulier ne peuvent être accueillis, sauf les régimes sans porc/sans viande sur demande écrite des parents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 8
     },
     {

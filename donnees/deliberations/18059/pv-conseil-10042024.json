@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à souscrire auprès du Crédit Agricole un emprunt de 68.000 € sur une durée de 15 ans, au taux fixe de 3,53 %, pour l'acquisition du cabinet médical.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -213,7 +217,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 19
     }
   ],

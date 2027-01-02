@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’organisation de la semaine scolaire qui regroupe les trois heures d’activité périscolaire le vendredi après-midi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

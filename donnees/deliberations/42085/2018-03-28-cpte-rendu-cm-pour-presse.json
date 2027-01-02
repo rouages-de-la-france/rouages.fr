@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil se déclare favorable au retour d'un rythme scolaire à 4 jours par semaine et maintient les horaires actuels : 8h30 – 11h30 et 13h30 – 16h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

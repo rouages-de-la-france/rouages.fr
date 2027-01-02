@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d'une entreprise de 13 900 € HT pour l'installation de panneaux photovoltaïques sur la toiture de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 5
     },
     {

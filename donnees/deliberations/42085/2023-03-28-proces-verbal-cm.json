@@ -168,7 +168,11 @@
       "famille": 2,
       "resume": "La commune va donner son accord à la proposition d'achat par Habitat Métropole d'un terrain à Saint-Just (jardin partagé) pour la réalisation de 5 logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

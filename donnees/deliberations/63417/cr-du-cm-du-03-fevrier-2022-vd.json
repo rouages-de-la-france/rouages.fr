@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil se prononce favorablement sur l’ouverture de crédits d’investissement avant le vote du budget : 45 000,00 pour les immobilisations corporelles et 58 000,00 pour les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 27
     },
     {

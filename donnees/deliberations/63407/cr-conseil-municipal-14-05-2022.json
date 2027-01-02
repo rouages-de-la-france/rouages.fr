@@ -50,7 +50,11 @@
       "famille": 0,
       "resume": "Le conseil opte pour le devis de Futuria à 2262.50 € pour une sonorisation fixe et un vidéo projecteur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 4
     },
     {

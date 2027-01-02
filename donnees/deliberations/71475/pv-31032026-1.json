@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil attribue la majoration de 15% aux élus bénéficiant d’une indemnité, à compter de leur entrée en fonctions et pour toute la durée du mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 5
     },
     {

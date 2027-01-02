@@ -118,7 +118,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°5 au lot gros œuvre étendu de la réhabilitation du Théâtre Théo Argence, pour 7 755,01 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -127,7 +131,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°4 au lot serrurerie, machinerie, menuiserie et équipements scéniques de la réhabilitation du Théâtre Théo Argence.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -271,7 +279,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet d’amplification de la ZFE-m au 1er juillet 2022 et demande à la Métropole de Lyon d’organiser un référendum local.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

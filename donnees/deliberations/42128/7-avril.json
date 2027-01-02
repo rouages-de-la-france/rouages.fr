@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil vote la section d'investissement du budget 2016, équilibrée à 162 888,43 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 1
     },
     {

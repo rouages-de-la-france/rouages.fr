@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Par un vote à bulletins secrets, le conseil est favorable à ce projet dans la limite de 200 000 €, dont 80 000 € pris en charge par la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

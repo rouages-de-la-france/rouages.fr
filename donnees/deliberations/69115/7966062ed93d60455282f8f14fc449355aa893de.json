@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de modification n° 2 du plan local d'urbanisme de la commune de Pommiers.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

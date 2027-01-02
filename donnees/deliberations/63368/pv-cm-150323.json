@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2022, avec des excédents de clôture de 371 646,11 € en fonctionnement et de 274 233,87 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2023 à 1 243 938,11 € en fonctionnement et 1 119 300,95 € en investissement, et autorise des virements de crédits dans la limite de 7,5 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 11 173 € de subventions aux associations pour 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -78,7 +90,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable à la modification n°2 du PLUH de Billom Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 6
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l'achat de chaises pour la salle des fêtes, pour un montant de 2280 € TTC, et prévoit au budget une somme de 20 000 € pour l'éventuel achat d'une grange.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux de 2% : taxe d'habitation 17.41%, taxe foncière bâti 6.03 % et taxe foncière non bâti 27.45 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 2
     },
     {

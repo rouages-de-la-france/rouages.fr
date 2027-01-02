@@ -121,7 +121,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget lotissement 2021, équilibré à 175 755.00 € en exploitation et 142 110.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 5
     },
     {

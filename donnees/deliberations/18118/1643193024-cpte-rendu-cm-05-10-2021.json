@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil municipal crée un poste d'adjoint technique en parcours emploi compétences, de 24 heures par semaine pendant 9 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

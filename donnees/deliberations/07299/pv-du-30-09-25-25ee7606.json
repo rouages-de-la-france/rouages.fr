@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide de n'appliquer aucune des exonérations fiscales prévues pour les communes classées en zone France ruralités revitalisation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

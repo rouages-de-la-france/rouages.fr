@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature d'un bail précaire d'un an renouvelable avec la société « La Marmite chez Vous » pour un local de 24,76 m², au loyer de 30 €/mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 3
     },
     {

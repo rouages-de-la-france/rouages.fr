@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "Le conseil approuve une motion de soutien à l'appel de l'Association des Maires de France en faveur de la liberté locale et du pouvoir d'agir des communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs de buvette et de snack des animations culturelles de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 8
     },
     {

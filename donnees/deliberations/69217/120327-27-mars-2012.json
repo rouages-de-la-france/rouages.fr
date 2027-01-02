@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'inscrire 3000 € au budget de la commune sur une contribution de 18 893,47 € aux charges du SYDER, le solde de 15 893,47 € étant recouvré directement auprès des contribuables par le syndicat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        5
+      ],
       "page": 2
     },
     {

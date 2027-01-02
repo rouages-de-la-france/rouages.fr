@@ -127,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget principal 2012.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 1
     },
     {

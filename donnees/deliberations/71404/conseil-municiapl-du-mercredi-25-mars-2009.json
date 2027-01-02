@@ -159,7 +159,11 @@
       "famille": 7,
       "resume": "Le conseil accepte l'avenant n°2 à la convention avec le centre de loisirs de Givry et limite la participation de la commune à 30 demi-journées, soit 15 jours par enfant et par an, durant les vacances scolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 6
     },
     {

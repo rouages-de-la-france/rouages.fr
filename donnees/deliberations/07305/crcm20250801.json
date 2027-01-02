@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce sur la modification des statuts du SDE 07, qui prend le nom de « Territoire d’Energie Ardèche » et peut recevoir une nouvelle compétence relative à la gestion de la donnée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        1,
+        null,
+        7
+      ],
       "page": 5
     },
     {

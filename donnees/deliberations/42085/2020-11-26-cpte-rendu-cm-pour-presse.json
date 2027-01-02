@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la mise en place du paiement par chèque CESU pour les factures du périscolaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        13,
+        null
+      ],
       "page": 2
     },
     {

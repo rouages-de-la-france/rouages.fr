@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l'achat des logiciels Office 365 Personnel pour le secrétariat de mairie, pour un coût annuel de 69 € ttc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {

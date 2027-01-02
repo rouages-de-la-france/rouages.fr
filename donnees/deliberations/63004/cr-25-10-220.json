@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le principe d'une coupure de l'éclairage public sur toute la commune de 23h00 à 6h00 du matin, avec la possibilité de modifier les plages horaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord au changement des horaires de l'agence postale à compter du 02 novembre 2022, avec une ouverture le lundi matin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        null
+      ],
       "page": 3
     },
     {

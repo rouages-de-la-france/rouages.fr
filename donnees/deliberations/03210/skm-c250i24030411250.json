@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Appelé à donner son avis après l'enquête publique, le conseil se prononce, à bulletin secret, pour le projet de centrale photovoltaïque au sol au lieu-dit La Gagnerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        4,
+        null
+      ],
       "page": 1
     },
     {

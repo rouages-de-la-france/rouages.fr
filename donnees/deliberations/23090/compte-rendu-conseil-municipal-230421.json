@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le transfert de la compétence « mobilité » à la CCCGS, en tant qu'Autorité Organisatrice de la Mobilité (AOM).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour le maintien des horaires de l'école en place : lundis, mardis, jeudis et vendredis, de 9h à 16h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

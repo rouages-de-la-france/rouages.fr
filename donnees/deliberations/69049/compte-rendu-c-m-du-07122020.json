@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil accepte son règlement intérieur, avec une convocation adressée trois jours francs au moins avant la réunion et sans espace d’expression réservé à la minorité, faute de groupe d’opposition.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 1
     },
     {

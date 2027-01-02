@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion de la Communauté de Communes du Clunisois à l'EPAGE du Bassin Versant de la Grosne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 3
     },
     {

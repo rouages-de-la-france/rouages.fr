@@ -207,7 +207,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord pour que les services de la poste mènent, sans coût pour la commune, une étude sur la création d'une agence postale communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 9
     },
     {

@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le contrat de mixité sociale pour la période 2023-2025 et autorise le maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -141,7 +145,11 @@
       "famille": 2,
       "resume": "Le conseil donne un avis favorable à la signature de la convention d’occupation temporaire du domaine public pour l’école maternelle des Brémondières, en vue de l’implantation de panneaux photovoltaïques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

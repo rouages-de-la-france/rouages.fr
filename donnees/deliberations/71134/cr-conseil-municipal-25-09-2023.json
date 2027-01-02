@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'inscription des parcelles forestières 1 à 4 à l'état d'assiette 2023 et sollicite le report du passage en coupe des parcelles 5 à 8.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 8
     }
   ],

@@ -210,7 +210,11 @@
       "famille": 7,
       "resume": "Consulté à bulletin secret sur l’implantation d’un parc éolien à Liernolles et Montcombroux-les-Mines par la société Ferme éolienne de LIERNOLLES MONTCOMBROUX SAS, le conseil n’y est pas favorable : 1 voix pour, 9 contre et 5 bulletins blancs.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        null
+      ],
       "page": 39
     }
   ],

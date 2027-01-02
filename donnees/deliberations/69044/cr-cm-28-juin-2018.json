@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le maintien des tarifs de la restauration collective pour l'année scolaire 2018-2019, de 4,30 € à 4,90 € le repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 15
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le maintien des tarifs des activités périscolaires et de l'accueil de loisirs pour l'année scolaire 2018-2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 16
     },
     {
@@ -132,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil décide l'arrêt définitif des comptes du budget annexe pour l'exercice 2018, ses opérations de clôture et la reprise des résultats au budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        4,
+        null
+      ],
       "page": 22
     }
   ],

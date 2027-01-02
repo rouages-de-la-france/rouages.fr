@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires sur le budget principal, en sections de fonctionnement et d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil désaffecte et déclasse des terrains d’une superficie d’environ 7 500 m², situés entre l’avenue de l’Europe et la rue Louis Aragon, pour les intégrer dans le domaine privé communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        6,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à l’OPAC Saône-et-Loire, à l’euro symbolique, de la parcelle AD numéro 133 en totalité et AD numéro 450 pour partie, soit environ 3500 m², pour un projet de 13 pavillons destinés aux seniors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        6
+      ],
       "page": 6
     },
     {

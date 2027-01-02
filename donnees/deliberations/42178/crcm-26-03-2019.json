@@ -109,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le loyer mensuel de chaque appartement à 410 €, avec la possibilité de louer un garage pour 40 € par mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 6
     }
   ],

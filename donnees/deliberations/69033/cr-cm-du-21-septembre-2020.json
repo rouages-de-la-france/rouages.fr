@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil donne son accord sur le projet de plan de servitudes aéronautiques (PSA) de l’Aérodrome Lyon-Bron.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 5
     },
     {

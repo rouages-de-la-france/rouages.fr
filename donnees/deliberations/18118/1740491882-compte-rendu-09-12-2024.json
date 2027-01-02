@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil municipal fixe les tarifs d'assainissement au 1er janvier 2025 : 3.64 € le m3 et 40 € d'abonnement annuel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil municipal statue sur l'admission en non-valeur de créances irrécouvrables et autorise des virements de crédits de 2 671.65 € au budget principal et de 3 726.43 € au budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        1,
+        null,
+        6
+      ],
       "page": 11
     }
   ],

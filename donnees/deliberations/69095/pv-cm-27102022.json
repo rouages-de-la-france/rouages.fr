@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil décide d'éteindre l'éclairage public tous les jours de 22h à 6h du matin, même le week-end.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        null
+      ],
       "page": 6
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil refuse de facturer la redevance d'assainissement collectif omise pour les années 2020 et 2021.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        10,
+        null
+      ],
       "page": 6
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 9
     },
     {

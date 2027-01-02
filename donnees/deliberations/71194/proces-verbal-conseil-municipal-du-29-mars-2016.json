@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux de 5 % : 10,85 % pour la taxe d'habitation, 19,03 % pour le foncier bâti et 48,98 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de participer au Fonds de Solidarité Logement du Département à hauteur de 0.35 € par habitant, soit 256.90 € pour 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

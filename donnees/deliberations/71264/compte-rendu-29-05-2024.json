@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote 6 000 € de subventions aux associations, dont 3 000 € à Un Ptit Air de Festival, 1 200 € à Castrum Lordo et 600 € à Balad’Café.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {

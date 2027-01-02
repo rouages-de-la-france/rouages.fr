@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une décision modificative du budget communal, qui augmente de 6 800,00 les dépenses et les recettes de fonctionnement et modifie des crédits d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     },
     {

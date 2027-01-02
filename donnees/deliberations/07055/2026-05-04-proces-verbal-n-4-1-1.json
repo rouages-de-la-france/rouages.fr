@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2025 de la commune, dont le résultat cumulé s'établit à -234 947,06 avec les restes à réaliser.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        10
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'affecter l'excédent de fonctionnement 2025, soit 1 156 385,32 €, à la section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        10
+      ],
       "page": 4
     },
     {

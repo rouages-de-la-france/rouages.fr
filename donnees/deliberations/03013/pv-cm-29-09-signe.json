@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2, avec 105 000 € pour un dispositif de sécurité au groupe scolaire Jean Moulin et 94 000 € de plus pour l'énergie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de modification des statuts de la Communauté de Communes du Val d'Ay.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires en fonctionnement et en investissement, avec notamment les recettes de la vente de certificats d'économie d'énergie et de nouvelles subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 2
     },
     {

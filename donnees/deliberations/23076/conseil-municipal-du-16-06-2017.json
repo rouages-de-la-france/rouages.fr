@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Une subvention de 500 € est allouée à l'association Aide à Domicile Evaux-Chambon, un montant de 750 € ayant aussi été proposé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 6
     },
     {

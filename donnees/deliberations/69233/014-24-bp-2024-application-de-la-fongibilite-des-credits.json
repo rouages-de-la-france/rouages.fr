@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à déplacer des crédits d'un chapitre à l'autre du budget, hors dépenses de personnel, dans la limite de 7,5% des dépenses réelles de chaque section.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

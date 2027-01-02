@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte financier unique 2025 du budget principal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte financier unique 2025 du budget annexe de l'assainissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte financier unique 2025 du budget annexe de la régie de production d'électricité photovoltaïque.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {

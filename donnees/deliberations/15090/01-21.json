@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil approuve un devis de 11 297€ HT, avec 80% de subvention du Conseil régional Auvergne-Rhône-Alpes, pour un système de vidéo-protection de l'entrée de l'ancienne et de la nouvelle zone d'activités, de la crèche et de l'A.L.S.H.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

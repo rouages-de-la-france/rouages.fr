@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de centrale photovoltaïque au sol de la société URBA 440 au lieu-dit « les Bassates », sur une surface clôturée de 2,4 ha.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

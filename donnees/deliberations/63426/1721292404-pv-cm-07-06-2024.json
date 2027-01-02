@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil municipal attribue une subvention 2024 de 300€ à la Société de chasse la Saint Hubert.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 3,
       "resume": "Le conseil municipal autorise la création d'un poste d'adjoint technique saisonnier à temps complet de 2 mois, du 10 juin 2024 au 9 août 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 5
     },
     {

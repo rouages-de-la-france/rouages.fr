@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport 2020 sur le prix et la qualité du service public d'assainissement collectif de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport annuel 2020 sur le prix et la qualité du service public d'alimentation en eau potable de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

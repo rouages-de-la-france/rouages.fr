@@ -158,7 +158,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à l’ouverture des commerces neuf dimanches en 2026, et six dimanches pour le secteur automobile.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        5
+      ],
       "page": 41
     },
     {

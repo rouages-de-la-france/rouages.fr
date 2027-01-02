@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1, qui inscrit au budget principal 411 000,00 € pour les constructions et 103 193,93 € pour les autres bâtiments publics.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        8,
+        null
+      ],
       "page": 4
     },
     {

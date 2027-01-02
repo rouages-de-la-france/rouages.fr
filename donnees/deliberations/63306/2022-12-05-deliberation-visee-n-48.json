@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification n°5 des statuts de Mond’Arverne communauté, qui porte sur la gestion et l’animation de 7 médiathèques intercommunales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2024, dont 7 300 € à l'Étoile sportive donziaise et 4 000 € à l'association du site du moulin de Maupertuis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 6
     },
     {

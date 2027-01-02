@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet de réfection de l’église, dont le budget estimatif s’élève à 26 220 € HT, et autorise le maire à solliciter une subvention auprès du Conseil Régional.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

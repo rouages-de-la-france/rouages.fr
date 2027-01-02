@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil valide la nouvelle dénomination de la voie desservant le lieudit Les Goberelles, appelée auparavant Impasse des Goberelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil décide de ne pas présenter d'offre de participation au capital de la société de projet dédiée au parc éolien sur la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 9
     }
   ],

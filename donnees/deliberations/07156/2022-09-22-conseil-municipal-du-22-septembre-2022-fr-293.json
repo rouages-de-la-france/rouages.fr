@@ -77,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 5 396,75 € pour le voyage scolaire 2023 de l'école de Meyras.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

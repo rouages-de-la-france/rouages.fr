@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil donne au maire l'autorisation permanente d'agir en justice pour défendre les intérêts de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        4
+      ],
       "page": 2
     },
     {

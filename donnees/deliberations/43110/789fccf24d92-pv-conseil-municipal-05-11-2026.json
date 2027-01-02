@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil valide l'implantation de la cellule sanitaire de la salle polyvalente selon le projet n°2, vers le local du club du 3ème âge, et charge le maire d'engager les démarches nécessaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable sur le pacte de gouvernance de la Communauté de communes Brioude Sud Auvergne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

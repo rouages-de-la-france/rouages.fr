@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'agent de maîtrise et un poste de technicien à 50% au pôle Éducation-Jeunesse, dont un seul sera pourvu selon le grade de l'agent retenu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil institue la taxe d'aménagement au taux de 5% sur l'ensemble du territoire communal.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 15
     },
     {
@@ -141,7 +149,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à une servitude de sur-inondation sur les terrains agricoles situés en amont des futurs barrages écrêteurs de crue de la Turdine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 19
     },
     {

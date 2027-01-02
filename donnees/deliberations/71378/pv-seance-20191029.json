@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le projet d'éclairage public impasse des buis, avec un système d'allumage au passage des riverains et une contribution de la commune arrondie à 6700 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 9
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil autorise l'ATD à transmettre au SYDESL certaines données de consommation électrique et le maire à signer un avenant en ce sens à la convention d'adhésion à l'ATD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 10
     },
     {

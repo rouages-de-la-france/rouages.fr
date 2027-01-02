@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la demande de sous-traitance de l'entreprise ORONA, qui confie à l'entreprise M2A la pose de l'ascenseur de la nouvelle mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     },
     {

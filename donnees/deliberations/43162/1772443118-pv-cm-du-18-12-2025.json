@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le Projet Scientifique et Culturel de la commune, document obligatoire pour tout musée de France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'adhésion à cette association pour un montant de 20 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        2
+      ],
       "page": 3
     },
     {

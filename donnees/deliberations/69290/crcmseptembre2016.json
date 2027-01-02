@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition du local commercial situé 40 rue George Sand, au prix de 190 000 € auquel s'ajoutent les frais d'agence de 9 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        2,
+        null
+      ],
       "page": 5
     },
     {

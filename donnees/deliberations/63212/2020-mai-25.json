@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de quatre postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire dans plusieurs domaines, dont le marché de réhabilitation de la mairie, les contrats d'assurance, les régies comptables et les concessions dans les cimetières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de cinq commissions municipales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -69,7 +81,11 @@
       "famille": 4,
       "resume": "Le conseil accepte la création de cinq postes de conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -78,7 +94,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 7
     }
   ],

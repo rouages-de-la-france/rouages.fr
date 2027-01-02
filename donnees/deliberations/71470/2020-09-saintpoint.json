@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer 150 € de subvention à l'association ETAP, qui demandait 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     },
     {

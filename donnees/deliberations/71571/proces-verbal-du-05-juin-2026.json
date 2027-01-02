@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la garderie périscolaire à compter du 1er septembre 2026 : 3€ le forfait matin, 4,50 € le forfait soir et 1,50 € de 16h45 à 17h15 uniquement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

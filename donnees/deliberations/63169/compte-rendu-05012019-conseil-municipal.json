@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve des travaux estimés à 3 400 € HT, confiés au SIEG, et fixe la participation de la commune à 1 700,24 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        2,
+        null
+      ],
       "page": 3
     }
   ],

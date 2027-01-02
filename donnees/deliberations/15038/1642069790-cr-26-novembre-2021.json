@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil prolonge jusqu'à la fin de l'année scolaire le contrat de 11h hebdomadaires de l'agent chargé de l'accompagnement à la cantine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -150,7 +154,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite un fonds de concours de la communauté de communes, à hauteur de 50 %, pour l'achat d'un panneau d'informations lumineux de 14 860 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

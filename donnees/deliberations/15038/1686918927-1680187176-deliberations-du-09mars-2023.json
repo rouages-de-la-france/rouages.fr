@@ -75,7 +75,11 @@
       "famille": 2,
       "resume": "Le conseil accepte une augmentation de 150 € sur le bail commercial de la boulangerie de Marchal, le loyer du logement étant maintenu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5,
       "seance": "2022-12-20"
     },
@@ -95,7 +99,11 @@
       "famille": 2,
       "resume": "Le conseil annule la clause de restriction d'activité de cinq ans du bail de la boulangerie de Marchal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5,
       "seance": "2022-12-20"
     },
@@ -119,7 +127,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        7,
+        null
+      ],
       "page": 6,
       "seance": "2022-12-20"
     },

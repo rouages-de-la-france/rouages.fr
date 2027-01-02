@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de créer une régie pour l'encaissement des recettes au Centre d'Expression Culturelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le renouvellement du partenariat avec la SPA de Lyon et du Sud Est pour la stérilisation des chats errants dans les lieux publics, du 1er janvier 2026 au 31 décembre 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -87,7 +91,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi non permanent d'adjoint d'animation à temps non complet, pour faire face à un accroissement temporaire d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -96,7 +104,11 @@
       "famille": 3,
       "resume": "Le conseil maintient pour 2025 la prestation d'action sociale complémentaire des agents, sous forme de « carte cadeau ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 7
     },
     {

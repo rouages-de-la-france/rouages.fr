@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil approuve ce contrat avec l’État, qui précise les moyens que la commune s’engage à mobiliser pour atteindre les objectifs de production de logements sociaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil transfère 150 000 euros du chapitre 21 au chapitre 23 du budget principal et annule un titre de 2015 du budget assainissement pour rembourser 11 500 euros à un aménageur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 20
     },
     {

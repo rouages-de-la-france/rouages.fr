@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur deux créances irrécouvrables de 148.80 € (restaurant scolaire) et de 45 € (encart publicitaire).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

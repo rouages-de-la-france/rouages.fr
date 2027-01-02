@@ -123,7 +123,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à signer la convention sur l'utilisation de la vidéoprotection urbaine au centre opérationnel départemental de la préfecture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        4,
+        null
+      ],
       "page": 7
     },
     {

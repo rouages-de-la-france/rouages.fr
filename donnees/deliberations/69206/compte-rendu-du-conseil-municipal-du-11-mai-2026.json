@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention entre le Département du Rhône et la commune pour les travaux d’aménagement de la RD 20.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 12
     },
     {

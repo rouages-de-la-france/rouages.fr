@@ -100,7 +100,11 @@
       "famille": 0,
       "resume": "Le conseil commande à l'agence Cher Ingénierie des Territoires une étude pour l'aménagement de l'entrée de bourg Route de Saint-Amand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

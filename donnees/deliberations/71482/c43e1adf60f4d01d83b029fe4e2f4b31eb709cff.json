@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil vote les tarifs 2012 : part fixe de 55 € pour l'eau et de 40 € pour l'assainissement, eau de 1 à 300 m3 à 1.46 €/m3, eaux usées à 0.73 € le m3, enlèvement de compteur inchangé à 70 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {

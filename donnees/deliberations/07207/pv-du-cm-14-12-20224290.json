@@ -69,7 +69,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le tableau des effectifs, mis à jour après la création de deux emplois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 4
     },
     {

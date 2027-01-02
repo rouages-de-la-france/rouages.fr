@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention de 1 000 € au Comité des Fêtes de Montret pour l'année 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 10
     },
     {

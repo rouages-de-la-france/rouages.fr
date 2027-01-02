@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte la délégation de l'article 1.2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil adopte la délégation de l'article 1.13.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

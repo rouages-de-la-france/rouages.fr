@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis de l’entreprise CMB, de 15 650,00 € HT, pour le désamiantage d’une maison avant sa déconstruction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 3, qui vire 120 000,00 entre opérations de construction et 10 300,00 du personnel non titulaire aux charges exceptionnelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

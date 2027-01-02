@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le projet d’un parc photovoltaïque, constitutif d’une déclaration de projet emportant la mise en compatibilité du PLUi et d’une déclaration d’intention encadrée par le Code de l’Environnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

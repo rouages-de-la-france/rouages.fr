@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis d'une entreprise pour la rénovation de la toiture de l'atelier municipal, pour un montant de 6 430,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

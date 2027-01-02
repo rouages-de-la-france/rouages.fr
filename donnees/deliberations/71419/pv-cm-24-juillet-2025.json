@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'installation d'un dispositif de vidéoprotection sur les principaux axes de circulation et édifices publics du centre-bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2025 les taux communaux : 36,41 % pour la taxe foncière sur les propriétés bâties, 26,83 % pour les propriétés non bâties et 9,78 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil refuse de mettre un local municipal à disposition de Sougy Informatique pour une période d'observation jusqu'au 31/12/2025.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        6,
+        null
+      ],
       "page": 6
     },
     {

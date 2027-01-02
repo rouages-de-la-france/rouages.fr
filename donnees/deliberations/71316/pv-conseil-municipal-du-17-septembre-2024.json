@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Approuve le devis d’une entreprise, de 8 400 € TTC, et décide de réaliser les travaux sur la partie basse du chemin de la Chure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

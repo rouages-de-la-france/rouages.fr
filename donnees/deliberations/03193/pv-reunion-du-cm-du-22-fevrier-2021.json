@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la création d'une unité de méthanisation au lieu-dit les Contamines et demande une vigilance particulière sur le risque de pollution de la nappe phréatique de la rivière Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

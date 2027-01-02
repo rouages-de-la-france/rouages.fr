@@ -86,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de participation aux frais de scolarité d'un enfant en classe ULIS, soit 1009.65 € ttc pour l'année 2022-2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 2
     },
     {

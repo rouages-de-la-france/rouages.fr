@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 150 € aux délégués départementaux de l'Éducation nationale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 4
     },
     {

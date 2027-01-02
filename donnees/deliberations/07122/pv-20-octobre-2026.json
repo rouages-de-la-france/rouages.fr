@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la transformation du crédit-relais de 280 000 € en prêt amortissable sur 15 ans auprès de la Caisse d'Épargne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n° 2, qui augmente certaines dépenses de fonctionnement (fluides, carburants, personnel, charges financières) et régularise l'amortissement d'anciens travaux d'adduction d'eau et d'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -87,7 +95,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention d'intervention musicale pour les classes de CE1 et CE2, soit 15 séances d'une heure pour un coût total de 1 460 €, dont une participation communale de 730 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 5
     },
     {

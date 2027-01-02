@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention tripartite entre Doizieux, la Terrasse-sur-Dorlay et l'Inspection Académique sur l'organisation scolaire des deux communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

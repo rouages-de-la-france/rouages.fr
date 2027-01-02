@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil s’oppose au retour au taux maximal des indemnités d’adjoints, fixé à 9,05 % en janvier 2021.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        7,
+        null
+      ],
       "page": 3
     }
   ],

@@ -25,7 +25,11 @@
       "famille": 7,
       "resume": "Le conseil refuse de valider l'estimation de la nouvelle cantine, 431 000 € HT, et demande une nouvelle esquisse plus traditionnelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1,
       "seance": "2020-01-31"
     },
@@ -395,7 +399,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce contre le nouveau projet de cantine de 360 000 € HT et demande à l'architecte un projet en maçonnerie traditionnelle ou en modulaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        9,
+        null
+      ],
       "page": 12,
       "seance": "2020-07-28"
     },
@@ -425,7 +433,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour une construction de la cantine en maçonnerie traditionnelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 14,
       "seance": "2020-10-09"
     },

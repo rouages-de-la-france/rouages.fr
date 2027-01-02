@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil valide la création de deux comités municipaux, consacrés respectivement aux Mouroux et au bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

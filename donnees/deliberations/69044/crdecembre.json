@@ -73,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accorde le versement d'une subvention de 300 € à l'association U.N.C.A.F.N.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 18
     },
     {

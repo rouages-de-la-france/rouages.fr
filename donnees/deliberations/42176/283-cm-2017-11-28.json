@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil décide de revenir à la semaine de 4 jours à la rentrée de 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 7
     },
     {

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'installation d'un dispositif de vidéoprotection sur la commune, autorise le lancement d'une consultation des entreprises et dit que les crédits seront prévus au budget primitif 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 7
     },
     {
@@ -105,7 +109,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'adhésion des agents retraités de la collectivité au comité national d'action sociale, à renouveler chaque année par écrit, dans la limite de 5 années à compter de la prise de retraite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 23
     }
   ],

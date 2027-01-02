@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil valide la demande de subvention au Département pour la réfection de la toiture, estimée à 13 990.50 € HT, soit 16 788.60 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

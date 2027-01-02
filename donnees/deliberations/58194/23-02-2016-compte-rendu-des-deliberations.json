@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le choix de la société OGF comme délégataire du crématorium et autorise le maire à signer le contrat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        6,
+        null
+      ],
       "page": 33
     },
     {
@@ -217,7 +221,11 @@
       "famille": 2,
       "resume": "Le conseil approuve deux conventions, l’une gratuite pour le quai de la Jonction, l’autre de 2 ans pour l’ancienne piscine, à 886,08 € par an.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        7
+      ],
       "page": 44
     },
     {
@@ -342,7 +350,11 @@
       "famille": 6,
       "resume": "Le conseil accorde 4 000 € à BAC FM et 4 000 € à NEVERS FM pour 2016.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        7
+      ],
       "page": 56
     },
     {

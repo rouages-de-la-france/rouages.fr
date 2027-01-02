@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil rejette l'amendement du groupe Unis pour Mions qui demandait 2 questions orales par élu.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        26,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil rejette l'amendement du groupe Unis pour Mions qui demandait une page réservée à l'opposition dans le Mag et 20 lignes par semaine par groupe sur le site internet de la ville.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        30,
+        null
+      ],
       "page": 3
     },
     {

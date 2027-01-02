@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        50,
+        null,
+        2
+      ],
       "page": 20
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n°3 de l'exercice 2021 du budget principal, avec 3 000 000,00 en dépenses et en recettes d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        13
+      ],
       "page": 23
     },
     {
@@ -123,7 +131,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        12,
+        null
+      ],
       "page": 33
     },
     {
@@ -204,7 +216,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement à la régie du Palais des Congrès et des Expositions d'une participation financière de 500 000 € au titre de l'exercice 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        11
+      ],
       "page": 39
     },
     {

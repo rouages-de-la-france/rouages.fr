@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2020 de la commune, d'un montant total de 3 786 547,48 €, dont 1 993 994,08 € en fonctionnement et 1 792 553,40 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {

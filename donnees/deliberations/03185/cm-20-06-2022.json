@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2021 du budget principal, avec un résultat cumulé de 4 145 406,80 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        3
+      ],
       "page": 37
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget supplémentaire 2022 du budget principal, équilibré à 17 350 790,27 € en investissement et 4 536 221,80 € en fonctionnement, et porte l'autorisation d'emprunt à 5 056 110,05 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        3
+      ],
       "page": 48
     },
     {
@@ -312,7 +320,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la création de la police municipale et adopte le tableau des effectifs permanents qui en découle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        3,
+        null
+      ],
       "page": 113
     },
     {

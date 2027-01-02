@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les conditions de transfert en pleine propriété au Grand Chalon des terrains restants des ZAE les Grandes Terres à Oslon et les Plantes à Saint-Loup Géanges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 11
     },
     {

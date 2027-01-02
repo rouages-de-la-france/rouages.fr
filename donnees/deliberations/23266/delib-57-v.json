@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les devis du SIVOM pour 4 citernes souples, d'un coût de 27 023,00 € HT, et demande 10 809,20 € à la DETR 2027 et 10 809,20 € au Fonds vert.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     }
   ],

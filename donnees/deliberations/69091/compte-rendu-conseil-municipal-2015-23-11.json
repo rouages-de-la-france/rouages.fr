@@ -85,7 +85,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord à la cession à titre gratuit des détachements de parcelles au profit de la Métropole de Lyon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -116,7 +120,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les termes du PEDT et autorise le maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -143,7 +151,11 @@
       "famille": 3,
       "resume": "Le conseil décide de créer 11 postes dans le cadre du dispositif des emplois d'avenir et autorise le maire à signer les contrats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -161,7 +173,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les montants des vacations applicables à compter du 1er décembre 2015 et autorise le maire à signer les lettres d'engagement des vacataires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -170,7 +186,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création des emplois nécessaires au recrutement d'agents non titulaires dans le cadre des accroissements temporaires d'activités et saisonniers pour l'année 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -179,7 +199,11 @@
       "famille": 3,
       "resume": "Le conseil décide la modification du tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 4
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -78,7 +82,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le principe et le projet de convention de mise en commun du personnel de police municipale de Vernaison et Charly, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 12
     },
     {
@@ -114,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision budgétaire modificative n° 01 du budget principal 2021, qui équilibre la section de fonctionnement à 5 248 434,30 euros et la section d’investissement à 2 188 010,69 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 16
     },
     {
@@ -141,7 +153,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 19
     },
     {

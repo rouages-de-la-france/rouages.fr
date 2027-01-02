@@ -536,7 +536,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs 2023 des services publics communaux, applicables à compter du 1er janvier 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        12,
+        null
+      ],
       "page": 64
     },
     {

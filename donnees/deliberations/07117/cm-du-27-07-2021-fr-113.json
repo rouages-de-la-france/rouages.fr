@@ -69,7 +69,11 @@
       "famille": 8,
       "resume": "Le conseil soutient la demande de retrait des dispositions envisagées par le gouvernement, qui augmenteraient la contribution des 14 000 communes forestières au financement de l’Office National des Forêts et supprimeraient 500 emplois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

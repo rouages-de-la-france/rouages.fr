@@ -168,7 +168,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 du budget principal, dont un complément de 70 000 euros pour l'îlot Ferrier et de 93 000 euros pour le théâtre de verdure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 35
     },
     {
@@ -177,7 +181,11 @@
       "famille": 6,
       "resume": "Le conseil révise l'autorisation de programme du réaménagement de l'îlot Ferrier, d'un montant de 1 132 114,36, et ses crédits de paiement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 36
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 10
     },
     {
@@ -87,7 +95,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 13
     },
     {
@@ -96,7 +108,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 14
     },
     {
@@ -105,7 +121,37 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
+      "page": 14
+    },
+    {
+      "numero": "7-DCM 07-04-2026-037",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "unanimite",
+      "voix": [
+        25,
+        null,
+        4
+      ],
+      "page": 14
+    },
+    {
+      "numero": "7-DCM 07-04-2026-037",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 14
     },
     {
@@ -123,25 +169,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
-      "page": 14
-    },
-    {
-      "numero": "7-DCM 07-04-2026-037",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "unanimite",
-      "voix": null,
-      "page": 14
-    },
-    {
-      "numero": "7-DCM 07-04-2026-037",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 15
     },
     {
@@ -159,7 +191,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 15
     },
     {
@@ -168,7 +204,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 15
     },
     {
@@ -177,7 +217,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 16
     },
     {
@@ -186,7 +230,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 16
     },
     {

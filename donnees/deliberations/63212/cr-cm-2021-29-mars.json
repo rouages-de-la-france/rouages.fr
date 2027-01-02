@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021, équilibré à 1 377 793.52 € en fonctionnement et à 1 319 961.90 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {

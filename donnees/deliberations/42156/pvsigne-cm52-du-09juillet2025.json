@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le lancement d'une étude préalable estimée à 9 100,00 € HT et sollicite une subvention de 4 550,00 € auprès de la Banque des Territoires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 9
     },
     {

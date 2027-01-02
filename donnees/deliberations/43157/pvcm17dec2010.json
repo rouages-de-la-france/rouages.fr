@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        6
+      ],
       "page": 1
     },
     {
@@ -109,7 +113,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -292,7 +300,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -449,7 +461,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        7
+      ],
       "page": 5
     },
     {

@@ -168,7 +168,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention présentée par GRDF pour le renforcement du réseau de gaz dans le secteur de La Guerche, lié à une unité de méthanisation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

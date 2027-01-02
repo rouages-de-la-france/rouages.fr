@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 50 € à l'association « LACIM » pour 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -109,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 50 € à l'association « Lycéen en cœur 71 » pour 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -118,7 +126,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'application du régime forestier à la parcelle communale B 258, d'une surface de 6 ha 603, au lieu-dit La Tête Au Marechal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

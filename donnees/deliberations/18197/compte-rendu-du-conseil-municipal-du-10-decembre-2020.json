@@ -87,7 +87,11 @@
       "famille": 5,
       "resume": "Le conseil approuve les propositions d'ouvertures dominicales des commerces pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil valide la révision des tarifs, applicables au 1er janvier 2021, et au 1er septembre 2021 pour les écoles d'arts et de musique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {

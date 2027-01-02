@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une ouverture dominicale supplémentaire des commerces le 30 novembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        7
+      ],
       "page": 8
     },
     {

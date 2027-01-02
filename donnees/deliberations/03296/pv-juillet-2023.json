@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -64,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la deuxième demande de modification du plan d'épandage d'un élevage de porcs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

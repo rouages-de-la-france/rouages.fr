@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la limitation de vitesse à 30km/h dans toute l'agglomération, matérialisée par des panneaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 1
     },
     {

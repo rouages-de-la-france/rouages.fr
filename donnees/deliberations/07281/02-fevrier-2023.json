@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire le pouvoir d'intenter au nom de la commune les actions en justice, de la défendre, de se constituer partie civile, d'interjeter appel et de transiger avec les tiers dans la limite de 1.000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à signer la convention de veille et de stratégie foncière entre la commune, la CCRC et EPORA.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention 2016 de 320 € au Club des Aînés de la Plaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -114,7 +122,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts du Syndicat Tout'enBus : à compter du 1er janvier 2016, les communes membres participent à hauteur de un euro par habitant et par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -141,7 +153,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le classement dans le domaine public communal, à l'euro symbolique, du bac de rétention du lotissement Le Valleton 2 appartenant à ADIS SA HLM ; les espaces communs restent la propriété d'ADIS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

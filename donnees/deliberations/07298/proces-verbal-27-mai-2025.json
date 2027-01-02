@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la maire à signer la convention de partenariat avec le Souvenir Français et alloue une subvention de 50 Euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 4
     },
     {

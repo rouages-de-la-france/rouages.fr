@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil décide de régulariser l'emprise de trois chemins ruraux, en acquérant les nouvelles emprises et en rétrocédant les anciennes aux riverains, après une enquête publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -73,7 +81,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -82,7 +94,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        8,
+        9,
+        null
+      ],
       "page": 4
     },
     {

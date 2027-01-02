@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1 080 euros au Tennis Club de Régny pour la saison 2023-2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     },
     {

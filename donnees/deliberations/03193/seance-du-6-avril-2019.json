@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux par rapport à 2018 et les fixe à 22,38 % pour la taxe d'habitation, 11,96 % pour le foncier bâti et 34,17 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 3
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'affectation du résultat de fonctionnement 2024 du budget communal, soit 22 517,63 €, au compte 1068.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 5
     },
     {
@@ -91,7 +95,11 @@
       "famille": 5,
       "resume": "Le conseil accepte la convention avec Andrézieux-Bouthéon pour l'entraînement au bâton et aux générateurs d'aérosols incapacitants ou lacrymogènes des agents de police municipale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 17
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif et le compte de gestion 2024, avec un excédent de 30 061.53 € en investissement et de 1 199 798.76 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget principal 2025, sans emprunt et sans augmentation des taux, équilibré à 3 850 000 € en fonctionnement et à 2 300 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 3
     },
     {

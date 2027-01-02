@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil retient l'hypothèse n°1 : l'accueil périscolaire serait ouvert une semaine en février, une semaine en avril et trois semaines en été.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

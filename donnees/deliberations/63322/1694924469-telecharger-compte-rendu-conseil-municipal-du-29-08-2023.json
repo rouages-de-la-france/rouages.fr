@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil fixe un tarif de location de la salle des fêtes pour les associations et amicales extérieures à la commune : 120.00 € un jour de semaine et 150.00 € un jour de fin de semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

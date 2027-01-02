@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 25 septembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 1,
       "seance": "2023-11-20"
     },

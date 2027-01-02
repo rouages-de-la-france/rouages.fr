@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer la convention pour le versement, en une seule fois, d'une subvention de 32 000 € à l'association Musicale de Fourchambault.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 7
     },
     {

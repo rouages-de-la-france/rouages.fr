@@ -117,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une participation de 2 528€ à l'étude d'un réseau d'eau potable pour le village de Nijnié Sélitché, en Ukraine, d'un coût global de 70 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

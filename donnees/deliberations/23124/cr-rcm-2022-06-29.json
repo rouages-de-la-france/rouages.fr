@@ -96,7 +96,11 @@
       "famille": 4,
       "resume": "Le conseil décide qu'à compter du 1er juillet 2022, la publication des actes se fera sous forme électronique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {

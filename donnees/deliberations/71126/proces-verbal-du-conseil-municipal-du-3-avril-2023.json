@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la signature d'une convention avec la commune de Charnay les Mâcon pour l'accueil de loisirs, moyennant une participation communale de 5 € par enfant et par jour pendant les vacances scolaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

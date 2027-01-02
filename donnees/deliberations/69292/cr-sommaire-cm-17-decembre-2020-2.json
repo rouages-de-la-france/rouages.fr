@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil rejette un amendement qui proposait une réduction de 20% sur les tarifs de publicité dans le magazine « le Sathonard » pour les commerçants et artisans de la commune.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        22,
+        null
+      ],
       "page": 3
     },
     {
@@ -105,7 +109,11 @@
       "famille": 4,
       "resume": "Le conseil rejette un amendement à l’article 3, sur la fréquence des posts Facebook réservés aux conseillers n’appartenant pas à la majorité municipale.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        22,
+        null
+      ],
       "page": 13
     },
     {

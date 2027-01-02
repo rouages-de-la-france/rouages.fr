@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil répartit les subventions d’action sociale pour un total de 3400, dont 800 à l’ADMR, 800 aux Familles rurales, 300 au Resto du cœur, 300 à la Croix Rouge et 300 au Secours catholique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 200 € à l’association Esox Lucius, pour ses 20 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 5
     },
     {

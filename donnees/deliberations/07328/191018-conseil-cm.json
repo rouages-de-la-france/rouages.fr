@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le virement de 4 400 € sur le compte 64 (salaires du personnel), pour compenser des remplacements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

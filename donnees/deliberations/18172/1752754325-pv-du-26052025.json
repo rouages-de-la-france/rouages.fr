@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les statuts modifiés de la Communauté de Communes Cœur de France, qui ajoutent la création, l'aménagement et la gestion du centre de santé de Charenton du Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2017 ; le budget général est équilibré à 608 287,67 € en fonctionnement et à 649 146,06 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil retient l'offre de la SCP ADAGE pour la numérotation métrique des voies, pour un montant de 5 000,00 € ht.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 3
     },
     {

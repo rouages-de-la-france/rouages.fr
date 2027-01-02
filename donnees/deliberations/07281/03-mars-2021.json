@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020, conforme au compte de gestion du même exercice.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021, équilibré à 9 024 197 euros en fonctionnement et à 5 925 149 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 6
     },
     {

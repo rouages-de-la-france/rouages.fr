@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil adhère à l’offre de chèques-cadeaux locaux pour les 7 employés communaux, à raison de 100€ par employé, attribués à l’occasion de Noël, et proposera au CST 40% de la prime pouvoir d’achat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        6
+      ],
       "page": 2
     },
     {

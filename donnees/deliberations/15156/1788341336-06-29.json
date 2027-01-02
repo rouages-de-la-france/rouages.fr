@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil vote pour la mise en vente d'une maison communale et demande à la visiter pour en fixer le prix de vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        6,
+        null
+      ],
       "page": 3
     },
     {

@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil donne un avis défavorable au projet de création d'un SIVOM regroupant les communes de Chastreix, Egliseneuve d'Entraigues, Picherande, Saint-Donat et Saint-Genés-Champespe.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        null
+      ],
       "page": 2
     },
     {

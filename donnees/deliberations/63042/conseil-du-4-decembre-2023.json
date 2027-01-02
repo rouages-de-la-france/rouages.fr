@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les modifications au budget principal 2023 et adopte la décision modificative n° 1 - 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 39
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les projets de travaux programmés pour 2024 (économies d’énergie des bâtiments communaux, salle citoyenne, terrains de tennis) et autorise le maire à solliciter les subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 41
     },
     {

@@ -28,7 +28,7 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 166.33 euros pour le fermage 2020 de 9 HA 36 (section Fontlade Hussamat) par l'EARL de la Pruneyre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 1
     },
     {
@@ -50,7 +50,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -59,7 +63,7 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 2
     },
     {
@@ -103,7 +107,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -138,7 +146,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -147,7 +159,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -156,7 +172,7 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 2
     },
     {
@@ -165,7 +181,7 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 147.85 euros pour le fermage 2020 de 8 HA 32 (section Fontlade Hussamat) par le GAEC des Gentianes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 2
     },
     {
@@ -187,7 +203,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -196,7 +216,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 79.79 euros pour le fermage 2020 de 4 HA 49 (section la Coussoneyre) par l'EARL de Mouty.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -218,7 +242,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 319.86 euros pour le fermage 2020 de 18 HA (section la Masse) par le GAEC de Rimat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -227,7 +255,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette pour le fermage 2020 des sections la Masse, la Petite Masse, Chauvet, Hussamat Fontlade et Vigier par une EARL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -271,7 +303,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 572.37 euros pour le fermage 2020 de 32 HA 21 (sections la Morangie, Meynial et Prat Soutre) par l'EARL de la Morangie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -293,7 +329,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à émettre un titre de recette de 177.70 euros pour le fermage 2020 de 10 HA (section Courlande) par la Coopérative d'animation pastorale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 4
     },
     {

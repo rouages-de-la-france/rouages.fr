@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la proposition du crédit agricole de céder à la commune son bâtiment pour 85.000 €, avec une prise en charge de 50 % des travaux, 35.000 € au maximum, et le maintien du distributeur de billets pendant 5 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

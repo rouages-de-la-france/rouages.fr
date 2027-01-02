@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché d'une entreprise de Job, d'un montant de 128 408.90 € HT, pour raccorder au réseau d'eau potable les hameaux de Tressiche et Chanet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

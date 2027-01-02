@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2023 du budget principal, qui concorde avec le compte administratif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 7
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 950 000 € du résultat de fonctionnement 2023 à l'investissement et reporte 1 573 822,64 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 13
     },
     {
@@ -150,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil accorde la garantie de la commune, à hauteur de 58 % soit 2 001 000 €, pour un prêt de 3 450 000 € du Toit Forézien destiné à la rénovation d'un immeuble de 50 logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 25
     },
     {
@@ -159,7 +171,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs, avec notamment la création de postes d'adjoint d'animation, d'adjoint technique et de technicien et la suppression d'un poste d'agent de maîtrise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 26
     },
     {

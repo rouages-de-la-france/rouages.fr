@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "À compter du 1er janvier 2022, l'eau est facturée 1,25 € le m³ jusqu'à 300 m³ et 1,10 € au-delà, avec un abonnement de 150 € par an, et l'assainissement collectif 1,60 € le m³, avec un abonnement de 33 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

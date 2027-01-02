@@ -168,7 +168,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        3
+      ],
       "page": 2
     },
     {

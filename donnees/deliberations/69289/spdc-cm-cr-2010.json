@@ -145,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2010 de l’eau, équilibré à 491 660,68 € en exploitation et 1 210 439,47 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 11,
       "seance": "2010-04-01"
     },
@@ -155,7 +159,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2010 de l’assainissement, équilibré à 392 098,02 € en exploitation et 922 580,13 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 11,
       "seance": "2010-04-01"
     },
@@ -225,7 +233,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet de stockage de déchets inertes, sous réserve d’un contrôle complémentaire par la DREAL avec un rapport annuel adressé en Mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 14,
       "seance": "2010-04-01"
     },

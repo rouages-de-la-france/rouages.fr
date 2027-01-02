@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de 701 921,32 € et autorise les demandes d'aide à l'Etat, au Conseil Départemental et à l'union européenne (FEDER).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget supplémentaire 2025 du budget annexe, de 21 456,40 € en fonctionnement et 118 647,38 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 9
     },
     {
@@ -105,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil intègre au budget principal le résultat de 21 456,40 € du budget annexe des bâtiments locatifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 10
     }
   ],

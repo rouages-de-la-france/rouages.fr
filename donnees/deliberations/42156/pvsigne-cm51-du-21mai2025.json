@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil valide la convention entre la CoPLER, l'ASAJ et les communes pour le poste d'Accompagnatrice d'Initiatives Jeunesses, les communes finançant 40% du reste à charge au prorata du nombre d'habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {

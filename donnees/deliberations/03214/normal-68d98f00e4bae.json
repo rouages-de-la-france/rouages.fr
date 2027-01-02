@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil donne un avis favorable à une participation de 230 € au Fonds de Solidarité Logement pour 2025, en complément des 100 € déjà versés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 2
     },
     {

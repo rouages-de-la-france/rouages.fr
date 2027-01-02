@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil accepte la révision des statuts de la Communauté de Communes du Clunisois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

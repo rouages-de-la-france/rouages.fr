@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet actualisé de la maison d’assistantes maternelles, estimé à 417 010,00 € HT, et sollicite les aides de l’État et du département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 6
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature avec l’EPF-Smaf Auvergne de la mise à disposition gratuite des parcelles AB n° 87 et 88 pour la maison d’assistantes maternelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 7
     },
     {
@@ -132,7 +140,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable au projet de parc photovoltaïque au sol de la société Luxel au lieu-dit « Les Marais ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 8
     }
   ],

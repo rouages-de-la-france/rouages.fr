@@ -105,7 +105,11 @@
       "famille": 8,
       "resume": "Le conseil décide de nommer la salle de sport « Salle de sport des Promenades ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "Le conseil décide de laisser le club de gym reprendre ses activités à la salle des fêtes le soir à partir de 19 heures, avec une convention sur la désinfection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 4
     }
   ],

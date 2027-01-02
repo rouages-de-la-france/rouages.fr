@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide de transférer au SDE la compétence des infrastructures de recharge pour véhicules électriques et hybrides rechargeables (IRVE).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 2
     },
     {

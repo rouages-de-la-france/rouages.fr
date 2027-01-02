@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve 5 ouvertures dominicales des commerces en 2027 : les 17 janvier, 14 mars, 13 juin, 12 septembre et 17 octobre.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

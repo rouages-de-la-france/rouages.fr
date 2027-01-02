@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, avec l’ajout d’une possibilité de consulter exceptionnellement les dossiers en dehors des heures ouvrables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {

@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil porte la participation à la mutuelle santé des agents à 20.00 € par mois et par agent, avec 5.00 € supplémentaires par enfant à charge.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "Le conseil porte la participation à la prévoyance des agents à 30.00 € par mois et par agent, à compter du 1er mars 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

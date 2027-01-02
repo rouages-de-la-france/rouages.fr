@@ -150,7 +150,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le projet de règlement du cimetière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 9
     },
     {

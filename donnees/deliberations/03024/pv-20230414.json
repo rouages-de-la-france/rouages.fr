@@ -118,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le forfait de raccordement à l'assainissement collectif à 45 € et la redevance de consommation à 1.40 € par m3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        null
+      ],
       "page": 5
     },
     {

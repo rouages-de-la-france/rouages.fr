@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la souscription d’un emprunt de 500 000 € au taux de 3,60 % sur 20 ans auprès du Crédit Agricole, pour rembourser un prêt court terme et financer les études du projet d’espace culturel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 1
     },
     {

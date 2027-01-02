@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis d'une entreprise pour le passage en leds de l'école, d'un montant de 11 484,76 € HT, soit 13 781,71 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

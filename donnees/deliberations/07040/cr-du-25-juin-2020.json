@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil valide le huis clos de la séance, en raison des mesures sanitaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

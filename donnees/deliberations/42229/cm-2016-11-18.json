@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification de l'article 2 des statuts de la communauté, qui prend en compte les transferts de compétences de la loi NOTRe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {

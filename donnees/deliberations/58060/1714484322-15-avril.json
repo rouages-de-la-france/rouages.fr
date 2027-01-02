@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil porte les taux 2024 à 34,12 % pour la taxe foncière bâti, 28,12 % pour la taxe foncière non bâti et 17,41 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        0,
+        null
+      ],
       "page": 3
     },
     {

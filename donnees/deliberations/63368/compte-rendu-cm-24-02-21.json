@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2020 de la commune, avec un excédent de fonctionnement de 548 821.74 €, un déficit d'investissement de 143 586.32 € et un résultat cumulé excédentaire de 405 235.42 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

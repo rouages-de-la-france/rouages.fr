@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser 60 € au Comité d’Entraide du Roannais, qui a distribué 2 colis à 1 famille de Pradines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 3 000 € à l’association « Petits Sabots et Grandes Oreilles » pour l’aménagement d’un terrain, versée sous condition d’obtention des autorisations d’urbanisme et de réalisation des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -114,7 +122,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 7
     },
     {

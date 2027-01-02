@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide d’adhérer à l’agence départementale d’ingénierie territoriale à compter de l’année 2026, avec une cotisation annuelle de 0,2 € HT par habitant.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 8,
       "resume": "Le conseil sollicite l’ADIT pour assurer la fonction de délégué à la protection des données, par une convention d’un an renouvelable, pour une cotisation annuelle de 440 € HT.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 4
     },
     {

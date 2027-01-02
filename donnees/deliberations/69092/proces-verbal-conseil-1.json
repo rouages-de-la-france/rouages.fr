@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les taux des indemnités du maire (55 %) et des adjoints (22 %) et en actualise les montants à la suite de la revalorisation du point d’indice.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        2,
+        null
+      ],
       "page": 12
     },
     {

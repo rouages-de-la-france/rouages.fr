@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché d’une entreprise, de 211 387.22 € TTC, pour le lot 1 « Maçonnerie Gros Œuvre » de la halle couverte du centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché de l’entreprise CHARPENTERIE DES BOIS NOIRS, de 85 303.20 € TTC, pour le lot 2 « Charpente Couverture » de la halle couverte du centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -87,7 +95,11 @@
       "famille": 8,
       "resume": "Le conseil émet un vœu pour la réouverture de la section ferroviaire « Boën – Thiers » afin de rétablir la continuité entre Lyon, Saint Etienne, Thiers et Clermont Ferrand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

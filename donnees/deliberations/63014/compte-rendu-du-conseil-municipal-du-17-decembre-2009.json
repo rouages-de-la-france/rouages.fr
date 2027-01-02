@@ -15,7 +15,7 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°04 relative au budget Commune portant sur la régularisation de comptes insuffisamment dotés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 1
     },
     {
@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget assainissement 2010.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs des concessions cimetières, columbarium et taxes funéraires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 6
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs des droits de place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 6
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs pour les manifestations culturelles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -69,7 +85,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs applicables pour le Musée de la Vigne et du Vin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -78,7 +98,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le droit de place des taxis pour l’année 2010.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -87,7 +111,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les taux des taxes pour l’année 2010 : taxe d’habitation 10,90 %, foncier bâti 16,21 % et foncier non bâti 67,09 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -96,7 +124,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le Maire à signer les contrats d’emprunts de l’année 2010 dans la limite de 2 130 642 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 7
     },
     {
@@ -105,7 +137,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le Maire à signer la convention d’ouverture de ligne de trésorerie destinée à faire face à un besoin ponctuel et éventuel de disponibilités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 7
     },
     {
@@ -114,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la redevance assainissement de l’exercice 2010, fixée à 0,78 euros le m3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 8
     },
     {
@@ -150,7 +190,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’instauration de l’abattement pour les personnes handicapées et invalides, avec effet à compter du 1er janvier 2011.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -213,7 +257,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente de la parcelle de terrain rue des Varennes, cadastrée BW 66.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 10
     },
     {

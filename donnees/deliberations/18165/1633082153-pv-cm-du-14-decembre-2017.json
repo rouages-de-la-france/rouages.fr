@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention d’entretien des poteaux incendie avec VEOLIA, pour 1 040,00 € HT par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "Le conseil change la date d’ouverture de la pêche, fixée au 1er week-end d’avril.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -105,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil adopte une nouvelle dénomination du cimetière : cimetière A pour l’ancien et cimetière B pour le nouveau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -186,7 +198,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le contrat Enfance Jeunesse avec la CAF pour 2017-2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 11
     }
   ],

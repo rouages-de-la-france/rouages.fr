@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les redevances du SPANC applicables au 1er mars 2024, dont le diagnostic de l’existant et le contrôle de bon fonctionnement à 95 € au lieu de 85 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {

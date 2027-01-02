@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -78,7 +82,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente au centre de radiologie du parking attenant, d'une contenance de 87 m², pour 21 750 €, les frais de notaire étant à la charge de l'acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 7
     },
     {
@@ -150,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil adopte par chapitre la décision modificative n°2 du budget annexe assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 14
     },
     {
@@ -159,7 +171,11 @@
       "famille": 6,
       "resume": "Le conseil adopte par chapitre la décision modificative n°2 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 14
     }
   ],

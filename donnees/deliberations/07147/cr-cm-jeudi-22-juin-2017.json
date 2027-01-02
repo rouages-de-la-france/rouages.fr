@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable à la fusion, au 1er janvier 2018, des syndicats Ardèche Claire, Beaume Drobie et Chassezac.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

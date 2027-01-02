@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide d'approuver le projet de modification n°1 du PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

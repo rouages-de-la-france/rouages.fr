@@ -1,0 +1,38 @@
+{
+  "id": "conseil-municipal-du-24-04-2023",
+  "url": "https://www.latour-de-carol.fr/app/download/35392196/Conseil+Municipal+du+24-04-2023.pdf",
+  "sha256": "adc5b26899f9e0183e6df828abbaca6675b6fe32bbf786e264de502df59247b1",
+  "nature": "proces-verbal",
+  "seance": "2023-04-24",
+  "lu": "2027-01-02",
+  "modele": "session",
+  "cout": 0,
+  "pages": 2,
+  "deliberations": [
+    {
+      "numero": "1",
+      "objet": "PLAN D’ACTION D’URGENCE ET DE RESPONSABILITÉ FACE A LA SÈCHERESSE : APPROBATION DE LA CHARTE D’ENGAGEMENT MUNICIPALE",
+      "famille": 7,
+      "resume": "Le conseil approuve la charte d'engagement municipale d'économies d'eau face à la sécheresse.",
+      "resultat": "unanimite",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "",
+      "objet": "LE TRAIN JAUNE EST UNE SOLUTION DE TRANSPORT DURABLE FACE AU DEFI DU CHANGEMENT CLIMATIQUE : APPUI DE L'ACTION DE LA RÉGION EN FAVEUR DE L'AMELIORATION DE LA QUALITE DE SERVICE DU TRAIN JAUNE",
+      "famille": 7,
+      "resume": "Le conseil demande à l'État et à la SNCF une exploitation adaptée et des investissements pour le Train Jaune.",
+      "resultat": "adoptee",
+      "voix": [
+        8,
+        1,
+        1
+      ],
+      "page": 2
+    }
+  ],
+  "ecartes": [
+    "2 : numéro absent de la lecture de Tesseract, retiré"
+  ]
+}

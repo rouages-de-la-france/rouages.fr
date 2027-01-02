@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la nouvelle organisation du temps de travail du secrétariat de mairie, à 35 heures sur 4,5 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les nouveaux horaires d'ouverture de la mairie à partir du 1er mars 2022 : lundi et vendredi de 10h00 à 12h00, mercredi de 16h à 18h30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     },
     {

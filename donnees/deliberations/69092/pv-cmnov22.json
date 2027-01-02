@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités de fonction à 55 % de l’indice brut 1027 pour le maire et 22 % pour chacun des huit adjoints, avec revalorisation automatique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil majore de 15 % les indemnités du maire et des adjoints, la commune étant chef-lieu de canton.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 7
     },
     {

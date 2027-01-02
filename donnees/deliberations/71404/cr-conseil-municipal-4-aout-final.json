@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avant-projet définitif de la médiathèque, d'un montant de 328 302,00 € HT, et son plan de financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     },
     {

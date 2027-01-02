@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil nomme « Place de l'Escapade » la nouvelle place de la rue Frappier Saint Martin, après une enquête auprès des habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {

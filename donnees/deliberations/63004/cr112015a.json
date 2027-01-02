@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil refuse le périmètre proposé par le préfet et demande une communauté regroupant les cantons de Saint-Éloy-les-Mines et de Saint-Georges-de-Mons, ouverte aux communes limitrophes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 2
     },
     {

@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec l'Office National des Forêts une convention de mandat de facturation, conclue à titre gracieux, pour les coupes de bois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

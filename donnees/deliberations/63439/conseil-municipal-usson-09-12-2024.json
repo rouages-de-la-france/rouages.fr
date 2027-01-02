@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Après consultation de la population, le conseil demande un contrôle de l'exposition aux champs électromagnétiques après l'installation de l'antenne mobile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

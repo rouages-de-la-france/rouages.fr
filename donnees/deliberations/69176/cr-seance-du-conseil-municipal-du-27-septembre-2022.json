@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget 2022, qui ajoute 252 585.00 € en dépenses et en recettes de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'instaurer un taux majoré de la taxe d'aménagement de 8,3 % pour les secteurs des zones UB, UC et des OAP de la Piat, des Littes, des Terreaux et de la Combe, et y maintient les exonérations existantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -69,7 +77,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'ajouter la voie « Allée du Château Brun » à la liste des voies privées du tableau de classement des voies communales et adopte le tableau modifié.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -114,7 +126,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention avec la Ligue pour le parcours Form City et approuve la répartition des coûts : 2 000 € en 2022, 500 € en 2023 et 500 € en 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 14
     }
   ],

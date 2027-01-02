@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet de zone à faibles émissions clermontoise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 5
     },
     {

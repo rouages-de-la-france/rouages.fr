@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste de 28 heures hebdomadaires à compter du 1er octobre 2020 pour le secrétariat, qui remplace un poste jusque-là à 35 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, avec un délai de 48 heures pour les questions orales et un complément à l'article 2 proposé par la Préfecture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil attribue 1 500 € à l'association Union Arbresloise pour un spectacle et 1 230 € à l'association OCTAVA pour un concert de jazz.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 27
     },
     {
@@ -177,7 +181,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce sur le projet de schéma de mutualisation 2015-2020 du Pays de l'Arbresle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 30
     },
     {

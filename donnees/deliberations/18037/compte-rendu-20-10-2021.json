@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du Crédit Agricole Centre Loire un prêt de 600 000 € sur 25 ans, au taux fixe de 0.78%, pour les travaux du centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

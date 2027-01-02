@@ -33,7 +33,11 @@
       "famille": 8,
       "resume": "Le conseil apporte son soutien à l'équipe de La Gazette Thiers Ambert et demande à la direction du Groupe Centre France de suspendre sa décision de suppression, d'ouvrir un dialogue et d'étudier des alternatives.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 9
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°3 du budget annexe Périls, avec des crédits supplémentaires de 1 000,00 euros pour le péril du 11 rue Pâtural Puy et de 20 200,00 euros pour celui du 8 rue Alexandre Dumas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 12
     },
     {
@@ -100,7 +108,11 @@
       "famille": 0,
       "resume": "Le conseil approuve quatre avenants au marché de réhabilitation du centre d'art : 950,00 euros HT pour le lot 2, 3 216,00 euros HT pour le lot 7, 4 707,11 euros HT pour le lot 13 et 496,00 euros HT pour le lot 14.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 15
     },
     {

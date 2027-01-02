@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux de 3% pour 2025 : 40,12 % pour la taxe foncière sur le bâti, 57,32 % sur le non bâti et 10,27% pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2025 de la commune, équilibré à 1 003 571 € en fonctionnement et à 660 159.99 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2025 du Centre de Vie Cœur du Bourg, équilibré à 292 367 € en fonctionnement et à 523 390.68 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        6
+      ],
       "page": 3
     },
     {

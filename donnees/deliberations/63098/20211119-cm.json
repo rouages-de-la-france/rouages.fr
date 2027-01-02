@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la société Randogs à poser un conteneur de stockage pour la saison hivernale uniquement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 2
     },
     {

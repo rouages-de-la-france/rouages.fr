@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation au camp de ski à 495 euros pour un habitant de Genas et à 620 euros pour un habitant hors Genas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 23
     },
     {
@@ -177,7 +185,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°5 du budget principal, qui augmente de 46 899 € les recettes de fonctionnement, bascule 50 000 € de crédits d'études sur la réhabilitation de la crèche les P'tites Quenottes et réduit de 600 000 € les recettes de ventes de terrains.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 33
     },
     {

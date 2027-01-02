@@ -91,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil municipal accorde à la société de Chasse de Chastreix le droit de chasse sur les terrains, les bois et les pâtures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 4
     },
     {

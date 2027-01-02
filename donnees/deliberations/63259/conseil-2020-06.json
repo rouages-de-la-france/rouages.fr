@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil vote l’augmentation de la taxe d’assainissement, de 0,90 € à 1,25 € par m3, pour équilibrer le budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

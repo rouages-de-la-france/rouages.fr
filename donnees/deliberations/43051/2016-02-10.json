@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'inscrire au budget 2016, au compte 6232 « Fêtes et cérémonies », les frais de déplacement, de réception et de présents énumérés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le programme de voirie 2016, d'un coût de 279 900 € HT, et sollicite la DETR à hauteur de 111 960,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -64,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le programme de rénovation de bâtiments communaux, d'un coût de 63 468 € HT, et sollicite la DETR à hauteur de 22 213,80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -100,7 +112,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la convention de 3 ans (2016-2018) avec le cabinet Bac Conseils pour le suivi des délégations de l'eau potable et de l'assainissement collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 4
     },
     {

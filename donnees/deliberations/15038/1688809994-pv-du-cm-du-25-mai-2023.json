@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil vote les taux d'imposition 2023, inchangés par rapport à 2022 : 38.15 % pour la taxe foncière bâtie, 125.49 % pour la taxe foncière non bâtie et 18.46 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 3
     },
     {

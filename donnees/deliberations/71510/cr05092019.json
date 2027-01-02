@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de renouvellement du réseau d'assainissement Rue de la Basse Ville, qui prévoit 24 branchements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -109,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 91 € au club Intergénération pour l'organisation des jeux interclubs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 3
     },
     {

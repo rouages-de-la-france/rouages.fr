@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve sur le principe l'acquisition d'une borne de recharge pour vélo électrique fournie par la Communauté de Communes, l'installation étant à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention pour les travaux de réparation du mur de soutènement du chemin de Ste-Marguerite, effondré à cause des pluies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

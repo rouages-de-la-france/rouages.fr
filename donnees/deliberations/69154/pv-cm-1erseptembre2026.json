@@ -136,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1 500,00 € à l'association Les Amis du Tilleul, sur présentation des factures de transport.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        6
+      ],
       "page": 4
     },
     {

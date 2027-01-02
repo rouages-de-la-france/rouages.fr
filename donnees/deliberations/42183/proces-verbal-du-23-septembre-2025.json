@@ -141,7 +141,11 @@
       "famille": 8,
       "resume": "Le conseil adopte un vœu de soutien aux salariés d'ENGIE Home Services et demande au Gouvernement d'intervenir auprès de la direction d'ENGIE afin que la décision de cession soit reconsidérée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 10
     },
     {

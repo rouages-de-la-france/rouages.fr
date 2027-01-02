@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "La proposition d’organiser une journée de ramassage des déchets dans la nature est renvoyée à un prochain conseil.",
       "resultat": "retiree",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        6
+      ],
       "page": 5
     },
     {

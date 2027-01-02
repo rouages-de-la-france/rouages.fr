@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "La commune souscrit 27 actions de 50 €, soit 1 350 €, de la société CEVIDORÉES, qui installe et exploite des centrales d’énergie renouvelable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil est favorable au transfert de la compétence mobilité à la Communauté de communes Beaujolais Pierres Dorées et à la modification de ses statuts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

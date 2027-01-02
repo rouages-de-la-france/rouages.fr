@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’avenant n°3 à la convention de mutualisation avec la CoPLER, qui modifie les modalités de facturation, dont 80 % du coût du service de l’ADS à la charge des communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 5
     },
     {

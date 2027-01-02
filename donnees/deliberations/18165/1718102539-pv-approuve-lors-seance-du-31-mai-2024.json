@@ -150,7 +150,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 du budget eau, équilibré à 402 966.30 € en investissement et 134 054.43 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 du budget assainissement, équilibré à 255 041.31 € en investissement et 113 658.75 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -168,7 +176,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 du budget principal, équilibré à 2 201 764.19 € en investissement et 1 214 230.00 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

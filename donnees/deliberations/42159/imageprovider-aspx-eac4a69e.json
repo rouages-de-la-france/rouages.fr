@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient le tarif de l'eau à 1.12 € le m3 et l'abonnement à 52 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil maintient le tarif de l'assainissement à 1.25 € le m3 et l'abonnement à 25 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 1
     },
     {

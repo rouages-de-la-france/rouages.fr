@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer la somme de 66.97 € pour la course cycliste d'Achères organisée par l'UFOLEP.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

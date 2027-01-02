@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet d'implantation d'un parc éolien sur la commune de Glénic présenté par la SARL Boralex Les Bruyères.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 1
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du lundi 17 juin 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1,
       "seance": "2024-10-01"
     },
@@ -25,7 +29,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à solliciter une subvention auprès de la Région Auvergne-Rhône-Alpes pour étendre la vidéoprotection aux abords de l'école des Sources, pour un coût prévisionnel de 13 361,47€ HT (16 033,76€ TTC).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 6,
       "seance": "2024-06-17"
     },

@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil augmente de 2 % les tarifs de la cantine scolaire au 1er septembre 2022, soit 4.54 € pour les enfants et 5.71 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil modifie les tarifs de la salle polyvalente : une seule gratuité pour les associations de la commune, et de 450 € à 1 200 € pour les entreprises, comités d'entreprises et séminaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +86,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 7
     },
     {

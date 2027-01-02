@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil autorise la signature de la convention territoriale globale (Ctg) 2023/2027 avec la Caisse d’Allocations familiales de la Loire et Loire Forez agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

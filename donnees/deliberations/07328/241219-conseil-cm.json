@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote l'assujettissement à la TVA du budget Assainissement à partir de 2025 et convient de baisser la taxe assainissement de 1.48 à 1.33 (moins 10%).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 2
     },
     {

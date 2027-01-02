@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil décide que l'éclairage public sera interrompu la nuit de 23h00 à 6h00, dès que les horloges astronomiques seront installées, et charge le maire de prendre les arrêtés d'application.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

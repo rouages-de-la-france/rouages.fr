@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la nouvelle grille tarifaire des salles municipales à compter du 1er octobre 2026, avec un dépôt de garantie principal porté de 500 € à 1 000 € pour l'Espace Louise Labé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 4
     },
     {

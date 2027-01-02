@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil municipal autorise le maire à déposer les demandes d'autorisation pour le changement de destination d'un logement de fonction rue Marcel Pagnol, aux fins d'installation du service de Police Municipale.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 4
     }
   ],

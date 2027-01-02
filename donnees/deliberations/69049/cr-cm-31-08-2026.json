@@ -141,7 +141,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une aide exceptionnelle de 2 000 € au Service départemental d'incendie et de secours de la Gironde, pour l'achat et le renouvellement de matériel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 10
     },
     {

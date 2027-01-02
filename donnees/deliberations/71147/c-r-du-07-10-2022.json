@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer les documents nécessaires à des travaux d'eaux pluviales au hameau de Mont, sur un devis d'EUROVIA de 1 883,95 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4
     },
     {

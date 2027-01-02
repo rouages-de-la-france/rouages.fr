@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Consultés sur l’intervention technique de la société VSB, porteur du projet éolien sur la commune, les conseillers se partagent à égalité de voix et, avec la prépondérance de la voix du maire, il est décidé que la société interviendrait en amont du prochain conseil municipal en décembre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        5,
+        null
+      ],
       "page": 3
     }
   ],

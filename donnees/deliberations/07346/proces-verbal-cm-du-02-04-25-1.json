@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2024 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        6,
+        null
+      ],
       "page": 10
     },
     {
@@ -100,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2025 du budget principal, équilibré à 5 783 586.37 € en fonctionnement et 4 876 883.18 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 29
     },
     {
@@ -127,7 +135,11 @@
       "famille": 6,
       "resume": "Le conseil maintient en 2025 les taux d'imposition de 2024 : taxe d'habitation 10,08 %, foncier bâti 33,08 %, foncier non bâti 67,28 %.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 31
     },
     {
@@ -208,7 +220,11 @@
       "famille": 3,
       "resume": "Le conseil décide de supprimer un poste de gardien-brigadier à temps complet et de créer un poste d'attaché à temps complet au 3 avril 2025, et approuve le tableau des effectifs modifié.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 43
     },
     {
@@ -217,7 +233,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de deux postes pour les saisons estivales pour le port et la piscine municipale et autorise le recrutement chaque année de 2 agents contractuels.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 45
     }
   ],

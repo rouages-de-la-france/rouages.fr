@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une nouvelle grille tarifaire de la PFAC, à 30 euros ou 10 euros par m² de surface habitable créée selon les travaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

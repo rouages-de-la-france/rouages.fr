@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la mise à jour du Plan Communal de Sauvegarde, créé en 2019 et mis à jour une première fois en 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de coopération 2026-2027 avec l'Ecole d'Enseignement Artistique Sud Morvan Bazois et l'Etablissement Public de Coopération Culturelle RESO, pour l'accès à la culture et la pratique artistique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

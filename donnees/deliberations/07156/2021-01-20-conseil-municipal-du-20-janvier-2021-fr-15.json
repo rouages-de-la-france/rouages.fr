@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 500 € par mois le loyer du bar-restaurant l'Alambic, au lieu de 600 € logement compris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil établit le plan de financement des demandes de subventions pour la rénovation énergétique de la mairie, dont le coût est de 19 172,37 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

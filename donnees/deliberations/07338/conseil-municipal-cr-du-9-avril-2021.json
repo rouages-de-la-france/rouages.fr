@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 du Budget Lotissement, de 65 280 € en fonctionnement et de 252 919,34 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 12
     },
     {

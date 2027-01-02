@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve les comptes de gestion 2016 du budget principal et des budgets annexes « Usines-relais » et « Ateliers artisanaux ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -73,7 +77,11 @@
       "famille": 0,
       "resume": "Le conseil municipal approuve la prolongation jusqu'au 31 décembre 2017 du contrat de gestion du centre équestre avec l'UCPA SPORTS LOISIRS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        3,
+        null
+      ],
       "page": 7
     },
     {
@@ -82,7 +90,11 @@
       "famille": 0,
       "resume": "Le conseil municipal approuve le principe de la délégation du centre équestre sous la forme d'un affermage de six ans et autorise le maire à lancer la publicité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        3,
+        null
+      ],
       "page": 7
     },
     {

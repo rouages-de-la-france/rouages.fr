@@ -177,7 +177,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une augmentation de 1 % des taux : 20.07 pour la taxe d'habitation, 11.23 pour la taxe foncière bâti, 31.52 pour la taxe foncière non bâti et 21.03 pour la cotisation foncière des entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 8
     },
     {
@@ -186,7 +190,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif principal 2018, équilibré à 305 300.00 € en investissement et à 1 375 043.35 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 9
     },
     {

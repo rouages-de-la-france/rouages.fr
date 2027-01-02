@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil charge le centre de gestion de négocier un contrat de groupe d’assurance des risques statutaires et se réserve la faculté d’y adhérer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis défavorable au projet de parc de 4 éoliennes sur la commune de Bransat.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        7,
+        null
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil supprime le poste de conseiller délégué aux affaires scolaires, dont le titulaire a été nommé adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -96,7 +104,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les actions de sensibilisation à la préservation des puits de captage, d'un coût de 4 000 € TTC, dont 1 600 € à la charge de la commune, et sollicite l'aide de l'Agence de l'Eau Loire-Bretagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -141,7 +153,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avenant au règlement de la garderie, qui réserve celle-ci aux enfants dont les deux parents travaillent et prévoit une amende forfaitaire de 15 € en cas de retards répétés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 12
     },
     {
@@ -150,7 +166,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la souscription auprès du SIEL de l'option « bâtiments neufs et réhabilitations » du SAGE, avec un forfait de 4 jours à 320 € par jour proposé pour le projet de l'Espace Lumière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 12
     },
     {
@@ -159,7 +179,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention au département au titre de l'enveloppe territorialisée pour une nouvelle salle de sports, et son plan de financement de 1 682 000 €, dont 504 600 € attendus du département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 13
     }
   ],

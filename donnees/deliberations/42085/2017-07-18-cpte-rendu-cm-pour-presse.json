@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs de l'accueil périscolaire, selon le quotient familial : de 0.83 à 1.34 euro en ponctuel et de 0.70 à 1.13 euro une semaine à l'avance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1,
       "seance": "2017-07-18"
     },

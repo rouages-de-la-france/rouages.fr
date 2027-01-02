@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux d’imposition 2023 : 39,01 % pour la taxe foncière sur les propriétés bâties, 87,75 % pour les propriétés non bâties et 21,02 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        2,
+        null
+      ],
       "page": 10
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2023 relatif aux locations d’immeubles, équilibré à 56 492,79 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        5,
+        null
+      ],
       "page": 13
     },
     {
@@ -114,7 +122,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2023 relatif à l’assainissement, équilibré à 352 077 ,40 € en fonctionnement et à 773 416,67 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        3,
+        null
+      ],
       "page": 14
     },
     {
@@ -123,7 +135,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2023 relatif à la Z.A.C., équilibré à 36 424 € en fonctionnement et 906 961,77 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        5,
+        null
+      ],
       "page": 14
     },
     {
@@ -177,7 +193,11 @@
       "famille": 2,
       "resume": "Le conseil approuve les tarifs de location des salles de l’Ardéchoise (250 euros pour les habitants de la commune, 350 euros hors commune) et du Petit Boulodrome (150 euros et 250 euros).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        2,
+        null
+      ],
       "page": 18
     },
     {
@@ -186,7 +206,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement d’occupation des salles communales et la charte d’engagements réciproques relative à la sobriété énergétique qui lui est annexée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        2,
+        null
+      ],
       "page": 19
     }
   ],

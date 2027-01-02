@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil institue la taxe sur la vacance des locaux d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

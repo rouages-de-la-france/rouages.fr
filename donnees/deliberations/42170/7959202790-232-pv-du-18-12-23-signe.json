@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente à la SARL Ymo Shalito, au prix de 120 000 € net vendeur, de l'immeuble situé 327 Montée de la Source, que le service des domaines estime à 193 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente à la SARL Ymo Shalito, au prix de 85 000 € net vendeur, de l'immeuble situé 42 Montée de la Source, que le service des domaines estime à 160 000 € ; la commune conserve environ 75 m² de la parcelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

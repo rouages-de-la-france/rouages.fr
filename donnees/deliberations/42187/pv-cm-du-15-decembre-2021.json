@@ -376,7 +376,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à l'ouverture des commerces de détail sept dimanches en 2022 et des commerces automobiles cinq dimanches.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        3,
+        null
+      ],
       "page": 67
     },
     {

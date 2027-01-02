@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil fixe à 150 euros, versés annuellement, le remboursement aux deux agents techniques des frais de téléphone occasionnés par le service.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 4
     },
     {

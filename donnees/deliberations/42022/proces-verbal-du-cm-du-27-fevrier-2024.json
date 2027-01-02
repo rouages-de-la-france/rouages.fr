@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la convention qui permet aux agents de police municipale de s’entraîner au stand de tir d’Andrézieux-Bouthéon, à 150 € par créneau horaire réparti entre trois collectivités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 6
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la nouvelle convention, prévue pour 9 années, par laquelle la société installe à ses frais 8 nouvelles sucettes, dont une face est réservée à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 10
     },
     {

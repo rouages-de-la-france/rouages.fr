@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil modifie la liste des emplois ouvrant droit à l’attribution d’une concession de logement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        8
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        8
+      ],
       "page": 4
     },
     {

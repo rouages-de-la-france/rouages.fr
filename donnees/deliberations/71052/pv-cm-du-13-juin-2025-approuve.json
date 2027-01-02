@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'effectuer les démarches nécessaires afin de créer le poste de secrétaire général de mairie et autorise le maire à effectuer le recrutement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -82,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la convention de partenariat avec l'Epicerie Sociale de Tournus, pour une durée de 1 an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

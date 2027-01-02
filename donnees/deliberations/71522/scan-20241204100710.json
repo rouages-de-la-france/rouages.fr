@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil refuse l'admission en non-valeur de recettes d'un montant de 3 146,47 €, pour poursuivre les mesures de recouvrement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        14,
+        null
+      ],
       "page": 1
     },
     {

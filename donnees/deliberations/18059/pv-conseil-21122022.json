@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil est favorable à une participation de 100,00 € par collégien, sur la base de 12 collégiens, pour un voyage scolaire en Italie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     },
     {

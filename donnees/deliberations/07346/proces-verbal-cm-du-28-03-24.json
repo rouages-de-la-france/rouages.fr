@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2023 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        6,
+        null
+      ],
       "page": 9
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2023 du budget annexe « Port ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        6
+      ],
       "page": 9
     },
     {

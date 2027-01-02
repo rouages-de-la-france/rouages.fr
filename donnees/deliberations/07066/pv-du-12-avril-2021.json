@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2021 à 30,98 % pour la taxe foncière sur le bâti et à 66,29 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 7
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2020 : 119 320,05 € en investissement et 395 439,17 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 8
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil révise l'autorisation de programme de la maison de santé, dont le total de 3 500 000 € est réparti sur 2020, 2021 et 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 9
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 de la commune, équilibré à 2 663 729,20 € en fonctionnement et à 3 579 673,30 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 11
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 50 € à l'association du secours populaire de Brioude.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 2
     },
     {

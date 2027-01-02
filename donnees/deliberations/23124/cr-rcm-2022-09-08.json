@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'acheter, au prix de 100 000€ par le biais de l'EPF, une maison d'habitation cadastrée section AD n° 143, d'une superficie de 2606 m², pour aider l'installation de nouveaux commerçants dans le centre-bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {

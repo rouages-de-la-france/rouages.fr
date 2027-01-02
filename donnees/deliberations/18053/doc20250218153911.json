@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil opte pour la proposition commerciale d'une entreprise : tracteur tondeuse iseki TXG24 à 19 700,00 € HT soit 23 640,00 € TTC, avec reprise de la tondeuse communale à 3 334,00 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 1
     },
     {

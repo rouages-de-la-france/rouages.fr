@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de 746 885,00 € et autorise les demandes de subvention auprès de l'Etat (261 409,75 €), de la Région Centre-Val de Loire (203 392,25 €) et du Département du Cher (132 706,00 €).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        1,
+        null
+      ],
       "page": 10
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil modifie la délibération du 7 mars 2023 pour que la vente de l'immeuble 36 rue Camille Méraut soit effectuée au profit de la société de l'acquéreur, au prix net vendeur de 45 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        1,
+        null
+      ],
       "page": 11
     },
     {

@@ -24,7 +24,11 @@
       "famille": 8,
       "resume": "Le conseil apporte son soutien pour porter les intérêts de la commune auprès de la COR : installations de la rue de l’Hospice, extension de la Zone d’Activité sur les terrains du Pavillon et énergies renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

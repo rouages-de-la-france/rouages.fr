@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve les ouvertures dominicales des 14 janvier, 1er et 29 septembre, 1er, 8, 15, 22 et 29 décembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        null
+      ],
       "page": 1
     }
   ],

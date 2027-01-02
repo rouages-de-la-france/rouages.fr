@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'abandon de créances anciennes de la commune, généralement des factures d'eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

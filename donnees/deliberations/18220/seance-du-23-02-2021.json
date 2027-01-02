@@ -87,7 +87,11 @@
       "famille": 3,
       "resume": "Le conseil décide de ne pas participer aux dépenses de mutuelle des agents et propose de couvrir à hauteur de 60% leur contrat de prévoyance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

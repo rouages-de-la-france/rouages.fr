@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative du budget communal, pour un montant total de fonctionnement de 42 041 €, avec un virement de 5 500 € à la section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

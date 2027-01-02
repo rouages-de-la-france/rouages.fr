@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil municipal accepte le devis de KOESIO pour l'acquisition d'un nouveau copieur pour un montant de 3 170,00 € HT avec l'installation, soit 3 804,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {

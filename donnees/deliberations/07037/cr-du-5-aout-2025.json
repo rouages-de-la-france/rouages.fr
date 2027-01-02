@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil choisit de céder le garage des Cuzets à l'euro symbolique à l'association qui l'occupe, avec restitution automatique à la commune en cas de disparition de l'association, plutôt que de prendre en charge les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le projet de vente d'eau à la communauté de communes de Val'Eyrieux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

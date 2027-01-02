@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la mission confiée au CEREMA pour recenser et évaluer l’état des ponts de la commune, pour 3 840 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     },
     {

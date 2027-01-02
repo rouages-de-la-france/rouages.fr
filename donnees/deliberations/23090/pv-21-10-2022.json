@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'une augmentation de 20% du tarif du kWh et de 2% du prix de l'abonnement à compter du 1er janvier 2023, sans répercuter la hausse des combustibles entre le 1er septembre et le 31 décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

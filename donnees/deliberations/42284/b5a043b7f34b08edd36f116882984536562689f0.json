@@ -87,7 +87,11 @@
       "famille": 8,
       "resume": "Le conseil apporte son soutien à la FNCCR et adopte la motion demandant le maintien de l'organisation des services publics de réseaux au niveau local.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

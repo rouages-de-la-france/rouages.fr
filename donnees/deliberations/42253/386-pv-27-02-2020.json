@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager des dépenses d’investissement avant le vote du budget primitif 2020, dans la limite du quart des crédits ouverts en 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil accorde les subventions et participations de l’année 2020, dont 4 042.00 pour les fournitures scolaires, 1 500.00 au C.C.A.S. et 1 500.00 pour les déplacements des élèves.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -69,7 +77,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n° 1, de 11 440.23 €, à la mission de maîtrise d’œuvre confiée au Cabinet OXYRIA pour l’aménagement de la route de Combray.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {

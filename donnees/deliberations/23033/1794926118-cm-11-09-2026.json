@@ -106,7 +106,11 @@
       "famille": 7,
       "resume": "Le conseil confirme la proposition de la commission d'action sociale : un repas pour les personnes de 70 à 75 ans, et le choix entre le repas ou un colis pour celles de 75 ans et plus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 7
     }
   ],

@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "La commune acquiert auprès de la société URBASITE 12 330 m² de terrains pour 167 800 € TTC, en vue d'un projet de valorisation du Puy de Chalus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        4,
+        null
+      ],
       "page": 21
     },
     {
@@ -302,7 +306,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 62
     },
     {

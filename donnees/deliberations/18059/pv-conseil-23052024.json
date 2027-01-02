@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'installation de trois panneaux d'affichage publicitaire sur le territoire de la commune, décide de leur localisation et autorise le maire à ratifier la convention avec MEDIALINE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

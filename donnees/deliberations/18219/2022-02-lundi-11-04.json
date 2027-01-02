@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la taxe foncière sur le bâti à 39,89% et la taxe foncière sur le non bâti à 48,22%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022, équilibré à 924 027 € en fonctionnement et 480 225 € en investissement, et autorise le maire à des virements de crédits entre chapitres dans la limite de 7,50 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 3
     },
     {

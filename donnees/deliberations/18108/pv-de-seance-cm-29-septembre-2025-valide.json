@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil modifie les tarifs des concessions funéraires à compter du 1er janvier 2026, par exemple 250 € pour une concession de 30 ans et 420 € pour 50 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à compter du 1er octobre 2025 les tarifs de la vaisselle cassée à la cantine, de 1 € pour un couvert à 2 € pour une grande assiette.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 4
     },
     {

@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Les élus décident de verser aux agents l’Indemnité d’Administration et de Technicité (IAT) sur la base du montant de référence annuel, modulé par un coefficient tenant compte du temps de présence et de la manière de servir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 1
     },
     {

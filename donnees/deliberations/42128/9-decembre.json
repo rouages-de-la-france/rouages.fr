@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Rejette la proposition de schéma de coopération intercommunale faite par le Préfet.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        9,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Valide la proposition des quatre communautés de communes de fusionner ensemble, sous le nom de « Loire et Monts communautés ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 1
     },
     {

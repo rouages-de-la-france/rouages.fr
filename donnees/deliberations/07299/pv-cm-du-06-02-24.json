@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'exonérer de taxe foncière, au taux de 70%, les logements neufs satisfaisant aux critères de performance énergétique et environnementale, pour une durée de cinq ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil autorise le maire à signer l'avenant à la convention avec la Préfecture de l'Ardèche, pour transmettre par voie électronique les dossiers d'urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

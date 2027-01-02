@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal du conseil municipal du 26 avril 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs 2026 du camping municipal, dont 7,5 € pour un emplacement avec un adulte et une voiture et 11 € avec l'électricité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 5
     },
     {

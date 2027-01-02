@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi non permanent d’adjoint technique de 16 heures hebdomadaires à compter du 3 Novembre 2026, pour une durée maximale de 12 mois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

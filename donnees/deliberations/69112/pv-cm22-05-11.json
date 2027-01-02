@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer les conventions pour les deux sites de compostage retenus, rue de la Mairie et chemin de Laval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 8
     },
     {

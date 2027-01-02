@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 3 du budget principal, de + 42 000 euros en fonctionnement et - 2 703 900 euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        10
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable au calendrier 2016 des ouvertures dominicales des commerces de détail, fixé par catégorie de commerce.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        7
+      ],
       "page": 5
     },
     {

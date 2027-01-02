@@ -69,7 +69,11 @@
       "famille": 8,
       "resume": "Le conseil approuve la candidature de la commune au label Ville Européenne et autorise le maire à signer la Charte d'engagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 9
     },
     {

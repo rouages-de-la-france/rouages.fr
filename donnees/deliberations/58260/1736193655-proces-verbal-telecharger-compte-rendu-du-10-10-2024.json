@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide, à bulletin secret, de ne pas exercer son droit de préemption sur l’Hôtel du commerce, vendu au prix de 120 000.00 €.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        13,
+        null
+      ],
       "page": 1
     },
     {
@@ -109,7 +113,11 @@
       "famille": 5,
       "resume": "Le conseil se déclare favorable à la prise d’un arrêté relatif à l’hôpital de Decize.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil rejette un amendement qui proposait à chaque association de la commune la mise à disposition gratuite de deux salles municipales par année civile.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        23,
+        null
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la prise en charge des frais d'hébergement, de restauration et de réception d'une délégation de quatre représentants de la Ville de Rybnik, accueillie du 21 au 24 août 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 5
     },
     {

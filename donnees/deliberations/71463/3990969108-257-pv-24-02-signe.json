@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil opte pour la réfection de la Route de Saint Laurent en priorité en 2025, pour 15 535.44€ TTC, plutôt que pour celle de la Route du Bois de Lagrange.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention exceptionnelle de 300€ à Esox Lucius dans le cadre d'un projet artistique avec l'Ecole La Petite Trousse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des subventions 2021 aux associations, pour un total de 8 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {

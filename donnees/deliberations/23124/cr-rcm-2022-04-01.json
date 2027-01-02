@@ -123,7 +123,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le contrat annuel de lutte contre les taupes pour un montant TTC de 600.00 € auprès de la SARL FARAGO Creuse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -150,7 +154,11 @@
       "famille": 7,
       "resume": "Le conseil décide de créer une agence postale communale dans les locaux de la mairie et autorise le maire à signer la convention d'une durée de 9 ans renouvelable avec la poste.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 6
     },
     {

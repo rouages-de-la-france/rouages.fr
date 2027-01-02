@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,7 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 2
     },
     {
@@ -87,7 +91,7 @@
       "famille": 5,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 2
     },
     {

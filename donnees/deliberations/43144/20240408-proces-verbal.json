@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil municipal maintient les taux de 2023 : 26,17 % pour la taxe foncière sur les propriétés bâties, 33,47 % pour les propriétés non bâties et 10,43 % pour la taxe d’habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        3,
+        null
+      ],
       "page": 4
     },
     {

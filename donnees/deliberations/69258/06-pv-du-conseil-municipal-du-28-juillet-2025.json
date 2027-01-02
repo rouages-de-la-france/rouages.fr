@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire, pendant toute la durée de son mandat, pour contracter tout emprunt à court, moyen ou long terme dans la limite des sommes inscrites chaque année au budget.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 7
     }
   ],

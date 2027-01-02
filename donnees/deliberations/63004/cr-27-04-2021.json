@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil annule le projet de mairie sur la place du Marché, engagé en 2011, au profit de la réhabilitation d’un bâtiment existant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil met les accès aux propriétés privées à la charge des propriétaires à compter du 1er mai 2021, après autorisation et selon un cahier des charges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +68,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

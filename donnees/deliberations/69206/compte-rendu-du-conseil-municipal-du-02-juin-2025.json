@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser une subvention 2025 de 200 000 € à l'EHPAD des « Jardins d'Anne ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 1
     },
     {

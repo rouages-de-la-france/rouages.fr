@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide d’améliorer la couverture juridique communale par un avenant au contrat existant ou autre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’entreprise SAEC pour 22 102,04 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour 34 100,25 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

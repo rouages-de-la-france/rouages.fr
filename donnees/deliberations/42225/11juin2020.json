@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil fixe, à partir du 27 mai 2020, les indemnités de fonction à 22% de l’indice brut terminal de la fonction publique pour le premier adjoint, 18% pour les adjoints et 6% pour les conseillers municipaux délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 4
     },
     {

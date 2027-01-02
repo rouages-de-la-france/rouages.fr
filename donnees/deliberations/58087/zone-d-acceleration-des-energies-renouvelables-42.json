@@ -25,7 +25,11 @@
       "famille": 7,
       "resume": "Le conseil accepte l'avant-projet de centrale agrivoltaïque de la société Obton, de 9 ha, au lieu-dit « La Vesvre », sous réserve du respect d'une distance de 250 mètres des habitations existantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 17,
       "seance": "2025-06-11"
     }

@@ -51,7 +51,11 @@
       "famille": 1,
       "resume": "Le conseil adopte le compte rendu annuel d'activités de la ZAC de La Transmillière au 31/12/2021, présenté par CAP METROPOLE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 8
     },
     {

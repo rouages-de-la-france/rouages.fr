@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil accepte que les personnes qui vont au repas du Comité des Fêtes n'aient pas de colis, la commune participant au financement du repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 5
     }
   ],

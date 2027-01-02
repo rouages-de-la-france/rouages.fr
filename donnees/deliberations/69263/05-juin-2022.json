@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte, à bulletin secret, la demande de subvention des Amis du patrimoine pour l'organisation d'un concert, son montant devant être voté lors du prochain conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil accepte la clôture du budget annexe « Lotissement les Placettes » en date du 31/12/2021, l'ensemble des lots étant vendu.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "Le conseil choisit la publicité des actes par publication papier, en mairie, avec mise à disposition gratuite au public du registre des délibérations et arrêtés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

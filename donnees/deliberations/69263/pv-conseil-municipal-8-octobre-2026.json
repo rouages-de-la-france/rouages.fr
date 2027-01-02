@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil municipal se prononce, à bulletin secret, pour l'ouverture d'une réflexion sur la mutualisation d'un policier municipal avec d'autres communes, sans valider sa faisabilité ni sa mise en place.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil vote le renouvellement du bail de la forêt communale de Taillard accordant à l'ACCA un droit de chasse pour une durée d'un an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

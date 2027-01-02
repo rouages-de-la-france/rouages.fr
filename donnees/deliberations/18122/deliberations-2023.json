@@ -35,7 +35,11 @@
       "famille": 2,
       "resume": "Le conseil n’accepte pas de lancer une étude préalable de diagnostic en vue de la restauration de l’église, d’un montant de 6 000 € HT soit 7 200 € TTC.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        6,
+        null
+      ],
       "page": 3,
       "seance": "2023-01-26"
     },
@@ -115,7 +119,11 @@
       "famille": 6,
       "resume": "Le conseil attribue, pour l’année 2023, une subvention de 50 € à FACILAVIE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 11,
       "seance": "2023-03-03"
     },
@@ -125,7 +133,11 @@
       "famille": 6,
       "resume": "Le conseil attribue, pour l’année 2023, une subvention de 50 € à l’Association aides ménagères (ADMR) Dun sur Auron.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 12,
       "seance": "2023-03-03"
     },

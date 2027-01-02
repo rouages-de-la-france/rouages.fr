@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le tableau des indemnités : 58,00 % pour le maire, 22,20 % pour le 1er adjoint, 18,25 % pour les autres adjoints, 9,00 % pour le 1er conseiller municipal délégué et 4,65 % pour les autres conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 3
     },
     {

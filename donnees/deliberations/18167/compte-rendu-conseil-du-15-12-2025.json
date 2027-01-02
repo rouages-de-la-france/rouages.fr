@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 100 euros à l'A.L.P.E. pour l'organisation du marché de Noël.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        2
+      ],
       "page": 3
     },
     {

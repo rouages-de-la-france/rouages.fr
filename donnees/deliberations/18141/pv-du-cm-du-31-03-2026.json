@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil attribue aux conseillers délégués une indemnité de fonction de 8 % de l'indice 1027, avec la majoration prévue pour les communes Bureau Centralisateur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 9
     },
     {

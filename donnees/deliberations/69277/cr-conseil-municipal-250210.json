@@ -168,7 +168,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la convention de mise à disposition de locaux de l’ancienne maison des expositions au SIEPEL pour un loyer annuel de 13 400 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 33
     },
     {
@@ -249,7 +253,11 @@
       "famille": 6,
       "resume": "Le conseil vote les taux 2010 : taxe d’habitation 7,09 %, taxe sur le foncier bâti 20,08 % et taxe sur le foncier non bâti 45,57 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 42
     }
   ],

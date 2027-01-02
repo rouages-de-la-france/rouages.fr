@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil adopte la proposition N° 2 de EUROVIA pour un montant de 10 668,55 EUROS HT, soit 12 801,60 EUROS TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

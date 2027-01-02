@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Autorise le maire à engager des dépenses d'investissement avant le vote du budget 2025, dans la limite de 184 759.13 € au budget principal et de 117 632.50 € au budget annexe Gestion Immobilière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Valide le classement des offres et autorise le maire à signer le marché de vidéoprotection avec le candidat classé premier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 7
     },
     {

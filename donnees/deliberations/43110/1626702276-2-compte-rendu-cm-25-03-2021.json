@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le pacte de gouvernance proposé par la Communauté de Communes de Brioude Sud Auvergne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accepte une contribution financière au RASED accueilli par la commune de Brioude, de l’ordre de 2.28 € par élève et par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

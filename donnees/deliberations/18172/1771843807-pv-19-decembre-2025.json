@@ -64,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis de Pic Bois, de 2019€12 HT, pour la signalétique sur la faune et la flore.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

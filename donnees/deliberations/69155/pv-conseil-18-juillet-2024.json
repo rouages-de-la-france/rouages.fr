@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de zone de rencontre rue des Écoles, avec une vitesse réduite à 20 km/h, chiffré à 2 760 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

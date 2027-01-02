@@ -319,7 +319,11 @@
       "famille": 1,
       "resume": "Le droit de préemption urbain sur les zones économiques et sur les fonds de commerce et artisanaux est délégué à la CCMP.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 16,
       "seance": "2018-07-03"
     },

@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de postes de vacataires pour les études surveillées et leur rémunération aux tarifs applicables aux professeurs des écoles, au taux maximum de 22.34 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 7
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 3 000 € à la compagnie Procédé Zèbre pour une cinquième saison culturelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

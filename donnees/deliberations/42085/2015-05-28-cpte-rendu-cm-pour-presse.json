@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord pour céder gratuitement une bande de terrain d'environ 200 m², propriété de l'Entente Doizieux – la Terrasse, sur le site de la station d'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

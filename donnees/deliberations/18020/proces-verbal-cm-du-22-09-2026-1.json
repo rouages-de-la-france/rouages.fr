@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil municipal décide d'instituer la taxe sur la vacance des locaux d'habitation, à compter des impositions établies au titre de l'année 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil municipal accepte le taux d'avancement de grade d'adjoint technique principal 2ème classe, fixé à 100%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -118,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil municipal accepte une participation financière de 350.00 € au Fonds de Solidarité pour le Logement pour l'année 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 14
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil crée 4 postes d’adjoints et 5 postes de conseillers municipaux délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil adopte la délibération relative aux délégations consenties au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

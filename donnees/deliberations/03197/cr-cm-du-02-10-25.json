@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de nouveau, après modification du cadastre, de vendre les parcelles G 0914, G 0918 et G 0920 à ON TOWER FRANCE pour 36 000 € TTC et la parcelle G 0913 à CELLNEX pour 30 000 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil décide de nouveau de céder à Moulins Communauté la parcelle nouvellement cadastrée G 0921, d'une surface de 13 312 m², au tarif de 1 € HT le m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

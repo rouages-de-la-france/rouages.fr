@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil accepte la proposition financière du SIVU pour le retrait de la commune, à condition de payer les années 2023, 2024 et 2025 en une seule fois, soit environ 17 600 €, pour solde de tout compte.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 3
     },
     {

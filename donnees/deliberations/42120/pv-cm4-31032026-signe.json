@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil crée trois postes de conseillers municipaux délégués : voirie et bâtiments, questions scolaires, sociales et associatives, économie locale et relations avec Roannais Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -69,7 +77,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 11
     },
     {

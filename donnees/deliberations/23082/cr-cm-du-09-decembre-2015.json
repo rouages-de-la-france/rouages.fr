@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil municipal décide de ne pas accepter le Schéma Départemental de Coopération Intercommunale présenté par le Préfet de la Creuse.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        9,
+        null
+      ],
       "page": 1
     },
     {

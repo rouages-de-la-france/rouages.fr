@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil retient, par un second vote qui annule et remplace le premier, une entreprise pour le remplacement de la porte coupe-feu, avec un chiffrage arrêté à 2.320,86 € ttc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 8
     },
     {

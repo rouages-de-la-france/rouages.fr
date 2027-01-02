@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025 de la ville, qui s'établit à 11 761 780 € en fonctionnement et 2 618 725 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025 des lotissements communaux, qui s'établit à 824 000 € HT en fonctionnement et 401 000 € HT en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux d'imposition : 43,41 % pour la taxe foncière bâtie, 47,60 % pour la taxe foncière non bâtie et 13,32 % pour la taxe d'habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +99,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -177,7 +193,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 13
     },
     {
@@ -186,7 +206,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 13
     },
     {

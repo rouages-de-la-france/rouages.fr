@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil ouvre la location de la salle des fêtes aux particuliers non résidents, au tarif de 1 600 € en été et 2 000 € en hiver, du 01.07.2023 au 31.12.2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 3
     },
     {

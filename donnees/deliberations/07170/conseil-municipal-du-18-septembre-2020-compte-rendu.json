@@ -55,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un devis d’électricité de 5746,54 € pour la mise aux normes et le lancement des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un devis de réfection de la toiture de 12 166,20 € et le lancement des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -100,7 +108,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

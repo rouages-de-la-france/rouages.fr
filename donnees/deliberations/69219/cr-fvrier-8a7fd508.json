@@ -78,7 +78,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la convention de veille et de stratégie foncière entre l’EPORA, la Communauté de Communes du Pays Mornantais et la commune, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

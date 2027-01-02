@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable à l'arrêt du SCoT du Pays Berry St-Amandois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil accorde aux associations sportives et culturelles la gratuité une fois par an, avec 50 % des frais d'électricité pris en charge ; hors commune, il faut au moins 5 membres habitant la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -78,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil accepte un devis de 4 800.40 € HT pour aménager la sortie du bourg route de Dun, afin d'améliorer la sécurité routière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 5
     },
     {

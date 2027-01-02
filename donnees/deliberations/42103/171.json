@@ -145,7 +145,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la mise en valeur de la salle du cèdre bleu par le SIEL-TE, soit 37 471,49 € H.T. de travaux, avec une participation de la commune de 35 597,92 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 11
     },
     {
@@ -172,7 +176,11 @@
       "famille": 6,
       "resume": "Le conseil décide l’extension de la vidéoprotection, pour 63 646,07 € HT, adopte son plan de financement et autorise le maire à solliciter une subvention au titre du FIPDR 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 14
     }
   ],

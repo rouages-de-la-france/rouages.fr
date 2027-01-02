@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2021 du budget communal, avec un excédent de clôture de 541 354.55 € en fonctionnement et de 32 868,18 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2021 de 541 354,55 € : 173386,82 € en réserve et 367 967,73 € en report en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

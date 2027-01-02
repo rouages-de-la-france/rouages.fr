@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil valide l'adhésion au service de médecine du travail du Centre de Gestion du Puy-de-Dôme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative n°1 au budget principal, avec 4898,20 € de plus en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

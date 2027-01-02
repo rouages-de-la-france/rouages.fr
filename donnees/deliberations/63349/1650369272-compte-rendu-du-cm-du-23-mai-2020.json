@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil accepte de tenir la réunion d'installation à huis clos.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités à 51.6 % de l'indice terminal de la Fonction Publique pour le maire et à 13 % pour les adjoints et le conseiller municipal délégué.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,37 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire des compétences pendant toute la durée de son mandat, dont les lignes de trésorerie dans la limite de 300.000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        16,
+        3,
+        null
+      ],
+      "page": 3
+    },
+    {
+      "numero": "",
+      "objet": "",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -43,24 +81,6 @@
       "resume": "",
       "resultat": "adoptee",
       "voix": null,
-      "page": 3
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "adoptee",
-      "voix": null,
-      "page": 3
-    },
-    {
-      "numero": "",
-      "objet": "",
-      "famille": 4,
-      "resume": "",
-      "resultat": "adoptee",
-      "voix": null,
       "page": 4
     },
     {
@@ -132,7 +152,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -141,7 +165,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -150,7 +178,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -159,7 +191,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -168,7 +204,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -177,7 +217,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -186,7 +230,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

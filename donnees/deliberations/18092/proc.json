@@ -33,7 +33,11 @@
       "famille": 5,
       "resume": "Le conseil approuve une convention de fourrière animale avec la S.B.P.A de Marmagne, pour une redevance de 499,50 € en 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 3
     },
     {

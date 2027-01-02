@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil adopte un avenant ajoutant au marché de travaux du secteur festif les ralentisseurs des entrées de bourg, pour un montant de travaux de 52098,08 € hors taxe et une maîtrise d'œuvre de 1367,57 € assurée par la société A2I.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     }
   ],

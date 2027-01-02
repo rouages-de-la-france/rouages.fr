@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'ordre de priorité des projets : le centre-bourg, puis la rue Jeanne Giroud et la place de la Libération, les bords de Loire et Pont Lachat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la mise en vente du bâtiment communal de la place de la Libération, avec un mandat d'exclusivité au prix de 57500 € TTC, honoraires inclus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        2
+      ],
       "page": 7
     },
     {

@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le choix de l'entreprise du lot n°2, terrassements, voiries et réseaux, du marché de réhabilitation et d'extension d'une ancienne école en centre de loisirs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2015 : taxe d’habitation 9.89 %, taxe foncière bâtie 20.36 %, taxe foncière non-bâtie 97.34 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2015 aux associations : 44 925,00 de subventions annuelles et 2 700,00 de subventions exceptionnelles de droit privé, et 750,00 au RASED.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

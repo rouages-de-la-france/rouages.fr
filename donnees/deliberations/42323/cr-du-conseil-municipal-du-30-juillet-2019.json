@@ -78,7 +78,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la modification n°9 du Plan Local d'Urbanisme, après enquête publique.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        5
+      ],
       "page": 9
     }
   ],

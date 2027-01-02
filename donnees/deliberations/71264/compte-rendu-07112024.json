@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil décide que les affouages 2024 seront répartis par tirage au sort, réservés aux habitants de la commune, au tarif maintenu à 35,00 € la parcelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

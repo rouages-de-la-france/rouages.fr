@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "Le conseil retient la plage horaire 23h00 / 6h00 pour l'extinction de l'éclairage public dans le bourg et les villages.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     },
     {

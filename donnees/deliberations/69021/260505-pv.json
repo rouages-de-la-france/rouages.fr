@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le principe de limiter l’exonération de deux ans de la taxe foncière sur les propriétés bâties et fixe le pourcentage de la base imposable concernée à 40 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur, après modification d’un délai porté à 5 jours et du nombre de membres dans les commissions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 5
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à négocier un emprunt d'un montant de 30M€ et à signer les contrats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 14
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2021 de la régie du Parking Arago, avec 1 830 000,00 € en exploitation et 25 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 15
     },
     {
@@ -118,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la création d'un parc urbain à Saint Assiscle et la demande à l'Etat de 906 300,00 € pour les acquisitions foncières estimées à 1 812 600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 24
     },
     {
@@ -136,7 +148,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement d'une facture de 6 788,17 € de la Chambre de Commerce et d'Industrie et un avenant instaurant une date de validité des tickets-parkings.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 26
     },
     {
@@ -163,7 +179,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une convention avec Pyrénées Méditerranée Invest et une participation de 15 000 euros à la campagne de soutien au commerce local.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 29
     },
     {
@@ -190,7 +210,11 @@
       "famille": 5,
       "resume": "Le conseil approuve une convention avec l'entreprise Voisins Vigilants et Solidaires, pour un coût de 13 000 € TTC par an sur 4 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 32
     },
     {
@@ -289,7 +313,11 @@
       "famille": 7,
       "resume": "Le conseil accorde 1000 € par prestation artistique de street art ou de graff et 200 € de frais de matériel pour 20 m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        11
+      ],
       "page": 45
     },
     {
@@ -577,7 +605,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la SAS FRANCE BEGUINAGES d'un terrain d'environ 1.950 m² au prix de 331.500 €, pour un habitat inclusif pour seniors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 71
     },
     {
@@ -586,7 +618,11 @@
       "famille": 3,
       "resume": "Le conseil fixe pour 2021 le taux de promotion de chaque grade d'avancement de la Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 72
     },
     {
@@ -595,7 +631,11 @@
       "famille": 3,
       "resume": "Le conseil crée les emplois fonctionnels de direction : un directeur général des services, un directeur général des services techniques et quatre adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 73
     },
     {
@@ -604,7 +644,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        11
+      ],
       "page": 74
     }
   ],

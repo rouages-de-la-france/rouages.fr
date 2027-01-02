@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre de la société Prosegur pour remplacer le système de sécurité électronique de la mairie, pour 1893 € HT, et celui de l'école, pour 2376 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil prend acte du rapport 2025 sur le prix et la qualité du service d'assainissement non collectif du SIMA Coise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

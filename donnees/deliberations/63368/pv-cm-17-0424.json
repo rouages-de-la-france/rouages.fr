@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le devis d'une entreprise de 59 299 € HT, soit 71 158 € TTC, pour le confortement du mur du cimetière de Contournat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 20€ le tarif du repas du 13 juillet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     },
     {

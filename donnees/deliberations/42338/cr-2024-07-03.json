@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 1.50 € le tarif d’accueil des enfants ayant un panier repas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

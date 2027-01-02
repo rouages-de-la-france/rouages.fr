@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2018 de la commune, équilibré à 699000,00 € en fonctionnement et 944330,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

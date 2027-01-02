@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le montant de la bourse de musique pour l’année 2009/2010, soit 150 euros selon les critères indiqués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -186,7 +190,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente de la parcelle cadastrée BW n°96 située rue des Varennes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 12
     },
     {
@@ -195,7 +203,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la révision simplifiée n°01 au Plan Local d’Urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 12
     },
     {

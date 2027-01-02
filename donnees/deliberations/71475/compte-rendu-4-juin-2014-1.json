@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte son règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements de crédits sur le budget principal, qui diminuent la section de fonctionnement de 5 483 et augmentent la section d’investissement de 686.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 7
     },
     {
@@ -186,7 +194,11 @@
       "famille": 5,
       "resume": "Le conseil met en place sur la commune le dispositif de participation citoyenne « Voisins vigilants » et autorise le maire à signer le protocole proposé par le préfet de Saône et Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 20
     }
   ],

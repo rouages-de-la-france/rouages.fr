@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil refuse d’étendre aux mercredis en période scolaire la convention avec le centre de loisirs de Givry.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

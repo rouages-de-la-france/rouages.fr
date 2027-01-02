@@ -76,7 +76,11 @@
       "famille": 6,
       "resume": "Saisi de la demande d'un particulier, le conseil accorde une subvention de 1 700 €, versée à la Fondation du patrimoine, pour la restauration de la chapelle de Francheville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

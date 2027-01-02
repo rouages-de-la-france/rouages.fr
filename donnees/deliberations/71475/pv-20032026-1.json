@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 6 le nombre d'adjoints pour toute la durée du mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {

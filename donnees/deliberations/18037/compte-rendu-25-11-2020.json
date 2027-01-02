@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la vente d'un logement locatif social par la SA France Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        10
+      ],
       "page": 7
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès du Crédit Agricole Centre Loire un prêt de 140 000 € sur 6 ans, au taux fixe de 0,37 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -87,7 +95,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande d'autorisation environnementale et à la déclaration d'intérêt général présentées par le syndicat mixte SYRSA.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 14
     }
   ],

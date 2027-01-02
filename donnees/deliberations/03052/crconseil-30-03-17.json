@@ -123,7 +123,11 @@
       "famille": 4,
       "resume": "Le conseil fixe, avec effet rétroactif au 1er février 2017, les indemnités de fonction à 43 % de l’indice brut terminal pour le maire et à 16,5 % pour les adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 8
     },
     {
@@ -240,7 +244,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif principal 2017 : total de 605 987,00 en investissement et 898 999,00 en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 15
     },
     {
@@ -249,7 +257,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif annexe assainissement 2017 : 110 483,08 en investissement et 72 962,83 en exploitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 16
     },
     {

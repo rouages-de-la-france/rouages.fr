@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -132,7 +140,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

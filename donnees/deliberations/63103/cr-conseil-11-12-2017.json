@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 3 000€ à l'association « Cyclisme Gendarmerie », qui a organisé le championnat de France cycliste de la Gendarmerie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 7
     },
     {

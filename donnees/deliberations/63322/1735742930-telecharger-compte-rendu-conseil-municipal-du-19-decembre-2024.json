@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d'adjoints au maire à 4, à la suite de la démission d'une adjointe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 5
     },
     {

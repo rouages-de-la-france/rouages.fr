@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget annexe 2016 du cinéma, avec 112 400 € en fonctionnement et 32 533 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        3,
+        null
+      ],
       "page": 3
     },
     {

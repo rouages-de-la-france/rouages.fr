@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil accepte les travaux de remplacement de 51 luminaires de l’éclairage public proposés par le SYDESL, pour 34 619,85 € HT, dont 22 502,90 € de participation SYDESL et Fonds Vert et 12 116,95 € de contribution.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 3
     },
     {

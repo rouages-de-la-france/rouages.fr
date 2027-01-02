@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer le contrat portant ouverture d'une ligne de trésorerie de 400 000,00 € pour 1 an auprès du Crédit Mutuel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention de 95€ à l'amicale des sapeurs-pompiers de Chessy pour l'achat de 5 peluches, au titre de l'année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 6
     },
     {

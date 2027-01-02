@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 11 postes d'adjoints au maire.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        38,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        38,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -51,7 +59,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        38,
+        null,
+        1
+      ],
       "page": 9
     },
     {
@@ -87,7 +99,11 @@
       "famille": 3,
       "resume": "Le conseil adopte les dispositions permettant au maire d'engager des collaborateurs de cabinet, dans la limite de 2 emplois, et l'autorise à signer les contrats.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        9
+      ],
       "page": 16
     }
   ],

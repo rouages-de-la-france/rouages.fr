@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil municipal fixe à 250.00 euros la redevance pour le dépôt d'ordures dans les espaces publics.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     },
     {

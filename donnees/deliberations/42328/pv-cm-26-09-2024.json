@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil accorde tous pouvoirs au maire pour signer avec le SDIS de la Loire la convention d’utilisation de l’application de gestion de la défense extérieure contre l’incendie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 8
     },
     {

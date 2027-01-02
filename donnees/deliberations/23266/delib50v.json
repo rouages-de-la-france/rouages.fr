@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     }
   ],

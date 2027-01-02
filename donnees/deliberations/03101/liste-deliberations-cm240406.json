@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 1
     },
     {

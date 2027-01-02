@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Un temps partiel peut être accordé à tout agent qui le demanderait, si ce temps partiel ne gêne pas le service.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

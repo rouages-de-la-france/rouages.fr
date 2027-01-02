@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une participation de 10 € par mètre, soit 460 €, aux travaux réalisés par le Syndicat Départemental d'Energies de la Haute-Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -132,7 +136,11 @@
       "famille": 4,
       "resume": "Le conseil reconduit sans modification les indemnités des délégués, au taux de 3,80%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 8
     }
   ],

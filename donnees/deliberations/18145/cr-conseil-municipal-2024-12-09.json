@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de groupement entre la communauté de communes et les communes intégrées au projet, en lien avec CITEO, dans le cas où la communauté de communes serait lauréate.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

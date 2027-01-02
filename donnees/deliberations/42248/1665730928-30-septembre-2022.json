@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une aide de 700.00 € à l’Association Bien Vivre en Pays d’Urfé pour ses actions contre le projet éolien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 5
     },
     {

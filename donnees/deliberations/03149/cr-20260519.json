@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions aux associations pour l'année 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

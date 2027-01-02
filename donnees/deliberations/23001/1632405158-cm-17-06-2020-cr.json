@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce pour le retrait de l’acte de non opposition au pylône et pour une discussion entre l’opérateur, la Préfecture et la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas modifier les taux d’imposition pour 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 4
     },
     {

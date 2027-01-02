@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide l'abandon définitif du projet concernant une maison communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "Le conseil décide la vente du bâtiment au prix estimé par les professionnels de l'immobilier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +59,11 @@
       "famille": 7,
       "resume": "Le conseil valide le projet d'électrification de la parcelle ZL 84 chiffré par le SYDESL à 17 142,44 € TTC, avec une contribution de 8 035,52 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 4
     },
     {

@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil municipal accepte l’offre de la société City FMET, filiale de la Société SPIE City Networks, pour l’installation d’une recharge pour véhicules électriques, avec une redevance variable d’1 centime d’euros par KWh au-delà de 200 000 KWh/an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 2
     },
     {

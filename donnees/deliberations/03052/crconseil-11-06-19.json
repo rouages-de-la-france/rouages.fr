@@ -64,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil valide le règlement de la garderie établi pour l’année scolaire 2019-2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

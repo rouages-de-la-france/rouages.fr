@@ -55,7 +55,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la charte partenariale, la convention cadre et l'avenant financier avec Epures, l'Agence d'urbanisme des territoires ligériens, la subvention s'élevant à 11 000 € pour l'année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 5
     },
     {

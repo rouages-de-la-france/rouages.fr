@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une entreprise pour changer huit fenêtres de la résidence Sainte Marguerite, pour 3 137,86 € H.T. soit 3 765,44 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une entreprise pour changer deux portes extérieures du dortoir du gîte d'étape, pour 1 644,06 € H.T. soit 1 972,87 € T.T.C.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -132,7 +140,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de financement de travaux d'éclairage public d'un montant de 9 800,00 € H.T., avec un fonds de concours de la commune de 5 880,72 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 10
     }
   ],

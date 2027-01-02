@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Avant le transfert de l'eau et de l'assainissement prévu en 2026, le conseil choisit l'hypothèse d'un nouveau syndicat sur le secteur du Haut Alagnon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 8
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil rejette un amendement qui proposait d’autres taux pour les trois taxes locales : 18 % pour la taxe d’habitation, 25 % pour le foncier bâti et 60 % pour le foncier non bâti.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        22,
+        null
+      ],
       "page": 33
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les taux d’imposition pour 2018 : 18,72 % pour la taxe d’habitation, 27,75 % pour la taxe foncière sur les propriétés bâties et 66,40 % pour les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 34
     },
     {
@@ -46,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2018, équilibré à 27 119 387 € en fonctionnement et à 6 981 932 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        8,
+        null
+      ],
       "page": 34
     },
     {
@@ -188,7 +200,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention totale de 116 250 € à la MJC pour l’année 2018 et autorise la signature de l’avenant n° 1 à la convention d’objectifs et de moyens.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 73
     },
     {
@@ -197,7 +213,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention totale de 224 800 € aux centres sociaux pour l’année 2018 et autorise la signature de l’avenant n° 1 à la convention d’objectifs et de moyens.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        4
+      ],
       "page": 74
     },
     {
@@ -278,7 +298,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le rapport adopté par la CLETC le 15 décembre 2017 ; le transfert de charges à la Métropole de Lyon est évalué à 11 696 € pour Givors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 84
     },
     {
@@ -359,7 +383,11 @@
       "famille": 3,
       "resume": "Le conseil décide la création d’un Comité technique unique et d’un CHSCT unique, compétents pour les agents de la commune et du CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        4
+      ],
       "page": 100
     },
     {
@@ -368,7 +396,11 @@
       "famille": 3,
       "resume": "Le conseil fixe à 4 le nombre de représentants titulaires du personnel et à 4 celui des représentants de la collectivité, au Comité technique comme au CHSCT, avec un nombre égal de suppléants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        4
+      ],
       "page": 101
     },
     {
@@ -377,7 +409,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de trois emplois temporaires pour faire face à un accroissement temporaire d’activité en 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        6
+      ],
       "page": 103
     },
     {
@@ -395,7 +431,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les vacations au sein de la commune et leurs taux, applicables à compter du 1er avril 2018, et abroge la délibération n° 15 du 23 novembre 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        2
+      ],
       "page": 104
     }
   ],

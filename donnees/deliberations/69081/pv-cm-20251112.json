@@ -109,7 +109,11 @@
       "famille": 5,
       "resume": "Le conseil donne un avis favorable aux dates d’ouverture dominicale des commerces proposées pour 2026 par branche d’activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 20
     },
     {

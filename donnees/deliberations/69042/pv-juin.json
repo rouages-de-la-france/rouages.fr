@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur modifié des services périscolaires, applicable au 01/09/2026, avec des pénalités en cas de garderie non réservée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’ajout aux tarifs de la garderie périscolaire d’une pénalité de 0,20 € par créneau non réservé et par enfant, en plus du tarif habituel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

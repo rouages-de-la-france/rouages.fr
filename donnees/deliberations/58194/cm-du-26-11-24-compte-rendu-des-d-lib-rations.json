@@ -96,7 +96,11 @@
       "famille": 3,
       "resume": "Le conseil approuve l'avenant n° 2 à la convention, qui a pour objet le transfert de trois postes affectés au service commun à compter du 1er décembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        6,
+        null
+      ],
       "page": 65
     },
     {
@@ -213,7 +217,11 @@
       "famille": 5,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        1
+      ],
       "page": 81
     },
     {

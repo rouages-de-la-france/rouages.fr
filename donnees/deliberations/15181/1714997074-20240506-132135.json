@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'augmenter les taux d'imposition 2024 : 42,66 % pour la taxe foncière bâties, 90,89 % pour les non bâties et 9,46 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil place la totalité de la commune en ZAEnR, s'oppose aux parcs éoliens et aux parcs agrivoltaïsmes au sol, et autorise le photovoltaïque sur toiture et les autres énergies comme l'hydroélectrique et la géothermie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 1
     },
     {

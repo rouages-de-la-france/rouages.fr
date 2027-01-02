@@ -69,7 +69,11 @@
       "famille": 3,
       "resume": "Le conseil décide de créer un emploi de rédacteur principal de 2ème classe à compter du 1er août 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {

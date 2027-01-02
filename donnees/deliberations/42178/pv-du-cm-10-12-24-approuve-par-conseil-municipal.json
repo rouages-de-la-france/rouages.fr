@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil accepte d'acquérir, à titre gratuit, la voirie d'un lotissement, d'une superficie de 1 596 m², et son réseau d'assainissement collectif, et de prendre à sa charge les frais d'actes de notaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 7
     },
     {

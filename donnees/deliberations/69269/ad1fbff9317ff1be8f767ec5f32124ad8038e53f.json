@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil annule la délibération du 6 février 2023 et adopte le compte administratif chaufferies bois 2022, avec un excédent de clôture de 924,18 € en fonctionnement et de 148,29 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil annule la délibération précédente et reporte l'excédent de 924,18 € en section de fonctionnement et celui de 148,29 € en section d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {

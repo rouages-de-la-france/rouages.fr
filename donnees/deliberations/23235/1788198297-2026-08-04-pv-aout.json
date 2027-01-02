@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'ouvrir un poste d'adjoint technique principal de 2ème classe, à temps non complet, pour l'entretien des locaux et le fleurissement des espaces verts de l'école et du bourg.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'ouvrir un poste d'agent des interventions techniques à 17.5 heures, pour un contrat à durée déterminée de deux ans.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil retient l'entreprise SCCL, pour un montant de 14 887.78 euros HT, pour la construction d'un nouveau sous-plafond, et inscrit les coûts au budget investissement sans demande de subvention.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

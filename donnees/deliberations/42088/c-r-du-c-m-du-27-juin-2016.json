@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la division de la parcelle communale B n°1160 et le devis de division avec bornage de 634,00€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil approuve un prix de vente de 16€/m2 pour la SCI du Chanasson et la Société Civile d'Epercieux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l'avenant n° 1 à la convention, qui précise ses dispositions financières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +90,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une convention de 3 ans avec le Département de la Loire pour l'ouverture et le fonctionnement d'une bibliothèque-médiathèque de catégorie 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

@@ -35,7 +35,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2026 aux associations, d'un total de 11 900 €, dont 5 000 € pour la cantine et 2 000 € pour l'AS Dracé Handball.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 5,
       "seance": "2026-07-06"
     },

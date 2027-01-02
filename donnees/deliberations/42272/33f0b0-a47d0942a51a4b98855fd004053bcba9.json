@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le programme de vidéosurveillance et le devis de la société AC SECURITE, d'un montant de 24 913.33 € HT, avec une maintenance de 1 156.20 € par an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite une subvention de 4 983.00 € auprès du Fonds interministériel de prévention de la délinquance pour la vidéosurveillance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 3
     },
     {

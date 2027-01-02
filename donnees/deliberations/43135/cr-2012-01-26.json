@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget de 400 000 € établi pour la création du lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -127,7 +131,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        6
+      ],
       "page": 5
     },
     {

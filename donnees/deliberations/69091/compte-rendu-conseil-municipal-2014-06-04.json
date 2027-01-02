@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide de fixer à 9 le nombre des adjoints au maire à élire parmi les membres du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 1
     },
     {

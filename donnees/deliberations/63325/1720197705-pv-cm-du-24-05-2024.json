@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à signer le devis d’une entreprise pour la réparation du mur de la rue des Granges, d’un montant de 9000€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à valider le devis d’une entreprise de 43 786.80€ pour le remplacement du toit de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

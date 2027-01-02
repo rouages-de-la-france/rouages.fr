@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil met en place une caution de 200€ pour la location de la salle des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 2
     },
     {

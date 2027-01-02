@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2025 de la commune, avec 3 154 377,02 € en fonctionnement et 1 901 475,62 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 7
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 8
     },
     {

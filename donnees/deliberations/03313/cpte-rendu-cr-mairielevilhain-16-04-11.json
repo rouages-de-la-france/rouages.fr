@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2016, équilibré à 276 395,01 € en fonctionnement et 242 719,59 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 2
     },
     {

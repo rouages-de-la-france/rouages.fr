@@ -33,7 +33,11 @@
       "famille": 3,
       "resume": "Le conseil décide de rembourser aux agents techniques de l’école la somme de 32 € au titre de l’adhésion à l’assurance juridique facultative.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande du fonds de concours de Loire Forez Agglomération pour la nouvelle école : 13 735€ au titre de l’enveloppe 2 et 62 555 € au titre de l’enveloppe 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 9
     },
     {

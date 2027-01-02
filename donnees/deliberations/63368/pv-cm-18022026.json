@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil autorise l’achat, pour deux bâches à incendie, de la parcelle ZM n°316 de 255 m² au Cerfeuil pour 255 € et de la parcelle AH n°226 de 242 m² à Roche pour 484 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

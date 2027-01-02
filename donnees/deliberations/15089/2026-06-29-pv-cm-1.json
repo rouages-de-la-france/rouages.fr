@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord aux travaux d'éclairage public réalisés par le Syndicat Départemental d'Énergie du Cantal, d'un montant total HT de 26 900 €, et autorise le versement d'un fonds de concours égal à 50 % de ce montant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

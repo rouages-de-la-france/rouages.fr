@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil refuse l'implantation d'un parc éolien sur la commune.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        10,
+        null
+      ],
       "page": 4
     },
     {

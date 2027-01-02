@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Les taux sont fixés à 13,03 % pour la taxe d'habitation, 17,64 % pour le foncier bâti et 86,84 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget principal 2010.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget assainissement 2010.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {

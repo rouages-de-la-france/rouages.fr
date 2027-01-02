@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil valide un projet d'activités quatre saisons de 237 962,71 € HT (Swincar, VTT électriques, fresques, toilettes, bâtiment de la station) et une subvention départementale de 190 370,16 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre d'un fournisseur pour un broyeur d'accotement disponible immédiatement, à 7 184 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

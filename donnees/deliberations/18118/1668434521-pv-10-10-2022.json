@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accepte le remboursement par le SMAEP de la région de Nérondes des taxes foncières versées par la commune, soit 139.00 € pour 2019, 144.00 € pour 2020 et 146.00 € pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 5
     },
     {

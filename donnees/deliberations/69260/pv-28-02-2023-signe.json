@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les nouveaux tarifs 2023 du cimetière : concession simple en pleine terre à 261 € pour 15 ans et 522 € pour 30 ans, caveaux de 1 836 € à 2 700 €, columbariums de 162 € à 648 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 4
     },
     {

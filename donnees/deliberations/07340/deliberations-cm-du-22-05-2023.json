@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la modification n°1 du PLU, qui rend réalisable l'aménagement du quartier Combe Ouest : 33 logements, dont 13 à vocation sociale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

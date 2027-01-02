@@ -73,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la rétrocession à l'euro symbolique des équipements et espaces communs du lotissement réalisé par la SARL Terres de Bourgogne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

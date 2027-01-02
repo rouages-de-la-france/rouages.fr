@@ -150,7 +150,11 @@
       "famille": 3,
       "resume": "Le conseil crée trois emplois à temps complet : un agent d’entretien et de maintenance à la voirie, un responsable du secteur entretien des bâtiments communaux et un gestionnaire RH.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 24
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°3 du budget principal, avec l’inscription de 17 366 € pour les amortissements, de 28 217 € pour les transferts de frais d’études et une diminution de 15 000 € des crédits du compte 6712.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        3
+      ],
       "page": 25
     },
     {
@@ -190,7 +198,11 @@
       "famille": 4,
       "resume": "Le conseil décide de réduire le nombre d’adjoints à 8.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        9
+      ],
       "page": 27
     },
     {

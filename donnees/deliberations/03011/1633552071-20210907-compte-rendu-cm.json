@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Il est décidé, faute d’accord amiable, de lancer la procédure de D.U.P. sur la parcelle K n° 80 pour la construction d’un bâtiment communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

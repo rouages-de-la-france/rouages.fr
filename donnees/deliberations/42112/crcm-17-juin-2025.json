@@ -28,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter un prêt à long terme sur 20 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     },
     {

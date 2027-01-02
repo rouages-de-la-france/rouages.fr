@@ -77,7 +77,11 @@
       "famille": 3,
       "resume": "Le conseil transforme l'emploi d'assistant bibliothécaire en un emploi de chef de projet du secteur DVD à la médiathèque, à temps non complet (26h25 hebdomadaires).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        8,
+        null
+      ],
       "page": 6
     },
     {
@@ -95,7 +99,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste d'attaché à temps complet, chargé de mission auprès du directeur général des services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        5
+      ],
       "page": 7
     },
     {

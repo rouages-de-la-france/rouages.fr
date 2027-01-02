@@ -29,7 +29,11 @@
       "famille": 0,
       "resume": "Le conseil accepte la proposition d’honoraires pour la maîtrise d’œuvre du Lotissement La croix du Bucheron, soit 37 400 € HT pour GEOVAL et 3 400 € HT pour l’architecte en charge du permis d’aménager.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3,
       "seance": "2024-01-26"
     },
@@ -39,7 +43,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’avant-projet d’installation d’un feu vert récompense, confie les travaux au Syndicat Départemental d’Énergies de la Haute-Loire et fixe la participation de la commune à 7 152,43 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 4,
       "seance": "2024-01-26"
     },

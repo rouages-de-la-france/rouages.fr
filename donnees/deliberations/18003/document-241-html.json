@@ -87,7 +87,11 @@
       "famille": 4,
       "resume": "Le conseil ramène le nombre d'adjoints de 5 à 4 à la suite de la démission d'un adjoint.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 8
     }
   ],

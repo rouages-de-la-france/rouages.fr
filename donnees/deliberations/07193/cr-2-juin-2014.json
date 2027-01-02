@@ -73,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion à l'Association Nationale des Elus de la Montagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

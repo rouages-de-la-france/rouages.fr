@@ -283,7 +283,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 1 de ce budget, qui transfère 1 500,00 € des charges à caractère général vers les charges de personnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        8,
+        null
+      ],
       "page": 53
     },
     {
@@ -319,7 +323,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à Auvergne Habitat une garantie à hauteur de 25 % d'un prêt de 758 612 euros destiné à la construction de neuf logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        4,
+        null
+      ],
       "page": 60
     },
     {

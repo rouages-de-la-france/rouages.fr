@@ -60,7 +60,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d’un poste d’adjoint technique et la suppression d’un poste d’agent de maîtrise au service restauration.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 5 694 525,65 € du résultat de clôture 2019 de fonctionnement au compte 1068 et 2 220 389 € au compte 002, et reporte 3 676 496,22 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget supplémentaire 2020 de la ville : + 16 579 791,62 euros en investissement et + 722 200,00 euros en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -132,7 +144,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet de révision du plan des servitudes aéronautiques de l’aérodrome de Lyon-Bron.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        2
+      ],
       "page": 10
     },
     {
@@ -204,7 +220,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la modification des tarifs du restaurant du Château à partir du 1er octobre 2020 : le plat unique passe de 14.50 € à 16.50 € TTC et un menu enfant est créé à 11 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        3
+      ],
       "page": 12
     },
     {

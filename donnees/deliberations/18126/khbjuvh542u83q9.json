@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil accepte l'intégration de la rue des Noyers, au lieu-dit Montavelange, en tant que voie d'intérêt communautaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

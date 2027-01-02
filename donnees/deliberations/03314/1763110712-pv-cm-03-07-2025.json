@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention exceptionnelle de 500 euros à l’Hôpital de Montluçon pour l’acquisition d’un PET-Scan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {

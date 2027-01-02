@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil est défavorable au retrait de la commune de Vals le Chastel de la communauté de communes des Rives du Haut Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil est défavorable au retrait de la commune de Saint Didier sur Doulon de la communauté de communes des Rives du Haut Allier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 1
     },
     {

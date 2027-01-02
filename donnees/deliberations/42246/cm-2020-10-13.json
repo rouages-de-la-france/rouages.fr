@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 1 200,00 € à l'association ESTOGO.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {

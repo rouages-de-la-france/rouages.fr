@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil municipal rend un avis favorable à la délimitation des voies rétablies dans le cadre de la délimitation du domaine public autoroutier concédé de l’autoroute A6.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

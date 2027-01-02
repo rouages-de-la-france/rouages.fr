@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l’indemnité du maire à 43,86 % de l’indice brut terminal de la fonction publique, avec effet au 24 mai 2020, et sa majoration à 15 % au titre d’ancien chef-lieu de canton.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l’indemnité des adjoints à 16,83 % de l’indice brut terminal de la fonction publique, avec effet au 24 mai 2020, et sa majoration à 15 % au titre d’ancien chef-lieu de canton.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil fixe pour 2020 la taxe foncière sur les propriétés bâties à 17,86 %, celle sur les propriétés non bâties à 48,79 % et la contribution foncière des entreprises à 27,02 %, pour un produit fiscal attendu de 576 272 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

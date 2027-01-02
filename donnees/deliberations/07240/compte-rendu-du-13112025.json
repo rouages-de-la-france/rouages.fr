@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi d’adjoint administratif principal à temps non complet, 17.5/35, à compter du 17 novembre 2025, pour le poste de Secrétaire Général des Services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 4
     },
     {

@@ -100,7 +100,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi à mi-temps pour le secrétariat du docteur, sur une durée de 1 an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -118,7 +122,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à effectuer les démarches nécessaires pour le choix du géomètre chargé de l'étude topographique du gymnase et de la salle communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -127,7 +135,11 @@
       "famille": 7,
       "resume": "Le conseil décide que la démolition ou non du nouveau pont de l'Impasse du Meunier ne pourra intervenir qu'après la conclusion du rapport hydraulique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        null
+      ],
       "page": 3
     }
   ],

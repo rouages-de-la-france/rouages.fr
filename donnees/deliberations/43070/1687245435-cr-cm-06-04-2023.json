@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil vote les taux 2023, en augmentation : 30,98 pour la taxe foncière bâti, 43,12 pour la taxe foncière non bâti et 7,80 pour la taxe d'habitation, avec la voix prépondérante du maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        4,
+        null
+      ],
       "page": 2
     },
     {

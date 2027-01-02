@@ -55,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de schéma de mutualisation des services de la Communauté de Communes Saône-Beaujolais et de ses communes membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 600€ à La Boule St Paulienne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 3 000€ à l’ACL (culture et loisirs).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’acquisition d’un terrain de 1 335 m² (parcelles AB 0961, 0964 et 0965) à proximité du stade, au prix de 10 € le m², soit 13 350 €, auxquels s’ajoutent les frais de notaire et les droits de mutation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

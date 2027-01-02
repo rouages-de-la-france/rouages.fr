@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la mise en place par l'association Vernaison Jeunesse Boxe, à titre expérimental et gratuit, d'un atelier de boxe éducative sur le temps périscolaire, du 18 novembre au 9 décembre 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 11
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil vote la poursuite de la procédure juridique contre l’utilisation du nom « Charensat » sur un site privé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     },
     {

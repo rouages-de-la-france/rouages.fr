@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil renouvelle pour 2023 l'adhésion de la commune au CAUE, pour 116 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 1
     },
     {

@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil accepte les nouveaux tarifs de location de la salle : 250.00 € pour les particuliers de Largentière et 350.00 € hors commune, avec 100.00 € de nettoyage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 5
     },
     {

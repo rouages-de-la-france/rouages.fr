@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil autorise la maire à signer la convention de maîtrise d’œuvre pour la chaudière à granulés bois du bâtiment « Place des Gîtes », avec des honoraires de 6% du coût estimatif des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

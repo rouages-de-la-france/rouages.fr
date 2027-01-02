@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil adopte les indemnités de fonction : 991,20 euros brut mensuel pour le maire et 385,05 euros brut mensuel pour chacun des adjoints.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

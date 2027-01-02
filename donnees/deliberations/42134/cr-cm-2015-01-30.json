@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 375,00 euros le loyer d'un appartement communal qui se libère.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     },
     {

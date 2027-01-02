@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les travaux de voirie de la rue des Tilleuls et les confie à l'entreprise Eurovia.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de participer aux frais de fonctionnement du Réseau d'Aides Spécialisées aux Elèves en Difficulté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -132,7 +140,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le contrat de maintenance pour le matériel des cuisines de la cantine municipale et de la salle des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 1
     },
     {

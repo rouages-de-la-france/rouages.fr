@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil approuve le protocole entre le maire et le parquet du tribunal judiciaire de Lyon sur la procédure de rappel à l’ordre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 10
     },
     {

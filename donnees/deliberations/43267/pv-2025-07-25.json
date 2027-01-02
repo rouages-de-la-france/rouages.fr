@@ -195,7 +195,11 @@
       "famille": 2,
       "resume": "Le conseil reconduit le bail précaire de l’association le Mag’Arzon jusqu’au 31 décembre 2025, au loyer mensuel de 400 € plus les fluides.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 18
     },
     {

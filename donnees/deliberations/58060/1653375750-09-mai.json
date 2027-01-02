@@ -33,7 +33,11 @@
       "famille": 8,
       "resume": "Le conseil soutient une motion qui demande un plan d’urgence sanitaire pour la Nièvre, des moyens humains et financiers et des mesures coercitives pour l’installation des professionnels de santé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {

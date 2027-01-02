@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le prix du repas à la cantine, à partir de la rentrée 2023-2024, à 2 € pour les enfants et 6.80 € pour les adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 3
     },
     {

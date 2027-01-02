@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -91,7 +99,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite de Roannais Agglomération un fonds de concours de 18 554.00 € pour le fonctionnement et de 7 536.00 € pour l'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 5
     },
     {

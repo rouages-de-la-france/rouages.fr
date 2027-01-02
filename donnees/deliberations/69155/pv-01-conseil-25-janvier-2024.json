@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la mise à jour, à compter du 1er janvier 2024, de la participation de la commune à l'exploitation des réseaux unitaires, actualisée à 1 340,15 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

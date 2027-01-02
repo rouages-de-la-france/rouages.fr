@@ -49,7 +49,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite auprès du Conseil Départemental du Cantal une aide de 113 743 € au titre du Fonds Cantal Solidaire 2026 pour la mise aux normes du réseau d'assainissement du bourg (2ème tranche), dont le montant prévisionnel est de 568 703 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 4,
       "seance": "2026-02-23"
     },

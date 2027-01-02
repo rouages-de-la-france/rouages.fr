@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne à la majorité un avis favorable, avec réserves sur la sécurité du site, à la demande d’une entreprise de créer un bâtiment de stockage de munitions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        null
+      ],
       "page": 1
     },
     {

@@ -1,79 +1,83 @@
 {
- "id": "delib-cm-0212",
- "url": "https://www.beauchastel.fr/wp-content/uploads/2026/12/delib-cm-0212.pdf",
- "sha256": "2b77ed830b606dbd48ea58ecbde323b7d5026232d13299df17810cbe0e7e9c51",
- "nature": "liste",
- "seance": "2026-12-01",
- "lu": "2026-12-31",
- "modele": "session",
- "cout": 0,
- "pages": 1,
- "deliberations": [
-  {
-   "numero": "2026/23",
-   "objet": "Délibération révision tarifs salle des fêtes de l’Ile Blaud",
-   "famille": 6,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/24",
-   "objet": "Délibération fin du dispositif de reversement du tiers du produit de l’octroi d’une concession au C.C.A.S",
-   "famille": 6,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/25",
-   "objet": "Délibération révision des tarifs columbarium",
-   "famille": 6,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/26",
-   "objet": "Délibération adhésion et mise en place PayFip",
-   "famille": 6,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/27",
-   "objet": "Délibération attribution des fonds de concours 2026",
-   "famille": 6,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/28",
-   "objet": "Délibération rapport de la commission locale d’évaluation des charges transférées du 14 septembre 2026 – évaluation de droit commun de la compétence « fourniture d’ordinateurs portables et tablettes aux élèves de CM2 du territoire de la communauté d’Agglomération ».",
-   "famille": 4,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  },
-  {
-   "numero": "2026/29",
-   "objet": "Délibération révision libre des attributions de compensation de le commune de Beauchastel",
-   "famille": 4,
-   "resume": "",
-   "resultat": "adoptee",
-   "voix": null,
-   "page": 1
-  }
- ],
- "ecartes": [
-  "date de séance 2026-12-01 absente de la lecture de Tesseract, retirée"
- ]
+  "id": "delib-cm-0212",
+  "url": "https://www.beauchastel.fr/wp-content/uploads/2026/12/delib-cm-0212.pdf",
+  "sha256": "2b77ed830b606dbd48ea58ecbde323b7d5026232d13299df17810cbe0e7e9c51",
+  "nature": "liste",
+  "seance": "2026-12-01",
+  "lu": "2026-12-31",
+  "modele": "session",
+  "cout": 0,
+  "pages": 1,
+  "deliberations": [
+    {
+      "numero": "2026/23",
+      "objet": "Délibération révision tarifs salle des fêtes de l’Ile Blaud",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/24",
+      "objet": "Délibération fin du dispositif de reversement du tiers du produit de l’octroi d’une concession au C.C.A.S",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/25",
+      "objet": "Délibération révision des tarifs columbarium",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/26",
+      "objet": "Délibération adhésion et mise en place PayFip",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/27",
+      "objet": "Délibération attribution des fonds de concours 2026",
+      "famille": 6,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": [
+        17,
+        null,
+        2
+      ],
+      "page": 1
+    },
+    {
+      "numero": "2026/28",
+      "objet": "Délibération rapport de la commission locale d’évaluation des charges transférées du 14 septembre 2026 – évaluation de droit commun de la compétence « fourniture d’ordinateurs portables et tablettes aux élèves de CM2 du territoire de la communauté d’Agglomération ».",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    },
+    {
+      "numero": "2026/29",
+      "objet": "Délibération révision libre des attributions de compensation de le commune de Beauchastel",
+      "famille": 4,
+      "resume": "",
+      "resultat": "adoptee",
+      "voix": null,
+      "page": 1
+    }
+  ],
+  "ecartes": [
+    "date de séance 2026-12-01 absente de la lecture de Tesseract, retirée"
+  ]
 }

@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas donner suite au projet de « motion » demandant de retirer le renard roux de la liste des espèces susceptibles d’occasionner des dégâts.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        9
+      ],
       "page": 5
     },
     {

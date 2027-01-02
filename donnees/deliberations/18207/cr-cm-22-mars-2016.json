@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un tarif unitaire de 4.00 € au cinéma Le Rio pendant le Printemps du Cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 15
     },
     {

@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil décide, à titre social et exceptionnel, la mise à disposition gracieuse de la salle polyvalente à l'association SOLEN d'Aubenas pour l'organisation d'un concert.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 5
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil crée à compter du 01.01.2020 un poste d'adjoint administratif territorial à temps non complet, de 29 heures par semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

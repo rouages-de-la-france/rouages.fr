@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil accepte de verser à la commune de Thizy les Bourgs une participation de 150 euros pour le renouvellement du matériel du RASED.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

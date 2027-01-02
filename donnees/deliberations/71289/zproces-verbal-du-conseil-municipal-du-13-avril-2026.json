@@ -150,7 +150,11 @@
       "famille": 2,
       "resume": "Le conseil formule des offres d'achat de 77 000 € pour le 3 rue de Saint Pierre, avec 5 000 € pour la licence IV et 3 500 € pour le matériel, et de 61 000 € pour le 5 rue de Saint Pierre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 18
     },
     {

@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite l'aide financière de l'Etat (DETR 2021) pour le nettoyage de la façade de l'église (6 375 € HT) et la création de toilettes (13 625 € HT).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite l'aide financière de l'Etat (DETR 2021) pour l'installation de 2 nouvelles caméras et le redéploiement de 2 caméras existantes, selon un devis de 29 041.53 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

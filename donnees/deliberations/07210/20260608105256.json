@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le CFU 2025, avec un résultat de clôture de 100 198,15 € en fonctionnement, de - 59 369,80 € en investissement et un résultat global de 40 828,35 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2026 : 533 752,15 € en fonctionnement et 389 717,26 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {

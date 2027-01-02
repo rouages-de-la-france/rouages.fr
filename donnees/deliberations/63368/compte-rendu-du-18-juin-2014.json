@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet de Schéma d’Aménagement et de Gestion des Eaux du bassin versant Allier aval.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

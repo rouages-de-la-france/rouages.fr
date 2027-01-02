@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’ensemble des tarifs communaux 2016, applicables à compter du 1er Janvier 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 2
     },
     {

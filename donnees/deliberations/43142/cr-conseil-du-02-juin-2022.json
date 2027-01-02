@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil adhère à la charte d’entretien des espaces publics, la commune n’utilisant plus de produits phytosanitaires et pouvant prétendre au niveau 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la mise en place de la nouvelle nomenclature M57 à compter du 01 Janvier 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 4
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la société ELDONIA à effectuer des fouilles paléontologiques sur les talus municipaux du chemin du « tacot », à condition de remettre les talus en état, d'obtenir l'accord de la mairie avant tout abattage d'arbres et de prendre la responsabilité des dégâts aux propriétés privées riveraines.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le forfait de raccordement à 45 € au lieu de 38 € et la redevance de consommation à 1.47 € au lieu de 1.27 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 3
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil approuve des avenants pour des travaux supplémentaires sur le réseau de chaleur et la chaufferie aux granulés de bois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil se prononce pour l'application des pénalités de retard prévues aux marchés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 4
     },
     {

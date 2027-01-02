@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil accepte la modification de l'article 6 des statuts du SIVOS de la région de Billom, portant sur le nombre de délégués élus par commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {

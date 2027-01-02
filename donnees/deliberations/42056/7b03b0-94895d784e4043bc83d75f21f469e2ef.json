@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil décide de la fermeture administrative de l'école de Verlieu et transmet la délibération à l'inspection d'académie et à la préfecture de la Loire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 1
     }
   ],

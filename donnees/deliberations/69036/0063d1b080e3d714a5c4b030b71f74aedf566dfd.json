@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil valide la proposition de location de la salle d'animation rurale aux classes en 7 de Saint-Lager à 1 200 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil décide de louer l'ancienne gare à l'association L'Abri pour un loyer mensuel de 600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {

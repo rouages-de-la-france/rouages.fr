@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2022 à 36.60 % pour le foncier bâti, taux départemental inclus, et 33.67 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 5,
       "resume": "Le conseil valide le règlement intérieur du cimetière communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {

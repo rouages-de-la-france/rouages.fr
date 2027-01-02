@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d'adjoints à 5.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -64,7 +68,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

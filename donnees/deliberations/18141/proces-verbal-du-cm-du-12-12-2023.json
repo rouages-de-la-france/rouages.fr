@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve la décision modificative n°3 du budget principal 2023, équilibrée à 65 000,00 € en investissement et à 9 500,00 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 44
     },
     {

@@ -28,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la transmission au service d’urbanisme de la communauté de communes de la demande de modification du PLU présentée par la Sté ELEMENT pour son projet photovoltaïque.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -37,7 +41,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la proposition, avec la commune de Salavas, d’acheter pour 30 000 euros les bâtiments du haut de la ferme du Rieusset, pour y créer une maison pour les chasseurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

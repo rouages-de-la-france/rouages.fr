@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        3
+      ],
       "page": 7
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023 du service de l’eau potable et de l’assainissement des eaux usées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        3
+      ],
       "page": 8
     },
     {

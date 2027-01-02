@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "Le conseil donne un avis favorable à un parc solaire sur l'ancienne décharge communale (parcelle AC 93), retient la SCIC Enercoop Auvergne-Rhône-Alpes et autorise la signature d'une promesse de bail emphytéotique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        2,
+        null
+      ],
       "page": 14
     },
     {

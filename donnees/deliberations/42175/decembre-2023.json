@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil instaure un sursis à statuer pour les demandes d'autorisation dont les projets ne correspondent pas aux orientations débattues pour le futur PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'association Graines de Pouillerots une subvention exceptionnelle de 1 500 € et une avance de subvention 2024 de 5 000 € en janvier 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

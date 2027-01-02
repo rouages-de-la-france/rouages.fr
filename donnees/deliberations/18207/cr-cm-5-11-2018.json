@@ -123,7 +123,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à mettre gracieusement le Centre culturel Louis Aragon à disposition du Collège Voltaire pour la cérémonie de remise des diplômes du 7 décembre 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

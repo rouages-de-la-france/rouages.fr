@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve le rapport 2024 présenté par la mandataire de la commune au sein de la SPL Cap Métropole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -145,7 +153,11 @@
       "famille": 7,
       "resume": "Le conseil municipal approuve le projet de plan partenarial de gestion de la demande de logement social 2026-2031 et confirme la participation de la commune comme lieu d'accueil et d'information, en qualité de guichet 1.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 16
     }
   ],

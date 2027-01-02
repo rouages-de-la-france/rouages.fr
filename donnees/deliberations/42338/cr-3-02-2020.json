@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le projet de périmètre du futur syndicat issu de la fusion du syndicat Roannaise de l'eau, du syndicat des eaux Rhône Loire Nord, du syndicat Rhins Rhodon Trambouzan et de ses affluents et du syndicat des eaux du Gantet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

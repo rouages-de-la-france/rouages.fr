@@ -159,7 +159,11 @@
       "famille": 6,
       "resume": "Fixe les tarifs 2025 : pour l'eau potable, un abonnement de 66 et un prix de 0,72 jusqu'à 120 m3 ; pour l'assainissement, un abonnement de 40 et un prix de 0,95 par m3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 12
     },
     {

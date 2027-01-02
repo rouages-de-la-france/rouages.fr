@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil garantit à hauteur de 50 %, soit 1 035 500 € en principal, un emprunt d'ENEAL destiné à l'acquisition de l'EHPAD « Le Val Dorlay ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 10
     },
     {
@@ -105,7 +109,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'éclairage public rue du Cimetière conduits par le SIEL, d'un montant de 4 283 € HT, avec une participation de la commune de 4 197 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 15
     },
     {
@@ -114,7 +122,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'ajout par le SIEL d'un point lumineux boulevard Noël Landy, d'un montant de 3 738 € HT, avec une participation de la commune de 3 663 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 16
     },
     {

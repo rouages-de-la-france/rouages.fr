@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil adopte la mise à disposition de locaux, à titre gratuit, à la Compagnie Emilie VALANTIN.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -150,7 +154,11 @@
       "famille": 4,
       "resume": "Le conseil adopte un vœu sur la réforme de l'organisation territoriale et la suppression de la Taxe Professionnelle, envoyé en Préfecture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        3
+      ],
       "page": 6
     }
   ],

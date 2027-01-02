@@ -96,7 +96,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à cinq dimanches travaillés en 2022 dans les concessions automobiles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        6,
+        null
+      ],
       "page": 30
     },
     {
@@ -105,7 +109,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis favorable à huit dimanches travaillés en 2022 dans les commerces de détail, sous réserve d'un avis conforme de Montluçon Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        7,
+        null
+      ],
       "page": 32
     },
     {
@@ -141,7 +149,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n° 2 du budget principal (- 1 013 334,75 € en investissement, + 841 424,05 € en fonctionnement), la décision modificative n° 1 du budget annexe Centres commerciaux et porte à 124 648,52 € le plafond de la subvention d'équilibre à ce budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        5
+      ],
       "page": 41
     },
     {

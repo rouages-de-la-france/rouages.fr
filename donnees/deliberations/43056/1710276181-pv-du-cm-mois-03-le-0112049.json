@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 600€ à l’Association Culturelle et Sociale de Chanteuges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 500€ à Musikenjeu.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 300€ à Chanteenagers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -96,7 +108,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100€ à l’ADMR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 2
     }
   ],

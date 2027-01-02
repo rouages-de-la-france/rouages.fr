@@ -55,7 +55,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion contre la généralisation de la limitation de vitesse à 80 km/h, demandant que la mesure soit appliquée avec discernement par chaque préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

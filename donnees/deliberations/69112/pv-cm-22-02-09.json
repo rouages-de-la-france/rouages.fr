@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 7
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les pièces à fournir par les élus pour le remboursement de leurs frais de garde ou d'assistance pendant les réunions liées à leur mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 8
     },
     {

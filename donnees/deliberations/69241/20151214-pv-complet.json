@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis défavorable à l’hypothèse de regroupement, à l’horizon 2020, des communautés de communes du Pays de l’Arbresle, des Vallons du Lyonnais, de la Vallée du Garon et du Pays Mornantais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -114,7 +118,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        8
+      ],
       "page": 6
     }
   ],

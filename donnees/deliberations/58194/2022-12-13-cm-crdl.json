@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil supprime au 1er janvier 2023 des emplois de police municipale et de surveillance de la voie publique, après la création d’une police intercommunale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        5,
+        null
+      ],
       "page": 38
     },
     {
@@ -159,7 +163,11 @@
       "famille": 5,
       "resume": "Le conseil autorise l’ouverture des commerces de détail pour neuf dimanches en 2023.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        5
+      ],
       "page": 56
     },
     {

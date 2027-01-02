@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        39,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le règlement intérieur du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        1
+      ],
       "page": 11
     },
     {
@@ -60,7 +68,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        5,
+        null
+      ],
       "page": 12
     },
     {
@@ -118,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion pour l’exercice 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        2,
+        null
+      ],
       "page": 14
     },
     {
@@ -208,7 +224,11 @@
       "famille": 7,
       "resume": "Le conseil renouvelle les récompenses aux bacheliers de la commune : 200 € pour la mention « très bien », 150 € pour « bien » et 100 € pour « assez bien ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        2
+      ],
       "page": 18
     },
     {

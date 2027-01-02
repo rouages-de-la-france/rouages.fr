@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer une déclaration préalable pour la réfection de la toiture du bâtiment « la Passerelle », où le bardage bois des deux pans (450 m²) sera remplacé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 4
     },
     {

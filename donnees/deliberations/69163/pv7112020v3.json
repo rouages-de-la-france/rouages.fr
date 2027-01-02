@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil autorise la signature de la convention relative au versement à l’ARDAB d’une subvention de 1 500 € pour le défi foyer à alimentation positive.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 13
     }
   ],

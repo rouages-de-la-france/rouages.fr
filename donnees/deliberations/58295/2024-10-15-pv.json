@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil porte les charges locatives de la maison de santé à 2 € par m² à compter du 1er novembre 2024, plus une part fixe de 18,90 € pour la téléphonie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil décide de ne pas demander aux professionnelles de santé de régularisation de charges pour la facture d’électricité d’environ 4000 € couvrant janvier 2023 à août 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 3
     }
   ],

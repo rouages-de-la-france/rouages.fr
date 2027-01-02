@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le transfert à la commune d'environ 70 m2 de la parcelle A n°224, sollicite l'autorisation du préfet et autorise le maire à signer le contrat de bail avec Free Mobile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

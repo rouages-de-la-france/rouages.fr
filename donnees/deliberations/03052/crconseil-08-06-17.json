@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable de principe sur le projet de parc éolien de la société Vents d’Oc Energies Renouvelables, l’autorise à conduire les études et donne un accord de principe à la pose d’un mât de mesure de vent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’organisation de la semaine scolaire sur 4 jours, lundi, mardi, jeudi et vendredi, à compter de la rentrée 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -127,7 +135,11 @@
       "famille": 8,
       "resume": "Le conseil demande au Préfet de l’Allier de suspendre toute autorisation relative à la carrière d’Archignat, le temps d’organiser une nouvelle consultation du public et des municipalités concernées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 6
     }
   ],

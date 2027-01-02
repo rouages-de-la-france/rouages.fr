@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil crée un poste de technicien territorial pour seconder le directeur des services techniques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 1,
       "seance": "2018-01-24"
     },
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2017 de la commune et l'affectation des résultats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 3,
       "seance": "2018-02-28"
     },
@@ -95,7 +103,11 @@
       "famille": 6,
       "resume": "Le conseil se prononce sur les orientations budgétaires pour 2018 après leur présentation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 3,
       "seance": "2018-02-28"
     },
@@ -125,7 +137,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 4,
       "seance": "2018-02-28"
     },
@@ -135,7 +151,11 @@
       "famille": 6,
       "resume": "Le conseil vote les dépenses de fonctionnement du budget principal 2018, hors subventions, dans une section de 6 652 888,44 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 5,
       "seance": "2018-03-22"
     },
@@ -165,7 +185,11 @@
       "famille": 6,
       "resume": "Le conseil vote les dépenses d'investissement du budget principal 2018, dans une section de 6 240 000,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 5,
       "seance": "2018-03-22"
     },
@@ -215,7 +239,11 @@
       "famille": 6,
       "resume": "Le conseil inscrit au budget 150 000 € de la participation due au SYDER en 2018 et fait financer le reste, 368 192,74 €, par l'impôt.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 6,
       "seance": "2018-03-22"
     },
@@ -375,7 +403,11 @@
       "famille": 1,
       "resume": "Le conseil tire le bilan de la concertation et arrête le projet de plan local d'urbanisme, qui sera transmis pour avis aux personnes publiques associées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 12,
       "seance": "2018-05-31"
     },

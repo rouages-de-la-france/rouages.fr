@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Donne son accord aux travaux du Syndicat Départemental d'Energies du Cantal, de 24 480, 00€ HT, et au versement d'un fonds de concours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

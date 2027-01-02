@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à partir de septembre 2023 le prix du repas à 4,70 € pour un enfant et 7,00 € pour un adulte, et à 4,40 € à partir du deuxième enfant d'une même fratrie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {

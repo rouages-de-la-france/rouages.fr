@@ -69,7 +69,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'offre d'Engie, de 30 345,34 € pour une consommation annuelle estimée à 359 MWh, et autorise le maire à signer le contrat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        3
+      ],
       "page": 4
     },
     {

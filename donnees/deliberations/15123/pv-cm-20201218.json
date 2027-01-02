@@ -37,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil municipal instaure une participation pour le financement de l'assainissement collectif, applicable à tous ses bénéficiaires, et la fixe à 2000€ par maison desservie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -73,7 +77,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 1
     },
     {

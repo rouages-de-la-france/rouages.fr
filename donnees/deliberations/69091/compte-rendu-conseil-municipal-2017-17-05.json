@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide qu’il n’y a pas lieu de se constituer partie civile ; un élu ayant un intérêt à l’affaire ne participe pas au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        6,
+        null
+      ],
       "page": 2
     }
   ],

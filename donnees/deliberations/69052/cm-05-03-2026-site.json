@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2026, équilibré à 2 563 857,60 € en investissement et 4 626 883,60 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 2
     },
     {

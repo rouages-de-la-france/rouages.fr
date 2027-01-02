@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des articles 1 et 8 des statuts du Sicala.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {

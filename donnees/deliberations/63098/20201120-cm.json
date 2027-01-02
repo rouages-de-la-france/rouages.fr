@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide les subventions aux associations, de 110 euros à 1000 euros, dont 1000 euros à Chemins et Patrimoine au Pays des toupis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

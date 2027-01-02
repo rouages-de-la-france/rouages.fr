@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de contracter auprès de la Caisse Régionale de Crédit Agricole Mutuel Centre-Est un emprunt à court terme de 600 000 €, sur 12 mois, au taux fixe de 3.77 %, avec 600 € de frais de dossier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

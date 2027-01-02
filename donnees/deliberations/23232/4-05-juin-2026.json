@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de 384 € de Chifo’net, chantier d’insertion du Comité d’accueil creusois, pour 12h de ménage par mois dans les locaux communaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le compte rendu de la commission sociale et le devis du spectacle de Noël, d’un montant de 1 031,68 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

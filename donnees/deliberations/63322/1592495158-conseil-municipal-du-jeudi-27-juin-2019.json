@@ -96,7 +96,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à vendre le lot A, parcelles YT 200 et YT 202, d'une superficie de 694 m², pour 71 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 3
     },
     {

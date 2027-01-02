@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Il est décidé de demander des subventions pour la mise au gabarit d’une route forestière à Chavarot, dont le devis s’élève à 13 131€ HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 2
     },
     {

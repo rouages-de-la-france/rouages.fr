@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable sur la demande d'autorisation environnementale et sur le permis de construire présentés pour la création de 18,9 ha de serres maraîchères.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

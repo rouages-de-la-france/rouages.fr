@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer un contrat de sponsoring prévoyant un partenariat financier à la hauteur de 200 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1
     },
     {

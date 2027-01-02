@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accorde aux forains de la fête du Troquis une subvention totale de 1595 €, pour 228 tickets gratuits d'une valeur de 1315 € et une aide supplémentaire de 40 € par forain.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

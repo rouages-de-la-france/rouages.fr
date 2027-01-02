@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil décide de solliciter le Département du Rhône pour une aide à l’acquisition d’un terrain de 7600 m² situé en Espace Naturel Sensible.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

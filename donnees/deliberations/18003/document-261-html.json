@@ -51,7 +51,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à signer avec l'ANTAI la convention relative à la mise en œuvre de la verbalisation électronique sur la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     },
     {

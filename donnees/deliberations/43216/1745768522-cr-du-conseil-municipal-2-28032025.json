@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil refuse la contribution aux dépenses de fonctionnement sollicitée par l’association CALANDRETA VELAVA, qui dispense un enseignement en occitan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

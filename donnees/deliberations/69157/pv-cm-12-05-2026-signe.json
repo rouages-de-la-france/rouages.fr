@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil autorise l'acquisition de 4 cartes achat pour un montant de plafond annuel de 8 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        2
+      ],
       "page": 7
     },
     {

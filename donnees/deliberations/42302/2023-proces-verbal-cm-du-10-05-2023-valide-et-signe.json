@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil donne un avis favorable aux modifications des statuts de la SPL Cap Métropole, dont l’ajout de l’efficacité énergétique des bâtiments à son objet et la création d’un poste de vice-président, et mandate le représentant de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser à l’association des Jardins familiaux une subvention exceptionnelle de 500 € pour la réparation des abris de jardins, estimée à 4 745 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        1,
+        null
+      ],
       "page": 10
     },
     {

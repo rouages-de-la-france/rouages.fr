@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à l’ouverture des commerces les dimanches 12 et 19 janvier, 16 mars, 15 et 29 juin, 31 août, 14 septembre, 12 octobre, 16 novembre, 7, 14 et 21 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

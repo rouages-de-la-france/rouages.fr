@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil donne un accord favorable à une étude de travaux pour accueillir le point-vente dans les locaux de l'ancienne Poste.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le vote du budget primitif 2017 (430 255,16 € en fonctionnement, 140 986,51 € en investissement) donne 7 voix pour et 7 voix contre ; les travaux d’investissement sont reportés.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        7,
+        7,
+        null
+      ],
       "page": 2
     }
   ],

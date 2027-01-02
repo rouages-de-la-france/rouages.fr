@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet culturel de la médiathèque pour la période 2021-2026, composé de quatre axes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil décide de créer un emploi permanent de travailleur social à temps complet (35h), relevant du cadre d'emplois des assistants socio-éducatifs territoriaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 8
     },
     {

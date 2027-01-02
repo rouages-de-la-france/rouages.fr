@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le maintien du parking, sa remise en état avec marquage au sol de 9 places et sa fermeture avec mise en place d'un portique d'une hauteur d'environ 1,80 m.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 1,
       "seance": "2016-01-26"
     },
@@ -25,7 +29,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1,
       "seance": "2016-01-26"
     },
@@ -185,7 +193,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget du lotissement du Pré-Battoir, équilibré à 200 000,00 € en fonctionnement et 268 217,35 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 8,
       "seance": "2016-03-29"
     },
@@ -379,7 +391,11 @@
       "famille": 3,
       "resume": "Le conseil supprime, à compter du 1er juillet 2016, l'indemnité d'administration et de technicité instituée pour les agents du cadre d'emploi d'ATSEM 1ère classe ayant des fonctions de direction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 15,
       "seance": "2016-06-30"
     },
@@ -399,7 +415,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les redevances des contrôles d'assainissement non collectif, dont 93,00 € pour les diagnostics de bon fonctionnement, 114,00 € en cas de vente et 180,00 € pour la bonne exécution des installations neuves ou réhabilitées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 15,
       "seance": "2016-06-30"
     },
@@ -419,7 +439,11 @@
       "famille": 1,
       "resume": "Le conseil rejette, par un vote à bulletin secret (4 bulletins blancs), le Projet d'Intérêt Général du préfet de la Loire, qui permettrait l'extension du zonage NCa spécifique carrière.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        9,
+        null
+      ],
       "page": 16,
       "seance": "2016-06-30"
     },

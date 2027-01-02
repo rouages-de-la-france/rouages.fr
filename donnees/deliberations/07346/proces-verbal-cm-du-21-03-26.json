@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 8 postes d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire une partie de ses attributions pour la durée de son mandat, dont la modification des tarifs dans la limite d'une hausse de 20 %, les emprunts dans la limite de 2 000 000 €, les marchés d'un montant inférieur à 216 000 € HT et les lignes de trésorerie jusqu'à 1 000 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 8
     },
     {

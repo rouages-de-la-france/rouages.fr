@@ -28,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil attribue les marchés de prestations de scénographie des espaces d'exposition « le secret des temps » et autorise le maire à les signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la proposition d'emprunt de 600 000 € de la Caisse d'épargne et autorise le maire à signer le contrat de prêt.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 2
     },
     {

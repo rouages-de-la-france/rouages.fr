@@ -105,7 +105,11 @@
       "famille": 0,
       "resume": "Le conseil vote l’achat de caméras pour les sites privés de Chancelade et des Persats et de cadenas pour les portails.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 2
     },
     {

@@ -100,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la motion de soutien à l'action de l'Association des Maires de France pour alerter les pouvoirs publics sur la baisse massive des dotations de l'Etat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {

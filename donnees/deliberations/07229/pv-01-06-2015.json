@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil demande aux parlementaires de prendre en considération les attentes de l'Association des Maires Ruraux de France et de s'opposer à l'adoption en l'état du projet de loi NOTRe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

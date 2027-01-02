@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil municipal autorise le maire à signer la convention de location de la salle polyvalente avec l'Association de Gym Volontaire du Berry, du 1er janvier 2025 au 31 décembre 2025, à 25 € par séance effective.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil municipal refuse la demande de subvention de l'école pour une classe de découverte, mais une subvention de 1.500 € sera accordée au budget 2025 pour les sorties scolaires programmées par l'école de Bannay.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        13,
+        null
+      ],
       "page": 3
     },
     {
@@ -104,7 +112,11 @@
       "famille": 1,
       "resume": "Le conseil municipal décide de ne pas proposer, sur le territoire de la commune, de zones d'accélération pour l'implantation d'installations terrestres de production d'énergies renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {

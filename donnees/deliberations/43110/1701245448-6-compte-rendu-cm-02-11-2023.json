@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil approuve deux zones d’accélération des énergies renouvelables : le terrain de « la quille » et la zone du Pont de Lamothe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

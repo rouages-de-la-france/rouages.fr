@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'assujettissement à la TVA de la production d'électricité des 56 panneaux photovoltaïques de l'école du Vinobre et autorise le maire à effectuer les démarches auprès de l'administration fiscale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à déposer des demandes de subvention auprès du Département et de la Communauté de communes du Bassin d'Aubenas pour des travaux de voirie, la commune prenant en charge la part restante.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

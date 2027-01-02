@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet d'une entreprise de pompes funèbres de créer une chambre funéraire dans l'ancienne salle paroissiale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 3
     },
     {

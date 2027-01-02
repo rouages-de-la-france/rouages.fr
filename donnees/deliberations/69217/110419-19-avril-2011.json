@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil affecte les résultats à hauteur de 74 458,80 en section de fonctionnement et de 139 374,20 en section d’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2011, arrêté à 614 205.56 en dépenses et en recettes, dont 433 482.80 en fonctionnement et 180 722.76 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     }
   ],

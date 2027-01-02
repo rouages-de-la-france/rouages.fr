@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil valide le projet d’aménagement de la place du haut du bourg pour un montant de 264 468,45 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     }
   ],

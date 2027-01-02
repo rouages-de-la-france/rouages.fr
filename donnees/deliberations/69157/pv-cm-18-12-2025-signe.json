@@ -222,7 +222,11 @@
       "famille": 8,
       "resume": "Le conseil adopte un vœu de soutien à la motion de l'Association des Maires de France pour la liberté locale et les moyens d'agir des communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 14
     }
   ],

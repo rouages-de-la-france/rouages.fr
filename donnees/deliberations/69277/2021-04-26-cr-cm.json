@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil approuve un partenariat avec l’OPAC du Rhône et autorise des négociations exclusives pour l’aménagement du quartier de Vurey.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        2,
+        null
+      ],
       "page": 5
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde des subventions à quatre associations : 3 000 € à Un P'tit Air de Festival, 1 500 € à Castrum Lordo, 500 € à Balad'Café et 1 000 € à Lournand Notre Patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

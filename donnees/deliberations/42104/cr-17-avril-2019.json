@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l'attribution d'une subvention de 100 € au Comité d'Entraide du Roannais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {

@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°1, qui réduit le nombre de berceaux de 26 à 24 et ramène le montant total prévisionnel des subventions de 1 299 010 € à 1 254 804 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 251
     },
     {

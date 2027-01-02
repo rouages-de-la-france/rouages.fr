@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil municipal accepte les subventions aux associations, dont 6 000 € au Club de football, 4 500 € à la Coopérative OCCE et 1 500 € à la Caisse des écoles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        1,
+        null
+      ],
       "page": 3
     },
     {

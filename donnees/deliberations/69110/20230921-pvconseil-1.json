@@ -77,7 +77,11 @@
       "famille": 0,
       "resume": "Par un vote de principe, le conseil municipal se prononce pour le devis de Géolis relatif à la maîtrise d'œuvre de l'aménagement du bourg de l'Aubépin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

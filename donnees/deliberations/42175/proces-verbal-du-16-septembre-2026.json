@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil fixe les loyers des logements actuellement libres à 450 € pour les petits et 500 € pour les grands, sans modifier ceux des logements occupés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le passage de caméras dans des tronçons du réseau d'eaux pluviales et retient l'offre de la société LRA Contrôle pour 1 580 € HT, soit 1 896 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

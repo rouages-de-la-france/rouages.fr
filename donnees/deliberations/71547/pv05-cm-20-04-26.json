@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 1 500 € à la CUMA, qui met du matériel à disposition.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

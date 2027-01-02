@@ -141,7 +141,11 @@
       "famille": 4,
       "resume": "Le conseil adopte une motion qui appelle l’Etat à maintenir sous son autorité la ligne nationale Paris-Bourges-Montluçon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 9
     }
   ],

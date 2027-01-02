@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le règlement intérieur modifié, dont l'annexe relative au placement des conseillers municipaux change après une démission du groupe Givors Fière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        2,
+        null
+      ],
       "page": 4
     },
     {

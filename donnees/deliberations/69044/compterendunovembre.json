@@ -109,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à signer l'avenant n° 1 à la convention avec l'association PARADOXE, qui porte la subvention 2019 de 33 300 € à 40 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 19
     },
     {

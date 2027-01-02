@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 2 500€ à l’association « Rythme et Danse ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

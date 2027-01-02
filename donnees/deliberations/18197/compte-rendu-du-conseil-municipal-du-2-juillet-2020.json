@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide un abattement de 30 % pour l’ensemble des redevables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’appliquer les tarifs énoncés au 1er janvier 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -159,7 +167,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à fixer par arrêté les bénéficiaires de la prime exceptionnelle et le montant alloué à chacun, dans la limite des plafonds.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -168,7 +180,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à modifier le tableau des effectifs et à créer des emplois saisonniers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -177,7 +193,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -267,7 +287,11 @@
       "famille": 6,
       "resume": "Le conseil décide de maintenir les taux d’imposition des trois taxes locales et de la Cotisation Foncière des Entreprises pour l’année 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

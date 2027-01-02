@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire à lancer une consultation de trois architectes pour le diagnostic des maçonneries du clocher Saint-Sauveur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil accepte les devis de 778 € TTC pour la restauration d'un tableau de la salle du conseil municipal et de 550 € TTC pour son encadrement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -60,7 +68,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

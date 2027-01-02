@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la mise en vente en agence du 3 rue du moulin à 32 000.00 € et du 5 rue du moulin à 35 000.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     },
     {

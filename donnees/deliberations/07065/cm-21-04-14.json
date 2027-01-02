@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve que la commune paie 2000€ par an pendant 20 ans pour l’installation de la fibre, pris sur les attributions de compensation que verse la Communauté de Communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil acceptera la proposition de rachat de la société CELLNEX après quelques précisions à valider sur le périmètre de la zone concernée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 1
     },
     {

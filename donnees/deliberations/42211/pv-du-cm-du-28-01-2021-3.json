@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil refuse l'annulation de 3 mois de loyers demandée par l'exploitant de l'auberge communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 3
     },
     {

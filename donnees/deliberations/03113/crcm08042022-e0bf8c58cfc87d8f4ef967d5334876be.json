@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2022 aux associations, dont 3 000 € à l’association Procédé Zèbre et 270 € à l’association des parents d’élèves ; les présidents d’associations n’ont pas pris part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        3,
+        null
+      ],
       "page": 4
     },
     {

@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion de la commune de Lempty au SMEA de la Basse-Limagne pour l'assainissement collectif, et la modification des statuts du syndicat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        3,
+        null,
+        10
+      ],
       "page": 2
     },
     {

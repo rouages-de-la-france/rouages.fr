@@ -123,7 +123,11 @@
       "famille": 1,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 2% les tarifs des repas de la restauration scolaire, ce qui correspond à la hausse de l'inflation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 8
     },
     {

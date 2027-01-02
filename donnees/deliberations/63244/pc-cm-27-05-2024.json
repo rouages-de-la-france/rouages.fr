@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil attribue au cabinet AURA MIS la mission d'assistance à maîtrise d'ouvrage pour la réalisation d'un groupe scolaire, pour 32 000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 7
     },
     {

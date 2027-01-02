@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la convention d'autorisation de passage, de balisage et d'entretien des chemins de randonnée, conclue pour une durée de 7 ans, renouvelable tacitement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’instituer la Taxe sur la Vacance des Locaux d’Habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil décide de proposer la vente du terrain au prix de 12 € du m² minimum, en prenant en charge le bornage, les frais de notaire étant à la charge des acheteurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 3
     },
     {

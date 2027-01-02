@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2023, équilibré à 1 636 323,22 € en fonctionnement et 1 470 190,42 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 4
     }
   ],

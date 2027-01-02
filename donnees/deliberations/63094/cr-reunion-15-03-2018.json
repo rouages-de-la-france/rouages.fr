@@ -37,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil vote une coupure nocturne identique de l'éclairage public dans le bourg et les villages.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

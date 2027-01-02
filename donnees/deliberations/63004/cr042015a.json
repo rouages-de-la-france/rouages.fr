@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l'offre de la SAS VULCANO et autorise la signature de la convention de délégation, jusqu'au 31 octobre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 1
     },
     {

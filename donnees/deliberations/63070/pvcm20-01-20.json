@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le retrait de la délibération du 9 décembre 2019 sur le déclassement et la cession d'une partie du domaine public rue de Montrognon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        14,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le déclassement et la cession d'une partie du domaine public rue de Montrognon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        14,
+        null
+      ],
       "page": 2
     }
   ],

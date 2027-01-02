@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention exceptionnelle de 300 € à l'école Sainte Philomène pour un séjour scolaire de 20 élèves de Chambaron/Morge.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 8
     },
     {

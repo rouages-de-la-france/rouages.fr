@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil adopte une convention avec le lotisseur pour les voies, espaces et équipements communs du lotissement, qui devra être complétée et précisée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil rejette le projet d'assainissement collectif d'Évolis 23, de 464 649 € HT, dont il juge le montant trop élevé.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        8,
+        null
+      ],
       "page": 8
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 12
     }
   ],

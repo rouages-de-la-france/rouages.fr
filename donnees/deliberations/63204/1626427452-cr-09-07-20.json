@@ -46,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 690 € le tarif de la salle polyvalente le week-end pour les extérieurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 150 € le tarif d'un jour supplémentaire de location de la salle polyvalente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -73,7 +81,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif de la salle polyvalente pour un jour isolé hors week-end, à 200 € ou 400 € selon le locataire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     },
     {

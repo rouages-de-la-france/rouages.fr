@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil fixe le prix de vente de la parcelle cadastrée AH 9, bien de section, à 1 500 € soit 3,43 €/m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 8,
       "resume": "Le conseil ne souhaite pas se prononcer sur la motion « Zéro Artificialisation Nette » de l'Association des maires ruraux de France.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        1,
+        null,
+        14
+      ],
       "page": 5
     },
     {

@@ -114,7 +114,11 @@
       "famille": 8,
       "resume": "Le conseil approuve à l'unanimité une convention de partenariat avec la Délégation militaire départementale et l'Escadron de protection 1G.702, sur la mémoire, la jeunesse et la citoyenneté.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        8
+      ],
       "page": 64
     },
     {
@@ -168,7 +172,11 @@
       "famille": 2,
       "resume": "Le conseil approuve à la majorité une convention d'occupation du domaine public au profit de la SCI La Tour, sur la parcelle BE 612, pour un parking sécurisé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        8,
+        null
+      ],
       "page": 71
     },
     {
@@ -231,7 +239,11 @@
       "famille": 1,
       "resume": "Le conseil approuve à la majorité le cahier des charges de rétrocession du fonds de commerce situé 12 place Guy Coquille, préempté par la ville en 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        10,
+        null
+      ],
       "page": 79
     },
     {

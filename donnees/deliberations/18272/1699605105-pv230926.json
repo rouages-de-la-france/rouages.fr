@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des subventions aux associations pour 2023, dont 50 € aux JSP des Aix d’Angillon et à la sabotée sancerroise, pour un total de 3 500,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -87,7 +91,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l’état d’assiette des coupes de l’année 2024 pour le projet futurochênes et demande à l’Office National des Forêts la désignation des coupes inscrites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

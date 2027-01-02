@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

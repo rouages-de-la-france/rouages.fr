@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil donne délégation au maire pour la durée de son mandat, dont les emprunts dans la limite d'un montant annuel de 500 000 € et les lignes de trésorerie dans la limite de 50000€ par année civile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

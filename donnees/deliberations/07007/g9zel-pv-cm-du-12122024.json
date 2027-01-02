@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil augmente de 10 %, à compter du 1er janvier 2025, les indemnités brutes des trois adjoints, de 732.49 € à 805.74 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

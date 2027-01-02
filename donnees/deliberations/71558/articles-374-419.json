@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil vote un essai de priorité à gauche en venant de la route de Bourg-en-Bresse, avec des mesures de vitesse.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

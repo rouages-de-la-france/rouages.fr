@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le maire est autorisé à demander à deux agences immobilières une estimation du domaine, qui serait proposé à la vente.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 5,
       "resume": "Le conseil décide de transférer le pouvoir de police spéciale du maire au président de la communauté de communes Vierzon Sologne Berry.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        4,
+        null
+      ],
       "page": 4
     },
     {
@@ -73,7 +81,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi d’adjoint technique, agent polyvalent à l’indice brut 350, pour accroissement temporaire d’activité ou remplacement en cas de congés maladie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -100,7 +112,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 6
     },
     {

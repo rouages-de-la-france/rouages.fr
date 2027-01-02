@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux de 5.7 % et les fixe à 27,81 % pour le foncier bâti et à 21,08 % pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -141,7 +145,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 700.00€ à l’Association Sioule et Patrimoine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 5
     },
     {

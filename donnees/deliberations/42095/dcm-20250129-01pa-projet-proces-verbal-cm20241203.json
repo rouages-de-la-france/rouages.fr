@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 17 septembre 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        7,
+        null
+      ],
       "page": 18
     },
     {
@@ -159,7 +163,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget 2024 de la ville.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 48
     },
     {
@@ -177,7 +185,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de fonctionnement de 800 € à l’Union Locale du Syndicat CFTC pour l’année 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 50
     },
     {
@@ -204,7 +216,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 53
     },
     {
@@ -303,7 +319,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention d’approvisionnement en fruits et légumes bio entre la ville et l’ESAT « Les Ateliers de l’Ondaine », qui prépare les repas des cantines scolaires.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 73
     },
     {
@@ -375,7 +395,11 @@
       "famille": 5,
       "resume": "Le conseil émet un avis sur le calendrier des dimanches d’ouverture en 2025 des commerces de détail et sur celui proposé par l’organisation patronale Mobilians.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        1
+      ],
       "page": 83
     }
   ],

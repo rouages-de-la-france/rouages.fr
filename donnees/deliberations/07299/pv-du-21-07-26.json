@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la participation aux frais scolaires des élèves de la commune qui fréquentent l'école publique de Satillieu, soit 700,00€ par élève de maternelle et 620.00€ par élève d'élémentaire, et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     },
     {

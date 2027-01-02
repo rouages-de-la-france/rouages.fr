@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs de la salle au 1er janvier 2024, dont le week-end à 630,00 €, gratuit à la première utilisation puis à 315,00€ à la deuxième pour les associations pouguoises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -168,7 +172,11 @@
       "famille": 2,
       "resume": "Le conseil met gratuitement une salle communale à disposition du Rotary Club Nevers Confluences tous les quinze jours, sous réserve de disponibilité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 30
     },
     {

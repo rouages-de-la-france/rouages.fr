@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le bilan des acquisitions et cessions effectuées en 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2022 du budget principal : résultat de clôture de 1 286 191,81 € en fonctionnement et de -223 932,58 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 10
     },
     {
@@ -87,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat 2022 : 1 086 191,81 € reportés en fonctionnement et 200 000,00 € au financement de l'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 11
     },
     {
@@ -96,7 +108,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux pour 2023 : taxe d'habitation des résidences secondaires 14.30 %, foncier bâti 30.86 %, foncier non bâti 49.10 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 13
     },
     {
@@ -114,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil met à jour l'autorisation de programme de l'aménagement sportif des bords du Rhône, d'un montant de 619 882 €, dont 610 000 de crédits de paiement en 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 15
     },
     {

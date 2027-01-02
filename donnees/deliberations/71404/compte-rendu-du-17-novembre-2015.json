@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'attribution des lots du marché de la médiathèque, pour un montant global de 278 747,71 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

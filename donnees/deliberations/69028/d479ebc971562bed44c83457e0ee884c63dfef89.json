@@ -50,7 +50,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la restructuration du restaurant scolaire actuel en bâtiment périscolaire et centre de loisirs, estimée à 519.600 € HT, et autorise le maire à solliciter des subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        1,
+        null
+      ],
       "page": 8
     },
     {

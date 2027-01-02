@@ -69,7 +69,11 @@
       "famille": 8,
       "resume": "Le conseil valide la convention de partenariat entre la ville et la société LIDL.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -114,7 +118,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur fixant le cadre de l'événement et les modalités d'accueil des artistes pour l'édition 2021 du Salon des Carmes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -168,7 +176,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'avenant à la convention avec l'Association Tennis Club Saint-Amandois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 5
     },
     {
@@ -312,7 +324,11 @@
       "famille": 6,
       "resume": "Le conseil décide de maintenir les taux pour l'année 2021 : 48,10 % pour la taxe sur le foncier bâti, 59,20 % pour le foncier non bâti et 25,44 % pour la Cotisation Foncière des Entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -321,7 +337,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2021 du budget principal Ville et des budgets annexes Camping et Cinéma.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 8
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil municipal approuve le projet de règlementation des boisements et donne un avis favorable à la suite de la procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

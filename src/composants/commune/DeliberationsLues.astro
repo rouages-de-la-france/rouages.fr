@@ -34,7 +34,7 @@ const jour = (x: string) => new Date(`${x}T12:00:00Z`).toLocaleDateString('fr-FR
 const pluriel = (n: number, mot: string) => `${n.toLocaleString('fr-FR')} ${mot}${n > 1 ? 's' : ''}`;
 const RESULTAT = { unanimite: 'adoptée à l’unanimité', adoptee: 'adoptée', rejetee: 'rejetée', retiree: 'retirée', '': '' } as const;
 const voix = (v: NonNullable<DeliberationsLues['liste'][number]['voix']>) =>
-  `${v.pour} pour, ${v.contre} contre, ${pluriel(v.abstention, 'abstention')}`;
+  [`${v.pour} pour`, v.contre !== null && `${v.contre} contre`, v.abstention !== null && pluriel(v.abstention, 'abstention')].filter(Boolean).join(', ');
 const majuscule = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const fiches = (texte: string) => themesDe(texte).map((i) => ({ id: THEMES[i].fiche, nom: g.competences.get(THEMES[i].fiche)?.nom ?? THEMES[i].fiche }));
 
@@ -155,7 +155,7 @@ const apres = (de: string, a: string, quoi: string) => {
       La commune publie ses listes de délibérations et ses procès-verbaux en PDF, souvent scannés. Chacun est lu deux
       fois&nbsp;: par un modèle de langue, qui en tire les délibérations, et par une reconnaissance de caractères
       classique, qui sert au contrôle — ou, si le PDF contient son propre texte, par ce texte. Un numéro, un nombre de voix ou un montant n’est repris que si les deux lectures
-      le trouvent.
+      le trouvent&nbsp;; un décompte des voix sans abstention, ou sans voix contre, est celui que le document imprime.
       {resumes && ' Les résumés sont automatiques : la délibération fait foi, et le lien y mène.'}
       Aucun nom de personne n’est repris, ni d’élu ni de particulier&nbsp;; une délibération qui porte sur le cas
       d’une personne est comptée sans intitulé.

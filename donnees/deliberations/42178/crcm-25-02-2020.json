@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil accepte le projet de périmètre du futur syndicat issu de la fusion de la Roannaise de l’Eau, du Syndicat des eaux Rhône-Loire-Nord, du SYRRTA et du Syndicat des eaux du Gantet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

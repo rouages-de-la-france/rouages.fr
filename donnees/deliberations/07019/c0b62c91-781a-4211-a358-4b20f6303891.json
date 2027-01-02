@@ -186,7 +186,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer et à signer la déclaration préalable pour la pose de mobiliers urbains place Parmentier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        1
+      ],
       "page": 31
     },
     {

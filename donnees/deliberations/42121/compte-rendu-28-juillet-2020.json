@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la convention de servitude avec Orange pour une armoire de raccordement optique, contre une indemnité forfaitaire de 2 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

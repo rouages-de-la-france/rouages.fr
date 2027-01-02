@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil municipal refuse la reprise anticipée des résultats de l'exercice 2014 et leur affectation sur 2015.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil municipal n'adopte pas le budget primitif 2015 de la commune, présenté à 680 523,00 € en fonctionnement et 2 864 570,00 € en investissement.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 6
     },
     {

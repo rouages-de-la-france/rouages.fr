@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au déclassement de la Route du Mont Verdun (D92), entre sa jonction avec la D 73 et la sortie de la commune, du réseau des Routes à Grande Circulation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 14
     },
     {

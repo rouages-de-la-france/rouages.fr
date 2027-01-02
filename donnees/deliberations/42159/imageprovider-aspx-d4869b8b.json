@@ -100,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2010 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -198,7 +202,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la réalisation d'une ligne de trésorerie de 700 000 € auprès du Crédit Agricole.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 1
     },
     {

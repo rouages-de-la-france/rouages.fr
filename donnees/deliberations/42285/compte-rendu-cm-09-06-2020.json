@@ -60,7 +60,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la société SOLOVER, à l'euro symbolique, de la parcelle ZA n°138 au lieu-dit « Les Franches Cuillères ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil annule les loyers hors charges d'avril et mai 2020 des locaux du bâtiment communal rue de Terland : 623,42 € pour Couleur Café et 978,36 € pour Méca SR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        1,
+        null
+      ],
       "page": 4
     },
     {

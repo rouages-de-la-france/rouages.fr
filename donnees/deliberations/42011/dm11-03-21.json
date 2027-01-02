@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2010 de la commune, avec un excédent de fonctionnement de 633 343.25 € et un déficit d'investissement de 209 722.28 €, ainsi que le compte de gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        11
+      ],
       "page": 6
     },
     {

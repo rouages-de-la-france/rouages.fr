@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°3 du budget 2024, qui inscrit 20 400 € de crédits supplémentaires pour les programmes « Parking silo » et « Sanisettes », neutralisés par une diminution du programme « Bâtiments communaux 2024 ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 7
     },
     {

@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil valide l'avenant N°1 fixant la rémunération définitive du maître d'œuvre à 87 726,85€ HT, soit 105 272,22€ TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 7
     },
     {

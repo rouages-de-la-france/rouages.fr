@@ -87,7 +87,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'acquisition d'un abri pour les vélos, de couleur anthracite, pour 4 976,40 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 5
     }
   ],

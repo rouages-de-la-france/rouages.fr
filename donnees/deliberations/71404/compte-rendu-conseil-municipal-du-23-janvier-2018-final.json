@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil crée un emploi permanent d'agent de maîtrise à temps complet à compter du 1er avril 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 15
     },
     {
@@ -60,7 +64,11 @@
       "famille": 3,
       "resume": "Le conseil supprime un poste d'adjoint technique principal de 2ème classe à temps complet à compter du 1er avril 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 15
     },
     {
@@ -105,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à la société R2S Concept d'environ 280 m² du domaine public le long de la rue de Chauchy, au prix de 2 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 18
     },
     {
@@ -114,7 +126,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce pour le maintien de l'organisation de la semaine scolaire à 4,5 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 18
     },
     {

@@ -72,7 +72,7 @@
       "famille": 3,
       "resume": "Le conseil décide de créer à compter du 15/10/2024 un emploi non permanent à temps complet pour des travaux d’entretien de voirie et saisonniers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 11
     },
     {
@@ -81,7 +81,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de soutien avec CITEO pour la lutte contre les déchets abandonnés diffus, du 1er janvier au 31 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 12
     },
     {
@@ -103,7 +107,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite de la Région une subvention de 100 000.00 € pour la réhabilitation du dernier commerce, dont l’investissement est de 436 386.64 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 17
     },
     {
@@ -112,7 +120,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite de la Région une subvention au titre du bonus ruralité pour la réhabilitation d’un logement communal lié au dernier commerce, dont l’investissement est de 156 990.48 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 17
     },
     {
@@ -121,7 +133,11 @@
       "famille": 4,
       "resume": "Les élus déclarent avoir pris connaissance du rapport d’activité 2023 de la COR.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        0,
+        null
+      ],
       "page": 18
     },
     {

@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil choisit une entreprise pour le portail de l'atelier municipal, d'un montant de 1490 € HT, et une autre pour la motorisation, d'un montant de 3571,04 TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -123,7 +123,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la transformation de la convention d'adhésion \"Petites Villes de demain\" en convention-cadre ORT, le périmètre et le plan d'actions de celle-ci, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 13
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux des taxes foncières sur le bâti et le non bâti, pour un produit total attendu de 178 202 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 50 € aux DDEN.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        8
+      ],
       "page": 4
     },
     {

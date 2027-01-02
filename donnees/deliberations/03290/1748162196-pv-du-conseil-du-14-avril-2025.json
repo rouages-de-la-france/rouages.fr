@@ -73,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux nécessaires à la vidéosurveillance, d’un montant de 10 896 €, dont 4 375 € pris en charge par le SDE 03 et 6 521 € par la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {

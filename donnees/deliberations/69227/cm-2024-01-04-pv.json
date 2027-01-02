@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 300 euros aux Classes en 4 pour l'apéritif de la journée des classes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 2
     },
     {

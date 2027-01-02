@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2012 de la section La Chevalerie, avec un résultat global de + 34 388.29 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2012 de la section de Rambe, avec un résultat global de + 7 655.90 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2012 de la section de Vachon, avec un résultat global de + 3 188.97 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -113,7 +125,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2013 de la section La Chevalerie : 39 680 € en fonctionnement et 9 148 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     },
     {

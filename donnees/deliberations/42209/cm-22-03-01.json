@@ -24,7 +24,11 @@
       "famille": 8,
       "resume": "Le conseil vote une motion de soutien pour le maintien des services de l’hôpital de Feurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

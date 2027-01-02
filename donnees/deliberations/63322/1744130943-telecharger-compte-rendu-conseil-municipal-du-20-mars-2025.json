@@ -123,7 +123,11 @@
       "famille": 4,
       "resume": "Le conseil fixe les indemnités mensuelles des élus : 1 681.20 € pour le maire, 612.87 € par adjoint et 200.59 € par conseiller délégué.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 7
     },
     {

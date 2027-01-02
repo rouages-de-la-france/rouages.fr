@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accepte un emprunt de 350 000 € pour financer diverses opérations d'investissement, dont le lotissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -132,7 +140,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'état d'avancée des négociations avec La Poste, sur les horaires du bureau et une future Agence Postale, et décide de finaliser l'accord.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

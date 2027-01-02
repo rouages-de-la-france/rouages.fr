@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe pour 2022 le forfait de raccordement à 38 € et la redevance d’assainissement à 1.27 € par m3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil refuse l’acquisition de la parcelle cadastrée B 356, de 380 m².",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 2,
       "resume": "Le conseil accepte l’acquisition des parcelles D 832 et 833 auprès de la Chambre syndicale des membres du Clergé de l’Allier, pour 300 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

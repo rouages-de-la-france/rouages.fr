@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le don, par une famille, sans charges et conditions, du portrait d'un ingénieur des ponts et chaussées mort en 1881 et enterré dans le cimetière de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

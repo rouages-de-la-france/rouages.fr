@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide à bulletins secrets de diviser le boulodrome en deux : 4 jeux pour l'UBD et 4 jeux pour la pétanque dunièroise.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 3
     },
     {

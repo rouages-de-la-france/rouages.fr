@@ -65,7 +65,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2014 de la commune, affecte 1 554 648,07 € à l'investissement et reporte 444 930,64 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 6,
       "seance": "2015-02-26"
     },
@@ -135,7 +139,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 11,
       "seance": "2015-02-26"
     },
@@ -247,7 +255,11 @@
       "famille": 6,
       "resume": "Le conseil inscrit au budget 200 000 € de la participation due au SYDER et continue de fiscaliser la totalité des charges du SI Rajat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 16,
       "seance": "2015-03-26"
     },
@@ -367,7 +379,11 @@
       "famille": 1,
       "resume": "Le conseil autorise la convention de 6 ans, reconductible, confiant à la C.C.E.L. l'instruction des autorisations d'urbanisme de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 27,
       "seance": "2015-05-06"
     },
@@ -387,7 +403,11 @@
       "famille": 4,
       "resume": "Le conseil autorise la convention donnant à la commune l'assistance de l'agence technique du Département du Rhône.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        4
+      ],
       "page": 28,
       "seance": "2015-05-06"
     },
@@ -557,7 +577,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la prise en charge des frais d'inscription, d'hébergement et de transport des élus au Congrès des maires de novembre 2015 et charge le maire d'en établir la liste.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 47,
       "seance": "2015-09-30"
     },
@@ -681,7 +705,11 @@
       "famille": 3,
       "resume": "Le conseil crée au 1er janvier 2016 un poste de rédacteur à temps complet et un poste d'attaché principal à temps non complet 7/35ème.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 64,
       "seance": "2015-12-16"
     },

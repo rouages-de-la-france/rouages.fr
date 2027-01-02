@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable à la fusion des communautés de communes des cantons de Semur-en-Brionnais et de Marcigny, mais souhaite qu'elle soit repoussée au 1er janvier 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 1
     },
     {

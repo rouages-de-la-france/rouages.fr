@@ -119,7 +119,11 @@
       "famille": 7,
       "resume": "Se prononce contre l'installation d'un panneau lumineux d'information, 4 votes étant sans avis.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        9,
+        null
+      ],
       "page": 7
     }
   ],

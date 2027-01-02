@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget, équilibrée à 235 304,37 € en investissement et à 60 825,83 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        3
+      ],
       "page": 14
     },
     {

@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil municipal procède à des mouvements budgétaires sur le budget principal, de 67 693 en fonctionnement et de 91 500 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 5
     },
     {
@@ -213,7 +217,11 @@
       "famille": 7,
       "resume": "Le conseil municipal approuve une tarification des activités jeunesse modulée selon le quotient familial, applicable à compter du 01/07/2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        7
+      ],
       "page": 18
     },
     {

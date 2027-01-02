@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil retient l'entreprise de Paulhaguet proposée par le maître d'œuvre, pour un montant de 422 038,30 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        3,
+        null
+      ],
       "page": 1
     },
     {

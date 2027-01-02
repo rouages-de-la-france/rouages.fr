@@ -68,7 +68,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'adhésion à un audit proposé par le SD07 pour la rénovation des bâtiments.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {

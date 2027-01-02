@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget supplémentaire 2019, avec 22 517 679,10 euros en investissement et 681 762,00 euros en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -168,7 +172,11 @@
       "famille": 2,
       "resume": "Le conseil approuve un bail à construction de 18 ans avec la SCI LHC Patinoire Saint-Priest sur une partie de la parcelle CL 156, pour un centre multi-activités autour d'une patinoire et un loyer annuel de 18 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        6,
+        null
+      ],
       "page": 8
     },
     {

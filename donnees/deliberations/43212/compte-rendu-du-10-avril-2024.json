@@ -24,7 +24,7 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux d'imposition de 5% pour 2024 : 38.95% pour la taxe foncière sur le bâti, 55.65% pour le non bâti et 9.97% pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 1
     },
     {
@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2023 du budget principal de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 de la commune : 815 098.62 € de dépenses et 942 392.18 € de recettes de fonctionnement, 623 301.08 € de dépenses et 458 072.78 € de recettes d'investissement ; le maire ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2023 du budget annexe « Centre de Vie Cœur du Bourg ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2023 du Centre de Vie Cœur du Bourg : 185 299.37€ de dépenses et 45 746.15 € de recettes de fonctionnement, 772 083.21 € de dépenses et 1 044 483.89€ de recettes d'investissement ; le maire ne prend pas part au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -132,7 +148,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 de la commune, équilibré à 992 757 € en fonctionnement et à 1 117 425.30 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -150,7 +170,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 du Centre de Vie Cœur du Bourg, équilibré à 260 000 € en fonctionnement et à 612 795.83 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 4
     },
     {

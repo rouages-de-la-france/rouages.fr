@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2020, avec un excédent brut de fonctionnement de 6 883 347,94 € et un déficit brut d'investissement de 1 518 782,65 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        36,
+        null,
+        1
+      ],
       "page": 82
     },
     {
@@ -177,7 +181,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 605,28 € par élève la participation aux écoles élémentaires privées sous contrat, soit 137 398,56 € pour 2020-2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        7,
+        null
+      ],
       "page": 104
     },
     {

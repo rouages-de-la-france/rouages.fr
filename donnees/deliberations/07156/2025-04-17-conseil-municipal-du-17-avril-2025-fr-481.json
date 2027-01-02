@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2024, conforme au compte de gestion, avec un excédent de fonctionnement de 216 692,23 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'affectation de 216 692,23 € au compte 002, excédent de fonctionnement reporté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -55,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une ligne de trésorerie de 180 000 € pour 12 mois, au taux ESTER+1% de marge, dans l'attente des subventions accordées pour les travaux du commerce multi-services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 2
     },
     {

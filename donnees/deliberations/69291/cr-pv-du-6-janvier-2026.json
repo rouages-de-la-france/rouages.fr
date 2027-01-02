@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la vente à l'AISPA, association de services à la personne, d'une partie de l'immeuble qu'elle occupe, pour 195 000€, les frais de notaire étant à la charge de l'acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 3
     },
     {

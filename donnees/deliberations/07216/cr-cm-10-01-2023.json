@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil décide de faire les travaux du terrain de foot, d'un coût total de 18 070 € HT, et de demander des subventions à la Fédération Française de Football, au district, à la communauté de communes et au Département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 7
     }
   ],

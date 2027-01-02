@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil prend acte du rapport annuel réalisé par les services de la communauté de communes de Balbigny.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 3
     },
     {

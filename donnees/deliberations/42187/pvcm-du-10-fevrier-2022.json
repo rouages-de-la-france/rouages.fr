@@ -141,7 +141,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition auprès d'EPORA des parcelles AB 235 et AB 493 au prix total de 813 130,55 € T.T.C. et autorise le remboursement de frais complémentaires ultérieurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        3,
+        null
+      ],
       "page": 35
     },
     {

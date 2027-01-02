@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil donne un avis favorable à l'évolution des statuts de Moulins Communauté, qui intègre la compétence « Ouvrages structurants : Aménagements routiers de desserte du LOGIPARC 03 dont les connexions à l'A79 et la RN 7 ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer avec La Poste une convention créant une agence postale gérée par la commune à partir de début 2022, pour 9 ans renouvelables 9 ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

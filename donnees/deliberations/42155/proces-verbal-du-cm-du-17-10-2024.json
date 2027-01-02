@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil maintient les tarifs de la cantine : 4.50 € pour un enfant inscrit, 4.80 € pour un enfant inscrit qui ne mange pas sans motif valable, 6.95 € pour un enfant non inscrit et 8 € pour un adulte ; le règlement de la cantine est également approuvé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil décide de maintenir les systèmes de vidéo-protection et vidéo-surveillance installés sur plusieurs sites de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {

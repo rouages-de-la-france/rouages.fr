@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil donne une suite favorable au projet d’achat du bâtiment du relais du Châtel, pour 190 000 €, avec la réalisation de trois chambres dès 2012.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

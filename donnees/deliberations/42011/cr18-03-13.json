@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2017 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion 2017 du budget de l'eau et de l'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2017 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        2
+      ],
       "page": 5
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2017 du budget eau et assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -195,7 +211,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les horaires scolaires de la rentrée 2018 : 8h45 – 11h45 et 13h30 – 16h30, sans école le mercredi matin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        1
+      ],
       "page": 15
     },
     {

@@ -24,7 +24,11 @@
       "famille": 8,
       "resume": "Le conseil autorise un agent AXA à recevoir les habitants dans un local public pour leur proposer une complémentaire santé, sans engagement de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

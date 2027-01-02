@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis de R ECO Nature, d'un montant de 1 241,62 H.T., pour la pose d'une clôture sur le mur de soutènement rue du Lavoir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

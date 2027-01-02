@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "Le conseil approuve sans réserve la Charte du Parc naturel régional du Morvan 2020-2035 et ses annexes, dont les statuts modifiés du Syndicat mixte, et autorise le maire à signer les actes correspondants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°6 du budget principal, qui réduit l'emprunt d'équilibre de 1 523 187.30 € et le ramène à 2 165 167.79 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 36
     },
     {

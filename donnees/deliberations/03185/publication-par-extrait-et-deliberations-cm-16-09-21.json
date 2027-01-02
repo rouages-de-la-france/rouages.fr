@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil modifie le tableau des effectifs permanents, avec 25 créations et 25 suppressions de postes, pour un effectif de 836 postes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        5
+      ],
       "page": 13
     },
     {
@@ -213,7 +217,11 @@
       "famille": 7,
       "resume": "Le conseil approuve une participation de 5 € par mois et par personne âgée ou handicapée abonnée à la téléassistance de l'association Delta Revie, pour un montant de 35 410 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        null,
+        2
+      ],
       "page": 81
     },
     {

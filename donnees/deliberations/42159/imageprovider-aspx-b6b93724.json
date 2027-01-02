@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 550 € le loyer du pavillon situé au 10 Rue du Champ de Foire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 1
     },
     {

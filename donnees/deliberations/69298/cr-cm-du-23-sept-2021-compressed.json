@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide de limiter à 40 % de la base imposable l'exonération de deux ans de la taxe foncière sur les propriétés bâties en faveur des constructions nouvelles à usage d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        10,
+        null
+      ],
       "page": 5
     },
     {

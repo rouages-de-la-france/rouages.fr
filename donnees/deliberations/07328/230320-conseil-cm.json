@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'entretien en priorité des chemins de Seignac, du Grand Bois, du Serre et de Violonès, pour un montant total de 59 482.60 pris en charge en totalité par la communauté de communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        2,
+        null
+      ],
       "page": 6
     },
     {

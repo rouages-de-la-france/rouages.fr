@@ -150,7 +150,11 @@
       "famille": 2,
       "resume": "Le conseil décide de nommer la salle polyvalente communale « Salle Polyvalente Raymond ROURESSOL ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

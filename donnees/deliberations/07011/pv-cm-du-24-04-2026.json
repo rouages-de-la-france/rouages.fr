@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs 2026 des parkings Les Allevards et L’Espissard (1,5 € l’heure, 4 € la demi-journée et 6 € la journée), des bus (17 € forfait journée) et des camping-cars (10 € la nuit, 7 € la journée).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -73,7 +77,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 7
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil souscrit à une convention de fourrière animale avec l'APA63 pour une durée de 3 ans, au tarif de 0,669€ par habitant pour l'année 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

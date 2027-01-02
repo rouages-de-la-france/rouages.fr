@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs de location aux collectivités non partenaires et aux associations non communales, par exemple 35 € l'heure pour le gymnase, et valide le projet de convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -105,7 +109,11 @@
       "famille": 3,
       "resume": "Le conseil décide de recruter un attaché principal contractuel pour assurer les fonctions de directeur général.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 9
     },
     {

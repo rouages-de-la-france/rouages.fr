@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la vente par France Loire d'un logement social vacant de type 3 bis, situé rue de la Sologne, au prix envisagé de 80 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -69,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la vente par France Loire d'un logement social vacant de type 4, situé rue de la Sologne, au prix envisagé de 88 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 7
     },
     {

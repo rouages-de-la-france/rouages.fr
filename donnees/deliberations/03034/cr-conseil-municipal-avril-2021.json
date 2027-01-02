@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil vote le compte administratif 2020 de l'assainissement, avec un excédent de fonctionnement de 976,52 Euros et un déficit d'investissement de 349,84 Euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le budget assainissement 2021 est voté à 28 355,39 € en fonctionnement, dont 6 290,71 € de subvention du budget principal, et à 22 847,84 Euros en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention de 150€ par an aux associations et 150€ supplémentaires répartis en 3 critères.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

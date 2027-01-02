@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l’adhésion de la commune à l’association des sites historiques Grimaldi de Monaco.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil approuve des travaux d’éclairage public au Breyre et au Betz par le Syndicat Départemental, avec une participation de la commune de 55%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

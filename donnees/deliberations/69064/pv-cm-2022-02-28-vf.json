@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la souscription d’un financement de 3 000 000 € au plus pour la construction de l’école, sur 20 ans maximum et au taux fixe maximum de 2,50 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 6
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil accepte les nouveaux statuts du SIGIS, sauf l’article 6 sur les contributions des communes à compter de 2023, dont il refuse la rédaction.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 12
     },
     {

@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil valide le rapport d'audit et conseil et le rapport méthodologique de la Poste et choisit la numérotation métrique comme système de numérotation des voies.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     },
     {

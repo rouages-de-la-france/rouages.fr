@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil alloue des subventions aux associations communales et intercommunales, pour 23 650 €, dont 15 000 € à Foll'Enfance, 3 000 € au Comité des Fêtes et 1 500 € à l'AS Forez Roannais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

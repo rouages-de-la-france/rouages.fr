@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce pour un projet de champ de panneaux photovoltaïques de 32 ha à Saligny le Vif, où environ 90 brebis pâtureront toute l’année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        4
+      ],
       "page": 3
     },
     {

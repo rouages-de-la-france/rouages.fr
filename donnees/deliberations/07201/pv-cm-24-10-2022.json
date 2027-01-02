@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2, d'un total de 185 301 en investissement, dont 130 727 pour les travaux d'aménagement et d'extension de l'école J. Moulin.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil valide deux avenants pour remplacer le toit vétuste du futur centre de loisirs : 10 552.81 € HT pour le lot 1 et 17 626.20 € HT pour le lot 2, et autorise le président du SDEA à les signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        4,
+        null
+      ],
       "page": 3
     },
     {

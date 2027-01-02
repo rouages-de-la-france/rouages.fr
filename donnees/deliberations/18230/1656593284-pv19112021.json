@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil révise les tarifs de la salle polyvalente, de 90 à 100 € pour les habitants et de 100 à 120 € pour les autres selon la saison, avec une caution de 100 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {

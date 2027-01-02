@@ -339,7 +339,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention exceptionnelle de 300 € à l'association ASSETT (Avenir Sportif SAINT-ELOI tennis de table).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 20
     },
     {

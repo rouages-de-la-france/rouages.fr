@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à consulter des entreprises pour le remplacement de la toiture, d'un budget de 52 054€ HT, et à solliciter l'aide de l'Etat, du Conseil départemental du Cher et de la Caisse d'Allocations Familiales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à consulter des entreprises pour la construction d'un City Stade, d'un budget de 95 529€ HT, et à solliciter l'aide de l'Etat, de l'Agence Nationale du Sport et de la Caisse d'Allocations Familiales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 5
     }
   ],

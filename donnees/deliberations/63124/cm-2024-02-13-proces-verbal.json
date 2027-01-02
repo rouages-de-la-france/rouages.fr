@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'avenant n° 1 à la convention de portage foncier avec l'EPF Auvergne pour l'acquisition d'une parcelle supplémentaire de 377 m², sise 4 avenue du Midi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        4,
+        null
+      ],
       "page": 71
     },
     {

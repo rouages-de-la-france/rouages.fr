@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil apporte sa garantie pour le remboursement du prêt réaménagé de la SA HLM CITE NOUVELLE auprès de la Caisse des Dépôts et Consignations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

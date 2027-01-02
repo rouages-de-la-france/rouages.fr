@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs applicables au 1er septembre 2024, calculés avec un coefficient de variation de + 3 % ; le repas au restaurant scolaire passe de 4,00 € à 4,12 € pour les enfants de Limas.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

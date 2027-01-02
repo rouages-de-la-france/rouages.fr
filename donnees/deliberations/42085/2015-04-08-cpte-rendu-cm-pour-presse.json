@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'offre d'une entreprise pour l'acquisition d'un tracteur Deutz-Fahr 5090.4 G.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {

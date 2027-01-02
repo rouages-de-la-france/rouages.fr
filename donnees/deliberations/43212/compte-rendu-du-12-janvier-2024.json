@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession à l'euro symbolique au SDIS de la Haute-Loire du centre de secours et des parties de parcelles servant à son emprise et à son exploitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

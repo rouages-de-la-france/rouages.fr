@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le procès-verbal de la séance du 4 décembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        4,
+        null
+      ],
       "page": 2,
       "seance": "2026-01-15"
     },
@@ -75,7 +79,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les tarifs municipaux applicables au 1er janvier 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 8,
       "seance": "2025-12-04"
     },
@@ -115,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la mise en place de fonds de concours auprès de la Communauté de communes Cœur de France pour la requalification et la renaturation de la place de la République.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 10,
       "seance": "2025-12-04"
     },
@@ -205,7 +217,11 @@
       "famille": 2,
       "resume": "La commune cède à la SEM Territoria les parcelles BV 264 et BV 272, de 43 041 m², au prix de 5 € TTC le m².",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 14,
       "seance": "2025-12-04"
     },
@@ -375,7 +391,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'avenant n°2 à la convention d'opération de revitalisation de territoire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 20,
       "seance": "2025-12-04"
     },
@@ -385,7 +405,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce sur les ouvertures dominicales des commerces pour 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 22,
       "seance": "2025-12-04"
     },
@@ -425,7 +449,11 @@
       "famille": 7,
       "resume": "Le conseil réinstitue pour 2026 la dotation de naissance pour chaque enfant né à la maternité de Saint-Amand-Montrond, sous réserve du vote du budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        4
+      ],
       "page": 23,
       "seance": "2025-12-04"
     },
@@ -435,7 +463,11 @@
       "famille": 0,
       "resume": "Le conseil lance la procédure de délégation de service public pour créer et gérer un réseau de chaud et froid urbain et modifie la délibération n° 118 du 18 septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 32,
       "seance": "2025-12-04"
     }

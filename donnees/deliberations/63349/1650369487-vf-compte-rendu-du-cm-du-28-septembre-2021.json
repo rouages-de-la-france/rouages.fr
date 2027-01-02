@@ -28,7 +28,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à consulter des bureaux d'études pour assister la commune dans la révision générale du PLU.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -212,7 +216,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 4
     }
   ],

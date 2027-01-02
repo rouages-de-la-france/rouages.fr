@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil donne au maire, pour la durée de son mandat, la totalité des délégations prévues à l’article L 2122-22 du Code général des collectivités territoriales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        3
+      ],
       "page": 2
     },
     {

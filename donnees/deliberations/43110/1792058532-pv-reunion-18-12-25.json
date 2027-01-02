@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient la grille tarifaire 2025 de la salle polyvalente, facture les jours fériés en semaine au tarif week-end et instaure des arrhes de 30 % à la signature du contrat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le rapport 2024 sur le prix et la qualité du service public d’assainissement collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        7
+      ],
       "page": 3
     },
     {

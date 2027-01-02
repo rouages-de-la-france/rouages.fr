@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025 du lotissement, équilibré à 284 432,00 € en fonctionnement et 331 713,23 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 6
     },
     {

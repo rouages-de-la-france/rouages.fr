@@ -64,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le transfert amiable et gratuit à la commune de la voie, des espaces verts et du bassin de rétention du lotissement des Montagnes du matin, et leur classement dans le domaine public communal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 4
     },
     {

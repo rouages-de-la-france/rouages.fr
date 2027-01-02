@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil valide un devis de travaux complémentaires de 3 828.76 € HT, correspondant à la surlocation de l’échafaudage du clocher de l’église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le projet définitif de carte communale, tel qu’il sera soumis à l’avis du Préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

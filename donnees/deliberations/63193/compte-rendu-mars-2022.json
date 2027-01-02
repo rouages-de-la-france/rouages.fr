@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2021 de la commune, dont le résultat de clôture est de 1 752 548,68 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        5
+      ],
       "page": 15
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement 2021 : 1 267 436,95 € capitalisés et 485 111,73 € reportés en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 15
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le bilan des acquisitions et des cessions d'immeubles de la commune pour l'année 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 17
     },
     {

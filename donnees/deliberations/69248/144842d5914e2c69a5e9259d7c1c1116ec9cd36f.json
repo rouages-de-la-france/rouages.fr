@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le projet, estimé à 374 189,44 €, et son plan de financement, et autorise le maire à solliciter auprès du département une subvention de 150 000,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil attribue les subventions 2020 aux associations, réduites de 50 % en raison de la crise sanitaire, sauf pour celles dont l’activité a été maintenue ou qui ont participé à l’effort collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 5
     },
     {

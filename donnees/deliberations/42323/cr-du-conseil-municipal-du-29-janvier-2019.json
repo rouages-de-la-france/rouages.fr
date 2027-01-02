@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil municipal approuve la cession à une société des parcelles ZH 1159 et ZH 1160, en l'état, au prix de 350 000 €, les frais étant à la charge de l'acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 8
     }
   ],

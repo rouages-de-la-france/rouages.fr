@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de maintenir le nombre d’adjoints au maire à six.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -159,7 +163,11 @@
       "famille": 3,
       "resume": "Le conseil décide d’offrir au personnel de la mairie à partir de 2022, pour les fêtes de Noël, des chèques Kadéos pour un montant de 80 € par personne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 51
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil se positionne pour un rôle participatif de la commune dans le projet de parc éolien « Les Monts d'Eole ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        2
+      ],
       "page": 1
     },
     {

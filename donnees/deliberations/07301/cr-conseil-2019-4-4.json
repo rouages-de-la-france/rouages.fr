@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2019 de l'assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d'imposition pour 2024 : taxe foncière bâtie 38.13 %, taxe foncière non bâtie 89.20 %, taxe d'habitation sur les résidences secondaires 11.49 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil autorise le maire ou l'adjoint délégué à consulter des bureaux d'études pour une assistance à maîtrise d'ouvrage du projet de groupe scolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 4
     },
     {

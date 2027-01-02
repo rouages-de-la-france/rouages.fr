@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil décide que la commune se fasse accompagner par le bureau d'étude IATE pour la modification simplifiée du PLU, pour un coût de 3585 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil accepte d'allouer une subvention de 150 € à l'association « animation rencontre culture à Salavas » pour le spectacle « les As du Ping ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 2
     },
     {

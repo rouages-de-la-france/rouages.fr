@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à un projet de centrale photovoltaïque au sol de 3 MWc sur le terrain d’un particulier, Route de la Gare.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à un projet de centrale photovoltaïque au sol de 2,5 MWc sur le terrain d’un particulier, aux Loges.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

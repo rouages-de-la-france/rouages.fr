@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil municipal approuve l'installation photovoltaïque de 9 kWc sur la toiture de la mairie, d'un coût de 10 071,00 € HT, et sollicite une subvention au titre de la dotation d'équipement des territoires ruraux 2027 au taux de 50 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

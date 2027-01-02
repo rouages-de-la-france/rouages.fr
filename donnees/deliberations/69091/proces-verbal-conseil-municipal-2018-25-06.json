@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil municipal approuve le compte de gestion 2017 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 6
     },
     {
@@ -81,7 +85,11 @@
       "famille": 2,
       "resume": "Le conseil municipal intègre dans l'actif de la commune un véhicule Citroën C15 acquis en 1993 pour 10 879 €, repris lors de l'achat d'une Renault Zoé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        2
+      ],
       "page": 31
     },
     {
@@ -90,7 +98,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve un protocole transactionnel prévoyant le versement à la commune de 2 500 € par la fédération, pour les dégradations du 2 juillet 2015.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 32
     },
     {
@@ -166,7 +178,11 @@
       "famille": 6,
       "resume": "Le conseil municipal fixe au 1er juillet 2018 les droits de place des marchés forains à 0,39 € HT pour les abonnés et 0,54 € HT pour les non-abonnés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        3,
+        null
+      ],
       "page": 42
     },
     {
@@ -215,7 +231,11 @@
       "famille": 0,
       "resume": "Le conseil municipal approuve le principe de la délégation de service public des marchés forains et le lancement de la procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        null
+      ],
       "page": 54
     },
     {
@@ -242,7 +262,11 @@
       "famille": 3,
       "resume": "Le conseil municipal crée des emplois saisonniers et temporaires pour un accroissement temporaire d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        7
+      ],
       "page": 61
     },
     {
@@ -251,7 +275,11 @@
       "famille": 3,
       "resume": "Le conseil municipal approuve la création de contrats aidés dans le cadre du dispositif Parcours emploi compétences.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        2
+      ],
       "page": 61
     },
     {
@@ -260,7 +288,11 @@
       "famille": 3,
       "resume": "Le conseil municipal modifie le tableau des effectifs, avec la création d'un poste d'assistant d'enseignement et la suppression de postes d'adjoints techniques et d'un poste d'attaché territorial.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        4
+      ],
       "page": 62
     },
     {
@@ -332,7 +364,11 @@
       "famille": 7,
       "resume": "Le conseil municipal approuve de nouveaux horaires d'ouverture de la piscine à compter du 1er juillet 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 69
     },
     {
@@ -350,7 +386,11 @@
       "famille": 2,
       "resume": "Le conseil municipal approuve la vente de deux parcelles du plateau de Montrond à la SAS Francelot au prix de 107 €/m², soit 2 050 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 76
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la tenue du débat sur le PADD du Plan Local d'Urbanisme intercommunal, sans que cela vaille approbation ou rejet du PADD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        5
+      ],
       "page": 2
     },
     {

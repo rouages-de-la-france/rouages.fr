@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'adhérer au partenariat culturel proposé par la CDC Berry Grand Sud, qui repose sur la mise à disposition gracieuse du Foyer Rural pour un spectacle le 25 septembre 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

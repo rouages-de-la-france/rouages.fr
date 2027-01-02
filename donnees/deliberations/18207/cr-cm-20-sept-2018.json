@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -141,7 +145,11 @@
       "famille": 5,
       "resume": "Le conseil approuve la prise d’un arrêté autorisant l’ouverture des commerces cinq dimanches en décembre 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 13
     },
     {

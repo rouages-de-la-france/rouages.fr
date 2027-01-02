@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le versement d'une subvention exceptionnelle de 1 000 € à l'ASD, pour contribuer aux frais de transport de la finale de la coupe de la région Auvergne Rhône Alpes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        3,
+        null
+      ],
       "page": 84
     },
     {

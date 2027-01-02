@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager, liquider et mandater les dépenses d'investissement dans les limites prévues au tableau, dont le total s'élève à 628 900,01 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        2,
+        null
+      ],
       "page": 5
     },
     {

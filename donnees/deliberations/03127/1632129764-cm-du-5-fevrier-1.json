@@ -127,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une subvention de 50,00 € au Service d'Assistance Pédagogique à Domicile d'Yzeure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 7
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux d'illuminations 2021/2022 confiés au Syndicat Intercommunal d'Electricité et de Gaz du Puy de Dôme, estimés à 5 700.00 € HT, et le fonds de concours de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil fixe les prix du 1er concours des illuminations de Noël à 150 €, 100 € et 50 €, pour un montant global de 300 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 5
     },
     {

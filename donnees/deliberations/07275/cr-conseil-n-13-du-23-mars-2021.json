@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une souscription de 200 € à la société Beaume Drobie Solaire, qui réalise des installations photovoltaïques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

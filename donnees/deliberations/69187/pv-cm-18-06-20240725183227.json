@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil municipal émet, par un vote à bulletin secret, un avis défavorable à la mise à disposition gratuite d'une pièce de l'ancienne bibliothèque municipale à l'association K DANSE.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        5,
+        8,
+        null
+      ],
       "page": 9
     }
   ],

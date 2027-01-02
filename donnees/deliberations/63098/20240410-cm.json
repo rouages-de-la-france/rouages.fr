@@ -91,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil municipal autorise le maire à établir les titres de recettes auprès des communes de Picherande et Saint Donat pour le remboursement d'un débit mètre acheté en commun au prix de 3904,80 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        1,
+        null
+      ],
       "page": 5
     }
   ],

@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 12
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil accorde sa garantie à hauteur de 37 %, soit 441 120,66 €, pour un prêt de 1 192 218 € souscrit par Bâtir et Loger auprès de la Caisse des dépôts et consignations pour la construction de 10 logements.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        4,
+        null
+      ],
       "page": 16
     },
     {

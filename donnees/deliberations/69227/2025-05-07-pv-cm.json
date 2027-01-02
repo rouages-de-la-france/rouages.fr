@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 200 € à l’école Les Voies de la forêt pour le transport des élèves dans le cadre d’un projet de l’Opéra de Vienne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

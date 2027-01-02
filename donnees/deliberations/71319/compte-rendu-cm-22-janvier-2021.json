@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 50 € à Pep's 71.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 4
     },
     {

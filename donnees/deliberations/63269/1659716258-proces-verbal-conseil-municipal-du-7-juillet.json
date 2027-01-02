@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis consultatif sur ce projet présenté dans le cadre de l'opération « 1001 gares » de la SNCF, laquelle choisit le porteur de projet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        6
+      ],
       "page": 1
     },
     {

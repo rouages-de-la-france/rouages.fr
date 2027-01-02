@@ -180,7 +180,11 @@
       "famille": 5,
       "resume": "Le conseil autorise la signature d’une convention d’expérimentation de deux ans avec la société Axione, qui prévoit notamment l’installation gratuite d’une caméra de vidéoprotection à Lézigneux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 23
     },
     {
@@ -279,7 +283,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les tableaux des emplois budgétaires, permanents et non permanents.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 33
     },
     {
@@ -297,7 +305,11 @@
       "famille": 3,
       "resume": "Le conseil porte l’emploi permanent d’adjoint-e de direction de la résidence de 33/35 à temps complet à compter du 1er mai 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 36
     },
     {
@@ -306,7 +318,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la modification de l’emploi permanent de Directeur-trice des affaires générales, du cadre d’emploi des Attachés territoriaux, à compter du 1er mai 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 38
     }
   ],

@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre du bureau d’études CETI, de 20 850,00 € HT, pour le diagnostic et schéma directeur d’eau potable.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 3
     },
     {

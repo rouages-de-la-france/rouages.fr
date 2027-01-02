@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil décide de donner le nom « Ecole Primaire Simone VEIL » à l’école publique de Bannay.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1
     },
     {

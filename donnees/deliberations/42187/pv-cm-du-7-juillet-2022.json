@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention 2022 avec Roannais Agglomération et la Chambre de Commerce et d'Industrie, qui prévoit un engagement à 25 000 € T.T.C. pour chacun des partenaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        3,
+        null
+      ],
       "page": 14
     },
     {
@@ -123,7 +127,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le lancement d'une consultation pour une concession de mobiliers urbains d'une durée de dix-huit ans et la convention de groupement de commandes avec Roannais Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        3,
+        null
+      ],
       "page": 17
     },
     {

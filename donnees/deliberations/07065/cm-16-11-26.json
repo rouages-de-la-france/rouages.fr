@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'emprunter 10 000 € pour régler une facture de travaux de plus de 8 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la communauté de communes, mis en conformité avec la loi NOTRe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

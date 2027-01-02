@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil augmente les taux des impôts locaux de 10,27 % : 32.19 % pour la taxe foncière sur le bâti, 43.92 % sur le non-bâti et 9.80 % pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 2
     },
     {

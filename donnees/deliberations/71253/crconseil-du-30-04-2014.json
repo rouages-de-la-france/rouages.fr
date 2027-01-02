@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux de 15,90% pour la taxe d'habitation, 21,30 % pour le foncier bâti et 41,00% pour le foncier non bâti, pour un produit attendu de 222 099 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 1
     },
     {

@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion demandant le maintien des urgences, du SMUR et de l'UHCD de l'hôpital de Feurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

@@ -73,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement des subventions 2026 aux associations, dont 560 euros au Sou des écoles et 500 euros au comité des fêtes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

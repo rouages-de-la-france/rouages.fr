@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative de la section de fonctionnement du budget assainissement pour une provision.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à Foll'Enfance une subvention de 16 000 € pour 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -136,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 2 % les tarifs du cimetière pour 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 6
     },
     {

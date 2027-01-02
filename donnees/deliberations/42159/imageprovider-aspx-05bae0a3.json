@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le marché de l'entreprise LMTP, d'un montant de 29 655.60 € TTC, pour les travaux d'eau potable entre la rue de la Gare et la rue du Vimont.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

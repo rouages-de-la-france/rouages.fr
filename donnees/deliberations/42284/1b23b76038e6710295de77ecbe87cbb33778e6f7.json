@@ -24,7 +24,11 @@
       "famille": 8,
       "resume": "Le conseil adopte la convention de Service Unifié de délégué à la protection des données proposée par Roannais Agglomération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil retient la solution où la commune donne uniquement son accord, sans rien payer, à l'installation d'une borne de recharge électrique sur son domaine privé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 4
     },
     {

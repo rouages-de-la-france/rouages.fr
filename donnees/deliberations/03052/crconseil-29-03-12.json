@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif assainissement 2012, équilibré à 74 570 € en investissement et à 57 898 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif communal 2012, équilibré à 1 120 723 € en investissement et à 733 589 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

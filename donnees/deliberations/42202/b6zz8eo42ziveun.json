@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil valide l'inventaire des biens de l'église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

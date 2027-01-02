@@ -105,7 +105,11 @@
       "famille": 0,
       "resume": "Le conseil se prononce sur le devis d'une entreprise, de 660€, pour implanter de la pelouse sur trois emplacements du cimetière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 4
     },
     {

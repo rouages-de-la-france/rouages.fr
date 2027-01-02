@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil fixe les tarifs de cession des terrains communaux à 35 € le m² dans le centre bourg et à 15€ le m² hors centre bourg, les frais de vente étant à la charge de l'acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        7,
+        null
+      ],
       "page": 2
     },
     {

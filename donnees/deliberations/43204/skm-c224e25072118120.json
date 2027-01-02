@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à poursuivre les discussions avec l'Etablissement Public Foncier d'Auvergne en vue de l'acquisition d'un immeuble d'habitations de 240 m² dans la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 4
     },
     {

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil choisit l'option 1 pour l'éclairage de la ZAC le Grand Champ (secteur 1, tranche ferme), d'un montant total de 23 275 €, dont 14 471 € de contribution communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        8,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil refuse d'exonérer de loyer, pour la période du confinement, les professionnels installés dans des locaux communaux.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        17,
+        null
+      ],
       "page": 3
     }
   ],

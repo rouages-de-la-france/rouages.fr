@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 06 février 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil affecte l'excédent de fonctionnement de 6.274.235,65€ : 1.030.000,00 € en excédent capitalisé et 5.244.235,65€ en excédent reporté.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 24
     },
     {
@@ -163,7 +171,11 @@
       "famille": 6,
       "resume": "Le conseil attribue des subventions pour l'organisation de manifestations sportives en 2024, dont 5 428 € à l'Amicale Pétanque et Loisirs de Firminy Vert et 2 629 € à ASA Ondaine.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 47
     },
     {
@@ -334,7 +346,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander à Saint-Etienne Métropole un fonds de concours, d'un montant prévisionnel maximum de 2.450.000 € H.T., pour une opération estimée à 4.900.000 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 61
     },
     {

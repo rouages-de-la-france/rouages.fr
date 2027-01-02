@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’affectation des résultats 2019 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2020 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions 2020 allouées aux associations, excepté celle de l’OCALE.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 12
     },
     {
@@ -78,7 +90,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire l’exercice, sans limite, du droit de priorité défini aux articles L. 240-1 à L. 240-3 du code de l’urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 14
     },
     {
@@ -96,7 +112,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 16
     },
     {
@@ -105,7 +125,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 16
     },
     {
@@ -114,7 +138,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 17
     },
     {

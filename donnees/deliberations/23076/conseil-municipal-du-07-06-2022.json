@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil attribue le marché des travaux de voirie 2022 à l'entreprise COLAS pour 278.193,03 € HT, dont 176.500,26 € HT de tranche ferme et 101.692,77 € HT de tranche optionnelle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil est favorable à la dissolution du SIAEP à compter du 31 décembre 2022 et approuve la clef de répartition de l'actif et du passif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 6
     },
     {
@@ -78,7 +86,11 @@
       "famille": 4,
       "resume": "Le conseil décide l'adhésion de la commune à la structure issue de la fusion des SIAEP de Gouzon et de Boussac à compter du 1er janvier 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        5,
+        null
+      ],
       "page": 7
     },
     {

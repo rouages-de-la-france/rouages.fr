@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de clôturer la régie de recettes de la mairie et de la bibliothèque à compter du 1er juin 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil renouvelle auprès de la Caisse d'Epargne Rhône-Alpes la ligne de trésorerie interactive, d'un montant maximum de 85 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le Compte Financier Unique 2024, avec un excédent de fonctionnement de 2 407 316,76 € et un déficit d'investissement de 1 236 405,74 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget annexe primitif 2025 les Peyrouses, équilibré à 476 216 € en fonctionnement et à 902 432 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 7
     },
     {

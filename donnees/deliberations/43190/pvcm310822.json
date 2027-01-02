@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil donne délégation au maire pour préparer la convention avec le propriétaire privé et les démarches liées à la création d'une liaison entre la rue des Ecoles et la rue de Gravirou, dont un permis d'aménager.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 4
     },
     {

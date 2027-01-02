@@ -78,7 +78,11 @@
       "famille": 8,
       "resume": "Le conseil approuve à la majorité la transmission au Président de la République d’un vœu de l’intersyndical concernant la réforme des retraites.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        null
+      ],
       "page": 5
     },
     {

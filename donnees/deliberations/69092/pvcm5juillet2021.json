@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil rend un avis favorable sur le pacte de gouvernance de la CAVBS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        3
+      ],
       "page": 2
     },
     {

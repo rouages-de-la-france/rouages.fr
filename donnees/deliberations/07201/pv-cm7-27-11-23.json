@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil nomme « impasse du Pigeonnier » la voie privée intérieure du lotissement, à la demande du Groupe ADIS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 9
     }
   ],

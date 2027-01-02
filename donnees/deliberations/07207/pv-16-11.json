@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil inscrit au budget l'emprunt de 500 000 € et le remboursement du crédit relais de 700 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil transfère 2500 € du chapitre 11 au compte 65541.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -42,7 +50,11 @@
       "famille": 0,
       "resume": "Le conseil attribue les lots aluminium et carrelage de la salle intergénérationnelle ; le coût total du chantier passe de 707 002,63 € à 712 705,63 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        3,
+        null
+      ],
       "page": 5
     }
   ],

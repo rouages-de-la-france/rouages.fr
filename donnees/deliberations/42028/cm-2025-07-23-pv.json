@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide de fixer à 39 le nombre de sièges du conseil communautaire de la Communauté de Communes des Monts du Pilat, dont 1 pour Burdignes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable à la mise en place d'une zone de protection de biotope au tunnel de l'homme, pour protéger des chauves-souris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable au retrait des communes de Saint-Joseph-Des-Bancs et d'Asperjoc du Syndicat Mixte Ardèche Claire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 6
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les comptes administratifs 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        24
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les comptes de gestion 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        24
+      ],
       "page": 3
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil adopte l'affectation des résultats du budget de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        24
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil adopte l'affectation des résultats du budget du camping.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        24
+      ],
       "page": 3
     },
     {

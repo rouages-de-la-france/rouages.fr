@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve le procès-verbal de la séance du 3 février 2026.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        26
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        2
+      ],
       "page": 11
     }
   ],

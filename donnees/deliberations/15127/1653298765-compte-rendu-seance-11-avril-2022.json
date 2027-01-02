@@ -181,7 +181,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

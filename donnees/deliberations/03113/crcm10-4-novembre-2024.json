@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le règlement d’utilisation des salles communales.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

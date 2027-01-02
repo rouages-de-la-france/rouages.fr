@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil valide une demande de DETR 2023 au taux de 40%, plafonnée à 300 000.00 €, pour la requalification du centre-bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

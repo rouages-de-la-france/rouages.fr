@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la grille tarifaire de l'accueil de loisirs ; la journée du mercredi va de 8 à 18 euros pour les familles de Marsat et de 10 à 20 euros hors commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 6
     },
     {

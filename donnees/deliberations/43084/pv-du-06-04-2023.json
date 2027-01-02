@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil maintient les taux d’imposition à l’identique : 31,78 % pour la taxe foncière sur les propriétés bâties et 51,19 % pour les propriétés non bâties.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        2,
+        null
+      ],
       "page": 1
     },
     {

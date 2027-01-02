@@ -73,7 +73,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -91,7 +95,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -118,7 +126,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        6
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le rapport de la politique immobilière 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil alloue au Comité de Jumelage Mali une subvention de fonctionnement de 500 € et une subvention de 19 500 € au titre des actions à conduire, et autorise le maire à signer la convention de partenariat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        6
+      ],
       "page": 14
     },
     {
@@ -204,7 +212,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention exceptionnelle de 500 € à l’association au titre de l’année 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 21
     },
     {
@@ -231,7 +243,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la modification des délibérations du 6 novembre 2023 et du 23 septembre 2024, la parcelle à céder étant la parcelle AD n° 656 de 1 415 m², et valide l’avant-contrat à signer avec les sociétés acquéreuses.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 23
     }
   ],

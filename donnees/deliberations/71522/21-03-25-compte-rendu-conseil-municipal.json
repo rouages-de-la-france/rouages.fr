@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil décide la création d’une agence postale communale, sollicite une aide à son installation et charge le maire de recruter un agent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 1
     },
     {

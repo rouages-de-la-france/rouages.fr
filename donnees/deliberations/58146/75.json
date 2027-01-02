@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Approuve le compte administratif 2023 du budget communal, avec un résultat de fonctionnement de 241 738,93 € et d'investissement de -371 633,85 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

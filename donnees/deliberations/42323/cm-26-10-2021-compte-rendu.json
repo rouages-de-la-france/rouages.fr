@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 au budget de la commune, avec 121 658,50 € en fonctionnement et 87 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        4,
+        null
+      ],
       "page": 2
     },
     {

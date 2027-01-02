@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil confie à l'EPF Smaf Auvergne le portage foncier de l'immeuble AH 618, rue Louis Jouvet, négocié à 105 000 €, pour y accueillir une activité commerciale ou de services.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 5
     },
     {

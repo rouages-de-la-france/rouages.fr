@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide la création de 9 postes d’adjoints, dont l’entrée en fonction interviendra dès leur élection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        3
+      ],
       "page": 4
     },
     {

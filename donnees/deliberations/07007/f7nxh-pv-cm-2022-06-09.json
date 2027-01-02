@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le principe du projet, à la condition que le plan local d'urbanisme le permette, en confie la réalisation à Ardèche Habitat et autorise le maire à signer la convention tripartite avec le CIAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 13
     },
     {

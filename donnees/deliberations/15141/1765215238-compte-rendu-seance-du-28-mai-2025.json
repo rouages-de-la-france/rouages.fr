@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Émet un avis favorable, sans observation, sur le projet arrêté de plan local d'urbanisme intercommunal de Hautes Terres Communauté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 9
     },
     {

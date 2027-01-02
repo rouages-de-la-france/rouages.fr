@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil décide de publier un Mot du Maire 1 fois par trimestre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 5
     },
     {

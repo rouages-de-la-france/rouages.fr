@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil augmente de 0,5 % les taux pour 2015 : taxe d’habitation 7,90 %, taxe foncière sur le bâti 13,94 %, taxe foncière sur le non bâti 25,87 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

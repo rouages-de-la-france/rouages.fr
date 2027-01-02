@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -82,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil attribue des lots de travaux pour l’aménagement de trois logements et déclare les lots 4, 9, 10 et 11 infructueux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 2
     },
     {

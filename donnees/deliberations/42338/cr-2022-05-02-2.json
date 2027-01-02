@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient le cabinet FIGURAL ARCHITECTE pour la maîtrise d'œuvre des locaux commerciaux, avec des honoraires de 85670 € H.T., soit 10% du montant des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

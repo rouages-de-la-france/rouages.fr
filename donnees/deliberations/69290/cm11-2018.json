@@ -60,7 +60,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l’installation de sept caméras mobiles et sollicite de la Région une subvention de 49 419,35 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        1,
+        null
+      ],
       "page": 5
     },
     {

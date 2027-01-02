@@ -449,7 +449,11 @@
       "famille": 6,
       "resume": "Le conseil adopte ce projet, approuve le devis de l'entreprise Axiroute, de 48 087,10 € HT, et le plan de financement, et conditionne la réalisation à l'obtention de subventions publiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 99,
       "seance": "2024-11-29"
     },

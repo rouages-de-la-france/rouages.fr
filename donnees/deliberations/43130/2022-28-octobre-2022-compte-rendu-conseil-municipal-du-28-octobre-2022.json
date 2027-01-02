@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 150,00 € pour une prestation de deux musiciens les 29 et 30 octobre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 1 030,00 € pour équilibrer le budget de l’association.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis favorable au projet d'unité de méthanisation de la société Cap Vert Bioénergie Montbrison dans la ZAC des Granges, à Montbrison.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

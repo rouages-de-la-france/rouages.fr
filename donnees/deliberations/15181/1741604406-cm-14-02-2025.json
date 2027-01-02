@@ -73,7 +73,11 @@
       "famille": 7,
       "resume": "Le conseil vote la pose de panneaux photovoltaïques sur le toit de l'école, pour une puissance de 25 Kwa et un montant de 29 713 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 3
     },
     {

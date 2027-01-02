@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil maintient en 2019 les tarifs 2018 de la taxe locale sur la publicité extérieure, de 10,30€ à 123,60€ au m² selon le support et la surface.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        5
+      ],
       "page": 49
     },
     {
@@ -172,7 +176,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        4
+      ],
       "page": 56
     },
     {

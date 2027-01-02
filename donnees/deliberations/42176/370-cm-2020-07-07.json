@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil prononce un avis défavorable sur l'installation d'une unité de méthanisation agricole à St Romain la Motte.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        8,
+        11,
+        null
+      ],
       "page": 5
     }
   ],

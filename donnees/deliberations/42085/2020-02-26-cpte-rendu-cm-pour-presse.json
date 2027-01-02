@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention tripartite entre Doizieux, la Terrasse-sur-Dorlay et l'Inspection Académique, ainsi que l'annexe 1, en remplacement de la délibération du 16 janvier 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative du budget eau et assainissement, de + 1 500 € en dépenses (créances éteintes) et en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des subventions 2021 aux associations, dans l'enveloppe de 3 500,00 € votée au budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        4
+      ],
       "page": 2
     },
     {

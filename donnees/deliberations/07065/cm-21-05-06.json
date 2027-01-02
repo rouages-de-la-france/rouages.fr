@@ -51,7 +51,11 @@
       "famille": 8,
       "resume": "Le conseil se prononce pour la demande d’un moratoire sur la 5G.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la répartition des subventions 2020 aux associations, pour un total de 3 500,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d'une entreprise pour l'achat d'une remorque, au prix de 982.00 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -114,7 +122,11 @@
       "famille": 0,
       "resume": "Le conseil valide le devis d'une entreprise, de 2 040.00 € H.T., pour refaire les joints des marches et de la porte d'entrée de l'église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     }
   ],

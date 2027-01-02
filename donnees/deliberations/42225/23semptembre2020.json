@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -60,7 +68,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 4
     },
     {
@@ -87,7 +99,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à demander une subvention de 600 € au Département de la Loire pour le spectacle « L'Odyssée des Fils », d'un montant de 1 500 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -150,7 +166,11 @@
       "famille": 6,
       "resume": "Le conseil rembourse à la commune de Lorette 465 € de frais scolaires pour un enfant scolarisé en classe maternelle en 2020/2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 12
     }
   ],

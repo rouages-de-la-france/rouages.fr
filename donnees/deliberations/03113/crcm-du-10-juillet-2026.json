@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif de la cantine à 3,25 € et laisse inchangé celui de la garderie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        4,
+        null
+      ],
       "page": 2
     },
     {

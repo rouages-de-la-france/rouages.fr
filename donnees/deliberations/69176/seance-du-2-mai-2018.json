@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le règlement intérieur qui organise les activités du Pôle Enfance à compter du 3 septembre 2018.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        1
+      ],
       "page": 7
     },
     {

@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la décision de la Commission d'Appel d'offre et attribue la maîtrise d'œuvre pour la construction du groupe scolaire au Cabinet Morpho.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 9
     },
     {

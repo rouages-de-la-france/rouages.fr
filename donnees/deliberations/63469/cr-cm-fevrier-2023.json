@@ -123,7 +123,11 @@
       "famille": 1,
       "resume": "Le conseil approuve une demande de permis de démolir pour une maison achetée par la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        null
+      ],
       "page": 6
     }
   ],

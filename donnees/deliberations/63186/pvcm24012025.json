@@ -64,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une participation totale de 200.00 euros au voyage scolaire en Dordogne du 8 au 11 avril 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 5
     },
     {

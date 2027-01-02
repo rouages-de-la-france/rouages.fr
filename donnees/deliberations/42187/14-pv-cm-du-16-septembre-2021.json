@@ -230,7 +230,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention avec la CCI LYON METROPOLE Saint-Etienne Roanne et l’association « les Vitrines de Roanne » et alloue à celle-ci une subvention exceptionnelle de maximum 3 000 € pour le financement de l’alternant qui réalisera la mission d’audit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        3,
+        null
+      ],
       "page": 37
     }
   ],

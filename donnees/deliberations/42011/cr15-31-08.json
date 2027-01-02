@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas préempter la maison du 5 rue des jardins, en face de la médiathèque, dont le prix de vente est estimé à 153.000 €, pour des raisons budgétaires et stratégiques.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -96,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil valide la participation des familles à compter du 1er septembre 2015 : 60 € par an et par enfant, et 150 € pour 3 enfants inscrits.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -105,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil adopte un demi-tarif pour la location des salles communales lorsque l'état des lieux fait apparaître un manque de propreté.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 6
     }
   ],

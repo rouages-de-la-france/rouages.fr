@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 20 000 € au maximum à l'Office de Commerce et de l'Artisanat, pour 2 000 chèques de 10 € à dépenser dans les commerces du centre-ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        4,
+        null
+      ],
       "page": 17
     },
     {

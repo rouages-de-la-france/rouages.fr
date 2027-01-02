@@ -154,7 +154,11 @@
       "famille": 3,
       "resume": "Le conseil approuve les modifications du tableau des effectifs, qui élargissent les grades pouvant occuper un même emploi.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        8
+      ],
       "page": 36
     },
     {
@@ -208,7 +212,11 @@
       "famille": 2,
       "resume": "Le conseil décide d'acquérir auprès de l'OPAC38, pour 180 000 €, un local d'environ 520 m² attenant au théâtre, 10 rue Puits Ollier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        6
+      ],
       "page": 56
     },
     {

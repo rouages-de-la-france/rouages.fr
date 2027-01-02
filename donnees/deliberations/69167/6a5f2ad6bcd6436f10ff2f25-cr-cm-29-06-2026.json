@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil accepte de participer à la démarche performancielle du SYDER, qui remplacera les 61 points lumineux par un éclairage LED pour environ 85 000 €, dont 50% à la charge du SYDER.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de déposer un dossier d’amendes de police 2026 pour la sécurisation de la Montée du Moulin : une aide de 3 738,70€ est demandée sur 4 673,37€ HT de travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 3
     },
     {

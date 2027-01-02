@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'installation d'un poteau incendie, prise en charge à 50% par la commune et 50% par le GAEC de la Source, soit 1 840 euros chacun.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 5,
       "resume": "Le conseil refuse de déléguer la publicité et la signalétique de la commune à une société, par un contrat de 6 ans.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        10,
+        11,
+        null
+      ],
       "page": 2
     },
     {

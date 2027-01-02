@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil accepte la participation aux frais scolaires d'un élève de la commune à l'école publique de Préaux pour 2024-2025, d'un montant de 531,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        4,
+        null
+      ],
       "page": 2
     }
   ],

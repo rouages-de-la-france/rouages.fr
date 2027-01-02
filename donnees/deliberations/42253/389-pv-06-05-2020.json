@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire pour la durée du mandat 27 attributions, dont les marchés inférieurs à 15 000 euros HT et les emprunts inférieurs à 30 000 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,7 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 9
     },
     {
@@ -73,7 +77,7 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 9
     },
     {

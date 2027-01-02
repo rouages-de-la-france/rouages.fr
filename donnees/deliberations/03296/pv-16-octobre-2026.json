@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil propose aux familles des concessions de 30 ans à 35€ le m², leur laisse jusqu'au 30 novembre 2027 pour se faire connaître, puis reprendra les sépultures non régularisées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

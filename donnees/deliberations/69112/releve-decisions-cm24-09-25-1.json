@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil précise que la vente d’une partie du tènement « ex-européenne » se fera en faveur de la société SAS ZOE ou de toute autre personne substituée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -141,7 +145,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention de groupement de commandes avec la CCPA pour les prestations d’infogérance des systèmes d’information et donne délégation au maire pour la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 16
     },
     {

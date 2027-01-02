@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet d'arrêté préfectoral et demande la prise en compte de plusieurs observations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        4,
+        null
+      ],
       "page": 4
     },
     {

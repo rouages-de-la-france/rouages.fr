@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil refuse de réinstaller dans la nouvelle salle du Conseil la tapisserie exposée dans l’ancienne.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        4,
+        15,
+        null
+      ],
       "page": 1
     },
     {

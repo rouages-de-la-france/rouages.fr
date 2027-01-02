@@ -154,7 +154,11 @@
       "famille": 7,
       "resume": "Le conseil décide d'appliquer la réforme des rythmes scolaires dès la rentrée 2013.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 10
     },
     {

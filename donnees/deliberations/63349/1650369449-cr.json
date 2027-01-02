@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -123,7 +127,11 @@
       "famille": 3,
       "resume": "Le conseil se prononce pour une majoration du régime indemnitaire des agents au cours de leur dernière année de service, de 300 euros pour 20 ans de carrière à 500 euros pour 40 ans et plus.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 3
     },
     {

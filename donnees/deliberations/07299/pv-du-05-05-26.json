@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil décide de créer, à compter du 1er août 2026, un emploi permanent de secrétaire administrative de catégorie C, à raison de 15 heures par semaine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation de la commune à 3,50€ par jour et par enfant domicilié sur la commune, versée au centre après réception de la facture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {

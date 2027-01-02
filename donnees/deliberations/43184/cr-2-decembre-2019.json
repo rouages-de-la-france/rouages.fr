@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil municipal ouvre des crédits d'investissement avant le vote du budget 2020, dans la limite du quart des crédits ouverts en 2019.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 11
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil municipal autorise le maire à solliciter la DETR 2020 au taux maximum de 60 % pour des travaux à l'école maternelle les Châtaigniers, évalués à 109 890 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 11
     }
   ],

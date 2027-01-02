@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil se prononce, à bulletin secret, pour la démolition par le bailleur HABELLIS de ses immeubles de l'avenue de la Gare, dont 80 % des logements sont vacants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        6,
+        null
+      ],
       "page": 1
     },
     {

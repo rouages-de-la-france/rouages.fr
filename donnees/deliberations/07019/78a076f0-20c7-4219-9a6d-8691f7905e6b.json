@@ -170,7 +170,11 @@
       "famille": 7,
       "resume": "Le conseil acte le principe de l’intégration du Château au réseau « Passerelles Patrimoines Ardèche » en tant que partenaire ponctuel, l’adhésion étant gratuite.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 21
     }
   ],

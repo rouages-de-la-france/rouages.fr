@@ -78,7 +78,11 @@
       "famille": 0,
       "resume": "Le conseil retient les entreprises pour la création de la halte-garderie : charpentes et zinguerie (12 954,82 € HT et 2 364 € HT), maçonnerie (LGM, 14 248 € HT), électricité (7 526,87 € HT), plâtrerie et peinture (13 515,85 € HT), chauffage, plomberie et sanitaire, menuiserie (18 524 € HT).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 6
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la demande de subvention de l'association « Compagnie du 13/10 » de Saint-Point.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        8,
+        null
+      ],
       "page": 2
     }
   ],

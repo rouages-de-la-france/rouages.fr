@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil se prononce sur la modification des statuts de la communauté de communes : adhésion à un syndicat mixte, action sociale, centre de loisirs maternel de Tournus et GEMAPI.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        12
+      ],
       "page": 1
     },
     {

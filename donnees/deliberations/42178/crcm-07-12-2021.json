@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Le conseil retient le devis d'une entreprise pour la sonorisation du bourg, pour un montant de 2 589 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 10
     },
     {

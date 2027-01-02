@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue des subventions aux associations, dont 4 500,00 € au Comité des Œuvres Sociales du personnel communal et 1 840,00 € à l’USB pour la vogue.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les tarifs de location de la salle multi activités, à partir du 1er novembre 2024 : 120 € le week-end pour les particuliers résidant à Baix et 240 € pour les autres utilisateurs.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

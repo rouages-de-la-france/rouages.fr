@@ -98,7 +98,11 @@
       "famille": 2,
       "resume": "Le conseil donne son accord à l'installation par un administré d'un distributeur à pizza sur la commune, l'emplacement restant à définir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 3
     }
   ],

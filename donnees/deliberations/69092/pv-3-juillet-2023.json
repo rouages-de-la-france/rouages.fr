@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le repas scolaire à 4,30 € pour les enfants de Gleizé et 5,40 € pour les autres, et l’accueil périscolaire à 1,05 € le matin et 1,55 € le soir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        2,
+        null
+      ],
       "page": 12
     },
     {

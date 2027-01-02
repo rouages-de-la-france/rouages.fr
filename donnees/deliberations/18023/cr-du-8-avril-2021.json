@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la taxe sur le foncier bâti à 32,05 %, dont 19,72 % au titre du taux du Département, et celle sur le foncier non bâti à 23,92 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        1,
+        null
+      ],
       "page": 1
     },
     {

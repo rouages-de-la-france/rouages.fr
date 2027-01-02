@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable au projet d'implantation par la société URBA301 d'une centrale photovoltaïque au sol au lieu-dit « les Bassates ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {

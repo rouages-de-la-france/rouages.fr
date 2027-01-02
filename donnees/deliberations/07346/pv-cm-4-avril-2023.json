@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2022 du budget principal, hors la présence du maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 10
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le compte administratif 2022 du budget annexe « Port », hors la présence du maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        4,
+        null
+      ],
       "page": 10
     },
     {
@@ -105,7 +113,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2023 du budget principal, équilibré à 5 572 350.60 € en fonctionnement et 6 120 580.08 € en investissement, soit un total de 11 692 930.68 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        5,
+        null
+      ],
       "page": 29
     },
     {
@@ -114,7 +126,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2023 du budget annexe « Port », équilibré à 87 250.30 € en exploitation et 124 108.97 € en investissement, soit un total de 211 359.27 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        5
+      ],
       "page": 29
     },
     {

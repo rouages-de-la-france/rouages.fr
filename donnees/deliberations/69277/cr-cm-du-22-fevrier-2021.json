@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil autorise les marchés d'études et de travaux et les demandes de subventions pour réhabiliter le parking visiteur de l'hôtel de ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -123,7 +127,11 @@
       "famille": 1,
       "resume": "Le conseil met le projet de modification simplifiée n° 2 du PLU à la disposition du public du 22 mars 2021 au 24 avril 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 9
     },
     {

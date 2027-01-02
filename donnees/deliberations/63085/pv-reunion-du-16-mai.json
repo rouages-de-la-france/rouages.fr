@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil choisit la société SARL BOA Architectes pour la maîtrise d'œuvre de la réfection de l'école, à 9,95% du montant HT des travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     },
     {

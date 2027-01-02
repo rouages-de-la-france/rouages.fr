@@ -78,7 +78,11 @@
       "famille": 8,
       "resume": "Le conseil accepte la constitution d’un groupe de travail autour de la reprise des travaux de la basilique de St Pierre du Colombier, pour recueillir les avis des habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

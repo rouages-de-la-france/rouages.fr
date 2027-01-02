@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2, dont la section de fonctionnement s'équilibre à 96 022,00 € et qui inscrit notamment 90 986,00 € de remboursements d'assurance après l'orage du 19 juin 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        3
+      ],
       "page": 12
     },
     {

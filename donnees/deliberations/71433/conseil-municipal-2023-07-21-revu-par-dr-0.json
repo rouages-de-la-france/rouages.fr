@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil inscrit au budget 2023 un reversement de 1 737 € lié à la hausse du taux de la taxe d'habitation entre 2017 et 2019, pris sur les articles « Réseaux » et « Terrain ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

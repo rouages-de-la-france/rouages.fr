@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil refuse que la commune acquière la propriété située au 3 Avenue de la Mairie.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        12,
+        null
+      ],
       "page": 2
     },
     {

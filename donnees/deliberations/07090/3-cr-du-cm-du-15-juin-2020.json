@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la réalisation des travaux d’isolation thermique des fenêtres des écoles et de la mairie, estimés à 5 000 € H.T, et sollicite la subvention DETR au taux de 40 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 2
     },
     {

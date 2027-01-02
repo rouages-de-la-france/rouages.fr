@@ -159,7 +159,11 @@
       "famille": 3,
       "resume": "Le conseil porte de 30h à 35h le poste d’animateur responsable du centre de loisirs et de 20h à 30h un poste d’adjoint d’animation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        13
+      ],
       "page": 9
     },
     {

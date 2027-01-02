@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2023, avec 3 032 000.00 € en fonctionnement pour le budget principal et 39 616.00 € pour le CCAS.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 3
     },
     {

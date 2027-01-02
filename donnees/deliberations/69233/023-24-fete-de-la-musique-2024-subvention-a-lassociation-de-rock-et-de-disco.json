@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 500€ à l'association De Rock et de Disco, qui organise un concert à l'occasion de la Fête de la Musique 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

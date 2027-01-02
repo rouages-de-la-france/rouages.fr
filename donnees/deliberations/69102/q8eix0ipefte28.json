@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Attribue une subvention de 170 € à l’association des Classes en 3.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        10,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -55,7 +59,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 4
     },
     {
@@ -64,7 +72,11 @@
       "famille": 2,
       "resume": "Autorise le maire à créer un ossuaire à l’emplacement B32 du cimetière de Joux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        0,
+        null
+      ],
       "page": 5
     }
   ],

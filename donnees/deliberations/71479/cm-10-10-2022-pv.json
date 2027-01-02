@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1.000€ à l’association des Nuits Cajun de Saint Sernin du Bois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le plan de financement de 580 000 € du projet d’accueil familial pour personnes âgées et/ou handicapées, dont 250 000 € du Département de Saône-et-Loire et 110 000 € de DETR, et autorise le lancement d’une maîtrise d’œuvre.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

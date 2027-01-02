@@ -231,7 +231,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable sur le projet de réalisation d'un nouveau casernement de gendarmerie sur la commune de Lachapelle-sous-Aubenas.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 34
     },
     {

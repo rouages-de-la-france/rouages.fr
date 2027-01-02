@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'admission en non valeur de 181€ (150€ pour incivilité et 31€ de créance cantine) et souhaite que la trésorerie s'implique davantage dans le recouvrement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 1
     },
     {

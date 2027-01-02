@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 4 le nombre d’adjoints au maire de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le taux de l’indemnité de fonction des 4 adjoints est fixé à 21,38% de l’indice brut terminal de la fonction publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

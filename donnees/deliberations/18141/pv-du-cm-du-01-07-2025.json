@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1, qui s'équilibre à 45 000,00 € en section d'investissement et à 78 946,76 € en section de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 5
     },
     {

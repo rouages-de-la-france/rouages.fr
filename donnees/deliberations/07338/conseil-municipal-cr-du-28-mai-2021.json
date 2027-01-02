@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil décide de conclure un groupement de commande pour les travaux de voirie avec les communes de Saint Jean Chambre, Saint Julien le Roux, Gilhac et Bruzac et Saint Apollinaire de Rias, dont Vernoux-en-Vivarais sera le coordonnateur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "Le conseil modifie son règlement intérieur : l’espace d’expression du bulletin municipal est partagé entre une demie-page pour le groupe de la majorité et une demie-page pour les autres groupes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 10
     },
     {

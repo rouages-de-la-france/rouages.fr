@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil retient pour l'école le nom « Les Cenelles », contre 3 voix pour « La Passerelle ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

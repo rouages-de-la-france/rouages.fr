@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la convention de garantie d'emprunt de 5 % pour la résidence seniors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

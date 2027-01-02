@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil approuve les conventions avec la Société Orange pour installer son réseau de fibre optique dans deux immeubles appartenant à la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 5
     },
     {

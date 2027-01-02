@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil décide de s’abonner à « L’Echo du Berry » pour une période de 2 ans au prix de 100 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

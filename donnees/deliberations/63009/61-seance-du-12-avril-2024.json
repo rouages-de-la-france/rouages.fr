@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux 2024 à 39.48 % pour la taxe foncière bâtie, 59.64 % pour la taxe foncière non bâtie et 10.70 % pour la taxe d'habitation des résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {

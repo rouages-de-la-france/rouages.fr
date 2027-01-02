@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de verser une subvention de 4.000,00 € au budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil approuve sans réserve le projet de Charte 2026-2041 du Parc naturel régional Livradois-Forez, qui emporte demande d'adhésion au syndicat mixte du Parc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -108,7 +116,11 @@
       "famille": 6,
       "resume": "Le conseil décide de verser au collège de Saint-Anthème 300 € pour un voyage pédagogique en Angleterre, 50 € pour la tournée théâtre et 50 € pour l'Association Sportive.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 5
     },
     {

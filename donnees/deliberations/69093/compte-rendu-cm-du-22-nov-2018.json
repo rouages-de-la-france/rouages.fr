@@ -69,7 +69,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis défavorable au permis d'aménager d'une retenue collinaire de 22 000 m3 au lieudit le Crêt de la Sarre, déposé par un Gaec.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        10,
+        null
+      ],
       "page": 2
     },
     {
@@ -87,7 +91,11 @@
       "famille": 7,
       "resume": "Le conseil décide de désinscrire des voiries communautaires la voirie du Plat Marsan à l'hôpital et d'inscrire à la place le chemin de la Presle, de la route du Goutel à la Départementale 504.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        2,
+        null
+      ],
       "page": 2
     },
     {

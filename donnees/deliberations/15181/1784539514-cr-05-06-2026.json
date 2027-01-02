@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil décide d'acquérir un tracteur d'occasion pour un montant de 12 000 € HT et un gyrobroyeur pour un montant de 2 785 € HT, et autorise le maire à signer les devis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

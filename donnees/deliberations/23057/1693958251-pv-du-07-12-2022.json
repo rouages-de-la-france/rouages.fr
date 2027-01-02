@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil fixe le tarif de la cantine scolaire à 2,90 € le repas pour 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

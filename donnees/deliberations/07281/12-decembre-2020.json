@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil adopte le nouveau règlement intérieur du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -114,7 +118,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification des statuts de la Communauté de Communes Rhône Crussol.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 8
     },
     {

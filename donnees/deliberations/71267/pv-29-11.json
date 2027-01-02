@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la garantie par la commune, à hauteur de 5%, de l'emprunt d'Habellis pour la résidence séniors.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

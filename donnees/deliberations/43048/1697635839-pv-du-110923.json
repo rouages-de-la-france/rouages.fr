@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil vote l’achat de 1 totem à installer à une entrée de ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        4,
+        null
+      ],
       "page": 2
     },
     {

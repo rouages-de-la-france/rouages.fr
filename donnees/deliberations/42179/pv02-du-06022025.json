@@ -46,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil décide de ne pas installer de capteurs sur les mâts solaires de la route de Menacey.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        11,
+        null
+      ],
       "page": 2
     }
   ],

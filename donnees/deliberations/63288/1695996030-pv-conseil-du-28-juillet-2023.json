@@ -24,7 +24,11 @@
       "famille": 0,
       "resume": "Le conseil décide de ne pas donner suite à la commande groupée pour la mission d'archivage, dont le coût pour la commune était de 2 375 € HT.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        8,
+        null
+      ],
       "page": 2
     },
     {

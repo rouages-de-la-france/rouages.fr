@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil lance la procédure d'extension du restaurant scolaire, une étude préalable par au moins deux architectes et la négociation avec le propriétaire d'une parcelle pour agrandir la cour.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 2
     },
     {

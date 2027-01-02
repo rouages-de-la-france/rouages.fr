@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la hausse des taux de taxes foncières pour l'exercice 2022 : 46.36 % pour le bâti et 79.76 % pour le non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil adopte la décision modificative n°1 du budget de la commune pour 2022 : -57 639 € en section de fonctionnement et -409 840 € en section d'investissement, en dépenses et recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 6
     },
     {

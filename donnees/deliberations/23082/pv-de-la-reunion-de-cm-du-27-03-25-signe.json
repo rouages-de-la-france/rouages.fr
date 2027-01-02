@@ -87,7 +87,11 @@
       "famille": 7,
       "resume": "Le conseil décide d’apporter une aide de 80 € aux foyers les plus modestes pour le paiement de leur facture d’eau 2023, selon les montants du revenu fiscal de référence pris en compte pour le chèque énergie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 5
     }
   ],

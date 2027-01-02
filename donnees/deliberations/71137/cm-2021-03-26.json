@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil décide de demander le renouvellement de la dérogation pour une organisation de la semaine scolaire sur 4 jours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 2
     },
     {

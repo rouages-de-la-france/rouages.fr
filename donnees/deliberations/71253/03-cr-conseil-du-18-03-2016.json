@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion à la plateforme d'échange de matériels des communes du Grand Chalon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        6
+      ],
       "page": 1
     },
     {

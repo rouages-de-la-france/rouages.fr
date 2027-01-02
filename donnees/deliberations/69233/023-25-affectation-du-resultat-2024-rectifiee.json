@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l'affectation du résultat 2024 : 247 579,99 € en réserves (R 1068) en investissement et 109 015,85 € en report de fonctionnement (R 002), avec un résultat d'investissement reporté de - 47 579,99 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     }
   ],

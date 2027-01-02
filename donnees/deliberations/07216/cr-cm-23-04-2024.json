@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 500 € à la Fédération des Œuvres Laïques de l’Ardèche pour l’organisation du festival.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 800 € à l’association Amusaté é Boujaté pour la préparation de l’accueil de l’Ardéchoise.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 4
     },
     {

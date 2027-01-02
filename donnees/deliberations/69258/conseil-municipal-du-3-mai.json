@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable à la modification des statuts proposée par le conseil communautaire et décide de transférer sa compétence en matière de mobilité à la CCSB.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 2
     },
     {

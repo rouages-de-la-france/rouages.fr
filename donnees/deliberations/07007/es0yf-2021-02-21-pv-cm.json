@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil demande au maire d’estimer le bâtiment de l’ancien presbytère en vue d’une vente, le charge des diligences nécessaires et renvoie à un conseil ultérieur la validation du prix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -69,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil décide de la conclusion d’un contrat de location-vente pour le plateau du pôle médical, évalué à 165 000 € pour 159.21 m², et renvoie à une séance ultérieure l’autorisation de signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {

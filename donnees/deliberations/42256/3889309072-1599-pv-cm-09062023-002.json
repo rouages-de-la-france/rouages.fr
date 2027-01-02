@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les travaux confiés au SIEL-TE et la participation de la commune, prévue à 2 168,80 € et amortie en 30 années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        1,
+        null
+      ],
       "page": 16
     },
     {

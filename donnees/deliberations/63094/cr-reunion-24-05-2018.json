@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil décide de prendre toutes les mesures nécessaires pour la préservation des captages d'eau potable, après le déboisement d'une parcelle du périmètre de protection rapproché.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

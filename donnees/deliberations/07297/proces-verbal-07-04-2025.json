@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de réduire à un le nombre des adjoints au maire et de remonter d'un rang le 2ème adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2025, équilibré à 738 560,00 € en fonctionnement et à 438 902,00 € en investissement, et autorise le maire à procéder à des mouvements de crédits de chapitre à chapitre dans la limite de 7,5 % des dépenses réelles de chaque section, hors personnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {

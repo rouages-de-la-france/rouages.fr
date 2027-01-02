@@ -33,7 +33,11 @@
       "famille": 0,
       "resume": "Le conseil décide que la chaudière ne produira pas l’eau chaude sanitaire et que les appartements seront munis d’un chauffe-eau individuel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {

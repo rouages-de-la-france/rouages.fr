@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 2
     },
     {
@@ -186,7 +190,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2014 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 7
     },
     {

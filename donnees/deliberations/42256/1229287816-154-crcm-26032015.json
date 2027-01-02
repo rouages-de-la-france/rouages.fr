@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions à allouer aux associations marcellinoises, pour un montant global de 43 603 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -168,7 +172,11 @@
       "famille": 2,
       "resume": "Le conseil charge le maire d'ouvrir une enquête publique en vue de désaffecter à l'usage public le chemin rural situé à Grézieux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        2,
+        null
+      ],
       "page": 4
     },
     {
@@ -177,7 +185,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la modification du règlement intérieur du service de l'eau : géolocalisation, compteur général imposé pour chaque nouveau lotissement et mise en conformité du branchement lors des transactions immobilières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        5,
+        null
+      ],
       "page": 4
     },
     {

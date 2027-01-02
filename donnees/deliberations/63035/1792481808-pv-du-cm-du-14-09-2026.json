@@ -69,7 +69,11 @@
       "famille": 2,
       "resume": "Le choix du conseil se porte sur un pumptrack pour la remise en état du terrain de tennis, par 9 voix contre 2 pour le maintien du tennis.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

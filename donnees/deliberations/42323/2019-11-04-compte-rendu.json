@@ -132,7 +132,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à signer avec EPORA une nouvelle convention de 3 ans pour les travaux de requalification de la place Aristide Briand.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 13
     },
     {
@@ -150,7 +154,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 15
     },
     {

@@ -141,7 +141,11 @@
       "famille": 2,
       "resume": "Le conseil autorise un élu à trouver un acquéreur pour abattre et enlever les peupliers en bord de rivière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve le compte administratif 2020 de la commune, affecte 1 183 712,05 € à l'excédent de fonctionnement reporté et reporte 172 701,23 € à l'excédent d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Fixe pour 2021 les taux de la taxe sur le foncier bâti à 38,89 et de la taxe sur le foncier non bâti à 76,36.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Vote le budget primitif 2021 de la commune, équilibré à 3 709 496,52 € en fonctionnement et 2 896 785,20 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -51,7 +63,11 @@
       "famille": 6,
       "resume": "Vote le budget primitif 2021 du camping, équilibré à 75 343,40 € en fonctionnement et 70 776,68 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 3
     },
     {
@@ -105,7 +121,11 @@
       "famille": 7,
       "resume": "Approuve le règlement intérieur de l'aire « Camping de mon village » et fixe l'amende forfaitaire en cas de fraude à 300 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 6
     },
     {
@@ -114,7 +134,11 @@
       "famille": 6,
       "resume": "Fixe les tarifs de l'aire à 13 € par emplacement du 1er mai au 30 septembre, 11 € du 1er octobre au 30 avril et 5 euros pour la vidange et le remplissage avec un arrêt de 5 heures.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        4,
+        null
+      ],
       "page": 7
     }
   ],

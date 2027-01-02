@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la demande de subvention à la Région pour la vidéosurveillance du city stade et des quatre points de tri.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        2,
+        null
+      ],
       "page": 2
     },
     {

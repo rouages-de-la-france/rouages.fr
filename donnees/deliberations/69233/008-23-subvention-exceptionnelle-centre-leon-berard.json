@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 120 € au centre de lutte contre le cancer LEON BERARD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        0
+      ],
       "page": 1
     }
   ],

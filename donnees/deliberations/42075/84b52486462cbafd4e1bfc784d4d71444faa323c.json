@@ -51,7 +51,11 @@
       "famille": 0,
       "resume": "Le conseil retient une statue de 1 mètre en poudre de marbre reconstitué, au prix de 1 410 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        1,
+        null
+      ],
       "page": 3
     }
   ],

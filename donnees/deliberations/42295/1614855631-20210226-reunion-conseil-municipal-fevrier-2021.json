@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil retient pour le columbarium la solution à deux colonnes pour 12 familles, au prix de 11 568 € HT, contre 4 voix pour l'option demi-globe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        4
+      ],
       "page": 1
     },
     {

@@ -132,7 +132,11 @@
       "famille": 8,
       "resume": "Le conseil adopte une motion qui demande au gouvernement de garantir l'autonomie financière et fiscale des collectivités et de ne pas remettre en cause leur capacité d'agir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 21
     }
   ],

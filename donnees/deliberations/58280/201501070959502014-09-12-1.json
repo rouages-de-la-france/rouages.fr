@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil rejette la décision modificative du budget qui inscrivait 720 000 € en dépenses et en recettes sous mandat et 700 000 € d'avances pour le projet ELODIE.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 7,
       "resume": "Le conseil juge prématurée et refuse l'étude de faisabilité d'un petit réseau de chaleur, proposée pour un coût de 3 000 € HT.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        8,
+        null
+      ],
       "page": 3
     },
     {

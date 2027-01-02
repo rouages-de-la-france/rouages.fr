@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°2 du budget principal de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant qui ramène le prix du repas acheté à la SPL « De la terre à l’assiette » à 3,90 € HT et 4,12 € TTC à compter du 26 août 2024, la commune assurant la livraison.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 4
     },
     {
@@ -114,7 +122,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 10
     },
     {

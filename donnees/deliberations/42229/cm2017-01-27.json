@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil retient l’offre de Kylo’loc pour 33 735.00 € HT, avec une cuve béton.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -447,7 +447,11 @@
       "famille": 2,
       "resume": "Le conseil approuve une convention à titre gratuit permettant à ENEDIS d'installer un poste de transformation électrique sur 25 m² de la parcelle communale CH n° 500.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 65
     },
     {
@@ -465,7 +469,11 @@
       "famille": 3,
       "resume": "Le conseil approuve que la Ville paie les salaires de janvier 2023 des agents de l'office de tourisme, faute de numéro SIRET, avec remboursement par l'EPIC, et une reconduction possible en février et mars.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        34,
+        null,
+        12
+      ],
       "page": 67
     },
     {

@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil vote en faveur du solaire thermique pour la production d'eau chaude de la maison, plutôt que d'un ballon électrique classique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        3,
+        null
+      ],
       "page": 2
     },
     {

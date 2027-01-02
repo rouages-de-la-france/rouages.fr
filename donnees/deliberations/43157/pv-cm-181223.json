@@ -105,7 +105,11 @@
       "famille": 7,
       "resume": "Le conseil dénomme allée des Cimes la voie interne d’un nouveau lotissement de 40 logements dans le quartier Roche Arnaud.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        4,
+        null
+      ],
       "page": 9
     },
     {

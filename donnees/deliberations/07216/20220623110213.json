@@ -64,7 +64,11 @@
       "famille": 1,
       "resume": "Le conseil accepte le projet arrêté du SCoT Centre Ardèche, en restant attentif à son suivi et en évoquant une demande de révision d'ici peu d'années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 5
     },
     {

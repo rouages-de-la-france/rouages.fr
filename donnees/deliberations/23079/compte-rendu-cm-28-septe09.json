@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil valide les orientations de l'étude d'aménagement de la ville, qui portent sur la circulation, les entrées de ville, les espaces publics, les points de vue et l'accueil d'artisans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {

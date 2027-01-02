@@ -28,7 +28,11 @@
       "famille": 5,
       "resume": "Le conseil décide d'interrompre l'éclairage public la nuit de 23 heures 00 à 5 heures 30.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        7
+      ],
       "page": 4
     },
     {
@@ -37,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative qui augmente de 79 388,00 € les charges de personnels et assimilés, prélevés sur les dépenses imprévues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 5
     },
     {
@@ -55,7 +63,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la participation à l'OGEC Les Marronniers pour l'année scolaire 2021-2022 à 1 290,34 €/élève en maternelle et 529,10 €/élève en élémentaire, soit 34 867,94 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        6,
+        null
+      ],
       "page": 8
     },
     {
@@ -91,7 +103,11 @@
       "famille": 5,
       "resume": "Le conseil rend un avis favorable à la dérogation au repos dominical des salariés des commerces les dimanches 10, 17, 24 et 31 décembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 15
     },
     {

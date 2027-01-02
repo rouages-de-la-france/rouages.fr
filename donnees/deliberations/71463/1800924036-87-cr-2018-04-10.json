@@ -159,7 +159,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'adopter le budget primitif 2018 de la commune, arrêté à 428 671.46 € en fonctionnement, 353 050.17 € en dépenses d'investissement et 387 363.63 € en recettes d'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 11
     },
     {

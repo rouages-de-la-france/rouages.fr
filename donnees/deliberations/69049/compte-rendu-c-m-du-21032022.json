@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2022 de la commune, équilibré à 2 028 353,02 € en fonctionnement et à 624 516,83 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil octroie une subvention de 10 000 € pour l'Ukraine, à verser à une association humanitaire à définir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -145,7 +153,11 @@
       "famille": 6,
       "resume": "Le conseil fixe la répartition de la taxe d'aménagement à 10% pour la CCBPD et 90 % pour la commune, sur les permis de construire déposés à compter du 01/01/2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        11
+      ],
       "page": 8
     }
   ],

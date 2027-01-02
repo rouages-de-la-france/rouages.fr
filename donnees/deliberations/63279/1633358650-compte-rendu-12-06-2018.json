@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil demande au représentant de l'État de prononcer le transfert à la commune des biens, droits et obligations de toutes les sections de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        5
+      ],
       "page": 5
     },
     {

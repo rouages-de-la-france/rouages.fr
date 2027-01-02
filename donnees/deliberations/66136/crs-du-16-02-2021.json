@@ -114,7 +114,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 19
     },
     {
@@ -123,7 +127,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le principe d'une délégation de service public du stationnement payant sur voirie pour une période de 5 années.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 20
     },
     {
@@ -456,7 +464,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 54
     },
     {
@@ -465,7 +477,11 @@
       "famille": 3,
       "resume": "Le conseil fixe le tableau des effectifs du personnel territorial de la Ville de Perpignan.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 55
     },
     {

@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas accorder au club de l’Amitié de Remigny l’aide financière sollicitée, d’un montant de 500 euros.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        3,
+        7,
+        null
+      ],
       "page": 5
     }
   ],

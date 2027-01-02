@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord pour déposer, ajouter ou déconnecter des lampes d’éclairage public, dont 13 lampadaires installés sur des propriétés privées.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 2
     },
     {

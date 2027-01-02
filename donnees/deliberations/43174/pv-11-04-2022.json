@@ -87,7 +87,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas accorder d'aide financière de la commune à destination des populations ukrainiennes.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        9,
+        null
+      ],
       "page": 2
     },
     {
@@ -105,7 +109,11 @@
       "famille": 7,
       "resume": "Le conseil valide le principe d'aménagement d'une halle au bourg de SAINT CHRISTOPHE, envisagée sur la place de la mairie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil municipal accepte le devis d'une entreprise pour la plantation d'arbres sur le site des Poizolles, pour un montant total de 5 800,00 € HT soit 6 960,00 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {

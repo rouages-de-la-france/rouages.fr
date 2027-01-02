@@ -127,7 +127,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention du groupement de commandes d’électricité, dont la ville est coordonnateur, et autorise l’adhésion de la ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        5
+      ],
       "page": 69
     },
     {
@@ -342,7 +346,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        35,
+        null,
+        2
+      ],
       "page": 96
     },
     {

@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention exceptionnelle de 250 euros à l'association « Amicale des Chasseurs réunis de Rozet » pour la journée spéciale de son cinquantième anniversaire, le 14 juillet 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention exceptionnelle de 550 euros au Tennis Club Marcellinois pour la création d'une activité « Fitennis ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 1
     },
     {

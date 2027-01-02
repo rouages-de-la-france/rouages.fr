@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil émet un avis favorable sur le principe d'adhésion au projet de quartier résidentiel du Gué Marin, afin d'autoriser le bailleur social Val de Berry à continuer sa projection d'aménagement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 7
     },
     {

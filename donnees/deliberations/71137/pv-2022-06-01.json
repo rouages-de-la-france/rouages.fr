@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil conserve le même nombre d’adjoints, à savoir 8, décide de pourvoir au poste devenu vacant et dit que le nouvel adjoint occupera le rang de 7ème adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        5
+      ],
       "page": 7
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil ne modifie pas le montant des indemnités de fonction et maintient, au 1er juin 2022, les taux de 55% de l’indice brut terminal pour le maire et de 17.6% pour les adjoints et conseillers délégués.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 9
     },
     {
@@ -73,7 +81,11 @@
       "famille": 3,
       "resume": "Le conseil fixe à 4 le nombre de représentants titulaires du personnel et à un nombre égal celui des représentants de la collectivité, pour le Comité social territorial et pour la Formation Spécialisée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 15
     },
     {
@@ -100,7 +112,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le tableau des effectifs à compter du 1er juillet 2022, avec la création de 3 postes d’agent de maîtrise et d’un poste d’adjoint technique principal de 2ème classe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 20
     },
     {

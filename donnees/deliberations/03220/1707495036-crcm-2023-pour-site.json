@@ -399,7 +399,11 @@
       "famille": 0,
       "resume": "Le conseil adopte le devis de 5 885,30 € HT pour la reprise du jardin de curé.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 12,
       "seance": "2023-10-06"
     },

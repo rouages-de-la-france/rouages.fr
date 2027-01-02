@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "La gestion de l'accueil de loisirs des enfants de 3 à 11 ans, du 25 au 29 août 2025, est confiée à l'AROÉVEN pour un coût de 7 400 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 14
     },
     {
@@ -132,7 +136,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 16
     }
   ],

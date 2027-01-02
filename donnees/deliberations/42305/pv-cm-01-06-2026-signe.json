@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention exceptionnelle de 1 000 € au centre aéré de Longiron.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 16
     },
     {
@@ -96,7 +100,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 21
     },
     {

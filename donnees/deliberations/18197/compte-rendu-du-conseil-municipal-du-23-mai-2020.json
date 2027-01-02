@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d’adjoints à huit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les délégations données au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 2
     },
     {

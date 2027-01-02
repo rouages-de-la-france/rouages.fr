@@ -123,7 +123,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à vendre l’harmonium situé dans la salle paroissiale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

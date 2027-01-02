@@ -159,7 +159,11 @@
       "famille": 5,
       "resume": "Le conseil autorise l'association Vent libre en vallon à installer une banderole anti-éolienne sur la place de la station, à condition qu'elle y mette son nom.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 12
     },
     {

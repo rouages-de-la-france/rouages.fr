@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte du compte de gestion établi par la Trésorière Principale pour l’exercice 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 1
     }
   ],

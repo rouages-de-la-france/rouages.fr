@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 51 677€ à la MJC dans le cadre de la convention territoriale globale.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        30,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -105,7 +109,11 @@
       "famille": 6,
       "resume": "Le conseil limite à 50% de la base imposable l’exonération de deux ans de la taxe foncière sur les propriétés bâties, pour tous les immeubles à usage d’habitation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        7
+      ],
       "page": 8
     },
     {
@@ -159,7 +167,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 16
     },
     {
@@ -195,7 +207,11 @@
       "famille": 4,
       "resume": "Le conseil apporte son soutien aux missions menées par les missions locales du territoire et encourage les actions pour l’insertion professionnelle des jeunes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        6
+      ],
       "page": 22
     }
   ],

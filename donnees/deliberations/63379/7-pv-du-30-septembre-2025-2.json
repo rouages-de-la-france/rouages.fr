@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la mise en route de la tranche 3 des travaux de l'église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

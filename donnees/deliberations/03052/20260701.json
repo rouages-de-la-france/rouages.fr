@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne un avis défavorable au projet de parc éolien d'Auzelon, de 7 aérogénérateurs et 4 postes de livraison, présenté par la société BORALEX AUZELON.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        2,
+        8,
+        null
+      ],
       "page": 1
     },
     {

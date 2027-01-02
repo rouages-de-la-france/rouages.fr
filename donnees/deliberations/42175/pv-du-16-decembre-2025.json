@@ -15,7 +15,11 @@
       "famille": 3,
       "resume": "Le conseil institue une participation de 15 € brut mensuel par agent pour le risque santé, à compter du 1er janvier 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour les travaux de réhabilitation du réseau des eaux usées, pour un montant de 125 811 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

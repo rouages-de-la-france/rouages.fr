@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°2 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        6
+      ],
       "page": 6
     }
   ],

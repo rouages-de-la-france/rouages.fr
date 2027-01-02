@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de nommer 2 adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

@@ -51,7 +51,7 @@
       "famille": 6,
       "resume": "Le conseil approuve les budgets primitifs 2016 des lotissements Bellevue, Montifaux, Seytive, la Provende 1, la Provende 2 et la Provende 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": 0,
       "page": 1
     },
     {
@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget cumulé eau et assainissement 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -150,7 +154,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     },
     {

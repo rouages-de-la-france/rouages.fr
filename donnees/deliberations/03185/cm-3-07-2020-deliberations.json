@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        10
+      ],
       "page": 9
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        29,
+        null,
+        10
+      ],
       "page": 11
     },
     {
@@ -141,7 +149,11 @@
       "famille": 3,
       "resume": "Le conseil municipal crée deux emplois de collaborateur de cabinet et inscrit au budget les crédits nécessaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        13
+      ],
       "page": 40
     }
   ],

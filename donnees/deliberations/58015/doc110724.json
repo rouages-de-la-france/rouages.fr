@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif du columbarium à la somme de 420 euros pour une durée de 50 ans, tout comme les concessions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

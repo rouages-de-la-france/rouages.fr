@@ -316,7 +316,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le programme de sonorisation du centre-ville, d'un coût de 150 000 € hors taxes, financé à 60 % par la Région, et autorise le maire à solliciter les subventions.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        1,
+        null
+      ],
       "page": 35
     },
     {
@@ -526,7 +530,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget primitif 2024 : 29 537 124,76 € en investissement et 32 857 227,36 € en fonctionnement, pour un total de 62 394 352,12 €, et autorise le maire à procéder à des virements de crédits de chapitre à chapitre dans la limite de 7,5 % des dépenses de chaque section.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        7,
+        null
+      ],
       "page": 51
     }
   ],

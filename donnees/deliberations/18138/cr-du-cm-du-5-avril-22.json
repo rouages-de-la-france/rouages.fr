@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil accepte l'avenant n°1 au lot n°2, d'un montant de 7 605 € HT / 9 126 € TTC, qui porte le lot de 68 363.21 € HT à 75 968.21 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 4
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil accepte de renouveler l'adhésion au CAUE (Conseil d'Architecture, d'Urbanisme et de l'Environnement) pour l'année 2022, au prix de 190 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        1,
+        null
+      ],
       "page": 5
     },
     {

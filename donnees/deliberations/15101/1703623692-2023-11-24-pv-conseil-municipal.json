@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "À la suite d'une démission, le conseil ramène le nombre d'adjoints au maire de quatre à trois.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 1
     },
     {

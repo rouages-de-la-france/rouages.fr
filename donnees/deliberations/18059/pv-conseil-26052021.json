@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à ratifier le bail commercial avec la SNC « Le Limé » reprenant trois options d’indemnisation ou de transfert de l’activité pendant les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 7
     },
     {

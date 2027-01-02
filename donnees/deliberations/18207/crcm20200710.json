@@ -114,7 +114,11 @@
       "famille": 4,
       "resume": "Le conseil désigne 2 délégués titulaires et un suppléant au Syndicat départemental d'énergie du Cher.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 14
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil décide de conserver la gestion de l'assainissement collectif à l'échelle communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le principe de rejoindre le Syndicat des Eaux de MAURIAC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        3,
+        null
+      ],
       "page": 1
     }
   ],

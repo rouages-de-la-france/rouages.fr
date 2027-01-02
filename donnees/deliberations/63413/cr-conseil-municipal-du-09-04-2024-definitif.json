@@ -114,7 +114,11 @@
       "famille": 1,
       "resume": "Le conseil approuve les modifications et les mises à jour de la charte de gouvernance du PLUi de Mond’Arverne et autorise le maire à signer la charte modifiée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 10
     }
   ],

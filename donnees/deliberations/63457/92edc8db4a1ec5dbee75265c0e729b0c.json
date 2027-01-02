@@ -109,7 +109,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le projet de réaménagement de la friche industrielle présenté par la SAS FONCIMMO, qui comprend des maisons et un immeuble de dix-neuf logements locatifs sociaux, et s’engage à lui céder les parcelles ZB 867, ZB 876 et ZB 1181.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 27
     },
     {
@@ -118,7 +122,11 @@
       "famille": 2,
       "resume": "Le conseil demande à l’EPF Auvergne de vendre à la SAS FONCIMMO la parcelle ZB 867 pour 340 000 € hors taxes et accepte le reversement à la commune de 205 151,21 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 29
     },
     {

@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil adopte les tarifs de l'assainissement 2024 : 80,00 € d'abonnement et 1,30 € le m3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 6
     },
     {

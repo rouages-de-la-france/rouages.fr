@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget communal, avec 195 653 € de dépenses et 270 241 € de recettes en fonctionnement, et la proposition d'affecter l'excédent de fonctionnement à l'investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif du budget de l'eau et de l'assainissement, avec 95 137 € de dépenses et 107 961 € de recettes en fonctionnement, l'excédent étant reporté en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 2
     },
     {

@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un prêt de 44 000 € sur 15 ans, au taux fixe de 4,29 %, auprès de la Caisse d’Epargne Auvergne Limousin pour financer le préau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 3
     },
     {
@@ -69,7 +73,11 @@
       "famille": 6,
       "resume": "Le conseil autorise un prêt relais de 15 000 € sur 2 ans, au taux fixe de 3,95 %, auprès de la Caisse d’Epargne Auvergne Limousin pour financer le préau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {

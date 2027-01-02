@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions aux associations pour 2026, d’un total de 4720 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

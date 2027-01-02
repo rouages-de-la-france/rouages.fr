@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil décide de ne pas proposer de zones d'accélération pour l'implantation des énergies renouvelables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -150,7 +154,11 @@
       "famille": 0,
       "resume": "Le conseil approuve un devis de 3 840 € pour construire un regard au carrefour de Sainte-Laurette et de la caserne des pompiers, afin de réorienter les eaux de pluie.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 9
     },
     {

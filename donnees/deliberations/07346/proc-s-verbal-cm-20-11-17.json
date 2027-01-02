@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal du conseil municipal du 25 septembre 2017.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        2,
+        null
+      ],
       "page": 1
     },
     {

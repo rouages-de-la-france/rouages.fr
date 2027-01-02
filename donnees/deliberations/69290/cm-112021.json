@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -203,7 +207,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n°2 au lot n°3, couverture et étanchéité, de la réhabilitation du Théâtre Théo Argence, pour un montant de 31 590,04 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        3
+      ],
       "page": 11
     },
     {
@@ -212,7 +220,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les avenants n°2 et n°3 au lot n°11 de la réhabilitation du Théâtre Théo Argence, pour un montant de 2 953,00 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        3
+      ],
       "page": 11
     },
     {
@@ -266,7 +278,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à demander l'avis des services de l'Etat sur des œuvres d'art et à poursuivre la procédure de vente ; la cession se fera par une vente aux enchères confiée à un commissaire-priseur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        3,
+        null
+      ],
       "page": 13
     },
     {
@@ -275,7 +291,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        40,
+        null,
+        3
+      ],
       "page": 14
     },
     {
@@ -284,7 +304,11 @@
       "famille": 4,
       "resume": "Le conseil demande la création d'une mission d'information parlementaire sur la Métropole de Lyon et une révision avant 2026 des dispositions législatives qui lui sont applicables, garantissant la représentation de chacune des communes au sein du Conseil métropolitain.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        38,
+        3,
+        null
+      ],
       "page": 14
     }
   ],

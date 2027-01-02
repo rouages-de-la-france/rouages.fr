@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention pour 2022 avec la SPA pour la stérilisation des chats libres et fixe la participation communale à 1 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

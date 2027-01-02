@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil adopte une demande de DETR 2025 pour le mur de soutènement de la VC588, à 40% du montant estimé de 33 370€HT, soit 13 348€, ainsi qu'une demande au titre des amendes de police (7 250€).",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

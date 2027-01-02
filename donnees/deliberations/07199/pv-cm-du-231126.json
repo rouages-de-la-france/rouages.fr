@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil accorde la signature de l’offre promotionnelle d’AXA, une complémentaire santé pour les habitants pendant 1 an, avec des réductions de 20% ou 10%.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 6
     },
     {

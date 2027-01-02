@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative de 214 555 € au budget de la commune, qui porte notamment sur des garanties d'emprunt, des frais d'études et de personnel et l'entretien des bâtiments.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -172,7 +176,11 @@
       "famille": 8,
       "resume": "Le conseil approuve le vœu de la municipalité sur la gestion des déchets ménagers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        2
+      ],
       "page": 8
     },
     {

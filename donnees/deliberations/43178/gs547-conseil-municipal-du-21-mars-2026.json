@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à trois le nombre des adjoints au maire de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     },
     {

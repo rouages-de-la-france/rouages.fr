@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil autorise la signature de la convention opérationnelle 42B081 avec EPORA et Saint-Étienne Métropole pour achever la requalification de l'entrée nord de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -51,7 +55,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à déposer un permis de démolir pour l'immeuble et l'annexe situés au 6 route de Saint-Paul.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -69,7 +77,11 @@
       "famille": 6,
       "resume": "Le conseil autorise une demande de subvention à la Région Auvergne-Rhône-Alpes, à hauteur de 50 % du coût, pour l'extension de la vidéoprotection estimée à 44 000 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 10
     },
     {
@@ -114,7 +126,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 200 € la participation forfaitaire de l'entreprise BVF pour la salle Muriel Robin, par dérogation aux tarifs votés le 9 avril 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        1,
+        null
+      ],
       "page": 13
     }
   ],

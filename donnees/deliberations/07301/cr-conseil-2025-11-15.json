@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil valide le rapport établi par la Commission Locale de l'Évaluation des Charges Transférées le 30 septembre 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 4
     }
   ],

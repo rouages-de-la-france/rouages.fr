@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil accepte le transfert de la compétence périscolaire aux communes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {

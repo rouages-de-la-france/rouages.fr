@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil valide le classement des offres et autorise le président du SDEA à signer les marchés de travaux avec les candidats classés en position n°1, pour un total de 1 610 313.86 € H.T.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 4
     },
     {
@@ -96,7 +100,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 11
     }
   ],

@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil adopte le projet d’antenne de l’opérateur FREE sur un terrain communal, objet d’un projet de bail.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 2
     }
   ],

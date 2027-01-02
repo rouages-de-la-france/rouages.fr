@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l’achat d’un radar pédagogique, dont le coût est porté à 2 134 euros TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        5
+      ],
       "page": 1
     }
   ],

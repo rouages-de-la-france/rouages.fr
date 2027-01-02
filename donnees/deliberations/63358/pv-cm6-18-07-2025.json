@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil rend un avis favorable, dans le cadre de la consultation publique, au projet éolien des Côtes porté par la société ECCO, qui prévoit l’implantation de 3 éoliennes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

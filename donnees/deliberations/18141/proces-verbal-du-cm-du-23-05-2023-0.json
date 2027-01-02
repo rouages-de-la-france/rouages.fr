@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le taux de la taxe d’aménagement à 3% à compter du 1er janvier 2024, sans aucune exonération.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil instaure la taxe annuelle sur les friches commerciales à partir de l’année 2024, aux taux de base de 10% la première année d’imposition, 15% la deuxième et 20% à compter de la troisième.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 9
     },
     {
@@ -105,7 +113,11 @@
       "famille": 7,
       "resume": "Le conseil décide la cession de l’immeuble situé 82-84 rue Jeanne d’Arc, parcelle AX 469, à VAL DE BERRY au prix net vendeur de 1 € hors frais, les frais et taxes étant à la charge de l’acquéreur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        3,
+        null
+      ],
       "page": 11
     },
     {
@@ -141,7 +153,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 15
     },
     {

@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil adopte le principe de couper l’éclairage public de 24h00 à 5h00 pendant toute l’année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     }
   ],

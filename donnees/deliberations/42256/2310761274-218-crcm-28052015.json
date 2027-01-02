@@ -73,7 +73,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'adhésion à l'Union Nationale de la Propriété Immobilière (UNPI) 42/43 pour l'année 2015, pour un montant de 98 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -118,7 +122,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable à la demande de la SARL LOG ALSACE d'exploiter un entrepôt de stockage de produits manufacturés à Sury le Comtal, « ZAC des Plaines ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -55,7 +55,11 @@
       "famille": 7,
       "resume": "Le conseil choisit le nom de Simone Veil pour l’école.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        3
+      ],
       "page": 6,
       "seance": "2026-05-18"
     },

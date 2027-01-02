@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget communal, équilibré à 1 089 647 € en investissement et à 1 177 278 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget assainissement, équilibré à 141 821 € en fonctionnement et à 460 043 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 3
     },
     {

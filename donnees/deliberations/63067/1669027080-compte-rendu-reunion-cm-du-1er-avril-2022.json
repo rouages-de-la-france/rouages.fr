@@ -171,7 +171,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de rénovation de l'éclairage public en led, estimé à 73 000,00 € HT, et fixe le fonds de concours de la commune à 35 087,91 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 4
     },
     {
@@ -180,7 +184,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 800 € le remboursement au budget principal, par le budget du service de l'eau, des frais du personnel mis à disposition pour 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 5
     },
     {
@@ -189,7 +197,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 700 € le remboursement au budget principal, par le budget du SPANC, des frais du personnel mis à disposition pour 2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        0,
+        null
+      ],
       "page": 5
     }
   ],

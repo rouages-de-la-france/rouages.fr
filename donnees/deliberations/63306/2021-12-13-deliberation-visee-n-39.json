@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil souscrit un prêt de 70 000 € sur 5 ans auprès du Crédit Agricole Centre France, au taux fixe de 0.32 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     }
   ],

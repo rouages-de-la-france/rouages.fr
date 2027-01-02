@@ -106,7 +106,11 @@
       "famille": 7,
       "resume": "Le conseil décide d’adhérer au réseau FREDON pour l’année 2020, pour un coût de 90€.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

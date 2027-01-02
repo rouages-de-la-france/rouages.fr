@@ -55,7 +55,11 @@
       "famille": 3,
       "resume": "Par un vote à bulletin secret, le conseil refuse la création d'un poste de fonctionnaire au service technique ; un contrat de 6 mois sera signé.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        8,
+        null
+      ],
       "page": 1
     },
     {

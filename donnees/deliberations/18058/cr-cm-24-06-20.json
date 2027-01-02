@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2019 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2019 de la zone d'aménagement concerté des Perrières.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -33,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif communal 2019, avec un excédent de clôture de fonctionnement de 406 581,03 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -42,7 +54,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2019 de la Zac des Perrières, avec un déficit de clôture de fonctionnement de 4 351,51 € et un excédent d'investissement de 74 994,13 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -123,7 +139,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {

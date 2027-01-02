@@ -42,7 +42,11 @@
       "famille": 3,
       "resume": "Le conseil adopte les fermetures et les créations de postes du tableau des effectifs, avec effet au 1er juillet 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil adopte le pacte associatif, qui précise les engagements réciproques des associations et de la commune, applicable à compter du 20 juin 2023 et renouvelé tous les ans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 6
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 8
     },
     {

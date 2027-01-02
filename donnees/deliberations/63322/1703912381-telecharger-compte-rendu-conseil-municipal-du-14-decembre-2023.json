@@ -100,7 +100,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le projet de PPGDID révisé, qui intègre la cotation de la demande de logement social.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 5
     },
     {

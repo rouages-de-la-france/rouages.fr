@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d’une entreprise pour l'engazonnage de l'ancien terrain de foot, d’un montant de 8280 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {

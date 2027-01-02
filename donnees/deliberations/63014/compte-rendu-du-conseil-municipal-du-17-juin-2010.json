@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2009 de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2009 relatif à l’assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’affectation des résultats de fonctionnement de l’exercice 2009 du budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -69,7 +81,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°01 du budget de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 5
     },
     {
@@ -149,7 +165,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création de postes d’agents territoriaux spécialisés des écoles maternelles de 1ère classe pour chacun des groupes scolaires à la rentrée 2010-2011.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -194,7 +214,11 @@
       "famille": 1,
       "resume": "Le conseil approuve le compte-rendu annuel de la ZAC de Malmouche pour l’exercice 2009.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 9
     },
     {
@@ -230,7 +254,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une subvention de 1 000 euros à l’association humanitaire Pingouins Sans Frontière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 11
     }
   ],

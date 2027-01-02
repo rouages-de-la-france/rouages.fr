@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil donne son accord sur le nouveau prix des repas au restaurant scolaire, à 5,15 €/TTC l'unité à compter du 11 septembre 2023, soit une hausse de 35 centimes d'euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil vote une subvention exceptionnelle de 100,00 euros à l'association du personnel communal pour l'année 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -87,7 +95,11 @@
       "famille": 2,
       "resume": "Le conseil accepte le nouveau règlement intérieur de la salle Pierre de Coubertin, qui interdit les instruments de musique dans la salle et le piquenique à ses abords.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        1,
+        null
+      ],
       "page": 5
     },
     {

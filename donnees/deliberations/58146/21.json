@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'adhésion de la commune à Nièvre Numérique ; le projet porte sur le renforcement du coffret Orange pour augmenter le débit.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        4
+      ],
       "page": 1
     },
     {

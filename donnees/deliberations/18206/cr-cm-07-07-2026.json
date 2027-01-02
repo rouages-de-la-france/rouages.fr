@@ -60,7 +60,11 @@
       "famille": 6,
       "resume": "Le conseil décide de facturer la garderie à la demi-heure, au prix de 0,95 €, à compter du 1er septembre 2026, le tarif étant jusque-là de 1,90 € de l'heure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -87,7 +91,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        2
+      ],
       "page": 11
     },
     {

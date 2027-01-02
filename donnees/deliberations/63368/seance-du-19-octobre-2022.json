@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil maintient les illuminations de Noël du 19 décembre 2022 au 6 janvier 2023, avec extinction à 23h.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 6
     },
     {

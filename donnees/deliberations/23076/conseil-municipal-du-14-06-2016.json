@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil municipal approuve, au scrutin secret, le projet de périmètre de l'établissement intercommunal issu de la fusion de six communautés de communes, tel qu'arrêté par le Préfet.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -150,7 +154,11 @@
       "famille": 6,
       "resume": "Le conseil municipal alloue une subvention exceptionnelle de 500 € à APCA-PROD pour la réalisation d'un court métrage sur le thème «Alzheimer».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 9
     },
     {

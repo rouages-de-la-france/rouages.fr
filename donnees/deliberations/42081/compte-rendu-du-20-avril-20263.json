@@ -42,7 +42,11 @@
       "famille": 8,
       "resume": "Le conseil confie au CDG 42 une mission d’archivage de 3 journées entre 2026 et 2028, à 300 € la journée de 7 heures en 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

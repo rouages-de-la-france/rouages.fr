@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Approuve le règlement et les tarifs de la cantine scolaire pour l’année 2018/2019, sans augmentation : 4.00 € le repas d’un enfant inscrit, 6.75 € pour un enfant non inscrit, 6.50 € pour le personnel enseignant ou autres adultes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 1
     },
     {
@@ -96,7 +100,11 @@
       "famille": 0,
       "resume": "Autorise le Maire à lancer la consultation des entreprises pour les travaux d’aménagement du Centre Bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 4
     }
   ],

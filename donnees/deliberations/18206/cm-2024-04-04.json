@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la reprise du bar-restaurant communal par la SAS La Pause du Comptoir, pour un loyer mensuel de 720,00 euros TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 2
     },
     {

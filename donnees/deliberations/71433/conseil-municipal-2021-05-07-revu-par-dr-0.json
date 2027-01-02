@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -105,7 +109,11 @@
       "famille": 2,
       "resume": "Accepte de vendre l'ancien bâtiment de l'agence postale pour 55 000 € net vendeur, la commune prenant en charge les frais de bornage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 3
     },
     {

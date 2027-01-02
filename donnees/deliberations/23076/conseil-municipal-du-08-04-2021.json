@@ -186,7 +186,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'allouer une subvention de 1.000 € à l'association pour 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 9
     },
     {

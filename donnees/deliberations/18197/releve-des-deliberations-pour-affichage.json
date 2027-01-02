@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les avis de la Commission d'indemnisation amiable et les montants d'indemnisation proposés, pour un total de 62 000 €, ainsi que les protocoles d'accord transactionnel.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

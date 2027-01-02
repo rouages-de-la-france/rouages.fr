@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les devis du SDE 18 pour l’enfouissement des réseaux électrique et téléphonique et accepte une participation de la commune de 124 935,04 € pour les tranches 1 et 2.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {

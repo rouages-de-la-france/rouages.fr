@@ -69,7 +69,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2014 de la commune, équilibré à 454399 en fonctionnement et 155180 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

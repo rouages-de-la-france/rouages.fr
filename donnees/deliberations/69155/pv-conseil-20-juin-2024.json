@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil retire la délibération fixant les taux d’imposition 2024, à la suite d’un courrier de la préfecture, et précise que les taux de 2023 s’appliqueront, dont 25.46 % pour le foncier bâti et 16.15 % pour la taxe d’habitation sur les résidences secondaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 1
     },
     {

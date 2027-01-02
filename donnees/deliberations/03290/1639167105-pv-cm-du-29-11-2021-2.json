@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis simple favorable au projet de panneaux photovoltaïques de la société VALECO dans des zones agricoles, d’une production de 60 MW.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        4
+      ],
       "page": 1
     },
     {

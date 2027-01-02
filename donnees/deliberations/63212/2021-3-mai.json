@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’adhésion de la commune au groupement de commandes pour l’achat de matériel informatique et de logiciels, coordonné par Riom Limagne et Volcans.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 7
     },
     {

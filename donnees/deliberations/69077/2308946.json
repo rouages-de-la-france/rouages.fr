@@ -25,7 +25,11 @@
       "famille": 0,
       "resume": "Le conseil adopte le contenu du rapport annuel 2025 de la société SUEZ, délégataire du service d'assainissement collectif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 3,
       "seance": "2026-09-07"
     },
@@ -65,7 +69,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement du local mis gratuitement à la disposition des associations de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        6
+      ],
       "page": 6,
       "seance": "2026-09-07"
     },

@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le règlement intérieur du conseil municipal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -55,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la modification des tarifs du cimetière, avec la suppression des concessions de 50 ans et la gratuité de la dispersion des cendres dans le Jardin du Souvenir.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -166,7 +174,11 @@
       "famille": 7,
       "resume": "Le conseil approuve l'annulation du graphisme initial de la fresque communale, trois nouveaux projets devant être présentés à la population.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 6
     },
     {

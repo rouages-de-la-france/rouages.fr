@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil accepte l’affectation provisoire du résultat 2025 : 820 310 € en réserve au 1068 en investissement et 1 126 555,35 € en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 1
     },
     {
@@ -78,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget 2026, équilibré à 7 480 500 € en fonctionnement et à 5 051 000 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 9
     },
     {
@@ -132,7 +140,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 12
     }
   ],

@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil accepte la mise en vente d'une maison communale, pour laquelle une proposition de 55 000 € net vendeur a été reçue.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        4,
+        null
+      ],
       "page": 3
     }
   ],

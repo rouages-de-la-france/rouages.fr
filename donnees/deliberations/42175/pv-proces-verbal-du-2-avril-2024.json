@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil applique une hausse de 1% des taux communaux pour 2025 : taxe d’habitation 4.78%, taxe foncière sur les propriétés bâties 27,18 %, taxe foncière sur les propriétés non bâties 29,09 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        6,
+        null
+      ],
       "page": 3
     },
     {

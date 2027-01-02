@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil accepte un don de 7 500 euros de l'association Traces et Mémoires pour rénover les peintures des embrasures des vitraux et inscrit au budget 2025 une première tranche de 12 887 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -60,7 +64,11 @@
       "famille": 2,
       "resume": "Le conseil est favorable au projet d'implantation d'une antenne-relais sur la parcelle communale ZL76, à proximité de la route de Pont-du-Château.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 6
     },
     {

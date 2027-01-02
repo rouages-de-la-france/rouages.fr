@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil se prononce favorablement sur un projet photovoltaïque en autoconsommation collective à la salle des fêtes et autorise le maire à effectuer les démarches préalables.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil se déclare favorable à une coupure de l'éclairage public à 23 h au lieu de minuit, jusqu'à 6 h.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

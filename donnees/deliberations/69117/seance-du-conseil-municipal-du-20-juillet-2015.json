@@ -60,7 +60,11 @@
       "famille": 8,
       "resume": "Le conseil soutient l'action de l'Association des maires de France contre la baisse des dotations de l'Etat aux collectivités.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 5
     }
   ],

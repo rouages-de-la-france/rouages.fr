@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil refuse que la communauté de communes restitue à ses communes membres les compétences de transport des élèves vers une manifestation culturelle et vers la médiathèque intercommunale.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        12,
+        null
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 4,
       "resume": "Le conseil autorise la communauté de communes à restituer à la commune la compétence sur l'aire de jeux de Saint-Maurice-lès-Châteauneuf, avec la révision des statuts qui en découle.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 4
     },
     {
@@ -91,7 +99,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 8
     },
     {

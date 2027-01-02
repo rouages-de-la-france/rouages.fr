@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’augmenter les taux d’imposition des taxes directes locales pour l’année 2024 : 0,50 pour le foncier bâti et 0,25 pour le foncier non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     }
   ],

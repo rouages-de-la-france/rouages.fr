@@ -105,7 +105,11 @@
       "famille": 0,
       "resume": "Le conseil choisit l'entreprise Léo Lagrange Petite Enfance comme concessionnaire pour la gestion de deux établissements d'accueil du jeune enfant et d'un relais petite enfance, pour 4 ans à compter du 01/09/2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 11
     },
     {

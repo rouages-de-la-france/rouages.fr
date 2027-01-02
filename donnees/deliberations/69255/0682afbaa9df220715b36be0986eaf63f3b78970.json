@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le bilan annuel des opérations foncières sur l'exercice budgétaire 2024, qui sera annexé au compte financier unique 2024.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique de l'exercice 2024 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -51,7 +59,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique de l'exercice 2024 du budget annexe « PLH ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -60,7 +72,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique de l'exercice 2024 du budget annexe « Pôle santé ».",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -123,7 +139,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif du budget principal de la commune nouvelle de Vaugneray pour l'exercice 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -186,7 +206,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la création des tarifs du Secret des Temps, qui complètent la délibération sur les tarifs communaux.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        5
+      ],
       "page": 3
     }
   ],

@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -42,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil approuve, pour trois exercices, la convention qui répartit à part égale entre la commune, le Sou des Ecoles et les représentants de parents d’élèves le coût de l’apprentissage du vélo, la commune faisant l’avance des frais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 9
     }
   ],

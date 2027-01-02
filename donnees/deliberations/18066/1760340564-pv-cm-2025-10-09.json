@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le nouveau plan de financement des plateaux surélevés du Coudray, d'un coût de 44 371.50 € HT : 22 185.75 € des amendes de police et 22 185.75 € d'auto-financement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

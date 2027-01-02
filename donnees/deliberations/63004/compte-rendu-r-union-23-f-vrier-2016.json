@@ -87,7 +87,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le délégataire du camping à installer des hébergements en bois démontables, à sa charge et sous sa responsabilité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 4
     },
     {

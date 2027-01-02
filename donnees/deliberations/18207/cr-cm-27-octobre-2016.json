@@ -114,7 +114,11 @@
       "famille": 7,
       "resume": "Le conseil renomme « Place MIS et THIENNOT » la place de la Gare.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 9
     },
     {

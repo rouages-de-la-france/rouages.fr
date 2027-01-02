@@ -123,7 +123,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 11
     },
     {
@@ -181,7 +185,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d'un poste d'Adjoint Technique de 2e classe à temps complet à compter du 12 juillet 2016 et autorise le maire à modifier le tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        null,
+        7
+      ],
       "page": 18
     },
     {
@@ -190,7 +198,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d'un poste d'Adjoint Territorial d'Animation de 2e classe en CDD à temps non complet, pour une durée hebdomadaire maximale de 21h, du 29 août 2016 au 31 décembre 2016, afin de renforcer l'accueil périscolaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 18
     },
     {

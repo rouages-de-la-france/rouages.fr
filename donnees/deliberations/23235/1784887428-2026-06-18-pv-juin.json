@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 3 le nombre d’adjoints au maire et prend acte que les adjoints en exercice remontent d’un rang.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 2
     },
     {
@@ -33,7 +41,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 3
     },
     {
@@ -42,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire, pour la durée du mandat, à recruter des agents contractuels pour un accroissement temporaire d’activité, pour 12 mois maximum sur une période de 18 mois.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 4
     },
     {
@@ -51,7 +67,11 @@
       "famille": 1,
       "resume": "Le conseil engage la consultation des colotis et, sous réserve de leur accord, autorise la fusion des lots 6 et 7 de l’éco lotissement, demandée par un acquéreur potentiel.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        0
+      ],
       "page": 5
     }
   ],

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil procède à des mouvements budgétaires sur le budget principal, en section d’investissement : + 16 000 € en dépenses et + 4 900 € en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        6
+      ],
       "page": 1
     },
     {

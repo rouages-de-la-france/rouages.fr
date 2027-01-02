@@ -15,7 +15,11 @@
       "famille": 8,
       "resume": "Le conseil soutient la motion qui s'oppose à l'octroi à la société SUDMINE d'un permis exclusif de recherche de mines de lithium et hydrogène natif.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 3
     },
     {
@@ -186,7 +190,11 @@
       "famille": 1,
       "resume": "Le conseil émet un avis favorable sur le projet de PLUi arrêté par Mond'Arverne Communauté et propose quelques ajustements de zonage à Enval et à Longues.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        5,
+        null
+      ],
       "page": 23
     },
     {

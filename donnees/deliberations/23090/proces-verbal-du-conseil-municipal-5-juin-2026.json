@@ -105,7 +105,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 100€ à l'association Mise en Valeur du Patrimoine de Bridiers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil accorde une subvention de 200€ à l'association Travaux Pratiques de Faux-la-Montagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        4
+      ],
       "page": 8
     },
     {

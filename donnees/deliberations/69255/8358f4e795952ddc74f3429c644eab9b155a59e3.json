@@ -123,7 +123,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif du budget principal de la commune nouvelle de Vaugneray pour l’exercice 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        5,
+        null
+      ],
       "page": 2
     },
     {
@@ -177,7 +181,11 @@
       "famille": 6,
       "resume": "Le conseil décide du versement du solde de la subvention pour la saison 2023-2024 du théâtre « Le Griffon », pour un montant de 24 969,00 €.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 3
     },
     {

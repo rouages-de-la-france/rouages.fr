@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil vote l'acquisition d'un immeuble au prix de 120 000€, qui pourrait servir à créer des appartements et des commerces au centre bourg.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {

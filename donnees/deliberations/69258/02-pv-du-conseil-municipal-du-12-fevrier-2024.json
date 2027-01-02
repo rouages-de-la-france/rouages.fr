@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil valide l'inscription du géosite des Aiguillettes dans le Geopark du Beaujolais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil décide d'adhérer à la mission de médiation préalable obligatoire proposée par le cdg69 et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        1
+      ],
       "page": 3
     },
     {

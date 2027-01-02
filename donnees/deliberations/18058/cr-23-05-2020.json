@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil décide de créer un poste de conseiller municipal délégué, les adjoints étant tous titulaires d'une délégation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -60,7 +64,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {

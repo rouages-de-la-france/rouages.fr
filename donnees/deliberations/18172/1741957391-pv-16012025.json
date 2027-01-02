@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil autorise la signature du bail avec la société CELLNEX FRANCE INFRASTRUCTURES, au loyer de 1500 € par an indexé à 1% chaque année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {

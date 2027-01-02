@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil fixe l’indemnité de fonction des adjoints à 11,77 % de l’indice 1027, soit une indemnité brute de 483,81 €, payée mensuellement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

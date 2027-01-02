@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil fixe la participation à la mutuelle santé des agents à 20€ par mois et par agent, la délibération finale étant prévue en février 2026 après l'avis du CST.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 3
     },
     {

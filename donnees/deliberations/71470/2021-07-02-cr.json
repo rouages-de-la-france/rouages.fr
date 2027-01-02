@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil instaure le remboursement des frais kilométriques des conseillers à partir de 30 km aller, au tarif de 0.29 € à 0.41 € selon la puissance du véhicule.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        2
+      ],
       "page": 1
     },
     {

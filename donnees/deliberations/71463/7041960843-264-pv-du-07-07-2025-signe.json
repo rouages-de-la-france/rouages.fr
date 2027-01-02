@@ -24,7 +24,11 @@
       "famille": 3,
       "resume": "Le conseil décide de créer un poste en contrat à durée déterminée de 23.52 heures hebdomadaires annualisées, du 1er septembre 2025 au 03 juillet 2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

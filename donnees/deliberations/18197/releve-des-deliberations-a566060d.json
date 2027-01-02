@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la modification d'un point des délégations données au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide de réviser les tarifs en cours, applicables à compter du 1er janvier 2024.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {

@@ -168,7 +168,11 @@
       "famille": 6,
       "resume": "Le conseil fixe l'ouverture de la pêche aux Grands Fossés du 1er janvier 2026 au 31 décembre 2026, avec une carte à 5.00 € la journée et 20.00 € l'année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        1
+      ],
       "page": 7
     },
     {
@@ -222,7 +226,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        3
+      ],
       "page": 9
     },
     {

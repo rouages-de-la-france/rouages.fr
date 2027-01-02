@@ -199,7 +199,11 @@
       "famille": 6,
       "resume": "Le conseil accorde 2 800 € à l'association pour l'épreuve des 14 et 15 août 2021.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        6
+      ],
       "page": 94
     },
     {

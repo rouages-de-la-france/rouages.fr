@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'octroi d'une subvention exceptionnelle de 3 500 € à l'association Flashdance.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 1
     },
     {

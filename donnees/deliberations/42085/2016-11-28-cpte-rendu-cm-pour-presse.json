@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil maintient pour 2017 les tarifs de location de matériel et mobilier, dont 15 euros pour jusqu'à 4 tables et 8 bancs et 50 € pour le podium.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 2
     },
     {

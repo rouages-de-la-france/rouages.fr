@@ -87,7 +87,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis favorable à un projet de lotissement et à la demande de modification simplifiée du PLU, sous réserve d'une compensation du promoteur sur le coût de cette procédure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 5
     },
     {

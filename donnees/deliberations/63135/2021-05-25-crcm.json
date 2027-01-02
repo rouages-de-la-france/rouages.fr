@@ -15,7 +15,11 @@
       "famille": 1,
       "resume": "Le conseil renonce à l'achat de la parcelle EP 909, décide de ne plus la faire figurer comme emplacement réservé et de lever la servitude.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 1
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil fixe de nouveaux droits de place par demi-journée : forfait annuel de 70 €, trimestre à 40 € et 10 € pour les occasionnels journaliers.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        2
+      ],
       "page": 2
     },
     {

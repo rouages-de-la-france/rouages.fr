@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil désigne un avocat pour défendre la commune dans le recours d'un collectif d'habitants contre la modification simplifiée du plan local d'urbanisme.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 2
     },
     {

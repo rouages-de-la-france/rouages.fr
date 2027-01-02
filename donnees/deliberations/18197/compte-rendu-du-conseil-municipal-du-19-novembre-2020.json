@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les modifications des délégations données au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -141,7 +145,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le maire à modifier le tableau des effectifs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 4
     },
     {

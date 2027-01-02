@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte financier unique 2024 du lotissement de la Parro, dont les résultats cumulés s'élèvent à 224 496.09 en dépenses et 60 671.46 en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 3
     },
     {

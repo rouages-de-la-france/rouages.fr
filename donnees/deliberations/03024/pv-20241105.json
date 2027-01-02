@@ -42,7 +42,11 @@
       "famille": 7,
       "resume": "Le conseil décide de faire réaliser des plantations de haies pour un montant de 3 300 € HT et autorise le maire à demander une aide financière de 1 600 € au Département.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 4
     },
     {

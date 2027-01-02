@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention de 200 € à la société de chasse de Cortevaix « La Saint Hubert ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une subvention de 300 € à l'association Patrimoine de Cortevaix.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 3
     },
     {

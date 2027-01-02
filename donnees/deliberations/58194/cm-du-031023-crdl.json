@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil donne son accord à la création d'un service commun Évaluation et Financements à compter du 15 octobre 2023 et approuve la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        6
+      ],
       "page": 70
     },
     {
@@ -69,7 +73,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les conventions de mise à disposition d'agents entre la ville et Nevers Agglomération pour créer un Laboratoire mutualisé des Projets et des Innovations.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        6
+      ],
       "page": 71
     },
     {
@@ -465,7 +473,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1 500 € à la base aérienne 702 pour ses journées portes ouvertes des 30 septembre et 1er octobre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        6,
+        null
+      ],
       "page": 126
     }
   ],

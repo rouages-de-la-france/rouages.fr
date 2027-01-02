@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d'imposition pour 2026, sans augmentation : taxe foncière sur les propriétés bâties 27.31%, taxe foncière sur les propriétés non bâties 26.45 %, taxe d'habitation 6.72 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {

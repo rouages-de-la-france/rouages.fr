@@ -195,7 +195,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 8 000 € à l'association Amitiés Loisirs pour l'achat d'un triporteur électrique destiné aux balades des résidents de l'EHPAD.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        2
+      ],
       "page": 13
     },
     {

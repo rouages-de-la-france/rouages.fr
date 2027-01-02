@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, qui définit les modalités de fonctionnement de l'assemblée municipale et entre en vigueur dès son adoption.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        7,
+        null
+      ],
       "page": 4
     },
     {
@@ -132,7 +136,11 @@
       "famille": 6,
       "resume": "Le conseil adopte, par chapitre, la décision modificative n°1 du budget principal, qui réoriente des budgets d'investissement vers de nouveaux projets et ajuste des enveloppes existantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        7
+      ],
       "page": 12
     },
     {

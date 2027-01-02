@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de La Poste Agence Communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        1
+      ],
       "page": 3
     },
     {

@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil émet un avis favorable à la dissolution des 23 syndicats intercommunaux d’électricité et d’équipement prévue au schéma départemental de coopération intercommunale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

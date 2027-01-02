@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil ne souhaite pas acquérir un appartement situé à Orléans et confirme la mise en vente de ce bien.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 3
     },
     {

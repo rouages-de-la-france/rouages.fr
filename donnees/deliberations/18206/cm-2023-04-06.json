@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil adopte le projet de vidéo protection, portant sur 5 points de la commune, d'un montant de 20 000,00 € et subventionnable à hauteur de 50 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 2
     },
     {

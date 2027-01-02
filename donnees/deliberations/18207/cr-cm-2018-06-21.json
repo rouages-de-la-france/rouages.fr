@@ -82,7 +82,11 @@
       "famille": 2,
       "resume": "Le conseil met gracieusement le Centre culturel Louis Aragon à disposition du magasin CARREFOUR MARKET pour un loto au profit d'associations et du Collège Voltaire pour son Drama Club.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 6
     },
     {
@@ -109,7 +113,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le retrait de la commune de la Communauté de Communes FerCher – Pays Florentais et son adhésion à la Communauté d'agglomération BOURGES PLUS, et autorise le maire à entamer les démarches.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        8,
+        null
+      ],
       "page": 8
     },
     {

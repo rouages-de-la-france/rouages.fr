@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention de prêt du parc scénique (scène, éclairage et son) que la Communauté de Communes des Marches du Velay Rochebaron met à disposition des communes membres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

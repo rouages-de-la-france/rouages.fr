@@ -51,7 +51,11 @@
       "famille": 2,
       "resume": "Le conseil accepte d’acquérir, à titre gratuit, la voirie et le bassin de rétention du lotissement « FENOUILLET » et prend à sa charge les frais de notaire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 6
     },
     {

@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'admission en non-valeur présentée par la DGFIP sur le budget de la commune.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 18
     },
     {
@@ -123,7 +127,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative n°2 du budget Ville, avec une reprise sur provision de 13 827,68 € pour les admissions en non-valeur et les créances éteintes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 19
     },
     {
@@ -132,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'admission en non-valeur présentée par la DGFIP sur le budget eau, pour un total de 21826,77€.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 20
     },
     {
@@ -141,7 +153,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative n°2 du budget eau, avec une reprise sur provision de 19 826,77 € pour les admissions en non-valeur et les créances éteintes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 20
     },
     {
@@ -150,7 +166,11 @@
       "famille": 6,
       "resume": "Le conseil valide l'admission en non-valeur présentée par la DGFIP sur le budget assainissement.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        5
+      ],
       "page": 20
     },
     {
@@ -159,7 +179,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative n°2 du budget assainissement, avec une reprise sur provision de 4 484,46 € pour les admissions en non-valeur et les créances éteintes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        4
+      ],
       "page": 21
     },
     {

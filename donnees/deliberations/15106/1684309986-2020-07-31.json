@@ -80,7 +80,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2020 du service de l'eau et de l'assainissement, équilibré à 52 138.00 € en exploitation et 150 367.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -89,7 +93,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget 2020 du lotissement, équilibré à 153 912.00 € en exploitation et 180 580.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {
@@ -98,7 +106,11 @@
       "famille": 6,
       "resume": "Le conseil vote le budget principal 2020, équilibré à 391 929.00 € en fonctionnement et 441 692.00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        3
+      ],
       "page": 3
     },
     {

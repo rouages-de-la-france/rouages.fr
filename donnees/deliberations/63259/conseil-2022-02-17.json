@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le projet d'aménagement forestier 2022-2041 de l'ONF, sur une surface retenue de 68,38 hectares.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 1
     },
     {
@@ -46,7 +50,11 @@
       "famille": 2,
       "resume": "Le conseil désigne le maire comme seul référent pour demander l'accès au terrain voisin pendant les travaux d'électricité de l'église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        0,
+        null
+      ],
       "page": 2
     }
   ],

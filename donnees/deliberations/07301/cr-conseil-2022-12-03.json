@@ -41,7 +41,11 @@
       "famille": 6,
       "resume": "Le conseil approuve l’attribution de compensation de la commune, fixée à 38 099,12 € à compter du 01/01/2022.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -50,7 +54,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le groupement de commandes de voirie avec Bozas, Arlebosc, Vaudevant, Pailharès, Colombier le Vieux et Saint-Félicien, coordonnateur, et la désignation d’un titulaire et d’un suppléant à la commission du marché.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 2
     }
   ],

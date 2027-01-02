@@ -42,7 +42,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l’avenant n°2 à la convention d’études et de veille foncière avec l’EPORA et autorise le maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 12
     },
     {
@@ -51,7 +55,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la convention d’études avec l’EPORA relative au Fort de Genas, pour un montant maximum de 100 000 Euros HT dont 50 % à la charge de la commune, et autorise le maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        4
+      ],
       "page": 14
     },
     {
@@ -96,7 +104,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        4,
+        null
+      ],
       "page": 20
     },
     {

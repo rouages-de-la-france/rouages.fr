@@ -78,7 +78,11 @@
       "famille": 7,
       "resume": "Le conseil décide de déposer aux Archives départementales de la Creuse des registres de délibérations, d'état civil et d'arrêtés ainsi que les cadastres napoléoniens.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        1,
+        null
+      ],
       "page": 4
     },
     {

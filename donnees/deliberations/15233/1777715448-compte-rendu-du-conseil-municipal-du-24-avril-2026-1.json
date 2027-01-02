@@ -51,7 +51,11 @@
       "famille": 6,
       "resume": "Le conseil décide de ne pas octroyer de nouveaux dons et de maintenir les existants, pour un total de 1 500€, dont 700€ au Comité des Fêtes et 250€ à l'Association des Chasseurs.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {

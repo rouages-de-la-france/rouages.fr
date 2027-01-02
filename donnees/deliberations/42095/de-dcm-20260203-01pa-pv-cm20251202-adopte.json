@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de sa séance du 23 septembre 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 3
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°1 du budget 2025 de la Ville et autorise le maire à passer les écritures comptables correspondantes.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 34
     },
     {
@@ -82,7 +90,11 @@
       "famille": 3,
       "resume": "Le conseil fixe à 18 € brut par mois et par agent la participation de la Ville à la complémentaire santé de ses agents à compter du 1er janvier 2026, sans dépasser le montant de la cotisation.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        7
+      ],
       "page": 41
     },
     {
@@ -127,7 +139,11 @@
       "famille": 2,
       "resume": "Le conseil constate la désaffectation et acte le déclassement de ces parcelles et partie de parcelle, d'environ 467 m², auparavant affectées à une aire de jeux et à un espace vert.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 49
     },
     {
@@ -136,7 +152,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 50
     },
     {

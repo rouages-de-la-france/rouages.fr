@@ -69,7 +69,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les modifications apportées à la Charte de l’Évolution Durable et la nouvelle charte qui en résulte.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 4
     }
   ],

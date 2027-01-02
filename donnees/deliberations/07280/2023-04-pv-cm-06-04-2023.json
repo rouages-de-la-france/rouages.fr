@@ -159,7 +159,11 @@
       "famille": 6,
       "resume": "Le conseil attribue une subvention de 1 500 € à la compagnie de théâtre LES AFFAMES.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 4
     },
     {

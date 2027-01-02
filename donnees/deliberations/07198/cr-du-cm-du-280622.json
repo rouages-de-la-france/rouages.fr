@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil rend un avis favorable au SCoT Centre Ardèche, sous réserve d'étendre l'enveloppe urbaine de Villeneuve à Limouze et de bien prendre en compte les contributions des habitants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'intégration du nouveau chemin le Sauzet à la voirie communale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 3
     },
     {
@@ -42,7 +50,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 4
     },
     {

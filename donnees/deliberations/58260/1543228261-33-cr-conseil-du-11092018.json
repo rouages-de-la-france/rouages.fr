@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil verse une subvention exceptionnelle de 400 € à l’association Sport St Pa pour l’organisation d’une course nature.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 3
     },
     {

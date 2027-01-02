@@ -132,7 +132,11 @@
       "famille": 2,
       "resume": "Le conseil approuve les conventions d'occupation avec PHOENIX France INFRASTRUCTURES pour des équipements situés 119, rue de Mâtel et route de Briennon, avec une redevance annuelle de 9 000 € nets.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        36,
+        3,
+        null
+      ],
       "page": 34
     },
     {

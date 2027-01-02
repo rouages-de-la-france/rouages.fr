@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil vote le huis clos, la présence du public étant déconseillée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        5,
+        null
+      ],
       "page": 1
     },
     {

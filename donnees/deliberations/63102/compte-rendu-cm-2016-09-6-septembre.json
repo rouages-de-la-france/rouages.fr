@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil retient la répartition de droit commun et fixe à 58 le nombre de sièges du conseil communautaire issu de la fusion de Entre Allier et Bois Noirs, La Montagne Thiernoise, Thiers Communauté et le Pays de Courpière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 3
     },
     {

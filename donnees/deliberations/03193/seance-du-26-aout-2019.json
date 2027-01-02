@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil accepte l'adhésion des villes de Montluçon, Moulins et Vichy au Syndicat départemental d'énergie de l'Allier au 1er janvier 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        2,
+        null,
+        5
+      ],
       "page": 3
     }
   ],

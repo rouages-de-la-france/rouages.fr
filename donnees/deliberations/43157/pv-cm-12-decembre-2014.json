@@ -258,7 +258,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        10
+      ],
       "page": 3
     },
     {

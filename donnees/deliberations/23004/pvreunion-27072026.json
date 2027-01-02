@@ -24,7 +24,11 @@
       "famille": 5,
       "resume": "Le conseil retient une entreprise pour la prise en charge des bovins en divagation, pour un montant de 10 000 € HT par intervention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

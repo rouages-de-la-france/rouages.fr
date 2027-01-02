@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative N°1 de l’exercice 2021.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        1
+      ],
       "page": 20
     },
     {
@@ -316,7 +320,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        1
+      ],
       "page": 51
     },
     {
@@ -352,7 +360,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le recours à l’apprentissage au centre technique municipal et à la police municipale et autorise le maire à conclure 2 contrats d’apprentissage au titre de l’année scolaire 2021/2022.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        1
+      ],
       "page": 55
     },
     {

@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil valide la révision partielle de la carte communale pour étendre les zones d'activités d'Aulagny et du Cantonnier, confiée au Cabinet d'Etudes REALITES pour 5 617.50 € HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 2
     },
     {

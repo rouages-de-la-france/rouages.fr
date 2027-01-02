@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil approuve le principe de l’aménagement de la Prasle, avec la création d’un rond-point et la fermeture de la rue de la Prasle à la circulation automobile.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -42,7 +46,11 @@
       "famille": 2,
       "resume": "Le conseil accepte une promesse de bail emphytéotique de 30 ans avec la société Centrales Villageoises Soleil Sud Bourgogne pour une centrale photovoltaïque au sol, avec un loyer de 600 €/ha/an.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        3,
+        null
+      ],
       "page": 8
     },
     {

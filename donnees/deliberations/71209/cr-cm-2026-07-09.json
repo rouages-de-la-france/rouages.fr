@@ -69,7 +69,11 @@
       "famille": 4,
       "resume": "Le conseil crée un comité consultatif communal d’action sociale, composé du maire, des membres de la commission Affaires sociales et de 5 personnes extérieures au conseil.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 3
     },
     {

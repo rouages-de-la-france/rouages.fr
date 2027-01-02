@@ -33,7 +33,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -60,7 +64,11 @@
       "famille": 7,
       "resume": "Le conseil est favorable à la sécurisation des entrées de bourg par 4 surélévations de chaussée, pour un budget prévisionnel de 52.450,00 € h.t, et retient l’assistance de Cher Ingénierie des Territoires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 6
     },
     {
@@ -96,7 +104,11 @@
       "famille": 0,
       "resume": "Le conseil retient une entreprise pour la mise aux normes du réseau électrique de l’école primaire, avec un chiffrage arrêté à 16.928,46 € ttc.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 8
     },
     {
@@ -132,7 +144,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’appliquer la tarification fixée par le conseil départemental à compter de la rentrée scolaire, soit un ticket de cantine à 3,45 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 9
     },
     {

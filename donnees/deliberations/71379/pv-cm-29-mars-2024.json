@@ -127,7 +127,11 @@
       "famille": 2,
       "resume": "Le conseil vote l’exonération de loyer pour les 2 premiers mois demandée par l’association qui gère la MAM, compte tenu du retard dans les travaux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

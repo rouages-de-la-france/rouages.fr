@@ -55,7 +55,11 @@
       "famille": 2,
       "resume": "Le conseil fixe à 60 € le loyer demandé aux utilisatrices de la maison des assistants maternels, les autres propositions étant la gratuité et 100 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        1
+      ],
       "page": 1,
       "seance": "2017-05-19"
     },
@@ -95,7 +99,11 @@
       "famille": 7,
       "resume": "Le conseil vote l'abandon des panneaux photovoltaïques prévus pour les travaux de la M.A.M.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        null,
+        3
+      ],
       "page": 1,
       "seance": "2017-06-30"
     },

@@ -51,7 +51,11 @@
       "famille": 4,
       "resume": "Le conseil fixe le nombre d'adjoints à 5, au lieu de 6, à la suite de la démission d'un adjoint.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        3
+      ],
       "page": 4
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        1
+      ],
       "page": 5
     },
     {

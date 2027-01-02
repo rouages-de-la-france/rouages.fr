@@ -167,7 +167,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le maire à signer avec la société FREE MOBILE un bail de 12 ans renouvelables, pour 105 m² et un loyer de 9000 € indexés, afin d'installer une antenne relais sur la parcelle C969.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        2,
+        null
+      ],
       "page": 5
     }
   ],

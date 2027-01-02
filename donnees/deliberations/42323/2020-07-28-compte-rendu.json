@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget de la commune, équilibré à 9 769 880.64 € en fonctionnement et 6 561 912.99 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -141,7 +145,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 18
     },
     {

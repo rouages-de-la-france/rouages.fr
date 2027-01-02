@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil affecte 670 000 € au financement des investissements en cours.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        3,
+        null
+      ],
       "page": 3
     },
     {

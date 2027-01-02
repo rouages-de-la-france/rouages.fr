@@ -613,7 +613,11 @@
       "famille": 6,
       "resume": "Le conseil décide d’attribuer une subvention de 200 €, soit 100 € par enfant, à l’école de Lunery pour un voyage à Paris.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 69,
       "seance": "2022-12-02"
     },

@@ -45,7 +45,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2019 de la commune et l’affectation des résultats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        2,
+        null
+      ],
       "page": 3,
       "seance": "2020-02-13"
     },
@@ -95,7 +99,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 7,
       "seance": "2020-06-03"
     },
@@ -105,7 +113,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 7,
       "seance": "2020-06-03"
     },
@@ -125,7 +137,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son nouveau règlement intérieur.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 9,
       "seance": "2020-06-11"
     },
@@ -295,7 +311,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 31,
       "seance": "2020-09-09"
     },
@@ -305,7 +325,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 32,
       "seance": "2020-09-09"
     },
@@ -315,7 +339,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 32,
       "seance": "2020-09-09"
     },
@@ -385,7 +413,11 @@
       "famille": 4,
       "resume": "Le conseil approuve la prise en charge des frais d’inscription, d’hébergement et de transports des élus qui se rendront au Congrès des Maires à Paris en novembre 2020.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 37,
       "seance": "2020-09-09"
     },
@@ -485,7 +517,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 48,
       "seance": "2020-11-25"
     },

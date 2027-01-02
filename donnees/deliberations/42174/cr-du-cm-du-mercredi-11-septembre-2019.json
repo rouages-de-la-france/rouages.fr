@@ -33,7 +33,11 @@
       "famille": 1,
       "resume": "Le conseil approuve l’avenant à la convention 42G061 pour le projet de logements à l’emplacement de la cure, la participation de la commune étant actualisée à 24 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

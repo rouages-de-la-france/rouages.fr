@@ -96,7 +96,11 @@
       "famille": 7,
       "resume": "Choisit de réaliser la fresque sur un support plutôt que sur le mur du préau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        4
+      ],
       "page": 5
     },
     {

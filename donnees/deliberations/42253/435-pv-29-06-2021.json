@@ -55,7 +55,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        3,
+        null
+      ],
       "page": 4
     },
     {
@@ -109,7 +113,11 @@
       "famille": 2,
       "resume": "Le conseil refuse de percevoir une location pour l'occupation de la salle du Conseil Municipal pour des réunions.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        1,
+        14,
+        null
+      ],
       "page": 8
     }
   ],

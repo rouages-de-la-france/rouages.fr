@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 8 avril 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 3
     },
     {
@@ -230,7 +234,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la création d'emplois non permanents pour assurer les activités à destination des adultes proposées par les centres sociaux en 2025/2026.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        6,
+        null
+      ],
       "page": 45
     },
     {
@@ -257,7 +265,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le nouveau protocole du temps de travail, applicable dès le 1er juin 2025.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        6
+      ],
       "page": 48
     },
     {

@@ -82,7 +82,11 @@
       "famille": 1,
       "resume": "Le conseil approuve la modification simplifiée n°1 du Plan Local d’Urbanisme de Villié-Morgon, qui supprime l’emplacement réservé n°1 sur sa partie située en zone Nt.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -91,7 +95,11 @@
       "famille": 4,
       "resume": "Le conseil décide de procéder à la télétransmission au contrôle de légalité des actes, y compris budgétaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -122,7 +130,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord pour retirer les deux projecteurs led de la place de la Pompe et les installer au niveau de l’église.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 6
     }
   ],

@@ -55,7 +55,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        null,
+        5
+      ],
       "page": 2
     },
     {
@@ -64,7 +68,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        28,
+        null,
+        10
+      ],
       "page": 2
     },
     {
@@ -109,7 +117,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        30,
+        8,
+        null
+      ],
       "page": 2
     },
     {
@@ -181,7 +193,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        5,
+        null
+      ],
       "page": 3
     },
     {
@@ -190,7 +206,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        33,
+        5,
+        null
+      ],
       "page": 3
     },
     {
@@ -248,7 +268,11 @@
       "famille": 7,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        31,
+        null,
+        2
+      ],
       "page": 4
     },
     {

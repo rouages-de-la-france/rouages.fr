@@ -96,7 +96,11 @@
       "famille": 5,
       "resume": "Le conseil approuve une charte de bonne conduite rappelant aux futurs mariés et à leurs invités les règles de sécurité, de civilité et de tranquillité publique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        41,
+        null,
+        11
+      ],
       "page": 32
     },
     {
@@ -582,7 +586,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        32,
+        null,
+        10
+      ],
       "page": 79
     }
   ],

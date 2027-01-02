@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve l'acquisition à l'amiable du fonds de commerce du restaurant « Smoke and Fries » pour un montant de 30 000 €, les frais de notaire étant à la charge de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        2
+      ],
       "page": 6
     },
     {

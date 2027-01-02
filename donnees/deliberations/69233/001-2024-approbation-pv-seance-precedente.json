@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du lundi 20 novembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 1,
       "seance": "2024-01-29"
     },
@@ -25,7 +29,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 25 septembre 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 3,
       "seance": "2023-11-20"
     },
@@ -45,7 +53,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à mandater les écritures de la décision modificative n°2, qui porte sur 24 000,00 € en dépenses et en recettes de fonctionnement et transfère 1 000,00 € vers les titres de participation en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 10,
       "seance": "2023-11-20"
     },
@@ -85,7 +97,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à engager, liquider et mandater des dépenses d’investissement dans la limite du quart des crédits ouverts au titre de l’année 2023, soit 339 518,46 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 13,
       "seance": "2023-11-20"
     }

@@ -96,7 +96,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis d’une entreprise, de 374,40 € TTC, pour régler le rideau métallique du local du café « Le Petit Castell ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 7
     },
     {
@@ -240,7 +244,11 @@
       "famille": 0,
       "resume": "Le conseil approuve le devis d’un piégeur agréé, de 1.862,40 € TTC, pour capturer les pigeons de l’église Saint-Martial, qui sont ensuite euthanasiés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 14
     },
     {

@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide le budget primitif 2025 de la commune, équilibré à 829714.37 en fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 1
     },
     {

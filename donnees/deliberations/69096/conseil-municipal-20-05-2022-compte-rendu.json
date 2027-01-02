@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil valide l'attribution du marché de gestion du restaurant municipal à l’entreprise SOGERES, pour un montant estimatif annuel de 315 738,28 € TTC, et autorise le maire à le signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        5,
+        null
+      ],
       "page": 5
     },
     {

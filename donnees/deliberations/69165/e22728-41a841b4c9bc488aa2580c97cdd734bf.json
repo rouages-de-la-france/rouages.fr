@@ -82,7 +82,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022, équilibré à 749 676 € en fonctionnement et à 405 962,75 € en investissement, soit 1 155 638,75 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

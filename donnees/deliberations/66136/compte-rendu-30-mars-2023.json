@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil approuve deux autorisations de programme : 24 050 000 pour l'extension du parc des sports et 5 000 000 pour la médiathèque nord.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 24
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à négocier un emprunt d'un montant de 35 M€ et à signer les contrats.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 26
     },
     {
@@ -42,7 +50,11 @@
       "famille": 6,
       "resume": "Le conseil reconduit les taux 2022 : taxe foncière sur les propriétés bâties 47.15 %, non bâties 41.43 %, taxe d'habitation sur les résidences secondaires 18.73 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        13,
+        null
+      ],
       "page": 26
     },
     {
@@ -563,7 +575,11 @@
       "famille": 2,
       "resume": "Le conseil approuve une convention de servitude au profit d'ENEDIS pour un câble électrique en façade d'immeubles communaux du quartier Saint-Jacques, pour une redevance d'un euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 77
     },
     {
@@ -572,7 +588,11 @@
       "famille": 2,
       "resume": "Le conseil approuve une convention de servitude au profit d'ENEDIS pour un câble électrique en façade de l'immeuble 14 rue des Cuirassiers, pour une redevance d'un euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 78
     },
     {
@@ -626,7 +646,11 @@
       "famille": 3,
       "resume": "Le conseil calcule l'indemnité des directeurs d'écoles publiques sur la base du SMIC brut à compter de 2023, chaque classe dédoublée comptant pour ½ classe.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        null,
+        13
+      ],
       "page": 86
     },
     {
@@ -698,7 +722,11 @@
       "famille": 8,
       "resume": "Le conseil rejette la motion d'un groupe d'élus sur le soutien à la plateforme Saint-Charles, le troisième quai du port de Port-Vendres et le fret aérien et ferroviaire.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        42
+      ],
       "page": 95
     }
   ],

@@ -37,7 +37,11 @@
       "famille": 2,
       "resume": "Le conseil autorise le transfert de propriété de la salle de Valleyre à la commune d'Ambert.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 3
     },
     {

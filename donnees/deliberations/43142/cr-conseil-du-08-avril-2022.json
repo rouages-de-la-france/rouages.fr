@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil augmente le taux de la taxe d'habitation sur les résidences secondaires de 8.36 % à 8.86 %, applicable au 01/01/2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -96,7 +100,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget primitif 2022 de la commune, équilibré à 703 214,00 € en fonctionnement et 1 203 000,00 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 7
     },
     {

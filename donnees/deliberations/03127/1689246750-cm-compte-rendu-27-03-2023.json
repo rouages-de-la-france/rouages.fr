@@ -96,7 +96,11 @@
       "famille": 6,
       "resume": "Le conseil vote l'opération « Tracteur » pour 100 000 €, avec des recettes estimées à 22 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -163,7 +167,11 @@
       "famille": 6,
       "resume": "Le conseil vote une étude de 20 000 € pour la sécurisation d'une parcelle boisée et la création d'un parking, avec des recettes estimées à 6 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -172,7 +180,11 @@
       "famille": 6,
       "resume": "Le conseil vote 20 000 € pour des études des venelles et places, avec des recettes estimées à 6 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 3
     },
     {

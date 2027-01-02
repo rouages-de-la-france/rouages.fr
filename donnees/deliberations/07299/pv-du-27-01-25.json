@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la soumission de la candidature de la commune au label « Village de caractère d'Ardèche ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil municipal décide de créer six postes d’adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 3
     }
   ],

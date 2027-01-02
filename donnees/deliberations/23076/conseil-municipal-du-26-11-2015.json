@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil émet, à scrutin secret, un avis favorable sur le projet de Schéma Départemental de Coopération Intercommunale.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        2,
+        null
+      ],
       "page": 1
     },
     {

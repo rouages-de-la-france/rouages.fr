@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil porte la redevance d'assainissement de 1,40 à 1,50 Euros HT du m3 d'eau et maintient la part fixe à 30,00 Euros HT par an et par foyer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        3
+      ],
       "page": 2
     },
     {

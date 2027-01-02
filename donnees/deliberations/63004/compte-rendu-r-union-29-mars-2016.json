@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le budget 2016, équilibré à 1 760 027 €, avec un emprunt de 100 000 € pour l’investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget du lotissement Les Frênes, à 291 142 € en fonctionnement et 241 142 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        4
+      ],
       "page": 3
     },
     {
@@ -132,7 +140,11 @@
       "famille": 6,
       "resume": "Le conseil autorise le maire à régler la facture de l’Union Musicale en Combrailles, d’un montant de 1 200 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        3
+      ],
       "page": 5
     },
     {

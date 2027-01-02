@@ -132,7 +132,11 @@
       "famille": 0,
       "resume": "Le conseil valide la signature des devis présentés pour le dossier « CAMPING 2026 », achats sur internet et dans les commerces locaux, et autorise le maire à engager les dépenses correspondantes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        3
+      ],
       "page": 20
     },
     {
@@ -159,7 +163,11 @@
       "famille": 5,
       "resume": "Le conseil valide le principe d'une convention de partenariat avec les gardes particuliers sur le territoire de la commune pour l'année 2026 et le versement de 0.50€ par habitant.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 23
     },
     {

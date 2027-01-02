@@ -69,7 +69,11 @@
       "famille": 5,
       "resume": "Le conseil autorise le maire à solliciter une subvention auprès de la Région pour l’installation d’équipements de vidéo-protection aux abords de la gare de Saint-Priest.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        42,
+        1,
+        null
+      ],
       "page": 3
     },
     {

@@ -64,7 +64,11 @@
       "famille": 0,
       "resume": "Le conseil accepte le devis d'une entreprise de Cortambert, de 17 413,92 T.T.C, pour la pose de cuves récupératrices d'eau au parc de la Cure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 6
     },
     {
@@ -91,7 +95,11 @@
       "famille": 0,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 7
     }
   ],

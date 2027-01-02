@@ -42,7 +42,11 @@
       "famille": 4,
       "resume": "Le conseil approuve le procès-verbal de la séance du 22 février 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        2,
+        null
+      ],
       "page": 3
     },
     {
@@ -190,7 +194,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2016 « Assainissement », équilibré à 359 411,27 € en exploitation et 321 641,33 € en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        3,
+        null
+      ],
       "page": 12
     },
     {
@@ -226,7 +234,11 @@
       "famille": 0,
       "resume": "Le conseil attribue à l'entreprise « T.L.M. » le marché d'entretien et de réfection de la voirie communale, d'un montant maximal par an de 100 000 € HT pour le lot n° 1 et de 7 000 € HT pour le lot n° 2, pour 2 ans, avec une reconduction possible d'une année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 14
     },
     {
@@ -275,7 +287,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions aux associations de la rubrique « Amicales », pour 3 100,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        4
+      ],
       "page": 19
     },
     {
@@ -293,7 +309,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions aux associations de la rubrique « Culture », pour 24 700,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        2
+      ],
       "page": 19
     },
     {
@@ -302,7 +322,11 @@
       "famille": 6,
       "resume": "Le conseil approuve les subventions aux associations de la rubrique « Intérêt Général / Divers », pour 9 905,00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        2
+      ],
       "page": 20
     },
     {
@@ -360,7 +384,11 @@
       "famille": 6,
       "resume": "Le conseil sollicite de l'Etat, au titre de la DETR, une subvention de 29 400 €, soit 35 % du montant prévisionnel des travaux de vidéo protection.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 23
     },
     {
@@ -409,7 +437,11 @@
       "famille": 3,
       "resume": "Le conseil approuve une retenue sur le régime indemnitaire équivalente à 1/30e du salaire mensuel pour chaque arrêt de travail pour maladie ordinaire, avec effet au 1er avril 2016.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 27
     },
     {

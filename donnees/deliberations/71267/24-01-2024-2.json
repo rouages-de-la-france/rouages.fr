@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil approuve les zones proposées : tout le bâti de la commune, les parcelles constructibles, les bâtiments communaux et le parking des Nièvres.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        2,
+        null
+      ],
       "page": 1
     },
     {

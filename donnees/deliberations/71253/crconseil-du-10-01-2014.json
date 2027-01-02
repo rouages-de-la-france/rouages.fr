@@ -24,7 +24,11 @@
       "famille": 7,
       "resume": "Le conseil approuve la convention avec la commune de Saint Marcel pour l'accueil collectif des mineurs, qui représente une augmentation globale de 803 €uros à l'année.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 1
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 1
     },
     {

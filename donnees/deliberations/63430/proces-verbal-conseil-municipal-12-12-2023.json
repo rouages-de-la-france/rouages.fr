@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Le conseil approuve la décision modificative n°6 du budget principal, dont un complément de 30 000 euros pour le budget annexe Périls et 2 000 euros pour une consignation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        9
+      ],
       "page": 12
     },
     {
@@ -357,7 +361,11 @@
       "famille": 3,
       "resume": "Le conseil approuve la suppression des 26 emplois d’origine des agents ayant bénéficié d’un avancement de grade en 2023.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        6
+      ],
       "page": 30
     },
     {

@@ -96,7 +96,11 @@
       "famille": 4,
       "resume": "Le conseil rejette, à bulletin secret, la proposition de schéma de coopération intercommunale intégrant Balbigny dans l'intercommunalité Forez Est.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        7,
+        15,
+        null
+      ],
       "page": 6
     },
     {

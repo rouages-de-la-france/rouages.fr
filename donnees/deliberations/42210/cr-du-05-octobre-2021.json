@@ -51,7 +51,11 @@
       "famille": 8,
       "resume": "Le conseil exige le retrait de la contribution complémentaire des communes forestières au financement de l'ONF et la révision complète du projet de contrat Etat-ONF 2021-2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil décide que la première heure de broyage de végétaux dans l'année sera gratuite et que les suivantes seront facturées 20 € de l'heure.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        3,
+        null
+      ],
       "page": 3
     }
   ],

@@ -37,7 +37,11 @@
       "famille": 3,
       "resume": "Le conseil accepte la convention avec la COPAMO pour la mise à disposition d’un agent informaticien, facturée au taux horaire de 41 € par agent.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        18,
+        1,
+        null
+      ],
       "page": 1
     },
     {

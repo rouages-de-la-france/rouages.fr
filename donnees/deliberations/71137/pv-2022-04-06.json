@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil adopte l’affectation du résultat 2021 du budget Ville : 614 011,67 € en réserve d’investissement et 577 122,94 € en report de fonctionnement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        4,
+        null
+      ],
       "page": 9
     },
     {
@@ -64,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil adopte le budget primitif 2022 de la Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        7,
+        null
+      ],
       "page": 11
     },
     {
@@ -82,7 +90,11 @@
       "famille": 6,
       "resume": "Le conseil fixe les taux d’imposition pour 2022 à 39.78 % pour la taxe foncière bâti et 56.70 % pour la taxe foncière non bâti.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        4
+      ],
       "page": 11
     },
     {
@@ -127,7 +139,11 @@
       "famille": 4,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 15
     },
     {
@@ -145,7 +161,11 @@
       "famille": 7,
       "resume": "Le conseil valide la convention de soutien à l’option théâtre du lycée La Prat’s et autorise la maire à la signer.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 16
     },
     {
@@ -154,7 +174,11 @@
       "famille": 3,
       "resume": "Le conseil approuve le tableau des effectifs de la collectivité à compter du 1er mai 2022, avec la création de postes d’avancement et de postes d’adjoint technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 16
     }
   ],

@@ -64,7 +64,11 @@
       "famille": 1,
       "resume": "Le conseil autorise le maire à signer un contrat avec un bureau d'étude pour la modification simplifiée du PLU, au coût de 3 300 € TTC, susceptible d'atteindre 6 900 € TTC.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -82,7 +86,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire sa compétence d'aliénation de gré à gré des biens mobiliers jusqu'à 4 600 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        17,
+        null,
+        1
+      ],
       "page": 3
     },
     {

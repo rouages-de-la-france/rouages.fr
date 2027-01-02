@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil vote les subventions inscrites à l'article 6574 du budget primitif 2020, pour 9 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        4
+      ],
       "page": 2
     },
     {

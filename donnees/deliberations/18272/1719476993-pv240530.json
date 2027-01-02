@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil fixe, à compter du 1er septembre 2024, le repas de cantine à 3.53 € pour les maternels et 3.85 € pour les primaires, avec un forfait minimum de 15.00 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -55,7 +59,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     }
   ],

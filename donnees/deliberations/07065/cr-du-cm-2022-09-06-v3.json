@@ -15,7 +15,11 @@
       "famille": 2,
       "resume": "Le conseil accepte de céder une partie, et non la totalité, des terrains communaux demandés à Rabeyrie ; le prix sera proposé au prochain conseil.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 1
     },
     {

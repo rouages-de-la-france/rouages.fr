@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil fixe le tarif de la restauration scolaire à 4,60 € par repas, en remplacement du tarif de 4,20 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil applique le tarif de 4,60 € de manière identique à tous les enfants.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -60,7 +68,11 @@
       "famille": 6,
       "resume": "Le conseil maintient la facturation d'un repas sur deux pour les enfants bénéficiant d'un projet d'accueil individualisé et fixe l'entrée en vigueur au 1er janvier 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        1,
+        null
+      ],
       "page": 3
     },
     {

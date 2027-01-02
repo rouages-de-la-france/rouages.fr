@@ -73,7 +73,11 @@
       "famille": 0,
       "resume": "Le conseil confie les travaux à l’entreprise Fenêtre et Style de Roanne, pour un montant TTC de 8 345.72 €, et demande une aide de la Région au titre du Bonus Ruralité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 4
     }
   ],

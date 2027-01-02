@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil municipal maintient les taux d'imposition pour 2026 : taxe d'habitation 25.12 %, taxe foncière sur les propriétés bâties 32.92 %, non bâties 24.71 %, cotisation foncière des entreprises 31.71 %.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        2,
+        null
+      ],
       "page": 2
     },
     {

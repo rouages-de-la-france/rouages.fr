@@ -105,7 +105,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -114,7 +118,11 @@
       "famille": 2,
       "resume": "Le conseil décide de proposer et d'organiser un échange de terrain pour modifier le tracé du chemin rural n° 2 bis, les frais et une soulte de 400 € H.T. étant à la charge des sociétés propriétaires.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 5
     },
     {

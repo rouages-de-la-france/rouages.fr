@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil crée un tarif de la salle d’animation pour les habitants, cuisine comprise : 270€ la grande salle, 230€ la petite et 420€ les deux.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil convient d’une grille tarifaire selon les quotients familiaux pour le séjour de ski de février 2020, le prix de revient s’appliquant à la tranche la plus élevée.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        19,
+        null,
+        4
+      ],
       "page": 4
     },
     {

@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil décide de reconduire pour 2026 la participation au Fonds de Solidarité pour le Logement : 411.84 € pour l’aide au logement, 133.12 € pour l’énergie et 45.76 € pour l’eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        1,
+        null
+      ],
       "page": 1
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        null,
+        2
+      ],
       "page": 2
     },
     {

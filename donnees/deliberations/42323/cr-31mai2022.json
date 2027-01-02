@@ -78,7 +78,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession de deux parcelles à la SAS BATUNI pour 6630 € acte en mains, et l'acquisition d'une parcelle de 1 m² à l'euro symbolique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 9
     }
   ],

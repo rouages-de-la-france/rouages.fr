@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil, à bulletin secret, apporte 480.00 euros, soit quarante centimes par habitant, au fonds de solidarité du CCAS de Roanne pour les populations touchées par la situation en Ukraine.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        7,
+        6,
+        null
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil choisit une armoire réfrigérée professionnelle pour la salle ERA et prévoit une décision modificative pour régler la facture.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 2
     },
     {

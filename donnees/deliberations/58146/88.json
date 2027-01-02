@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil valide la décision du syndicat SITS de Dornes de remettre la totalité de son actif, soit 11 668,71 euros, au SIGIS, syndicat intercommunal de gestion des installations sportives du collège de Dornes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 0,
       "resume": "Le conseil approuve la constitution d'un groupement de commandes pour la réparation d'ouvrages d'art, coordonné par la communauté Bazois Loire Morvan, et autorise le maire à signer la convention.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        2
+      ],
       "page": 2
     },
     {
@@ -42,7 +50,11 @@
       "famille": 2,
       "resume": "Le conseil valide la vente en l'état d'une maison communale à un cabinet d'infirmières, au prix de 11 500 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 3
     },
     {

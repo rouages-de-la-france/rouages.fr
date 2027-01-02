@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "Le conseil déclasse un terrain communal de 309,26 m² et le cède pour un euro symbolique aux propriétaires voisins, qui prennent à leur charge tous les frais.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        1
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil fixe à 80 € le second diagnostic assainissement et eaux pluviales réalisé dans les deux ans suivant le premier, à partir du 1er juillet 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        2
+      ],
       "page": 3
     },
     {

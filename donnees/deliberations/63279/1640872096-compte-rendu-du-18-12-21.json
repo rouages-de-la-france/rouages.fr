@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil augmente la redevance d'assainissement de 0,798 € à 1,40 € par m³.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil augmente le prix du m3 d'eau de 0,66 € à 1,225 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 2
     },
     {

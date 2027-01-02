@@ -42,7 +42,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la remise en location d’un logement communal, dont le loyer est proposé à 550 € charges comprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil approuve une décision modificative de 180 000 € en investissement : agencements et aménagements en dépenses, emprunts en recettes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     }
   ],

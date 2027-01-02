@@ -15,7 +15,11 @@
       "famille": 4,
       "resume": "Le conseil approuve son règlement intérieur, dont le délai d'envoi de la convocation est porté à 5 jours au lieu de 3.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 3
     },
     {

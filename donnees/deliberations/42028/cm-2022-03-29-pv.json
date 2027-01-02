@@ -51,7 +51,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer une convention avec l'association « Tu joues ? » pour un service de ludothèque territoriale et à inscrire la participation au budget.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 1
     }
   ],

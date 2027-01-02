@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif de l'exercice 2022, qui fait apparaître un excédent de fonctionnement de 241 475.76 € et un déficit d'investissement de 1 281.30 €, soit un résultat 2022 de 240 194.46 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

@@ -24,7 +24,11 @@
       "famille": 1,
       "resume": "Le conseil valide, avec des remarques, le projet de plan local d'urbanisme intercommunal de la communauté de communes Brionnais Sud Bourgogne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        5,
+        null
+      ],
       "page": 2
     },
     {

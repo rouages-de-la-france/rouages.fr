@@ -114,7 +114,11 @@
       "famille": 6,
       "resume": "Avant le vote du budget 2026, des dépenses d'investissement sont autorisées à hauteur de 53 940 € au chapitre 20, 210 137 € au chapitre 21 et 454 293 € au chapitre 23.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 8
     },
     {
@@ -252,7 +256,11 @@
       "famille": 3,
       "resume": "Le conseil autorise le recrutement de 50 agents contractuels au plus en 2026 pour pallier les absences et l'accroissement saisonnier d'activité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        2
+      ],
       "page": 29
     },
     {

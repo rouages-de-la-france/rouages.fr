@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil admet en non-valeur la somme de 5 851.12 €, correspondant à des titres émis entre 2016 et 2018 pour des loyers et des factures d'eau.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 3
     },
     {
@@ -78,7 +82,11 @@
       "famille": 4,
       "resume": "Le conseil approuve les modifications des statuts du Syndicat Mixte des Inforoutes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        2
+      ],
       "page": 4
     },
     {
@@ -96,7 +104,11 @@
       "famille": 2,
       "resume": "Le conseil approuve le règlement intérieur du cimetière.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {

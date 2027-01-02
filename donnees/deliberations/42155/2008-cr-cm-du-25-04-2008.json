@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil donne pouvoir au maire pour ester en justice pendant toute la durée du mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -123,7 +127,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 2
     },
     {

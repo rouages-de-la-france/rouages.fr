@@ -51,7 +51,11 @@
       "famille": 3,
       "resume": "Le conseil municipal accorde une prime de pouvoir d'achat de 430 € à deux agents titulaires et de 73,71 € à un agent titulaire employé 26 h/mois, suivant avis du Centre de gestion.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        5,
+        null,
+        3
+      ],
       "page": 3
     },
     {

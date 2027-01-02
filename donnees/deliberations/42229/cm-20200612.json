@@ -42,7 +42,11 @@
       "famille": 1,
       "resume": "Le conseil décide de préempter un bâtiment du bourg mis en vente au prix de 73 000€, dans le but d'y transférer le local technique.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 3
     },
     {

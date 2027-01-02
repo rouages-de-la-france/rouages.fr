@@ -15,7 +15,11 @@
       "famille": 7,
       "resume": "Le conseil donne son accord pour lancer une étude sur le projet d'ombrière sur le jeu de boules, estimée à 10000 € environ.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 2
     },
     {

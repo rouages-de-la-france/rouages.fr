@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil accepte que la Communauté de Communes du canton de Semur-en-Brionnais retire la compétence facultative « Défense incendie ».",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        4,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil institue la taxe d'aménagement au taux de 1,5 % sur l'ensemble du territoire communal et décide des exonérations totales ou partielles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        1,
+        null
+      ],
       "page": 2
     },
     {
@@ -78,7 +86,11 @@
       "famille": 0,
       "resume": "Le conseil retient la proposition d'un prestataire pour la création et la livraison du site web, pour 2 000 €, plus 50 € / an pour le nom de domaine et l'hébergement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 3
     },
     {

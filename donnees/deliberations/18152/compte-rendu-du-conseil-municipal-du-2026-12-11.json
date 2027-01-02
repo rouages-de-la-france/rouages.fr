@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Une subvention exceptionnelle de 80 € est attribuée à l’Amicale des Sapeurs-Pompiers de Châteauneuf sur Cher pour l’organisation du congrès départemental du 11 septembre 2027.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        8,
+        null,
+        1
+      ],
       "page": 1
     },
     {

@@ -33,7 +33,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable au projet Agro Voltaïque de Saint Christophe en Bresse, avec réserve sur le tracé du câble de connexion vers le Poste Source et les incidences sur la RD678 et la traversée de la commune.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        4,
+        null,
+        6
+      ],
       "page": 2
     },
     {

@@ -60,7 +60,11 @@
       "famille": 7,
       "resume": "Le conseil émet un avis favorable sur le projet d’une unité de méthanisation de boues de la station d’épuration et de biodéchets sur la commune de Roanne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        15,
+        null,
+        3
+      ],
       "page": 5
     }
   ],

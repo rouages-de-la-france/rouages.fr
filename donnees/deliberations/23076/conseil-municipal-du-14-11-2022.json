@@ -132,7 +132,11 @@
       "famille": 6,
       "resume": "Le conseil alloue une subvention de 500 € à l'Association d'Aide à Domicile Evaux-Chambon.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        null,
+        1
+      ],
       "page": 12
     },
     {

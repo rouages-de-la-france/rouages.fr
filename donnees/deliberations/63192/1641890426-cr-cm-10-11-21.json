@@ -78,7 +78,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l'adhésion de la commune à l'ADUHME, via la communauté de communes Dômes Sancy Artense.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        5,
+        null
+      ],
       "page": 4
     },
     {

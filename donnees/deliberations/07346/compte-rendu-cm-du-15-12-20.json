@@ -60,7 +60,11 @@
       "famille": 0,
       "resume": "Le conseil autorise l'adhésion de la commune au groupement de commandes coordonné par le SDE 07 pour l'exploitation et la maintenance des installations de chauffage.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        6,
+        null
+      ],
       "page": 6
     },
     {

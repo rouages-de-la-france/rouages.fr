@@ -28,7 +28,11 @@
       "famille": 3,
       "resume": "Une participation de 15€ brut est versée à chaque agent disposant d’une assurance labellisée.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        0
+      ],
       "page": 2
     }
   ],

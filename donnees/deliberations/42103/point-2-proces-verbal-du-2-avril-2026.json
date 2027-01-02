@@ -190,7 +190,11 @@
       "famille": 2,
       "resume": "Le conseil approuve la cession temporaire d’usufruit, d’une durée de 30 ans, de la parcelle cadastrée B 1145 à Combérigol, au profit de la société CELLAND ESTATE MANAGEMENT FRANCE, moyennant un montant de 60 154 euros.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        26,
+        null,
+        1
+      ],
       "page": 21
     }
   ],

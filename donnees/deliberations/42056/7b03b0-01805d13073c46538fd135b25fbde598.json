@@ -46,7 +46,11 @@
       "famille": 7,
       "resume": "Le conseil autorise le maire à signer la convention de participation à la rénovation de la filière boues, fixée pour Chavanay à 15.625% du montant des travaux, soit 97 750 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        16,
+        null,
+        1
+      ],
       "page": 2
     }
   ],

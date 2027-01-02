@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Approuve le versement d’une aide financière exceptionnelle de 150 € à la commune de Pommiers-en-Forez.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        1,
+        null
+      ],
       "page": 5
     },
     {
@@ -33,7 +37,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -42,7 +50,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        3
+      ],
       "page": 6
     },
     {
@@ -51,7 +63,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        4
+      ],
       "page": 7
     },
     {
@@ -60,7 +76,11 @@
       "famille": 3,
       "resume": "Approuve l’attribution au personnel de chèques cadeaux, dont le montant maximal ne pourra excéder 160 € par personne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        2,
+        null
+      ],
       "page": 7
     },
     {
@@ -105,7 +125,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 10
     },
     {
@@ -114,7 +138,11 @@
       "famille": 0,
       "resume": "Retient l’offre de l’entreprise MOTOCULTURE SERVICE d’un montant de 3 538.80 € HT pour l’achat de l’aspirateur à feuilles.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        1
+      ],
       "page": 10
     }
   ],

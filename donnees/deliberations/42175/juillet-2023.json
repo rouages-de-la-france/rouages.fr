@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote un total d'admissions en non-valeur de 1 741,24 € sur le budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -24,7 +28,11 @@
       "famille": 0,
       "resume": "Le conseil approuve les devis d'une entreprise pour le local du foot, 3 622,80 € TTC pour la chaudière gaz et 10 784,40 € TTC pour le chauffe-eau gaz.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        12,
+        null,
+        3
+      ],
       "page": 1
     },
     {
@@ -78,7 +86,11 @@
       "famille": 6,
       "resume": "Le conseil accorde à l'association AFR-Graines de Pouillerot une subvention supplémentaire de 6 000 € sur 2023 et charge la commission AFR d'étudier une solution pérenne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        14,
+        null,
+        1
+      ],
       "page": 4
     }
   ],

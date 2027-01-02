@@ -15,7 +15,11 @@
       "famille": 6,
       "resume": "Le conseil vote sur le compte administratif 2024 du budget communal, dont le résultat de clôture est un excédent de fonctionnement de 774 971,53 et un déficit d'investissement de 137 160,91.",
       "resultat": "non_indique",
-      "voix": null,
+      "voix": [
+        7,
+        7,
+        null
+      ],
       "page": 1
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le maintien des taux pour l'année 2025 : 40.16 pour la taxe foncière bâtie, 41,52 pour la taxe foncière non bâtie et 18.46 pour la taxe d'habitation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        6,
+        null
+      ],
       "page": 3
     },
     {

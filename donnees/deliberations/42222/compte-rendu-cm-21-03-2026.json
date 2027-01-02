@@ -24,7 +24,11 @@
       "famille": 4,
       "resume": "Le conseil décide de créer huit postes d'adjoints pour la durée du mandat.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        null,
+        5
+      ],
       "page": 3
     },
     {

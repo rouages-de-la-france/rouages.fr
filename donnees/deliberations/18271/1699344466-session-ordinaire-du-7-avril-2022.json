@@ -55,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil décide d'attribuer des subventions d'un total de 5 221,80 €, dont 3 519,00€ pour la classe découverte neige de l'école publique et 602,80 € à la SBPA Marmagne.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        13,
+        2,
+        null
+      ],
       "page": 2
     },
     {

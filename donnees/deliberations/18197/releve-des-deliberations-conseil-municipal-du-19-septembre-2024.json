@@ -24,7 +24,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative budgétaire n°1 du budget principal Ville.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -33,7 +37,11 @@
       "famille": 6,
       "resume": "Le conseil valide la décision modificative budgétaire n°1 du budget annexe Camping.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        20,
+        null,
+        6
+      ],
       "page": 2
     },
     {
@@ -150,7 +158,11 @@
       "famille": 6,
       "resume": "Le conseil valide la liste des biens susceptibles d'être concernés par la taxe sur les friches commerciales en 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        4
+      ],
       "page": 5
     },
     {

@@ -28,7 +28,11 @@
       "famille": 4,
       "resume": "Le conseil rejette la proposition d'organiser les opérations de recensement de 2025, de recruter des agents recenseurs et d'approuver leur rémunération.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        8,
+        11,
+        null
+      ],
       "page": 2
     },
     {
@@ -37,7 +41,11 @@
       "famille": 3,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        8,
+        11,
+        null
+      ],
       "page": 3
     },
     {
@@ -46,7 +54,11 @@
       "famille": 3,
       "resume": "Le conseil rejette la proposition de recruter 8 agents recenseurs pour la campagne de recensement de la population 2025.",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        8,
+        11,
+        null
+      ],
       "page": 4
     }
   ],

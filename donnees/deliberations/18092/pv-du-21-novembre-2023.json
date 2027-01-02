@@ -60,7 +60,11 @@
       "famille": 1,
       "resume": "Le conseil arrête ses propositions de zones d'accélération pour le solaire, l'agrivoltaïsme, le biogaz, la biomasse, la géothermie et les pompes à chaleur, et n'en propose pas pour l'éolien, le solaire thermique au sol ni l'hydroélectricité.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        11,
+        null,
+        1
+      ],
       "page": 3
     },
     {

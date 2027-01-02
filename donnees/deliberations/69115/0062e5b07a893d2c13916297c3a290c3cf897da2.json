@@ -15,7 +15,11 @@
       "famille": 5,
       "resume": "Le conseil approuve l'ouverture des commerces de détail cinq dimanches en 2026 : 18 janvier, 15 mars, 14 juin, 13 septembre et 11 octobre.",
       "resultat": "unanimite",
-      "voix": null,
+      "voix": [
+        22,
+        null,
+        3
+      ],
       "page": 1
     }
   ],

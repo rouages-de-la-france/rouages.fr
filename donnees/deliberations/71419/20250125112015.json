@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "rejetee",
-      "voix": null,
+      "voix": [
+        6,
+        11,
+        null
+      ],
       "page": 4
     },
     {

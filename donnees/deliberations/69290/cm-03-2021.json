@@ -159,7 +159,11 @@
       "famille": 0,
       "resume": "Le conseil approuve l'avenant n°2 au lot 17 du groupe scolaire Jean Jaurès, confié à la société SKL, pour 39 293,22 euros HT.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        37,
+        5,
+        null
+      ],
       "page": 7
     },
     {

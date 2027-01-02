@@ -33,7 +33,11 @@
       "famille": 6,
       "resume": "Le conseil prend acte de la tenue du débat d'orientations budgétaires pour l'exercice 2024 du budget principal et des budgets annexes.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        2,
+        null
+      ],
       "page": 2
     },
     {
@@ -42,7 +46,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le versement d'une avance de subvention de 10 000 € à l'association TOUR 2024-SAINT-AMAND-MONTROND.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 3
     },
     {
@@ -168,7 +176,11 @@
       "famille": 5,
       "resume": "Le conseil décide de notifier l'opposition au transfert du pouvoir de police de la publicité au président de la communauté de communes Cœur de France.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        27,
+        null,
+        2
+      ],
       "page": 5
     },
     {

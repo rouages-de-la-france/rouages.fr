@@ -42,7 +42,11 @@
       "famille": 6,
       "resume": "Le conseil arrête le compte administratif 2024 du budget principal, dont le résultat total est excédentaire de 595 304,62 € ; le maire ne participe pas au vote.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        23,
+        null,
+        5
+      ],
       "page": 9
     },
     {
@@ -51,7 +55,11 @@
       "famille": 6,
       "resume": "Le conseil affecte le résultat de fonctionnement 2024, soit 2 012 770,86 € au compte 1068 en investissement et 1 088 264,44 € au compte 002 en fonctionnement du budget 2025.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        25,
+        null,
+        5
+      ],
       "page": 10
     },
     {
@@ -510,7 +518,11 @@
       "famille": 6,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        24,
+        6,
+        null
+      ],
       "page": 76
     },
     {

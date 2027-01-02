@@ -100,7 +100,11 @@
       "famille": 1,
       "resume": "Le conseil donne un avis conforme pour le développement de l'hydroélectricité en zone d'accélération des énergies renouvelables et demande une nouvelle étude de la carte des cours d'eau envisagés.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 7
     },
     {

@@ -24,7 +24,11 @@
       "famille": 2,
       "resume": "",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 8
     },
     {
@@ -60,7 +64,11 @@
       "famille": 6,
       "resume": "Le conseil instaure une tarification de l'occupation du domaine public à compter du 1er septembre 2025, dont 5 € par jour pour un déménagement et 300 € par mois pour un bureau de vente immobilier.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        null,
+        6
+      ],
       "page": 15
     },
     {

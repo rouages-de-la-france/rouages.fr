@@ -60,7 +60,11 @@
       "famille": 4,
       "resume": "Le conseil approuve l’adhésion à Evolis 23, pour un an renouvelable, à hauteur de 2,74€ par habitant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        6,
+        2,
+        null
+      ],
       "page": 2
     },
     {

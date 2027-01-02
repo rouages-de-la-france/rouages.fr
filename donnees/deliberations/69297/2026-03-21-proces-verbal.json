@@ -33,7 +33,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à 8 le nombre d'adjoints au maire.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 4
     },
     {
@@ -51,7 +55,11 @@
       "famille": 4,
       "resume": "Le conseil fixe à compter du 21 mars 2026 les indemnités à 44 % de l'indice brut terminal pour le maire, 22 % pour les adjoints et 8 % pour les conseillers municipaux ayant une délégation.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 5
     },
     {
@@ -60,7 +68,11 @@
       "famille": 4,
       "resume": "Le conseil délègue au maire, pour la durée du mandat, 31 compétences, dont la passation des marchés, les emprunts prévus au budget et la préemption pour des opérations de moins de 500 000 €.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        21,
+        7,
+        null
+      ],
       "page": 7
     },
     {

@@ -78,7 +78,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2012 du budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -87,7 +91,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte de gestion du trésorier municipal pour l'exercice 2012 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 4
     },
     {
@@ -96,7 +104,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2012 du budget assainissement, au résultat global de 18 384,46 : 25 796,39 en fonctionnement et -7 411,93 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -105,7 +117,11 @@
       "famille": 6,
       "resume": "Le conseil approuve le compte administratif 2012 du budget principal, au résultat global de -18 478,93 : 173 354,83 en fonctionnement et -191 833,76 en investissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        9,
+        null,
+        1
+      ],
       "page": 5
     },
     {
@@ -114,7 +130,11 @@
       "famille": 6,
       "resume": "Le conseil affecte en réserve l’excédent de 25 796,39 du budget assainissement.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {
@@ -123,7 +143,11 @@
       "famille": 6,
       "resume": "Le conseil affecte en réserve l’excédent de 173 354,83 du budget principal.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 6
     },
     {

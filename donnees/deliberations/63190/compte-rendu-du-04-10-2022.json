@@ -15,7 +15,11 @@
       "famille": 0,
       "resume": "Le conseil applique 4 714.10€ de pénalités de retard à l'entreprise du lot 8 (menuiseries intérieures) et exonère les autres entreprises.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        null,
+        1
+      ],
       "page": 1
     },
     {
@@ -141,7 +145,11 @@
       "famille": 5,
       "resume": "Les élus décident de couper l'éclairage public de 22h à 6h, contre Minuit-5h auparavant.",
       "resultat": "adoptee",
-      "voix": null,
+      "voix": [
+        10,
+        1,
+        null
+      ],
       "page": 8
     },
     {
